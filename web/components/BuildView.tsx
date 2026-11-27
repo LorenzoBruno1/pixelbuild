@@ -10,13 +10,42 @@ const pct = (x: number, d = 1) => `${(x * 100).toFixed(d)}%`;
 const n = (x: number) => x.toLocaleString("en-US");
 const itemName = (id: number) => item(id)?.name ?? `Item ${id}`;
 
+/** Item icon with a hover / focus card: name, cost, stats, passives and actives. CSS only. */
+function ItemIcon({ id, size = 32, className = "" }: { id: number; size?: number; className?: string }) {
+  const it = item(id);
+  return (
+    <span tabIndex={0} className="group/tip relative inline-flex shrink-0 cursor-help">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={`/dd/item/${id}.webp`} alt={itemName(id)} width={size} height={size} loading="lazy" decoding="async" className={`rounded-xs bg-panel ${className}`} />
+      <span role="tooltip" className="pointer-events-none invisible absolute left-0 top-full z-50 mt-2 block w-72 max-w-[80vw] bg-panel p-3 text-left font-sans text-sm font-normal normal-case leading-snug tracking-normal text-ink opacity-0 shadow-[0_12px_32px_rgb(0_0_0/0.6)] ring-1 ring-gold/50 transition-opacity duration-100 group-hover/tip:visible group-hover/tip:opacity-100 group-focus/tip:visible group-focus/tip:opacity-100">
+        <span className="flex items-baseline justify-between gap-3">
+          <span className="cap text-base font-bold">{itemName(id)}</span>
+          {it && <span className="whitespace-nowrap font-semibold text-gold">{it.gold > 0 ? `${n(it.gold)} gold` : "Free"}</span>}
+        </span>
+        {it?.stats.length ? (
+          <span className="mt-2 block text-mute">
+            {it.stats.map((s) => <span key={s} className="block">{s}</span>)}
+          </span>
+        ) : null}
+        {it?.effects.map((e, i) => (
+          <span key={i} className="mt-2 block">
+            {e.name && <span className="font-semibold text-gold-hi">{e.name === e.kind ? e.kind : `${e.kind} · ${e.name}`}: </span>}
+            {e.text}
+          </span>
+        ))}
+        {it && !it.effects.length && it.plaintext && <span className="mt-2 block">{it.plaintext}</span>}
+      </span>
+    </span>
+  );
+}
+
 function Items({ ids, size = 32 }: { ids: number[]; size?: number }) {
   return (
     <span className="flex shrink-0 items-center gap-1.5">
       {ids.map((id, i) => (
         <span key={i} className="flex items-center gap-1.5">
           {i > 0 && <span aria-hidden className="text-mute">›</span>}
-          <Icon kind="item" id={id} alt={itemName(id)} size={size} />
+          <ItemIcon id={id} size={size} />
         </span>
       ))}
     </span>
@@ -114,7 +143,7 @@ export function BuildView({
             <>
               <span aria-hidden className="cap text-sm text-gold sm:text-base">then</span>
               <div className="flex items-center gap-3">
-                <Icon kind="item" id={firstItem} alt={itemName(firstItem)} size={56} className="size-11 sm:size-14" />
+                <ItemIcon id={firstItem} size={56} className="size-11 sm:size-14" />
                 <div className="text-sm">
                   <p className="cap text-lg font-bold leading-tight sm:text-2xl">{itemName(firstItem)}</p>
                   <p className="text-mute">{rush ? rush.reason : "First core item"}</p>

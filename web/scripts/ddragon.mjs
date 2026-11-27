@@ -23,7 +23,8 @@ const get = async (url, type = "json") => {
 const [version] = await get(`${DD}/api/versions.json`);
 const current = await fs.readFile(outJson, "utf8").then(JSON.parse).catch(() => null);
 const marker = path.join(outImg, ".version");
-if (current?.version === version && (await fs.readFile(marker, "utf8").catch(() => "")) === version) {
+const SCHEMA = 2; // bump when the shape of ddragon.json changes
+if (current?.schema === SCHEMA && current?.version === version && (await fs.readFile(marker, "utf8").catch(() => "")) === version) {
   console.log(`ddragon ${version} already present`);
   process.exit(0);
 }
@@ -37,11 +38,26 @@ const champions = {};
 for (const c of Object.values(champ.data))
   champions[c.key] = { id: c.id, name: c.name, tags: c.tags, info: c.info, partype: c.partype };
 
+// Data Dragon descriptions are tagged text: <stats>…</stats>, then <passive>Name</passive><br>text blocks.
+const strip = (s) => s.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+function parseItem(description) {
+  const stats = (description.match(/<stats>(.*?)<\/stats>/s)?.[1] ?? "").split(/<br\s*\/?>/).map(strip).filter(Boolean);
+  const effects = [];
+  for (const line of description.replace(/<stats>.*?<\/stats>/s, "").split(/<br\s*\/?>/)) {
+    const head = line.match(/<(passive|active)>(.*?)<\/\1>/);
+    const text = strip(head ? line.replace(head[0], "") : line);
+    if (head) effects.push({ kind: head[1] === "active" ? "Active" : "Passive", name: strip(head[2]), text });
+    else if (text && effects.length) effects.at(-1).text += (effects.at(-1).text ? " " : "") + text;
+    else if (text) effects.push({ kind: "", name: "", text });
+  }
+  return { stats, effects };
+}
+
 // Summoner's Rift, purchasable, not a hidden/ornn-upgrade variant.
 const items = {};
 for (const [id, it] of Object.entries(item.data)) {
   if (!it.maps?.["11"] || !it.gold?.purchasable || it.inStore === false || it.requiredChampion) continue;
-  items[id] = { name: it.name, gold: it.gold.total, tags: it.tags ?? [], plaintext: it.plaintext ?? "" };
+  items[id] = { name: it.name, gold: it.gold.total, tags: it.tags ?? [], plaintext: it.plaintext ?? "", ...parseItem(it.description ?? "") };
 }
 
 const runeMap = {};
@@ -58,7 +74,7 @@ for (const s of Object.values(summ.data))
 await fs.mkdir(path.dirname(outJson), { recursive: true });
 await fs.writeFile(
   outJson,
-  JSON.stringify({ version, champions, items, runes: runeMap, styles, spells }),
+  JSON.stringify({ schema: SCHEMA, version, champions, items, runes: runeMap, styles, spells }),
 );
 
 // Icons -> WebP. Limited concurrency to stay polite with the CDN.

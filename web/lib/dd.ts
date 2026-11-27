@@ -18,7 +18,8 @@ export const championById = (id: string): Champ | null => byId.get(id.toLowerCas
 export const allChampions = () =>
   [...byId.values()].map((c) => ({ id: c.id, name: c.name })).sort((a, b) => a.name.localeCompare(b.name));
 
-export const item = (id: number) => (dd.items as Record<string, { name: string; gold: number; plaintext: string }>)[id];
+export type Item = { name: string; gold: number; plaintext: string; stats: string[]; effects: { kind: string; name: string; text: string }[] };
+export const item = (id: number): Item | undefined => (dd.items as unknown as Record<string, Item>)[id];
 export const rune = (id: number) => (dd.runes as Record<string, { name: string }>)[id] ?? (dd.styles as Record<string, { name: string }>)[id];
 export const spell = (id: number) => (dd.spells as Record<string, { id: string; name: string }>)[id];
 

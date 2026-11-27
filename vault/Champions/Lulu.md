@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Support]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 862 apparitions : **83% de dégâts magiques**, soins 181/min, contrôle 1.2 s/min, encaisse 916/min.
+Mesuré sur 1242 apparitions : **83% de dégâts magiques**, soins 179/min, contrôle 1.2 s/min, encaisse 919/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -96,9 +96,9 @@ Lulu enlarges an ally, knocking nearby enemies into the air and granting the all
 - Valeurs : `BonusHealth` 275 / 425 / 575 · `SlowPercent` 30 / 45 / 60 · `BuffDuration` 7 · `AoERadius` 400 · `KnockbackDuration` 1 · `KnockbackDistance` 275
 
 ## Builds observés (haut niveau)
-Source : 555 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 932 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Lulu Support]] : 555 parties · 54% de victoires · 1er objet [[Ardent Censer]]
+- [[Lulu Support]] : 932 parties · 52% de victoires · 1er objet [[Ardent Censer]]
 
 ## Conseils
 **Avec :**

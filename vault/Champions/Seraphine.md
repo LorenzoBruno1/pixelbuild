@@ -16,7 +16,7 @@ difficulty: 0
 Classes : [[Classe Support]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 329 apparitions : **87% de dégâts magiques**, soins 442/min, contrôle 1.1 s/min, encaisse 984/min.
+Mesuré sur 467 apparitions : **87% de dégâts magiques**, soins 464/min, contrôle 1.1 s/min, encaisse 996/min.
 Profils : [[Profil AP]] · [[Profil Healer]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -95,10 +95,10 @@ Any champions struck (including allies) become part of the performance, extendin
 - Valeurs : `RChannelDuration` 1.25 / 1.5 / 1.75 · `R1BaseDamage` 150 / 200 / 250 · `R1APRatio` 0.4 · `RRange` 1200 · `RMinSlow` -0.4 · `RMaxSlow` -0.99
 
 ## Builds observés (haut niveau)
-Source : 209 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 345 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Seraphine Support]] : 186 parties · 51% de victoires · 1er objet [[Echoes of Helia]]
-- [[Seraphine ADC]] : 23 parties · 39% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
+- [[Seraphine Support]] : 311 parties · 54% de victoires · 1er objet [[Echoes of Helia]]
+- [[Seraphine ADC]] : 34 parties · 38% de victoires · 1er objet [[Blackfire Torch]]
 
 ## Conseils
 **Avec :**

@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Tank]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 474 apparitions : **66% de dégâts magiques**, soins 127/min, contrôle 1.6 s/min, encaisse 1564/min.
+Mesuré sur 629 apparitions : **67% de dégâts magiques**, soins 126/min, contrôle 1.6 s/min, encaisse 1587/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -94,9 +94,9 @@ Active: Blitzcrank overcharges, dealing {{ activedamage }} magic damage and Sile
 - Valeurs : `PassiveBaseDamage` 50 / 100 / 150 · `ZapCountdown` 1 · `ActiveRange` 600 · `ActiveBaseDamage` 275 / 400 / 525 · `SilenceDuration` 0.5 · `PassiveAPRatio` 0.3 / 0.4 / 0.5 · `ActiveAPRatio` 1 · `PassiveManaRatio` 0.05
 
 ## Builds observés (haut niveau)
-Source : 272 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 427 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Blitzcrank Support]] : 272 parties · 53% de victoires · 1er objet [[Locket of the Iron Solari]]
+- [[Blitzcrank Support]] : 427 parties · 51% de victoires · 1er objet [[Locket of the Iron Solari]]
 
 ## Conseils
 **Avec :**

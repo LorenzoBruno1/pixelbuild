@@ -16,7 +16,7 @@ difficulty: 3
 Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 385 apparitions : **1% de dégâts magiques**, soins 503/min, contrôle 0.5 s/min, encaisse 2201/min.
+Mesuré sur 512 apparitions : **1% de dégâts magiques**, soins 499/min, contrôle 0.5 s/min, encaisse 2204/min.
 Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -99,11 +99,12 @@ Additionally, Olaf gains {{ haste*100 }}% Move Speed towards enemy champions for
 - Valeurs : `Resists` 10 / 15 / 20 · `Duration` 3 · `FlatAD` 10 / 20 / 30 · `PercentTotalADAmp` 0.25 · `HasteDuration` 1 · `Haste` 0.2 / 0.45 / 0.7 · `DurationExtension` 2.5
 
 ## Builds observés (haut niveau)
-Source : 265 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 401 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Olaf Top]] : 237 parties · 51% de victoires · 1er objet [[Experimental Hexplate]]
-- [[Olaf Jungle]] : 18 parties · 72% de victoires · 1er objet [[Sundered Sky]] ⚠️ petit échantillon
-- [[Olaf ADC]] : 10 parties · 40% de victoires · 1er objet [[Ravenous Hydra]] ⚠️ petit échantillon
+- [[Olaf Top]] : 348 parties · 48% de victoires · 1er objet [[Experimental Hexplate]]
+- [[Olaf Jungle]] : 31 parties · 64% de victoires · 1er objet [[Experimental Hexplate]]
+- [[Olaf ADC]] : 12 parties · 42% de victoires · 1er objet [[Ravenous Hydra]] ⚠️ petit échantillon
+- [[Olaf Mid]] : 10 parties · 60% de victoires · 1er objet [[Ravenous Hydra]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

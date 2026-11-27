@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Support]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 203 apparitions : **73% de dégâts magiques**, soins 180/min, contrôle 1.0 s/min, encaisse 1359/min.
+Mesuré sur 267 apparitions : **73% de dégâts magiques**, soins 180/min, contrôle 1.0 s/min, encaisse 1374/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -105,9 +105,9 @@ While Berserk, enemies gain {{ bonusattackspeed*100 }}% Attack Speed.{{ spellmod
 - Valeurs : `BerserkDuration` 1.25 / 1.75 / 2.25 · `BonusAttackSpeed` 1
 
 ## Builds observés (haut niveau)
-Source : 150 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 214 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Renata Glasc Support]] : 150 parties · 45% de victoires · 1er objet [[Knight's Vow]]
+- [[Renata Glasc Support]] : 214 parties · 44% de victoires · 1er objet [[Knight's Vow]]
 
 ## Conseils
 **Avec :**

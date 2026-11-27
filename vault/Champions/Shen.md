@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 251 apparitions : **44% de dégâts magiques**, soins 175/min, contrôle 1.1 s/min, encaisse 2204/min.
+Mesuré sur 360 apparitions : **44% de dégâts magiques**, soins 173/min, contrôle 1.1 s/min, encaisse 2236/min.
 Profils : [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -97,11 +97,11 @@ Shen shields target allied champion from incoming damage, and soon after telepor
 - Valeurs : `ArrivalPersonalSpace` 175 · `ArrivalCheckRadiusVisible` 2000 · `ArrivalCheckRadiusInvisible` 600 · `BaseShieldAmount` 120 / 220 / 320 · `ShieldAPRatio` 1.35 · `MaxShieldThreshold` 0.4 · `MaxShieldMult` 1.6 · `ShieldDuration` 5 · `ChannelDuration` 3
 
 ## Builds observés (haut niveau)
-Source : 153 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 258 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Shen Top]] : 110 parties · 55% de victoires · 1er objet [[Titanic Hydra]]
-- [[Shen Support]] : 31 parties · 42% de victoires · 1er objet [[Zeke's Convergence]]
-- [[Shen Jungle]] : 12 parties · 50% de victoires · 1er objet [[Protoplasm Harness]] ⚠️ petit échantillon
+- [[Shen Top]] : 191 parties · 51% de victoires · 1er objet [[Titanic Hydra]]
+- [[Shen Support]] : 50 parties · 40% de victoires · 1er objet [[Zeke's Convergence]]
+- [[Shen Jungle]] : 17 parties · 41% de victoires · 1er objet [[Protoplasm Harness]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Marksman]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 505 apparitions : **9% de dégâts magiques**, soins 200/min, contrôle 0.3 s/min, encaisse 1142/min.
+Mesuré sur 727 apparitions : **9% de dégâts magiques**, soins 197/min, contrôle 0.3 s/min, encaisse 1143/min.
 Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -94,11 +94,11 @@ Tristana loads a massive cannonball into her weapon and fires it at an enemy uni
 - Valeurs : `BaseDamage` 225 / 275 / 325 · `KnockbackDistance` 600 / 800 / 1000 · `KnockbackArea` 200 · `StunDuration` 0.4 / 0.55 / 0.7 · `APRatio` 1
 
 ## Builds observés (haut niveau)
-Source : 342 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 564 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Tristana ADC]] : 269 parties · 50% de victoires · 1er objet [[Yun Tal Wildarrows]]
-- [[Tristana Mid]] : 58 parties · 40% de victoires · 1er objet [[Yun Tal Wildarrows]]
-- [[Tristana Top]] : 15 parties · 47% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
+- [[Tristana ADC]] : 455 parties · 51% de victoires · 1er objet [[Yun Tal Wildarrows]]
+- [[Tristana Mid]] : 82 parties · 44% de victoires · 1er objet [[Yun Tal Wildarrows]]
+- [[Tristana Top]] : 27 parties · 48% de victoires · 1er objet [[Yun Tal Wildarrows]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

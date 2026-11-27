@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Marksman]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 141 apparitions : **1% de dégâts magiques**, soins 182/min, contrôle 1.0 s/min, encaisse 1271/min.
+Mesuré sur 201 apparitions : **1% de dégâts magiques**, soins 188/min, contrôle 1.0 s/min, encaisse 1273/min.
 Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -92,11 +92,11 @@ Recast: Quinn and Valor perform an aerial maneuver, dealing {{ damage }} physica
 - Valeurs : `MovementSpeedMod` 0.7 / 1 / 1.3 · `SlowDuration` 3 · `HarrierCooldown` 7 · `RHarrierMarkDuration` 4.5 · `ADRatio` 0.35 · `BaseDamage` 60 / 90 / 120
 
 ## Builds observés (haut niveau)
-Source : 104 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 162 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Quinn Top]] : 36 parties · 44% de victoires · 1er objet [[Profane Hydra]]
-- [[Quinn Jungle]] : 31 parties · 52% de victoires · 1er objet [[Profane Hydra]]
-- [[Quinn Mid]] : 25 parties · 64% de victoires · 1er objet [[Profane Hydra]] ⚠️ petit échantillon
+- [[Quinn Top]] : 68 parties · 46% de victoires · 1er objet [[Profane Hydra]]
+- [[Quinn Jungle]] : 53 parties · 60% de victoires · 1er objet [[Profane Hydra]]
+- [[Quinn Mid]] : 29 parties · 62% de victoires · 1er objet [[Profane Hydra]] ⚠️ petit échantillon
 - [[Quinn ADC]] : 12 parties · 33% de victoires · 1er objet [[Profane Hydra]] ⚠️ petit échantillon
 
 ## Conseils

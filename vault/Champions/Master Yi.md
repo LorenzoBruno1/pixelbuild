@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 264 apparitions : **3% de dégâts magiques**, soins 329/min, contrôle 0.2 s/min, encaisse 1643/min.
+Mesuré sur 445 apparitions : **4% de dégâts magiques**, soins 339/min, contrôle 0.2 s/min, encaisse 1667/min.
 Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -94,10 +94,11 @@ Active: Master Yi enters a trance, gaining {{ rmsbonus }}% Move Speed, {{ rasbon
 - Valeurs : `RDuration` 7 · `RASBonus` 25 / 45 / 65 · `RMSBonus` 40 / 50 / 60 · `RKillAssistExtension` 7 · `RCooldownRefund` 0.7
 
 ## Builds observés (haut niveau)
-Source : 151 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 335 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Master Yi Jungle]] : 137 parties · 49% de victoires · 1er objet [[Kraken Slayer]]
-- [[Master Yi Top]] : 14 parties · 43% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
+- [[Master Yi Jungle]] : 302 parties · 53% de victoires · 1er objet [[Kraken Slayer]]
+- [[Master Yi Top]] : 21 parties · 43% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
+- [[Master Yi Mid]] : 12 parties · 58% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

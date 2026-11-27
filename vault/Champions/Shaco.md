@@ -4,7 +4,7 @@ id: Shaco
 key: 35
 patch: "16.23.1"
 classes: [Assassin]
-profile: [Assassin]
+profile: [AP, Assassin]
 resource: Mana
 attack: 8
 defense: 4
@@ -16,8 +16,8 @@ difficulty: 9
 Classes : [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 268 apparitions : **54% de dégâts magiques**, soins 219/min, contrôle 1.0 s/min, encaisse 1146/min.
-Profils : [[Profil Assassin]]
+Mesuré sur 451 apparitions : **65% de dégâts magiques**, soins 236/min, contrôle 1.0 s/min, encaisse 1174/min.
+Profils : [[Profil AP]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -109,10 +109,10 @@ Mini Jack in the Boxes deal {{ aoedamage }} magic damage, or {{ stdamage }} magi
 - Valeurs : `TeleportRange` 150 · `STBaseDamage` 25 / 50 / 75 · `AoEBaseDamage` 10 / 20 / 30 · `CloneAADamagePercent` 0.6 · `CloneIncomingDamagePercent` 0.5 · `BoxFearDuration` 1 · `ExplosionBaseDamage` 150 / 225 / 300 · `BoxArmTime` 2 · `BoxLifetime` 6 · `CloneLifetime` 18
 
 ## Builds observés (haut niveau)
-Source : 165 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 348 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Shaco Jungle]] : 94 parties · 53% de victoires · 1er objet [[Blackfire Torch]]
-- [[Shaco Support]] : 71 parties · 49% de victoires · 1er objet [[Youmuu's Ghostblade]]
+- [[Shaco Jungle]] : 248 parties · 52% de victoires · 1er objet [[Blackfire Torch]]
+- [[Shaco Support]] : 100 parties · 51% de victoires · 1er objet [[Youmuu's Ghostblade]]
 
 ## Conseils
 **Avec :**

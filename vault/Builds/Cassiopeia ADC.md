@@ -2,37 +2,52 @@
 type: build
 champion: "Cassiopeia"
 role: ADC
-games: 41
-winrate: 0.561
+games: 61
+winrate: 0.525
 patch: "16.23"
 ---
 # Cassiopeia ADC
 
 Champion : [[Cassiopeia]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 
-**41 parties Maître+ · 56% de victoires · 1% des parties**
+**61 parties Maître+ · 52% de victoires · 1% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Rod of Ages]] | 14 | 34% | 50% |
-| 1er objet : [[Blackfire Torch]] | 14 | 34% | 57% |
-| 1er objet : [[Archangel's Staff]] | 11 | 27% | 55% |
-| Core : [[Blackfire Torch]] → [[Rylai's Crystal Scepter]] → [[Liandry's Torment]] | 6 | 15% | 67% |
-| Core : [[Rod of Ages]] → [[Archangel's Staff]] → [[Rylai's Crystal Scepter]] | 3 | 7% | 67% |
-| Core : [[Rylai's Crystal Scepter]] → [[Archangel's Staff]] → [[Liandry's Torment]] | 2 | 5% | 100% |
-| Bottes : [[Boots of Swiftness]] | 26 | 63% | 65% |
-| Bottes : [[Ionian Boots of Lucidity]] | 8 | 20% | 38% |
-| Bottes : [[Sorcerer's Shoes]] | 3 | 7% | 67% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 22 | 54% | 41% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 16 | 39% | 69% |
-| Sorts : [[Flash]] + [[Ghost]] | 13 | 32% | 54% |
-| Sorts : [[Exhaust]] + [[Flash]] | 9 | 22% | 89% |
-| Compétences : E>Q>W (QEEWEREQEQRQQWW) | 39 | 95% | 56% |
-| Compétences : Q>E>W (EQEWERQQQQREE) | 2 | 5% | 50% |
-| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Last Stand]] / [[Manaflow Band]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 4 | 10% | 75% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Scorch]] / [[Legend Haste]] · [[Cut Down]] · Adaptive Force, Move Speed, Health | 4 | 10% | 25% |
+| 1er objet : [[Blackfire Torch]] | 21 | 34% | 57% |
+| 1er objet : [[Rod of Ages]] | 20 | 33% | 45% |
+| 1er objet : [[Archangel's Staff]] | 18 | 30% | 50% |
+| Core : [[Blackfire Torch]] → [[Rylai's Crystal Scepter]] → [[Liandry's Torment]] | 7 | 12% | 57% |
+| Core : [[Rod of Ages]] → [[Archangel's Staff]] → [[Rylai's Crystal Scepter]] | 6 | 10% | 50% |
+| Core : [[Archangel's Staff]] → [[Rylai's Crystal Scepter]] → [[Zhonya's Hourglass]] | 4 | 7% | 25% |
+| Bottes : [[Boots of Swiftness]] | 35 | 57% | 57% |
+| Bottes : [[Ionian Boots of Lucidity]] | 12 | 20% | 33% |
+| Bottes : [[Sorcerer's Shoes]] | 6 | 10% | 83% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 31 | 51% | 39% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 24 | 39% | 67% |
+| Sorts : [[Flash]] + [[Ghost]] | 26 | 43% | 46% |
+| Sorts : [[Exhaust]] + [[Flash]] | 11 | 18% | 82% |
+| Compétences : E>Q>W (EQEWEREQEQRQQWW) | 57 | 93% | 53% |
+| Compétences : Q>E>W (EQEWERQQQQREE) | 3 | 5% | 67% |
+| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Last Stand]] / [[Manaflow Band]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 8 | 13% | 62% |
+| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Last Stand]] / [[Manaflow Band]] · [[Transcendence]] · Ability Haste, Adaptive Force, Health | 6 | 10% | 17% |
 
-**Objets les plus achetés** : [[Rylai's Crystal Scepter]] 83% (56% V) · [[Archangel's Staff]] 46% (63% V) · [[Liandry's Torment]] 37% (67% V) · [[Blackfire Torch]] 37% (60% V) · [[Rod of Ages]] 34% (50% V) · [[Zhonya's Hourglass]] 24% (30% V) · [[Bloodletter's Curse]] 24% (60% V) · [[Hextech Rocketbelt]] 10% (50% V) · [[Banshee's Veil]] 7% (67% V) · [[Cosmic Drive]] 5% (100% V) · [[Rabadon's Deathcap]] 2% (100% V) · [[Force of Nature]] 2% (0% V)
+**Objets les plus achetés** : [[Rylai's Crystal Scepter]] 75% (50% V) · [[Archangel's Staff]] 49% (57% V) · [[Blackfire Torch]] 36% (59% V) · [[Rod of Ages]] 34% (48% V) · [[Liandry's Torment]] 31% (58% V) · [[Zhonya's Hourglass]] 23% (29% V) · [[Bloodletter's Curse]] 20% (58% V) · [[Banshee's Veil]] 8% (60% V) · [[Hextech Rocketbelt]] 7% (50% V) · [[Cosmic Drive]] 5% (100% V) · [[Rabadon's Deathcap]] 5% (33% V) · [[Shadowflame]] 3% (100% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Blackfire Torch]] si ≥ 3 AP ennemis : vs magic damage, 9 parties, 56% V, ×1.7 plus souvent, **acheté en 1er**
+- [[Bloodletter's Curse]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 78% V, ×1.9 plus souvent
+- [[Rod of Ages]] si ≥ 2 healers ennemis : Anti-heal, 11 parties, 55% V, ×1.8 plus souvent, **acheté en 1er**
+- [[Zhonya's Hourglass]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 38% V, ×1.7 plus souvent
+- [[Archangel's Staff]] si ≥ 3 AD ennemis : vs physical damage, 17 parties, 53% V, ×1.5 plus souvent, **acheté en 1er**
+- [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 33% V
+
+**Face à (même poste)** : [[Jhin]] 33% (6) · [[Yunara]] 60% (5)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 20 | [[Rylai's Crystal Scepter]] 50% · [[Archangel's Staff]] 25% | [[Rylai's Crystal Scepter]] 36% · [[Liandry's Torment]] 21% |
+| À égalité | 24 | [[Rylai's Crystal Scepter]] 58% · [[Archangel's Staff]] 17% | [[Rylai's Crystal Scepter]] 35% · [[Liandry's Torment]] 18% |
+| Derrière | 11 | [[Rylai's Crystal Scepter]] 55% · [[Archangel's Staff]] 9% | [[Bloodletter's Curse]] 40% · [[Zhonya's Hourglass]] 20% |
+- [[Archangel's Staff]] en 2e objet : 25% quand devant, 9% quand derrière → plutôt **devant**
+- [[Rylai's Crystal Scepter]] en 3e objet : 36% quand devant, 20% quand derrière → plutôt **devant**

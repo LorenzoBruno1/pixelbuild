@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 260 apparitions : **84% de dégâts magiques**, soins 370/min, contrôle 0.3 s/min, encaisse 1981/min.
+Mesuré sur 341 apparitions : **84% de dégâts magiques**, soins 361/min, contrôle 0.3 s/min, encaisse 1963/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -112,11 +112,11 @@ Third Cast: Fire five needles to deal {{ totaldamage5 }} magic damage{{ spellmod
 - Valeurs : `DebuffDuration` 1.5 · `SlowAmount` 0.15 · `BaseDamage` 30 / 50 / 70 · `InitialSlow` -0.4 / -0.5 / -0.6 · `SubsequentSlow` -0.15 / -0.2 / -0.25 · `LockoutTime` 1
 
 ## Builds observés (haut niveau)
-Source : 162 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 243 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Gwen Top]] : 105 parties · 48% de victoires · 1er objet [[Dusk and Dawn]]
-- [[Gwen Mid]] : 29 parties · 55% de victoires · 1er objet [[Dusk and Dawn]] ⚠️ petit échantillon
-- [[Gwen Jungle]] : 28 parties · 43% de victoires · 1er objet [[Dusk and Dawn]] ⚠️ petit échantillon
+- [[Gwen Top]] : 161 parties · 48% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Gwen Jungle]] : 45 parties · 40% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Gwen Mid]] : 37 parties · 49% de victoires · 1er objet [[Dusk and Dawn]]
 
 ## Conseils
 **Avec :**

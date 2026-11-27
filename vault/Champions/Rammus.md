@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 137 apparitions : **64% de dégâts magiques**, soins 387/min, contrôle 1.6 s/min, encaisse 3172/min.
+Mesuré sur 159 apparitions : **64% de dégâts magiques**, soins 377/min, contrôle 1.5 s/min, encaisse 3126/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -102,9 +102,9 @@ The range of this Ability is increased by Rammus's Move Speed.{{ spellmodifierde
 - Valeurs : `SlowDuration` 1.5 · `SlowAmount` 0.3 / 0.4 / 0.5 · `TurretDamageModifier` 2 · `InitialDamage` 150 / 250 / 350 · `NumberOfPulses` 3 · `BuffDuration` 3.5 · `BaseCastRange` 800 · `TremorsAoERange` 400 · `TremorsKnockupRange` 200 · `KnockupDuration` 0.75 · `DashRangeGrowth` 1.5 · `MaxRangeForDmgGrowth` 1700 · `DashSpeedGrowth` 1.1 · `MinDashSpeed` 900 · `MaxDashSpeed` 2000 · `APRatio` 0.6
 
 ## Builds observés (haut niveau)
-Source : 98 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 117 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Rammus Jungle]] : 86 parties · 50% de victoires · 1er objet [[Thornmail]]
+- [[Rammus Jungle]] : 105 parties · 45% de victoires · 1er objet [[Thornmail]]
 - [[Rammus Support]] : 12 parties · 58% de victoires · 1er objet [[Thornmail]] ⚠️ petit échantillon
 
 ## Conseils

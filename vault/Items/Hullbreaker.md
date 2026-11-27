@@ -23,15 +23,16 @@ Nearby allied siege and super minions gain Armor and Magic Resist.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Irelia Top]] : acheté dans 56% des parties (145), 52% de victoires
-- [[Kled Top]] : acheté dans 30% des parties (31), 45% de victoires
-- [[Yorick Top]] : acheté dans 14% des parties (22), 64% de victoires
-- [[Irelia Mid]] : acheté dans 23% des parties (19), 58% de victoires
-- [[Trundle Top]] : acheté dans 30% des parties (16), 75% de victoires
-- [[Fiora Top]] : acheté dans 7% des parties (14), 79% de victoires
-- [[Urgot Top]] : acheté dans 11% des parties (11), 64% de victoires
-- [[Sett Top]] : acheté dans 9% des parties (9), 44% de victoires
-- [[Gnar Top]] : acheté dans 4% des parties (8), 75% de victoires
+- [[Irelia Top]] : acheté dans 57% des parties (218), 50% de victoires
+- [[Irelia Mid]] : acheté dans 29% des parties (46), 65% de victoires
+- [[Kled Top]] : acheté dans 27% des parties (38), 47% de victoires
+- [[Yorick Top]] : acheté dans 12% des parties (27), 63% de victoires
+- [[Trundle Top]] : acheté dans 30% des parties (22), 68% de victoires
+- [[Fiora Top]] : acheté dans 5% des parties (20), 75% de victoires
+- [[Urgot Top]] : acheté dans 8% des parties (14), 64% de victoires
+- [[Gnar Top]] : acheté dans 4% des parties (11), 64% de victoires
+- [[Sett Top]] : acheté dans 6% des parties (10), 50% de victoires
+- [[Illaoi Top]] : acheté dans 5% des parties (7), 43% de victoires
 
 ## Acheté en réaction à la compo adverse
--
+- [[Trundle Top]] si ≥ 3 AP (10 parties)

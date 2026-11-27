@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 248 apparitions : **93% de dégâts magiques**, soins 90/min, contrôle 1.1 s/min, encaisse 1143/min.
+Mesuré sur 323 apparitions : **93% de dégâts magiques**, soins 87/min, contrôle 1.1 s/min, encaisse 1137/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -114,10 +114,11 @@ Can only be cast when an enemy champion is affected by Overwhelm.{{ spellmodifie
 - Valeurs : `BasePassiveStackDamage` 3 / 4 / 5 · `BasePassiveFlatDamage` 60 / 70 / 80 · `BaseUltStackDamage` 4 / 7 / 10 · `BaseUltFlatDamage` 125 / 200 / 275 · `DisintegrateDelay` 0.9 · `FlatMinionMod` 0.55
 
 ## Builds observés (haut niveau)
-Source : 141 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 221 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Mel ADC]] : 87 parties · 46% de victoires · 1er objet [[Archangel's Staff]]
-- [[Mel Mid]] : 54 parties · 50% de victoires · 1er objet [[Luden's Echo]]
+- [[Mel ADC]] : 119 parties · 44% de victoires · 1er objet [[Archangel's Staff]]
+- [[Mel Mid]] : 84 parties · 45% de victoires · 1er objet [[Blackfire Torch]]
+- [[Mel Support]] : 18 parties · 33% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

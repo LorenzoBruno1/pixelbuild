@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 276 apparitions : **92% de dégâts magiques**, soins 432/min, contrôle 1.8 s/min, encaisse 1935/min.
+Mesuré sur 379 apparitions : **92% de dégâts magiques**, soins 424/min, contrôle 1.8 s/min, encaisse 1939/min.
 Profils : [[Profil AP]] · [[Profil Healer]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -97,12 +97,12 @@ After {{ demonflarecastdelay }} seconds and every {{ demonflarecooldowntooltip }
 - Valeurs : `DamagePerSecond` 15 / 25 / 35 · `DamageAPRatio` 0.04 · `HealPerSecond` 15 / 30 / 45 · `HealAPRatio` 0.05 · `HealHPRatio` 0.015 · `MinionMonsterHealReduction` 0.1 · `DemonPowerMax` 50 · `DemonPowerDegen` 10 · `DemonPowerRegen` 20 · `DemonflareDamageBase` 150 / 250 / 350 · `DemonflareDamageRatio` 0.4 · `DemonflareSlowAmount` 0.5 · `DemonflareSlowDuration` 1.5 · `AmpTime` 5 · `DegenAmpAmount` 15 · `DemonflareCastDelay` 2 · `MaxDemonflareCast` 100 · `TimeBetweenTicks` 0.5 · `DemonflareCooldownTooltip` 8
 
 ## Builds observés (haut niveau)
-Source : 171 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 274 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Swain ADC]] : 71 parties · 51% de victoires · 1er objet [[Malignance]]
-- [[Swain Support]] : 61 parties · 43% de victoires · 1er objet [[Rylai's Crystal Scepter]]
-- [[Swain Mid]] : 24 parties · 42% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
-- [[Swain Top]] : 15 parties · 47% de victoires · 1er objet [[Rylai's Crystal Scepter]] ⚠️ petit échantillon
+- [[Swain ADC]] : 104 parties · 49% de victoires · 1er objet [[Malignance]]
+- [[Swain Support]] : 93 parties · 40% de victoires · 1er objet [[Rylai's Crystal Scepter]]
+- [[Swain Mid]] : 47 parties · 43% de victoires · 1er objet [[Blackfire Torch]]
+- [[Swain Top]] : 30 parties · 43% de victoires · 1er objet [[Rylai's Crystal Scepter]]
 
 ## Conseils
 **Avec :**

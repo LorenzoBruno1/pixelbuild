@@ -16,7 +16,7 @@ difficulty: 10
 Classes : [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 299 apparitions : **98% de dégâts magiques**, soins 253/min, contrôle 1.0 s/min, encaisse 1388/min.
+Mesuré sur 382 apparitions : **98% de dégâts magiques**, soins 250/min, contrôle 1.0 s/min, encaisse 1404/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -93,11 +93,11 @@ Cassiopeia releases a swirl of magical energy from her eyes, stunning any enemie
 - Valeurs : `RCCDuration` 2 · `RSlowPercent` 40 · `RBaseDamage` 125 / 225 / 325 · `APRatio` 0.75
 
 ## Builds observés (haut niveau)
-Source : 226 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 309 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Cassiopeia Mid]] : 146 parties · 56% de victoires · 1er objet [[Rod of Ages]]
-- [[Cassiopeia ADC]] : 41 parties · 56% de victoires · 1er objet [[Rod of Ages]]
-- [[Cassiopeia Top]] : 39 parties · 49% de victoires · 1er objet [[Rod of Ages]]
+- [[Cassiopeia Mid]] : 192 parties · 53% de victoires · 1er objet [[Rod of Ages]]
+- [[Cassiopeia ADC]] : 61 parties · 52% de victoires · 1er objet [[Blackfire Torch]]
+- [[Cassiopeia Top]] : 56 parties · 45% de victoires · 1er objet [[Rod of Ages]]
 
 ## Conseils
 **Avec :**

@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 339 apparitions : **17% de dégâts magiques**, soins 182/min, contrôle 1.2 s/min, encaisse 1930/min.
+Mesuré sur 459 apparitions : **17% de dégâts magiques**, soins 184/min, contrôle 1.2 s/min, encaisse 1945/min.
 Profils : [[Profil AD]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -101,9 +101,9 @@ Mega Gnar: Gnar tosses nearby enemies, dealing {{ damage }} physical damage, Kno
 - Valeurs : `RBaseDamage` 200 / 300 / 400 · `RHyperMovementSpeedPercent` 40 / 60 / 80 · `RCCDuration` 1.25 / 1.5 / 1.75 · `RAoESize` 475 · `RKnockbackDistance` 500 · `RSlowPercent` 45 · `RWallHitDamageMultiplier` 150
 
 ## Builds observés (haut niveau)
-Source : 196 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 315 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Gnar Top]] : 196 parties · 46% de victoires · 1er objet [[Trinity Force]]
+- [[Gnar Top]] : 315 parties · 50% de victoires · 1er objet [[Trinity Force]]
 
 ## Conseils
 **Avec :**

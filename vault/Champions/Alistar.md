@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Tank]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 791 apparitions : **84% de dégâts magiques**, soins 542/min, contrôle 2.1 s/min, encaisse 2069/min.
+Mesuré sur 1075 apparitions : **84% de dégâts magiques**, soins 548/min, contrôle 2.1 s/min, encaisse 2116/min.
 Profils : [[Profil AP]] · [[Profil Healer]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -91,9 +91,9 @@ Alistar lets out a wild roar, removing all crowd control effects on himself, and
 - Valeurs : `RDuration` 7 · `RDamageReduction` 55 / 65 / 75
 
 ## Builds observés (haut niveau)
-Source : 572 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 853 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Alistar Support]] : 572 parties · 56% de victoires · 1er objet [[Zeke's Convergence]]
+- [[Alistar Support]] : 853 parties · 55% de victoires · 1er objet [[Zeke's Convergence]]
 
 ## Conseils
 **Avec :**

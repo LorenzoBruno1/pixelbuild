@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Marksman]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 532 apparitions : **22% de dégâts magiques**, soins 225/min, contrôle 0.3 s/min, encaisse 1264/min.
+Mesuré sur 712 apparitions : **22% de dégâts magiques**, soins 223/min, contrôle 0.3 s/min, encaisse 1275/min.
 Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -103,9 +103,9 @@ During this time, Burst Fire becomes a faster triple shot that chains {{ chainph
 - Valeurs : `StackDuration` 5 · `MaxStacks` 100000 · `DurationIncreasePerHit` 2.5 · `MaxHyperchargeDuration` 2.5 · `BaseASPercent` 0.3 · `MSPercent` 0.015 · `RDuration` 5 · `BonusMagicDamage` 5 / 10 / 15 · `ActiveDamage` 150 / 250 / 350 · `NovaRange` 825 · `MaxChainTargets` 5 · `BaseBonusMS` 0.15 · `ChainADRatio` 0.4
 
 ## Builds observés (haut niveau)
-Source : 359 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 533 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Zeri ADC]] : 359 parties · 53% de victoires · 1er objet [[Yun Tal Wildarrows]]
+- [[Zeri ADC]] : 533 parties · 54% de victoires · 1er objet [[Yun Tal Wildarrows]]
 
 ## Conseils
 **Avec :**

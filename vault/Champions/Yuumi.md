@@ -16,7 +16,7 @@ difficulty: 2
 Classes : [[Classe Support]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 263 apparitions : **95% de dégâts magiques**, soins 493/min, contrôle 0.7 s/min, encaisse 520/min.
+Mesuré sur 393 apparitions : **95% de dégâts magiques**, soins 502/min, contrôle 0.7 s/min, encaisse 521/min.
 Profils : [[Profil AP]] · [[Profil Healer]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -118,9 +118,9 @@ Yuumi can move and cast Zoomies while channeling.
 - Valeurs : `UltLength` 1300 · `BaseMissileDamage` 75 / 125 / 175 · `MultiMissileReduction` 0.25 · `CCDuration` 1.25 · `UltDuration` 3.5 · `NumberOfWaves` 5 · `WavesToRoot` 3 · `TimeBetweenWaves` 0.75 · `MissileSlowPercent` -0.4 · `SpaceBehindWave` 200 · `BaseHealPerWave` 30 / 50 / 70 · `BaseSlow` -0.1 · `BonusSlowPerWave` -0.1 · `OvershieldBonusDuration` 1.5 · `DegreesPerTick` 10
 
 ## Builds observés (haut niveau)
-Source : 141 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 271 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Yuumi Support]] : 141 parties · 38% de victoires · 1er objet [[Ardent Censer]]
+- [[Yuumi Support]] : 271 parties · 42% de victoires · 1er objet [[Ardent Censer]]
 
 ## Conseils
 **Avec :**

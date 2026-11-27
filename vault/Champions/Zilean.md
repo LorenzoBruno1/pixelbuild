@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Support]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 262 apparitions : **85% de dégâts magiques**, soins 402/min, contrôle 1.0 s/min, encaisse 1160/min.
+Mesuré sur 426 apparitions : **84% de dégâts magiques**, soins 382/min, contrôle 1.0 s/min, encaisse 1104/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -89,11 +89,11 @@ Zilean places a protective time rune on an allied champion, teleporting the cham
 - Valeurs : `RBaseHeal` 600 / 850 / 1100 · `RDuration` 5 · `APRatio` 2 · `ReviveStateDuration` 3
 
 ## Builds observés (haut niveau)
-Source : 137 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 300 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Zilean Support]] : 95 parties · 41% de victoires · 1er objet [[Shurelya's Battlesong]]
-- [[Zilean Mid]] : 24 parties · 38% de victoires · 1er objet [[Archangel's Staff]] ⚠️ petit échantillon
-- [[Zilean Top]] : 18 parties · 72% de victoires · 1er objet [[Archangel's Staff]] ⚠️ petit échantillon
+- [[Zilean Support]] : 245 parties · 45% de victoires · 1er objet [[Shurelya's Battlesong]]
+- [[Zilean Mid]] : 31 parties · 45% de victoires · 1er objet [[Archangel's Staff]]
+- [[Zilean Top]] : 24 parties · 62% de victoires · 1er objet [[Archangel's Staff]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

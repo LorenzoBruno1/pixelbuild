@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 228 apparitions : **1% de dégâts magiques**, soins 587/min, contrôle 0.6 s/min, encaisse 2432/min.
+Mesuré sur 312 apparitions : **1% de dégâts magiques**, soins 592/min, contrôle 0.6 s/min, encaisse 2449/min.
 Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -86,10 +86,10 @@ Tryndamere's lust for battle becomes so strong that he is unable to die, no matt
 - Valeurs : `TryndRFuryGain` 50 / 75 / 100 · `TryndRMinHealth` 30 / 50 / 70 · `TryndRDuration` 5
 
 ## Builds observés (haut niveau)
-Source : 137 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 217 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Tryndamere Top]] : 112 parties · 36% de victoires · 1er objet [[Ravenous Hydra]]
-- [[Tryndamere Mid]] : 25 parties · 48% de victoires · 1er objet [[Ravenous Hydra]] ⚠️ petit échantillon
+- [[Tryndamere Top]] : 182 parties · 44% de victoires · 1er objet [[Ravenous Hydra]]
+- [[Tryndamere Mid]] : 35 parties · 46% de victoires · 1er objet [[Ravenous Hydra]]
 
 ## Conseils
 **Avec :**

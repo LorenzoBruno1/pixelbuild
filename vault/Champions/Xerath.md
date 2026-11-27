@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 330 apparitions : **97% de dégâts magiques**, soins 70/min, contrôle 0.9 s/min, encaisse 812/min.
+Mesuré sur 474 apparitions : **97% de dégâts magiques**, soins 71/min, contrôle 0.9 s/min, encaisse 810/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -93,11 +93,11 @@ Recast: Xerath launches a magical artillery, dealing {{ tooltiptotaldamage }} ma
 - Valeurs : `RampBaseDamage` 20 / 25 / 30 · `BaseDamage` 170 / 220 / 270 · `Duration` 10 · `NumberOfShots` 4 / 5 / 6 · `AoESize` 200 · `CDPerShot` 0.6 · `FailCastRefund` 0.5
 
 ## Builds observés (haut niveau)
-Source : 191 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 334 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Xerath Mid]] : 113 parties · 43% de victoires · 1er objet [[Luden's Echo]]
-- [[Xerath ADC]] : 51 parties · 51% de victoires · 1er objet [[Luden's Echo]]
-- [[Xerath Support]] : 27 parties · 33% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
+- [[Xerath Mid]] : 193 parties · 46% de victoires · 1er objet [[Luden's Echo]]
+- [[Xerath ADC]] : 77 parties · 53% de victoires · 1er objet [[Luden's Echo]]
+- [[Xerath Support]] : 64 parties · 39% de victoires · 1er objet [[Luden's Echo]]
 
 ## Conseils
 **Avec :**

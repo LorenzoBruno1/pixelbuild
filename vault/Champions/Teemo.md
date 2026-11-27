@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Marksman]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 263 apparitions : **83% de dégâts magiques**, soins 146/min, contrôle 1.4 s/min, encaisse 1158/min.
+Mesuré sur 326 apparitions : **82% de dégâts magiques**, soins 146/min, contrôle 1.4 s/min, encaisse 1158/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -93,9 +93,11 @@ Traps last {{ mushroomduration }} minutes and are stealthed. A mushroom tossed o
 - Valeurs : `TriggerRadius` 160 · `MaxAmmo` 3 / 4 / 5 · `MaxBounceDistance` 360 / 440 / 550 · `ArmTime` 1 · `MushroomDuration` 5 · `BaseDamage` 200 / 325 / 450 · `SlowAmount` 30 / 40 / 50 · `DebuffDuration` 4 · `APRatioPerTick` 0.5 · `ExplosionRadius` 450 · `MaxTraps` 25000 · `MinTossDistanceBounceThreshold` 220 / 500 / 500 · `VisionRadius` 210
 
 ## Builds observés (haut niveau)
-Source : 136 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 212 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Teemo Top]] : 136 parties · 54% de victoires · 1er objet [[Statikk Shiv]]
+- [[Teemo Top]] : 191 parties · 57% de victoires · 1er objet [[Statikk Shiv]]
+- [[Teemo Jungle]] : 11 parties · 36% de victoires · 1er objet [[Statikk Shiv]] ⚠️ petit échantillon
+- [[Teemo Support]] : 10 parties · 50% de victoires · 1er objet [[Malignance]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

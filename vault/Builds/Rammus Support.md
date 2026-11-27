@@ -33,3 +33,10 @@ Champion : [[Rammus]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 | Runes : [[Aftershock]] · [[Font of Life]] · [[Conditioning]] · [[Unflinching]] / [[Magical Footwear]] · [[Triple Tonic]] · Attack Speed, Move Speed, Health | 2 | 17% | 0% |
 
 **Objets les plus achetés** : [[Thornmail]] 75% (67% V) · [[Dead Man's Plate]] 42% (100% V) · [[Jak'Sho, The Protean]] 42% (60% V) · [[Protoplasm Harness]] 17% (100% V) · [[Randuin's Omen]] 17% (50% V) · [[Zeke's Convergence]] 17% (50% V) · [[Knight's Vow]] 8% (0% V) · [[Mikael's Blessing]] 8% (100% V)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 2 | [[Jak'Sho, The Protean]] 100% | [[Knight's Vow]] 33% · [[Dead Man's Plate]] 33% |
+| À égalité | 3 | [[Dead Man's Plate]] 67% · [[Zeke's Convergence]] 33% | [[Protoplasm Harness]] 100% |
+| Derrière | 3 | [[Jak'Sho, The Protean]] 67% · [[Randuin's Omen]] 33% | [[Dead Man's Plate]] 100% |

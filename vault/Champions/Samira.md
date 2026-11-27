@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Marksman]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 148 apparitions : **10% de dégâts magiques**, soins 278/min, contrôle 0.1 s/min, encaisse 1302/min.
+Mesuré sur 221 apparitions : **10% de dégâts magiques**, soins 295/min, contrôle 0.1 s/min, encaisse 1376/min.
 Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -97,9 +97,9 @@ Samira unleashes a torrent of shots from her weapons, wildly shooting all enemie
 - Valeurs : `BaseDamage` 20 / 40 / 60 · `BaseMSBonus` 0.02 · `LifestealMod` 1 · `MinionDamageMod` 0.25 · `ADRatio` 0.3
 
 ## Builds observés (haut niveau)
-Source : 106 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 177 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Samira ADC]] : 106 parties · 51% de victoires · 1er objet [[The Collector]]
+- [[Samira ADC]] : 177 parties · 53% de victoires · 1er objet [[The Collector]]
 
 ## Conseils
 **Avec :**

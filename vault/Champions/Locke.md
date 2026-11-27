@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Assassin]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 564 apparitions : **94% de dégâts magiques**, soins 427/min, contrôle 0.5 s/min, encaisse 1503/min.
+Mesuré sur 845 apparitions : **94% de dégâts magiques**, soins 430/min, contrôle 0.5 s/min, encaisse 1514/min.
 Profils : [[Profil AP]] · [[Profil Healer]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -113,11 +113,12 @@ After the duration ends, if at least one champion was sealed, the artifact lands
 - Valeurs : `BaseDamage` 150 / 225 / 300 · `SlowDuration` 2 · `Radius` 400 · `SlowAmount` 0.99 · `ExecutionThreshold` 0.1 / 0.11 / 0.12 · `Duration` 5 · `CooldownReduction` 20 · `AbilityHastePerStack` 6 · `Anim_BiteTime` 0.39 · `ExecuteThresholdPerStack` 0.005
 
 ## Builds observés (haut niveau)
-Source : 381 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 668 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Locke Mid]] : 336 parties · 48% de victoires · 1er objet [[Lich Bane]]
-- [[Locke Jungle]] : 34 parties · 47% de victoires · 1er objet [[Lich Bane]]
-- [[Locke ADC]] : 11 parties · 46% de victoires · 1er objet [[Lich Bane]] ⚠️ petit échantillon
+- [[Locke Mid]] : 581 parties · 51% de victoires · 1er objet [[Lich Bane]]
+- [[Locke Jungle]] : 57 parties · 42% de victoires · 1er objet [[Lich Bane]]
+- [[Locke ADC]] : 17 parties · 47% de victoires · 1er objet [[Lich Bane]] ⚠️ petit échantillon
+- [[Locke Top]] : 13 parties · 46% de victoires · 1er objet [[Lich Bane]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 169 apparitions : **96% de dégâts magiques**, soins 65/min, contrôle 0.6 s/min, encaisse 903/min.
+Mesuré sur 232 apparitions : **96% de dégâts magiques**, soins 65/min, contrôle 0.6 s/min, encaisse 917/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -94,10 +94,10 @@ Ziggs deploys his ultimate creation, the Mega Inferno Bomb, hurling it an enormo
 - Valeurs : `BaseDamage` 300 / 500 / 700 · `APRatio` 1 · `OuterRingModifier` 0.65 · `MaximumRadius` 525 · `EmpoweredRadius` 250
 
 ## Builds observés (haut niveau)
-Source : 117 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 179 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Ziggs ADC]] : 97 parties · 46% de victoires · 1er objet [[Luden's Echo]]
-- [[Ziggs Mid]] : 20 parties · 45% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
+- [[Ziggs ADC]] : 148 parties · 45% de victoires · 1er objet [[Luden's Echo]]
+- [[Ziggs Mid]] : 31 parties · 48% de victoires · 1er objet [[Luden's Echo]]
 
 ## Conseils
 **Avec :**

@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Marksman]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 245 apparitions : **1% de dégâts magiques**, soins 187/min, contrôle 0.1 s/min, encaisse 1083/min.
+Mesuré sur 357 apparitions : **1% de dégâts magiques**, soins 190/min, contrôle 0.1 s/min, encaisse 1115/min.
 Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -96,9 +96,9 @@ Takedowns on recently damaged enemies refreshes the duration of the hunt.{{ spel
 - Valeurs : `HuntAttackSpeed` 0.05 / 0.06 / 0.07 · `MaxMS` 0.2 / 0.25 / 0.3 · `MinMS` 0.3 / 0.35 / 0.4 · `MaxMSDuration` 2 / 3 / 4 · `UltDuration` 8 / 10 / 12 · `AuraRange` 1000 · `BuffExtension` 8 / 10 / 12 · `DamagedMarkerDuration` 3 · `AttackCooldownRefund` 0.5
 
 ## Builds observés (haut niveau)
-Source : 154 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 266 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Sivir ADC]] : 154 parties · 49% de victoires · 1er objet [[Yun Tal Wildarrows]]
+- [[Sivir ADC]] : 266 parties · 49% de victoires · 1er objet [[Yun Tal Wildarrows]]
 
 ## Conseils
 **Avec :**

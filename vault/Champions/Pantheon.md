@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 656 apparitions : **4% de dégâts magiques**, soins 177/min, contrôle 0.8 s/min, encaisse 1569/min.
+Mesuré sur 871 apparitions : **4% de dégâts magiques**, soins 178/min, contrôle 0.8 s/min, encaisse 1567/min.
 Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -112,12 +112,13 @@ This Ability instantly readies Mortal Will.{{ spellmodifierdescriptionappend }}
 - Valeurs : `BaseDamage` 300 / 500 / 700 · `EdgeDamageReduction` 0.5 · `Radius` 450 · `SweetSpotRadius` 125 · `CancelCooldown` 30 · `SpearSlow` 0.5 · `SpearSlowDuration` 2 · `ArmorPenetration` 0.1 / 0.2 / 0.3 · `APRatio` 1
 
 ## Builds observés (haut niveau)
-Source : 392 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 616 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Pantheon Top]] : 164 parties · 45% de victoires · 1er objet [[Black Cleaver]]
-- [[Pantheon Support]] : 122 parties · 37% de victoires · 1er objet [[Umbral Glaive]]
-- [[Pantheon Jungle]] : 54 parties · 37% de victoires · 1er objet [[Black Cleaver]]
-- [[Pantheon Mid]] : 52 parties · 46% de victoires · 1er objet [[Youmuu's Ghostblade]]
+- [[Pantheon Top]] : 248 parties · 46% de victoires · 1er objet [[Eclipse]]
+- [[Pantheon Support]] : 191 parties · 41% de victoires · 1er objet [[Umbral Glaive]]
+- [[Pantheon Jungle]] : 89 parties · 40% de victoires · 1er objet [[Black Cleaver]]
+- [[Pantheon Mid]] : 76 parties · 47% de victoires · 1er objet [[Youmuu's Ghostblade]]
+- [[Pantheon ADC]] : 12 parties · 50% de victoires · 1er objet [[Voltaic Cyclosword]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

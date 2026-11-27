@@ -159,6 +159,23 @@ def build_section(b, champ, names, item, rune, spell, patch_link):
         vs = sorted(r["vs"].items(), key=lambda kv: -kv[1]["games"])[:10]
         if vs:
             out.append("\n**Face à (même poste)** : " + " · ".join(f"[[{names.get(int(c), c)}]] {pct(v['winRate'])} ({v['games']})" for c, v in vs))
+            lane = [(c, v["byLaneState"]) for c, v in vs if v.get("byLaneState")]
+            if lane:
+                out.append("\n**2e objet selon la lane, par matchup** :")
+                for c, st in lane:
+                    out.append(f"- vs [[{names.get(int(c), c)}]] : " + " · ".join(
+                        f"{'devant' if k == 'ahead' else 'derrière'} → {item(x['secondItem'])} ({x['games']}/{x['of']})" for k, x in st.items()))
+        gs = r.get("gameState")
+        if gs:
+            out.append(f"\n**Selon l'avance en lane** (± {gs['lead']} or face à l'adversaire direct, au moment de l'achat) :")
+            out.append("| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |\n|---|---|---|---|")
+            for st, label in (("ahead", "Devant"), ("even", "À égalité"), ("behind", "Derrière")):
+                s2, s3 = gs[st]["secondItem"], gs[st]["thirdItem"]
+                fmt = lambda s: " · ".join(f"{item(x['item'])} {pct(x['share'])}" for x in s["picks"][:2]) or "-"
+                out.append(f"| {label} | {s2['games']} | {fmt(s2)} | {fmt(s3)} |")
+            for x in gs["shifts"][:5]:
+                out.append(f"- {item(x['item'])} en {'2e' if x['slot'] == 'secondItem' else '3e'} objet : {pct(x['aheadShare'])} quand devant, "
+                           f"{pct(x['behindShare'])} quand derrière → plutôt **{'devant' if x['favoredWhen'] == 'ahead' else 'derrière'}**")
         write("Builds", build, "\n".join(out) + "\n")
     return "\n".join(summary) + "\n"
 

@@ -16,7 +16,7 @@ difficulty: 1
 Classes : [[Classe Marksman]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 283 apparitions : **6% de dégâts magiques**, soins 181/min, contrôle 0.3 s/min, encaisse 1175/min.
+Mesuré sur 442 apparitions : **6% de dégâts magiques**, soins 182/min, contrôle 0.3 s/min, encaisse 1181/min.
 Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -97,9 +97,9 @@ Each wave can critically strike for %i:scaleCrit% {{ critdamageperwave }} physic
 - Valeurs : `BaseWaves` 14 / 16 / 18 · `BaseDamage` 20 / 30 / 40 · `tADRatio` 0.6 · `APRatio` 0.25 · `CritDamageMultiplier` 0.45 · `BaseChannelDuration` 3
 
 ## Builds observés (haut niveau)
-Source : 143 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 299 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Miss Fortune ADC]] : 143 parties · 48% de victoires · 1er objet [[Bloodthirster]]
+- [[Miss Fortune ADC]] : 299 parties · 49% de victoires · 1er objet [[Bloodthirster]]
 
 ## Conseils
 **Avec :**

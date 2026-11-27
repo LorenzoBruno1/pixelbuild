@@ -23,23 +23,20 @@ Champion kills grant 25 bonus gold.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Graves Jungle]] : acheté dans 86% des parties (281), 50% de victoires
-- [[Jhin ADC]] : acheté dans 28% des parties (204), 48% de victoires
-- [[Viego Jungle]] : acheté dans 87% des parties (200), 47% de victoires
-- [[Corki ADC]] : acheté dans 44% des parties (172), 57% de victoires
-- [[Kindred Jungle]] : acheté dans 73% des parties (144), 55% de victoires
-- [[Aphelios ADC]] : acheté dans 53% des parties (124), 45% de victoires
-- [[Akshan Mid]] : acheté dans 92% des parties (108), 44% de victoires
-- [[Samira ADC]] : acheté dans 98% des parties (104), 50% de victoires
-- [[Miss Fortune ADC]] : acheté dans 73% des parties (104), 54% de victoires
-- [[Caitlyn ADC]] : acheté dans 34% des parties (88), 43% de victoires
-- [[Nilah ADC]] : acheté dans 80% des parties (79), 53% de victoires
-- [[Twitch ADC]] : acheté dans 45% des parties (54), 57% de victoires
+- [[Graves Jungle]] : acheté dans 87% des parties (458), 52% de victoires
+- [[Jhin ADC]] : acheté dans 31% des parties (383), 47% de victoires
+- [[Viego Jungle]] : acheté dans 86% des parties (327), 50% de victoires
+- [[Corki ADC]] : acheté dans 46% des parties (273), 54% de victoires
+- [[Miss Fortune ADC]] : acheté dans 74% des parties (222), 51% de victoires
+- [[Kindred Jungle]] : acheté dans 73% des parties (211), 54% de victoires
+- [[Aphelios ADC]] : acheté dans 52% des parties (211), 47% de victoires
+- [[Akshan Mid]] : acheté dans 90% des parties (189), 51% de victoires
+- [[Samira ADC]] : acheté dans 99% des parties (175), 53% de victoires
+- [[Caitlyn ADC]] : acheté dans 35% des parties (171), 46% de victoires
+- [[Briar Jungle]] : acheté dans 59% des parties (159), 52% de victoires
+- [[Nilah ADC]] : acheté dans 86% des parties (140), 53% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Lucian ADC]] si ≥ 3 AD (22 parties)
-- [[Lucian ADC]] si ≥ 2 tanks (20 parties)
-- [[Briar Jungle]] si ≥ 3 AD (19 parties)
-- [[Shaco Jungle]] si ≥ 3 AP (11 parties)
-- [[Corki Mid]] si ≥ 3 AP (10 parties)
-- [[Quinn Top]] si ≥ 3 AD (8 parties)
+- [[Lucian ADC]] si ≥ 3 AD (50 parties)
+- [[Shaco Jungle]] si ≥ 3 AP (22 parties)
+- [[Tristana ADC]] si ≥ 3 AP (34 parties)

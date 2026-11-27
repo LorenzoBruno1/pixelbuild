@@ -21,14 +21,15 @@ Healing or Shielding an ally grants you both 40 Ability Power and 15 Ability Has
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Nami Support]] : acheté dans 30% des parties (105), 56% de victoires
-- [[Sona Support]] : acheté dans 29% des parties (51), 72% de victoires
-- [[Janna Support]] : acheté dans 8% des parties (19), 58% de victoires
-- [[Karma Support]] : acheté dans 4% des parties (17), 59% de victoires
-- [[Ivern Jungle]] : acheté dans 19% des parties (16), 25% de victoires
-- [[Lulu Support]] : acheté dans 2% des parties (11), 36% de victoires
-- [[Yuumi Support]] : acheté dans 6% des parties (8), 38% de victoires
-- [[Soraka Support]] : acheté dans 5% des parties (6), 33% de victoires
+- [[Nami Support]] : acheté dans 27% des parties (165), 58% de victoires
+- [[Sona Support]] : acheté dans 31% des parties (92), 63% de victoires
+- [[Karma Support]] : acheté dans 5% des parties (34), 53% de victoires
+- [[Janna Support]] : acheté dans 7% des parties (28), 54% de victoires
+- [[Ivern Jungle]] : acheté dans 13% des parties (23), 44% de victoires
+- [[Lulu Support]] : acheté dans 2% des parties (21), 38% de victoires
+- [[Yuumi Support]] : acheté dans 4% des parties (12), 50% de victoires
+- [[Soraka Support]] : acheté dans 4% des parties (10), 40% de victoires
+- [[Milio Support]] : acheté dans 3% des parties (8), 50% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Ivern Jungle]] si ≥ 3 AP (8 parties)
+-

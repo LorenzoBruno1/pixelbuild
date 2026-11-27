@@ -2,43 +2,54 @@
 type: build
 champion: "Viego"
 role: Jungle
-games: 231
-winrate: 0.468
+games: 379
+winrate: 0.488
 patch: "16.23"
 ---
 # Viego Jungle
 
 Champion : [[Viego]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
-**231 parties Maître+ · 47% de victoires · 6% des parties**
+**379 parties Maître+ · 49% de victoires · 6% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Kraken Slayer]] | 168 | 73% | 46% |
-| 1er objet : [[The Collector]] | 36 | 16% | 56% |
-| 1er objet : [[Hubris]] | 14 | 6% | 29% |
-| Core : [[Kraken Slayer]] → [[Immortal Shieldbow]] → [[The Collector]] | 51 | 22% | 61% |
-| Core : [[Kraken Slayer]] → [[Lord Dominik's Regards]] → [[The Collector]] | 35 | 15% | 49% |
-| Core : [[The Collector]] → [[Lord Dominik's Regards]] → [[Immortal Shieldbow]] | 13 | 6% | 54% |
-| Bottes : [[Mercury's Treads]] | 75 | 32% | 57% |
-| Bottes : [[Plated Steelcaps]] | 58 | 25% | 52% |
-| Bottes : [[Berserker's Greaves]] | 4 | 2% | 0% |
-| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 60 | 26% | 47% |
-| Départ : [[Gustwalker Hatchling]] + [[Stealth Ward]] | 30 | 13% | 47% |
-| Sorts : [[Flash]] + [[Smite]] | 231 | 100% | 47% |
-| Compétences : Q>E>W (QWQEQRQEQEREEWWRWW) | 215 | 93% | 47% |
-| Compétences : Q>W>E (QWEQQRQWQERWE) | 16 | 7% | 44% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 65 | 28% | 46% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Magical Footwear]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health Scaling | 34 | 15% | 53% |
+| 1er objet : [[Kraken Slayer]] | 259 | 68% | 46% |
+| 1er objet : [[The Collector]] | 73 | 19% | 60% |
+| 1er objet : [[Hubris]] | 22 | 6% | 41% |
+| Core : [[Kraken Slayer]] → [[Immortal Shieldbow]] → [[The Collector]] | 80 | 21% | 60% |
+| Core : [[Kraken Slayer]] → [[Lord Dominik's Regards]] → [[The Collector]] | 50 | 13% | 56% |
+| Core : [[The Collector]] → [[Lord Dominik's Regards]] → [[Immortal Shieldbow]] | 22 | 6% | 59% |
+| Bottes : [[Mercury's Treads]] | 122 | 32% | 61% |
+| Bottes : [[Plated Steelcaps]] | 100 | 26% | 48% |
+| Bottes : [[Berserker's Greaves]] | 6 | 2% | 33% |
+| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 90 | 24% | 50% |
+| Départ : [[Gustwalker Hatchling]] + [[Stealth Ward]] | 47 | 12% | 47% |
+| Sorts : [[Flash]] + [[Smite]] | 379 | 100% | 49% |
+| Compétences : Q>E>W (QWQEQRQEQEREEWWRWW) | 350 | 92% | 49% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWEER) | 29 | 8% | 41% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 109 | 29% | 46% |
+| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Legend Alacrity]] · [[Triumph]] · Attack Speed, Adaptive Force, Health Scaling | 48 | 13% | 46% |
 
-**Objets les plus achetés** : [[The Collector]] 87% (47% V) · [[Kraken Slayer]] 75% (46% V) · [[Immortal Shieldbow]] 46% (56% V) · [[Lord Dominik's Regards]] 39% (50% V) · [[Infinity Edge]] 11% (54% V) · [[Mortal Reminder]] 10% (62% V) · [[Death's Dance]] 10% (50% V) · [[Guardian Angel]] 9% (70% V) · [[Hubris]] 6% (29% V) · [[Trinity Force]] 4% (56% V) · [[Black Cleaver]] 2% (50% V) · [[Kaenic Rookern]] 2% (75% V)
+**Objets les plus achetés** : [[The Collector]] 86% (50% V) · [[Kraken Slayer]] 70% (47% V) · [[Immortal Shieldbow]] 48% (59% V) · [[Lord Dominik's Regards]] 41% (54% V) · [[Infinity Edge]] 16% (61% V) · [[Guardian Angel]] 10% (61% V) · [[Mortal Reminder]] 10% (58% V) · [[Death's Dance]] 8% (50% V) · [[Hubris]] 6% (44% V) · [[Trinity Force]] 4% (43% V) · [[Serpent's Fang]] 2% (29% V) · [[Umbral Glaive]] 2% (71% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Lord Dominik's Regards]] si ≥ 3 heavy CC ennemis : vs crowd control, 13 parties, 62% V, ×1.7 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 47 parties, 55% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 37 parties, 57% V
-- [[Plated Steelcaps]] si ≥ 2 healers ennemis : Anti-heal, 30 parties, 47% V
-- [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 36 parties, 56% V
-- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 10 parties, 60% V
+- [[Lord Dominik's Regards]] si ≥ 3 heavy CC ennemis : vs crowd control, 22 parties, 55% V, ×1.6 plus souvent
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 80 parties, 55% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 69 parties, 52% V
 
-**Face à (même poste)** : [[Lee Sin]] 44% (23) · [[Kha'Zix]] 42% (12) · [[Jayce]] 50% (10) · [[Hecarim]] 20% (10) · [[Taliyah]] 50% (10) · [[Graves]] 50% (10) · [[Wukong]] 44% (9) · [[Nidalee]] 44% (9) · [[Rengar]] 75% (8) · [[Xin Zhao]] 50% (8)
+**Face à (même poste)** : [[Lee Sin]] 42% (38) · [[Hecarim]] 40% (20) · [[Graves]] 44% (18) · [[Kha'Zix]] 47% (17) · [[Nidalee]] 40% (15) · [[Taliyah]] 54% (13) · [[Rengar]] 58% (12) · [[Jayce]] 58% (12) · [[Qiyana]] 50% (12) · [[Vi]] 33% (12)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Lee Sin]] : devant → [[The Collector]] (10/10) · derrière → [[The Collector]] (4/6)
+- vs [[Hecarim]] : devant → [[The Collector]] (4/5) · derrière → [[The Collector]] (5/5)
+- vs [[Graves]] : devant → [[The Collector]] (3/6)
+- vs [[Nidalee]] : derrière → [[The Collector]] (4/5)
+- vs [[Jayce]] : devant → [[The Collector]] (4/5)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 120 | [[The Collector]] 72% · [[Immortal Shieldbow]] 16% | [[Lord Dominik's Regards]] 42% · [[Immortal Shieldbow]] 34% |
+| À égalité | 162 | [[The Collector]] 72% · [[Immortal Shieldbow]] 18% | [[Lord Dominik's Regards]] 38% · [[Immortal Shieldbow]] 33% |
+| Derrière | 66 | [[The Collector]] 71% · [[Immortal Shieldbow]] 15% | [[Lord Dominik's Regards]] 38% · [[Immortal Shieldbow]] 38% |

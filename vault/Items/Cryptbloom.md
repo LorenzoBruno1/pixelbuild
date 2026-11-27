@@ -20,21 +20,25 @@ When a champion that you damaged within 3 seconds dies, a nova spreads from thei
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Syndra Mid]] : acheté dans 18% des parties (83), 60% de victoires
-- [[Mel ADC]] : acheté dans 42% des parties (37), 62% de victoires
-- [[Taliyah Mid]] : acheté dans 14% des parties (25), 24% de victoires
-- [[Orianna Mid]] : acheté dans 10% des parties (25), 48% de victoires
-- [[Evelynn Jungle]] : acheté dans 13% des parties (19), 37% de victoires
-- [[LeBlanc Mid]] : acheté dans 9% des parties (17), 47% de victoires
-- [[Teemo Top]] : acheté dans 11% des parties (15), 73% de victoires
-- [[Hwei ADC]] : acheté dans 20% des parties (14), 43% de victoires
-- [[Viktor Mid]] : acheté dans 5% des parties (14), 50% de victoires
-- [[Veigar Mid]] : acheté dans 19% des parties (12), 42% de victoires
-- [[Veigar ADC]] : acheté dans 29% des parties (12), 58% de victoires
-- [[Ahri Mid]] : acheté dans 4% des parties (11), 55% de victoires
+- [[Syndra Mid]] : acheté dans 14% des parties (100), 59% de victoires
+- [[Mel ADC]] : acheté dans 35% des parties (42), 57% de victoires
+- [[Taliyah Mid]] : acheté dans 14% des parties (42), 38% de victoires
+- [[Shaco Jungle]] : acheté dans 16% des parties (40), 55% de victoires
+- [[Orianna Mid]] : acheté dans 9% des parties (34), 56% de victoires
+- [[Veigar Mid]] : acheté dans 21% des parties (27), 52% de victoires
+- [[LeBlanc Mid]] : acheté dans 7% des parties (23), 52% de victoires
+- [[Evelynn Jungle]] : acheté dans 9% des parties (21), 38% de victoires
+- [[Ahri Mid]] : acheté dans 4% des parties (20), 65% de victoires
+- [[Viktor Mid]] : acheté dans 4% des parties (20), 40% de victoires
+- [[Veigar ADC]] : acheté dans 28% des parties (18), 50% de victoires
+- [[Hwei Mid]] : acheté dans 9% des parties (16), 50% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Syndra Mid]] si ≥ 2 tanks (50 parties)
-- [[Syndra Mid]] si ≥ 3 heavy CC (10 parties)
-- [[Veigar Mid]] si ≥ 3 AP (8 parties)
-- [[Evelynn Jungle]] si ≥ 2 tanks (12 parties)
+- [[Hwei ADC]] si ≥ 2 tanks (10 parties)
+- [[Syndra Mid]] si ≥ 3 heavy CC (13 parties)
+- [[Mel Mid]] si ≥ 3 AD (8 parties)
+- [[Mel ADC]] si ≥ 2 tanks (27 parties)
+- [[Shaco Jungle]] si ≥ 3 AD (27 parties)
+- [[Veigar Mid]] si ≥ 3 AP (18 parties)
+- [[Viktor ADC]] si ≥ 3 AP (10 parties)
+- [[Taliyah Mid]] si ≥ 2 tanks (28 parties)

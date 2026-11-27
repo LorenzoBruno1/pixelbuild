@@ -16,7 +16,7 @@ difficulty: 3
 Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 361 apparitions : **14% de dégâts magiques**, soins 292/min, contrôle 0.6 s/min, encaisse 1963/min.
+Mesuré sur 509 apparitions : **14% de dégâts magiques**, soins 286/min, contrôle 0.6 s/min, encaisse 1964/min.
 Profils : [[Profil AD]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -103,10 +103,10 @@ This Ability can be cast a second time within {{ recastwindow }} seconds before 
 - Valeurs : `KnockupDuration` 0.6 · `SpinDuration` 2 · `MoveSpeed` 0.2 · `BasePercentMaxHPDmgPerSec` 0.04 / 0.06 / 0.08 · `SecondsPerTick` 0.25 · `RecastWindow` 8 · `LockoutTimeBetweenCasts` 1 · `ADRatioPerSecond` 1.38
 
 ## Builds observés (haut niveau)
-Source : 184 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 327 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Wukong Jungle]] : 156 parties · 44% de victoires · 1er objet [[Trinity Force]]
-- [[Wukong Top]] : 28 parties · 39% de victoires · 1er objet [[Trinity Force]] ⚠️ petit échantillon
+- [[Wukong Jungle]] : 266 parties · 44% de victoires · 1er objet [[Trinity Force]]
+- [[Wukong Top]] : 61 parties · 48% de victoires · 1er objet [[Trinity Force]]
 
 ## Conseils
 **Avec :**

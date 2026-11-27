@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Marksman]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 292 apparitions : **15% de dégâts magiques**, soins 616/min, contrôle 0.4 s/min, encaisse 1497/min.
+Mesuré sur 388 apparitions : **15% de dégâts magiques**, soins 609/min, contrôle 0.4 s/min, encaisse 1489/min.
 Profils : [[Profil AD]] · [[Profil Healer]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -102,9 +102,9 @@ When the blessing ends, all units inside heal for {{ healflat }} Health.{{ spell
 - Valeurs : `HealFlat` 225 / 300 / 375 · `BuffDuration` 4 · `AoERadius` 530
 
 ## Builds observés (haut niveau)
-Source : 198 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 290 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Kindred Jungle]] : 198 parties · 52% de victoires · 1er objet [[Kraken Slayer]]
+- [[Kindred Jungle]] : 290 parties · 51% de victoires · 1er objet [[Kraken Slayer]]
 
 ## Conseils
 **Avec :**

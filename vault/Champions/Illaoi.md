@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 142 apparitions : **2% de dégâts magiques**, soins 379/min, contrôle 0.2 s/min, encaisse 2553/min.
+Mesuré sur 201 apparitions : **3% de dégâts magiques**, soins 378/min, contrôle 0.2 s/min, encaisse 2545/min.
 Profils : [[Profil AD]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -99,9 +99,10 @@ For the next {{ duration }} seconds, Tentacles are untargetable and Slam 50% fas
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `BuffRadius` 500 · `Duration` 8
 
 ## Builds observés (haut niveau)
-Source : 92 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 158 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Illaoi Top]] : 92 parties · 45% de victoires · 1er objet [[Black Cleaver]]
+- [[Illaoi Top]] : 148 parties · 47% de victoires · 1er objet [[Black Cleaver]]
+- [[Illaoi Mid]] : 10 parties · 30% de victoires · 1er objet [[Black Cleaver]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

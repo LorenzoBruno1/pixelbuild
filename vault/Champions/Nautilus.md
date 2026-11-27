@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Tank]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 905 apparitions : **68% de dégâts magiques**, soins 134/min, contrôle 2.2 s/min, encaisse 2016/min.
+Mesuré sur 1256 apparitions : **68% de dégâts magiques**, soins 133/min, contrôle 2.2 s/min, encaisse 2019/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -93,9 +93,9 @@ Nautilus fires a shockwave into the earth that chases an opponent. This shockwav
 - Valeurs : `PrimaryDamage` 150 / 275 / 400 · `SecondaryDamage` 125 / 175 / 225 · `StunDuration` 1 / 1.5 / 2
 
 ## Builds observés (haut niveau)
-Source : 614 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 962 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Nautilus Support]] : 614 parties · 47% de victoires · 1er objet [[Locket of the Iron Solari]]
+- [[Nautilus Support]] : 962 parties · 48% de victoires · 1er objet [[Locket of the Iron Solari]]
 
 ## Conseils
 **Avec :**

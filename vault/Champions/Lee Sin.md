@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 1102 apparitions : **14% de dégâts magiques**, soins 457/min, contrôle 0.8 s/min, encaisse 2126/min.
+Mesuré sur 1562 apparitions : **14% de dégâts magiques**, soins 458/min, contrôle 0.8 s/min, encaisse 2144/min.
 Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -99,11 +99,11 @@ Enemies the target collides with are briefly Knocked Up and take {{ damage }} pl
 - Valeurs : `BaseDamage` 150 / 350 / 550 · `PercentHPCarryThrough` 12 / 15 / 18 · `KickDistance` 800
 
 ## Builds observés (haut niveau)
-Source : 726 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1182 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Lee Sin Jungle]] : 702 parties · 52% de victoires · 1er objet [[Eclipse]]
-- [[Lee Sin Top]] : 14 parties · 36% de victoires · 1er objet [[Eclipse]] ⚠️ petit échantillon
-- [[Lee Sin Mid]] : 10 parties · 50% de victoires · 1er objet [[Hubris]] ⚠️ petit échantillon
+- [[Lee Sin Jungle]] : 1154 parties · 52% de victoires · 1er objet [[Eclipse]]
+- [[Lee Sin Top]] : 15 parties · 40% de victoires · 1er objet [[Eclipse]] ⚠️ petit échantillon
+- [[Lee Sin Mid]] : 13 parties · 46% de victoires · 1er objet [[Hubris]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

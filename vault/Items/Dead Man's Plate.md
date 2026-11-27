@@ -23,26 +23,21 @@ Reduce the effectiveness of Slows by 15%.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Bard Support]] : acheté dans 43% des parties (137), 51% de victoires
-- [[Cho'Gath Jungle]] : acheté dans 65% des parties (124), 48% de victoires
-- [[Darius Top]] : acheté dans 42% des parties (65), 57% de victoires
-- [[Dr. Mundo Jungle]] : acheté dans 87% des parties (48), 48% de victoires
-- [[Poppy Support]] : acheté dans 36% des parties (44), 52% de victoires
-- [[Dr. Mundo Top]] : acheté dans 23% des parties (32), 59% de victoires
-- [[Rammus Jungle]] : acheté dans 34% des parties (29), 48% de victoires
-- [[Nunu & Willump Jungle]] : acheté dans 23% des parties (24), 33% de victoires
-- [[Cho'Gath Top]] : acheté dans 27% des parties (21), 48% de victoires
-- [[Garen Top]] : acheté dans 15% des parties (21), 71% de victoires
-- [[Trundle Jungle]] : acheté dans 54% des parties (20), 60% de victoires
-- [[Darius Jungle]] : acheté dans 59% des parties (19), 58% de victoires
+- [[Bard Support]] : acheté dans 44% des parties (211), 54% de victoires
+- [[Cho'Gath Jungle]] : acheté dans 67% des parties (194), 52% de victoires
+- [[Darius Top]] : acheté dans 45% des parties (149), 52% de victoires
+- [[Poppy Support]] : acheté dans 38% des parties (66), 50% de victoires
+- [[Dr. Mundo Jungle]] : acheté dans 85% des parties (62), 50% de victoires
+- [[Nunu & Willump Jungle]] : acheté dans 18% des parties (38), 40% de victoires
+- [[Dr. Mundo Top]] : acheté dans 17% des parties (36), 58% de victoires
+- [[Garen Top]] : acheté dans 14% des parties (34), 62% de victoires
+- [[Cho'Gath Top]] : acheté dans 23% des parties (33), 46% de victoires
+- [[Rammus Jungle]] : acheté dans 31% des parties (33), 48% de victoires
+- [[Darius Jungle]] : acheté dans 62% des parties (30), 50% de victoires
+- [[Trundle Jungle]] : acheté dans 54% des parties (26), 62% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Darius Jungle]] si ≥ 3 AD (12 parties)
-- [[Urgot Top]] si ≥ 3 AD (9 parties)
-- [[Trundle Jungle]] si ≥ 3 AD (13 parties)
-- [[Singed Top]] si ≥ 3 AD (11 parties)
-- [[Garen Top]] si ≥ 2 tanks (14 parties)
-- [[Garen Top]] si ≥ 2 healers (10 parties)
-- [[Nunu & Willump Jungle]] si ≥ 3 AD (14 parties)
-- [[Dr. Mundo Top]] si ≥ 3 AD (20 parties)
-- [[Rammus Jungle]] si ≥ 2 healers (13 parties)
+- [[Urgot Top]] si ≥ 3 AD (16 parties)
+- [[Trundle Jungle]] si ≥ 3 AD (17 parties)
+- [[Singed Top]] si ≥ 3 AD (14 parties)
+- [[Nunu & Willump Jungle]] si ≥ 2 assassins (25 parties)

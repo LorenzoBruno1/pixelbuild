@@ -16,7 +16,7 @@ difficulty: 10
 Classes : [[Classe Marksman]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 401 apparitions : **4% de dégâts magiques**, soins 231/min, contrôle 0.5 s/min, encaisse 1172/min.
+Mesuré sur 570 apparitions : **4% de dégâts magiques**, soins 228/min, contrôle 0.5 s/min, encaisse 1175/min.
 Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -100,9 +100,9 @@ Then, Aphelios attacks all champions hit with his main-hand weapon. {{ Spell_Aph
 - Valeurs : `RBaseDamage` 125 / 175 / 225 · `SeverumRHealBonus` 250 / 350 / 450 · `CalibrumRMarkBonusDamage` 50 / 80 / 110 · `CrescendumRBonusMinis` 5 · `InfernumRBonusDamageBase` 50 / 100 / 150 · `GravitumRBonusSlowBase` 0.99 · `CritDamageMod` 0.3 · `GravitumRRootDuration` 1.35
 
 ## Builds observés (haut niveau)
-Source : 234 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 402 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Aphelios ADC]] : 234 parties · 52% de victoires · 1er objet [[The Collector]]
+- [[Aphelios ADC]] : 402 parties · 51% de victoires · 1er objet [[The Collector]]
 
 ## Conseils
 **Avec :**

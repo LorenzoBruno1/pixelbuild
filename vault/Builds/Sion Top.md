@@ -2,48 +2,55 @@
 type: build
 champion: "Sion"
 role: Top
-games: 157
-winrate: 0.516
+games: 237
+winrate: 0.511
 patch: "16.23"
 ---
 # Sion Top
 
 Champion : [[Sion]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**157 parties Maître+ · 52% de victoires · 4% des parties**
+**237 parties Maître+ · 51% de victoires · 4% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Hollow Radiance]] | 30 | 19% | 53% |
-| 1er objet : [[Unending Despair]] | 29 | 18% | 66% |
-| 1er objet : [[Sunfire Aegis]] | 29 | 18% | 48% |
-| Core : [[Sunfire Aegis]] → [[Unending Despair]] → [[Thornmail]] | 4 | 2% | 50% |
-| Core : [[Sunfire Aegis]] → [[Unending Despair]] → [[Spirit Visage]] | 4 | 2% | 50% |
-| Core : [[Hollow Radiance]] → [[Unending Despair]] → [[Randuin's Omen]] | 3 | 2% | 33% |
-| Bottes : [[Plated Steelcaps]] | 101 | 64% | 54% |
-| Bottes : [[Mercury's Treads]] | 30 | 19% | 40% |
-| Bottes : [[Boots of Swiftness]] | 19 | 12% | 63% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] + [[Stealth Ward]] | 57 | 36% | 54% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] | 37 | 24% | 49% |
-| Sorts : [[Flash]] + [[Teleport]] | 149 | 95% | 52% |
-| Sorts : [[Flash]] + [[Ignite]] | 5 | 3% | 40% |
-| Compétences : Q>W>E (WQEQQRQWQWRWWEEREE) | 145 | 92% | 51% |
-| Compétences : Q>E>W (QWEQQRQEQEREEWWRW) | 10 | 6% | 50% |
-| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Conditioning]] · [[Overgrowth]] / [[Approach Velocity]] · [[Cash Back]] · Attack Speed, Adaptive Force, Health Scaling | 22 | 14% | 55% |
-| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Conditioning]] · [[Overgrowth]] / [[Legend Haste]] · [[Triumph]] · Attack Speed, Adaptive Force, Health Scaling | 11 | 7% | 55% |
+| 1er objet : [[Hollow Radiance]] | 55 | 23% | 51% |
+| 1er objet : [[Sunfire Aegis]] | 49 | 21% | 55% |
+| 1er objet : [[Unending Despair]] | 39 | 16% | 56% |
+| Core : [[Hollow Radiance]] → [[Unending Despair]] → [[Jak'Sho, The Protean]] | 8 | 3% | 38% |
+| Core : [[Sunfire Aegis]] → [[Unending Despair]] → [[Thornmail]] | 6 | 2% | 50% |
+| Core : [[Sunfire Aegis]] → [[Unending Despair]] → [[Spirit Visage]] | 6 | 2% | 67% |
+| Bottes : [[Plated Steelcaps]] | 136 | 57% | 52% |
+| Bottes : [[Mercury's Treads]] | 49 | 21% | 45% |
+| Bottes : [[Boots of Swiftness]] | 37 | 16% | 65% |
+| Départ : [[Doran's Shield]] + [[Health Potion]] + [[Stealth Ward]] | 75 | 32% | 57% |
+| Départ : [[Doran's Shield]] + [[Health Potion]] | 69 | 29% | 52% |
+| Sorts : [[Flash]] + [[Teleport]] | 219 | 92% | 51% |
+| Sorts : [[Flash]] + [[Ignite]] | 8 | 3% | 50% |
+| Compétences : Q>W>E (WQEQQRQWQWRWWEEREE) | 221 | 93% | 51% |
+| Compétences : Q>E>W (WQEQQRQEQEREEWWRWW) | 13 | 6% | 46% |
+| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Conditioning]] · [[Overgrowth]] / [[Approach Velocity]] · [[Cash Back]] · Attack Speed, Adaptive Force, Health Scaling | 42 | 18% | 55% |
+| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Conditioning]] · [[Overgrowth]] / [[Legend Haste]] · [[Triumph]] · Attack Speed, Adaptive Force, Health Scaling | 21 | 9% | 48% |
 
-**Objets les plus achetés** : [[Unending Despair]] 59% (50% V) · [[Hollow Radiance]] 24% (55% V) · [[Sunfire Aegis]] 22% (54% V) · [[Kaenic Rookern]] 20% (55% V) · [[Thornmail]] 19% (70% V) · [[Titanic Hydra]] 18% (59% V) · [[Randuin's Omen]] 17% (50% V) · [[Heartsteel]] 15% (29% V) · [[Spirit Visage]] 13% (60% V) · [[Jak'Sho, The Protean]] 12% (47% V) · [[Frozen Heart]] 8% (69% V) · [[Knight's Vow]] 4% (71% V)
+**Objets les plus achetés** : [[Unending Despair]] 58% (52% V) · [[Hollow Radiance]] 28% (54% V) · [[Sunfire Aegis]] 24% (58% V) · [[Heartsteel]] 19% (36% V) · [[Thornmail]] 18% (64% V) · [[Titanic Hydra]] 17% (55% V) · [[Jak'Sho, The Protean]] 16% (50% V) · [[Randuin's Omen]] 16% (54% V) · [[Kaenic Rookern]] 16% (60% V) · [[Spirit Visage]] 12% (54% V) · [[Frozen Heart]] 7% (65% V) · [[Youmuu's Ghostblade]] 4% (60% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Kaenic Rookern]] si ≥ 3 AP ennemis : vs magic damage, 23 parties, 48% V, ×3.5 plus souvent, **acheté en 1er**
-- [[Jak'Sho, The Protean]] si ≥ 3 AP ennemis : vs magic damage, 13 parties, 38% V, ×2.6 plus souvent
-- [[Thornmail]] si ≥ 3 AD ennemis : vs physical damage, 20 parties, 75% V, ×2.4 plus souvent
-- [[Heartsteel]] si ≥ 2 healers ennemis : Anti-heal, 12 parties, 17% V, ×2.3 plus souvent, **acheté en 1er**
-- [[Hollow Radiance]] si ≥ 3 AP ennemis : vs magic damage, 24 parties, 50% V, ×2.1 plus souvent, **acheté en 1er**
-- [[Heartsteel]] si ≥ 2 tanks ennemis : vs tanks, 13 parties, 31% V, ×1.8 plus souvent, **acheté en 1er**
-- [[Thornmail]] si ≥ 2 healers ennemis : Anti-heal, 13 parties, 77% V, ×1.8 plus souvent
-- [[Sunfire Aegis]] si ≥ 2 healers ennemis : Anti-heal, 15 parties, 67% V, ×1.8 plus souvent, **acheté en 1er**
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 24 parties, 42% V
-- [[Boots of Swiftness]] si ≥ 2 tanks ennemis : vs tanks, 11 parties, 55% V
+- [[Kaenic Rookern]] si ≥ 3 AP ennemis : vs magic damage, 29 parties, 55% V, ×3.7 plus souvent, **acheté en 1er**
+- [[Hollow Radiance]] si ≥ 3 AP ennemis : vs magic damage, 48 parties, 50% V, ×2.6 plus souvent, **acheté en 1er**
+- [[Thornmail]] si ≥ 3 AD ennemis : vs physical damage, 26 parties, 69% V, ×2.0 plus souvent
+- [[Spirit Visage]] si ≥ 3 AP ennemis : vs magic damage, 18 parties, 50% V, ×1.8 plus souvent
+- [[Randuin's Omen]] si ≥ 3 AD ennemis : vs physical damage, 22 parties, 64% V, ×1.8 plus souvent
+- [[Sunfire Aegis]] si ≥ 3 AD ennemis : vs physical damage, 34 parties, 59% V, ×1.8 plus souvent, **acheté en 1er**
+- [[Heartsteel]] si ≥ 2 tanks ennemis : vs tanks, 24 parties, 42% V, ×1.8 plus souvent, **acheté en 1er**
+- [[Heartsteel]] si ≥ 2 healers ennemis : Anti-heal, 20 parties, 30% V, ×1.7 plus souvent, **acheté en 1er**
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 42 parties, 48% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 77 parties, 57% V
 
-**Face à (même poste)** : [[Jayce]] 64% (11) · [[Pantheon]] 86% (7) · [[Ambessa]] 67% (6) · [[Irelia]] 83% (6) · [[Yone]] 50% (6) · [[Yorick]] 40% (5) · [[Teemo]] 60% (5)
+**Face à (même poste)** : [[Jayce]] 60% (15) · [[Gangplank]] 56% (9) · [[Pantheon]] 78% (9) · [[Teemo]] 50% (8) · [[Ambessa]] 50% (8) · [[Yorick]] 43% (7) · [[Irelia]] 71% (7) · [[Yone]] 43% (7) · [[Akali]] 83% (6) · [[Malphite]] 0% (6)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 51 | [[Unending Despair]] 37% · [[Titanic Hydra]] 14% | [[Jak'Sho, The Protean]] 19% · [[Unending Despair]] 17% |
+| À égalité | 97 | [[Unending Despair]] 36% · [[Titanic Hydra]] 12% | [[Randuin's Omen]] 20% · [[Unending Despair]] 12% |
+| Derrière | 56 | [[Unending Despair]] 38% · [[Spirit Visage]] 12% | [[Jak'Sho, The Protean]] 25% · [[Unending Despair]] 25% |

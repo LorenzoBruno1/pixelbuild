@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 367 apparitions : **15% de dégâts magiques**, soins 649/min, contrôle 0.7 s/min, encaisse 2452/min.
+Mesuré sur 573 apparitions : **15% de dégâts magiques**, soins 651/min, contrôle 0.7 s/min, encaisse 2472/min.
 Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -91,9 +91,9 @@ Hecarim summons spectral riders and charges forward, dealing magic damage in a l
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `FearDurationMin` 0.75 · `FearDurationMax` 1.5 · `APRatio` 1 · `DashSpeed` 1100 · `MaxDashRange` 1000 · `RangeForMaxFearDuration` 950
 
 ## Builds observés (haut niveau)
-Source : 241 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 447 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Hecarim Jungle]] : 241 parties · 52% de victoires · 1er objet [[Spear of Shojin]]
+- [[Hecarim Jungle]] : 447 parties · 50% de victoires · 1er objet [[Spear of Shojin]]
 
 ## Conseils
 **Avec :**

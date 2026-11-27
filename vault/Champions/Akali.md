@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 726 apparitions : **93% de dégâts magiques**, soins 203/min, contrôle 0.1 s/min, encaisse 1508/min.
+Mesuré sur 995 apparitions : **93% de dégâts magiques**, soins 204/min, contrôle 0.1 s/min, encaisse 1514/min.
 Profils : [[Profil AP]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -96,10 +96,10 @@ Akali can Recast after {{ cooldownbetweencasts }} seconds to execute a piercing 
 - Valeurs : `BaseDamage` 110 / 220 / 330 · `R2BaseDamage` 70 / 140 / 210 · `R1ADRatio` 0.5 · `R1APRatio` 0.3 · `R2APRatio` 0.3 · `MaxExecuteThreshold` 0.3 · `CooldownBetweenCasts` 2.5 · `DashDistance` 715
 
 ## Builds observés (haut niveau)
-Source : 449 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 718 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Akali Mid]] : 317 parties · 51% de victoires · 1er objet [[Hextech Gunblade]]
-- [[Akali Top]] : 132 parties · 51% de victoires · 1er objet [[Hextech Gunblade]]
+- [[Akali Mid]] : 503 parties · 50% de victoires · 1er objet [[Hextech Gunblade]]
+- [[Akali Top]] : 215 parties · 47% de victoires · 1er objet [[Hextech Gunblade]]
 
 ## Conseils
 **Avec :**

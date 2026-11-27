@@ -2,43 +2,55 @@
 type: build
 champion: "Akshan"
 role: Mid
-games: 117
-winrate: 0.436
+games: 211
+winrate: 0.483
 patch: "16.23"
 ---
 # Akshan Mid
 
 Champion : [[Akshan]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**117 parties Maître+ · 44% de victoires · 3% des parties**
+**211 parties Maître+ · 48% de victoires · 3% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[The Collector]] | 96 | 82% | 48% |
-| 1er objet : [[Voltaic Cyclosword]] | 8 | 7% | 12% |
-| 1er objet : [[Stormrazor]] | 4 | 3% | 25% |
-| Core : [[The Collector]] → [[Infinity Edge]] → [[Lord Dominik's Regards]] | 30 | 26% | 60% |
-| Core : [[The Collector]] → [[Hexoptics C44]] → [[Lord Dominik's Regards]] | 9 | 8% | 22% |
-| Core : [[The Collector]] → [[Infinity Edge]] → [[Mortal Reminder]] | 7 | 6% | 43% |
-| Bottes : [[Berserker's Greaves]] | 73 | 62% | 48% |
-| Bottes : [[Mercury's Treads]] | 22 | 19% | 46% |
-| Bottes : [[Plated Steelcaps]] | 12 | 10% | 42% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 79 | 68% | 47% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 26 | 22% | 42% |
-| Sorts : [[Flash]] + [[Ignite]] | 76 | 65% | 37% |
-| Sorts : [[Exhaust]] + [[Flash]] | 19 | 16% | 47% |
-| Compétences : Q>E>W (EQQWQRQEQEREEWW) | 102 | 87% | 45% |
-| Compétences : Q>W>E (EQQWQRQEQERWWWWREE) | 13 | 11% | 31% |
-| Runes : [[Press the Attack]] · [[Presence of Mind]] · [[Legend Alacrity]] · [[Cut Down]] / [[Absolute Focus]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health | 53 | 45% | 57% |
-| Runes : [[Press the Attack]] · [[Presence of Mind]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Relentless Hunter]] · [[Sudden Impact]] · Adaptive Force, Adaptive Force, Health Scaling | 9 | 8% | 11% |
+| 1er objet : [[The Collector]] | 162 | 77% | 51% |
+| 1er objet : [[Kraken Slayer]] | 15 | 7% | 60% |
+| 1er objet : [[Voltaic Cyclosword]] | 11 | 5% | 27% |
+| Core : [[The Collector]] → [[Infinity Edge]] → [[Lord Dominik's Regards]] | 46 | 22% | 56% |
+| Core : [[The Collector]] → [[Hexoptics C44]] → [[Lord Dominik's Regards]] | 26 | 12% | 50% |
+| Core : [[The Collector]] → [[Infinity Edge]] → [[Mortal Reminder]] | 12 | 6% | 42% |
+| Bottes : [[Berserker's Greaves]] | 127 | 60% | 50% |
+| Bottes : [[Mercury's Treads]] | 38 | 18% | 45% |
+| Bottes : [[Plated Steelcaps]] | 29 | 14% | 55% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] | 110 | 52% | 52% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 73 | 35% | 47% |
+| Sorts : [[Flash]] + [[Ignite]] | 139 | 66% | 43% |
+| Sorts : [[Flash]] + [[Teleport]] | 37 | 18% | 57% |
+| Compétences : Q>E>W (EQQWQRQEQEREEWW) | 187 | 89% | 49% |
+| Compétences : Q>W>E (EQQWQRQEQERWWWWREE) | 18 | 8% | 44% |
+| Runes : [[Press the Attack]] · [[Presence of Mind]] · [[Legend Alacrity]] · [[Cut Down]] / [[Absolute Focus]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health | 88 | 42% | 58% |
+| Runes : [[Press the Attack]] · [[Presence of Mind]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health Scaling | 16 | 8% | 31% |
 
-**Objets les plus achetés** : [[The Collector]] 92% (44% V) · [[Infinity Edge]] 55% (55% V) · [[Lord Dominik's Regards]] 49% (40% V) · [[Hexoptics C44]] 24% (46% V) · [[Rapid Firecannon]] 21% (32% V) · [[Mortal Reminder]] 14% (53% V) · [[Voltaic Cyclosword]] 7% (12% V) · [[Stormrazor]] 6% (14% V) · [[Immortal Shieldbow]] 5% (67% V) · [[Guardian Angel]] 4% (60% V) · [[Edge of Night]] 3% (25% V) · [[Kraken Slayer]] 3% (50% V)
+**Objets les plus achetés** : [[The Collector]] 90% (51% V) · [[Lord Dominik's Regards]] 53% (48% V) · [[Infinity Edge]] 53% (55% V) · [[Hexoptics C44]] 30% (52% V) · [[Rapid Firecannon]] 20% (40% V) · [[Mortal Reminder]] 13% (50% V) · [[Immortal Shieldbow]] 8% (71% V) · [[Kraken Slayer]] 7% (60% V) · [[Stormrazor]] 6% (23% V) · [[Guardian Angel]] 5% (55% V) · [[Voltaic Cyclosword]] 5% (27% V) · [[Serpent's Fang]] 3% (17% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Mortal Reminder]] si ≥ 3 AD ennemis : vs physical damage, 10 parties, 60% V, ×1.8 plus souvent
-- [[Hexoptics C44]] si ≥ 2 healers ennemis : Anti-heal, 14 parties, 36% V, ×1.7 plus souvent
-- [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 11 parties, 46% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 44% V
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 14 parties, 36% V
+- [[Mortal Reminder]] si ≥ 3 AD ennemis : vs physical damage, 18 parties, 50% V, ×1.9 plus souvent
+- [[Mortal Reminder]] si ≥ 2 healers ennemis : Anti-heal, 13 parties, 46% V, ×1.5 plus souvent
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 24 parties, 58% V
+- [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 22 parties, 46% V
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 21 parties, 38% V
 
-**Face à (même poste)** : [[Yone]] 38% (13) · [[Syndra]] 50% (10) · [[Fizz]] 80% (5) · [[Twisted Fate]] 20% (5) · [[Katarina]] 60% (5) · [[Viktor]] 40% (5) · [[Qiyana]] 20% (5)
+**Face à (même poste)** : [[Yone]] 35% (17) · [[Syndra]] 65% (17) · [[Akali]] 70% (10) · [[Katarina]] 60% (10) · [[Twisted Fate]] 22% (9) · [[Sylas]] 22% (9) · [[LeBlanc]] 29% (7) · [[Zed]] 57% (7) · [[Qiyana]] 29% (7) · [[Taliyah]] 57% (7)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Yone]] : devant → [[Infinity Edge]] (5/6)
+- vs [[Zed]] : devant → [[Hexoptics C44]] (3/5)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 78 | [[Infinity Edge]] 36% · [[Hexoptics C44]] 31% | [[Lord Dominik's Regards]] 61% · [[Infinity Edge]] 27% |
+| À égalité | 77 | [[Infinity Edge]] 36% · [[Hexoptics C44]] 22% | [[Lord Dominik's Regards]] 50% · [[Mortal Reminder]] 24% |
+| Derrière | 40 | [[Infinity Edge]] 28% · [[Hexoptics C44]] 22% | [[Lord Dominik's Regards]] 65% · [[Infinity Edge]] 9% |
+- [[Infinity Edge]] en 3e objet : 27% quand devant, 9% quand derrière → plutôt **devant**

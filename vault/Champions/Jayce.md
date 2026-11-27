@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Fighter]] · [[Classe Marksman]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 967 apparitions : **17% de dégâts magiques**, soins 181/min, contrôle 0.5 s/min, encaisse 1391/min.
+Mesuré sur 1308 apparitions : **17% de dégâts magiques**, soins 179/min, contrôle 0.5 s/min, encaisse 1395/min.
 Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -98,11 +98,11 @@ Cannon Stance: Transforms the Mercury Cannon into the Mercury Hammer gaining new
 - Valeurs : `RangedFormRangeIncrease` 375 · `ShredDuration` 5 · `ADRatio` 0.3
 
 ## Builds observés (haut niveau)
-Source : 646 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 986 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Jayce Top]] : 378 parties · 48% de victoires · 1er objet [[Youmuu's Ghostblade]]
-- [[Jayce Jungle]] : 203 parties · 43% de victoires · 1er objet [[Voltaic Cyclosword]]
-- [[Jayce Mid]] : 65 parties · 58% de victoires · 1er objet [[Youmuu's Ghostblade]]
+- [[Jayce Top]] : 596 parties · 49% de victoires · 1er objet [[Youmuu's Ghostblade]]
+- [[Jayce Jungle]] : 305 parties · 45% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Jayce Mid]] : 85 parties · 54% de victoires · 1er objet [[Youmuu's Ghostblade]]
 
 ## Conseils
 **Avec :**

@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 319 apparitions : **97% de dégâts magiques**, soins 89/min, contrôle 1.0 s/min, encaisse 953/min.
+Mesuré sur 446 apparitions : **97% de dégâts magiques**, soins 91/min, contrôle 1.0 s/min, encaisse 942/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -94,11 +94,12 @@ Enemies gain stacks of Deconstruction periodically while in the beam.{{ spellmod
 - Valeurs : `PassiveStacksToAddPerTick` 1
 
 ## Builds observés (haut niveau)
-Source : 165 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 299 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Vel'Koz ADC]] : 72 parties · 53% de victoires · 1er objet [[Blackfire Torch]]
-- [[Vel'Koz Support]] : 51 parties · 43% de victoires · 1er objet [[Luden's Echo]]
-- [[Vel'Koz Mid]] : 42 parties · 48% de victoires · 1er objet [[Blackfire Torch]]
+- [[Vel'Koz Support]] : 115 parties · 45% de victoires · 1er objet [[Luden's Echo]]
+- [[Vel'Koz ADC]] : 112 parties · 55% de victoires · 1er objet [[Blackfire Torch]]
+- [[Vel'Koz Mid]] : 59 parties · 52% de victoires · 1er objet [[Blackfire Torch]]
+- [[Vel'Koz Top]] : 13 parties · 8% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

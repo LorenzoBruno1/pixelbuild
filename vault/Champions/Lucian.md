@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Marksman]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 512 apparitions : **10% de dégâts magiques**, soins 190/min, contrôle 0.1 s/min, encaisse 1243/min.
+Mesuré sur 745 apparitions : **10% de dégâts magiques**, soins 186/min, contrôle 0.1 s/min, encaisse 1260/min.
 Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -100,11 +100,11 @@ Total Damage: {{ totaldamage }} physical damage
 - Valeurs : `BaseDamage` 15 / 30 / 45 · `DamageADRatio` 0.25 · `DamageAPRatio` 0.15 · `CritValueMod` 1 · `PercentDamageAmpToMinions` 200 · `NumShots` 22 · `Duration` 3 · `RecastLockout` 0.75 · `RangeCheck` 1050 · `VisionBubbleRadius` 100 · `VisionBubbleDuration` 1
 
 ## Builds observés (haut niveau)
-Source : 323 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 556 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Lucian ADC]] : 261 parties · 53% de victoires · 1er objet [[Essence Reaver]]
-- [[Lucian Mid]] : 51 parties · 37% de victoires · 1er objet [[Essence Reaver]]
-- [[Lucian Top]] : 11 parties · 73% de victoires · 1er objet [[Essence Reaver]] ⚠️ petit échantillon
+- [[Lucian ADC]] : 481 parties · 47% de victoires · 1er objet [[Essence Reaver]]
+- [[Lucian Mid]] : 60 parties · 37% de victoires · 1er objet [[Essence Reaver]]
+- [[Lucian Top]] : 15 parties · 60% de victoires · 1er objet [[Essence Reaver]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 487 apparitions : **0% de dégâts magiques**, soins 402/min, contrôle 0.2 s/min, encaisse 1635/min.
+Mesuré sur 710 apparitions : **0% de dégâts magiques**, soins 403/min, contrôle 0.2 s/min, encaisse 1641/min.
 Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -93,10 +93,10 @@ If Talon cancels the Invisibility with an Attack or with Noxian Diplomacy, the b
 - Valeurs : `BaseDamage` 90 / 135 / 180 · `MoveSpeed` 0.4 / 0.55 / 0.7 · `Duration` 2.5
 
 ## Builds observés (haut niveau)
-Source : 325 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 546 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Talon Jungle]] : 263 parties · 51% de victoires · 1er objet [[Umbral Glaive]]
-- [[Talon Mid]] : 62 parties · 61% de victoires · 1er objet [[Umbral Glaive]]
+- [[Talon Jungle]] : 438 parties · 52% de victoires · 1er objet [[Umbral Glaive]]
+- [[Talon Mid]] : 108 parties · 61% de victoires · 1er objet [[Umbral Glaive]]
 
 ## Conseils
 **Avec :**

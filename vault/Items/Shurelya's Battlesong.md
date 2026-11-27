@@ -21,21 +21,19 @@ Grant nearby allies 30% Move Speed for 4 seconds.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Lulu Support]] : acheté dans 19% des parties (103), 57% de victoires
-- [[Karma Support]] : acheté dans 23% des parties (87), 39% de victoires
-- [[Janna Support]] : acheté dans 27% des parties (64), 55% de victoires
-- [[Zilean Support]] : acheté dans 50% des parties (48), 46% de victoires
-- [[Nami Support]] : acheté dans 12% des parties (44), 61% de victoires
-- [[Lux Support]] : acheté dans 24% des parties (25), 44% de victoires
-- [[Renata Glasc Support]] : acheté dans 15% des parties (22), 36% de victoires
-- [[Alistar Support]] : acheté dans 4% des parties (21), 52% de victoires
-- [[Blitzcrank Support]] : acheté dans 7% des parties (19), 63% de victoires
-- [[Zoe Support]] : acheté dans 25% des parties (17), 47% de victoires
-- [[Milio Support]] : acheté dans 13% des parties (17), 59% de victoires
-- [[Rakan Support]] : acheté dans 6% des parties (15), 53% de victoires
+- [[Lulu Support]] : acheté dans 20% des parties (186), 56% de victoires
+- [[Zilean Support]] : acheté dans 73% des parties (179), 48% de victoires
+- [[Karma Support]] : acheté dans 19% des parties (124), 38% de victoires
+- [[Janna Support]] : acheté dans 27% des parties (106), 52% de victoires
+- [[Nami Support]] : acheté dans 12% des parties (70), 63% de victoires
+- [[Rakan Support]] : acheté dans 8% des parties (36), 64% de victoires
+- [[Renata Glasc Support]] : acheté dans 16% des parties (35), 29% de victoires
+- [[Blitzcrank Support]] : acheté dans 8% des parties (35), 63% de victoires
+- [[Lux Support]] : acheté dans 19% des parties (35), 51% de victoires
+- [[Milio Support]] : acheté dans 11% des parties (31), 61% de victoires
+- [[Zoe Support]] : acheté dans 24% des parties (25), 52% de victoires
+- [[Alistar Support]] : acheté dans 3% des parties (24), 50% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Renata Glasc Support]] si ≥ 2 healers (11 parties)
-- [[Lux Support]] si ≥ 3 AD (16 parties)
-- [[Ivern Jungle]] si ≥ 2 assassins (9 parties)
-- [[Milio Support]] si ≥ 2 assassins (11 parties)
+- [[Vel'Koz Support]] si ≥ 2 assassins (10 parties)
+- [[Renata Glasc Support]] si ≥ 2 healers (17 parties)

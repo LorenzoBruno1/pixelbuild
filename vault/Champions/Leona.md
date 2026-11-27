@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Tank]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 503 apparitions : **69% de dégâts magiques**, soins 171/min, contrôle 1.9 s/min, encaisse 1940/min.
+Mesuré sur 677 apparitions : **69% de dégâts magiques**, soins 168/min, contrôle 1.9 s/min, encaisse 1945/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -92,9 +92,9 @@ Leona calls down a beam of solar energy, dealing damage to enemies in an area. E
 - Valeurs : `OnHitBaseDamage` 30 / 40 / 50 · `OnHitStacks` 3 / 4 / 5 · `OnHitDuration` 5 · `AttackRangeIncrease` 100 · `OnHitAPRatio` 0.15 · `ExplosionBaseDamage` 150 / 225 / 300 · `ExplosionAPRatio` 0.8 · `SlowPercent` 80 · `CCDuration` 1.75
 
 ## Builds observés (haut niveau)
-Source : 302 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 475 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Leona Support]] : 302 parties · 47% de victoires · 1er objet [[Locket of the Iron Solari]]
+- [[Leona Support]] : 475 parties · 49% de victoires · 1er objet [[Locket of the Iron Solari]]
 
 ## Conseils
 **Avec :**

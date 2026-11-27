@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 294 apparitions : **0% de dégâts magiques**, soins 101/min, contrôle 1.2 s/min, encaisse 2499/min.
+Mesuré sur 410 apparitions : **0% de dégâts magiques**, soins 101/min, contrôle 1.2 s/min, encaisse 2461/min.
 Profils : [[Profil AD]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -90,10 +90,10 @@ Garen calls upon the might of Demacia to attempt to execute an enemy champion.
 - Valeurs : `BaseDamage` 125 / 200 / 275 · `ExecuteDamage` 0.25 / 0.3 / 0.35 · `RevealDuration` 1
 
 ## Builds observés (haut niveau)
-Source : 163 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 279 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Garen Top]] : 141 parties · 54% de victoires · 1er objet [[Stridebreaker]]
-- [[Garen Mid]] : 22 parties · 46% de victoires · 1er objet [[Stridebreaker]] ⚠️ petit échantillon
+- [[Garen Top]] : 238 parties · 54% de victoires · 1er objet [[Stridebreaker]]
+- [[Garen Mid]] : 41 parties · 49% de victoires · 1er objet [[Stridebreaker]]
 
 ## Conseils
 **Avec :**

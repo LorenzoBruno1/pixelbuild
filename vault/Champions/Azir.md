@@ -16,7 +16,7 @@ difficulty: 9
 Classes : [[Classe Mage]] · [[Classe Marksman]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 181 apparitions : **97% de dégâts magiques**, soins 99/min, contrôle 0.4 s/min, encaisse 1204/min.
+Mesuré sur 272 apparitions : **97% de dégâts magiques**, soins 98/min, contrôle 0.4 s/min, encaisse 1237/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -96,10 +96,10 @@ Azir summons a wall of soldiers which charge forward, knocking back and damaging
 - Valeurs : `BaseDamage` 200 / 400 / 600 · `WallDuration` 5 · `NumberOfSoldiers` 6 / 7 / 8
 
 ## Builds observés (haut niveau)
-Source : 127 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 217 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Azir Mid]] : 109 parties · 41% de victoires · 1er objet [[Nashor's Tooth]]
-- [[Azir Top]] : 18 parties · 61% de victoires · 1er objet [[Nashor's Tooth]] ⚠️ petit échantillon
+- [[Azir Mid]] : 183 parties · 46% de victoires · 1er objet [[Nashor's Tooth]]
+- [[Azir Top]] : 34 parties · 65% de victoires · 1er objet [[Nashor's Tooth]]
 
 ## Conseils
 **Avec :**

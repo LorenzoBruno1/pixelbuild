@@ -2,33 +2,40 @@
 type: build
 champion: "Sejuani"
 role: Top
-games: 16
-winrate: 0.562
+games: 26
+winrate: 0.577
 patch: "16.23"
 ---
 # Sejuani Top
 
 Champion : [[Sejuani]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**16 parties Maître+ · 56% de victoires · 0% des parties** ⚠️ petit échantillon
+**26 parties Maître+ · 58% de victoires · 0% des parties** ⚠️ petit échantillon
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Heartsteel]] | 7 | 44% | 57% |
-| 1er objet : [[Hollow Radiance]] | 2 | 12% | 100% |
-| 1er objet : [[Dusk and Dawn]] | 2 | 12% | 0% |
-| Core : [[Hollow Radiance]] → [[Unending Despair]] → [[Kaenic Rookern]] | 1 | 6% | 100% |
-| Core : [[Heartsteel]] → [[Kaenic Rookern]] → [[Thornmail]] | 1 | 6% | 100% |
-| Core : [[Thornmail]] → [[Unending Despair]] → [[Kaenic Rookern]] | 1 | 6% | 100% |
-| Bottes : [[Plated Steelcaps]] | 7 | 44% | 57% |
-| Bottes : [[Mercury's Treads]] | 5 | 31% | 80% |
-| Bottes : [[Ionian Boots of Lucidity]] | 2 | 12% | 0% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 5 | 31% | 60% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] | 5 | 31% | 60% |
-| Sorts : [[Teleport]] + [[Ignite]] | 10 | 62% | 80% |
-| Sorts : [[Flash]] + [[Ignite]] | 3 | 19% | 33% |
-| Compétences : W>Q>E (WQEWWRWQWQRQQEE) | 16 | 100% | 56% |
-| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Second Wind]] · [[Overgrowth]] / [[Manaflow Band]] · [[Scorch]] · Attack Speed, Health Scaling, Health Scaling | 2 | 12% | 100% |
-| Runes : [[Grasp of the Undying]] · [[Font of Life]] · [[Second Wind]] · [[Overgrowth]] / [[Manaflow Band]] · [[Scorch]] · Attack Speed, Health Scaling, Health Scaling | 2 | 12% | 100% |
+| 1er objet : [[Heartsteel]] | 12 | 46% | 58% |
+| 1er objet : [[Rylai's Crystal Scepter]] | 4 | 15% | 75% |
+| 1er objet : [[Cosmic Drive]] | 2 | 8% | 100% |
+| Core : [[Heartsteel]] → [[Winter's Approach]] → [[Randuin's Omen]] | 1 | 4% | 0% |
+| Core : [[Cosmic Drive]] → [[Bandlepipes]] → [[Black Cleaver]] | 1 | 4% | 100% |
+| Core : [[Hollow Radiance]] → [[Unending Despair]] → [[Kaenic Rookern]] | 1 | 4% | 100% |
+| Bottes : [[Plated Steelcaps]] | 12 | 46% | 42% |
+| Bottes : [[Mercury's Treads]] | 7 | 27% | 86% |
+| Bottes : [[Ionian Boots of Lucidity]] | 3 | 12% | 33% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 11 | 42% | 55% |
+| Départ : [[Doran's Shield]] + [[Health Potion]] | 9 | 35% | 67% |
+| Sorts : [[Teleport]] + [[Ignite]] | 17 | 65% | 71% |
+| Sorts : [[Flash]] + [[Ignite]] | 6 | 23% | 50% |
+| Compétences : W>Q>E (WQEWWRWQWQRQQEE) | 26 | 100% | 58% |
+| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Second Wind]] · [[Overgrowth]] / [[Manaflow Band]] · [[Scorch]] · Attack Speed, Health Scaling, Health Scaling | 4 | 15% | 100% |
+| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Presence of Mind]] · [[Legend Haste]] · Ability Haste, Adaptive Force, Health | 3 | 12% | 67% |
 
-**Objets les plus achetés** : [[Heartsteel]] 44% (57% V) · [[Hollow Radiance]] 19% (100% V) · [[Unending Despair]] 19% (100% V) · [[Kaenic Rookern]] 19% (100% V) · [[Thornmail]] 19% (67% V) · [[Dusk and Dawn]] 12% (0% V) · [[Winter's Approach]] 12% (50% V) · [[Rylai's Crystal Scepter]] 12% (100% V) · [[Iceborn Gauntlet]] 6% (0% V) · [[Randuin's Omen]] 6% (0% V) · [[Liandry's Torment]] 6% (0% V) · [[Zeke's Convergence]] 6% (100% V)
+**Objets les plus achetés** : [[Heartsteel]] 46% (58% V) · [[Rylai's Crystal Scepter]] 15% (75% V) · [[Dusk and Dawn]] 15% (50% V) · [[Unending Despair]] 15% (75% V) · [[Thornmail]] 15% (75% V) · [[Winter's Approach]] 12% (33% V) · [[Hollow Radiance]] 12% (100% V) · [[Kaenic Rookern]] 12% (100% V) · [[Imperial Mandate]] 8% (50% V) · [[Randuin's Omen]] 8% (0% V) · [[Cosmic Drive]] 8% (100% V) · [[Black Cleaver]] 8% (100% V)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 4 | [[Winter's Approach]] 50% · [[Randuin's Omen]] 25% | [[Kaenic Rookern]] 50% · [[Thornmail]] 50% |
+| À égalité | 11 | [[Imperial Mandate]] 18% · [[Dusk and Dawn]] 18% | [[Bandlepipes]] 50% · [[Thornmail]] 50% |
+| Derrière | 4 | [[Black Cleaver]] 50% · [[Liandry's Torment]] 25% | [[Randuin's Omen]] 33% · [[Kaenic Rookern]] 33% |

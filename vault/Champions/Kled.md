@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 149 apparitions : **6% de dégâts magiques**, soins 247/min, contrôle 0.4 s/min, encaisse 2567/min.
+Mesuré sur 191 apparitions : **6% de dégâts magiques**, soins 250/min, contrôle 0.4 s/min, encaisse 2602/min.
 Profils : [[Profil AD]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -105,9 +105,10 @@ Kled and Skaarl charge to a location, leaving a speed-granting trail behind them
 - Valeurs : `ShieldCapBase` 200 / 300 / 400 · `PercentHPBase` 4 / 6 / 8 · `DashAreaRange` 700 · `BackwardsCheckRange` 150 · `AreaTriggerRadius` 500 · `TOOLTIPRange` 3500 / 4000 / 4500 · `SecondsToMaxPower` 3
 
 ## Builds observés (haut niveau)
-Source : 103 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 150 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Kled Top]] : 103 parties · 41% de victoires · 1er objet [[Titanic Hydra]]
+- [[Kled Top]] : 140 parties · 44% de victoires · 1er objet [[Titanic Hydra]]
+- [[Kled Mid]] : 10 parties · 70% de victoires · 1er objet [[Titanic Hydra]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

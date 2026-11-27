@@ -1,20 +1,20 @@
 {
  "patch": "16.23",
  "patches": {
-  "16.23": 2968,
+  "16.23": 3930,
+  "16.22": 3841,
+  "16.21": 1134,
   "16.19": 41,
-  "16.21": 782,
   "16.17": 18,
-  "16.22": 2585,
   "16.18": 26,
   "16.20": 23
  },
  "champion": "Kindred",
  "roles": {
   "JUNGLE": {
-   "games": 203,
-   "winRate": 0.512,
-   "pickRate": 0.048,
+   "games": 290,
+   "winRate": 0.51,
+   "pickRate": 0.043,
    "starter": [
     {
      "items": [
@@ -22,47 +22,47 @@
       2003,
       3340
      ],
-     "games": 76,
-     "winRate": 0.592,
-     "share": 0.374
-    },
-    {
-     "items": [
-      1101,
-      3340
-     ],
-     "games": 29,
-     "winRate": 0.379,
-     "share": 0.143
+     "games": 107,
+     "winRate": 0.589,
+     "share": 0.369
     },
     {
      "items": [
       1101,
       2003
      ],
-     "games": 29,
-     "winRate": 0.414,
-     "share": 0.143
+     "games": 51,
+     "winRate": 0.451,
+     "share": 0.176
+    },
+    {
+     "items": [
+      1101,
+      3340
+     ],
+     "games": 40,
+     "winRate": 0.45,
+     "share": 0.138
     }
    ],
    "boots": [
     {
      "item": 3111,
-     "games": 59,
-     "winRate": 0.508,
-     "share": 0.291
+     "games": 75,
+     "winRate": 0.493,
+     "share": 0.259
     },
     {
      "item": 3047,
-     "games": 46,
-     "winRate": 0.565,
-     "share": 0.227
+     "games": 66,
+     "winRate": 0.576,
+     "share": 0.228
     },
     {
      "item": 3006,
-     "games": 17,
-     "winRate": 0.588,
-     "share": 0.084
+     "games": 40,
+     "winRate": 0.6,
+     "share": 0.138
     },
     {
      "item": 3111,
@@ -70,19 +70,9 @@
       "enemyHeavyCC": 3
      },
      "reason": "vs crowd control",
-     "games": 13,
-     "winRate": 0.462,
-     "share": 0.064
-    },
-    {
-     "item": 3047,
-     "when": {
-      "enemyAssassins": 2
-     },
-     "reason": "vs burst",
-     "games": 30,
-     "winRate": 0.567,
-     "share": 0.148
+     "games": 15,
+     "winRate": 0.4,
+     "share": 0.052
     },
     {
      "item": 3111,
@@ -90,9 +80,9 @@
       "enemyAP": 3
      },
      "reason": "vs magic damage",
-     "games": 35,
-     "winRate": 0.543,
-     "share": 0.172
+     "games": 45,
+     "winRate": 0.489,
+     "share": 0.155
     },
     {
      "item": 3047,
@@ -100,9 +90,29 @@
       "enemyAD": 3
      },
      "reason": "vs physical damage",
-     "games": 28,
-     "winRate": 0.643,
+     "games": 40,
+     "winRate": 0.6,
      "share": 0.138
+    },
+    {
+     "item": 3047,
+     "when": {
+      "enemyAssassins": 2
+     },
+     "reason": "vs burst",
+     "games": 41,
+     "winRate": 0.585,
+     "share": 0.141
+    },
+    {
+     "item": 3006,
+     "when": {
+      "enemyAssassins": 2
+     },
+     "reason": "vs burst",
+     "games": 24,
+     "winRate": 0.542,
+     "share": 0.083
     }
    ],
    "core": [
@@ -112,9 +122,9 @@
       3036,
       6676
      ],
-     "games": 33,
-     "winRate": 0.636,
-     "share": 0.163
+     "games": 45,
+     "winRate": 0.689,
+     "share": 0.155
     },
     {
      "items": [
@@ -122,9 +132,9 @@
       3036,
       6676
      ],
-     "games": 15,
-     "winRate": 0.4,
-     "share": 0.074
+     "games": 20,
+     "winRate": 0.45,
+     "share": 0.069
     },
     {
      "items": [
@@ -132,109 +142,109 @@
       3033,
       6676
      ],
-     "games": 13,
-     "winRate": 0.615,
-     "share": 0.064
+     "games": 15,
+     "winRate": 0.6,
+     "share": 0.052
     }
    ],
    "firstItem": [
     {
      "item": 6672,
-     "games": 100,
-     "winRate": 0.53,
-     "share": 0.493
+     "games": 147,
+     "winRate": 0.537,
+     "share": 0.507
     },
     {
      "item": 3078,
-     "games": 95,
-     "winRate": 0.505,
-     "share": 0.468
+     "games": 119,
+     "winRate": 0.496,
+     "share": 0.41
     },
     {
      "item": 6676,
-     "games": 4,
-     "winRate": 0.25,
-     "share": 0.02
+     "games": 14,
+     "winRate": 0.429,
+     "share": 0.048
     },
     {
-     "item": 3032,
-     "games": 2,
-     "winRate": 0.0,
+     "item": 2523,
+     "games": 3,
+     "winRate": 0.667,
      "share": 0.01
     }
    ],
    "items": [
     {
      "item": 6676,
-     "games": 148,
-     "winRate": 0.541,
-     "share": 0.729
+     "games": 211,
+     "winRate": 0.54,
+     "share": 0.728
     },
     {
      "item": 6672,
-     "games": 100,
-     "winRate": 0.53,
-     "share": 0.493
+     "games": 148,
+     "winRate": 0.534,
+     "share": 0.51
     },
     {
      "item": 3078,
-     "games": 98,
-     "winRate": 0.49,
-     "share": 0.483
+     "games": 123,
+     "winRate": 0.488,
+     "share": 0.424
     },
     {
      "item": 3036,
-     "games": 75,
-     "winRate": 0.587,
-     "share": 0.369
-    },
-    {
-     "item": 2523,
-     "games": 45,
-     "winRate": 0.622,
-     "share": 0.222
+     "games": 103,
+     "winRate": 0.602,
+     "share": 0.355
     },
     {
      "item": 3031,
-     "games": 38,
-     "winRate": 0.684,
-     "share": 0.187
+     "games": 65,
+     "winRate": 0.662,
+     "share": 0.224
+    },
+    {
+     "item": 2523,
+     "games": 62,
+     "winRate": 0.613,
+     "share": 0.214
     },
     {
      "item": 3033,
-     "games": 27,
-     "winRate": 0.593,
-     "share": 0.133
-    },
-    {
-     "item": 3094,
-     "games": 9,
-     "winRate": 0.556,
-     "share": 0.044
+     "games": 35,
+     "winRate": 0.6,
+     "share": 0.121
     },
     {
      "item": 3026,
-     "games": 9,
-     "winRate": 0.556,
-     "share": 0.044
+     "games": 17,
+     "winRate": 0.647,
+     "share": 0.059
+    },
+    {
+     "item": 3094,
+     "games": 10,
+     "winRate": 0.6,
+     "share": 0.034
     },
     {
      "item": 6695,
-     "games": 5,
-     "winRate": 0.6,
-     "share": 0.025
+     "games": 9,
+     "winRate": 0.556,
+     "share": 0.031
     },
     {
-     "item": 3032,
-     "games": 5,
-     "winRate": 0.6,
-     "share": 0.025
+     "item": 3139,
+     "games": 6,
+     "winRate": 0.833,
+     "share": 0.021
     },
     {
      "item": 3091,
-     "games": 4,
+     "games": 6,
      "winRate": 0.5,
-     "share": 0.02
+     "share": 0.021
     }
    ],
    "situational": [
@@ -244,23 +254,11 @@
       "enemyAssassins": 2
      },
      "reason": "vs burst",
-     "games": 23,
-     "winRate": 0.565,
-     "deltaWinRate": 0.092,
-     "rush": false,
-     "lift": 1.7
-    },
-    {
-     "item": 3036,
-     "when": {
-      "enemyAD": 3
-     },
-     "reason": "vs physical damage",
      "games": 45,
      "winRate": 0.578,
-     "deltaWinRate": 0.031,
+     "deltaWinRate": 0.119,
      "rush": false,
-     "lift": 1.6
+     "lift": 2.3
     },
     {
      "item": 3033,
@@ -268,9 +266,21 @@
       "enemyHealers": 2
      },
      "reason": "Anti-heal",
-     "games": 12,
-     "winRate": 0.583,
-     "deltaWinRate": 0.145,
+     "games": 16,
+     "winRate": 0.625,
+     "deltaWinRate": 0.241,
+     "rush": false,
+     "lift": 1.9
+    },
+    {
+     "item": 3036,
+     "when": {
+      "enemyAD": 3
+     },
+     "reason": "vs physical damage",
+     "games": 60,
+     "winRate": 0.633,
+     "deltaWinRate": 0.127,
      "rush": false,
      "lift": 1.6
     }
@@ -294,9 +304,9 @@
       5008,
       5001
      ],
-     "games": 31,
-     "winRate": 0.613,
-     "share": 0.153
+     "games": 39,
+     "winRate": 0.59,
+     "share": 0.134
     },
     {
      "primary": 8000,
@@ -316,25 +326,25 @@
       5008,
       5001
      ],
-     "games": 18,
-     "winRate": 0.444,
-     "share": 0.089
+     "games": 25,
+     "winRate": 0.4,
+     "share": 0.086
     }
    ],
    "skillOrder": [
     {
      "priority": "Q>W>E",
      "order": "WQEQQRQWQWRWWEE",
-     "games": 193,
+     "games": 274,
      "winRate": 0.518,
-     "share": 0.951
+     "share": 0.945
     },
     {
      "priority": "Q>E>W",
-     "order": "WQEQQRQEQEREEWWR",
-     "games": 9,
-     "winRate": 0.444,
-     "share": 0.044
+     "order": "WQEQQRQEQERE",
+     "games": 14,
+     "winRate": 0.429,
+     "share": 0.048
     }
    ],
    "spells": [
@@ -343,114 +353,346 @@
       4,
       11
      ],
-     "games": 203,
-     "winRate": 0.512,
+     "games": 290,
+     "winRate": 0.51,
      "share": 1.0
     }
    ],
    "group": "JUNGLE|Marksman",
    "itemRates": {
-    "6676": 0.728,
-    "6672": 0.493,
-    "3078": 0.483,
-    "3036": 0.37,
-    "3111": 0.292,
-    "3047": 0.228,
-    "2523": 0.218,
-    "3031": 0.174,
-    "3033": 0.13,
-    "3006": 0.086,
-    "3009": 0.066,
-    "3094": 0.037,
-    "6695": 0.027,
-    "3032": 0.027,
+    "6676": 0.727,
+    "6672": 0.51,
+    "3078": 0.424,
+    "3036": 0.356,
+    "3111": 0.259,
+    "3047": 0.229,
+    "3031": 0.215,
+    "2523": 0.204,
+    "3006": 0.139,
+    "3033": 0.119,
+    "3009": 0.046,
+    "6695": 0.033,
+    "3026": 0.029,
+    "3094": 0.029,
     "3091": 0.022,
-    "3139": 0.017,
+    "3032": 0.022,
+    "3139": 0.015,
     "3143": 0.012,
-    "3026": 0.012,
-    "3156": 0.012
+    "3046": 0.012,
+    "3156": 0.012,
+    "3085": 0.009
    },
    "vs": {
     "64": {
-     "games": 19,
-     "winRate": 0.526,
-     "note": "vs Lee Sin: 53% win rate over 19 high-elo games"
+     "games": 28,
+     "winRate": 0.429,
+     "note": "vs Lee Sin: 43% win rate over 28 high-elo games",
+     "byLaneState": {}
+    },
+    "163": {
+     "games": 14,
+     "winRate": 0.357,
+     "note": "vs Taliyah: 36% win rate over 14 high-elo games",
+     "byLaneState": {}
     },
     "76": {
      "games": 12,
      "winRate": 0.5,
-     "note": "vs Nidalee: 50% win rate over 12 high-elo games"
+     "note": "vs Nidalee: 50% win rate over 12 high-elo games",
+     "byLaneState": {
+      "behind": {
+       "secondItem": 6676,
+       "games": 5,
+       "of": 5
+      }
+     }
     },
     "104": {
      "games": 12,
      "winRate": 0.417,
-     "note": "vs Graves: 42% win rate over 12 high-elo games"
-    },
-    "163": {
-     "games": 11,
-     "winRate": 0.273,
-     "note": "vs Taliyah: 27% win rate over 11 high-elo games"
+     "note": "vs Graves: 42% win rate over 12 high-elo games",
+     "byLaneState": {}
     },
     "5": {
-     "games": 8,
-     "winRate": 0.5,
-     "note": "vs Xin Zhao: 50% win rate over 8 high-elo games"
+     "games": 11,
+     "winRate": 0.545,
+     "note": "vs Xin Zhao: 55% win rate over 11 high-elo games",
+     "byLaneState": {}
+    },
+    "126": {
+     "games": 11,
+     "winRate": 0.636,
+     "note": "vs Jayce: 64% win rate over 11 high-elo games",
+     "byLaneState": {}
+    },
+    "11": {
+     "games": 10,
+     "winRate": 0.6,
+     "note": "vs Master Yi: 60% win rate over 10 high-elo games",
+     "byLaneState": {}
     },
     "246": {
+     "games": 10,
+     "winRate": 0.5,
+     "note": "vs Qiyana: 50% win rate over 10 high-elo games",
+     "byLaneState": {}
+    },
+    "121": {
+     "games": 9,
+     "winRate": 0.444,
+     "note": "vs Kha'Zix: 44% win rate over 9 high-elo games",
+     "byLaneState": {}
+    },
+    "107": {
+     "games": 9,
+     "winRate": 0.667,
+     "note": "vs Rengar: 67% win rate over 9 high-elo games",
+     "byLaneState": {}
+    },
+    "200": {
      "games": 8,
-     "winRate": 0.625,
-     "note": "vs Qiyana: 62% win rate over 8 high-elo games"
+     "winRate": 0.5,
+     "note": "vs Bel'Veth: 50% win rate over 8 high-elo games",
+     "byLaneState": {}
     },
     "141": {
+     "games": 8,
+     "winRate": 0.125,
+     "note": "vs Kayn: 12% win rate over 8 high-elo games",
+     "byLaneState": {}
+    },
+    "91": {
      "games": 7,
-     "winRate": 0.143,
-     "note": "vs Kayn: 14% win rate over 7 high-elo games"
+     "winRate": 0.571,
+     "note": "vs Talon: 57% win rate over 7 high-elo games",
+     "byLaneState": {}
     },
     "59": {
+     "games": 7,
+     "winRate": 0.429,
+     "note": "vs Jarvan IV: 43% win rate over 7 high-elo games",
+     "byLaneState": {}
+    },
+    "77": {
+     "games": 7,
+     "winRate": 0.714,
+     "note": "vs Udyr: 71% win rate over 7 high-elo games",
+     "byLaneState": {}
+    },
+    "876": {
+     "games": 7,
+     "winRate": 0.429,
+     "note": "vs Lillia: 43% win rate over 7 high-elo games",
+     "byLaneState": {}
+    },
+    "120": {
+     "games": 7,
+     "winRate": 0.571,
+     "note": "vs Hecarim: 57% win rate over 7 high-elo games",
+     "byLaneState": {}
+    },
+    "35": {
      "games": 6,
      "winRate": 0.333,
-     "note": "vs Jarvan IV: 33% win rate over 6 high-elo games"
+     "note": "vs Shaco: 33% win rate over 6 high-elo games",
+     "byLaneState": {}
     },
     "234": {
      "games": 6,
      "winRate": 0.5,
-     "note": "vs Viego: 50% win rate over 6 high-elo games"
+     "note": "vs Viego: 50% win rate over 6 high-elo games",
+     "byLaneState": {}
     },
-    "200": {
+    "62": {
      "games": 6,
-     "winRate": 0.667,
-     "note": "vs Bel'Veth: 67% win rate over 6 high-elo games"
+     "winRate": 1.0,
+     "note": "vs Wukong: 100% win rate over 6 high-elo games",
+     "byLaneState": {}
     },
-    "876": {
-     "games": 6,
-     "winRate": 0.5,
-     "note": "vs Lillia: 50% win rate over 6 high-elo games"
-    },
-    "121": {
+    "233": {
      "games": 6,
      "winRate": 0.333,
-     "note": "vs Kha'Zix: 33% win rate over 6 high-elo games"
+     "note": "vs Briar: 33% win rate over 6 high-elo games",
+     "byLaneState": {}
     },
-    "77": {
+    "950": {
+     "games": 5,
+     "winRate": 0.2,
+     "note": "vs Naafiri: 20% win rate over 5 high-elo games",
+     "byLaneState": {}
+    },
+    "56": {
      "games": 5,
      "winRate": 0.6,
-     "note": "vs Udyr: 60% win rate over 5 high-elo games"
+     "note": "vs Nocturne: 60% win rate over 5 high-elo games",
+     "byLaneState": {}
     },
-    "11": {
+    "60": {
+     "games": 5,
+     "winRate": 0.4,
+     "note": "vs Elise: 40% win rate over 5 high-elo games",
+     "byLaneState": {}
+    },
+    "143": {
      "games": 5,
      "winRate": 0.6,
-     "note": "vs Master Yi: 60% win rate over 5 high-elo games"
+     "note": "vs Zyra: 60% win rate over 5 high-elo games",
+     "byLaneState": {}
     },
-    "91": {
+    "254": {
      "games": 5,
      "winRate": 0.8,
-     "note": "vs Talon: 80% win rate over 5 high-elo games"
-    },
-    "120": {
-     "games": 5,
-     "winRate": 0.6,
-     "note": "vs Hecarim: 60% win rate over 5 high-elo games"
+     "note": "vs Vi: 80% win rate over 5 high-elo games",
+     "byLaneState": {}
     }
+   },
+   "gameState": {
+    "lead": 1000,
+    "ahead": {
+     "secondItem": {
+      "games": 81,
+      "picks": [
+       {
+        "item": 6676,
+        "games": 62,
+        "share": 0.765,
+        "winRate": 0.806
+       },
+       {
+        "item": 2523,
+        "games": 6,
+        "share": 0.074,
+        "winRate": 1.0
+       },
+       {
+        "item": 3031,
+        "games": 5,
+        "share": 0.062,
+        "winRate": 0.8
+       }
+      ]
+     },
+     "thirdItem": {
+      "games": 86,
+      "picks": [
+       {
+        "item": 3036,
+        "games": 36,
+        "share": 0.419,
+        "winRate": 0.778
+       },
+       {
+        "item": 3033,
+        "games": 16,
+        "share": 0.186,
+        "winRate": 0.875
+       },
+       {
+        "item": 3031,
+        "games": 12,
+        "share": 0.14,
+        "winRate": 0.917
+       }
+      ]
+     }
+    },
+    "even": {
+     "secondItem": {
+      "games": 102,
+      "picks": [
+       {
+        "item": 6676,
+        "games": 81,
+        "share": 0.794,
+        "winRate": 0.531
+       },
+       {
+        "item": 2523,
+        "games": 11,
+        "share": 0.108,
+        "winRate": 0.545
+       },
+       {
+        "item": 3036,
+        "games": 5,
+        "share": 0.049,
+        "winRate": 0.6
+       }
+      ]
+     },
+     "thirdItem": {
+      "games": 59,
+      "picks": [
+       {
+        "item": 3036,
+        "games": 32,
+        "share": 0.542,
+        "winRate": 0.5
+       },
+       {
+        "item": 3031,
+        "games": 8,
+        "share": 0.136,
+        "winRate": 0.875
+       },
+       {
+        "item": 3033,
+        "games": 8,
+        "share": 0.136,
+        "winRate": 0.375
+       }
+      ]
+     }
+    },
+    "behind": {
+     "secondItem": {
+      "games": 69,
+      "picks": [
+       {
+        "item": 6676,
+        "games": 50,
+        "share": 0.725,
+        "winRate": 0.24
+       },
+       {
+        "item": 2523,
+        "games": 4,
+        "share": 0.058,
+        "winRate": 0.25
+       },
+       {
+        "item": 3031,
+        "games": 3,
+        "share": 0.043,
+        "winRate": 0.0
+       }
+      ]
+     },
+     "thirdItem": {
+      "games": 33,
+      "picks": [
+       {
+        "item": 3036,
+        "games": 17,
+        "share": 0.515,
+        "winRate": 0.353
+       },
+       {
+        "item": 3031,
+        "games": 6,
+        "share": 0.182,
+        "winRate": 0.333
+       },
+       {
+        "item": 3033,
+        "games": 4,
+        "share": 0.121,
+        "winRate": 0.25
+       }
+      ]
+     }
+    },
+    "shifts": []
    }
   }
  }

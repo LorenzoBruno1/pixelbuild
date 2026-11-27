@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Marksman]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 158 apparitions : **74% de dégâts magiques**, soins 376/min, contrôle 0.3 s/min, encaisse 1234/min.
+Mesuré sur 278 apparitions : **74% de dégâts magiques**, soins 387/min, contrôle 0.3 s/min, encaisse 1272/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -96,10 +96,10 @@ Kayle makes an ally invulnerable and calls upon former Aspects of Justice to pur
 - Valeurs : `Damage` 200 / 300 / 400 · `InvulnDuration` 2.5 · `AoERadius` 675 / 675 / 775
 
 ## Builds observés (haut niveau)
-Source : 103 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 217 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Kayle Top]] : 67 parties · 55% de victoires · 1er objet [[Nashor's Tooth]]
-- [[Kayle Mid]] : 36 parties · 58% de victoires · 1er objet [[Nashor's Tooth]]
+- [[Kayle Top]] : 134 parties · 55% de victoires · 1er objet [[Nashor's Tooth]]
+- [[Kayle Mid]] : 83 parties · 59% de victoires · 1er objet [[Nashor's Tooth]]
 
 ## Conseils
 **Avec :**

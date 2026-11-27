@@ -21,18 +21,18 @@ Empower your next Cleave to deal bonus physical damage On-Hit and deal bonus phy
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Xin Zhao Jungle]] : acheté dans 87% des parties (106), 43% de victoires
-- [[Shen Top]] : acheté dans 90% des parties (99), 57% de victoires
-- [[Rek'Sai Jungle]] : acheté dans 58% des parties (78), 45% de victoires
-- [[Kled Top]] : acheté dans 67% des parties (69), 44% de victoires
-- [[Briar Jungle]] : acheté dans 59% des parties (58), 48% de victoires
-- [[Sion Top]] : acheté dans 18% des parties (29), 59% de victoires
-- [[Warwick Top]] : acheté dans 19% des parties (23), 52% de victoires
-- [[Rek'Sai Top]] : acheté dans 95% des parties (20), 25% de victoires
-- [[Dr. Mundo Top]] : acheté dans 11% des parties (15), 60% de victoires
-- [[Yorick Top]] : acheté dans 7% des parties (12), 58% de victoires
-- [[Sion Mid]] : acheté dans 32% des parties (9), 67% de victoires
-- [[Master Yi Top]] : acheté dans 50% des parties (7), 43% de victoires
+- [[Briar Jungle]] : acheté dans 69% des parties (186), 53% de victoires
+- [[Shen Top]] : acheté dans 88% des parties (169), 52% de victoires
+- [[Xin Zhao Jungle]] : acheté dans 83% des parties (158), 46% de victoires
+- [[Kled Top]] : acheté dans 71% des parties (99), 46% de victoires
+- [[Rek'Sai Jungle]] : acheté dans 50% des parties (92), 44% de victoires
+- [[Sion Top]] : acheté dans 17% des parties (40), 55% de victoires
+- [[Dr. Mundo Top]] : acheté dans 18% des parties (38), 58% de victoires
+- [[Warwick Top]] : acheté dans 15% des parties (24), 50% de victoires
+- [[Rek'Sai Top]] : acheté dans 92% des parties (24), 29% de victoires
+- [[Sion Mid]] : acheté dans 35% des parties (20), 50% de victoires
+- [[Yorick Top]] : acheté dans 6% des parties (13), 54% de victoires
+- [[Master Yi Top]] : acheté dans 48% des parties (10), 50% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Dr. Mundo Top]] si ≥ 3 AP (8 parties)
+- [[Sion Mid]] si ≥ 3 AP (11 parties)

@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 334 apparitions : **0% de dégâts magiques**, soins 228/min, contrôle 1.0 s/min, encaisse 2021/min.
+Mesuré sur 419 apparitions : **0% de dégâts magiques**, soins 223/min, contrôle 1.0 s/min, encaisse 2016/min.
 Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -90,12 +90,12 @@ Recast: Riven fires a wind slash that deals between {{ mindamage }} and {{ maxda
 - Valeurs : `MinBase` 100 / 150 / 200 · `MaxBase` 300 / 450 / 600 · `Duration` 15 · `PercentBonusAD` 0.2 · `TooltipAttackRange` 75
 
 ## Builds observés (haut niveau)
-Source : 227 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 311 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Riven Top]] : 87 parties · 48% de victoires · 1er objet [[Axiom Arc]]
-- [[Riven ADC]] : 70 parties · 57% de victoires · 1er objet [[Axiom Arc]]
-- [[Riven Mid]] : 57 parties · 61% de victoires · 1er objet [[Axiom Arc]]
-- [[Riven Jungle]] : 13 parties · 69% de victoires · 1er objet [[Axiom Arc]] ⚠️ petit échantillon
+- [[Riven Top]] : 143 parties · 49% de victoires · 1er objet [[Axiom Arc]]
+- [[Riven Mid]] : 79 parties · 61% de victoires · 1er objet [[Axiom Arc]]
+- [[Riven ADC]] : 73 parties · 56% de victoires · 1er objet [[Axiom Arc]]
+- [[Riven Jungle]] : 16 parties · 69% de victoires · 1er objet [[Axiom Arc]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

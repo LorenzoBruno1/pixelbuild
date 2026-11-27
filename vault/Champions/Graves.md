@@ -16,7 +16,7 @@ difficulty: 3
 Classes : [[Classe Marksman]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 534 apparitions : **4% de dégâts magiques**, soins 303/min, contrôle 0.7 s/min, encaisse 1494/min.
+Mesuré sur 736 apparitions : **4% de dégâts magiques**, soins 303/min, contrôle 0.8 s/min, encaisse 1495/min.
 Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -94,9 +94,9 @@ Graves fires an explosive shell dealing heavy damage to the first champion it hi
 - Valeurs : `RBaseDamage` 275 / 425 / 575 · `RFalloffDamage` 200 / 320 / 440 · `RKnockbackDistance` 400
 
 ## Builds observés (haut niveau)
-Source : 327 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 529 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Graves Jungle]] : 327 parties · 48% de victoires · 1er objet [[Youmuu's Ghostblade]]
+- [[Graves Jungle]] : 529 parties · 50% de victoires · 1er objet [[Youmuu's Ghostblade]]
 
 ## Conseils
 **Avec :**

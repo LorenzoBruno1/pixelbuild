@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 180 apparitions : **84% de dégâts magiques**, soins 160/min, contrôle 0.9 s/min, encaisse 1279/min.
+Mesuré sur 315 apparitions : **84% de dégâts magiques**, soins 162/min, contrôle 1.0 s/min, encaisse 1270/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -92,10 +92,11 @@ Kennen summons a storm that strikes at nearby enemy champions for magical damage
 - Valeurs : `BaseDamage` 40 / 80 / 120 · `APRatio` 0.25 · `DamageAmp` 0.1 · `KennenRTickRate` 0.5 · `KennenRDefenses` 25 / 50 / 75 · `KennenRDuration` 3
 
 ## Builds observés (haut niveau)
-Source : 111 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 247 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Kennen Top]] : 98 parties · 43% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Kennen Mid]] : 13 parties · 54% de victoires · 1er objet [[Hextech Rocketbelt]] ⚠️ petit échantillon
+- [[Kennen Top]] : 216 parties · 48% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Kennen Mid]] : 21 parties · 57% de victoires · 1er objet [[Hextech Rocketbelt]] ⚠️ petit échantillon
+- [[Kennen Support]] : 10 parties · 40% de victoires · 1er objet [[Hextech Rocketbelt]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

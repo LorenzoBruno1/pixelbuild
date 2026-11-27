@@ -2,40 +2,56 @@
 type: build
 champion: "Graves"
 role: Jungle
-games: 327
-winrate: 0.477
+games: 529
+winrate: 0.501
 patch: "16.23"
 ---
 # Graves Jungle
 
 Champion : [[Graves]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
-**327 parties Maître+ · 48% de victoires · 8% des parties**
+**529 parties Maître+ · 50% de victoires · 8% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Youmuu's Ghostblade]] | 130 | 40% | 48% |
-| 1er objet : [[Umbral Glaive]] | 93 | 28% | 47% |
-| 1er objet : [[Hubris]] | 60 | 18% | 50% |
-| Core : [[Youmuu's Ghostblade]] → [[Lord Dominik's Regards]] → [[The Collector]] | 51 | 16% | 53% |
-| Core : [[Umbral Glaive]] → [[Lord Dominik's Regards]] → [[The Collector]] | 37 | 11% | 51% |
-| Core : [[Hubris]] → [[Lord Dominik's Regards]] → [[The Collector]] | 31 | 10% | 55% |
-| Bottes : [[Mercury's Treads]] | 107 | 33% | 50% |
-| Bottes : [[Plated Steelcaps]] | 95 | 29% | 48% |
-| Bottes : [[Gluttonous Greaves]] | 9 | 3% | 56% |
-| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 91 | 28% | 50% |
-| Départ : [[Scorchclaw Pup]] + [[Stealth Ward]] | 67 | 20% | 51% |
-| Sorts : [[Flash]] + [[Smite]] | 326 | 100% | 48% |
+| 1er objet : [[Youmuu's Ghostblade]] | 221 | 42% | 50% |
+| 1er objet : [[Umbral Glaive]] | 131 | 25% | 51% |
+| 1er objet : [[Hubris]] | 111 | 21% | 53% |
+| Core : [[Youmuu's Ghostblade]] → [[Lord Dominik's Regards]] → [[The Collector]] | 97 | 18% | 57% |
+| Core : [[Hubris]] → [[Lord Dominik's Regards]] → [[The Collector]] | 57 | 11% | 60% |
+| Core : [[Umbral Glaive]] → [[Lord Dominik's Regards]] → [[The Collector]] | 53 | 10% | 58% |
+| Bottes : [[Mercury's Treads]] | 172 | 32% | 54% |
+| Bottes : [[Plated Steelcaps]] | 166 | 31% | 52% |
+| Bottes : [[Boots of Swiftness]] | 13 | 2% | 69% |
+| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 146 | 28% | 49% |
+| Départ : [[Scorchclaw Pup]] + [[Stealth Ward]] | 103 | 20% | 52% |
+| Sorts : [[Flash]] + [[Smite]] | 528 | 100% | 50% |
 | Sorts : [[Cleanse]] + [[Smite]] | 1 | 0% | 0% |
-| Compétences : Q>E>W (EQQWQRQEQEREEWWRWW) | 322 | 98% | 48% |
+| Compétences : Q>E>W (EQWQQRQEQEREEWWRWW) | 523 | 99% | 50% |
 | Compétences : E>Q>W (EQWQQRQEEEERQWWWRW) | 4 | 1% | 75% |
-| Runes : [[Dark Harvest]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Legend Alacrity]] · [[Triumph]] · Attack Speed, Adaptive Force, Health Scaling | 103 | 32% | 41% |
-| Runes : [[Dark Harvest]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Legend Alacrity]] · [[Triumph]] · Attack Speed, Adaptive Force, Health Scaling | 33 | 10% | 61% |
+| Runes : [[Dark Harvest]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Legend Alacrity]] · [[Triumph]] · Attack Speed, Adaptive Force, Health Scaling | 175 | 33% | 47% |
+| Runes : [[Dark Harvest]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Legend Alacrity]] · [[Triumph]] · Attack Speed, Adaptive Force, Health Scaling | 49 | 9% | 59% |
 
-**Objets les plus achetés** : [[The Collector]] 86% (50% V) · [[Lord Dominik's Regards]] 53% (53% V) · [[Youmuu's Ghostblade]] 40% (48% V) · [[Immortal Shieldbow]] 37% (58% V) · [[Umbral Glaive]] 29% (48% V) · [[Hubris]] 18% (50% V) · [[Infinity Edge]] 18% (59% V) · [[Mortal Reminder]] 16% (50% V) · [[Guardian Angel]] 7% (64% V) · [[Sundered Sky]] 6% (43% V) · [[Black Cleaver]] 5% (50% V) · [[Serpent's Fang]] 4% (50% V)
+**Objets les plus achetés** : [[The Collector]] 87% (52% V) · [[Lord Dominik's Regards]] 55% (57% V) · [[Youmuu's Ghostblade]] 42% (50% V) · [[Immortal Shieldbow]] 37% (62% V) · [[Umbral Glaive]] 25% (52% V) · [[Hubris]] 21% (54% V) · [[Infinity Edge]] 20% (62% V) · [[Mortal Reminder]] 14% (53% V) · [[Guardian Angel]] 8% (65% V) · [[Sundered Sky]] 6% (50% V) · [[Serpent's Fang]] 4% (48% V) · [[Black Cleaver]] 4% (52% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 67 parties, 52% V
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 62 parties, 53% V
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 110 parties, 56% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 116 parties, 50% V
+- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 25 parties, 60% V
 
-**Face à (même poste)** : [[Lee Sin]] 48% (33) · [[Jarvan IV]] 50% (16) · [[Taliyah]] 44% (16) · [[Qiyana]] 46% (13) · [[Rammus]] 38% (13) · [[Nidalee]] 50% (12) · [[Kindred]] 55% (11) · [[Kha'Zix]] 55% (11) · [[Talon]] 80% (10) · [[Sylas]] 50% (10)
+**Face à (même poste)** : [[Lee Sin]] 45% (58) · [[Jarvan IV]] 50% (24) · [[Taliyah]] 50% (22) · [[Qiyana]] 52% (21) · [[Talon]] 74% (19) · [[Shaco]] 56% (18) · [[Nidalee]] 50% (18) · [[Viego]] 56% (18) · [[Kayn]] 53% (17) · [[Briar]] 40% (15)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Lee Sin]] : devant → [[The Collector]] (18/20) · derrière → [[The Collector]] (6/8)
+- vs [[Jarvan IV]] : devant → [[The Collector]] (9/9)
+- vs [[Qiyana]] : devant → [[The Collector]] (5/7) · derrière → [[The Collector]] (6/7)
+- vs [[Shaco]] : devant → [[The Collector]] (6/7)
+- vs [[Nidalee]] : devant → [[The Collector]] (6/7) · derrière → [[The Collector]] (5/6)
+- vs [[Kayn]] : devant → [[The Collector]] (8/9)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 167 | [[The Collector]] 81% · [[Lord Dominik's Regards]] 5% | [[Lord Dominik's Regards]] 57% · [[Immortal Shieldbow]] 14% |
+| À égalité | 234 | [[The Collector]] 82% · [[Lord Dominik's Regards]] 6% | [[Lord Dominik's Regards]] 52% · [[Mortal Reminder]] 15% |
+| Derrière | 91 | [[The Collector]] 80% · [[Sundered Sky]] 6% | [[Lord Dominik's Regards]] 54% · [[Mortal Reminder]] 19% |

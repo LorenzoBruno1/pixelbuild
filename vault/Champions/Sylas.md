@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Mage]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 964 apparitions : **97% de dégâts magiques**, soins 400/min, contrôle 0.9 s/min, encaisse 1995/min.
+Mesuré sur 1329 apparitions : **97% de dégâts magiques**, soins 402/min, contrôle 0.9 s/min, encaisse 2025/min.
 Profils : [[Profil AP]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -97,12 +97,13 @@ Hijacking an enemy places a Cooldown on them for {{ pertargetcooldown }}% (modif
 - Valeurs : `EnemyCooldownPercent` 2 · `EnemyCooldownTooltip` 200 · `MinimumEnemyCooldown` 40 · `UltHoldDuration` 90
 
 ## Builds observés (haut niveau)
-Source : 605 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 977 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Sylas Mid]] : 274 parties · 45% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Sylas Jungle]] : 224 parties · 51% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Sylas Support]] : 62 parties · 42% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Sylas Top]] : 45 parties · 53% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Sylas Mid]] : 451 parties · 46% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Sylas Jungle]] : 341 parties · 52% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Sylas Support]] : 90 parties · 42% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Sylas Top]] : 82 parties · 46% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Sylas ADC]] : 13 parties · 23% de victoires · 1er objet [[Hextech Rocketbelt]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

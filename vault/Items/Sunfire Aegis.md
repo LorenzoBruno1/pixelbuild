@@ -20,19 +20,25 @@ After taking or dealing damage, deal magic damage per second to nearby enemies f
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Malphite Top]] : acheté dans 43% des parties (84), 63% de victoires
-- [[Zac Jungle]] : acheté dans 80% des parties (75), 51% de victoires
-- [[Ornn Top]] : acheté dans 28% des parties (38), 50% de victoires
-- [[Sion Top]] : acheté dans 22% des parties (35), 54% de victoires
-- [[Nunu & Willump Jungle]] : acheté dans 14% des parties (14), 79% de victoires
-- [[Amumu Jungle]] : acheté dans 53% des parties (9), 44% de victoires
-- [[Shen Top]] : acheté dans 7% des parties (8), 62% de victoires
-- [[Poppy Top]] : acheté dans 28% des parties (8), 25% de victoires
-- [[Sejuani Jungle]] : acheté dans 10% des parties (8), 25% de victoires
-- [[Rammus Jungle]] : acheté dans 9% des parties (8), 50% de victoires
-- [[Maokai Top]] : acheté dans 25% des parties (6), 67% de victoires
+- [[Malphite Top]] : acheté dans 40% des parties (142), 63% de victoires
+- [[Zac Jungle]] : acheté dans 79% des parties (141), 51% de victoires
+- [[Ornn Top]] : acheté dans 26% des parties (60), 58% de victoires
+- [[Sion Top]] : acheté dans 24% des parties (57), 58% de victoires
+- [[Amumu Jungle]] : acheté dans 65% des parties (30), 57% de victoires
+- [[Nunu & Willump Jungle]] : acheté dans 10% des parties (21), 76% de victoires
+- [[Sejuani Jungle]] : acheté dans 13% des parties (15), 33% de victoires
+- [[Zac Top]] : acheté dans 46% des parties (13), 69% de victoires
+- [[Shen Top]] : acheté dans 7% des parties (13), 62% de victoires
+- [[Poppy Top]] : acheté dans 27% des parties (11), 27% de victoires
+- [[Rammus Jungle]] : acheté dans 10% des parties (11), 36% de victoires
+- [[Maokai Top]] : acheté dans 25% des parties (9), 78% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Sion Top]] si ≥ 2 healers (15 parties)
-- [[Ornn Top]] si ≥ 3 AD (24 parties)
-- [[Nunu & Willump Jungle]] si ≥ 3 AP (8 parties)
+- [[Malphite Top]] si ≥ 3 AD (90 parties)
+- [[Amumu Jungle]] si ≥ 3 AD (17 parties)
+- [[Poppy Top]] si ≥ 2 assassins (8 parties)
+- [[Sion Top]] si ≥ 3 AD (34 parties)
+- [[Sejuani Jungle]] si ≥ 3 AD (11 parties)
+- [[Sejuani Jungle]] si ≥ 2 healers (8 parties)
+- [[Sejuani Jungle]] si ≥ 2 tanks (9 parties)
+- [[Ornn Top]] si ≥ 3 AD (38 parties)

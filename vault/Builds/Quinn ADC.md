@@ -32,3 +32,10 @@ Champion : [[Quinn]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 | Runes : [[Electrocute]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Celerity]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health | 3 | 25% | 33% |
 
 **Objets les plus achetés** : [[Profane Hydra]] 67% (38% V) · [[Lord Dominik's Regards]] 58% (43% V) · [[Infinity Edge]] 50% (67% V) · [[Stormrazor]] 25% (0% V) · [[The Collector]] 25% (33% V) · [[Hexoptics C44]] 25% (67% V) · [[Immortal Shieldbow]] 17% (100% V) · [[Mortal Reminder]] 8% (100% V) · [[Edge of Night]] 8% (0% V) · [[Bloodthirster]] 8% (100% V)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 2 | [[Infinity Edge]] 50% · [[Edge of Night]] 50% | [[Lord Dominik's Regards]] 50% · [[Infinity Edge]] 50% |
+| À égalité | 3 | [[Lord Dominik's Regards]] 100% | [[Infinity Edge]] 100% |
+| Derrière | 5 | [[Lord Dominik's Regards]] 60% · [[Mortal Reminder]] 20% | [[Infinity Edge]] 100% |

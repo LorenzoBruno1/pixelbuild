@@ -85,6 +85,7 @@ La session données produira ces fichiers. En attendant, crée des **données fa
     - Pour chaque objet de `groups[group].items` présent dans `itemRates` : `p = sigmoid(logit(itemRates[item]) + w · z)`, avec `logit` borné à [0,01 ; 0,99].
     - Afficher les objets dont `p - itemRates` vaut au moins +3 points, avec pour raison le trait de plus forte contribution `|w_j · z_j|` et les adversaires qui le portent. Exemple : « Mortal Reminder : 10 % → 30 % of high-elo Jinx vs this comp (4 healers: Aatrox, Vladimir, Soraka, Warwick) ».
     - Remplace à terme `situational[].when`, qui ne teste qu'une condition à la fois.
+  - **Selon l'avance en lane (session données, 2026-11-27)** : `roles.*.gameState` = `{lead: 1000, ahead|even|behind: {secondItem, thirdItem: {games, picks[{item, games, share, winRate}]}}, shifts[{item, slot, aheadShare, behindShare, favoredWhen}]}`. « Devant » = au moins +1000 or face à l'adversaire direct à la minute de l'achat. `vs[championId].byLaneState` = `{ahead?|behind?: {secondItem, games, of}}`, seulement quand l'échantillon suffit. C'est un plan affiché avant la partie (« if your lane goes well → X, if it goes badly → Y »), pas un conseil pendant la partie.
   - Rôle des champions : `web/data/roles.json` (nombre de parties par champion et par poste, tiré de `data/raw` par `web/scripts/role-priors.mjs`). À régénérer quand la collecte grossit.
 - Tous les nombres sont des ratios entre 0 et 1, ou des comptes.
 - Affiche toujours `games` : sous 30 parties, montre un badge « low sample ».

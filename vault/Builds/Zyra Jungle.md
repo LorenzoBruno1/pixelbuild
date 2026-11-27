@@ -2,34 +2,47 @@
 type: build
 champion: "Zyra"
 role: Jungle
-games: 128
-winrate: 0.539
+games: 182
+winrate: 0.549
 patch: "16.23"
 ---
 # Zyra Jungle
 
 Champion : [[Zyra]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
-**128 parties Maître+ · 54% de victoires · 3% des parties**
+**182 parties Maître+ · 55% de victoires · 3% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Liandry's Torment]] | 126 | 98% | 54% |
-| 1er objet : [[Blackfire Torch]] | 2 | 2% | 50% |
-| Core : [[Liandry's Torment]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 24 | 19% | 67% |
-| Core : [[Liandry's Torment]] → [[Rylai's Crystal Scepter]] → [[Zhonya's Hourglass]] | 7 | 6% | 71% |
-| Core : [[Liandry's Torment]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 5 | 4% | 80% |
-| Bottes : [[Sorcerer's Shoes]] | 103 | 80% | 56% |
-| Bottes : [[Ionian Boots of Lucidity]] | 8 | 6% | 38% |
-| Bottes : [[Boots of Swiftness]] | 5 | 4% | 40% |
-| Départ : [[Scorchclaw Pup]] + [[Stealth Ward]] | 49 | 38% | 53% |
-| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 46 | 36% | 54% |
-| Sorts : [[Flash]] + [[Smite]] | 128 | 100% | 54% |
-| Compétences : Q>E>W (QWEQQRQEQEREEWWRWW) | 98 | 77% | 57% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEEREE) | 28 | 22% | 43% |
-| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Cut Down]] · [[Legend Haste]] · Ability Haste, Adaptive Force, Health Scaling | 27 | 21% | 63% |
-| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Legend Haste]] · [[Cut Down]] · Adaptive Force, Move Speed, Health Scaling | 18 | 14% | 67% |
+| 1er objet : [[Liandry's Torment]] | 178 | 98% | 56% |
+| 1er objet : [[Blackfire Torch]] | 3 | 2% | 33% |
+| Core : [[Liandry's Torment]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 34 | 19% | 65% |
+| Core : [[Liandry's Torment]] → [[Rylai's Crystal Scepter]] → [[Zhonya's Hourglass]] | 9 | 5% | 78% |
+| Core : [[Liandry's Torment]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 6 | 3% | 67% |
+| Bottes : [[Sorcerer's Shoes]] | 143 | 79% | 59% |
+| Bottes : [[Boots of Swiftness]] | 12 | 7% | 33% |
+| Bottes : [[Ionian Boots of Lucidity]] | 10 | 6% | 30% |
+| Départ : [[Scorchclaw Pup]] + [[Stealth Ward]] | 67 | 37% | 55% |
+| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 65 | 36% | 57% |
+| Sorts : [[Flash]] + [[Smite]] | 182 | 100% | 55% |
+| Compétences : Q>E>W (QWEQQRQEQEREEWWRWW) | 145 | 80% | 57% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWEE) | 31 | 17% | 45% |
+| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Cut Down]] · [[Legend Haste]] · Ability Haste, Adaptive Force, Health Scaling | 38 | 21% | 63% |
+| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Legend Haste]] · [[Cut Down]] · Adaptive Force, Move Speed, Health Scaling | 22 | 12% | 59% |
 
-**Objets les plus achetés** : [[Liandry's Torment]] 98% (54% V) · [[Shadowflame]] 52% (59% V) · [[Zhonya's Hourglass]] 38% (55% V) · [[Rylai's Crystal Scepter]] 16% (55% V) · [[Rabadon's Deathcap]] 9% (75% V) · [[Blackfire Torch]] 9% (55% V) · [[Void Staff]] 9% (36% V) · [[Cryptbloom]] 6% (38% V) · [[Bloodletter's Curse]] 6% (29% V) · [[Banshee's Veil]] 5% (100% V) · [[Imperial Mandate]] 3% (25% V) · [[Hextech Rocketbelt]] 2% (100% V)
+**Objets les plus achetés** : [[Liandry's Torment]] 98% (55% V) · [[Shadowflame]] 50% (60% V) · [[Zhonya's Hourglass]] 40% (58% V) · [[Rylai's Crystal Scepter]] 17% (58% V) · [[Rabadon's Deathcap]] 9% (75% V) · [[Void Staff]] 9% (44% V) · [[Blackfire Torch]] 7% (46% V) · [[Bloodletter's Curse]] 6% (27% V) · [[Cryptbloom]] 6% (40% V) · [[Banshee's Veil]] 4% (88% V) · [[Imperial Mandate]] 2% (25% V) · [[Hextech Rocketbelt]] 2% (67% V)
 
-**Face à (même poste)** : [[Lee Sin]] 55% (11) · [[Taliyah]] 25% (8) · [[Nocturne]] 57% (7) · [[Nidalee]] 71% (7) · [[Fiddlesticks]] 50% (6) · [[Hecarim]] 67% (6) · [[Talon]] 60% (5) · [[Jayce]] 60% (5) · [[Graves]] 60% (5)
+**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
+- [[Zhonya's Hourglass]] si ≥ 3 AD ennemis : vs physical damage, 43 parties, 63% V, ×1.5 plus souvent
+
+**Face à (même poste)** : [[Lee Sin]] 57% (14) · [[Hecarim]] 40% (10) · [[Taliyah]] 20% (10) · [[Nocturne]] 62% (8) · [[Nidalee]] 62% (8) · [[Graves]] 75% (8) · [[Talon]] 67% (6) · [[Jayce]] 67% (6) · [[Fiddlesticks]] 50% (6) · [[Jarvan IV]] 33% (6)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 51 | [[Shadowflame]] 55% · [[Zhonya's Hourglass]] 16% | [[Zhonya's Hourglass]] 48% · [[Shadowflame]] 18% |
+| À égalité | 71 | [[Shadowflame]] 59% · [[Rylai's Crystal Scepter]] 20% | [[Zhonya's Hourglass]] 48% · [[Cryptbloom]] 9% |
+| Derrière | 28 | [[Shadowflame]] 39% · [[Zhonya's Hourglass]] 18% | [[Zhonya's Hourglass]] 46% · [[Rylai's Crystal Scepter]] 12% |
+- [[Shadowflame]] en 2e objet : 55% quand devant, 39% quand derrière → plutôt **devant**
+- [[Shadowflame]] en 3e objet : 18% quand devant, 4% quand derrière → plutôt **devant**
+- [[Rabadon's Deathcap]] en 3e objet : 15% quand devant, 4% quand derrière → plutôt **devant**

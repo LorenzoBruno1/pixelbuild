@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 203 apparitions : **89% de dégâts magiques**, soins 144/min, contrôle 1.5 s/min, encaisse 1093/min.
+Mesuré sur 267 apparitions : **89% de dégâts magiques**, soins 140/min, contrôle 1.5 s/min, encaisse 1094/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -98,10 +98,10 @@ This Ability can be prepared in secret if Neeko is disguised. {{ delaybeforepass
 - Valeurs : `Damage` 150 / 350 / 550 · `Duration` 2.5 · `StunDuration` 0.75 · `ShieldAmount` 75 / 100 / 125 · `ShieldDuration` 2 · `DelayUntilReveal` 1.25 · `DelayUntilExplosion` 0.6 · `ShieldPerChampion` 40 / 60 / 80 · `SlowAmount` 40 · `DelayBeforePassiveRemoval` 0.5
 
 ## Builds observés (haut niveau)
-Source : 131 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 191 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Neeko Support]] : 112 parties · 53% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Neeko Mid]] : 19 parties · 58% de victoires · 1er objet [[Hextech Rocketbelt]] ⚠️ petit échantillon
+- [[Neeko Support]] : 167 parties · 50% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Neeko Mid]] : 24 parties · 54% de victoires · 1er objet [[Hextech Rocketbelt]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

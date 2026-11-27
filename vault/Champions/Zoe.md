@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 359 apparitions : **89% de dégâts magiques**, soins 112/min, contrôle 1.3 s/min, encaisse 912/min.
+Mesuré sur 501 apparitions : **90% de dégâts magiques**, soins 111/min, contrôle 1.4 s/min, encaisse 933/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -98,11 +98,12 @@ Blink to a nearby position for 1 second. Then blink back.
 - **Portée** : 575
 
 ## Builds observés (haut niveau)
-Source : 253 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 401 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Zoe Mid]] : 151 parties · 54% de victoires · 1er objet [[Luden's Echo]]
-- [[Zoe Support]] : 69 parties · 55% de victoires · 1er objet [[Imperial Mandate]]
-- [[Zoe Top]] : 33 parties · 36% de victoires · 1er objet [[Blackfire Torch]]
+- [[Zoe Mid]] : 245 parties · 53% de victoires · 1er objet [[Luden's Echo]]
+- [[Zoe Support]] : 102 parties · 57% de victoires · 1er objet [[Imperial Mandate]]
+- [[Zoe Top]] : 42 parties · 40% de victoires · 1er objet [[Blackfire Torch]]
+- [[Zoe ADC]] : 12 parties · 75% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

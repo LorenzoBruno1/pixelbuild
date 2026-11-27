@@ -16,7 +16,7 @@ difficulty: 10
 Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 621 apparitions : **2% de dégâts magiques**, soins 281/min, contrôle 0.4 s/min, encaisse 2180/min.
+Mesuré sur 823 apparitions : **2% de dégâts magiques**, soins 279/min, contrôle 0.4 s/min, encaisse 2195/min.
 Profils : [[Profil AD]] · [[Profil Tank]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -105,11 +105,11 @@ Active: Ambessa becomes Unstoppable and blinks to the farthest enemy champion in
 - Valeurs : `Damage` 150 / 250 / 350 · `ADRatio` 0.8 · `Suppress_Duration` 0.75 · `Stun_Duration` 0.4 · `Armor_Penetration` 0.1 / 0.2 / 0.3 · `Omnivamp` 0.15 / 0.175 / 0.2 · `Omnivamp_LifeStealScaling` 0.5 · `Omnivamp_MinionMod` 0.25 · `Omnivamp_MonsterMod` 0.25
 
 ## Builds observés (haut niveau)
-Source : 437 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 638 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Ambessa Top]] : 330 parties · 48% de victoires · 1er objet [[Eclipse]]
-- [[Ambessa Jungle]] : 83 parties · 49% de victoires · 1er objet [[Profane Hydra]]
-- [[Ambessa Mid]] : 24 parties · 46% de victoires · 1er objet [[Eclipse]] ⚠️ petit échantillon
+- [[Ambessa Top]] : 479 parties · 49% de victoires · 1er objet [[Eclipse]]
+- [[Ambessa Jungle]] : 113 parties · 47% de victoires · 1er objet [[Profane Hydra]]
+- [[Ambessa Mid]] : 46 parties · 52% de victoires · 1er objet [[Eclipse]]
 
 ## Conseils
 **Avec :**

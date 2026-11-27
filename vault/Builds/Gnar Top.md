@@ -2,42 +2,61 @@
 type: build
 champion: "Gnar"
 role: Top
-games: 196
-winrate: 0.464
+games: 315
+winrate: 0.505
 patch: "16.23"
 ---
 # Gnar Top
 
 Champion : [[Gnar]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**196 parties Maître+ · 46% de victoires · 5% des parties**
+**315 parties Maître+ · 50% de victoires · 5% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Trinity Force]] | 183 | 93% | 48% |
-| 1er objet : [[Black Cleaver]] | 2 | 1% | 50% |
-| 1er objet : [[Wit's End]] | 2 | 1% | 50% |
-| Core : [[Trinity Force]] → [[Sterak's Gage]] → [[Black Cleaver]] | 25 | 13% | 48% |
-| Core : [[Trinity Force]] → [[Sterak's Gage]] → [[Wit's End]] | 11 | 6% | 55% |
-| Core : [[Trinity Force]] → [[Black Cleaver]] → [[Randuin's Omen]] | 10 | 5% | 50% |
-| Bottes : [[Plated Steelcaps]] | 131 | 67% | 48% |
-| Bottes : [[Mercury's Treads]] | 47 | 24% | 43% |
-| Bottes : [[Boots of Swiftness]] | 11 | 6% | 55% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 48 | 24% | 54% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 37 | 19% | 32% |
-| Sorts : [[Flash]] + [[Teleport]] | 138 | 70% | 44% |
-| Sorts : [[Exhaust]] + [[Flash]] | 37 | 19% | 51% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEEREE) | 193 | 98% | 47% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 3 | 2% | 33% |
-| Runes : [[Fleet Footwork]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health Scaling | 29 | 15% | 45% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health Scaling | 27 | 14% | 41% |
+| 1er objet : [[Trinity Force]] | 287 | 91% | 51% |
+| 1er objet : [[Black Cleaver]] | 9 | 3% | 44% |
+| 1er objet : [[Wit's End]] | 5 | 2% | 60% |
+| Core : [[Trinity Force]] → [[Sterak's Gage]] → [[Black Cleaver]] | 39 | 12% | 49% |
+| Core : [[Trinity Force]] → [[Black Cleaver]] → [[Wit's End]] | 21 | 7% | 57% |
+| Core : [[Trinity Force]] → [[Sterak's Gage]] → [[Wit's End]] | 20 | 6% | 60% |
+| Bottes : [[Plated Steelcaps]] | 202 | 64% | 50% |
+| Bottes : [[Mercury's Treads]] | 86 | 27% | 52% |
+| Bottes : [[Boots of Swiftness]] | 15 | 5% | 53% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] | 76 | 24% | 41% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 68 | 22% | 52% |
+| Sorts : [[Flash]] + [[Teleport]] | 226 | 72% | 50% |
+| Sorts : [[Exhaust]] + [[Flash]] | 51 | 16% | 49% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWEEREE) | 311 | 99% | 50% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 3 | 1% | 33% |
+| Runes : [[Fleet Footwork]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health Scaling | 52 | 16% | 52% |
+| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health Scaling | 49 | 16% | 49% |
 
-**Objets les plus achetés** : [[Trinity Force]] 94% (48% V) · [[Sterak's Gage]] 43% (54% V) · [[Black Cleaver]] 40% (48% V) · [[Wit's End]] 19% (55% V) · [[Randuin's Omen]] 17% (56% V) · [[Jak'Sho, The Protean]] 9% (56% V) · [[Force of Nature]] 5% (78% V) · [[Hullbreaker]] 4% (75% V) · [[Kaenic Rookern]] 4% (57% V) · [[Thornmail]] 2% (67% V) · [[Guardian Angel]] 1% (0% V) · [[Terminus]] 1% (50% V)
+**Objets les plus achetés** : [[Trinity Force]] 93% (52% V) · [[Black Cleaver]] 44% (51% V) · [[Sterak's Gage]] 42% (55% V) · [[Wit's End]] 22% (57% V) · [[Randuin's Omen]] 19% (53% V) · [[Jak'Sho, The Protean]] 7% (52% V) · [[Hullbreaker]] 4% (64% V) · [[Force of Nature]] 3% (80% V) · [[Kaenic Rookern]] 3% (67% V) · [[Thornmail]] 2% (88% V) · [[Chempunk Chainsword]] 1% (75% V) · [[Guardian Angel]] 1% (0% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Wit's End]] si ≥ 3 AP ennemis : vs magic damage, 24 parties, 50% V, ×2.6 plus souvent
-- [[Randuin's Omen]] si ≥ 3 AD ennemis : vs physical damage, 25 parties, 52% V, ×2.3 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 31 parties, 32% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 87 parties, 48% V
+- [[Wit's End]] si ≥ 3 AP ennemis : vs magic damage, 48 parties, 58% V, ×2.8 plus souvent
+- [[Randuin's Omen]] si ≥ 3 AD ennemis : vs physical damage, 42 parties, 52% V, ×2.2 plus souvent
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 62 parties, 47% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 133 parties, 50% V
+- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 14 parties, 57% V
 
-**Face à (même poste)** : [[Ambessa]] 50% (14) · [[Irelia]] 30% (10) · [[K'Sante]] 60% (10) · [[Olaf]] 12% (8) · [[Jayce]] 25% (8) · [[Malphite]] 29% (7) · [[Yasuo]] 17% (6) · [[Camille]] 67% (6) · [[Renekton]] 60% (5) · [[Nasus]] 60% (5)
+**Face à (même poste)** : [[Ambessa]] 55% (20) · [[Malphite]] 53% (17) · [[Jayce]] 38% (16) · [[Irelia]] 36% (14) · [[K'Sante]] 64% (14) · [[Olaf]] 20% (10) · [[Renekton]] 56% (9) · [[Darius]] 78% (9) · [[Urgot]] 56% (9) · [[Yone]] 62% (8)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Ambessa]] : devant → [[Black Cleaver]] (4/10)
+- vs [[Irelia]] : devant → [[Black Cleaver]] (3/6)
+- vs [[K'Sante]] : devant → [[Black Cleaver]] (5/7)
+- vs [[Urgot]] : derrière → [[Black Cleaver]] (5/5)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 121 | [[Black Cleaver]] 51% · [[Sterak's Gage]] 31% | [[Sterak's Gage]] 28% · [[Wit's End]] 28% |
+| À égalité | 75 | [[Black Cleaver]] 47% · [[Sterak's Gage]] 31% | [[Wit's End]] 30% · [[Sterak's Gage]] 30% |
+| Derrière | 60 | [[Sterak's Gage]] 43% · [[Black Cleaver]] 32% | [[Randuin's Omen]] 42% · [[Sterak's Gage]] 17% |
+- [[Randuin's Omen]] en 3e objet : 21% quand devant, 42% quand derrière → plutôt **derrière**
+- [[Wit's End]] en 3e objet : 28% quand devant, 8% quand derrière → plutôt **devant**
+- [[Black Cleaver]] en 2e objet : 51% quand devant, 32% quand derrière → plutôt **devant**
+- [[Sterak's Gage]] en 2e objet : 31% quand devant, 43% quand derrière → plutôt **derrière**
+- [[Sterak's Gage]] en 3e objet : 28% quand devant, 17% quand derrière → plutôt **devant**

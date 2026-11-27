@@ -16,7 +16,7 @@ difficulty: 2
 Classes : [[Classe Assassin]] · [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 425 apparitions : **2% de dégâts magiques**, soins 422/min, contrôle 0.3 s/min, encaisse 1634/min.
+Mesuré sur 566 apparitions : **2% de dégâts magiques**, soins 425/min, contrôle 0.3 s/min, encaisse 1652/min.
 Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -118,10 +118,11 @@ If Naafiri scores a Takedown within {{ takedownwindow }} seconds she reveals nea
 - Valeurs : `BaseDamage` 125 / 200 / 275 · `DashSpeed` 1800 · `SlowDuration` 0.25 · `SlowPercent` -0.99 · `PackmateModifier` 0.1 · `FailCastCDRefund` 0.5 · `ShredDuration` 3 · `TakedownWindow` 7 · `RecastWindow` 12 · `ShieldDuration` 3 · `ShieldSize` 100 / 150 / 200 · `VisionDuration` 4 · `VisionPulseDuration` 1 · `VisionRadius` 2100 · `WRefreshOnCast` 1.75
 
 ## Builds observés (haut niveau)
-Source : 272 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 416 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Naafiri Jungle]] : 244 parties · 46% de victoires · 1er objet [[Voltaic Cyclosword]]
-- [[Naafiri Mid]] : 28 parties · 50% de victoires · 1er objet [[Voltaic Cyclosword]] ⚠️ petit échantillon
+- [[Naafiri Jungle]] : 360 parties · 49% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Naafiri Mid]] : 43 parties · 49% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Naafiri Top]] : 13 parties · 31% de victoires · 1er objet [[Eclipse]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

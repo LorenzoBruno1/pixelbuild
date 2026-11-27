@@ -16,7 +16,7 @@ difficulty: 9
 Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 167 apparitions : **98% de dégâts magiques**, soins 471/min, contrôle 1.8 s/min, encaisse 1540/min.
+Mesuré sur 254 apparitions : **98% de dégâts magiques**, soins 438/min, contrôle 1.8 s/min, encaisse 1525/min.
 Profils : [[Profil AP]] · [[Profil Healer]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -95,10 +95,10 @@ A murder of crows flock wildly around Fiddlesticks, dealing damage per second to
 - Valeurs : `DamagePerSecond` 150 / 250 / 350 · `APRatio` 0.5 · `Duration` 5 · `ChannelTime` 1.5
 
 ## Builds observés (haut niveau)
-Source : 100 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 181 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Fiddlesticks Jungle]] : 85 parties · 59% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Fiddlesticks Support]] : 15 parties · 33% de victoires · 1er objet [[Malignance]] ⚠️ petit échantillon
+- [[Fiddlesticks Jungle]] : 132 parties · 55% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Fiddlesticks Support]] : 49 parties · 41% de victoires · 1er objet [[Malignance]]
 
 ## Conseils
 **Avec :**

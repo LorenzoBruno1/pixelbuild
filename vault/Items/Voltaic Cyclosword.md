@@ -23,23 +23,21 @@ Your Energized Attack deals % target's Current Health as bonus physical damage a
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Qiyana Jungle]] : acheté dans 92% des parties (345), 48% de victoires
-- [[Naafiri Jungle]] : acheté dans 90% des parties (219), 48% de victoires
-- [[Zed Mid]] : acheté dans 87% des parties (213), 49% de victoires
-- [[Kha'Zix Jungle]] : acheté dans 72% des parties (195), 58% de victoires
-- [[Jayce Jungle]] : acheté dans 96% des parties (195), 44% de victoires
-- [[Talon Jungle]] : acheté dans 59% des parties (154), 55% de victoires
-- [[Lee Sin Jungle]] : acheté dans 21% des parties (150), 51% de victoires
-- [[Jayce Top]] : acheté dans 32% des parties (123), 55% de victoires
-- [[Jarvan IV Jungle]] : acheté dans 23% des parties (87), 56% de victoires
-- [[Kayn Jungle]] : acheté dans 75% des parties (86), 54% de victoires
-- [[Qiyana Mid]] : acheté dans 60% des parties (64), 53% de victoires
-- [[Pantheon Top]] : acheté dans 38% des parties (63), 51% de victoires
+- [[Qiyana Jungle]] : acheté dans 91% des parties (555), 48% de victoires
+- [[Zed Mid]] : acheté dans 88% des parties (385), 52% de victoires
+- [[Naafiri Jungle]] : acheté dans 89% des parties (319), 50% de victoires
+- [[Jayce Jungle]] : acheté dans 96% des parties (292), 46% de victoires
+- [[Kha'Zix Jungle]] : acheté dans 73% des parties (287), 58% de victoires
+- [[Talon Jungle]] : acheté dans 60% des parties (265), 57% de victoires
+- [[Lee Sin Jungle]] : acheté dans 21% des parties (238), 50% de victoires
+- [[Jayce Top]] : acheté dans 37% des parties (219), 52% de victoires
+- [[Kayn Jungle]] : acheté dans 77% des parties (188), 53% de victoires
+- [[Jarvan IV Jungle]] : acheté dans 26% des parties (151), 52% de victoires
+- [[Qiyana Mid]] : acheté dans 66% des parties (118), 54% de victoires
+- [[Zed Jungle]] : acheté dans 92% des parties (112), 47% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Ambessa Jungle]] si ≥ 3 AD (17 parties)
-- [[Ambessa Jungle]] si ≥ 2 assassins (15 parties)
-- [[Varus ADC]] si ≥ 3 AP (8 parties)
-- [[Aatrox Top]] si ≥ 3 AD (19 parties)
-- [[Pantheon Jungle]] si ≥ 2 assassins (8 parties)
-- [[Pantheon Support]] si ≥ 3 AP (15 parties)
+- [[Ambessa Jungle]] si ≥ 3 AD (24 parties)
+- [[Pantheon Support]] si ≥ 3 AP (23 parties)
+- [[Pantheon Jungle]] si ≥ 3 AD (10 parties)
+- [[Pantheon Jungle]] si ≥ 2 assassins (12 parties)

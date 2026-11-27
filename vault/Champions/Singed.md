@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Tank]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 205 apparitions : **95% de dégâts magiques**, soins 194/min, contrôle 1.3 s/min, encaisse 2004/min.
+Mesuré sur 265 apparitions : **95% de dégâts magiques**, soins 193/min, contrôle 1.3 s/min, encaisse 2032/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -87,10 +87,11 @@ Singed drinks a potent brew of chemicals, granting him increased combat stats, a
 - Valeurs : `StatAmount` 25 / 55 / 85 · `Duration` 25 · `GrievousAmount` 0.4 · `GrievousDuration` 1
 
 ## Builds observés (haut niveau)
-Source : 121 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 186 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Singed Top]] : 110 parties · 54% de victoires · 1er objet [[Liandry's Torment]]
-- [[Singed Mid]] : 11 parties · 73% de victoires · 1er objet [[Liandry's Torment]] ⚠️ petit échantillon
+- [[Singed Top]] : 157 parties · 55% de victoires · 1er objet [[Liandry's Torment]]
+- [[Singed Mid]] : 19 parties · 74% de victoires · 1er objet [[Liandry's Torment]] ⚠️ petit échantillon
+- [[Singed Support]] : 10 parties · 60% de victoires · 1er objet [[Rylai's Crystal Scepter]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

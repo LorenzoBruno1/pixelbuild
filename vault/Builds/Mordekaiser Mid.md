@@ -31,3 +31,10 @@ Champion : [[Mordekaiser]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 | Runes : [[Stormraider's Surge]] · [[Nimbus Cloak]] · [[Transcendence]] · [[Scorch]] / [[Shield Bash]] · [[Bone Plating]] · Adaptive Force, Adaptive Force, Health | 2 | 14% | 50% |
 
 **Objets les plus achetés** : [[Dusk and Dawn]] 100% (50% V) · [[Hextech Rocketbelt]] 50% (29% V) · [[Zhonya's Hourglass]] 50% (57% V) · [[Riftmaker]] 21% (67% V) · [[Rylai's Crystal Scepter]] 7% (0% V) · [[Force of Nature]] 7% (0% V)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 1 | [[Dusk and Dawn]] 100% | [[Zhonya's Hourglass]] 100% |
+| À égalité | 6 | [[Zhonya's Hourglass]] 33% · [[Rylai's Crystal Scepter]] 17% | [[Zhonya's Hourglass]] 67% · [[Force of Nature]] 33% |
+| Derrière | 5 | [[Hextech Rocketbelt]] 60% · [[Dusk and Dawn]] 20% | [[Zhonya's Hourglass]] 67% · [[Riftmaker]] 33% |

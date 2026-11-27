@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 567 apparitions : **4% de dégâts magiques**, soins 171/min, contrôle 0.3 s/min, encaisse 1279/min.
+Mesuré sur 850 apparitions : **4% de dégâts magiques**, soins 172/min, contrôle 0.3 s/min, encaisse 1277/min.
 Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -101,11 +101,12 @@ The dash leaves a Shadow behind for {{ rshadowdurationdisplayed }} seconds. Zed 
 - Valeurs : `RDamageAmp` 0.25 / 0.4 / 0.55 · `RReactivateCD` 0.5 · `RShadowDurationDisplayed` 7.5 · `RDeathMarkDuration` 3 · `RCanSwapBuffDuration` 7.5 · `RGhostedDuration` 4 · `RVisionDuration` 0.5
 
 ## Builds observés (haut niveau)
-Source : 349 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 640 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Zed Mid]] : 244 parties · 46% de victoires · 1er objet [[Voltaic Cyclosword]]
-- [[Zed Jungle]] : 64 parties · 44% de victoires · 1er objet [[Voltaic Cyclosword]]
-- [[Zed Top]] : 41 parties · 58% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Zed Mid]] : 439 parties · 49% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Zed Jungle]] : 122 parties · 45% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Zed Top]] : 64 parties · 55% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Zed ADC]] : 15 parties · 67% de victoires · 1er objet [[Voltaic Cyclosword]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

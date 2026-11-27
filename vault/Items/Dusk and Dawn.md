@@ -21,20 +21,21 @@ After using an Ability, your next Attack deals  bonus magic damage and heals you
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Ekko Mid]] : acheté dans 89% des parties (226), 57% de victoires
-- [[Ekko Jungle]] : acheté dans 91% des parties (81), 53% de victoires
-- [[Mordekaiser Top]] : acheté dans 55% des parties (81), 58% de victoires
-- [[Gwen Top]] : acheté dans 76% des parties (80), 48% de victoires
-- [[Diana Jungle]] : acheté dans 67% des parties (66), 53% de victoires
-- [[Kog'Maw ADC]] : acheté dans 49% des parties (53), 49% de victoires
-- [[Kayle Top]] : acheté dans 73% des parties (49), 61% de victoires
-- [[Shen Top]] : acheté dans 38% des parties (42), 62% de victoires
-- [[Volibear Top]] : acheté dans 42% des parties (42), 50% de victoires
-- [[Shyvana Jungle]] : acheté dans 33% des parties (37), 38% de victoires
-- [[Jax Top]] : acheté dans 13% des parties (31), 68% de victoires
-- [[Ekko ADC]] : acheté dans 100% des parties (29), 55% de victoires
+- [[Ekko Mid]] : acheté dans 88% des parties (330), 57% de victoires
+- [[Ekko Jungle]] : acheté dans 92% des parties (173), 49% de victoires
+- [[Diana Jungle]] : acheté dans 72% des parties (118), 52% de victoires
+- [[Gwen Top]] : acheté dans 73% des parties (118), 48% de victoires
+- [[Mordekaiser Top]] : acheté dans 48% des parties (107), 57% de victoires
+- [[Kayle Top]] : acheté dans 73% des parties (98), 55% de victoires
+- [[Volibear Top]] : acheté dans 35% des parties (85), 51% de victoires
+- [[Shen Top]] : acheté dans 43% des parties (82), 51% de victoires
+- [[Kog'Maw ADC]] : acheté dans 39% des parties (70), 49% de victoires
+- [[Kayle Mid]] : acheté dans 83% des parties (69), 61% de victoires
+- [[Tahm Kench Support]] : acheté dans 37% des parties (64), 53% de victoires
+- [[Shyvana Jungle]] : acheté dans 34% des parties (53), 38% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Shen Top]] si ≥ 3 AP (24 parties)
-- [[Kayle Mid]] si ≥ 2 tanks (12 parties)
-- [[Jax Top]] si ≥ 2 tanks (18 parties)
+- [[Malphite Jungle]] si ≥ 2 tanks (8 parties)
+- [[Volibear Jungle]] si ≥ 2 assassins (8 parties)
+- [[Azir Mid]] si ≥ 2 assassins (18 parties)
+- [[Azir Mid]] si ≥ 3 AP (14 parties)

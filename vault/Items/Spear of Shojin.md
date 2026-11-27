@@ -22,20 +22,20 @@ Dealing damage with Abilities increases your Champion's Ability and Passive dama
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Ezreal ADC]] : acheté dans 40% des parties (284), 54% de victoires
-- [[Hecarim Jungle]] : acheté dans 76% des parties (182), 53% de victoires
-- [[Ambessa Top]] : acheté dans 32% des parties (106), 45% de victoires
-- [[Udyr Jungle]] : acheté dans 76% des parties (87), 41% de victoires
-- [[Rek'Sai Jungle]] : acheté dans 64% des parties (86), 48% de victoires
-- [[Aatrox Top]] : acheté dans 38% des parties (66), 61% de victoires
-- [[Shyvana Jungle]] : acheté dans 46% des parties (52), 42% de victoires
-- [[Smolder ADC]] : acheté dans 39% des parties (44), 61% de victoires
-- [[Naafiri Jungle]] : acheté dans 17% des parties (42), 48% de victoires
-- [[Yorick Top]] : acheté dans 20% des parties (32), 53% de victoires
-- [[Renekton Top]] : acheté dans 13% des parties (27), 41% de victoires
-- [[Camille Top]] : acheté dans 10% des parties (22), 73% de victoires
+- [[Ezreal ADC]] : acheté dans 40% des parties (470), 53% de victoires
+- [[Hecarim Jungle]] : acheté dans 75% des parties (334), 53% de victoires
+- [[Ambessa Top]] : acheté dans 31% des parties (150), 46% de victoires
+- [[Aatrox Top]] : acheté dans 42% des parties (136), 51% de victoires
+- [[Rek'Sai Jungle]] : acheté dans 66% des parties (122), 48% de victoires
+- [[Udyr Jungle]] : acheté dans 63% des parties (109), 42% de victoires
+- [[Smolder ADC]] : acheté dans 43% des parties (87), 59% de victoires
+- [[Shyvana Jungle]] : acheté dans 49% des parties (78), 47% de victoires
+- [[Renekton Top]] : acheté dans 16% des parties (61), 39% de victoires
+- [[Naafiri Jungle]] : acheté dans 16% des parties (56), 55% de victoires
+- [[Yorick Top]] : acheté dans 23% des parties (50), 48% de victoires
+- [[Darius Top]] : acheté dans 12% des parties (41), 54% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Naafiri Jungle]] si ≥ 2 healers (20 parties)
-- [[Naafiri Jungle]] si ≥ 3 AP (22 parties)
-- [[Renekton Top]] si ≥ 3 AD (20 parties)
+- [[Darius Top]] si ≥ 2 tanks (30 parties)
+- [[Naafiri Jungle]] si ≥ 2 healers (24 parties)
+- [[Renekton Top]] si ≥ 3 AD (43 parties)

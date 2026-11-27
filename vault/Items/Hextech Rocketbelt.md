@@ -20,26 +20,32 @@ Dash in target direction, unleashing missiles that deal magic damage.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Sylas Mid]] : acheté dans 80% des parties (220), 43% de victoires
-- [[Sylas Jungle]] : acheté dans 81% des parties (181), 51% de victoires
-- [[Galio Mid]] : acheté dans 43% des parties (111), 53% de victoires
-- [[Nidalee Jungle]] : acheté dans 43% des parties (109), 61% de victoires
-- [[Neeko Support]] : acheté dans 96% des parties (108), 53% de victoires
-- [[Syndra Mid]] : acheté dans 23% des parties (105), 53% de victoires
-- [[Orianna Mid]] : acheté dans 37% des parties (96), 58% de victoires
-- [[Cho'Gath Jungle]] : acheté dans 38% des parties (73), 48% de victoires
-- [[Viktor Mid]] : acheté dans 23% des parties (67), 57% de victoires
-- [[Kennen Top]] : acheté dans 64% des parties (63), 41% de victoires
-- [[Annie Mid]] : acheté dans 48% des parties (57), 61% de victoires
-- [[Zac Jungle]] : acheté dans 58% des parties (55), 56% de victoires
+- [[Sylas Mid]] : acheté dans 80% des parties (360), 44% de victoires
+- [[Sylas Jungle]] : acheté dans 82% des parties (280), 52% de victoires
+- [[Galio Mid]] : acheté dans 44% des parties (192), 55% de victoires
+- [[Syndra Mid]] : acheté dans 24% des parties (175), 49% de victoires
+- [[Nidalee Jungle]] : acheté dans 43% des parties (162), 60% de victoires
+- [[Neeko Support]] : acheté dans 94% des parties (157), 52% de victoires
+- [[Kennen Top]] : acheté dans 67% des parties (144), 49% de victoires
+- [[Orianna Mid]] : acheté dans 34% des parties (134), 59% de victoires
+- [[Viktor Mid]] : acheté dans 25% des parties (114), 52% de victoires
+- [[Nunu & Willump Jungle]] : acheté dans 49% des parties (107), 46% de victoires
+- [[Cho'Gath Jungle]] : acheté dans 36% des parties (103), 52% de victoires
+- [[Sylas Support]] : acheté dans 88% des parties (79), 43% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Hwei Mid]] si ≥ 2 assassins (9 parties)
-- [[Hwei Mid]] si ≥ 3 AD (8 parties)
-- [[Cho'Gath Top]] si ≥ 3 AP (23 parties)
-- [[Annie Support]] si ≥ 3 AD (8 parties)
-- [[Annie Top]] si ≥ 2 assassins (12 parties)
-- [[Mordekaiser Top]] si ≥ 2 healers (9 parties)
-- [[Viktor ADC]] si ≥ 2 assassins (14 parties)
-- [[Viktor ADC]] si ≥ 3 AD (12 parties)
-- [[Lissandra Mid]] si ≥ 3 AP (20 parties)
+- [[Hwei Mid]] si ≥ 3 AD (15 parties)
+- [[Hwei Mid]] si ≥ 2 healers (11 parties)
+- [[Hwei ADC]] si ≥ 3 AD (8 parties)
+- [[Vladimir Top]] si ≥ 2 tanks (8 parties)
+- [[Cho'Gath Top]] si ≥ 3 AP (40 parties)
+- [[Annie Top]] si ≥ 2 assassins (14 parties)
+- [[Annie Top]] si ≥ 3 AD (12 parties)
+- [[Syndra ADC]] si ≥ 3 AP (9 parties)
+- [[Syndra ADC]] si ≥ 2 tanks (9 parties)
+- [[Twisted Fate Mid]] si ≥ 2 assassins (38 parties)
+- [[Rumble Top]] si ≥ 2 assassins (23 parties)
+- [[Viktor ADC]] si ≥ 3 AD (22 parties)
+- [[Taliyah ADC]] si ≥ 2 assassins (10 parties)
+- [[Fiddlesticks Support]] si ≥ 3 AD (11 parties)
+- [[Fiddlesticks Support]] si ≥ 2 assassins (10 parties)

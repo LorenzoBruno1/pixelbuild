@@ -21,19 +21,18 @@ Restore 150 - 350 Health to allied units and deal 10% max Health true damage to 
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Janna Support]] : acheté dans 31% des parties (75), 55% de victoires
-- [[Karma Support]] : acheté dans 16% des parties (59), 48% de victoires
-- [[Lulu Support]] : acheté dans 9% des parties (49), 49% de victoires
-- [[Soraka Support]] : acheté dans 32% des parties (40), 57% de victoires
-- [[Nami Support]] : acheté dans 11% des parties (38), 60% de victoires
-- [[Ivern Jungle]] : acheté dans 44% des parties (37), 51% de victoires
-- [[Bard Support]] : acheté dans 4% des parties (12), 83% de victoires
-- [[Milio Support]] : acheté dans 9% des parties (12), 25% de victoires
-- [[Seraphine Support]] : acheté dans 5% des parties (10), 60% de victoires
-- [[Rakan Support]] : acheté dans 3% des parties (8), 88% de victoires
-- [[Zilean Support]] : acheté dans 7% des parties (7), 29% de victoires
-- [[Morgana Support]] : acheté dans 7% des parties (6), 67% de victoires
+- [[Janna Support]] : acheté dans 31% des parties (120), 54% de victoires
+- [[Karma Support]] : acheté dans 16% des parties (104), 49% de victoires
+- [[Lulu Support]] : acheté dans 9% des parties (88), 52% de victoires
+- [[Soraka Support]] : acheté dans 37% des parties (82), 60% de victoires
+- [[Nami Support]] : acheté dans 11% des parties (64), 47% de victoires
+- [[Ivern Jungle]] : acheté dans 30% des parties (52), 56% de victoires
+- [[Bard Support]] : acheté dans 4% des parties (21), 71% de victoires
+- [[Milio Support]] : acheté dans 7% des parties (19), 53% de victoires
+- [[Seraphine Support]] : acheté dans 4% des parties (13), 54% de victoires
+- [[Morgana Support]] : acheté dans 9% des parties (13), 77% de victoires
+- [[Rakan Support]] : acheté dans 3% des parties (13), 69% de victoires
+- [[Yuumi Support]] : acheté dans 4% des parties (10), 10% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Karma Support]] si ≥ 2 assassins (34 parties)
-- [[Soraka Support]] si ≥ 2 assassins (25 parties)
+- [[Karma Support]] si ≥ 2 assassins (64 parties)

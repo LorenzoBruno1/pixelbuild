@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 792 apparitions : **96% de dégâts magiques**, soins 78/min, contrôle 1.4 s/min, encaisse 953/min.
+Mesuré sur 1085 apparitions : **96% de dégâts magiques**, soins 78/min, contrôle 1.4 s/min, encaisse 956/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -111,11 +111,12 @@ Syndra draws on her full cataclysmic power, launching the 3 Dark Spheres orbitin
 - Valeurs : `DamagePerSphere` 80 / 120 / 160 · `MaxSpheresToUse` 7 · `UpgradeExecuteThreshold` 0.15 · `QHastePerRank` 10 · `TOOLTIPONLYTotalQHaste` 10 / 20 / 30 · `MinSpheresToUse` 3 · `APRatio` 0.2
 
 ## Builds observés (haut niveau)
-Source : 536 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 837 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Syndra Mid]] : 456 parties · 50% de victoires · 1er objet [[Blackfire Torch]]
-- [[Syndra ADC]] : 68 parties · 52% de victoires · 1er objet [[Blackfire Torch]]
-- [[Syndra Top]] : 12 parties · 58% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
+- [[Syndra Mid]] : 716 parties · 47% de victoires · 1er objet [[Blackfire Torch]]
+- [[Syndra ADC]] : 92 parties · 44% de victoires · 1er objet [[Blackfire Torch]]
+- [[Syndra Top]] : 17 parties · 59% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
+- [[Syndra Support]] : 12 parties · 58% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

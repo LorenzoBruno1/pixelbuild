@@ -1,20 +1,20 @@
 {
  "patch": "16.23",
  "patches": {
-  "16.23": 2968,
+  "16.23": 3930,
+  "16.22": 3841,
+  "16.21": 1134,
   "16.19": 41,
-  "16.21": 782,
   "16.17": 18,
-  "16.22": 2585,
   "16.18": 26,
   "16.20": 23
  },
  "champion": "Kalista",
  "roles": {
-  "MIDDLE": {
-   "games": 15,
-   "winRate": 0.6,
-   "pickRate": 0.004,
+  "BOTTOM": {
+   "games": 471,
+   "winRate": 0.512,
+   "pickRate": 0.07,
    "starter": [
     {
      "items": [
@@ -23,9 +23,9 @@
       2003,
       3340
      ],
-     "games": 8,
-     "winRate": 0.5,
-     "share": 0.533
+     "games": 207,
+     "winRate": 0.527,
+     "share": 0.439
     },
     {
      "items": [
@@ -33,38 +33,51 @@
       2003,
       2003
      ],
-     "games": 5,
-     "winRate": 1.0,
-     "share": 0.333
+     "games": 206,
+     "winRate": 0.485,
+     "share": 0.437
     },
     {
      "items": [
-      1055,
-      2003
+      1086,
+      2003,
+      2003,
+      3340,
+      3364
      ],
-     "games": 2,
-     "winRate": 0.0,
-     "share": 0.133
+     "games": 9,
+     "winRate": 0.667,
+     "share": 0.019
     }
    ],
    "boots": [
     {
-     "item": 3006,
-     "games": 6,
-     "winRate": 0.5,
-     "share": 0.4
-    },
-    {
      "item": 3008,
-     "games": 3,
-     "winRate": 0.333,
-     "share": 0.2
+     "games": 357,
+     "winRate": 0.515,
+     "share": 0.758
     },
     {
-     "item": 3111,
-     "games": 3,
-     "winRate": 1.0,
-     "share": 0.2
+     "item": 3006,
+     "games": 63,
+     "winRate": 0.651,
+     "share": 0.134
+    },
+    {
+     "item": 3047,
+     "games": 28,
+     "winRate": 0.464,
+     "share": 0.059
+    },
+    {
+     "item": 3006,
+     "when": {
+      "enemyTanks": 2
+     },
+     "reason": "vs tanks",
+     "games": 37,
+     "winRate": 0.595,
+     "share": 0.079
     }
    ],
    "core": [
@@ -74,9 +87,1225 @@
       3124,
       3302
      ],
+     "games": 284,
+     "winRate": 0.549,
+     "share": 0.603
+    },
+    {
+     "items": [
+      3087,
+      3124,
+      6665
+     ],
+     "games": 15,
+     "winRate": 0.667,
+     "share": 0.032
+    },
+    {
+     "items": [
+      3087,
+      3091,
+      3124
+     ],
+     "games": 14,
+     "winRate": 0.429,
+     "share": 0.03
+    }
+   ],
+   "firstItem": [
+    {
+     "item": 3087,
+     "games": 457,
+     "winRate": 0.512,
+     "share": 0.97
+    },
+    {
+     "item": 3153,
+     "games": 8,
+     "winRate": 0.5,
+     "share": 0.017
+    },
+    {
+     "item": 3124,
+     "games": 2,
+     "winRate": 1.0,
+     "share": 0.004
+    },
+    {
+     "item": 3032,
+     "games": 1,
+     "winRate": 0.0,
+     "share": 0.002
+    }
+   ],
+   "items": [
+    {
+     "item": 3087,
+     "games": 458,
+     "winRate": 0.513,
+     "share": 0.972
+    },
+    {
+     "item": 3124,
+     "games": 414,
+     "winRate": 0.529,
+     "share": 0.879
+    },
+    {
+     "item": 3302,
+     "games": 306,
+     "winRate": 0.556,
+     "share": 0.65
+    },
+    {
+     "item": 6665,
+     "games": 170,
+     "winRate": 0.582,
+     "share": 0.361
+    },
+    {
+     "item": 3143,
+     "games": 55,
+     "winRate": 0.564,
+     "share": 0.117
+    },
+    {
+     "item": 3091,
+     "games": 39,
+     "winRate": 0.436,
+     "share": 0.083
+    },
+    {
+     "item": 3026,
+     "games": 22,
+     "winRate": 0.545,
+     "share": 0.047
+    },
+    {
+     "item": 3139,
+     "games": 19,
+     "winRate": 0.474,
+     "share": 0.04
+    },
+    {
+     "item": 3153,
+     "games": 13,
+     "winRate": 0.462,
+     "share": 0.028
+    },
+    {
+     "item": 3085,
      "games": 10,
      "winRate": 0.6,
-     "share": 0.667
+     "share": 0.021
+    },
+    {
+     "item": 3072,
+     "games": 6,
+     "winRate": 1.0,
+     "share": 0.013
+    },
+    {
+     "item": 2504,
+     "games": 4,
+     "winRate": 0.0,
+     "share": 0.008
+    }
+   ],
+   "situational": [
+    {
+     "item": 3143,
+     "when": {
+      "enemyAssassins": 2
+     },
+     "reason": "vs burst",
+     "games": 34,
+     "winRate": 0.588,
+     "deltaWinRate": 0.103,
+     "rush": false,
+     "lift": 2.2
+    },
+    {
+     "item": 3143,
+     "when": {
+      "enemyAD": 3
+     },
+     "reason": "vs physical damage",
+     "games": 36,
+     "winRate": 0.639,
+     "deltaWinRate": 0.103,
+     "rush": false,
+     "lift": 2.0
+    }
+   ],
+   "runes": [
+    {
+     "primary": 8000,
+     "keystone": 8008,
+     "perks": [
+      9111,
+      9104,
+      8299
+     ],
+     "secondary": 8100,
+     "perks2": [
+      8143,
+      8135
+     ],
+     "shards": [
+      5005,
+      5008,
+      5011
+     ],
+     "games": 162,
+     "winRate": 0.488,
+     "share": 0.344
+    },
+    {
+     "primary": 8000,
+     "keystone": 8008,
+     "perks": [
+      9111,
+      9104,
+      8017
+     ],
+     "secondary": 8100,
+     "perks2": [
+      8143,
+      8135
+     ],
+     "shards": [
+      5005,
+      5008,
+      5011
+     ],
+     "games": 100,
+     "winRate": 0.48,
+     "share": 0.212
+    }
+   ],
+   "skillOrder": [
+    {
+     "priority": "E>Q>W",
+     "order": "EQWEEREQEQRQQW",
+     "games": 450,
+     "winRate": 0.522,
+     "share": 0.955
+    },
+    {
+     "priority": "Q>E>W",
+     "order": "EQWQQRQEQEREEWWR",
+     "games": 10,
+     "winRate": 0.6,
+     "share": 0.021
+    }
+   ],
+   "spells": [
+    {
+     "spells": [
+      4,
+      21
+     ],
+     "games": 195,
+     "winRate": 0.528,
+     "share": 0.414
+    },
+    {
+     "spells": [
+      3,
+      4
+     ],
+     "games": 172,
+     "winRate": 0.523,
+     "share": 0.365
+    }
+   ],
+   "group": "BOTTOM|Marksman",
+   "itemRates": {
+    "3087": 0.971,
+    "3124": 0.878,
+    "3008": 0.757,
+    "3302": 0.643,
+    "6665": 0.338,
+    "3006": 0.135,
+    "3143": 0.075,
+    "3047": 0.06,
+    "3091": 0.052,
+    "3153": 0.02,
+    "3085": 0.012,
+    "3111": 0.012,
+    "3139": 0.01,
+    "3146": 0.007,
+    "3072": 0.005,
+    "3157": 0.005
+   },
+   "vs": {
+    "202": {
+     "games": 58,
+     "winRate": 0.655,
+     "note": "vs Jhin: 66% win rate over 58 high-elo games",
+     "byLaneState": {
+      "ahead": {
+       "secondItem": 3124,
+       "games": 28,
+       "of": 28
+      },
+      "behind": {
+       "secondItem": 3124,
+       "games": 10,
+       "of": 11
+      }
+     }
+    },
+    "804": {
+     "games": 48,
+     "winRate": 0.375,
+     "note": "vs Yunara: 38% win rate over 48 high-elo games",
+     "byLaneState": {
+      "ahead": {
+       "secondItem": 3124,
+       "games": 19,
+       "of": 19
+      },
+      "behind": {
+       "secondItem": 3124,
+       "games": 18,
+       "of": 18
+      }
+     }
+    },
+    "81": {
+     "games": 39,
+     "winRate": 0.615,
+     "note": "vs Ezreal: 62% win rate over 39 high-elo games",
+     "byLaneState": {
+      "ahead": {
+       "secondItem": 3124,
+       "games": 14,
+       "of": 15
+      },
+      "behind": {
+       "secondItem": 3124,
+       "games": 10,
+       "of": 10
+      }
+     }
+    },
+    "145": {
+     "games": 37,
+     "winRate": 0.568,
+     "note": "vs Kai'Sa: 57% win rate over 37 high-elo games",
+     "byLaneState": {
+      "ahead": {
+       "secondItem": 3124,
+       "games": 14,
+       "of": 14
+      },
+      "behind": {
+       "secondItem": 3124,
+       "games": 8,
+       "of": 8
+      }
+     }
+    },
+    "42": {
+     "games": 28,
+     "winRate": 0.571,
+     "note": "vs Corki: 57% win rate over 28 high-elo games",
+     "byLaneState": {
+      "ahead": {
+       "secondItem": 3124,
+       "games": 11,
+       "of": 11
+      },
+      "behind": {
+       "secondItem": 3124,
+       "games": 8,
+       "of": 8
+      }
+     }
+    },
+    "498": {
+     "games": 19,
+     "winRate": 0.421,
+     "note": "vs Xayah: 42% win rate over 19 high-elo games",
+     "byLaneState": {
+      "ahead": {
+       "secondItem": 3124,
+       "games": 9,
+       "of": 9
+      }
+     }
+    },
+    "221": {
+     "games": 17,
+     "winRate": 0.412,
+     "note": "vs Zeri: 41% win rate over 17 high-elo games",
+     "byLaneState": {
+      "ahead": {
+       "secondItem": 3124,
+       "games": 4,
+       "of": 5
+      },
+      "behind": {
+       "secondItem": 3124,
+       "games": 8,
+       "of": 8
+      }
+     }
+    },
+    "523": {
+     "games": 16,
+     "winRate": 0.688,
+     "note": "vs Aphelios: 69% win rate over 16 high-elo games",
+     "byLaneState": {
+      "ahead": {
+       "secondItem": 3124,
+       "games": 7,
+       "of": 7
+      }
+     }
+    },
+    "18": {
+     "games": 16,
+     "winRate": 0.5,
+     "note": "vs Tristana: 50% win rate over 16 high-elo games",
+     "byLaneState": {
+      "ahead": {
+       "secondItem": 3124,
+       "games": 5,
+       "of": 5
+      }
+     }
+    },
+    "51": {
+     "games": 16,
+     "winRate": 0.688,
+     "note": "vs Caitlyn: 69% win rate over 16 high-elo games",
+     "byLaneState": {
+      "ahead": {
+       "secondItem": 3124,
+       "games": 6,
+       "of": 6
+      }
+     }
+    },
+    "236": {
+     "games": 15,
+     "winRate": 0.533,
+     "note": "vs Lucian: 53% win rate over 15 high-elo games",
+     "byLaneState": {
+      "ahead": {
+       "secondItem": 3124,
+       "games": 7,
+       "of": 7
+      }
+     }
+    },
+    "110": {
+     "games": 12,
+     "winRate": 0.25,
+     "note": "vs Varus: 25% win rate over 12 high-elo games",
+     "byLaneState": {
+      "behind": {
+       "secondItem": 3124,
+       "games": 5,
+       "of": 5
+      }
+     }
+    },
+    "22": {
+     "games": 11,
+     "winRate": 0.273,
+     "note": "vs Ashe: 27% win rate over 11 high-elo games",
+     "byLaneState": {
+      "behind": {
+       "secondItem": 3124,
+       "games": 5,
+       "of": 5
+      }
+     }
+    },
+    "29": {
+     "games": 11,
+     "winRate": 0.636,
+     "note": "vs Twitch: 64% win rate over 11 high-elo games",
+     "byLaneState": {
+      "ahead": {
+       "secondItem": 3124,
+       "games": 6,
+       "of": 6
+      }
+     }
+    },
+    "222": {
+     "games": 9,
+     "winRate": 0.556,
+     "note": "vs Jinx: 56% win rate over 9 high-elo games",
+     "byLaneState": {}
+    },
+    "96": {
+     "games": 9,
+     "winRate": 0.556,
+     "note": "vs Kog'Maw: 56% win rate over 9 high-elo games",
+     "byLaneState": {}
+    },
+    "119": {
+     "games": 9,
+     "winRate": 0.667,
+     "note": "vs Draven: 67% win rate over 9 high-elo games",
+     "byLaneState": {
+      "behind": {
+       "secondItem": 3124,
+       "games": 5,
+       "of": 5
+      }
+     }
+    },
+    "895": {
+     "games": 7,
+     "winRate": 0.286,
+     "note": "vs Nilah: 29% win rate over 7 high-elo games",
+     "byLaneState": {}
+    },
+    "21": {
+     "games": 7,
+     "winRate": 0.143,
+     "note": "vs Miss Fortune: 14% win rate over 7 high-elo games",
+     "byLaneState": {}
+    },
+    "157": {
+     "games": 7,
+     "winRate": 0.571,
+     "note": "vs Yasuo: 57% win rate over 7 high-elo games",
+     "byLaneState": {}
+    },
+    "115": {
+     "games": 7,
+     "winRate": 0.286,
+     "note": "vs Ziggs: 29% win rate over 7 high-elo games",
+     "byLaneState": {}
+    },
+    "45": {
+     "games": 6,
+     "winRate": 0.167,
+     "note": "vs Veigar: 17% win rate over 6 high-elo games",
+     "byLaneState": {}
+    },
+    "15": {
+     "games": 5,
+     "winRate": 0.8,
+     "note": "vs Sivir: 80% win rate over 5 high-elo games",
+     "byLaneState": {}
+    },
+    "901": {
+     "games": 5,
+     "winRate": 0.4,
+     "note": "vs Smolder: 40% win rate over 5 high-elo games",
+     "byLaneState": {}
+    },
+    "112": {
+     "games": 5,
+     "winRate": 0.8,
+     "note": "vs Viktor: 80% win rate over 5 high-elo games",
+     "byLaneState": {}
+    },
+    "910": {
+     "games": 5,
+     "winRate": 0.4,
+     "note": "vs Hwei: 40% win rate over 5 high-elo games",
+     "byLaneState": {}
+    },
+    "360": {
+     "games": 5,
+     "winRate": 0.6,
+     "note": "vs Samira: 60% win rate over 5 high-elo games",
+     "byLaneState": {}
+    },
+    "163": {
+     "games": 5,
+     "winRate": 0.2,
+     "note": "vs Taliyah: 20% win rate over 5 high-elo games",
+     "byLaneState": {}
+    }
+   },
+   "gameState": {
+    "lead": 1000,
+    "ahead": {
+     "secondItem": {
+      "games": 178,
+      "picks": [
+       {
+        "item": 3124,
+        "games": 175,
+        "share": 0.983,
+        "winRate": 0.737
+       },
+       {
+        "item": 3146,
+        "games": 2,
+        "share": 0.011,
+        "winRate": 0.5
+       },
+       {
+        "item": 3085,
+        "games": 1,
+        "share": 0.006,
+        "winRate": 1.0
+       }
+      ]
+     },
+     "thirdItem": {
+      "games": 173,
+      "picks": [
+       {
+        "item": 3302,
+        "games": 153,
+        "share": 0.884,
+        "winRate": 0.693
+       },
+       {
+        "item": 6665,
+        "games": 10,
+        "share": 0.058,
+        "winRate": 0.8
+       },
+       {
+        "item": 3143,
+        "games": 4,
+        "share": 0.023,
+        "winRate": 1.0
+       }
+      ]
+     }
+    },
+    "even": {
+     "secondItem": {
+      "games": 131,
+      "picks": [
+       {
+        "item": 3124,
+        "games": 126,
+        "share": 0.962,
+        "winRate": 0.524
+       },
+       {
+        "item": 3091,
+        "games": 2,
+        "share": 0.015,
+        "winRate": 0.5
+       },
+       {
+        "item": 3302,
+        "games": 1,
+        "share": 0.008,
+        "winRate": 1.0
+       }
+      ]
+     },
+     "thirdItem": {
+      "games": 84,
+      "picks": [
+       {
+        "item": 3302,
+        "games": 75,
+        "share": 0.893,
+        "winRate": 0.52
+       },
+       {
+        "item": 3091,
+        "games": 6,
+        "share": 0.071,
+        "winRate": 0.167
+       },
+       {
+        "item": 6665,
+        "games": 2,
+        "share": 0.024,
+        "winRate": 0.5
+       }
+      ]
+     }
+    },
+    "behind": {
+     "secondItem": {
+      "games": 111,
+      "picks": [
+       {
+        "item": 3124,
+        "games": 109,
+        "share": 0.982,
+        "winRate": 0.193
+       },
+       {
+        "item": 3085,
+        "games": 1,
+        "share": 0.009,
+        "winRate": 0.0
+       },
+       {
+        "item": 3302,
+        "games": 1,
+        "share": 0.009,
+        "winRate": 1.0
+       }
+      ]
+     },
+     "thirdItem": {
+      "games": 75,
+      "picks": [
+       {
+        "item": 3302,
+        "games": 64,
+        "share": 0.853,
+        "winRate": 0.25
+       },
+       {
+        "item": 6665,
+        "games": 4,
+        "share": 0.053,
+        "winRate": 0.5
+       },
+       {
+        "item": 3091,
+        "games": 3,
+        "share": 0.04,
+        "winRate": 0.333
+       }
+      ]
+     }
+    },
+    "shifts": []
+   }
+  },
+  "TOP": {
+   "games": 35,
+   "winRate": 0.543,
+   "pickRate": 0.005,
+   "starter": [
+    {
+     "items": [
+      1086,
+      2003,
+      2003
+     ],
+     "games": 18,
+     "winRate": 0.556,
+     "share": 0.514
+    },
+    {
+     "items": [
+      1086,
+      2003,
+      2003,
+      3340
+     ],
+     "games": 11,
+     "winRate": 0.545,
+     "share": 0.314
+    },
+    {
+     "items": [
+      1055,
+      2003
+     ],
+     "games": 2,
+     "winRate": 1.0,
+     "share": 0.057
+    }
+   ],
+   "boots": [
+    {
+     "item": 3008,
+     "games": 15,
+     "winRate": 0.6,
+     "share": 0.429
+    },
+    {
+     "item": 3006,
+     "games": 13,
+     "winRate": 0.385,
+     "share": 0.371
+    },
+    {
+     "item": 3047,
+     "games": 6,
+     "winRate": 0.667,
+     "share": 0.171
+    },
+    {
+     "item": 3006,
+     "when": {
+      "enemyAD": 3
+     },
+     "reason": "vs physical damage",
+     "games": 10,
+     "winRate": 0.5,
+     "share": 0.286
+    },
+    {
+     "item": 3008,
+     "when": {
+      "enemyAssassins": 2
+     },
+     "reason": "vs burst",
+     "games": 12,
+     "winRate": 0.5,
+     "share": 0.343
+    },
+    {
+     "item": 3008,
+     "when": {
+      "enemyAP": 3
+     },
+     "reason": "vs magic damage",
+     "games": 9,
+     "winRate": 0.444,
+     "share": 0.257
+    }
+   ],
+   "core": [
+    {
+     "items": [
+      3087,
+      3124,
+      3302
+     ],
+     "games": 18,
+     "winRate": 0.5,
+     "share": 0.514
+    },
+    {
+     "items": [
+      3087,
+      3124,
+      6665
+     ],
+     "games": 3,
+     "winRate": 0.667,
+     "share": 0.086
+    },
+    {
+     "items": [
+      3124,
+      3143,
+      3153
+     ],
+     "games": 2,
+     "winRate": 0.5,
+     "share": 0.057
+    }
+   ],
+   "firstItem": [
+    {
+     "item": 3087,
+     "games": 30,
+     "winRate": 0.6,
+     "share": 0.857
+    },
+    {
+     "item": 3124,
+     "games": 3,
+     "winRate": 0.333,
+     "share": 0.086
+    },
+    {
+     "item": 3153,
+     "games": 2,
+     "winRate": 0.0,
+     "share": 0.057
+    }
+   ],
+   "items": [
+    {
+     "item": 3124,
+     "games": 33,
+     "winRate": 0.545,
+     "share": 0.943
+    },
+    {
+     "item": 3087,
+     "games": 30,
+     "winRate": 0.6,
+     "share": 0.857
+    },
+    {
+     "item": 3302,
+     "games": 21,
+     "winRate": 0.571,
+     "share": 0.6
+    },
+    {
+     "item": 6665,
+     "games": 11,
+     "winRate": 0.455,
+     "share": 0.314
+    },
+    {
+     "item": 3153,
+     "games": 6,
+     "winRate": 0.167,
+     "share": 0.171
+    },
+    {
+     "item": 3143,
+     "games": 4,
+     "winRate": 0.5,
+     "share": 0.114
+    },
+    {
+     "item": 3146,
+     "games": 1,
+     "winRate": 1.0,
+     "share": 0.029
+    },
+    {
+     "item": 3139,
+     "games": 1,
+     "winRate": 0.0,
+     "share": 0.029
+    },
+    {
+     "item": 6672,
+     "games": 1,
+     "winRate": 1.0,
+     "share": 0.029
+    }
+   ],
+   "situational": [
+    {
+     "item": 6665,
+     "when": {
+      "enemyAssassins": 2
+     },
+     "reason": "vs burst",
+     "games": 8,
+     "winRate": 0.375,
+     "deltaWinRate": -0.24,
+     "rush": false,
+     "lift": 1.8
+    },
+    {
+     "item": 3302,
+     "when": {
+      "enemyAP": 3
+     },
+     "reason": "vs magic damage",
+     "games": 13,
+     "winRate": 0.462,
+     "deltaWinRate": -0.038,
+     "rush": false,
+     "lift": 1.7
+    },
+    {
+     "item": 3302,
+     "when": {
+      "enemyAssassins": 2
+     },
+     "reason": "vs burst",
+     "games": 15,
+     "winRate": 0.4,
+     "deltaWinRate": -0.433,
+     "rush": false,
+     "lift": 1.7
+    }
+   ],
+   "runes": [
+    {
+     "primary": 8000,
+     "keystone": 8008,
+     "perks": [
+      9111,
+      9104,
+      8299
+     ],
+     "secondary": 8400,
+     "perks2": [
+      8473,
+      8451
+     ],
+     "shards": [
+      5005,
+      5008,
+      5011
+     ],
+     "games": 10,
+     "winRate": 0.7,
+     "share": 0.286
+    },
+    {
+     "primary": 8000,
+     "keystone": 8008,
+     "perks": [
+      9111,
+      9104,
+      8017
+     ],
+     "secondary": 8400,
+     "perks2": [
+      8473,
+      8451
+     ],
+     "shards": [
+      5005,
+      5008,
+      5011
+     ],
+     "games": 3,
+     "winRate": 0.333,
+     "share": 0.086
+    }
+   ],
+   "skillOrder": [
+    {
+     "priority": "E>Q>W",
+     "order": "EQEWEREQEQRQQWWRWW",
+     "games": 31,
+     "winRate": 0.581,
+     "share": 0.886
+    },
+    {
+     "priority": "Q>E>W",
+     "order": "EQEQQEQEQERRWWWRW",
+     "games": 4,
+     "winRate": 0.25,
+     "share": 0.114
+    }
+   ],
+   "spells": [
+    {
+     "spells": [
+      3,
+      4
+     ],
+     "games": 26,
+     "winRate": 0.5,
+     "share": 0.743
+    },
+    {
+     "spells": [
+      4,
+      21
+     ],
+     "games": 8,
+     "winRate": 0.625,
+     "share": 0.229
+    }
+   ],
+   "group": "TOP|Marksman",
+   "itemRates": {
+    "3124": 0.931,
+    "3087": 0.847,
+    "3302": 0.597,
+    "3008": 0.431,
+    "3006": 0.375,
+    "6665": 0.292,
+    "3047": 0.181,
+    "3153": 0.181,
+    "3143": 0.125
+   },
+   "vs": {},
+   "gameState": {
+    "lead": 1000,
+    "ahead": {
+     "secondItem": {
+      "games": 20,
+      "picks": [
+       {
+        "item": 3124,
+        "games": 18,
+        "share": 0.9,
+        "winRate": 0.667
+       },
+       {
+        "item": 3146,
+        "games": 1,
+        "share": 0.05,
+        "winRate": 1.0
+       },
+       {
+        "item": 3153,
+        "games": 1,
+        "share": 0.05,
+        "winRate": 1.0
+       }
+      ]
+     },
+     "thirdItem": {
+      "games": 20,
+      "picks": [
+       {
+        "item": 3302,
+        "games": 16,
+        "share": 0.8,
+        "winRate": 0.562
+       },
+       {
+        "item": 6665,
+        "games": 2,
+        "share": 0.1,
+        "winRate": 1.0
+       },
+       {
+        "item": 3143,
+        "games": 1,
+        "share": 0.05,
+        "winRate": 1.0
+       }
+      ]
+     }
+    },
+    "even": {
+     "secondItem": {
+      "games": 6,
+      "picks": [
+       {
+        "item": 3124,
+        "games": 5,
+        "share": 0.833,
+        "winRate": 0.4
+       },
+       {
+        "item": 3153,
+        "games": 1,
+        "share": 0.167,
+        "winRate": 0.0
+       }
+      ]
+     },
+     "thirdItem": {
+      "games": 5,
+      "picks": [
+       {
+        "item": 3302,
+        "games": 3,
+        "share": 0.6,
+        "winRate": 0.333
+       },
+       {
+        "item": 6665,
+        "games": 1,
+        "share": 0.2,
+        "winRate": 0.0
+       },
+       {
+        "item": 3143,
+        "games": 1,
+        "share": 0.2,
+        "winRate": 1.0
+       }
+      ]
+     }
+    },
+    "behind": {
+     "secondItem": {
+      "games": 8,
+      "picks": [
+       {
+        "item": 3124,
+        "games": 6,
+        "share": 0.75,
+        "winRate": 0.5
+       },
+       {
+        "item": 3153,
+        "games": 2,
+        "share": 0.25,
+        "winRate": 0.0
+       }
+      ]
+     },
+     "thirdItem": {
+      "games": 1,
+      "picks": [
+       {
+        "item": 3143,
+        "games": 1,
+        "share": 1.0,
+        "winRate": 0.0
+       }
+      ]
+     }
+    },
+    "shifts": []
+   }
+  },
+  "MIDDLE": {
+   "games": 18,
+   "winRate": 0.611,
+   "pickRate": 0.003,
+   "starter": [
+    {
+     "items": [
+      1086,
+      2003,
+      2003,
+      3340
+     ],
+     "games": 10,
+     "winRate": 0.6,
+     "share": 0.556
+    },
+    {
+     "items": [
+      1086,
+      2003,
+      2003
+     ],
+     "games": 5,
+     "winRate": 1.0,
+     "share": 0.278
+    },
+    {
+     "items": [
+      1055,
+      2003
+     ],
+     "games": 2,
+     "winRate": 0.0,
+     "share": 0.111
+    }
+   ],
+   "boots": [
+    {
+     "item": 3006,
+     "games": 7,
+     "winRate": 0.429,
+     "share": 0.389
+    },
+    {
+     "item": 3008,
+     "games": 4,
+     "winRate": 0.5,
+     "share": 0.222
+    },
+    {
+     "item": 3111,
+     "games": 3,
+     "winRate": 1.0,
+     "share": 0.167
+    }
+   ],
+   "core": [
+    {
+     "items": [
+      3087,
+      3124,
+      3302
+     ],
+     "games": 11,
+     "winRate": 0.636,
+     "share": 0.611
+    },
+    {
+     "items": [
+      3087,
+      3115,
+      3157
+     ],
+     "games": 1,
+     "winRate": 1.0,
+     "share": 0.056
     },
     {
      "items": [
@@ -86,53 +1315,71 @@
      ],
      "games": 1,
      "winRate": 1.0,
-     "share": 0.067
+     "share": 0.056
     }
    ],
    "firstItem": [
     {
      "item": 3087,
-     "games": 15,
-     "winRate": 0.6,
+     "games": 18,
+     "winRate": 0.611,
      "share": 1.0
     }
    ],
    "items": [
     {
      "item": 3087,
-     "games": 15,
-     "winRate": 0.6,
+     "games": 18,
+     "winRate": 0.611,
      "share": 1.0
     },
     {
      "item": 3124,
-     "games": 14,
-     "winRate": 0.643,
-     "share": 0.933
+     "games": 16,
+     "winRate": 0.625,
+     "share": 0.889
     },
     {
      "item": 3302,
-     "games": 10,
-     "winRate": 0.6,
-     "share": 0.667
+     "games": 11,
+     "winRate": 0.636,
+     "share": 0.611
     },
     {
      "item": 6665,
      "games": 4,
      "winRate": 0.75,
-     "share": 0.267
+     "share": 0.222
+    },
+    {
+     "item": 3115,
+     "games": 1,
+     "winRate": 1.0,
+     "share": 0.056
+    },
+    {
+     "item": 3157,
+     "games": 1,
+     "winRate": 1.0,
+     "share": 0.056
+    },
+    {
+     "item": 3089,
+     "games": 1,
+     "winRate": 1.0,
+     "share": 0.056
     },
     {
      "item": 3143,
      "games": 1,
      "winRate": 1.0,
-     "share": 0.067
+     "share": 0.056
     },
     {
      "item": 3091,
      "games": 1,
      "winRate": 1.0,
-     "share": 0.067
+     "share": 0.056
     }
    ],
    "situational": [],
@@ -157,7 +1404,7 @@
      ],
      "games": 4,
      "winRate": 1.0,
-     "share": 0.267
+     "share": 0.222
     },
     {
      "primary": 8000,
@@ -179,23 +1426,23 @@
      ],
      "games": 3,
      "winRate": 1.0,
-     "share": 0.2
+     "share": 0.167
     }
    ],
    "skillOrder": [
     {
      "priority": "E>Q>W",
      "order": "EQEQEQEQEQRRWWWWRW",
-     "games": 14,
-     "winRate": 0.571,
-     "share": 0.933
+     "games": 17,
+     "winRate": 0.588,
+     "share": 0.944
     },
     {
      "priority": "Q>E>W",
      "order": "EQEQEQQRQEERWW",
      "games": 1,
      "winRate": 1.0,
-     "share": 0.067
+     "share": 0.056
     }
    ],
    "spells": [
@@ -206,7 +1453,7 @@
      ],
      "games": 11,
      "winRate": 0.636,
-     "share": 0.733
+     "share": 0.611
     },
     {
      "spells": [
@@ -215,766 +1462,109 @@
      ],
      "games": 3,
      "winRate": 0.667,
-     "share": 0.2
+     "share": 0.167
     }
    ],
    "group": "MIDDLE|Marksman",
    "itemRates": {
-    "3087": 0.969,
-    "3124": 0.906,
-    "3302": 0.656,
-    "3006": 0.406,
-    "6665": 0.281,
-    "3008": 0.219,
-    "3111": 0.219,
-    "3047": 0.156
+    "3087": 0.974,
+    "3124": 0.868,
+    "3302": 0.605,
+    "3006": 0.395,
+    "3008": 0.237,
+    "6665": 0.237,
+    "3111": 0.184,
+    "3047": 0.184
    },
-   "vs": {}
-  },
-  "BOTTOM": {
-   "games": 324,
-   "winRate": 0.481,
-   "pickRate": 0.077,
-   "starter": [
-    {
-     "items": [
-      1086,
-      2003,
-      2003,
-      3340
-     ],
-     "games": 145,
-     "winRate": 0.51,
-     "share": 0.448
-    },
-    {
-     "items": [
-      1086,
-      2003,
-      2003
-     ],
-     "games": 139,
-     "winRate": 0.439,
-     "share": 0.429
-    },
-    {
-     "items": [
-      1086,
-      2003,
-      2003,
-      3340,
-      3364
-     ],
-     "games": 7,
-     "winRate": 0.714,
-     "share": 0.022
-    }
-   ],
-   "boots": [
-    {
-     "item": 3008,
-     "games": 248,
-     "winRate": 0.484,
-     "share": 0.765
-    },
-    {
-     "item": 3006,
-     "games": 41,
-     "winRate": 0.634,
-     "share": 0.127
-    },
-    {
-     "item": 3047,
-     "games": 17,
-     "winRate": 0.471,
-     "share": 0.052
-    },
-    {
-     "item": 3006,
-     "when": {
-      "enemyTanks": 2
+   "vs": {},
+   "gameState": {
+    "lead": 1000,
+    "ahead": {
+     "secondItem": {
+      "games": 12,
+      "picks": [
+       {
+        "item": 3124,
+        "games": 11,
+        "share": 0.917,
+        "winRate": 0.818
+       },
+       {
+        "item": 3115,
+        "games": 1,
+        "share": 0.083,
+        "winRate": 1.0
+       }
+      ]
      },
-     "reason": "vs tanks",
-     "games": 24,
-     "winRate": 0.583,
-     "share": 0.074
-    }
-   ],
-   "core": [
-    {
-     "items": [
-      3087,
-      3124,
-      3302
-     ],
-     "games": 195,
-     "winRate": 0.523,
-     "share": 0.602
+     "thirdItem": {
+      "games": 10,
+      "picks": [
+       {
+        "item": 3302,
+        "games": 9,
+        "share": 0.9,
+        "winRate": 0.778
+       },
+       {
+        "item": 3157,
+        "games": 1,
+        "share": 0.1,
+        "winRate": 1.0
+       }
+      ]
+     }
     },
-    {
-     "items": [
-      3087,
-      3124,
-      6665
-     ],
-     "games": 11,
-     "winRate": 0.636,
-     "share": 0.034
-    },
-    {
-     "items": [
-      3087,
-      3091,
-      3124
-     ],
-     "games": 9,
-     "winRate": 0.444,
-     "share": 0.028
-    }
-   ],
-   "firstItem": [
-    {
-     "item": 3087,
-     "games": 315,
-     "winRate": 0.483,
-     "share": 0.972
-    },
-    {
-     "item": 3153,
-     "games": 7,
-     "winRate": 0.571,
-     "share": 0.022
-    },
-    {
-     "item": 3032,
-     "games": 1,
-     "winRate": 0.0,
-     "share": 0.003
-    }
-   ],
-   "items": [
-    {
-     "item": 3087,
-     "games": 315,
-     "winRate": 0.483,
-     "share": 0.972
-    },
-    {
-     "item": 3124,
-     "games": 282,
-     "winRate": 0.504,
-     "share": 0.87
-    },
-    {
-     "item": 3302,
-     "games": 209,
-     "winRate": 0.531,
-     "share": 0.645
-    },
-    {
-     "item": 6665,
-     "games": 122,
-     "winRate": 0.508,
-     "share": 0.377
-    },
-    {
-     "item": 3143,
-     "games": 39,
-     "winRate": 0.564,
-     "share": 0.12
-    },
-    {
-     "item": 3091,
-     "games": 27,
-     "winRate": 0.37,
-     "share": 0.083
-    },
-    {
-     "item": 3026,
-     "games": 17,
-     "winRate": 0.412,
-     "share": 0.052
-    },
-    {
-     "item": 3139,
-     "games": 14,
-     "winRate": 0.357,
-     "share": 0.043
-    },
-    {
-     "item": 3153,
-     "games": 11,
-     "winRate": 0.455,
-     "share": 0.034
-    },
-    {
-     "item": 3085,
-     "games": 7,
-     "winRate": 0.429,
-     "share": 0.022
-    },
-    {
-     "item": 2504,
-     "games": 4,
-     "winRate": 0.0,
-     "share": 0.012
-    },
-    {
-     "item": 3072,
-     "games": 4,
-     "winRate": 1.0,
-     "share": 0.012
-    }
-   ],
-   "situational": [
-    {
-     "item": 3143,
-     "when": {
-      "enemyAssassins": 2
+    "even": {
+     "secondItem": {
+      "games": 3,
+      "picks": [
+       {
+        "item": 3124,
+        "games": 3,
+        "share": 1.0,
+        "winRate": 0.0
+       }
+      ]
      },
-     "reason": "vs burst",
-     "games": 26,
-     "winRate": 0.538,
-     "deltaWinRate": 0.073,
-     "rush": false,
-     "lift": 2.6
+     "thirdItem": {
+      "games": 1,
+      "picks": [
+       {
+        "item": 6665,
+        "games": 1,
+        "share": 1.0,
+        "winRate": 1.0
+       }
+      ]
+     }
     },
-    {
-     "item": 3143,
-     "when": {
-      "enemyAD": 3
+    "behind": {
+     "secondItem": {
+      "games": 2,
+      "picks": [
+       {
+        "item": 3124,
+        "games": 2,
+        "share": 1.0,
+        "winRate": 0.5
+       }
+      ]
      },
-     "reason": "vs physical damage",
-     "games": 24,
-     "winRate": 0.625,
-     "deltaWinRate": 0.121,
-     "rush": false,
-     "lift": 1.7
-    }
-   ],
-   "runes": [
-    {
-     "primary": 8000,
-     "keystone": 8008,
-     "perks": [
-      9111,
-      9104,
-      8299
-     ],
-     "secondary": 8100,
-     "perks2": [
-      8143,
-      8135
-     ],
-     "shards": [
-      5005,
-      5008,
-      5011
-     ],
-     "games": 108,
-     "winRate": 0.444,
-     "share": 0.333
+     "thirdItem": {
+      "games": 2,
+      "picks": [
+       {
+        "item": 3302,
+        "games": 2,
+        "share": 1.0,
+        "winRate": 0.0
+       }
+      ]
+     }
     },
-    {
-     "primary": 8000,
-     "keystone": 8008,
-     "perks": [
-      9111,
-      9104,
-      8017
-     ],
-     "secondary": 8100,
-     "perks2": [
-      8143,
-      8135
-     ],
-     "shards": [
-      5005,
-      5008,
-      5011
-     ],
-     "games": 76,
-     "winRate": 0.408,
-     "share": 0.235
-    }
-   ],
-   "skillOrder": [
-    {
-     "priority": "E>Q>W",
-     "order": "EQWEEREQEQRQQW",
-     "games": 310,
-     "winRate": 0.5,
-     "share": 0.957
-    },
-    {
-     "priority": "Q>E>W",
-     "order": "EQWQQRQEQEREEWWR",
-     "games": 5,
-     "winRate": 0.2,
-     "share": 0.015
-    }
-   ],
-   "spells": [
-    {
-     "spells": [
-      4,
-      21
-     ],
-     "games": 141,
-     "winRate": 0.496,
-     "share": 0.435
-    },
-    {
-     "spells": [
-      3,
-      4
-     ],
-     "games": 98,
-     "winRate": 0.5,
-     "share": 0.302
-    }
-   ],
-   "group": "BOTTOM|Marksman",
-   "itemRates": {
-    "3087": 0.971,
-    "3124": 0.869,
-    "3008": 0.765,
-    "3302": 0.638,
-    "6665": 0.352,
-    "3006": 0.128,
-    "3143": 0.082,
-    "3047": 0.054,
-    "3091": 0.054,
-    "3153": 0.023,
-    "3111": 0.014,
-    "3085": 0.011,
-    "3146": 0.011,
-    "3139": 0.008
-   },
-   "vs": {
-    "202": {
-     "games": 38,
-     "winRate": 0.658,
-     "note": "vs Jhin: 66% win rate over 38 high-elo games"
-    },
-    "804": {
-     "games": 35,
-     "winRate": 0.4,
-     "note": "vs Yunara: 40% win rate over 35 high-elo games"
-    },
-    "81": {
-     "games": 30,
-     "winRate": 0.567,
-     "note": "vs Ezreal: 57% win rate over 30 high-elo games"
-    },
-    "145": {
-     "games": 22,
-     "winRate": 0.591,
-     "note": "vs Kai'Sa: 59% win rate over 22 high-elo games"
-    },
-    "42": {
-     "games": 18,
-     "winRate": 0.444,
-     "note": "vs Corki: 44% win rate over 18 high-elo games"
-    },
-    "523": {
-     "games": 13,
-     "winRate": 0.692,
-     "note": "vs Aphelios: 69% win rate over 13 high-elo games"
-    },
-    "236": {
-     "games": 12,
-     "winRate": 0.5,
-     "note": "vs Lucian: 50% win rate over 12 high-elo games"
-    },
-    "110": {
-     "games": 11,
-     "winRate": 0.182,
-     "note": "vs Varus: 18% win rate over 11 high-elo games"
-    },
-    "221": {
-     "games": 10,
-     "winRate": 0.4,
-     "note": "vs Zeri: 40% win rate over 10 high-elo games"
-    },
-    "18": {
-     "games": 10,
-     "winRate": 0.6,
-     "note": "vs Tristana: 60% win rate over 10 high-elo games"
-    },
-    "498": {
-     "games": 9,
-     "winRate": 0.111,
-     "note": "vs Xayah: 11% win rate over 9 high-elo games"
-    },
-    "51": {
-     "games": 9,
-     "winRate": 0.444,
-     "note": "vs Caitlyn: 44% win rate over 9 high-elo games"
-    },
-    "29": {
-     "games": 7,
-     "winRate": 0.429,
-     "note": "vs Twitch: 43% win rate over 7 high-elo games"
-    },
-    "115": {
-     "games": 7,
-     "winRate": 0.286,
-     "note": "vs Ziggs: 29% win rate over 7 high-elo games"
-    },
-    "157": {
-     "games": 6,
-     "winRate": 0.5,
-     "note": "vs Yasuo: 50% win rate over 6 high-elo games"
-    },
-    "22": {
-     "games": 6,
-     "winRate": 0.167,
-     "note": "vs Ashe: 17% win rate over 6 high-elo games"
-    },
-    "96": {
-     "games": 6,
-     "winRate": 0.833,
-     "note": "vs Kog'Maw: 83% win rate over 6 high-elo games"
-    },
-    "119": {
-     "games": 6,
-     "winRate": 0.667,
-     "note": "vs Draven: 67% win rate over 6 high-elo games"
-    },
-    "222": {
-     "games": 5,
-     "winRate": 0.4,
-     "note": "vs Jinx: 40% win rate over 5 high-elo games"
-    },
-    "112": {
-     "games": 5,
-     "winRate": 0.8,
-     "note": "vs Viktor: 80% win rate over 5 high-elo games"
-    },
-    "895": {
-     "games": 5,
-     "winRate": 0.4,
-     "note": "vs Nilah: 40% win rate over 5 high-elo games"
-    },
-    "910": {
-     "games": 5,
-     "winRate": 0.4,
-     "note": "vs Hwei: 40% win rate over 5 high-elo games"
-    },
-    "163": {
-     "games": 5,
-     "winRate": 0.2,
-     "note": "vs Taliyah: 20% win rate over 5 high-elo games"
-    }
+    "shifts": []
    }
-  },
-  "TOP": {
-   "games": 27,
-   "winRate": 0.593,
-   "pickRate": 0.006,
-   "starter": [
-    {
-     "items": [
-      1086,
-      2003,
-      2003
-     ],
-     "games": 15,
-     "winRate": 0.533,
-     "share": 0.556
-    },
-    {
-     "items": [
-      1086,
-      2003,
-      2003,
-      3340
-     ],
-     "games": 9,
-     "winRate": 0.667,
-     "share": 0.333
-    },
-    {
-     "items": [
-      1083,
-      2003,
-      3340
-     ],
-     "games": 1,
-     "winRate": 1.0,
-     "share": 0.037
-    }
-   ],
-   "boots": [
-    {
-     "item": 3008,
-     "games": 11,
-     "winRate": 0.636,
-     "share": 0.407
-    },
-    {
-     "item": 3006,
-     "games": 11,
-     "winRate": 0.455,
-     "share": 0.407
-    },
-    {
-     "item": 3047,
-     "games": 4,
-     "winRate": 0.75,
-     "share": 0.148
-    },
-    {
-     "item": 3006,
-     "when": {
-      "enemyAD": 3
-     },
-     "reason": "vs physical damage",
-     "games": 9,
-     "winRate": 0.556,
-     "share": 0.333
-    },
-    {
-     "item": 3008,
-     "when": {
-      "enemyAssassins": 2
-     },
-     "reason": "vs burst",
-     "games": 9,
-     "winRate": 0.556,
-     "share": 0.333
-    }
-   ],
-   "core": [
-    {
-     "items": [
-      3087,
-      3124,
-      3302
-     ],
-     "games": 13,
-     "winRate": 0.538,
-     "share": 0.481
-    },
-    {
-     "items": [
-      3087,
-      3124,
-      6665
-     ],
-     "games": 3,
-     "winRate": 0.667,
-     "share": 0.111
-    },
-    {
-     "items": [
-      3124,
-      3143,
-      3153
-     ],
-     "games": 2,
-     "winRate": 0.5,
-     "share": 0.074
-    }
-   ],
-   "firstItem": [
-    {
-     "item": 3087,
-     "games": 23,
-     "winRate": 0.652,
-     "share": 0.852
-    },
-    {
-     "item": 3124,
-     "games": 3,
-     "winRate": 0.333,
-     "share": 0.111
-    },
-    {
-     "item": 3153,
-     "games": 1,
-     "winRate": 0.0,
-     "share": 0.037
-    }
-   ],
-   "items": [
-    {
-     "item": 3124,
-     "games": 26,
-     "winRate": 0.577,
-     "share": 0.963
-    },
-    {
-     "item": 3087,
-     "games": 23,
-     "winRate": 0.652,
-     "share": 0.852
-    },
-    {
-     "item": 3302,
-     "games": 16,
-     "winRate": 0.625,
-     "share": 0.593
-    },
-    {
-     "item": 6665,
-     "games": 9,
-     "winRate": 0.444,
-     "share": 0.333
-    },
-    {
-     "item": 3153,
-     "games": 5,
-     "winRate": 0.2,
-     "share": 0.185
-    },
-    {
-     "item": 3143,
-     "games": 3,
-     "winRate": 0.333,
-     "share": 0.111
-    },
-    {
-     "item": 3146,
-     "games": 1,
-     "winRate": 1.0,
-     "share": 0.037
-    },
-    {
-     "item": 3139,
-     "games": 1,
-     "winRate": 0.0,
-     "share": 0.037
-    },
-    {
-     "item": 6672,
-     "games": 1,
-     "winRate": 1.0,
-     "share": 0.037
-    }
-   ],
-   "situational": [
-    {
-     "item": 3302,
-     "when": {
-      "enemyAP": 3
-     },
-     "reason": "vs magic damage",
-     "games": 10,
-     "winRate": 0.5,
-     "deltaWinRate": 0.0,
-     "rush": false,
-     "lift": 2.1
-    },
-    {
-     "item": 3302,
-     "when": {
-      "enemyAssassins": 2
-     },
-     "reason": "vs burst",
-     "games": 11,
-     "winRate": 0.455,
-     "deltaWinRate": -0.345,
-     "rush": false,
-     "lift": 1.5
-    }
-   ],
-   "runes": [
-    {
-     "primary": 8000,
-     "keystone": 8008,
-     "perks": [
-      9111,
-      9104,
-      8299
-     ],
-     "secondary": 8400,
-     "perks2": [
-      8473,
-      8451
-     ],
-     "shards": [
-      5005,
-      5008,
-      5011
-     ],
-     "games": 9,
-     "winRate": 0.667,
-     "share": 0.333
-    },
-    {
-     "primary": 8000,
-     "keystone": 8008,
-     "perks": [
-      9111,
-      9104,
-      8017
-     ],
-     "secondary": 8400,
-     "perks2": [
-      8473,
-      8451
-     ],
-     "shards": [
-      5005,
-      5008,
-      5011
-     ],
-     "games": 3,
-     "winRate": 0.333,
-     "share": 0.111
-    }
-   ],
-   "skillOrder": [
-    {
-     "priority": "E>Q>W",
-     "order": "EQEQEREQEQRQWWWRW",
-     "games": 23,
-     "winRate": 0.652,
-     "share": 0.852
-    },
-    {
-     "priority": "Q>E>W",
-     "order": "EQEQQEQEQERRWWWRW",
-     "games": 4,
-     "winRate": 0.25,
-     "share": 0.148
-    }
-   ],
-   "spells": [
-    {
-     "spells": [
-      3,
-      4
-     ],
-     "games": 20,
-     "winRate": 0.6,
-     "share": 0.741
-    },
-    {
-     "spells": [
-      4,
-      21
-     ],
-     "games": 7,
-     "winRate": 0.571,
-     "share": 0.259
-    }
-   ],
-   "group": "TOP|Marksman",
-   "itemRates": {
-    "3124": 0.946,
-    "3087": 0.839,
-    "3302": 0.589,
-    "3008": 0.411,
-    "3006": 0.411,
-    "6665": 0.304,
-    "3153": 0.196,
-    "3047": 0.161,
-    "3143": 0.125
-   },
-   "vs": {}
   }
  }
 }

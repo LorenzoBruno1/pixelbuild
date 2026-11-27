@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Marksman]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 850 apparitions : **33% de dégâts magiques**, soins 224/min, contrôle 0.4 s/min, encaisse 1210/min.
+Mesuré sur 1158 apparitions : **33% de dégâts magiques**, soins 227/min, contrôle 0.4 s/min, encaisse 1222/min.
 Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -105,9 +105,9 @@ Yunara enters a Transcendent State that upgrades her basic Abilities.
 - Valeurs : `Buff_Duration` 15 · `RW_Damage_Base` 160 / 320 / 480 · `RW_ADRatio` 1.2 · `RW_APRatio` 0.75 · `RW_Slow_Duration` 1 · `RW_Slow_Amount` 0.99 · `RE_Dash_Speed` 1350 / 1500 / 1650 · `RW_CDR` 0.8
 
 ## Builds observés (haut niveau)
-Source : 581 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 888 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Yunara ADC]] : 581 parties · 51% de victoires · 1er objet [[Kraken Slayer]]
+- [[Yunara ADC]] : 888 parties · 52% de victoires · 1er objet [[Kraken Slayer]]
 
 ## Conseils
 **Avec :**

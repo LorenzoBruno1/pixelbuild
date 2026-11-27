@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Assassin]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 376 apparitions : **91% de dégâts magiques**, soins 854/min, contrôle 0.4 s/min, encaisse 1587/min.
+Mesuré sur 501 apparitions : **91% de dégâts magiques**, soins 851/min, contrôle 0.3 s/min, encaisse 1584/min.
 Profils : [[Profil AP]] · [[Profil Healer]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -97,9 +97,10 @@ Cougar Form: Nidalee transforms into Human Form, gaining ranged Attacks and repl
 - Valeurs : `PassivePercentMS` 10 · `TakedownBaseDamage` 5 / 30 / 55 · `TakedownADRatio` 0.75 · `TakedownAPRatio` 0.4 · `TakedownDamageAmp` 1 / 1.25 / 1.5 · `PounceCooldown` 3 / 2.5 / 2 · `PounceDamage` 50 / 90 / 130 · `PounceADRatio` 0.5 · `PounceAPRatio` 0.3 · `SwipeDamage` 70 / 130 / 190 · `SwipeADRatio` 0.7 · `SwipeAPRatio` 0.55
 
 ## Builds observés (haut niveau)
-Source : 255 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 385 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Nidalee Jungle]] : 255 parties · 53% de victoires · 1er objet [[Lich Bane]]
+- [[Nidalee Jungle]] : 373 parties · 53% de victoires · 1er objet [[Lich Bane]]
+- [[Nidalee Support]] : 12 parties · 75% de victoires · 1er objet [[Echoes of Helia]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

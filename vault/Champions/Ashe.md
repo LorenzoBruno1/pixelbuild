@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Marksman]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 255 apparitions : **12% de dégâts magiques**, soins 109/min, contrôle 1.6 s/min, encaisse 992/min.
+Mesuré sur 368 apparitions : **11% de dégâts magiques**, soins 112/min, contrôle 1.6 s/min, encaisse 1027/min.
 Profils : [[Profil AD]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -92,9 +92,10 @@ Ashe fires a missile of ice in a straight line. If the arrow collides with an en
 - Valeurs : `RBaseDamage` 200 / 400 / 600 · `MinStunDuration` 1 · `MaxStunDuration` 3.5 · `SlowRadius` 400 · `AoECoefficient` 1 · `APRatio` 1.2
 
 ## Builds observés (haut niveau)
-Source : 132 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 253 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Ashe ADC]] : 132 parties · 49% de victoires · 1er objet [[Hexoptics C44]]
+- [[Ashe ADC]] : 239 parties · 53% de victoires · 1er objet [[Hexoptics C44]]
+- [[Ashe Support]] : 14 parties · 43% de victoires · 1er objet [[Malignance]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

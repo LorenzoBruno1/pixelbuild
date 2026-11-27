@@ -24,21 +24,28 @@ Killing an enemy deals magic damage around them.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Galio Mid]] : acheté dans 23% des parties (59), 51% de victoires
-- [[Sion Top]] : acheté dans 24% des parties (38), 55% de victoires
-- [[Malphite Top]] : acheté dans 14% des parties (27), 56% de victoires
-- [[Ornn Top]] : acheté dans 10% des parties (13), 46% de victoires
-- [[Sion Mid]] : acheté dans 43% des parties (12), 67% de victoires
-- [[Rammus Jungle]] : acheté dans 14% des parties (12), 50% de victoires
-- [[Cho'Gath Top]] : acheté dans 13% des parties (10), 60% de victoires
-- [[Galio Top]] : acheté dans 24% des parties (9), 56% de victoires
-- [[Zac Jungle]] : acheté dans 8% des parties (8), 62% de victoires
-- [[Poppy Top]] : acheté dans 24% des parties (7), 43% de victoires
-- [[Maokai Top]] : acheté dans 25% des parties (6), 50% de victoires
+- [[Galio Mid]] : acheté dans 25% des parties (110), 49% de victoires
+- [[Sion Top]] : acheté dans 28% des parties (67), 54% de victoires
+- [[Malphite Top]] : acheté dans 17% des parties (61), 54% de victoires
+- [[Ornn Top]] : acheté dans 17% des parties (40), 50% de victoires
+- [[Sion Mid]] : acheté dans 56% des parties (32), 56% de victoires
+- [[Zac Jungle]] : acheté dans 11% des parties (19), 53% de victoires
+- [[Cho'Gath Top]] : acheté dans 13% des parties (19), 63% de victoires
+- [[Rammus Jungle]] : acheté dans 16% des parties (17), 41% de victoires
+- [[Shen Top]] : acheté dans 6% des parties (12), 67% de victoires
+- [[Galio Top]] : acheté dans 21% des parties (12), 58% de victoires
+- [[Zac Top]] : acheté dans 36% des parties (10), 50% de victoires
+- [[Amumu Jungle]] : acheté dans 20% des parties (9), 44% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Malphite Top]] si ≥ 3 AP (20 parties)
-- [[Sion Top]] si ≥ 3 AP (24 parties)
-- [[Sion Mid]] si ≥ 3 AP (8 parties)
-- [[Ornn Top]] si ≥ 3 AP (11 parties)
-- [[Galio Mid]] si ≥ 3 AP (36 parties)
+- [[Malphite Top]] si ≥ 3 AP (43 parties)
+- [[Zac Jungle]] si ≥ 3 AP (17 parties)
+- [[Amumu Jungle]] si ≥ 3 AP (9 parties)
+- [[Cho'Gath Top]] si ≥ 3 AP (13 parties)
+- [[Sion Top]] si ≥ 3 AP (48 parties)
+- [[Ornn Top]] si ≥ 3 AP (26 parties)
+- [[Rammus Jungle]] si ≥ 3 AP (11 parties)
+- [[Galio Mid]] si ≥ 3 AP (60 parties)
+- [[Galio Mid]] si ≥ 3 heavy CC (13 parties)
+- [[Galio Top]] si ≥ 3 AP (9 parties)
+- [[Galio Top]] si ≥ 2 assassins (9 parties)

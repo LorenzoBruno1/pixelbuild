@@ -20,19 +20,23 @@ Dealing magic damage with abilities or passives to champions reduces their Magic
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Rumble Top]] : acheté dans 38% des parties (48), 60% de victoires
-- [[Sylas Jungle]] : acheté dans 16% des parties (35), 63% de victoires
-- [[Sylas Mid]] : acheté dans 10% des parties (27), 41% de victoires
-- [[Locke Mid]] : acheté dans 8% des parties (26), 42% de victoires
-- [[Aurelion Sol ADC]] : acheté dans 38% des parties (25), 68% de victoires
-- [[Cassiopeia Mid]] : acheté dans 12% des parties (17), 41% de victoires
-- [[Annie Top]] : acheté dans 42% des parties (15), 60% de victoires
-- [[Mordekaiser Top]] : acheté dans 7% des parties (10), 40% de victoires
-- [[Lillia Jungle]] : acheté dans 7% des parties (10), 60% de victoires
-- [[Cassiopeia ADC]] : acheté dans 24% des parties (10), 60% de victoires
-- [[Diana Jungle]] : acheté dans 9% des parties (9), 67% de victoires
-- [[Taliyah Mid]] : acheté dans 5% des parties (9), 56% de victoires
+- [[Rumble Top]] : acheté dans 39% des parties (77), 61% de victoires
+- [[Sylas Jungle]] : acheté dans 15% des parties (50), 62% de victoires
+- [[Locke Mid]] : acheté dans 8% des parties (47), 51% de victoires
+- [[Sylas Mid]] : acheté dans 9% des parties (42), 45% de victoires
+- [[Aurelion Sol ADC]] : acheté dans 34% des parties (31), 74% de victoires
+- [[Lillia Jungle]] : acheté dans 10% des parties (22), 59% de victoires
+- [[Cassiopeia Mid]] : acheté dans 10% des parties (19), 47% de victoires
+- [[Nunu & Willump Jungle]] : acheté dans 8% des parties (17), 71% de victoires
+- [[Kennen Top]] : acheté dans 7% des parties (16), 75% de victoires
+- [[Annie Top]] : acheté dans 38% des parties (15), 60% de victoires
+- [[Singed Top]] : acheté dans 9% des parties (14), 43% de victoires
+- [[Sylas Top]] : acheté dans 17% des parties (14), 50% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Aurelion Sol ADC]] si ≥ 2 tanks (16 parties)
+- [[Aurelion Sol ADC]] si ≥ 2 tanks (18 parties)
 - [[Annie Top]] si ≥ 3 AD (10 parties)
+- [[Sylas Mid]] si ≥ 3 heavy CC (10 parties)
+- [[Sylas Top]] si ≥ 3 AP (9 parties)
+- [[Maokai Jungle]] si ≥ 2 tanks (8 parties)
+- [[Cassiopeia ADC]] si ≥ 2 tanks (9 parties)

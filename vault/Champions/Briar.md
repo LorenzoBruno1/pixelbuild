@@ -16,7 +16,7 @@ difficulty: 3
 Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 223 apparitions : **11% de dégâts magiques**, soins 1090/min, contrôle 1.1 s/min, encaisse 2381/min.
+Mesuré sur 400 apparitions : **11% de dégâts magiques**, soins 1047/min, contrôle 1.1 s/min, encaisse 2263/min.
 Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -99,9 +99,10 @@ Briar kicks her pillory's hemolith gemstone, marking the first champion it hits 
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `HuntDuration` 25000 · `FearDuration` 1.5 · `FleeSlowPercent` 0.35 · `AoERadius` 575 · `MinDashSpeed` 2500 · `MaxDashSpeed` 5000 · `IdealDashTime` 0.5 · `LifestealPercent` 0.1 / 0.15 / 0.2 · `ResistADRatio` 0.2 · `ExtraMoveSpeedPercent` 0.1 / 0.2 / 0.3
 
 ## Builds observés (haut niveau)
-Source : 98 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 279 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Briar Jungle]] : 98 parties · 52% de victoires · 1er objet [[Titanic Hydra]]
+- [[Briar Jungle]] : 268 parties · 52% de victoires · 1er objet [[The Collector]]
+- [[Briar Top]] : 11 parties · 18% de victoires · 1er objet [[Titanic Hydra]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

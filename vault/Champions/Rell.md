@@ -16,7 +16,7 @@ difficulty: 0
 Classes : [[Classe Tank]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 458 apparitions : **77% de dégâts magiques**, soins 146/min, contrôle 1.5 s/min, encaisse 1876/min.
+Mesuré sur 649 apparitions : **76% de dégâts magiques**, soins 148/min, contrôle 1.5 s/min, encaisse 1889/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -100,9 +100,9 @@ Rell explodes in a magnetic fury, violently Pulling nearby enemies toward hersel
 - Valeurs : `Duration` 2 · `BaseDamagePerSecond` 75 / 125 / 175 · `GravityHorizon` 225 · `GravityRadius` 375 · `GravityForce` 300 · `InitialRadius` 425
 
 ## Builds observés (haut niveau)
-Source : 329 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 519 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Rell Support]] : 329 parties · 58% de victoires · 1er objet [[Zeke's Convergence]]
+- [[Rell Support]] : 519 parties · 57% de victoires · 1er objet [[Zeke's Convergence]]
 
 ## Conseils
 **Avec :**

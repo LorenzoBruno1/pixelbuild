@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 312 apparitions : **0% de dégâts magiques**, soins 305/min, contrôle 1.0 s/min, encaisse 2015/min.
+Mesuré sur 429 apparitions : **0% de dégâts magiques**, soins 298/min, contrôle 1.0 s/min, encaisse 2032/min.
 Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -94,9 +94,9 @@ Any other enemies Vi collides with are dealt damage, knocked aside, and Stunned 
 - Valeurs : `RBaseSpeed` 800 · `RStunDuration` 1.3 · `RBaseDamage` 150 / 250 / 350 · `SecondaryTargetDamageMultiplier` 1 · `SecondaryTargetKnockbackDistance` 350 · `SecondaryTargetStunDuration` 0.75 · `SecondaryTargetKnockbackDuration` 0.25 · `RBonusADRatio` 0.9
 
 ## Builds observés (haut niveau)
-Source : 196 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 303 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Vi Jungle]] : 196 parties · 55% de victoires · 1er objet [[Trinity Force]]
+- [[Vi Jungle]] : 303 parties · 52% de victoires · 1er objet [[Trinity Force]]
 
 ## Conseils
 **Avec :**

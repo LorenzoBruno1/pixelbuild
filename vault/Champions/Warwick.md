@@ -16,7 +16,7 @@ difficulty: 3
 Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 212 apparitions : **52% de dégâts magiques**, soins 640/min, contrôle 0.9 s/min, encaisse 2589/min.
+Mesuré sur 269 apparitions : **52% de dégâts magiques**, soins 630/min, contrôle 0.9 s/min, encaisse 2545/min.
 Profils : [[Profil Healer]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -89,10 +89,10 @@ Warwick leaps in a direction (scaling with his bonus Move Speed), suppressing th
 - Valeurs : `RDuration` 1.5 · `RBaseDamage` 175 / 350 / 525
 
 ## Builds observés (haut niveau)
-Source : 148 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 204 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Warwick Top]] : 122 parties · 49% de victoires · 1er objet [[Terminus]]
-- [[Warwick Jungle]] : 26 parties · 42% de victoires · 1er objet [[Stridebreaker]] ⚠️ petit échantillon
+- [[Warwick Top]] : 158 parties · 51% de victoires · 1er objet [[Terminus]]
+- [[Warwick Jungle]] : 46 parties · 30% de victoires · 1er objet [[Stridebreaker]]
 
 ## Conseils
 **Avec :**

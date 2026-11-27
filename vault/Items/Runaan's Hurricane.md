@@ -21,15 +21,16 @@ Each bolt deals physical damage and applies On-Hit effects.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Yunara ADC]] : acheté dans 83% des parties (483), 55% de victoires
-- [[Zeri ADC]] : acheté dans 80% des parties (287), 54% de victoires
-- [[Jinx ADC]] : acheté dans 65% des parties (151), 52% de victoires
-- [[Twitch ADC]] : acheté dans 34% des parties (41), 49% de victoires
-- [[Kai'Sa ADC]] : acheté dans 4% des parties (30), 50% de victoires
-- [[Aphelios ADC]] : acheté dans 12% des parties (29), 62% de victoires
-- [[Ashe ADC]] : acheté dans 14% des parties (18), 22% de victoires
-- [[Kalista ADC]] : acheté dans 2% des parties (6), 50% de victoires
+- [[Yunara ADC]] : acheté dans 84% des parties (743), 54% de victoires
+- [[Zeri ADC]] : acheté dans 82% des parties (436), 55% de victoires
+- [[Jinx ADC]] : acheté dans 65% des parties (271), 51% de victoires
+- [[Twitch ADC]] : acheté dans 35% des parties (75), 49% de victoires
+- [[Kai'Sa ADC]] : acheté dans 4% des parties (52), 56% de victoires
+- [[Aphelios ADC]] : acheté dans 12% des parties (49), 59% de victoires
+- [[Kog'Maw ADC]] : acheté dans 14% des parties (25), 72% de victoires
+- [[Ashe ADC]] : acheté dans 10% des parties (25), 36% de victoires
+- [[Kalista ADC]] : acheté dans 2% des parties (10), 60% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Twitch ADC]] si ≥ 2 tanks (27 parties)
-- [[Ashe ADC]] si ≥ 2 assassins (14 parties)
+- [[Kog'Maw ADC]] si ≥ 2 tanks (15 parties)
+- [[Twitch ADC]] si ≥ 3 AD (45 parties)

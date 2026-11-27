@@ -2,42 +2,55 @@
 type: build
 champion: "Lissandra"
 role: Mid
-games: 178
-winrate: 0.539
+games: 310
+winrate: 0.513
 patch: "16.23"
 ---
 # Lissandra Mid
 
 Champion : [[Lissandra]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**178 parties Maître+ · 54% de victoires · 4% des parties**
+**310 parties Maître+ · 51% de victoires · 5% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Malignance]] | 98 | 55% | 60% |
-| 1er objet : [[Blackfire Torch]] | 56 | 32% | 52% |
-| 1er objet : [[Stormsurge]] | 11 | 6% | 64% |
-| Core : [[Malignance]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 23 | 13% | 52% |
-| Core : [[Malignance]] → [[Hextech Rocketbelt]] → [[Zhonya's Hourglass]] | 5 | 3% | 60% |
-| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 5 | 3% | 60% |
-| Bottes : [[Sorcerer's Shoes]] | 96 | 54% | 55% |
-| Bottes : [[Ionian Boots of Lucidity]] | 45 | 25% | 58% |
-| Bottes : [[Mercury's Treads]] | 34 | 19% | 50% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 88 | 49% | 55% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 85 | 48% | 54% |
-| Sorts : [[Flash]] + [[Teleport]] | 120 | 67% | 52% |
-| Sorts : [[Flash]] + [[Ignite]] | 55 | 31% | 60% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEE) | 166 | 93% | 54% |
-| Compétences : Q>E>W (WQEQQRQEQEEREWWWRW) | 12 | 7% | 50% |
-| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 28 | 16% | 46% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 23 | 13% | 56% |
+| 1er objet : [[Malignance]] | 191 | 62% | 53% |
+| 1er objet : [[Blackfire Torch]] | 82 | 26% | 51% |
+| 1er objet : [[Hextech Rocketbelt]] | 13 | 4% | 23% |
+| Core : [[Malignance]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 46 | 15% | 52% |
+| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 8 | 3% | 62% |
+| Core : [[Malignance]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 7 | 2% | 57% |
+| Bottes : [[Sorcerer's Shoes]] | 172 | 56% | 49% |
+| Bottes : [[Ionian Boots of Lucidity]] | 83 | 27% | 57% |
+| Bottes : [[Mercury's Treads]] | 46 | 15% | 54% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 163 | 53% | 53% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 136 | 44% | 51% |
+| Sorts : [[Flash]] + [[Teleport]] | 208 | 67% | 50% |
+| Sorts : [[Flash]] + [[Ignite]] | 97 | 31% | 56% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWE) | 289 | 93% | 52% |
+| Compétences : Q>E>W (QWQEQRQEQEREEW) | 20 | 6% | 50% |
+| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 62 | 20% | 48% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 39 | 13% | 46% |
 
-**Objets les plus achetés** : [[Malignance]] 55% (60% V) · [[Shadowflame]] 41% (60% V) · [[Zhonya's Hourglass]] 36% (57% V) · [[Blackfire Torch]] 32% (52% V) · [[Hextech Rocketbelt]] 25% (50% V) · [[Rabadon's Deathcap]] 11% (63% V) · [[Imperial Mandate]] 10% (71% V) · [[Stormsurge]] 9% (69% V) · [[Void Staff]] 5% (67% V) · [[Bloodletter's Curse]] 4% (86% V) · [[Cryptbloom]] 4% (57% V) · [[Luden's Echo]] 3% (20% V)
+**Objets les plus achetés** : [[Malignance]] 63% (54% V) · [[Shadowflame]] 45% (54% V) · [[Zhonya's Hourglass]] 37% (54% V) · [[Blackfire Torch]] 26% (51% V) · [[Hextech Rocketbelt]] 19% (53% V) · [[Rabadon's Deathcap]] 13% (54% V) · [[Imperial Mandate]] 9% (62% V) · [[Stormsurge]] 7% (64% V) · [[Cryptbloom]] 5% (62% V) · [[Void Staff]] 5% (62% V) · [[Luden's Echo]] 4% (33% V) · [[Bloodletter's Curse]] 2% (86% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Rabadon's Deathcap]] si ≥ 2 healers ennemis : Anti-heal, 9 parties, 67% V, ×2.1 plus souvent
-- [[Hextech Rocketbelt]] si ≥ 3 AP ennemis : vs magic damage, 20 parties, 50% V, ×1.6 plus souvent
-- [[Malignance]] si ≥ 3 AD ennemis : vs physical damage, 64 parties, 56% V, ×1.5 plus souvent, **acheté en 1er**
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 19 parties, 42% V
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 26 parties, 54% V
 
-**Face à (même poste)** : [[Ahri]] 30% (10) · [[Fizz]] 70% (10) · [[Sylas]] 44% (9) · [[Syndra]] 89% (9) · [[Zed]] 62% (8) · [[Yone]] 62% (8) · [[Twisted Fate]] 29% (7) · [[Viktor]] 50% (6) · [[Akali]] 67% (6) · [[Ekko]] 60% (5)
+**Face à (même poste)** : [[Akali]] 56% (18) · [[Zed]] 50% (16) · [[Sylas]] 53% (15) · [[Locke]] 53% (15) · [[Ahri]] 36% (14) · [[Yone]] 58% (12) · [[Syndra]] 83% (12) · [[Viktor]] 58% (12) · [[Fizz]] 64% (11) · [[LeBlanc]] 70% (10)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Akali]] : devant → [[Hextech Rocketbelt]] (3/7) · derrière → [[Shadowflame]] (3/5)
+- vs [[Zed]] : derrière → [[Zhonya's Hourglass]] (3/5)
+- vs [[Sylas]] : devant → [[Shadowflame]] (3/5)
+- vs [[Locke]] : derrière → [[Shadowflame]] (3/5)
+- vs [[Yone]] : devant → [[Zhonya's Hourglass]] (3/6)
+- vs [[Fizz]] : devant → [[Shadowflame]] (4/5)
+- vs [[LeBlanc]] : derrière → [[Shadowflame]] (4/6)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 77 | [[Shadowflame]] 40% · [[Hextech Rocketbelt]] 17% | [[Zhonya's Hourglass]] 45% · [[Shadowflame]] 21% |
+| À égalité | 93 | [[Shadowflame]] 55% · [[Hextech Rocketbelt]] 15% | [[Zhonya's Hourglass]] 46% · [[Rabadon's Deathcap]] 15% |
+| Derrière | 86 | [[Shadowflame]] 41% · [[Zhonya's Hourglass]] 24% | [[Zhonya's Hourglass]] 46% · [[Rabadon's Deathcap]] 15% |

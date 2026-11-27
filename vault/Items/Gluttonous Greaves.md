@@ -22,9 +22,12 @@ Gain 0.6% Omnivamp on Champion takedown, stacking up to 10 times.
 _Pas acheté comme objet légendaire dans nos parties._
 
 ## Acheté en réaction à la compo adverse
-- [[Kalista Top]] si ≥ 2 assassins (9 parties)
-- [[Draven ADC]] si ≥ 3 AP (17 parties)
-- [[Master Yi Jungle]] si ≥ 2 tanks (14 parties)
-- [[Master Yi Jungle]] si ≥ 3 AD (12 parties)
-- [[Katarina ADC]] si ≥ 3 AP (8 parties)
-- [[Xayah ADC]] si ≥ 2 assassins (48 parties)
+- [[Kalista Top]] si ≥ 2 assassins (12 parties)
+- [[Kalista Top]] si ≥ 3 AP (9 parties)
+- [[Lucian Mid]] si ≥ 2 tanks (8 parties)
+- [[Draven ADC]] si ≥ 3 AP (24 parties)
+- [[Varus ADC]] si ≥ 3 heavy CC (10 parties)
+- [[Aphelios ADC]] si ≥ 3 AP (56 parties)
+- [[Qiyana Mid]] si ≥ 3 AP (11 parties)
+- [[Katarina ADC]] si ≥ 3 AP (14 parties)
+- [[Smolder ADC]] si ≥ 3 heavy CC (12 parties)

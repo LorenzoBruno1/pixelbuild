@@ -22,33 +22,40 @@ For each second in combat with enemy champions, deal 2% bonus damage, up to 6%.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Lillia Jungle]] : acheté dans 96% des parties (134), 48% de victoires
-- [[Zyra Jungle]] : acheté dans 98% des parties (126), 54% de victoires
-- [[Rumble Top]] : acheté dans 87% des parties (111), 58% de victoires
-- [[Teemo Top]] : acheté dans 69% des parties (94), 57% de victoires
-- [[Singed Top]] : acheté dans 68% des parties (75), 53% de victoires
-- [[Viktor Mid]] : acheté dans 23% des parties (66), 59% de victoires
-- [[Nunu & Willump Jungle]] : acheté dans 59% des parties (61), 48% de victoires
-- [[Brand Mid]] : acheté dans 87% des parties (54), 56% de victoires
-- [[Malzahar Mid]] : acheté dans 58% des parties (54), 48% de victoires
-- [[Aurelion Sol ADC]] : acheté dans 61% des parties (40), 65% de victoires
-- [[Bard Support]] : acheté dans 12% des parties (40), 40% de victoires
-- [[Karthus ADC]] : acheté dans 44% des parties (38), 55% de victoires
+- [[Lillia Jungle]] : acheté dans 97% des parties (224), 46% de victoires
+- [[Zyra Jungle]] : acheté dans 98% des parties (179), 55% de victoires
+- [[Rumble Top]] : acheté dans 87% des parties (173), 57% de victoires
+- [[Teemo Top]] : acheté dans 68% des parties (130), 61% de victoires
+- [[Malzahar Mid]] : acheté dans 66% des parties (126), 55% de victoires
+- [[Nunu & Willump Jungle]] : acheté dans 50% des parties (108), 51% de victoires
+- [[Singed Top]] : acheté dans 68% des parties (106), 55% de victoires
+- [[Shaco Jungle]] : acheté dans 41% des parties (102), 56% de victoires
+- [[Viktor Mid]] : acheté dans 21% des parties (97), 55% de victoires
+- [[Aurelion Sol ADC]] : acheté dans 63% des parties (57), 63% de victoires
+- [[Bard Support]] : acheté dans 12% des parties (57), 44% de victoires
+- [[Brand Mid]] : acheté dans 84% des parties (56), 57% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Hwei ADC]] si ≥ 2 tanks (13 parties)
-- [[Hwei Mid]] si ≥ 2 tanks (18 parties)
-- [[Brand Support]] si ≥ 2 tanks (11 parties)
-- [[Amumu Jungle]] si ≥ 2 assassins (10 parties)
-- [[Udyr Jungle]] si ≥ 2 assassins (14 parties)
-- [[Annie Top]] si ≥ 2 tanks (9 parties)
+- [[Hwei Mid]] si ≥ 2 tanks (38 parties)
+- [[Hwei ADC]] si ≥ 2 tanks (21 parties)
+- [[Vel'Koz ADC]] si ≥ 2 tanks (9 parties)
+- [[Vel'Koz Support]] si ≥ 3 AD (10 parties)
+- [[Vladimir Top]] si ≥ 3 AD (9 parties)
+- [[Swain Mid]] si ≥ 3 AD (11 parties)
+- [[Swain Mid]] si ≥ 2 tanks (12 parties)
+- [[Diana Jungle]] si ≥ 2 tanks (15 parties)
+- [[Diana Jungle]] si ≥ 2 healers (10 parties)
+- [[Annie Top]] si ≥ 2 tanks (10 parties)
 - [[Annie Top]] si ≥ 3 AD (8 parties)
-- [[Anivia Mid]] si ≥ 2 assassins (16 parties)
-- [[Mel ADC]] si ≥ 2 tanks (8 parties)
-- [[Karthus ADC]] si ≥ 2 healers (16 parties)
-- [[Heimerdinger Top]] si ≥ 2 tanks (23 parties)
-- [[Mordekaiser Top]] si ≥ 2 healers (10 parties)
-- [[Viktor Mid]] si ≥ 2 healers (29 parties)
-- [[Viktor ADC]] si ≥ 3 AP (10 parties)
-- [[Azir Mid]] si ≥ 2 tanks (9 parties)
-- [[Fiddlesticks Jungle]] si ≥ 2 healers (8 parties)
+- [[Anivia Top]] si ≥ 2 tanks (9 parties)
+- [[Mel ADC]] si ≥ 2 tanks (12 parties)
+- [[Mel ADC]] si ≥ 3 AD (10 parties)
+- [[Karthus ADC]] si ≥ 2 healers (23 parties)
+- [[Karthus ADC]] si ≥ 2 tanks (30 parties)
+- [[Aurora Top]] si ≥ 2 tanks (8 parties)
+- [[Viktor Mid]] si ≥ 2 tanks (60 parties)
+- [[Viktor ADC]] si ≥ 3 AP (14 parties)
+- [[Azir Mid]] si ≥ 2 tanks (14 parties)
+- [[Bard Support]] si ≥ 3 heavy CC (9 parties)
+- [[Bard Support]] si ≥ 2 healers (25 parties)
+- [[Fiddlesticks Jungle]] si ≥ 2 healers (18 parties)

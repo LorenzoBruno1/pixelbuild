@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Tank]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 479 apparitions : **74% de dégâts magiques**, soins 413/min, contrôle 2.1 s/min, encaisse 2707/min.
+Mesuré sur 670 apparitions : **75% de dégâts magiques**, soins 410/min, contrôle 2.1 s/min, encaisse 2693/min.
 Profils : [[Profil AP]] · [[Profil Healer]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -91,11 +91,11 @@ Devours an enemy unit, dealing a high amount of true damage. If the target is ki
 - Valeurs : `RBaseMonsterDamage` 1200 · `RBaseDamage` 300 / 475 / 650 · `RHealthPerStack` 80 / 120 / 160 · `RMinionMaxStacks` 6 · `RStoneplateRatio` 1 · `CastRangePerStack` 2.5 · `MaxBonusCastRange` 25 · `AttackRangePerStack` 4.7 / 6.2 / 7.7 · `MaxBonusAttackRange` 75
 
 ## Builds observés (haut niveau)
-Source : 287 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 471 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Cho'Gath Jungle]] : 190 parties · 46% de victoires · 1er objet [[Heartsteel]]
-- [[Cho'Gath Top]] : 79 parties · 48% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Cho'Gath Mid]] : 18 parties · 56% de victoires · 1er objet [[Hextech Rocketbelt]] ⚠️ petit échantillon
+- [[Cho'Gath Jungle]] : 290 parties · 49% de victoires · 1er objet [[Heartsteel]]
+- [[Cho'Gath Top]] : 145 parties · 49% de victoires · 1er objet [[Heartsteel]]
+- [[Cho'Gath Mid]] : 36 parties · 58% de victoires · 1er objet [[Hextech Rocketbelt]]
 
 ## Conseils
 **Avec :**

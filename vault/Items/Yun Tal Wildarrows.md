@@ -24,23 +24,21 @@ Attacks reduce this cooldown by 1 second, increased to 2 seconds for Critical St
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Yunara ADC]] : acheté dans 42% des parties (247), 56% de victoires
-- [[Tristana ADC]] : acheté dans 79% des parties (212), 49% de victoires
-- [[Zeri ADC]] : acheté dans 56% des parties (203), 55% de victoires
-- [[Xayah ADC]] : acheté dans 57% des parties (154), 59% de victoires
-- [[Sivir ADC]] : acheté dans 75% des parties (116), 45% de victoires
-- [[Jinx ADC]] : acheté dans 32% des parties (75), 53% de victoires
-- [[Tristana Mid]] : acheté dans 72% des parties (42), 38% de victoires
-- [[Tryndamere Top]] : acheté dans 34% des parties (38), 40% de victoires
-- [[Twitch ADC]] : acheté dans 28% des parties (33), 42% de victoires
-- [[Kai'Sa ADC]] : acheté dans 4% des parties (29), 69% de victoires
-- [[Ashe ADC]] : acheté dans 19% des parties (25), 48% de victoires
-- [[Caitlyn ADC]] : acheté dans 9% des parties (23), 48% de victoires
+- [[Yunara ADC]] : acheté dans 40% des parties (355), 55% de victoires
+- [[Tristana ADC]] : acheté dans 78% des parties (355), 51% de victoires
+- [[Xayah ADC]] : acheté dans 62% des parties (324), 54% de victoires
+- [[Zeri ADC]] : acheté dans 58% des parties (309), 53% de victoires
+- [[Sivir ADC]] : acheté dans 75% des parties (200), 46% de victoires
+- [[Jinx ADC]] : acheté dans 28% des parties (116), 53% de victoires
+- [[Tryndamere Top]] : acheté dans 31% des parties (57), 53% de victoires
+- [[Tristana Mid]] : acheté dans 63% des parties (52), 42% de victoires
+- [[Twitch ADC]] : acheté dans 23% des parties (49), 41% de victoires
+- [[Caitlyn ADC]] : acheté dans 8% des parties (39), 51% de victoires
+- [[Ashe ADC]] : acheté dans 13% des parties (32), 50% de victoires
+- [[Twisted Fate ADC]] : acheté dans 77% des parties (20), 55% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Twitch ADC]] si ≥ 2 tanks (23 parties)
-- [[Tryndamere Top]] si ≥ 2 tanks (25 parties)
-- [[Ashe ADC]] si ≥ 2 healers (11 parties)
-- [[Nilah ADC]] si ≥ 3 AD (12 parties)
-- [[Nilah ADC]] si ≥ 2 tanks (12 parties)
-- [[Nilah ADC]] si ≥ 2 assassins (10 parties)
+- [[Twisted Fate Top]] si ≥ 2 assassins (8 parties)
+- [[Tryndamere Top]] si ≥ 2 tanks (34 parties)
+- [[Ashe ADC]] si ≥ 2 healers (14 parties)
+- [[Nilah ADC]] si ≥ 2 tanks (13 parties)

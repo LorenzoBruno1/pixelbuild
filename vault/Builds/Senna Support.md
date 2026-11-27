@@ -2,40 +2,52 @@
 type: build
 champion: "Senna"
 role: Support
-games: 157
-winrate: 0.529
+games: 280
+winrate: 0.532
 patch: "16.23"
 ---
 # Senna Support
 
 Champion : [[Senna]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**157 parties Maître+ · 53% de victoires · 4% des parties**
+**280 parties Maître+ · 53% de victoires · 4% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Black Cleaver]] | 114 | 73% | 54% |
-| 1er objet : [[Statikk Shiv]] | 15 | 10% | 53% |
-| 1er objet : [[Serpent's Fang]] | 6 | 4% | 83% |
-| Core : [[Black Cleaver]] → [[Statikk Shiv]] → [[Rapid Firecannon]] | 10 | 6% | 60% |
-| Core : [[Black Cleaver]] → [[Infinity Edge]] → [[Rapid Firecannon]] | 8 | 5% | 38% |
-| Core : [[Black Cleaver]] → [[Infinity Edge]] → [[Statikk Shiv]] | 5 | 3% | 80% |
-| Bottes : [[Boots of Swiftness]] | 130 | 83% | 56% |
-| Bottes : [[Plated Steelcaps]] | 10 | 6% | 40% |
-| Bottes : [[Berserker's Greaves]] | 3 | 2% | 67% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 99 | 63% | 54% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 28 | 18% | 54% |
-| Sorts : [[Flash]] + [[Heal]] | 138 | 88% | 51% |
-| Sorts : [[Exhaust]] + [[Flash]] | 12 | 8% | 50% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWE) | 146 | 93% | 56% |
-| Compétences : Q>E>W (QWEQQRQEQEREEWW) | 2 | 1% | 50% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Gathering Storm]] / [[Magical Footwear]] · [[Jack Of All Trades]] · Attack Speed, Adaptive Force, Health | 17 | 11% | 53% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Gathering Storm]] / [[Jack Of All Trades]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health | 17 | 11% | 35% |
+| 1er objet : [[Black Cleaver]] | 188 | 67% | 57% |
+| 1er objet : [[Statikk Shiv]] | 24 | 9% | 42% |
+| 1er objet : [[Serpent's Fang]] | 12 | 4% | 58% |
+| Core : [[Black Cleaver]] → [[Statikk Shiv]] → [[Rapid Firecannon]] | 15 | 5% | 53% |
+| Core : [[Black Cleaver]] → [[Infinity Edge]] → [[Rapid Firecannon]] | 8 | 3% | 38% |
+| Core : [[Black Cleaver]] → [[Infinity Edge]] → [[Statikk Shiv]] | 5 | 2% | 80% |
+| Bottes : [[Boots of Swiftness]] | 232 | 83% | 56% |
+| Bottes : [[Plated Steelcaps]] | 15 | 5% | 53% |
+| Bottes : [[Mercury's Treads]] | 5 | 2% | 20% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 166 | 59% | 53% |
+| Départ : [[Health Potion]] + [[Health Potion]] | 60 | 21% | 57% |
+| Sorts : [[Flash]] + [[Heal]] | 239 | 85% | 52% |
+| Sorts : [[Exhaust]] + [[Flash]] | 28 | 10% | 54% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWE) | 254 | 91% | 55% |
+| Compétences : Q>E>W (QWEQQRQEQER) | 6 | 2% | 67% |
+| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Gathering Storm]] / [[Jack Of All Trades]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health | 33 | 12% | 42% |
+| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Gathering Storm]] / [[Magical Footwear]] · [[Jack Of All Trades]] · Attack Speed, Adaptive Force, Health | 30 | 11% | 57% |
 
-**Objets les plus achetés** : [[Black Cleaver]] 81% (55% V) · [[Statikk Shiv]] 38% (60% V) · [[Rapid Firecannon]] 27% (57% V) · [[Infinity Edge]] 15% (50% V) · [[Hexoptics C44]] 12% (72% V) · [[Serpent's Fang]] 10% (62% V) · [[Chempunk Chainsword]] 8% (92% V) · [[Edge of Night]] 7% (64% V) · [[Phantom Dancer]] 4% (50% V) · [[Mortal Reminder]] 2% (25% V) · [[Echoes of Helia]] 2% (25% V) · [[Youmuu's Ghostblade]] 2% (100% V)
+**Objets les plus achetés** : [[Black Cleaver]] 75% (57% V) · [[Statikk Shiv]] 32% (56% V) · [[Rapid Firecannon]] 26% (54% V) · [[Serpent's Fang]] 14% (58% V) · [[Infinity Edge]] 11% (47% V) · [[Edge of Night]] 8% (71% V) · [[Hexoptics C44]] 7% (65% V) · [[Chempunk Chainsword]] 6% (88% V) · [[Youmuu's Ghostblade]] 4% (67% V) · [[Umbral Glaive]] 4% (46% V) · [[Echoes of Helia]] 4% (40% V) · [[Phantom Dancer]] 3% (56% V)
 
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Chempunk Chainsword]] si ≥ 2 healers ennemis : Anti-heal, 10 parties, 90% V, ×6.4 plus souvent
-- [[Infinity Edge]] si ≥ 3 AD ennemis : vs physical damage, 16 parties, 44% V, ×2.2 plus souvent
+**Face à (même poste)** : [[Nautilus]] 44% (27) · [[Lulu]] 47% (17) · [[Thresh]] 50% (16) · [[Sona]] 40% (15) · [[Alistar]] 33% (15) · [[Bard]] 54% (13) · [[Karma]] 75% (12) · [[Nami]] 58% (12) · [[Zilean]] 82% (11) · [[Janna]] 67% (9)
 
-**Face à (même poste)** : [[Nautilus]] 38% (16) · [[Bard]] 50% (10) · [[Alistar]] 50% (10) · [[Sona]] 30% (10) · [[Thresh]] 56% (9) · [[Lulu]] 44% (9) · [[Rakan]] 50% (8) · [[Karma]] 71% (7) · [[Nami]] 57% (7) · [[Rell]] 33% (6)
+**2e objet selon la lane, par matchup** :
+- vs [[Nautilus]] : devant → [[Statikk Shiv]] (7/12)
+- vs [[Lulu]] : devant → [[Statikk Shiv]] (3/6)
+- vs [[Thresh]] : devant → [[Rapid Firecannon]] (3/7)
+- vs [[Sona]] : devant → [[Statikk Shiv]] (3/5)
+- vs [[Alistar]] : devant → [[Infinity Edge]] (3/6)
+- vs [[Nami]] : devant → [[Statikk Shiv]] (5/8)
+- vs [[Zilean]] : devant → [[Rapid Firecannon]] (4/7)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 115 | [[Statikk Shiv]] 35% · [[Rapid Firecannon]] 23% | [[Rapid Firecannon]] 21% · [[Infinity Edge]] 20% |
+| À égalité | 76 | [[Statikk Shiv]] 29% · [[Rapid Firecannon]] 25% | [[Black Cleaver]] 18% · [[Hexoptics C44]] 18% |
+| Derrière | 9 | [[Rapid Firecannon]] 44% · [[Black Cleaver]] 33% | - |

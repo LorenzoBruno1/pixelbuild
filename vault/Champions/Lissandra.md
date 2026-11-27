@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 349 apparitions : **94% de dégâts magiques**, soins 145/min, contrôle 1.7 s/min, encaisse 1231/min.
+Mesuré sur 507 apparitions : **94% de dégâts magiques**, soins 147/min, contrôle 1.7 s/min, encaisse 1243/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -91,10 +91,10 @@ In either case, dark ice eminates from the target, dealing {{ calculateddamage }
 - Valeurs : `APRatio` 0.75 · `BaseDamage` 150 / 250 / 350 · `SlowAmount` -0.45 / -0.6 / -0.75 · `SlowDuration` 3 · `EnemyCastDuration` 1.5 · `SelfCastDuration` 2.5 · `SelfCastFlatHeal` 100 / 150 / 200 · `SelfCastMissingHPRatio` 1 · `SelfCastMissingHPPerAbove` 1 · `StartingAoESize` 292 · `PercentMissingHPRatio` 0.55
 
 ## Builds observés (haut niveau)
-Source : 200 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 351 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Lissandra Mid]] : 178 parties · 54% de victoires · 1er objet [[Malignance]]
-- [[Lissandra Top]] : 22 parties · 36% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
+- [[Lissandra Mid]] : 310 parties · 51% de victoires · 1er objet [[Malignance]]
+- [[Lissandra Top]] : 41 parties · 42% de victoires · 1er objet [[Blackfire Torch]]
 
 ## Conseils
 **Avec :**

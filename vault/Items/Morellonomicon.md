@@ -20,7 +20,13 @@ Dealing magic damage to champions applies 40% Wounds for 3 seconds.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Karma Support]] : acheté dans 1% des parties (5), 60% de victoires
+- [[Karma Support]] : acheté dans 2% des parties (12), 50% de victoires
+- [[Malzahar Mid]] : acheté dans 5% des parties (10), 30% de victoires
+- [[Brand Support]] : acheté dans 14% des parties (7), 71% de victoires
+- [[Neeko Support]] : acheté dans 4% des parties (7), 57% de victoires
+- [[Seraphine Support]] : acheté dans 2% des parties (6), 33% de victoires
+- [[Mordekaiser Top]] : acheté dans 2% des parties (5), 80% de victoires
+- [[Ziggs ADC]] : acheté dans 3% des parties (5), 40% de victoires
 
 ## Acheté en réaction à la compo adverse
 -

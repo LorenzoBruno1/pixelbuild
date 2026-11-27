@@ -16,7 +16,7 @@ difficulty: 3
 Classes : [[Classe Support]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 209 apparitions : **84% de dégâts magiques**, soins 1557/min, contrôle 1.2 s/min, encaisse 854/min.
+Mesuré sur 311 apparitions : **84% de dégâts magiques**, soins 1611/min, contrôle 1.2 s/min, encaisse 858/min.
 Profils : [[Profil AP]] · [[Profil Healer]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -92,9 +92,9 @@ Soraka fills her allies with hope, instantly restoring health to herself and all
 - Valeurs : `BaseHeal` 150 / 250 / 350 · `HealingAmpForLowHealthAllies` 0.5
 
 ## Builds observés (haut niveau)
-Source : 125 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 223 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Soraka Support]] : 125 parties · 50% de victoires · 1er objet [[Moonstone Renewer]]
+- [[Soraka Support]] : 223 parties · 52% de victoires · 1er objet [[Moonstone Renewer]]
 
 ## Conseils
 **Avec :**

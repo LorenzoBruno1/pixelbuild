@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Marksman]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 1299 apparitions : **39% de dégâts magiques**, soins 175/min, contrôle 0.1 s/min, encaisse 1203/min.
+Mesuré sur 1893 apparitions : **40% de dégâts magiques**, soins 176/min, contrôle 0.1 s/min, encaisse 1207/min.
 Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -108,9 +108,10 @@ Kai'Sa dashes near an enemy champion.
 - Valeurs : `RBaseValue` 100 / 150 / 200 · `RRange` 2000 / 2500 / 3000 · `RShieldDuration` 2 · `RTotalADRatio` 0.9 / 1.35 / 1.8 · `RAPRatio` 1.2
 
 ## Builds observés (haut niveau)
-Source : 764 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1355 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Kai'Sa ADC]] : 764 parties · 48% de victoires · 1er objet [[Kraken Slayer]]
+- [[Kai'Sa ADC]] : 1344 parties · 50% de victoires · 1er objet [[Kraken Slayer]]
+- [[Kai'Sa Mid]] : 11 parties · 46% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

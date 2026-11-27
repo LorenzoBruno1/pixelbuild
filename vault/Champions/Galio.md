@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Tank]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 531 apparitions : **98% de dégâts magiques**, soins 123/min, contrôle 1.4 s/min, encaisse 2138/min.
+Mesuré sur 753 apparitions : **98% de dégâts magiques**, soins 123/min, contrôle 1.4 s/min, encaisse 2171/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -102,11 +102,11 @@ When Galio lands, he Knocks Up for {{ stundurationouter }} seconds and deals {{ 
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `StunDurationOuter` 0.75 · `TemporaryWShieldDuration` 5
 
 ## Builds observés (haut niveau)
-Source : 353 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 575 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Galio Mid]] : 259 parties · 51% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Galio Support]] : 56 parties · 46% de victoires · 1er objet [[Locket of the Iron Solari]]
-- [[Galio Top]] : 38 parties · 32% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Galio Mid]] : 438 parties · 52% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Galio Support]] : 81 parties · 43% de victoires · 1er objet [[Locket of the Iron Solari]]
+- [[Galio Top]] : 56 parties · 43% de victoires · 1er objet [[Hextech Rocketbelt]]
 
 ## Conseils
 **Avec :**

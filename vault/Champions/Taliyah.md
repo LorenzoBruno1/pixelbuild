@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 649 apparitions : **96% de dégâts magiques**, soins 146/min, contrôle 1.2 s/min, encaisse 1050/min.
+Mesuré sur 920 apparitions : **96% de dégâts magiques**, soins 146/min, contrôle 1.2 s/min, encaisse 1055/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -92,12 +92,12 @@ This ability cannot be cast if Taliyah has taken damage from Champions or struct
 - Valeurs : `DamageLockoutTime` 3 · `MaxJumpRange` 700 · `MinJumpRange` 150 · `MaxJumpRangeOverWalls` 1000 · `WallDuration` 4 · `WallLength` 2500 / 4500 / 6500 · `DCapPassive` 0.1 · `MissileSpeed` 2000 · `ManaCost` 100
 
 ## Builds observés (haut niveau)
-Source : 468 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 737 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Taliyah Jungle]] : 223 parties · 52% de victoires · 1er objet [[Blackfire Torch]]
-- [[Taliyah Mid]] : 179 parties · 44% de victoires · 1er objet [[Blackfire Torch]]
-- [[Taliyah ADC]] : 53 parties · 64% de victoires · 1er objet [[Blackfire Torch]]
-- [[Taliyah Support]] : 13 parties · 31% de victoires · 1er objet [[Rylai's Crystal Scepter]] ⚠️ petit échantillon
+- [[Taliyah Jungle]] : 329 parties · 53% de victoires · 1er objet [[Blackfire Torch]]
+- [[Taliyah Mid]] : 308 parties · 49% de victoires · 1er objet [[Blackfire Torch]]
+- [[Taliyah ADC]] : 80 parties · 55% de victoires · 1er objet [[Blackfire Torch]]
+- [[Taliyah Support]] : 20 parties · 35% de victoires · 1er objet [[Rylai's Crystal Scepter]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -2,44 +2,57 @@
 type: build
 champion: "Aatrox"
 role: Top
-games: 176
-winrate: 0.608
+games: 327
+winrate: 0.526
 patch: "16.23"
 ---
 # Aatrox Top
 
 Champion : [[Aatrox]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**176 parties Maître+ · 61% de victoires · 4% des parties**
+**327 parties Maître+ · 53% de victoires · 5% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Eclipse]] | 76 | 43% | 59% |
-| 1er objet : [[Spear of Shojin]] | 36 | 20% | 61% |
-| 1er objet : [[Black Cleaver]] | 18 | 10% | 72% |
-| Core : [[Eclipse]] → [[Spear of Shojin]] → [[Death's Dance]] | 5 | 3% | 60% |
-| Core : [[Eclipse]] → [[Death's Dance]] → [[Sundered Sky]] | 4 | 2% | 50% |
-| Core : [[Eclipse]] → [[Black Cleaver]] → [[Death's Dance]] | 4 | 2% | 100% |
-| Bottes : [[Plated Steelcaps]] | 113 | 64% | 61% |
-| Bottes : [[Mercury's Treads]] | 46 | 26% | 59% |
-| Bottes : [[Gluttonous Greaves]] | 3 | 2% | 100% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 43 | 24% | 58% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 43 | 24% | 58% |
-| Sorts : [[Flash]] + [[Ignite]] | 98 | 56% | 57% |
-| Sorts : [[Flash]] + [[Teleport]] | 63 | 36% | 65% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 175 | 99% | 61% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Last Stand]] / [[Bone Plating]] · [[Revitalize]] · Adaptive Force, Adaptive Force, Health Scaling | 50 | 28% | 52% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Second Wind]] · [[Overgrowth]] · Adaptive Force, Adaptive Force, Health | 4 | 2% | 75% |
+| 1er objet : [[Eclipse]] | 135 | 41% | 50% |
+| 1er objet : [[Spear of Shojin]] | 77 | 24% | 52% |
+| 1er objet : [[Sundered Sky]] | 27 | 8% | 63% |
+| Core : [[Eclipse]] → [[Spear of Shojin]] → [[Death's Dance]] | 12 | 4% | 58% |
+| Core : [[Eclipse]] → [[Black Cleaver]] → [[Death's Dance]] | 7 | 2% | 100% |
+| Core : [[Eclipse]] → [[Death's Dance]] → [[Sundered Sky]] | 6 | 2% | 50% |
+| Bottes : [[Plated Steelcaps]] | 211 | 64% | 53% |
+| Bottes : [[Mercury's Treads]] | 83 | 25% | 55% |
+| Bottes : [[Gluttonous Greaves]] | 4 | 1% | 100% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] | 85 | 26% | 58% |
+| Départ : [[Doran's Shield]] + [[Health Potion]] | 76 | 23% | 45% |
+| Sorts : [[Flash]] + [[Ignite]] | 191 | 58% | 50% |
+| Sorts : [[Flash]] + [[Teleport]] | 109 | 33% | 58% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 326 | 100% | 53% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Last Stand]] / [[Bone Plating]] · [[Revitalize]] · Adaptive Force, Adaptive Force, Health Scaling | 83 | 25% | 54% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Last Stand]] / [[Revitalize]] · [[Second Wind]] · Adaptive Force, Adaptive Force, Health Scaling | 8 | 2% | 50% |
 
-**Objets les plus achetés** : [[Eclipse]] 45% (61% V) · [[Spear of Shojin]] 38% (61% V) · [[Death's Dance]] 32% (59% V) · [[Black Cleaver]] 25% (73% V) · [[Sundered Sky]] 24% (60% V) · [[Voltaic Cyclosword]] 14% (72% V) · [[Maw of Malmortius]] 11% (75% V) · [[Sterak's Gage]] 10% (78% V) · [[Serylda's Grudge]] 6% (70% V) · [[Edge of Night]] 5% (56% V) · [[Spirit Visage]] 4% (88% V) · [[Serpent's Fang]] 4% (75% V)
+**Objets les plus achetés** : [[Eclipse]] 43% (51% V) · [[Spear of Shojin]] 42% (51% V) · [[Death's Dance]] 30% (61% V) · [[Sundered Sky]] 28% (52% V) · [[Black Cleaver]] 21% (69% V) · [[Voltaic Cyclosword]] 15% (61% V) · [[Maw of Malmortius]] 11% (54% V) · [[Sterak's Gage]] 10% (74% V) · [[Serylda's Grudge]] 6% (50% V) · [[Endless Hunger]] 6% (58% V) · [[Serpent's Fang]] 6% (56% V) · [[Edge of Night]] 4% (54% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Voltaic Cyclosword]] si ≥ 3 AD ennemis : vs physical damage, 19 parties, 68% V, ×2.6 plus souvent
-- [[Maw of Malmortius]] si ≥ 3 AP ennemis : vs magic damage, 12 parties, 67% V, ×2.4 plus souvent
-- [[Black Cleaver]] si ≥ 3 AP ennemis : vs magic damage, 22 parties, 73% V, ×1.6 plus souvent
-- [[Death's Dance]] si ≥ 3 heavy CC ennemis : vs crowd control, 8 parties, 38% V, ×1.6 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 32 parties, 66% V
-- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 10 parties, 40% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 78 parties, 65% V
+- [[Maw of Malmortius]] si ≥ 3 AP ennemis : vs magic damage, 27 parties, 48% V, ×4.4 plus souvent
+- [[Black Cleaver]] si ≥ 3 heavy CC ennemis : vs crowd control, 11 parties, 73% V, ×1.8 plus souvent
+- [[Black Cleaver]] si ≥ 2 tanks ennemis : vs tanks, 46 parties, 67% V, ×1.7 plus souvent
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 60 parties, 58% V
+- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 19 parties, 53% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 149 parties, 56% V
 
-**Face à (même poste)** : [[Yone]] 67% (9) · [[Irelia]] 67% (9) · [[Renekton]] 100% (7) · [[Camille]] 29% (7) · [[Jayce]] 71% (7) · [[K'Sante]] 71% (7) · [[Fiora]] 83% (6) · [[Mordekaiser]] 40% (5) · [[Darius]] 60% (5) · [[Dr. Mundo]] 60% (5)
+**Face à (même poste)** : [[Jayce]] 54% (24) · [[Renekton]] 67% (18) · [[Fiora]] 50% (14) · [[Yone]] 57% (14) · [[Irelia]] 54% (13) · [[Gangplank]] 33% (12) · [[Darius]] 58% (12) · [[K'Sante]] 73% (11) · [[Illaoi]] 56% (9) · [[Urgot]] 33% (9)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Jayce]] : derrière → [[Death's Dance]] (3/10)
+- vs [[Yone]] : devant → [[Voltaic Cyclosword]] (3/5) · derrière → [[Spear of Shojin]] (3/5)
+- vs [[Darius]] : derrière → [[Sterak's Gage]] (3/5)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 103 | [[Black Cleaver]] 20% · [[Spear of Shojin]] 19% | [[Death's Dance]] 47% · [[Endless Hunger]] 10% |
+| À égalité | 82 | [[Sundered Sky]] 30% · [[Spear of Shojin]] 22% | [[Death's Dance]] 45% · [[Serylda's Grudge]] 12% |
+| Derrière | 79 | [[Sundered Sky]] 22% · [[Spear of Shojin]] 18% | [[Death's Dance]] 37% · [[Maw of Malmortius]] 20% |
+- [[Maw of Malmortius]] en 3e objet : 7% quand devant, 20% quand derrière → plutôt **derrière**
+- [[Death's Dance]] en 3e objet : 47% quand devant, 37% quand derrière → plutôt **devant**

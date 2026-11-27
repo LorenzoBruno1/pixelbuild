@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 200 apparitions : **95% de dégâts magiques**, soins 199/min, contrôle 0.9 s/min, encaisse 1597/min.
+Mesuré sur 267 apparitions : **95% de dégâts magiques**, soins 197/min, contrôle 0.9 s/min, encaisse 1608/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -100,10 +100,10 @@ Active: Ryze opens a portal to another location. After {{ chargetimetooltip }} s
 - Valeurs : `ChargeTime` 2.1 · `TeleportTime` 0.65 · `AllyIndicatorBuffDuration` 0.75 · `ChargeTimeTooltip` 2 · `OverloadDamageBonus` 40 / 70 / 100 · `OverloadHealPercent` 20 / 25 / 30 · `HealPercentMinionMod` 0.33 · `MinimumCastRange` 1000
 
 ## Builds observés (haut niveau)
-Source : 128 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 195 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Ryze Mid]] : 111 parties · 47% de victoires · 1er objet [[Rod of Ages]]
-- [[Ryze Top]] : 17 parties · 71% de victoires · 1er objet [[Rod of Ages]] ⚠️ petit échantillon
+- [[Ryze Mid]] : 164 parties · 48% de victoires · 1er objet [[Rod of Ages]]
+- [[Ryze Top]] : 31 parties · 55% de victoires · 1er objet [[Rod of Ages]]
 
 ## Conseils
 **Avec :**

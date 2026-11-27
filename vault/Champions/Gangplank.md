@@ -16,7 +16,7 @@ difficulty: 9
 Classes : [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 282 apparitions : **21% de dégâts magiques**, soins 262/min, contrôle 0.4 s/min, encaisse 1440/min.
+Mesuré sur 449 apparitions : **21% de dégâts magiques**, soins 258/min, contrôle 0.4 s/min, encaisse 1451/min.
 Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -96,10 +96,10 @@ Raise Morale: Allies inside Cannon Barrage gain {{ raisemoralehaste }}% Move Spe
 - Valeurs : `DamagePerWave` 40 / 70 / 100 · `DeathsDaughterBaseDamage` 120 / 210 / 300 · `RaiseMoraleHaste` 40 · `ZoneDuration` 8 · `CannonDelay` 0.5 · `CannonInterval` 2 · `SlowPercent` 30 · `SlowDuration` 0.5 · `DeathsDaughterSlow` 75 · `DeathsDaughterSlowDuration` 1 · `RaiseMoraleHasteDuration` 2 · `TotalWavesTooltip` 12
 
 ## Builds observés (haut niveau)
-Source : 173 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 340 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Gangplank Top]] : 157 parties · 56% de victoires · 1er objet [[Essence Reaver]]
-- [[Gangplank Mid]] : 16 parties · 56% de victoires · 1er objet [[Essence Reaver]] ⚠️ petit échantillon
+- [[Gangplank Top]] : 313 parties · 56% de victoires · 1er objet [[Essence Reaver]]
+- [[Gangplank Mid]] : 27 parties · 48% de victoires · 1er objet [[Essence Reaver]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

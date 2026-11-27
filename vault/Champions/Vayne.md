@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Marksman]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 248 apparitions : **4% de dégâts magiques**, soins 185/min, contrôle 0.4 s/min, encaisse 1216/min.
+Mesuré sur 367 apparitions : **4% de dégâts magiques**, soins 200/min, contrôle 0.4 s/min, encaisse 1248/min.
 Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -87,11 +87,12 @@ Readying herself for an epic confrontation, Vayne gains increased Attack Damage,
 - Valeurs : `BonusAttackDamage` 35 / 50 / 65 · `BaseDuration` 8 / 10 / 12 · `TumbleStealthDuration` 1 · `MovementSpeed` 90 · `DurationToAdd` 4 · `DamagedMarkerDuration` 3 · `TumbleCDReduction` 30 / 40 / 50
 
 ## Builds observés (haut niveau)
-Source : 134 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 256 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Vayne Top]] : 69 parties · 58% de victoires · 1er objet [[Trinity Force]]
-- [[Vayne ADC]] : 54 parties · 44% de victoires · 1er objet [[Kraken Slayer]]
-- [[Vayne Mid]] : 11 parties · 82% de victoires · 1er objet [[Trinity Force]] ⚠️ petit échantillon
+- [[Vayne Top]] : 110 parties · 58% de victoires · 1er objet [[Experimental Hexplate]]
+- [[Vayne ADC]] : 103 parties · 50% de victoires · 1er objet [[Kraken Slayer]]
+- [[Vayne Jungle]] : 27 parties · 63% de victoires · 1er objet [[Umbral Glaive]] ⚠️ petit échantillon
+- [[Vayne Mid]] : 16 parties · 81% de victoires · 1er objet [[Essence Reaver]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

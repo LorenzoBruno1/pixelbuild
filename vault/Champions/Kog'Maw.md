@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Marksman]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 227 apparitions : **79% de dégâts magiques**, soins 152/min, contrôle 0.4 s/min, encaisse 1188/min.
+Mesuré sur 329 apparitions : **76% de dégâts magiques**, soins 155/min, contrôle 0.4 s/min, encaisse 1222/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -92,11 +92,11 @@ Subsequent shots within {{ manacostduration }} seconds cost an additional {{ bas
 - Valeurs : `Damage` 100 / 140 / 180 · `ManaCostDuration` 8 · `Range` 130 / 155 / 180 · `BaseCost` 40 · `ManaCostCap` 400 · `VisionDebuffDuration` 2 · `FinalDamageMult` 2 · `MaxExtraCost` 360 · `VisionRadius` 400 · `MidDamageMult` 1.5 · `TooltipMissingHealthDamageAmp` 0.833 · `APRatio` 0.35 / 0.4 / 0.45
 
 ## Builds observés (haut niveau)
-Source : 157 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 255 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Kog'Maw ADC]] : 109 parties · 50% de victoires · 1er objet [[Guinsoo's Rageblade]]
-- [[Kog'Maw Mid]] : 31 parties · 42% de victoires · 1er objet [[Dusk and Dawn]]
-- [[Kog'Maw Top]] : 17 parties · 53% de victoires · 1er objet [[Dusk and Dawn]] ⚠️ petit échantillon
+- [[Kog'Maw ADC]] : 181 parties · 53% de victoires · 1er objet [[Guinsoo's Rageblade]]
+- [[Kog'Maw Mid]] : 50 parties · 46% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Kog'Maw Top]] : 24 parties · 50% de victoires · 1er objet [[Dusk and Dawn]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

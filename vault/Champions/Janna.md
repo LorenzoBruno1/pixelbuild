@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Support]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 346 apparitions : **82% de dégâts magiques**, soins 510/min, contrôle 1.3 s/min, encaisse 932/min.
+Mesuré sur 498 apparitions : **82% de dégâts magiques**, soins 502/min, contrôle 1.3 s/min, encaisse 944/min.
 Profils : [[Profil AP]] · [[Profil Healer]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -101,9 +101,9 @@ Janna surrounds herself in a magical storm, throwing enemies back. After the sto
 - Valeurs : `HealBasePerSecond` 100 / 150 / 200 · `Duration` 3 · `Range` 700 · `MaxKnockback` 875 · `KnockbackBaseRange` 875 · `KnockbackSpeed` 1200 · `KnockbackGravity` 10 · `KnockbackDuration` 0.5
 
 ## Builds observés (haut niveau)
-Source : 240 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 391 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Janna Support]] : 240 parties · 51% de victoires · 1er objet [[Moonstone Renewer]]
+- [[Janna Support]] : 391 parties · 49% de victoires · 1er objet [[Moonstone Renewer]]
 
 ## Conseils
 **Avec :**

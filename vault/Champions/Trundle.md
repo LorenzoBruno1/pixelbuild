@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 120 apparitions : **13% de dégâts magiques**, soins 611/min, contrôle 0.9 s/min, encaisse 2460/min.
+Mesuré sur 155 apparitions : **14% de dégâts magiques**, soins 604/min, contrôle 0.9 s/min, encaisse 2426/min.
 Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -85,11 +85,11 @@ Trundle immediately steals a percent of his target's Health, Armor and Magic Res
 - Valeurs : `PercentHPDamage` 0.2 / 0.25 / 0.3 · `ArmorMRShred` 0.4 · `DurationOfDrainForTooltip` 4 · `NumberOfTicks` 4 · `ShredDuration` 8 · `PercentOfDamageAndShredUpfront` 0.5 · `ActualDurationOfDrainBuff` 5 · `ScaleModelAmount` 0.02 · `PercentHPDamageAPRatio` 0.0002
 
 ## Builds observés (haut niveau)
-Source : 103 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 138 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Trundle Top]] : 54 parties · 52% de victoires · 1er objet [[Ravenous Hydra]]
-- [[Trundle Jungle]] : 37 parties · 54% de victoires · 1er objet [[Trinity Force]]
-- [[Trundle Support]] : 12 parties · 58% de victoires · 1er objet [[Bandlepipes]] ⚠️ petit échantillon
+- [[Trundle Top]] : 73 parties · 52% de victoires · 1er objet [[Ravenous Hydra]]
+- [[Trundle Jungle]] : 48 parties · 58% de victoires · 1er objet [[Trinity Force]]
+- [[Trundle Support]] : 17 parties · 59% de victoires · 1er objet [[Bandlepipes]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

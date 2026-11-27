@@ -16,7 +16,7 @@ difficulty: 2
 Classes : [[Classe Tank]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 428 apparitions : **72% de dégâts magiques**, soins 131/min, contrôle 1.1 s/min, encaisse 2496/min.
+Mesuré sur 603 apparitions : **71% de dégâts magiques**, soins 130/min, contrôle 1.1 s/min, encaisse 2516/min.
 Profils : [[Profil AP]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -90,11 +90,11 @@ Malphite launches himself to a location at high speed, damaging enemies and knoc
 - Valeurs : `BaseDamage` 200 / 300 / 400 · `KnockupDuration` 1.5
 
 ## Builds observés (haut niveau)
-Source : 225 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 399 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Malphite Top]] : 197 parties · 57% de victoires · 1er objet [[Sunfire Aegis]]
-- [[Malphite Mid]] : 16 parties · 50% de victoires · 1er objet [[Malignance]] ⚠️ petit échantillon
-- [[Malphite Jungle]] : 12 parties · 67% de victoires · 1er objet [[Malignance]] ⚠️ petit échantillon
+- [[Malphite Top]] : 358 parties · 56% de victoires · 1er objet [[Sunfire Aegis]]
+- [[Malphite Mid]] : 21 parties · 57% de victoires · 1er objet [[Malignance]] ⚠️ petit échantillon
+- [[Malphite Jungle]] : 20 parties · 65% de victoires · 1er objet [[Malignance]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

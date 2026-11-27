@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Support]] · [[Classe Marksman]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 290 apparitions : **9% de dégâts magiques**, soins 585/min, contrôle 1.4 s/min, encaisse 1110/min.
+Mesuré sur 425 apparitions : **9% de dégâts magiques**, soins 573/min, contrôle 1.3 s/min, encaisse 1086/min.
 Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -99,10 +99,10 @@ Senna calls upon the relic stones of fallen Sentinels, splitting her relic canno
 - Valeurs : `Damage` 250 / 400 / 550 · `Shield` 120 / 160 / 200 · `ShieldDuration` 3 · `PostCastAnimLock` 0.5 · `DamageAPRatio` 0.7 · `ShieldAPRatio` 0.5
 
 ## Builds observés (haut niveau)
-Source : 168 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 303 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Senna Support]] : 157 parties · 53% de victoires · 1er objet [[Black Cleaver]]
-- [[Senna ADC]] : 11 parties · 27% de victoires · 1er objet [[Statikk Shiv]] ⚠️ petit échantillon
+- [[Senna Support]] : 280 parties · 53% de victoires · 1er objet [[Black Cleaver]]
+- [[Senna ADC]] : 23 parties · 39% de victoires · 1er objet [[Statikk Shiv]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

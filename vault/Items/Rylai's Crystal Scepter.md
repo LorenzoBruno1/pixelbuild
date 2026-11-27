@@ -19,21 +19,21 @@ Damaging Abilities Slow enemies by 30% for 1 second.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Cassiopeia Mid]] : acheté dans 67% des parties (98), 62% de victoires
-- [[Singed Top]] : acheté dans 70% des parties (77), 56% de victoires
-- [[Seraphine Support]] : acheté dans 40% des parties (74), 57% de victoires
-- [[Aurelion Sol ADC]] : acheté dans 92% des parties (61), 64% de victoires
-- [[Swain Support]] : acheté dans 95% des parties (58), 45% de victoires
-- [[Malzahar Mid]] : acheté dans 61% des parties (57), 51% de victoires
-- [[Taliyah Mid]] : acheté dans 31% des parties (56), 36% de victoires
-- [[Swain ADC]] : acheté dans 76% des parties (54), 54% de victoires
-- [[Brand Mid]] : acheté dans 86% des parties (53), 49% de victoires
-- [[Mordekaiser Top]] : acheté dans 33% des parties (48), 62% de victoires
-- [[Aurelion Sol Mid]] : acheté dans 98% des parties (47), 43% de victoires
-- [[Cassiopeia ADC]] : acheté dans 83% des parties (34), 56% de victoires
+- [[Cassiopeia Mid]] : acheté dans 66% des parties (126), 58% de victoires
+- [[Malzahar Mid]] : acheté dans 64% des parties (123), 57% de victoires
+- [[Seraphine Support]] : acheté dans 37% des parties (115), 57% de victoires
+- [[Singed Top]] : acheté dans 70% des parties (110), 56% de victoires
+- [[Taliyah Mid]] : acheté dans 33% des parties (102), 45% de victoires
+- [[Mordekaiser Top]] : acheté dans 41% des parties (92), 53% de victoires
+- [[Aurelion Sol Mid]] : acheté dans 95% des parties (90), 47% de victoires
+- [[Swain Support]] : acheté dans 91% des parties (85), 42% de victoires
+- [[Aurelion Sol ADC]] : acheté dans 93% des parties (84), 62% de victoires
+- [[Swain ADC]] : acheté dans 72% des parties (75), 55% de victoires
+- [[Brand Mid]] : acheté dans 85% des parties (57), 53% de victoires
+- [[Morgana Support]] : acheté dans 37% des parties (52), 62% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Seraphine ADC]] si ≥ 3 AP (9 parties)
-- [[Taliyah ADC]] si ≥ 3 AD (12 parties)
-- [[Morgana Support]] si ≥ 2 tanks (21 parties)
-- [[Morgana Support]] si ≥ 2 healers (14 parties)
+- [[Ivern Jungle]] si ≥ 3 AD (25 parties)
+- [[Morgana Support]] si ≥ 2 tanks (36 parties)
+- [[Morgana Support]] si ≥ 3 heavy CC (8 parties)
+- [[Zyra Support]] si ≥ 2 healers (16 parties)

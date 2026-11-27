@@ -2,43 +2,56 @@
 type: build
 champion: "Fiora"
 role: Top
-games: 197
-winrate: 0.487
+games: 369
+winrate: 0.52
 patch: "16.23"
 ---
 # Fiora Top
 
 Champion : [[Fiora]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**197 parties Maître+ · 49% de victoires · 5% des parties**
+**369 parties Maître+ · 52% de victoires · 5% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Ravenous Hydra]] | 178 | 90% | 49% |
-| 1er objet : [[Trinity Force]] | 7 | 4% | 71% |
-| 1er objet : [[Eclipse]] | 7 | 4% | 29% |
-| Core : [[Ravenous Hydra]] → [[Trinity Force]] → [[Death's Dance]] | 36 | 18% | 64% |
-| Core : [[Ravenous Hydra]] → [[Death's Dance]] → [[Eclipse]] | 7 | 4% | 57% |
-| Core : [[Ravenous Hydra]] → [[Endless Hunger]] → [[Blade of The Ruined King]] | 6 | 3% | 50% |
-| Bottes : [[Plated Steelcaps]] | 80 | 41% | 49% |
-| Bottes : [[Mercury's Treads]] | 55 | 28% | 56% |
-| Bottes : [[Boots of Swiftness]] | 13 | 7% | 62% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 79 | 40% | 60% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 66 | 34% | 35% |
-| Sorts : [[Flash]] + [[Ignite]] | 160 | 81% | 51% |
-| Sorts : [[Flash]] + [[Teleport]] | 24 | 12% | 42% |
-| Compétences : Q>E>W (QWEQQRQEQEREEWWRWW) | 189 | 96% | 49% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEEREE) | 8 | 4% | 50% |
-| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Deep Ward]] · [[Treasure Hunter]] / [[Nimbus Cloak]] · [[Scorch]] · Adaptive Force, Adaptive Force, Health | 10 | 5% | 50% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Bone Plating]] · [[Unflinching]] · Attack Speed, Adaptive Force, Health Scaling | 8 | 4% | 50% |
+| 1er objet : [[Ravenous Hydra]] | 342 | 93% | 53% |
+| 1er objet : [[Trinity Force]] | 11 | 3% | 55% |
+| 1er objet : [[Eclipse]] | 9 | 2% | 33% |
+| Core : [[Ravenous Hydra]] → [[Trinity Force]] → [[Death's Dance]] | 71 | 19% | 65% |
+| Core : [[Ravenous Hydra]] → [[Death's Dance]] → [[Eclipse]] | 16 | 4% | 50% |
+| Core : [[Ravenous Hydra]] → [[Endless Hunger]] → [[Eclipse]] | 12 | 3% | 42% |
+| Bottes : [[Plated Steelcaps]] | 171 | 46% | 55% |
+| Bottes : [[Mercury's Treads]] | 101 | 27% | 58% |
+| Bottes : [[Boots of Swiftness]] | 16 | 4% | 62% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] | 167 | 45% | 52% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 129 | 35% | 52% |
+| Sorts : [[Flash]] + [[Ignite]] | 303 | 82% | 54% |
+| Sorts : [[Flash]] + [[Teleport]] | 39 | 11% | 36% |
+| Compétences : Q>E>W (QWEQQRQEQEREEWWRWW) | 355 | 96% | 52% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWEEREE) | 13 | 4% | 46% |
+| Runes : [[Press the Attack]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Biscuit Delivery]] · [[Jack Of All Trades]] · Adaptive Force, Adaptive Force, Health | 18 | 5% | 50% |
+| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Deep Ward]] · [[Treasure Hunter]] / [[Nimbus Cloak]] · [[Scorch]] · Adaptive Force, Adaptive Force, Health | 14 | 4% | 50% |
 
-**Objets les plus achetés** : [[Ravenous Hydra]] 95% (50% V) · [[Trinity Force]] 42% (61% V) · [[Death's Dance]] 38% (55% V) · [[Eclipse]] 17% (35% V) · [[Endless Hunger]] 15% (57% V) · [[Maw of Malmortius]] 12% (52% V) · [[Blade of The Ruined King]] 9% (50% V) · [[Hullbreaker]] 7% (79% V) · [[Spear of Shojin]] 6% (46% V) · [[Serpent's Fang]] 3% (0% V) · [[Hubris]] 2% (80% V) · [[Guardian Angel]] 2% (80% V)
+**Objets les plus achetés** : [[Ravenous Hydra]] 97% (53% V) · [[Trinity Force]] 47% (61% V) · [[Death's Dance]] 38% (58% V) · [[Endless Hunger]] 17% (61% V) · [[Eclipse]] 16% (42% V) · [[Maw of Malmortius]] 10% (67% V) · [[Blade of The Ruined King]] 8% (55% V) · [[Hullbreaker]] 5% (75% V) · [[Spear of Shojin]] 5% (59% V) · [[Serpent's Fang]] 2% (0% V) · [[Guardian Angel]] 2% (71% V) · [[Hubris]] 2% (83% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Maw of Malmortius]] si ≥ 3 AP ennemis : vs magic damage, 15 parties, 53% V, ×2.5 plus souvent
-- [[Endless Hunger]] si ≥ 2 assassins ennemis : vs burst, 18 parties, 39% V, ×1.7 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 46 parties, 56% V
-- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 13 parties, 69% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 56 parties, 46% V
+- [[Maw of Malmortius]] si ≥ 3 AP ennemis : vs magic damage, 26 parties, 69% V, ×3.4 plus souvent
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 80 parties, 57% V
+- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 20 parties, 55% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 109 parties, 50% V
 
-**Face à (même poste)** : [[Rumble]] 50% (10) · [[Ambessa]] 40% (10) · [[Teemo]] 56% (9) · [[Jax]] 50% (8) · [[Urgot]] 12% (8) · [[Irelia]] 38% (8) · [[Sett]] 57% (7) · [[Malphite]] 14% (7) · [[Camille]] 67% (6) · [[Aatrox]] 17% (6)
+**Face à (même poste)** : [[K'Sante]] 80% (15) · [[Renekton]] 50% (14) · [[Jax]] 64% (14) · [[Aatrox]] 50% (14) · [[Volibear]] 50% (14) · [[Ambessa]] 36% (14) · [[Yone]] 85% (13) · [[Irelia]] 46% (13) · [[Jayce]] 58% (12) · [[Camille]] 58% (12)
+
+**2e objet selon la lane, par matchup** :
+- vs [[K'Sante]] : devant → [[Trinity Force]] (6/8)
+- vs [[Jax]] : devant → [[Trinity Force]] (4/6)
+- vs [[Aatrox]] : devant → [[Trinity Force]] (5/6)
+- vs [[Camille]] : devant → [[Trinity Force]] (5/9)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 138 | [[Trinity Force]] 59% · [[Eclipse]] 13% | [[Death's Dance]] 59% · [[Endless Hunger]] 17% |
+| À égalité | 101 | [[Trinity Force]] 46% · [[Eclipse]] 20% | [[Death's Dance]] 57% · [[Maw of Malmortius]] 9% |
+| Derrière | 56 | [[Trinity Force]] 55% · [[Eclipse]] 18% | [[Death's Dance]] 41% · [[Endless Hunger]] 24% |
+- [[Death's Dance]] en 3e objet : 59% quand devant, 41% quand derrière → plutôt **devant**

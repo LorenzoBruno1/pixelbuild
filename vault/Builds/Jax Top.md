@@ -2,48 +2,54 @@
 type: build
 champion: "Jax"
 role: Top
-games: 245
-winrate: 0.547
+games: 406
+winrate: 0.542
 patch: "16.23"
 ---
 # Jax Top
 
 Champion : [[Jax]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**245 parties Maître+ · 55% de victoires · 6% des parties**
+**406 parties Maître+ · 54% de victoires · 6% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Trinity Force]] | 196 | 80% | 55% |
-| 1er objet : [[Dusk and Dawn]] | 27 | 11% | 67% |
-| 1er objet : [[Blade of The Ruined King]] | 7 | 3% | 43% |
-| Core : [[Trinity Force]] → [[Zhonya's Hourglass]] → [[Sundered Sky]] | 6 | 2% | 50% |
-| Core : [[Trinity Force]] → [[Zhonya's Hourglass]] → [[Riftmaker]] | 5 | 2% | 60% |
-| Core : [[Trinity Force]] → [[Zhonya's Hourglass]] → [[Stridebreaker]] | 4 | 2% | 50% |
-| Bottes : [[Plated Steelcaps]] | 98 | 40% | 58% |
-| Bottes : [[Mercury's Treads]] | 85 | 35% | 51% |
-| Bottes : [[Ionian Boots of Lucidity]] | 28 | 11% | 71% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] | 67 | 27% | 46% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 44 | 18% | 57% |
-| Sorts : [[Flash]] + [[Ignite]] | 120 | 49% | 52% |
-| Sorts : [[Flash]] + [[Teleport]] | 102 | 42% | 54% |
-| Compétences : W>E>Q (EQWWWRWEWEREEQQRQQ) | 224 | 91% | 55% |
-| Compétences : W>Q>E (EWQWWRWQWQRQQEEREE) | 15 | 6% | 47% |
-| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Second Wind]] · [[Overgrowth]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health | 19 | 8% | 58% |
-| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Second Wind]] · [[Unflinching]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health Scaling | 13 | 5% | 38% |
+| 1er objet : [[Trinity Force]] | 329 | 81% | 52% |
+| 1er objet : [[Dusk and Dawn]] | 46 | 11% | 74% |
+| 1er objet : [[Blade of The Ruined King]] | 11 | 3% | 55% |
+| Core : [[Trinity Force]] → [[Zhonya's Hourglass]] → [[Sundered Sky]] | 13 | 3% | 31% |
+| Core : [[Trinity Force]] → [[Zhonya's Hourglass]] → [[Stridebreaker]] | 9 | 2% | 33% |
+| Core : [[Trinity Force]] → [[Death's Dance]] → [[Sundered Sky]] | 7 | 2% | 57% |
+| Bottes : [[Plated Steelcaps]] | 177 | 44% | 56% |
+| Bottes : [[Mercury's Treads]] | 134 | 33% | 55% |
+| Bottes : [[Ionian Boots of Lucidity]] | 40 | 10% | 68% |
+| Départ : [[Doran's Shield]] + [[Health Potion]] | 100 | 25% | 51% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] | 74 | 18% | 57% |
+| Sorts : [[Flash]] + [[Ignite]] | 223 | 55% | 54% |
+| Sorts : [[Flash]] + [[Teleport]] | 145 | 36% | 54% |
+| Compétences : W>E>Q (EQWWWRWEWEREEQQRQQ) | 368 | 91% | 54% |
+| Compétences : W>Q>E (EQWWWRWQWQRQQEEREE) | 21 | 5% | 57% |
+| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Bone Plating]] · [[Unflinching]] · Attack Speed, Adaptive Force, Health Scaling | 33 | 8% | 70% |
+| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Second Wind]] · [[Overgrowth]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health | 26 | 6% | 46% |
 
-**Objets les plus achetés** : [[Trinity Force]] 82% (55% V) · [[Riftmaker]] 17% (63% V) · [[Zhonya's Hourglass]] 16% (62% V) · [[Stridebreaker]] 13% (55% V) · [[Dusk and Dawn]] 13% (68% V) · [[Hextech Gunblade]] 8% (63% V) · [[Death's Dance]] 8% (42% V) · [[Spear of Shojin]] 7% (61% V) · [[Blade of The Ruined King]] 6% (38% V) · [[Sundered Sky]] 6% (38% V) · [[Sterak's Gage]] 6% (56% V) · [[Black Cleaver]] 5% (54% V)
+**Objets les plus achetés** : [[Trinity Force]] 83% (52% V) · [[Zhonya's Hourglass]] 20% (58% V) · [[Riftmaker]] 13% (65% V) · [[Dusk and Dawn]] 13% (76% V) · [[Sundered Sky]] 13% (40% V) · [[Death's Dance]] 11% (51% V) · [[Stridebreaker]] 10% (50% V) · [[Blade of The Ruined King]] 8% (56% V) · [[Hextech Gunblade]] 6% (69% V) · [[Experimental Hexplate]] 6% (68% V) · [[Sterak's Gage]] 6% (62% V) · [[Spear of Shojin]] 6% (52% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Stridebreaker]] si ≥ 2 assassins ennemis : vs burst, 22 parties, 68% V, ×2.2 plus souvent
-- [[Riftmaker]] si ≥ 2 tanks ennemis : vs tanks, 26 parties, 58% V, ×2.0 plus souvent
-- [[Riftmaker]] si ≥ 3 AD ennemis : vs physical damage, 27 parties, 59% V, ×1.7 plus souvent
-- [[Dusk and Dawn]] si ≥ 2 tanks ennemis : vs tanks, 18 parties, 67% V, ×1.6 plus souvent, **acheté en 1er**
-- [[Stridebreaker]] si ≥ 2 healers ennemis : Anti-heal, 12 parties, 58% V, ×1.5 plus souvent
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 72 parties, 58% V
-- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 10 parties, 40% V
-- [[Ionian Boots of Lucidity]] si ≥ 3 AP ennemis : vs magic damage, 16 parties, 56% V
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 48 parties, 54% V
-- [[Ionian Boots of Lucidity]] si ≥ 2 healers ennemis : Anti-heal, 11 parties, 55% V
+- [[Riftmaker]] si ≥ 2 tanks ennemis : vs tanks, 35 parties, 60% V, ×1.8 plus souvent
+- [[Zhonya's Hourglass]] si ≥ 3 AD ennemis : vs physical damage, 51 parties, 55% V, ×1.6 plus souvent
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 83 parties, 57% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 131 parties, 57% V
+- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 14 parties, 57% V
 
-**Face à (même poste)** : [[Olaf]] 44% (16) · [[Ambessa]] 60% (15) · [[Jayce]] 54% (13) · [[K'Sante]] 50% (12) · [[Fiora]] 50% (8) · [[Malphite]] 38% (8) · [[Kennen]] 62% (8) · [[Yone]] 57% (7) · [[Yorick]] 100% (7) · [[Renekton]] 43% (7)
+**Face à (même poste)** : [[Olaf]] 39% (23) · [[K'Sante]] 62% (21) · [[Jayce]] 56% (18) · [[Ambessa]] 59% (17) · [[Camille]] 64% (14) · [[Fiora]] 36% (14) · [[Renekton]] 46% (13) · [[Mordekaiser]] 73% (11) · [[Irelia]] 55% (11) · [[Malphite]] 46% (11)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Olaf]] : derrière → [[Experimental Hexplate]] (3/6)
+- vs [[Jayce]] : derrière → [[Stridebreaker]] (3/8)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 133 | [[Stridebreaker]] 15% · [[Sundered Sky]] 14% | [[Zhonya's Hourglass]] 31% · [[Death's Dance]] 20% |
+| À égalité | 97 | [[Riftmaker]] 16% · [[Sundered Sky]] 10% | [[Zhonya's Hourglass]] 46% · [[Sterak's Gage]] 14% |
+| Derrière | 91 | [[Sundered Sky]] 19% · [[Riftmaker]] 11% | [[Zhonya's Hourglass]] 40% · [[Death's Dance]] 11% |

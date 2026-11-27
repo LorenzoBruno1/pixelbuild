@@ -20,18 +20,19 @@ Become Ghosted.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Jhin ADC]] : acheté dans 28% des parties (204), 52% de victoires
-- [[Ashe ADC]] : acheté dans 73% des parties (96), 55% de victoires
-- [[Kai'Sa ADC]] : acheté dans 10% des parties (77), 65% de victoires
-- [[Garen Top]] : acheté dans 38% des parties (54), 56% de victoires
-- [[Jinx ADC]] : acheté dans 17% des parties (40), 60% de victoires
-- [[Aphelios ADC]] : acheté dans 17% des parties (39), 64% de victoires
-- [[Tryndamere Top]] : acheté dans 24% des parties (27), 48% de victoires
-- [[Caitlyn ADC]] : acheté dans 8% des parties (21), 52% de victoires
-- [[Yasuo Mid]] : acheté dans 4% des parties (9), 44% de victoires
-- [[Garen Mid]] : acheté dans 36% des parties (8), 50% de victoires
-- [[Vayne ADC]] : acheté dans 15% des parties (8), 62% de victoires
-- [[Senna Support]] : acheté dans 4% des parties (6), 50% de victoires
+- [[Jhin ADC]] : acheté dans 30% des parties (360), 52% de victoires
+- [[Ashe ADC]] : acheté dans 77% des parties (184), 55% de victoires
+- [[Kai'Sa ADC]] : acheté dans 9% des parties (125), 67% de victoires
+- [[Garen Top]] : acheté dans 43% des parties (102), 55% de victoires
+- [[Jinx ADC]] : acheté dans 18% des parties (76), 57% de victoires
+- [[Aphelios ADC]] : acheté dans 19% des parties (75), 61% de victoires
+- [[Tryndamere Top]] : acheté dans 27% des parties (49), 51% de victoires
+- [[Caitlyn ADC]] : acheté dans 6% des parties (29), 52% de victoires
+- [[Yasuo Mid]] : acheté dans 4% des parties (17), 53% de victoires
+- [[Garen Mid]] : acheté dans 39% des parties (16), 50% de victoires
+- [[Tryndamere Mid]] : acheté dans 29% des parties (10), 20% de victoires
+- [[Senna Support]] : acheté dans 3% des parties (9), 56% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Tryndamere Top]] si ≥ 3 AP (13 parties)
+- [[Garen Mid]] si ≥ 3 AP (9 parties)
+- [[Tryndamere Mid]] si ≥ 2 assassins (8 parties)

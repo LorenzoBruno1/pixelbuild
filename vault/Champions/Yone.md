@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 998 apparitions : **18% de dégâts magiques**, soins 257/min, contrôle 0.7 s/min, encaisse 1942/min.
+Mesuré sur 1367 apparitions : **18% de dégâts magiques**, soins 255/min, contrôle 0.8 s/min, encaisse 1947/min.
 Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -101,11 +101,11 @@ Yone blinks behind the last champion in a line with a slash so powerful it pulls
 - Valeurs : `BaseDamage` 200 / 400 / 600 · `ADRatio` 0.8 · `BlinkDistanceBehindTarget` 200 · `Width` 225 · `RKnockupHeight` 0.5 · `RKnockupDuration` 0.75 · `RKnockTowardsSpeed` 3000 · `RKnockTowardsDampener` 0.8
 
 ## Builds observés (haut niveau)
-Source : 662 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1029 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Yone Mid]] : 363 parties · 50% de victoires · 1er objet [[Immortal Shieldbow]]
-- [[Yone Top]] : 275 parties · 50% de victoires · 1er objet [[Blade of The Ruined King]]
-- [[Yone ADC]] : 24 parties · 67% de victoires · 1er objet [[Immortal Shieldbow]] ⚠️ petit échantillon
+- [[Yone Mid]] : 549 parties · 48% de victoires · 1er objet [[Immortal Shieldbow]]
+- [[Yone Top]] : 445 parties · 49% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Yone ADC]] : 35 parties · 60% de victoires · 1er objet [[Immortal Shieldbow]]
 
 ## Conseils
 **Avec :**

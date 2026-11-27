@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Marksman]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 459 apparitions : **3% de dégâts magiques**, soins 170/min, contrôle 0.6 s/min, encaisse 1068/min.
+Mesuré sur 693 apparitions : **3% de dégâts magiques**, soins 167/min, contrôle 0.6 s/min, encaisse 1067/min.
 Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -97,9 +97,9 @@ Damage scales with Caitlyn's Critical Strike chance and Critical Strike Damage.{
 - Valeurs : `RBaseDamage` 300 / 475 / 650 · `RADRatio` 1 · `CriticalStrikeModifier` 0.3
 
 ## Builds observés (haut niveau)
-Source : 262 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 491 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Caitlyn ADC]] : 262 parties · 46% de victoires · 1er objet [[Hexoptics C44]]
+- [[Caitlyn ADC]] : 491 parties · 48% de victoires · 1er objet [[Hexoptics C44]]
 
 ## Conseils
 **Avec :**

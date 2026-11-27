@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Tank]] · [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 156 apparitions : **30% de dégâts magiques**, soins 321/min, contrôle 1.4 s/min, encaisse 2825/min.
+Mesuré sur 196 apparitions : **30% de dégâts magiques**, soins 315/min, contrôle 1.4 s/min, encaisse 2873/min.
 Profils : [[Profil AD]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -99,11 +99,11 @@ If Shattered Earth is active, Skarner will cast Upheaval first.{{ spellmodifierd
 - Valeurs : `BackwardOffset` 50 · `HitboxStartHalfWidth` 175 · `HitboxEndHalfWidth` 100 · `BaseDamage` 150 / 250 / 350 · `Duration` 1.5 · `HoldDistance` 300 · `SpeedBoostAmount` 0.4 · `SpeedBoostDuration` 1.5 · `DropDistance` 200
 
 ## Builds observés (haut niveau)
-Source : 114 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 154 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Skarner Jungle]] : 76 parties · 50% de victoires · 1er objet [[Heartsteel]]
-- [[Skarner Top]] : 21 parties · 52% de victoires · 1er objet [[Heartsteel]] ⚠️ petit échantillon
-- [[Skarner Support]] : 17 parties · 41% de victoires · 1er objet [[Zeke's Convergence]] ⚠️ petit échantillon
+- [[Skarner Jungle]] : 98 parties · 50% de victoires · 1er objet [[Heartsteel]]
+- [[Skarner Top]] : 32 parties · 50% de victoires · 1er objet [[Heartsteel]]
+- [[Skarner Support]] : 24 parties · 46% de victoires · 1er objet [[Zeke's Convergence]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

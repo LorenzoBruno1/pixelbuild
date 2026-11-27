@@ -2,39 +2,47 @@
 type: build
 champion: "Evelynn"
 role: Jungle
-games: 150
-winrate: 0.493
+games: 230
+winrate: 0.474
 patch: "16.23"
 ---
 # Evelynn Jungle
 
 Champion : [[Evelynn]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
-**150 parties Maître+ · 49% de victoires · 4% des parties**
+**230 parties Maître+ · 47% de victoires · 3% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Lich Bane]] | 144 | 96% | 50% |
-| 1er objet : [[Stormsurge]] | 2 | 1% | 0% |
-| 1er objet : [[Hextech Rocketbelt]] | 1 | 1% | 0% |
-| Core : [[Lich Bane]] → [[Rabadon's Deathcap]] → [[Void Staff]] | 16 | 11% | 44% |
-| Core : [[Lich Bane]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 15 | 10% | 60% |
-| Core : [[Lich Bane]] → [[Rabadon's Deathcap]] → [[Cryptbloom]] | 12 | 8% | 42% |
-| Bottes : [[Sorcerer's Shoes]] | 97 | 65% | 52% |
-| Bottes : [[Mercury's Treads]] | 14 | 9% | 57% |
-| Bottes : [[Boots of Swiftness]] | 10 | 7% | 20% |
-| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 52 | 35% | 54% |
-| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 29 | 19% | 41% |
-| Sorts : [[Flash]] + [[Smite]] | 150 | 100% | 49% |
-| Compétences : Q>W>E (QEQWQRQWQWRWWEEREE) | 86 | 57% | 48% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 62 | 41% | 52% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Coup de Grace]] / [[Sudden Impact]] · [[Relentless Hunter]] · Adaptive Force, Adaptive Force, Health | 14 | 9% | 50% |
-| Runes : [[Stormraider's Surge]] · [[Axiom Arcanist]] · [[Absolute Focus]] · [[Gathering Storm]] / [[Sudden Impact]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health | 13 | 9% | 54% |
+| 1er objet : [[Lich Bane]] | 219 | 95% | 47% |
+| 1er objet : [[Stormsurge]] | 5 | 2% | 40% |
+| 1er objet : [[Hextech Rocketbelt]] | 3 | 1% | 67% |
+| Core : [[Lich Bane]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 30 | 13% | 53% |
+| Core : [[Lich Bane]] → [[Rabadon's Deathcap]] → [[Void Staff]] | 22 | 10% | 41% |
+| Core : [[Lich Bane]] → [[Rabadon's Deathcap]] → [[Cryptbloom]] | 12 | 5% | 42% |
+| Bottes : [[Sorcerer's Shoes]] | 167 | 73% | 48% |
+| Bottes : [[Mercury's Treads]] | 16 | 7% | 56% |
+| Bottes : [[Boots of Swiftness]] | 10 | 4% | 20% |
+| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 56 | 24% | 54% |
+| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 47 | 20% | 38% |
+| Sorts : [[Flash]] + [[Smite]] | 230 | 100% | 47% |
+| Compétences : Q>E>W (QEQWQRQEQEREEWWRWW) | 124 | 54% | 48% |
+| Compétences : Q>W>E (QEQWQRQWQWRWW) | 103 | 45% | 47% |
+| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Absolute Focus]] · [[Gathering Storm]] · Adaptive Force, Adaptive Force, Health Scaling | 25 | 11% | 36% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Coup de Grace]] / [[Sudden Impact]] · [[Relentless Hunter]] · Adaptive Force, Adaptive Force, Health | 16 | 7% | 50% |
 
-**Objets les plus achetés** : [[Lich Bane]] 97% (50% V) · [[Rabadon's Deathcap]] 48% (54% V) · [[Shadowflame]] 37% (43% V) · [[Void Staff]] 22% (46% V) · [[Cryptbloom]] 13% (37% V) · [[Banshee's Veil]] 10% (67% V) · [[Stormsurge]] 10% (47% V) · [[Zhonya's Hourglass]] 5% (50% V) · [[Hextech Rocketbelt]] 5% (38% V)
+**Objets les plus achetés** : [[Lich Bane]] 96% (47% V) · [[Rabadon's Deathcap]] 50% (53% V) · [[Shadowflame]] 41% (41% V) · [[Void Staff]] 22% (43% V) · [[Banshee's Veil]] 11% (62% V) · [[Stormsurge]] 9% (52% V) · [[Cryptbloom]] 9% (38% V) · [[Hextech Rocketbelt]] 6% (46% V) · [[Zhonya's Hourglass]] 4% (56% V) · [[Shurelya's Battlesong]] 0% (100% V)
 
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Void Staff]] si ≥ 3 AP ennemis : vs magic damage, 19 parties, 47% V, ×2.3 plus souvent
-- [[Cryptbloom]] si ≥ 2 tanks ennemis : vs tanks, 12 parties, 50% V, ×1.8 plus souvent
+**Face à (même poste)** : [[Lee Sin]] 48% (21) · [[Graves]] 75% (12) · [[Nidalee]] 25% (12) · [[Talon]] 36% (11) · [[Kha'Zix]] 56% (9) · [[Viego]] 44% (9) · [[Hecarim]] 22% (9) · [[Sylas]] 67% (9) · [[Jarvan IV]] 62% (8) · [[Master Yi]] 43% (7)
 
-**Face à (même poste)** : [[Lee Sin]] 57% (14) · [[Graves]] 78% (9) · [[Nidalee]] 22% (9) · [[Hecarim]] 25% (8) · [[Kha'Zix]] 71% (7) · [[Viego]] 57% (7) · [[Sylas]] 71% (7) · [[Talon]] 33% (6) · [[Jarvan IV]] 67% (6) · [[Vi]] 50% (6)
+**2e objet selon la lane, par matchup** :
+- vs [[Graves]] : derrière → [[Shadowflame]] (3/6)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 46 | [[Rabadon's Deathcap]] 48% · [[Shadowflame]] 37% | [[Rabadon's Deathcap]] 38% · [[Void Staff]] 27% |
+| À égalité | 87 | [[Rabadon's Deathcap]] 38% · [[Shadowflame]] 37% | [[Void Staff]] 34% · [[Rabadon's Deathcap]] 29% |
+| Derrière | 56 | [[Shadowflame]] 41% · [[Rabadon's Deathcap]] 36% | [[Void Staff]] 38% · [[Rabadon's Deathcap]] 32% |
+- [[Rabadon's Deathcap]] en 2e objet : 48% quand devant, 36% quand derrière → plutôt **devant**
+- [[Void Staff]] en 3e objet : 27% quand devant, 38% quand derrière → plutôt **derrière**

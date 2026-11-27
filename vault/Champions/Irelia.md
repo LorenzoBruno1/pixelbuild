@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 506 apparitions : **24% de dégâts magiques**, soins 419/min, contrôle 0.5 s/min, encaisse 2184/min.
+Mesuré sur 709 apparitions : **24% de dégâts magiques**, soins 422/min, contrôle 0.6 s/min, encaisse 2209/min.
 Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -101,10 +101,11 @@ Irelia fires a massive number of blades that explode outward upon hitting an ene
 - Valeurs : `BaseMissileDamage` 125 / 200 / 275 · `BaseZoneDamage` 125 / 200 / 275 · `CCDuration` 1.5 · `SlowAmount` 90 · `MarkDuration` 5 · `ZoneDuration` 2.5 · `CooldownAmount` 0.5 / 1 / 1.5 · `APRatio` 1
 
 ## Builds observés (haut niveau)
-Source : 341 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 553 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Irelia Top]] : 257 parties · 53% de victoires · 1er objet [[Blade of The Ruined King]]
-- [[Irelia Mid]] : 84 parties · 51% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Irelia Top]] : 384 parties · 50% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Irelia Mid]] : 158 parties · 51% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Irelia ADC]] : 11 parties · 46% de victoires · 1er objet [[Blade of The Ruined King]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

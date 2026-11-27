@@ -33,6 +33,62 @@ assert skill_priority("QWEQQRQWQWRWWEEREE") == "Q>W>E"
 assert skill_priority("QEW") == "Q>E>W"
 
 
+LEAD = 1000  # gold lead over the lane opponent that counts as ahead / behind
+
+
+def lane_state(mine, theirs, t):
+    """'ahead' / 'even' / 'behind' vs the lane opponent at the minute of a purchase (None if unknown)."""
+    if not mine or not theirs:
+        return None
+    m = min(t // 60000, len(mine) - 1, len(theirs) - 1)
+    diff = mine[m] - theirs[m]
+    return "ahead" if diff >= LEAD else "behind" if diff <= -LEAD else "even"
+
+
+assert lane_state([0, 3000], [0, 1500], 90_000) == "ahead" and lane_state([0, 1000], [0, 1500], 61_000) == "even"
+
+
+def game_state(rows, champs):
+    """How the 2nd and 3rd completed items change with the lane lead at the moment they are bought."""
+    out = {"lead": LEAD}
+    dec = collections.defaultdict(lambda: collections.defaultdict(collections.Counter))  # state -> slot -> item counts
+    wins = collections.defaultdict(lambda: collections.defaultdict(collections.Counter))
+    for g in rows:
+        for slot in (1, 2):
+            if len(g["legend"]) > slot and g["legend_state"][slot]:
+                st, it = g["legend_state"][slot], g["legend"][slot]
+                dec[st][slot][it] += 1
+                wins[st][slot][it] += g["win"]
+    for st in ("ahead", "even", "behind"):
+        out[st] = {name: {"games": sum(dec[st][slot].values()),
+                          "picks": [{"item": i, "games": k, "share": ratio(k, sum(dec[st][slot].values())), "winRate": ratio(wins[st][slot][i], k)}
+                                    for i, k in dec[st][slot].most_common(3)]}
+                   for slot, name in ((1, "secondItem"), (2, "thirdItem"))}
+    shifts = []
+    for slot, name in ((1, "secondItem"), (2, "thirdItem")):
+        na, nb = sum(dec["ahead"][slot].values()), sum(dec["behind"][slot].values())
+        if na < 10 or nb < 10:
+            continue
+        for i in set(dec["ahead"][slot]) | set(dec["behind"][slot]):
+            a, b = dec["ahead"][slot][i] / na, dec["behind"][slot][i] / nb
+            if abs(a - b) >= 0.10 and dec["ahead"][slot][i] + dec["behind"][slot][i] >= 5:
+                shifts.append({"item": i, "slot": name, "aheadShare": round(a, 3), "behindShare": round(b, 3),
+                               "favoredWhen": "ahead" if a > b else "behind", "aheadGames": na, "behindGames": nb})
+    out["shifts"] = sorted(shifts, key=lambda x: -abs(x["aheadShare"] - x["behindShare"]))
+    return out
+
+
+def matchup_state(rows):
+    """Per lane opponent: most common 2nd item when ahead vs when behind (only with 3+ decisions each)."""
+    res = {}
+    for st in ("ahead", "behind"):
+        c = collections.Counter(g["legend"][1] for g in rows if len(g["legend"]) > 1 and g["legend_state"][1] == st)
+        i, k = c.most_common(1)[0] if c else (None, 0)
+        if sum(c.values()) >= 5 and k >= 3:  # below that it is one player's habit, not a matchup rule
+            res[st] = {"secondItem": i, "games": k, "of": sum(c.values())}
+    return res
+
+
 def ratio(a, b):
     return round(a / b, 3) if b else 0
 
@@ -84,10 +140,18 @@ def main():
                         b.pop()
                 elif e["type"] == "SKILL_LEVEL_UP" and e.get("levelUpType") == "NORMAL":
                     skills[pid[e["participantId"]]] += "QWER"[e["skillSlot"] - 1]
+        frames = d["timeline"]["info"]["frames"]
+        gold = {pid[k]: [f["participantFrames"].get(str(k), {}).get("totalGold", 0) for f in frames] for k in pid}
         for p in parts:
             if not p.get("teamPosition"):
                 continue
             b = buys[p["puuid"]]
+            first_buy = {}
+            for t, i in b:
+                if i in legendary and i not in first_buy:
+                    first_buy[i] = t
+            opp = next((q["puuid"] for q in parts if q["teamId"] != p["teamId"] and q["teamPosition"] == p["teamPosition"]), None)
+            states = [lane_state(gold.get(p["puuid"]), gold.get(opp), t) for t in first_buy.values()]
             perks = p["perks"]["styles"]
             games.append(dict(
                 champ=p["championId"], role=p["teamPosition"], win=p["win"], team=p["teamId"],
@@ -95,7 +159,7 @@ def main():
                 lane=next((q["championId"] for q in parts if q["teamId"] != p["teamId"] and q["teamPosition"] == p["teamPosition"]), None),
                 starter=tuple(sorted(i for t, i in b if t < 90_000)),
                 boots=next((i for t, i in b if i in boots), None),
-                legend=[i for i in dict.fromkeys(i for t, i in b if i in legendary)],
+                legend=list(first_buy), legend_state=states,
                 runes=(perks[0]["style"], tuple(x["perk"] for x in perks[0]["selections"]), perks[1]["style"],
                        tuple(x["perk"] for x in perks[1]["selections"]),
                        (p["perks"]["statPerks"]["offense"], p["perks"]["statPerks"]["flex"], p["perks"]["statPerks"]["defense"])),
@@ -191,8 +255,10 @@ def main():
                 spells=top(sp, sw2, n, 2, lambda k: {"spells": list(k)}),
                 group=comp_model.group_of(champ, role),
                 itemRates={str(i): round(b, 3) for i, b in sorted(base[(c, role)].items(), key=lambda kv: -kv[1]) if b * (n + 1) >= 2.5},  # bought at least twice: rare counter-items stay candidates
-                vs={str(e): {"games": a, "winRate": ratio(w, a), "note": f"vs {champs[e]['name'] if e in champs else e}: {round(100 * w / a)}% win rate over {a} high-elo games"}
+                vs={str(e): {"games": a, "winRate": ratio(w, a), "note": f"vs {champs[e]['name'] if e in champs else e}: {round(100 * w / a)}% win rate over {a} high-elo games",
+                             "byLaneState": matchup_state([g for g in rows if g["lane"] == e])}
                     for e, (a, w) in sorted(vs.items(), key=lambda x: -x[1][0]) if a >= 5},
+                gameState=game_state(rows, champs),
             )
         if roles:
             with open(os.path.join(OUT, f"{champ['id']}.json"), "w") as f:

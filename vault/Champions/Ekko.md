@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Assassin]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 578 apparitions : **87% de dégâts magiques**, soins 338/min, contrôle 0.6 s/min, encaisse 1645/min.
+Mesuré sur 817 apparitions : **87% de dégâts magiques**, soins 350/min, contrôle 0.6 s/min, encaisse 1688/min.
 Profils : [[Profil AP]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -95,12 +95,13 @@ Ekko shatters his timeline, becoming untargetable and rewinding to a more favora
 - Valeurs : `Damage` 200 / 350 / 500 · `FlatHeal` 100 / 150 / 200 · `AoERadius` 375 · `PercentHealAmpPerPercentMissingHealth` 3
 
 ## Builds observés (haut niveau)
-Source : 393 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 641 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Ekko Mid]] : 255 parties · 56% de victoires · 1er objet [[Dusk and Dawn]]
-- [[Ekko Jungle]] : 89 parties · 53% de victoires · 1er objet [[Dusk and Dawn]]
-- [[Ekko ADC]] : 29 parties · 55% de victoires · 1er objet [[Dusk and Dawn]] ⚠️ petit échantillon
-- [[Ekko Top]] : 20 parties · 50% de victoires · 1er objet [[Dusk and Dawn]] ⚠️ petit échantillon
+- [[Ekko Mid]] : 374 parties · 55% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Ekko Jungle]] : 188 parties · 49% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Ekko ADC]] : 35 parties · 54% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Ekko Top]] : 32 parties · 53% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Ekko Support]] : 12 parties · 42% de victoires · 1er objet [[Stormsurge]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -16,7 +16,7 @@ difficulty: 3
 Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 332 apparitions : **7% de dégâts magiques**, soins 664/min, contrôle 0.4 s/min, encaisse 2299/min.
+Mesuré sur 510 apparitions : **7% de dégâts magiques**, soins 659/min, contrôle 0.4 s/min, encaisse 2283/min.
 Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -93,9 +93,10 @@ If Fiora strikes all four Vitals within {{ markduration }} seconds or if the tar
 - Valeurs : `MarkDuration` 8 · `PassiveAS` 0.3 / 0.4 / 0.5 · `PercentMS` 0.3 / 0.4 / 0.5 · `MSRingRadius` 500 · `HealDuration` 5 · `HealPerSecond` 80 / 105 / 130 · `HealRingRadius` 600 · `HealDurationExtension` 1 · `Ratio` 0.7
 
 ## Builds observés (haut niveau)
-Source : 197 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 380 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Fiora Top]] : 197 parties · 49% de victoires · 1er objet [[Ravenous Hydra]]
+- [[Fiora Top]] : 369 parties · 52% de victoires · 1er objet [[Ravenous Hydra]]
+- [[Fiora Mid]] : 11 parties · 27% de victoires · 1er objet [[Ravenous Hydra]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

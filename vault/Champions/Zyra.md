@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 289 apparitions : **95% de dégâts magiques**, soins 173/min, contrôle 1.5 s/min, encaisse 979/min.
+Mesuré sur 375 apparitions : **94% de dégâts magiques**, soins 173/min, contrôle 1.5 s/min, encaisse 988/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -99,11 +99,11 @@ Zyra's plants within the thicket become enraged, resetting their duration, gaini
 - Valeurs : `PlantDamageBonus` 50 · `KnockupDuration` 1 · `EnragedBonusHealthPercent` 0.5 · `BaseDamage` 200 / 300 / 400 · `EnragePlantsBonusDamage` 150
 
 ## Builds observés (haut niveau)
-Source : 174 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 256 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Zyra Jungle]] : 128 parties · 54% de victoires · 1er objet [[Liandry's Torment]]
-- [[Zyra Support]] : 30 parties · 53% de victoires · 1er objet [[Liandry's Torment]]
-- [[Zyra ADC]] : 16 parties · 56% de victoires · 1er objet [[Liandry's Torment]] ⚠️ petit échantillon
+- [[Zyra Jungle]] : 182 parties · 55% de victoires · 1er objet [[Liandry's Torment]]
+- [[Zyra Support]] : 53 parties · 58% de victoires · 1er objet [[Liandry's Torment]]
+- [[Zyra ADC]] : 21 parties · 57% de victoires · 1er objet [[Liandry's Torment]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

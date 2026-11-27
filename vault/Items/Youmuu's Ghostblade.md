@@ -23,20 +23,21 @@ Gain Move Speed and Ghosting for  seconds.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Jayce Top]] : acheté dans 65% des parties (245), 48% de victoires
-- [[Jhin ADC]] : acheté dans 30% des parties (213), 49% de victoires
-- [[Graves Jungle]] : acheté dans 40% des parties (132), 48% de victoires
-- [[Darius Top]] : acheté dans 56% des parties (86), 48% de victoires
-- [[Pyke Support]] : acheté dans 34% des parties (84), 49% de victoires
-- [[Jayce Jungle]] : acheté dans 30% des parties (60), 45% de victoires
-- [[Shaco Support]] : acheté dans 72% des parties (51), 51% de victoires
-- [[Talon Jungle]] : acheté dans 18% des parties (48), 56% de victoires
-- [[Jayce Mid]] : acheté dans 63% des parties (41), 51% de victoires
-- [[Varus ADC]] : acheté dans 27% des parties (37), 43% de victoires
-- [[Darius Jungle]] : acheté dans 100% des parties (32), 59% de victoires
-- [[Garen Top]] : acheté dans 23% des parties (32), 50% de victoires
+- [[Jayce Top]] : acheté dans 67% des parties (397), 50% de victoires
+- [[Jhin ADC]] : acheté dans 24% des parties (299), 50% de victoires
+- [[Graves Jungle]] : acheté dans 42% des parties (224), 50% de victoires
+- [[Darius Top]] : acheté dans 50% des parties (165), 47% de victoires
+- [[Pyke Support]] : acheté dans 34% des parties (131), 55% de victoires
+- [[Jayce Jungle]] : acheté dans 30% des parties (91), 38% de victoires
+- [[Talon Jungle]] : acheté dans 17% des parties (74), 54% de victoires
+- [[Garen Top]] : acheté dans 26% des parties (62), 53% de victoires
+- [[Shaco Support]] : acheté dans 54% des parties (54), 50% de victoires
+- [[Jayce Mid]] : acheté dans 61% des parties (52), 54% de victoires
+- [[Varus ADC]] : acheté dans 25% des parties (51), 49% de victoires
+- [[Darius Jungle]] : acheté dans 98% des parties (47), 51% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Garen Top]] si ≥ 3 AP (16 parties)
-- [[Garen Mid]] si ≥ 2 assassins (9 parties)
-- [[Shaco Jungle]] si ≥ 3 AP (12 parties)
+- [[Garen Top]] si ≥ 3 heavy CC (8 parties)
+- [[Garen Top]] si ≥ 3 AP (34 parties)
+- [[Shaco Jungle]] si ≥ 3 AP (21 parties)
+- [[Varus ADC]] si ≥ 2 assassins (32 parties)

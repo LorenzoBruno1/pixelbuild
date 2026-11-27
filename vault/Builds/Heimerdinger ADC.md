@@ -2,31 +2,39 @@
 type: build
 champion: "Heimerdinger"
 role: ADC
-games: 14
-winrate: 0.643
+games: 19
+winrate: 0.579
 patch: "16.23"
 ---
 # Heimerdinger ADC
 
 Champion : [[Heimerdinger]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 
-**14 parties Maître+ · 64% de victoires · 0% des parties** ⚠️ petit échantillon
+**19 parties Maître+ · 58% de victoires · 0% des parties** ⚠️ petit échantillon
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 13 | 93% | 62% |
-| 1er objet : [[Luden's Echo]] | 1 | 7% | 100% |
-| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 5 | 36% | 60% |
-| Core : [[Blackfire Torch]] → [[Cryptbloom]] → [[Shadowflame]] | 1 | 7% | 100% |
-| Core : [[Blackfire Torch]] → [[Void Staff]] → [[Liandry's Torment]] | 1 | 7% | 0% |
-| Bottes : [[Sorcerer's Shoes]] | 10 | 71% | 60% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 9 | 64% | 78% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 5 | 36% | 40% |
-| Sorts : [[Flash]] + [[Barrier]] | 6 | 43% | 50% |
-| Sorts : [[Flash]] + [[Teleport]] | 5 | 36% | 80% |
-| Compétences : Q>W>E (QEWQQRQWQWWRWE) | 10 | 71% | 60% |
-| Compétences : W>Q>E (QEWWWRWQWQRQ) | 4 | 29% | 75% |
-| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Cut Down]] / [[Cash Back]] · [[Triple Tonic]] · Adaptive Force, Adaptive Force, Health | 5 | 36% | 60% |
-| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Cut Down]] / [[Cash Back]] · [[Triple Tonic]] · Adaptive Force, Adaptive Force, Health Scaling | 2 | 14% | 50% |
+| 1er objet : [[Blackfire Torch]] | 16 | 84% | 56% |
+| 1er objet : [[Luden's Echo]] | 2 | 10% | 50% |
+| 1er objet : [[Shadowflame]] | 1 | 5% | 100% |
+| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 5 | 26% | 60% |
+| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Zhonya's Hourglass]] | 2 | 10% | 50% |
+| Core : [[Blackfire Torch]] → [[Cryptbloom]] → [[Shadowflame]] | 1 | 5% | 100% |
+| Bottes : [[Sorcerer's Shoes]] | 14 | 74% | 50% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 10 | 53% | 80% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 8 | 42% | 38% |
+| Sorts : [[Flash]] + [[Teleport]] | 8 | 42% | 62% |
+| Sorts : [[Flash]] + [[Barrier]] | 7 | 37% | 57% |
+| Compétences : Q>W>E (QEWQQRQWQWWRWE) | 12 | 63% | 67% |
+| Compétences : W>Q>E (QEWWWRWQWQRQ) | 7 | 37% | 43% |
+| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Cut Down]] / [[Cash Back]] · [[Triple Tonic]] · Adaptive Force, Adaptive Force, Health | 5 | 26% | 60% |
+| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Cut Down]] / [[Cash Back]] · [[Triple Tonic]] · Adaptive Force, Adaptive Force, Health Scaling | 2 | 10% | 50% |
 
-**Objets les plus achetés** : [[Blackfire Torch]] 93% (62% V) · [[Rabadon's Deathcap]] 71% (60% V) · [[Shadowflame]] 43% (67% V) · [[Zhonya's Hourglass]] 21% (67% V) · [[Void Staff]] 14% (0% V) · [[Cryptbloom]] 14% (100% V) · [[Banshee's Veil]] 7% (0% V) · [[Liandry's Torment]] 7% (0% V) · [[Luden's Echo]] 7% (100% V) · [[Stormsurge]] 7% (100% V)
+**Objets les plus achetés** : [[Blackfire Torch]] 84% (56% V) · [[Rabadon's Deathcap]] 63% (50% V) · [[Shadowflame]] 53% (60% V) · [[Zhonya's Hourglass]] 26% (60% V) · [[Void Staff]] 16% (0% V) · [[Cryptbloom]] 10% (100% V) · [[Stormsurge]] 10% (100% V) · [[Luden's Echo]] 10% (50% V) · [[Banshee's Veil]] 5% (0% V) · [[Liandry's Torment]] 5% (0% V)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 6 | [[Rabadon's Deathcap]] 50% · [[Zhonya's Hourglass]] 17% | [[Shadowflame]] 40% · [[Zhonya's Hourglass]] 20% |
+| À égalité | 5 | [[Rabadon's Deathcap]] 80% · [[Void Staff]] 20% | [[Shadowflame]] 67% · [[Zhonya's Hourglass]] 33% |
+| Derrière | 8 | [[Rabadon's Deathcap]] 62% · [[Stormsurge]] 25% | [[Shadowflame]] 100% |

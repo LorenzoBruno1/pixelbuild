@@ -2,35 +2,40 @@
 type: build
 champion: "Aurora"
 role: ADC
-games: 15
-winrate: 0.667
+games: 23
+winrate: 0.609
 patch: "16.23"
 ---
 # Aurora ADC
 
 Champion : [[Aurora]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 
-**15 parties Maître+ · 67% de victoires · 0% des parties** ⚠️ petit échantillon
+**23 parties Maître+ · 61% de victoires · 0% des parties** ⚠️ petit échantillon
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Stormsurge]] | 11 | 73% | 55% |
-| 1er objet : [[Luden's Echo]] | 3 | 20% | 100% |
-| 1er objet : [[Blackfire Torch]] | 1 | 7% | 100% |
-| Core : [[Luden's Echo]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 2 | 13% | 100% |
-| Core : [[Stormsurge]] → [[Void Staff]] → [[Shadowflame]] | 2 | 13% | 50% |
-| Core : [[Stormsurge]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 2 | 13% | 50% |
-| Bottes : [[Sorcerer's Shoes]] | 14 | 93% | 64% |
-| Bottes : [[Ionian Boots of Lucidity]] | 1 | 7% | 100% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 7 | 47% | 71% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 4 | 27% | 50% |
-| Sorts : [[Flash]] + [[Teleport]] | 7 | 47% | 71% |
-| Sorts : [[Exhaust]] + [[Flash]] | 4 | 27% | 75% |
-| Compétences : Q>E>W (QEQWQRQEQEREEWW) | 15 | 100% | 67% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Scorch]] · Attack Speed, Adaptive Force, Health | 4 | 27% | 75% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Scorch]] · Adaptive Force, Adaptive Force, Health | 2 | 13% | 50% |
+| 1er objet : [[Stormsurge]] | 18 | 78% | 56% |
+| 1er objet : [[Luden's Echo]] | 4 | 17% | 75% |
+| 1er objet : [[Blackfire Torch]] | 1 | 4% | 100% |
+| Core : [[Stormsurge]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 5 | 22% | 60% |
+| Core : [[Luden's Echo]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 3 | 13% | 67% |
+| Core : [[Stormsurge]] → [[Void Staff]] → [[Shadowflame]] | 2 | 9% | 50% |
+| Bottes : [[Sorcerer's Shoes]] | 21 | 91% | 62% |
+| Bottes : [[Plated Steelcaps]] | 1 | 4% | 0% |
+| Bottes : [[Ionian Boots of Lucidity]] | 1 | 4% | 100% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 10 | 44% | 70% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 9 | 39% | 44% |
+| Sorts : [[Flash]] + [[Teleport]] | 10 | 44% | 70% |
+| Sorts : [[Exhaust]] + [[Flash]] | 6 | 26% | 50% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 23 | 100% | 61% |
+| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Scorch]] · Attack Speed, Adaptive Force, Health | 7 | 30% | 57% |
+| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Scorch]] · Adaptive Force, Adaptive Force, Health | 4 | 17% | 75% |
 
-**Objets les plus achetés** : [[Stormsurge]] 73% (55% V) · [[Shadowflame]] 67% (60% V) · [[Rabadon's Deathcap]] 67% (60% V) · [[Void Staff]] 27% (50% V) · [[Luden's Echo]] 20% (100% V) · [[Horizon Focus]] 20% (67% V) · [[Cryptbloom]] 7% (100% V) · [[Liandry's Torment]] 7% (0% V) · [[Zhonya's Hourglass]] 7% (100% V) · [[Blackfire Torch]] 7% (100% V)
+**Objets les plus achetés** : [[Stormsurge]] 78% (56% V) · [[Shadowflame]] 74% (53% V) · [[Rabadon's Deathcap]] 65% (60% V) · [[Void Staff]] 30% (57% V) · [[Luden's Echo]] 17% (75% V) · [[Horizon Focus]] 13% (67% V) · [[Cryptbloom]] 9% (100% V) · [[Zhonya's Hourglass]] 9% (100% V) · [[Banshee's Veil]] 4% (100% V) · [[Liandry's Torment]] 4% (0% V) · [[Blackfire Torch]] 4% (100% V)
 
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Stormsurge]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 56% V, ×2.2 plus souvent, **acheté en 1er**
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 4 | [[Shadowflame]] 50% · [[Void Staff]] 25% | [[Rabadon's Deathcap]] 50% · [[Shadowflame]] 33% |
+| À égalité | 9 | [[Shadowflame]] 78% · [[Void Staff]] 11% | [[Rabadon's Deathcap]] 60% · [[Cryptbloom]] 20% |
+| Derrière | 7 | [[Shadowflame]] 57% · [[Rabadon's Deathcap]] 29% | [[Rabadon's Deathcap]] 100% |

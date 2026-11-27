@@ -2,40 +2,56 @@
 type: build
 champion: "Pyke"
 role: Support
-games: 249
-winrate: 0.558
+games: 384
+winrate: 0.544
 patch: "16.23"
 ---
 # Pyke Support
 
 Champion : [[Pyke]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**249 parties Maître+ · 56% de victoires · 6% des parties**
+**384 parties Maître+ · 54% de victoires · 6% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Umbral Glaive]] | 175 | 70% | 58% |
-| 1er objet : [[Youmuu's Ghostblade]] | 42 | 17% | 50% |
-| 1er objet : [[Locket of the Iron Solari]] | 8 | 3% | 38% |
-| Core : [[Umbral Glaive]] → [[Youmuu's Ghostblade]] → [[Edge of Night]] | 13 | 5% | 62% |
-| Core : [[Umbral Glaive]] → [[Maw of Malmortius]] → [[Edge of Night]] | 4 | 2% | 100% |
-| Core : [[Youmuu's Ghostblade]] → [[Guardian Angel]] → [[Edge of Night]] | 3 | 1% | 67% |
-| Bottes : [[Boots of Swiftness]] | 127 | 51% | 59% |
-| Bottes : [[Ionian Boots of Lucidity]] | 45 | 18% | 64% |
-| Bottes : [[Mercury's Treads]] | 37 | 15% | 51% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Oracle Lens]] | 148 | 59% | 57% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] + [[Oracle Lens]] | 29 | 12% | 66% |
-| Sorts : [[Flash]] + [[Ignite]] | 222 | 89% | 58% |
-| Sorts : [[Exhaust]] + [[Flash]] | 23 | 9% | 39% |
-| Compétences : Q>E>W (QEWQQRQEQER) | 215 | 86% | 57% |
-| Compétences : Q>W>E (QEWQQRQWQWRWWE) | 8 | 3% | 75% |
-| Runes : [[Hail of Blades]] · [[Cheap Shot]] · [[Sixth Sense]] · [[Ultimate Hunter]] / [[Bone Plating]] · [[Unflinching]] · Adaptive Force, Adaptive Force, Health Scaling | 37 | 15% | 30% |
-| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Deep Ward]] · [[Relentless Hunter]] / [[Nimbus Cloak]] · [[Celerity]] · Adaptive Force, Adaptive Force, Health | 19 | 8% | 42% |
+| 1er objet : [[Umbral Glaive]] | 272 | 71% | 56% |
+| 1er objet : [[Youmuu's Ghostblade]] | 60 | 16% | 57% |
+| 1er objet : [[Frozen Heart]] | 10 | 3% | 50% |
+| Core : [[Umbral Glaive]] → [[Youmuu's Ghostblade]] → [[Edge of Night]] | 21 | 6% | 71% |
+| Core : [[Umbral Glaive]] → [[Maw of Malmortius]] → [[Edge of Night]] | 5 | 1% | 80% |
+| Core : [[Umbral Glaive]] → [[Edge of Night]] → [[Axiom Arc]] | 5 | 1% | 80% |
+| Bottes : [[Boots of Swiftness]] | 209 | 54% | 55% |
+| Bottes : [[Ionian Boots of Lucidity]] | 72 | 19% | 61% |
+| Bottes : [[Mercury's Treads]] | 48 | 12% | 56% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Oracle Lens]] | 218 | 57% | 57% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 54 | 14% | 48% |
+| Sorts : [[Flash]] + [[Ignite]] | 343 | 89% | 56% |
+| Sorts : [[Exhaust]] + [[Flash]] | 33 | 9% | 42% |
+| Compétences : Q>E>W (QEWQQRQEQERE) | 336 | 88% | 56% |
+| Compétences : Q>W>E (QEWQQRQWQWRWWEE) | 11 | 3% | 64% |
+| Runes : [[Hail of Blades]] · [[Cheap Shot]] · [[Sixth Sense]] · [[Ultimate Hunter]] / [[Bone Plating]] · [[Unflinching]] · Adaptive Force, Adaptive Force, Health Scaling | 77 | 20% | 42% |
+| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Deep Ward]] · [[Relentless Hunter]] / [[Nimbus Cloak]] · [[Celerity]] · Adaptive Force, Adaptive Force, Health | 22 | 6% | 41% |
 
-**Objets les plus achetés** : [[Umbral Glaive]] 75% (58% V) · [[Edge of Night]] 42% (64% V) · [[Youmuu's Ghostblade]] 34% (49% V) · [[Frozen Heart]] 10% (64% V) · [[Voltaic Cyclosword]] 8% (40% V) · [[Maw of Malmortius]] 8% (79% V) · [[Serpent's Fang]] 6% (62% V) · [[Guardian Angel]] 6% (64% V) · [[Locket of the Iron Solari]] 4% (44% V) · [[Axiom Arc]] 3% (62% V) · [[Bastionbreaker]] 3% (62% V) · [[Death's Dance]] 2% (67% V)
+**Objets les plus achetés** : [[Umbral Glaive]] 77% (56% V) · [[Edge of Night]] 42% (63% V) · [[Youmuu's Ghostblade]] 34% (55% V) · [[Frozen Heart]] 10% (57% V) · [[Voltaic Cyclosword]] 8% (32% V) · [[Maw of Malmortius]] 6% (75% V) · [[Serpent's Fang]] 6% (61% V) · [[Guardian Angel]] 6% (57% V) · [[Axiom Arc]] 4% (59% V) · [[Bastionbreaker]] 4% (71% V) · [[Hubris]] 3% (46% V) · [[Death's Dance]] 2% (78% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 26 parties, 50% V
-- [[Ionian Boots of Lucidity]] si ≥ 3 AD ennemis : vs physical damage, 26 parties, 58% V
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 32 parties, 53% V
+- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 8 parties, 38% V
 
-**Face à (même poste)** : [[Nautilus]] 42% (19) · [[Alistar]] 53% (19) · [[Lulu]] 71% (14) · [[Blitzcrank]] 77% (13) · [[Bard]] 58% (12) · [[Janna]] 42% (12) · [[Thresh]] 58% (12) · [[Karma]] 70% (10) · [[Rakan]] 50% (10) · [[Nami]] 70% (10)
+**Face à (même poste)** : [[Lulu]] 62% (29) · [[Alistar]] 50% (26) · [[Nautilus]] 44% (23) · [[Thresh]] 65% (20) · [[Bard]] 63% (19) · [[Janna]] 50% (16) · [[Karma]] 75% (16) · [[Blitzcrank]] 81% (16) · [[Rakan]] 67% (15) · [[Nami]] 73% (15)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Lulu]] : devant → [[Edge of Night]] (3/13)
+- vs [[Alistar]] : devant → [[Edge of Night]] (4/7)
+- vs [[Nautilus]] : devant → [[Edge of Night]] (4/7)
+- vs [[Thresh]] : devant → [[Edge of Night]] (7/11)
+- vs [[Bard]] : devant → [[Edge of Night]] (4/6)
+- vs [[Janna]] : devant → [[Edge of Night]] (3/6)
+- vs [[Karma]] : devant → [[Edge of Night]] (3/9)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 130 | [[Edge of Night]] 40% · [[Youmuu's Ghostblade]] 18% | [[Edge of Night]] 27% · [[Youmuu's Ghostblade]] 10% |
+| À égalité | 144 | [[Edge of Night]] 45% · [[Youmuu's Ghostblade]] 19% | [[Youmuu's Ghostblade]] 33% · [[Edge of Night]] 19% |
+| Derrière | 19 | [[Edge of Night]] 42% · [[Youmuu's Ghostblade]] 16% | [[Edge of Night]] 38% · [[Axiom Arc]] 25% |

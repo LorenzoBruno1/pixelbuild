@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Marksman]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 1194 apparitions : **7% de dégâts magiques**, soins 157/min, contrôle 1.0 s/min, encaisse 1043/min.
+Mesuré sur 1694 apparitions : **6% de dégâts magiques**, soins 157/min, contrôle 1.0 s/min, encaisse 1049/min.
 Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -101,9 +101,9 @@ Jhin channels, transforming Whisper into a shoulder-mounted mega-cannon. It is a
 - Valeurs : `Damage` 64 / 128 / 192 · `FourthShotMultiplier` 2 · `SlowPercent` 0.8 · `SlowDuration` 0.5 · `PercentMissingAmp` 3 · `MInimumDelayBetweenShots` 1 · `ADRatio` 0.25
 
 ## Builds observés (haut niveau)
-Source : 723 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1218 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Jhin ADC]] : 723 parties · 47% de victoires · 1er objet [[Hubris]]
+- [[Jhin ADC]] : 1218 parties · 48% de victoires · 1er objet [[Hubris]]
 
 ## Conseils
 **Avec :**

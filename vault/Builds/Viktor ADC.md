@@ -2,41 +2,54 @@
 type: build
 champion: "Viktor"
 role: ADC
-games: 82
-winrate: 0.427
+games: 128
+winrate: 0.469
 patch: "16.23"
 ---
 # Viktor ADC
 
 Champion : [[Viktor]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 
-**82 parties Maître+ · 43% de victoires · 2% des parties**
+**128 parties Maître+ · 47% de victoires · 2% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 73 | 89% | 42% |
-| 1er objet : [[Luden's Echo]] | 5 | 6% | 40% |
-| 1er objet : [[Rod of Ages]] | 2 | 2% | 50% |
-| Core : [[Blackfire Torch]] → [[Lich Bane]] → [[Zhonya's Hourglass]] | 6 | 7% | 67% |
-| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 5 | 6% | 80% |
-| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Hextech Rocketbelt]] | 3 | 4% | 67% |
-| Bottes : [[Sorcerer's Shoes]] | 42 | 51% | 45% |
-| Bottes : [[Ionian Boots of Lucidity]] | 20 | 24% | 35% |
-| Bottes : [[Boots of Swiftness]] | 11 | 13% | 55% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 42 | 51% | 45% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 37 | 45% | 40% |
-| Sorts : [[Flash]] + [[Teleport]] | 67 | 82% | 46% |
-| Sorts : [[Exhaust]] + [[Flash]] | 8 | 10% | 25% |
-| Compétences : E>Q>W (QEEWEREQEQRQQ) | 81 | 99% | 43% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Scorch]] / [[Cut Down]] · [[Legend Haste]] · Attack Speed, Adaptive Force, Health | 12 | 15% | 42% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Shield Bash]] · [[Bone Plating]] · Attack Speed, Adaptive Force, Health | 10 | 12% | 20% |
+| 1er objet : [[Blackfire Torch]] | 112 | 88% | 47% |
+| 1er objet : [[Luden's Echo]] | 11 | 9% | 46% |
+| 1er objet : [[Rod of Ages]] | 3 | 2% | 33% |
+| Core : [[Blackfire Torch]] → [[Lich Bane]] → [[Zhonya's Hourglass]] | 10 | 8% | 60% |
+| Core : [[Blackfire Torch]] → [[Hextech Rocketbelt]] → [[Zhonya's Hourglass]] | 7 | 6% | 86% |
+| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 6 | 5% | 83% |
+| Bottes : [[Sorcerer's Shoes]] | 68 | 53% | 50% |
+| Bottes : [[Ionian Boots of Lucidity]] | 32 | 25% | 41% |
+| Bottes : [[Boots of Swiftness]] | 17 | 13% | 53% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 63 | 49% | 49% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 61 | 48% | 44% |
+| Sorts : [[Flash]] + [[Teleport]] | 99 | 77% | 50% |
+| Sorts : [[Exhaust]] + [[Flash]] | 13 | 10% | 38% |
+| Compétences : E>Q>W (QEEWEREQEQRQQWWR) | 126 | 98% | 47% |
+| Compétences : Q>E>W (QEQWQRQEQEREEWWRWW) | 1 | 1% | 100% |
+| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Scorch]] / [[Cut Down]] · [[Legend Haste]] · Attack Speed, Adaptive Force, Health | 21 | 16% | 43% |
+| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Bone Plating]] · [[Shield Bash]] · Attack Speed, Adaptive Force, Health Scaling | 13 | 10% | 38% |
 
-**Objets les plus achetés** : [[Blackfire Torch]] 89% (42% V) · [[Zhonya's Hourglass]] 29% (67% V) · [[Hextech Rocketbelt]] 26% (57% V) · [[Lich Bane]] 23% (47% V) · [[Shadowflame]] 22% (28% V) · [[Rabadon's Deathcap]] 18% (53% V) · [[Liandry's Torment]] 18% (33% V) · [[Void Staff]] 10% (12% V) · [[Cryptbloom]] 7% (33% V) · [[Stormsurge]] 7% (50% V) · [[Luden's Echo]] 6% (40% V) · [[Banshee's Veil]] 5% (25% V)
+**Objets les plus achetés** : [[Blackfire Torch]] 88% (47% V) · [[Zhonya's Hourglass]] 34% (64% V) · [[Hextech Rocketbelt]] 28% (56% V) · [[Lich Bane]] 27% (56% V) · [[Shadowflame]] 26% (39% V) · [[Rabadon's Deathcap]] 22% (61% V) · [[Liandry's Torment]] 16% (40% V) · [[Cryptbloom]] 12% (40% V) · [[Luden's Echo]] 9% (46% V) · [[Void Staff]] 9% (27% V) · [[Stormsurge]] 5% (50% V) · [[Banshee's Veil]] 4% (20% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Hextech Rocketbelt]] si ≥ 2 assassins ennemis : vs burst, 14 parties, 57% V, ×2.2 plus souvent
-- [[Liandry's Torment]] si ≥ 3 AP ennemis : vs magic damage, 10 parties, 40% V, ×2.1 plus souvent
-- [[Hextech Rocketbelt]] si ≥ 3 AD ennemis : vs physical damage, 12 parties, 50% V, ×1.7 plus souvent
-- [[Ionian Boots of Lucidity]] si ≥ 3 AP ennemis : vs magic damage, 12 parties, 33% V
+- [[Liandry's Torment]] si ≥ 3 AP ennemis : vs magic damage, 14 parties, 50% V, ×2.3 plus souvent
+- [[Cryptbloom]] si ≥ 3 AP ennemis : vs magic damage, 10 parties, 50% V, ×2.0 plus souvent
+- [[Hextech Rocketbelt]] si ≥ 3 AD ennemis : vs physical damage, 22 parties, 50% V, ×2.0 plus souvent
 
-**Face à (même poste)** : [[Jhin]] 67% (9) · [[Kai'Sa]] 38% (8) · [[Ezreal]] 33% (6) · [[Kalista]] 20% (5) · [[Karthus]] 40% (5)
+**Face à (même poste)** : [[Ezreal]] 42% (12) · [[Kai'Sa]] 50% (12) · [[Jhin]] 50% (12) · [[Aphelios]] 50% (6) · [[Corki]] 60% (5) · [[Kalista]] 20% (5) · [[Caitlyn]] 40% (5) · [[Karthus]] 40% (5)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Jhin]] : devant → [[Shadowflame]] (3/6)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 32 | [[Hextech Rocketbelt]] 34% · [[Lich Bane]] 28% | [[Zhonya's Hourglass]] 46% · [[Rabadon's Deathcap]] 19% |
+| À égalité | 41 | [[Hextech Rocketbelt]] 34% · [[Lich Bane]] 22% | [[Zhonya's Hourglass]] 42% · [[Shadowflame]] 19% |
+| Derrière | 38 | [[Lich Bane]] 29% · [[Hextech Rocketbelt]] 21% | [[Zhonya's Hourglass]] 33% · [[Shadowflame]] 15% |
+- [[Hextech Rocketbelt]] en 2e objet : 34% quand devant, 21% quand derrière → plutôt **devant**
+- [[Zhonya's Hourglass]] en 3e objet : 46% quand devant, 33% quand derrière → plutôt **devant**
+- [[Shadowflame]] en 3e objet : 4% quand devant, 15% quand derrière → plutôt **derrière**

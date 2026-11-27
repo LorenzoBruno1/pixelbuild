@@ -16,7 +16,7 @@ difficulty: 9
 Classes : [[Classe Mage]] · [[Classe Marksman]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 552 apparitions : **84% de dégâts magiques**, soins 162/min, contrôle 1.4 s/min, encaisse 1265/min.
+Mesuré sur 766 apparitions : **85% de dégâts magiques**, soins 163/min, contrôle 1.4 s/min, encaisse 1272/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -90,11 +90,12 @@ Recast: Twisted Fate teleports up to {{ e4 }} units away.{{ spellmodifierdescrip
 - Valeurs : `RecastDuration` 6 / 8 / 10
 
 ## Builds observés (haut niveau)
-Source : 318 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 541 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Twisted Fate Mid]] : 276 parties · 56% de victoires · 1er objet [[Rod of Ages]]
-- [[Twisted Fate Top]] : 26 parties · 58% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
-- [[Twisted Fate ADC]] : 16 parties · 50% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
+- [[Twisted Fate Mid]] : 464 parties · 52% de victoires · 1er objet [[Rod of Ages]]
+- [[Twisted Fate Top]] : 35 parties · 54% de victoires · 1er objet [[Kraken Slayer]]
+- [[Twisted Fate ADC]] : 26 parties · 54% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
+- [[Twisted Fate Support]] : 16 parties · 50% de victoires · 1er objet [[Imperial Mandate]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

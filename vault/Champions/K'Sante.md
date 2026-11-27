@@ -16,7 +16,7 @@ difficulty: 9
 Classes : [[Classe Tank]] · [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 385 apparitions : **8% de dégâts magiques**, soins 204/min, contrôle 1.3 s/min, encaisse 2855/min.
+Mesuré sur 563 apparitions : **9% de dégâts magiques**, soins 208/min, contrôle 1.3 s/min, encaisse 2908/min.
 Profils : [[Profil AD]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -109,9 +109,9 @@ While All Out, K'Sante's Abilities are upgraded and he gains {{ attackspeed*100 
 - Valeurs : `AllOutDuration` 15 · `BaseDamage` 80 / 115 / 150 · `SlamDownStrikeDamage` 80 / 115 / 150 · `WallStunDuration` 0.5 · `NoWallStunDuration` 0.25 · `MaxSuppressTime` 10 · `TackleRange` 300 · `TackleSpeed` 2000 · `CarrySpeed` 1000 · `MaxWallCarry` 25000 · `MaxWallCarrySR` 5000 · `WallCheckDist` -25 · `KSanteLandingOffset` 250 · `WallBuffer` 350 · `HealthLost` 0.35 · `DefensesLost` 0.85 · `Omnivamp` 0.2 · `AttackSpeed` 0.4 / 0.6 / 0.8 · `ArmorPenPercent` 0.5 · `KsanteArrivesFirstBySec` 1 · `AfterImageArrivesFirstBySec` 0.2 · `ManaRegenPercent` 5 · `KnockGrav` 14 · `TimeToLast` 0.18 · `TackleRangeOverstatedNoWall` 3000 · `CarrySpeedUnderstatedNoWall` 1600 · `CarrySpeedNoWall` 800 · `KsanteAnimLockWall` 1 · `DistanceTriggerFasterCarrySpeed` 1400 · `FasterCarrySpeed` 1500 · `AuraOffset` 200 · `LingeringPerceptionPostStun` 1.5 · `WallLookAhead` 100 · `VfxInWallPerDistance` 200 · `AnimationDashTime` 0.3 · `DistanceRatioMin` 600 · `DistanceRatioMax` 2000 · `CarrySpeedRatioMin` 900 · `CarrySpeedRatioMax` 1700 · `CameraHoldRatioMin` 0.2 · `CameraHoldRatioMax` 0.7 · `InitialAnimHoldMax` 0.27 · `CastTime` 0.35 · `WallBufferFailCase` 100 · `VictimCameraZoomMin` 0.5 · `VictimCameraZoomMax` 0.8
 
 ## Builds observés (haut niveau)
-Source : 256 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 428 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[K'Sante Top]] : 256 parties · 47% de victoires · 1er objet [[Iceborn Gauntlet]]
+- [[K'Sante Top]] : 428 parties · 44% de victoires · 1er objet [[Iceborn Gauntlet]]
 
 ## Conseils
 **Avec :**

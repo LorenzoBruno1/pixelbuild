@@ -2,40 +2,44 @@
 type: build
 champion: "Soraka"
 role: Support
-games: 125
-winrate: 0.504
+games: 223
+winrate: 0.516
 patch: "16.23"
 ---
 # Soraka Support
 
 Champion : [[Soraka]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**125 parties Maître+ · 50% de victoires · 3% des parties**
+**223 parties Maître+ · 52% de victoires · 3% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Moonstone Renewer]] | 105 | 84% | 51% |
-| 1er objet : [[Redemption]] | 9 | 7% | 44% |
-| 1er objet : [[Mikael's Blessing]] | 6 | 5% | 33% |
-| Core : [[Moonstone Renewer]] → [[Redemption]] → [[Dawncore]] | 8 | 6% | 62% |
-| Core : [[Moonstone Renewer]] → [[Redemption]] → [[Locket of the Iron Solari]] | 3 | 2% | 33% |
-| Core : [[Moonstone Renewer]] → [[Redemption]] → [[Mikael's Blessing]] | 2 | 2% | 100% |
-| Bottes : [[Ionian Boots of Lucidity]] | 75 | 60% | 51% |
-| Bottes : [[Boots of Swiftness]] | 34 | 27% | 59% |
-| Bottes : [[Plated Steelcaps]] | 6 | 5% | 50% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 62 | 50% | 47% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 34 | 27% | 62% |
-| Sorts : [[Flash]] + [[Heal]] | 119 | 95% | 50% |
-| Sorts : [[Exhaust]] + [[Flash]] | 6 | 5% | 67% |
-| Compétences : W>Q>E (QWEQWRWWWQRQ) | 106 | 85% | 49% |
-| Compétences : W>E>Q (QWEWWRWEWERE) | 8 | 6% | 62% |
-| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Bone Plating]] · [[Revitalize]] · Adaptive Force, Adaptive Force, Health Scaling | 12 | 10% | 50% |
-| Runes : [[Summon Aery]] · [[Axiom Arcanist]] · [[Transcendence]] · [[Gathering Storm]] / [[Bone Plating]] · [[Revitalize]] · Ability Haste, Move Speed, Health Scaling | 9 | 7% | 44% |
+| 1er objet : [[Moonstone Renewer]] | 184 | 82% | 53% |
+| 1er objet : [[Redemption]] | 16 | 7% | 50% |
+| 1er objet : [[Mikael's Blessing]] | 10 | 4% | 50% |
+| Core : [[Moonstone Renewer]] → [[Redemption]] → [[Dawncore]] | 16 | 7% | 75% |
+| Core : [[Moonstone Renewer]] → [[Redemption]] → [[Mikael's Blessing]] | 5 | 2% | 80% |
+| Core : [[Moonstone Renewer]] → [[Redemption]] → [[Ardent Censer]] | 5 | 2% | 20% |
+| Bottes : [[Ionian Boots of Lucidity]] | 144 | 65% | 52% |
+| Bottes : [[Boots of Swiftness]] | 49 | 22% | 63% |
+| Bottes : [[Plated Steelcaps]] | 9 | 4% | 33% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 124 | 56% | 52% |
+| Départ : [[Health Potion]] + [[Health Potion]] | 57 | 26% | 54% |
+| Sorts : [[Flash]] + [[Heal]] | 206 | 92% | 52% |
+| Sorts : [[Exhaust]] + [[Flash]] | 15 | 7% | 40% |
+| Compétences : W>Q>E (QWEWWRWQWQRQQ) | 182 | 82% | 50% |
+| Compétences : W>E>Q (QWEWWRWEWER) | 15 | 7% | 60% |
+| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Bone Plating]] · [[Revitalize]] · Adaptive Force, Adaptive Force, Health Scaling | 33 | 15% | 52% |
+| Runes : [[Summon Aery]] · [[Axiom Arcanist]] · [[Transcendence]] · [[Gathering Storm]] / [[Bone Plating]] · [[Revitalize]] · Ability Haste, Move Speed, Health Scaling | 11 | 5% | 46% |
 
-**Objets les plus achetés** : [[Moonstone Renewer]] 92% (50% V) · [[Redemption]] 32% (57% V) · [[Dawncore]] 28% (49% V) · [[Mikael's Blessing]] 14% (50% V) · [[Locket of the Iron Solari]] 7% (44% V) · [[Staff of Flowing Water]] 5% (33% V) · [[Knight's Vow]] 5% (17% V) · [[Ardent Censer]] 4% (40% V) · [[Echoes of Helia]] 3% (50% V) · [[Shurelya's Battlesong]] 2% (50% V)
+**Objets les plus achetés** : [[Moonstone Renewer]] 93% (52% V) · [[Redemption]] 37% (60% V) · [[Dawncore]] 27% (57% V) · [[Mikael's Blessing]] 14% (53% V) · [[Ardent Censer]] 6% (31% V) · [[Locket of the Iron Solari]] 6% (46% V) · [[Knight's Vow]] 5% (25% V) · [[Staff of Flowing Water]] 4% (40% V) · [[Echoes of Helia]] 3% (50% V) · [[Shurelya's Battlesong]] 2% (40% V) · [[Kaenic Rookern]] 1% (0% V) · [[Dead Man's Plate]] 0% (0% V)
 
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Mikael's Blessing]] si ≥ 3 AD ennemis : vs physical damage, 13 parties, 46% V, ×2.0 plus souvent
-- [[Redemption]] si ≥ 2 assassins ennemis : vs burst, 25 parties, 60% V, ×1.7 plus souvent
+**Face à (même poste)** : [[Lulu]] 57% (21) · [[Karma]] 47% (15) · [[Alistar]] 75% (12) · [[Thresh]] 25% (12) · [[Nami]] 64% (11) · [[Janna]] 40% (10) · [[Seraphine]] 56% (9) · [[Sona]] 33% (9) · [[Blitzcrank]] 56% (9) · [[Yuumi]] 75% (8)
 
-**Face à (même poste)** : [[Lulu]] 38% (13) · [[Nami]] 50% (8) · [[Karma]] 62% (8) · [[Alistar]] 86% (7) · [[Thresh]] 14% (7) · [[Sona]] 50% (6) · [[Seraphine]] 67% (6) · [[Janna]] 40% (5) · [[Yuumi]] 100% (5)
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 22 | [[Redemption]] 46% · [[Dawncore]] 23% | [[Dawncore]] 44% · [[Staff of Flowing Water]] 11% |
+| À égalité | 103 | [[Redemption]] 30% · [[Dawncore]] 27% | [[Dawncore]] 33% · [[Redemption]] 22% |
+| Derrière | 42 | [[Redemption]] 33% · [[Dawncore]] 26% | [[Redemption]] 27% · [[Mikael's Blessing]] 20% |
+- [[Redemption]] en 2e objet : 46% quand devant, 33% quand derrière → plutôt **devant**

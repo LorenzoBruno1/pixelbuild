@@ -24,18 +24,17 @@ Transforms into Fimbulwinter at 360 max Mana.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Taric Support]] : acheté dans 29% des parties (30), 60% de victoires
-- [[Sona Support]] : acheté dans 12% des parties (21), 71% de victoires
-- [[Maokai Top]] : acheté dans 62% des parties (15), 67% de victoires
-- [[Gragas Top]] : acheté dans 14% des parties (14), 79% de victoires
-- [[Skarner Top]] : acheté dans 52% des parties (11), 73% de victoires
-- [[Volibear Top]] : acheté dans 11% des parties (11), 64% de victoires
-- [[Poppy Top]] : acheté dans 34% des parties (10), 30% de victoires
-- [[Zoe Top]] : acheté dans 30% des parties (10), 50% de victoires
-- [[Udyr Top]] : acheté dans 26% des parties (9), 44% de victoires
+- [[Taric Support]] : acheté dans 50% des parties (93), 48% de victoires
+- [[Sona Support]] : acheté dans 9% des parties (28), 68% de victoires
+- [[Gragas Top]] : acheté dans 13% des parties (25), 64% de victoires
+- [[Maokai Top]] : acheté dans 56% des parties (20), 55% de victoires
+- [[Skarner Top]] : acheté dans 56% des parties (18), 61% de victoires
+- [[Udyr Top]] : acheté dans 32% des parties (16), 50% de victoires
+- [[Volibear Top]] : acheté dans 6% des parties (16), 56% de victoires
+- [[Poppy Top]] : acheté dans 37% des parties (15), 40% de victoires
+- [[Zoe Top]] : acheté dans 24% des parties (10), 50% de victoires
+- [[Kassadin Mid]] : acheté dans 2% des parties (5), 80% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Skarner Top]] si ≥ 2 assassins (9 parties)
-- [[Skarner Top]] si ≥ 3 AD (8 parties)
-- [[Gragas Top]] si ≥ 2 assassins (10 parties)
-- [[Gragas Top]] si ≥ 3 AP (9 parties)
+- [[Gragas Top]] si ≥ 2 assassins (19 parties)
+- [[Gragas Top]] si ≥ 3 AP (15 parties)

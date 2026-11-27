@@ -16,7 +16,7 @@ difficulty: 2
 Classes : [[Classe Marksman]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 263 apparitions : **38% de dégâts magiques**, soins 142/min, contrôle 0.9 s/min, encaisse 1127/min.
+Mesuré sur 342 apparitions : **39% de dégâts magiques**, soins 144/min, contrôle 0.9 s/min, encaisse 1153/min.
 Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -103,10 +103,10 @@ The corruption spreads from its target to uninfected enemy champions. If it reac
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `RootDuration` 2 · `VarusRTargetAcquisitionRange` 650 · `PassiveStacksAdded` 3 · `TimeBetweenStackAddition` 0.5 · `VarusRTargetLeashRange` 600 · `VarusRLeashTimer` 1.75 · `VarusWDebuffDuration` 6 · `VarusWMaxStacks` 3 · `PassiveStacks` 3
 
 ## Builds observés (haut niveau)
-Source : 167 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 244 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Varus ADC]] : 139 parties · 50% de victoires · 1er objet [[Statikk Shiv]]
-- [[Varus Top]] : 28 parties · 68% de victoires · 1er objet [[Statikk Shiv]] ⚠️ petit échantillon
+- [[Varus ADC]] : 202 parties · 53% de victoires · 1er objet [[Statikk Shiv]]
+- [[Varus Top]] : 42 parties · 60% de victoires · 1er objet [[Dusk and Dawn]]
 
 ## Conseils
 **Avec :**

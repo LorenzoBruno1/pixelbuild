@@ -2,40 +2,51 @@
 type: build
 champion: "Taric"
 role: Support
-games: 105
-winrate: 0.533
+games: 188
+winrate: 0.489
 patch: "16.23"
 ---
 # Taric Support
 
 Champion : [[Taric]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**105 parties Maître+ · 53% de victoires · 2% des parties**
+**188 parties Maître+ · 49% de victoires · 3% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Locket of the Iron Solari]] | 76 | 72% | 49% |
-| 1er objet : [[Knight's Vow]] | 12 | 11% | 58% |
-| 1er objet : [[Mikael's Blessing]] | 6 | 6% | 67% |
-| Core : [[Locket of the Iron Solari]] → [[Knight's Vow]] → [[Winter's Approach]] | 12 | 11% | 75% |
-| Core : [[Knight's Vow]] → [[Winter's Approach]] → [[Locket of the Iron Solari]] | 4 | 4% | 75% |
-| Core : [[Locket of the Iron Solari]] → [[Knight's Vow]] → [[Mikael's Blessing]] | 2 | 2% | 100% |
-| Bottes : [[Ionian Boots of Lucidity]] | 53 | 50% | 58% |
-| Bottes : [[Plated Steelcaps]] | 17 | 16% | 59% |
-| Bottes : [[Boots of Swiftness]] | 14 | 13% | 43% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Oracle Lens]] | 57 | 54% | 60% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 29 | 28% | 45% |
-| Sorts : [[Flash]] + [[Heal]] | 65 | 62% | 55% |
-| Sorts : [[Exhaust]] + [[Flash]] | 20 | 19% | 55% |
-| Compétences : E>Q>W (EQWQEREEEQRQ) | 79 | 75% | 56% |
-| Compétences : E>W>Q (EQWQEREEEWRW) | 8 | 8% | 62% |
-| Runes : [[Glacial Augment]] · [[Magical Footwear]] · [[Biscuit Delivery]] · [[Cosmic Insight]] / [[Bone Plating]] · [[Unflinching]] · Attack Speed, Move Speed, Health | 20 | 19% | 60% |
-| Runes : [[Glacial Augment]] · [[Magical Footwear]] · [[Biscuit Delivery]] · [[Cosmic Insight]] / [[Second Wind]] · [[Unflinching]] · Attack Speed, Move Speed, Health | 10 | 10% | 50% |
+| 1er objet : [[Locket of the Iron Solari]] | 90 | 48% | 47% |
+| 1er objet : [[Winter's Approach]] | 55 | 29% | 42% |
+| 1er objet : [[Knight's Vow]] | 17 | 9% | 65% |
+| Core : [[Locket of the Iron Solari]] → [[Knight's Vow]] → [[Winter's Approach]] | 13 | 7% | 69% |
+| Core : [[Winter's Approach]] → [[Thornmail]] → [[Frozen Heart]] | 7 | 4% | 71% |
+| Core : [[Knight's Vow]] → [[Winter's Approach]] → [[Locket of the Iron Solari]] | 4 | 2% | 75% |
+| Bottes : [[Plated Steelcaps]] | 74 | 39% | 51% |
+| Bottes : [[Ionian Boots of Lucidity]] | 63 | 34% | 56% |
+| Bottes : [[Boots of Swiftness]] | 18 | 10% | 33% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Oracle Lens]] | 81 | 43% | 58% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 69 | 37% | 41% |
+| Sorts : [[Flash]] + [[Heal]] | 79 | 42% | 54% |
+| Sorts : [[Flash]] + [[Ignite]] | 78 | 42% | 42% |
+| Compétences : E>Q>W (EQWQEREEEQRQQ) | 95 | 50% | 55% |
+| Compétences : Q>W>E (EWQQQRQWQW) | 44 | 23% | 39% |
+| Runes : [[Glacial Augment]] · [[Magical Footwear]] · [[Biscuit Delivery]] · [[Cosmic Insight]] / [[Conditioning]] · [[Revitalize]] · Attack Speed, Health Scaling, Health Scaling | 62 | 33% | 42% |
+| Runes : [[Glacial Augment]] · [[Magical Footwear]] · [[Biscuit Delivery]] · [[Cosmic Insight]] / [[Bone Plating]] · [[Unflinching]] · Attack Speed, Move Speed, Health | 21 | 11% | 62% |
 
-**Objets les plus achetés** : [[Locket of the Iron Solari]] 85% (49% V) · [[Knight's Vow]] 52% (64% V) · [[Winter's Approach]] 29% (60% V) · [[Mikael's Blessing]] 10% (70% V) · [[Abyssal Mask]] 7% (43% V) · [[Zeke's Convergence]] 4% (75% V) · [[Echoes of Helia]] 2% (50% V) · [[Moonstone Renewer]] 2% (50% V) · [[Bandlepipes]] 2% (0% V) · [[Randuin's Omen]] 1% (100% V) · [[Shurelya's Battlesong]] 1% (100% V) · [[Frozen Heart]] 1% (100% V)
+**Objets les plus achetés** : [[Locket of the Iron Solari]] 56% (47% V) · [[Winter's Approach]] 50% (48% V) · [[Knight's Vow]] 36% (62% V) · [[Frozen Heart]] 15% (55% V) · [[Mikael's Blessing]] 7% (64% V) · [[Zeke's Convergence]] 5% (89% V) · [[Bandlepipes]] 5% (33% V) · [[Thornmail]] 4% (75% V) · [[Abyssal Mask]] 4% (43% V) · [[Randuin's Omen]] 2% (100% V) · [[Spirit Visage]] 2% (33% V) · [[Echoes of Helia]] 1% (50% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Plated Steelcaps]] si ≥ 2 tanks ennemis : vs tanks, 12 parties, 67% V
-- [[Boots of Swiftness]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 38% V
+- [[Locket of the Iron Solari]] si ≥ 3 heavy CC ennemis : vs crowd control, 12 parties, 50% V, ×1.6 plus souvent, **acheté en 1er**
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 13 parties, 23% V
+- [[Ionian Boots of Lucidity]] si ≥ 3 heavy CC ennemis : vs crowd control, 8 parties, 75% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 44 parties, 39% V
 
-**Face à (même poste)** : [[Alistar]] 44% (16) · [[Lulu]] 43% (7) · [[Nautilus]] 29% (7) · [[Karma]] 60% (5) · [[Renata Glasc]] 20% (5) · [[Bard]] 40% (5) · [[Rakan]] 80% (5)
+**Face à (même poste)** : [[Alistar]] 42% (19) · [[Thresh]] 46% (11) · [[Lulu]] 50% (10) · [[Bard]] 22% (9) · [[Yuumi]] 62% (8) · [[Nautilus]] 25% (8) · [[Zilean]] 25% (8) · [[Rakan]] 62% (8) · [[Renata Glasc]] 29% (7) · [[Karma]] 57% (7)
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 26 | [[Knight's Vow]] 35% · [[Winter's Approach]] 23% | [[Winter's Approach]] 50% · [[Knight's Vow]] 17% |
+| À égalité | 84 | [[Knight's Vow]] 36% · [[Winter's Approach]] 21% | [[Winter's Approach]] 28% · [[Knight's Vow]] 28% |
+| Derrière | 20 | [[Frozen Heart]] 25% · [[Locket of the Iron Solari]] 25% | [[Locket of the Iron Solari]] 29% · [[Thornmail]] 29% |
+- [[Knight's Vow]] en 2e objet : 35% quand devant, 20% quand derrière → plutôt **devant**
+- [[Locket of the Iron Solari]] en 2e objet : 12% quand devant, 25% quand derrière → plutôt **derrière**

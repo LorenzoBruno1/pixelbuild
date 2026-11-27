@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Assassin]] · [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 289 apparitions : **86% de dégâts magiques**, soins 137/min, contrôle 0.4 s/min, encaisse 1285/min.
+Mesuré sur 380 apparitions : **86% de dégâts magiques**, soins 135/min, contrôle 0.4 s/min, encaisse 1268/min.
 Profils : [[Profil AP]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -98,10 +98,11 @@ After {{ detonationtime }} seconds a shark erupts on the target, Knocking Up the
 - Valeurs : `SmallDamage` 180 / 300 / 420 · `SmallAPRatio` 0.6 · `MidDamageMulti` 1.25 · `LargeDamageMulti` 1.5 · `SmallFishSize` 200 · `MidFishSize` 325 · `BigFishSize` 450 · `MissileWidthTiers` 80 / 120 / 160 · `MaxDistance` 1300 · `DetonationTime` 2 · `SlowDuration` 2 · `SlowAmount` 60
 
 ## Builds observés (haut niveau)
-Source : 172 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 268 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Fizz Mid]] : 158 parties · 43% de victoires · 1er objet [[Lich Bane]]
-- [[Fizz Jungle]] : 14 parties · 71% de victoires · 1er objet [[Dusk and Dawn]] ⚠️ petit échantillon
+- [[Fizz Mid]] : 236 parties · 44% de victoires · 1er objet [[Lich Bane]]
+- [[Fizz Jungle]] : 22 parties · 55% de victoires · 1er objet [[Dusk and Dawn]] ⚠️ petit échantillon
+- [[Fizz Top]] : 10 parties · 60% de victoires · 1er objet [[Lich Bane]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -16,7 +16,7 @@ difficulty: 10
 Classes : [[Classe Assassin]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 223 apparitions : **97% de dégâts magiques**, soins 382/min, contrôle 0.6 s/min, encaisse 1355/min.
+Mesuré sur 306 apparitions : **97% de dégâts magiques**, soins 378/min, contrôle 0.6 s/min, encaisse 1369/min.
 Profils : [[Profil AP]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -95,9 +95,9 @@ Evelynn briefly goes untargetable and decimates the area in front of her before 
 - Valeurs : `CritMultiplier` 2.4 · `PassiveReset` 1.25 · `BaseDamage` 125 / 250 / 375 · `CritBonus` 1.4 · `CritTreshold` 0.3
 
 ## Builds observés (haut niveau)
-Source : 150 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 230 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Evelynn Jungle]] : 150 parties · 49% de victoires · 1er objet [[Lich Bane]]
+- [[Evelynn Jungle]] : 230 parties · 47% de victoires · 1er objet [[Lich Bane]]
 
 ## Conseils
 **Avec :**

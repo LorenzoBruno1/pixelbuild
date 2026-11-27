@@ -20,24 +20,30 @@ Damaging Abilities fire 6 Echoes that deal bonus magic damage to the target and 
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[LeBlanc Mid]] : acheté dans 78% des parties (152), 43% de victoires
-- [[Zoe Mid]] : acheté dans 79% des parties (119), 58% de victoires
-- [[Syndra Mid]] : acheté dans 25% des parties (112), 48% de victoires
-- [[Xerath Mid]] : acheté dans 72% des parties (81), 42% de victoires
-- [[Orianna Mid]] : acheté dans 31% des parties (80), 55% de victoires
-- [[Ziggs ADC]] : acheté dans 67% des parties (65), 46% de victoires
-- [[Vex Mid]] : acheté dans 63% des parties (56), 46% de victoires
-- [[Lux Support]] : acheté dans 45% des parties (46), 39% de victoires
-- [[Viktor Mid]] : acheté dans 12% des parties (36), 47% de victoires
-- [[Lux Mid]] : acheté dans 41% des parties (35), 63% de victoires
-- [[Xerath ADC]] : acheté dans 63% des parties (32), 59% de victoires
-- [[Aurora Mid]] : acheté dans 18% des parties (31), 52% de victoires
+- [[LeBlanc Mid]] : acheté dans 80% des parties (249), 46% de victoires
+- [[Syndra Mid]] : acheté dans 30% des parties (213), 43% de victoires
+- [[Zoe Mid]] : acheté dans 78% des parties (191), 56% de victoires
+- [[Xerath Mid]] : acheté dans 75% des parties (144), 45% de victoires
+- [[Orianna Mid]] : acheté dans 34% des parties (135), 50% de victoires
+- [[Ziggs ADC]] : acheté dans 67% des parties (99), 46% de victoires
+- [[Lux Support]] : acheté dans 52% des parties (94), 44% de victoires
+- [[Vex Mid]] : acheté dans 67% des parties (93), 47% de victoires
+- [[Lux Mid]] : acheté dans 49% des parties (88), 57% de victoires
+- [[Aurora Mid]] : acheté dans 22% des parties (58), 57% de victoires
+- [[Xerath Support]] : acheté dans 89% des parties (57), 39% de victoires
+- [[Viktor Mid]] : acheté dans 12% des parties (53), 58% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Vel'Koz ADC]] si ≥ 2 assassins (11 parties)
-- [[Vel'Koz Support]] si ≥ 2 assassins (13 parties)
-- [[Mel ADC]] si ≥ 2 tanks (8 parties)
-- [[Aurora Mid]] si ≥ 2 tanks (18 parties)
-- [[Veigar Mid]] si ≥ 3 AP (10 parties)
-- [[Zoe Support]] si ≥ 2 assassins (8 parties)
-- [[Taliyah Mid]] si ≥ 2 healers (13 parties)
+- [[Vel'Koz ADC]] si ≥ 2 assassins (19 parties)
+- [[Vel'Koz Mid]] si ≥ 2 assassins (12 parties)
+- [[Lux ADC]] si ≥ 3 AP (16 parties)
+- [[Lux ADC]] si ≥ 2 assassins (15 parties)
+- [[Syndra ADC]] si ≥ 2 tanks (14 parties)
+- [[Mel ADC]] si ≥ 3 AP (11 parties)
+- [[Mel ADC]] si ≥ 2 tanks (12 parties)
+- [[Veigar ADC]] si ≥ 3 AP (15 parties)
+- [[Zoe Support]] si ≥ 2 assassins (13 parties)
+- [[Zoe Support]] si ≥ 3 AP (11 parties)
+- [[Zoe Top]] si ≥ 3 AP (10 parties)
+- [[Taliyah Mid]] si ≥ 2 healers (21 parties)
+- [[Gragas Mid]] si ≥ 2 healers (8 parties)

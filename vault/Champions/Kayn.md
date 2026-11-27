@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 199 apparitions : **7% de dégâts magiques**, soins 488/min, contrôle 0.5 s/min, encaisse 1822/min.
+Mesuré sur 331 apparitions : **8% de dégâts magiques**, soins 490/min, contrôle 0.5 s/min, encaisse 1819/min.
 Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -111,9 +111,9 @@ Darkin Slayer: Instead deals {{ slayerdamage }} max Health physical damage and r
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `MinimumInfestTime` 0.5 · `InfestDuration` 2.5 · `JumpOutDistance` 300 · `SlayerMaxHPBaseDamage` 0.15 · `SlayerMaxHPDamagerPer100AD` 0.001 · `SlayerHealPercent` 0.75 · `AssassinCastRange` 750 · `BaseCastRange` 550 · `AssassinJumpOutDistance` 500 · `AssCastRange` 750
 
 ## Builds observés (haut niveau)
-Source : 114 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 243 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Kayn Jungle]] : 114 parties · 54% de victoires · 1er objet [[Hubris]]
+- [[Kayn Jungle]] : 243 parties · 52% de victoires · 1er objet [[Hubris]]
 
 ## Conseils
 **Avec :**

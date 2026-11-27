@@ -2,38 +2,50 @@
 type: build
 champion: "Zaahen"
 role: Jungle
-games: 33
-winrate: 0.485
+games: 48
+winrate: 0.479
 patch: "16.23"
 ---
 # Zaahen Jungle
 
 Champion : [[Zaahen]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
-**33 parties Maître+ · 48% de victoires · 1% des parties**
+**48 parties Maître+ · 48% de victoires · 1% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Trinity Force]] | 27 | 82% | 48% |
-| 1er objet : [[Stridebreaker]] | 3 | 9% | 33% |
-| 1er objet : [[Hubris]] | 3 | 9% | 67% |
-| Core : [[Trinity Force]] → [[Death's Dance]] → [[Stridebreaker]] | 6 | 18% | 67% |
-| Core : [[Trinity Force]] → [[Maw of Malmortius]] → [[Death's Dance]] | 4 | 12% | 50% |
-| Core : [[Trinity Force]] → [[Black Cleaver]] → [[Death's Dance]] | 2 | 6% | 100% |
-| Bottes : [[Plated Steelcaps]] | 17 | 52% | 53% |
-| Bottes : [[Mercury's Treads]] | 7 | 21% | 43% |
-| Bottes : [[Boots of Swiftness]] | 1 | 3% | 0% |
-| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 6 | 18% | 83% |
-| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 6 | 18% | 83% |
-| Sorts : [[Flash]] + [[Smite]] | 33 | 100% | 48% |
-| Compétences : Q>E>W (EQWQQRQEQEREEWWRW) | 33 | 100% | 48% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health | 7 | 21% | 43% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Magical Footwear]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health Scaling | 2 | 6% | 50% |
+| 1er objet : [[Trinity Force]] | 39 | 81% | 49% |
+| 1er objet : [[Stridebreaker]] | 5 | 10% | 40% |
+| 1er objet : [[Hubris]] | 4 | 8% | 50% |
+| Core : [[Trinity Force]] → [[Death's Dance]] → [[Stridebreaker]] | 7 | 15% | 71% |
+| Core : [[Trinity Force]] → [[Maw of Malmortius]] → [[Death's Dance]] | 5 | 10% | 40% |
+| Core : [[Trinity Force]] → [[Death's Dance]] → [[Sundered Sky]] | 3 | 6% | 0% |
+| Bottes : [[Plated Steelcaps]] | 23 | 48% | 48% |
+| Bottes : [[Mercury's Treads]] | 15 | 31% | 47% |
+| Bottes : [[Boots of Swiftness]] | 1 | 2% | 0% |
+| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 11 | 23% | 73% |
+| Départ : [[Scorchclaw Pup]] + [[Stealth Ward]] | 7 | 15% | 43% |
+| Sorts : [[Flash]] + [[Smite]] | 48 | 100% | 48% |
+| Compétences : Q>E>W (EQWQQRQEQEREEWWRW) | 47 | 98% | 47% |
+| Compétences : E>Q>W (EQEWEREQEQQRQWWW) | 1 | 2% | 100% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health | 11 | 23% | 46% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Last Stand]] / [[Cosmic Insight]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health | 2 | 4% | 50% |
 
-**Objets les plus achetés** : [[Trinity Force]] 88% (48% V) · [[Death's Dance]] 70% (52% V) · [[Stridebreaker]] 46% (53% V) · [[Endless Hunger]] 21% (71% V) · [[Maw of Malmortius]] 18% (50% V) · [[Hubris]] 9% (67% V) · [[Black Cleaver]] 6% (100% V) · [[Sundered Sky]] 6% (0% V) · [[Dead Man's Plate]] 3% (0% V) · [[Overlord's Bloodmail]] 3% (100% V) · [[Guardian Angel]] 3% (0% V) · [[Spirit Visage]] 3% (100% V)
+**Objets les plus achetés** : [[Trinity Force]] 88% (48% V) · [[Death's Dance]] 65% (48% V) · [[Stridebreaker]] 42% (55% V) · [[Maw of Malmortius]] 21% (40% V) · [[Endless Hunger]] 17% (75% V) · [[Black Cleaver]] 8% (75% V) · [[Hubris]] 8% (50% V) · [[Sundered Sky]] 6% (0% V) · [[Spirit Visage]] 4% (100% V) · [[Sterak's Gage]] 2% (0% V) · [[Dead Man's Plate]] 2% (0% V) · [[Overlord's Bloodmail]] 2% (100% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Stridebreaker]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 50% V, ×2.0 plus souvent
-- [[Stridebreaker]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 50% V, ×1.8 plus souvent
-- [[Plated Steelcaps]] si ≥ 2 healers ennemis : Anti-heal, 8 parties, 50% V
-- [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 11 parties, 46% V
+- [[Stridebreaker]] si ≥ 3 AP ennemis : vs magic damage, 10 parties, 50% V, ×1.7 plus souvent
+- [[Death's Dance]] si ≥ 2 assassins ennemis : vs burst, 21 parties, 48% V, ×1.6 plus souvent
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 10 parties, 40% V
+- [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 16 parties, 38% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 15 parties, 53% V
+
+**Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
+| État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
+|---|---|---|---|
+| Devant | 13 | [[Stridebreaker]] 46% · [[Death's Dance]] 23% | [[Death's Dance]] 75% · [[Spirit Visage]] 8% |
+| À égalité | 17 | [[Stridebreaker]] 35% · [[Death's Dance]] 29% | [[Death's Dance]] 71% · [[Endless Hunger]] 14% |
+| Derrière | 11 | [[Death's Dance]] 55% · [[Stridebreaker]] 27% | [[Maw of Malmortius]] 27% · [[Death's Dance]] 27% |
+- [[Death's Dance]] en 3e objet : 75% quand devant, 27% quand derrière → plutôt **devant**
+- [[Death's Dance]] en 2e objet : 23% quand devant, 55% quand derrière → plutôt **derrière**
+- [[Stridebreaker]] en 2e objet : 46% quand devant, 27% quand derrière → plutôt **devant**

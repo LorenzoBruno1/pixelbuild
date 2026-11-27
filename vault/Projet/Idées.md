@@ -50,3 +50,9 @@ Statuts : 💡 idée · ✅ retenue · 🗓️ planifiée · ❌ abandonnée
 - **Limite actuelle des builds** : le style vient des stats des objets (part de dégâts dans les stats Data Dragon), pas de la façon dont les parties ont été jouées. L'ordre des objets suit leur popularité.
 - **Limite actuelle des conseils** : ce sont des phrases-types choisies selon le profil mesuré de l'adversaire (Assassin, HeavyCC, Healer, Tank) et le taux de victoire du matchup. Elles ne connaissent pas les sorts précis.
 - **Idée** : que la session données sorte (1) des groupes de builds réels par champion et rôle (clustering des 4 premiers objets) avec leur taux de victoire selon le matchup de lane, (2) des stats de lane par matchup (or à 10 min, kills avant 6, premier sang) pour dire « lane gagnante avant le niveau 6 » avec des chiffres, (3) en botlane, le matchup en duo (ADC + support contre ADC + support).
+
+## ✅ Build selon l'avance en lane (devant / derrière)
+- Décidé le 2026-11-27. Pour chaque champion, rôle et matchup : quel 2e et 3e objet prennent les pros quand ils sont **devant** (≥ +1000 or face à l'adversaire direct au moment de l'achat), à égalité ou **derrière**.
+- Exemples : Aatrox derrière → Maw of Malmortius (20 % contre 7 % devant) ; Ahri devant → Rabadon's plus tôt.
+- Affiché **avant la partie**, comme un plan conditionnel. Ce n'est pas un conseil en direct, qui reste abandonné.
+- Limite : par matchup précis, les échantillons sont encore petits (seuil de 5 décisions). La grande collecte en cours va les remplir.

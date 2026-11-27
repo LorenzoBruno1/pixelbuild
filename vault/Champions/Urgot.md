@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 141 apparitions : **1% de dégâts magiques**, soins 202/min, contrôle 0.9 s/min, encaisse 2108/min.
+Mesuré sur 218 apparitions : **1% de dégâts magiques**, soins 199/min, contrôle 1.0 s/min, encaisse 2093/min.
 Profils : [[Profil AD]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -101,9 +101,9 @@ If the impaled victim falls below {{ rhealththreshold }}% Health, Urgot can Reca
 - Valeurs : `RBaseDamage` 100 / 225 / 350 · `RBonusADRatio` 0.5 · `RMoveSpeedMod` 75 · `RSlowDuration` 4 · `RSlowMultiplier` 1 · `RFearDuration` 1.5 · `RHealthThreshold` 25 · `RChannelTimeReel` 1 · `RFearRadius` 600
 
 ## Builds observés (haut niveau)
-Source : 101 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 174 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Urgot Top]] : 101 parties · 54% de victoires · 1er objet [[Black Cleaver]]
+- [[Urgot Top]] : 174 parties · 54% de victoires · 1er objet [[Black Cleaver]]
 
 ## Conseils
 **Avec :**

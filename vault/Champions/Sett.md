@@ -16,7 +16,7 @@ difficulty: 2
 Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 170 apparitions : **0% de dégâts magiques**, soins 184/min, contrôle 1.0 s/min, encaisse 2375/min.
+Mesuré sur 252 apparitions : **0% de dégâts magiques**, soins 182/min, contrôle 1.0 s/min, encaisse 2416/min.
 Profils : [[Profil AD]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -96,9 +96,9 @@ Sett carries an enemy champion through the air and slams them into the ground, d
 - Valeurs : `GrabDuration` 1.5 · `MoveSpeedBonus` 800 · `MaxHealthDamage` 0.4 / 0.5 / 0.6 · `BaseDamage` 200 / 300 / 400 · `DistanceToFirstHit` 400 · `DistancePastFirstHit` 600 · `MaxPassiveStacks` 4 · `DelayBeforeDecay` 3 · `CarryDistancePerStack` 200 · `ResistDuration` 6 · `SlowAmount` 0.99 · `SlowDuration` 1 · `CraterDuration` 10 · `CraterRadius` 600 · `CraterMaxHaste` 0.6 · `CraterMaxSlow` 0.99 · `CraterEdgeDamageReduction` 0.5 · `CraterSweetSpotRadius` 125
 
 ## Builds observés (haut niveau)
-Source : 100 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 179 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Sett Top]] : 100 parties · 44% de victoires · 1er objet [[Stridebreaker]]
+- [[Sett Top]] : 179 parties · 41% de victoires · 1er objet [[Stridebreaker]]
 
 ## Conseils
 **Avec :**

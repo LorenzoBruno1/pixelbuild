@@ -1,0 +1,26 @@
+---
+type: projet
+maj: 2026-11-27
+---
+# Book des idées
+
+Toutes les idées du projet, validées ou non. Chaque idée : statut, version visée, pourquoi, limites.
+Statuts : 💡 idée · ✅ retenue · 🗓️ planifiée · ❌ abandonnée
+
+## ❌ Reco en temps réel pendant la partie (overlay ou clic « qui est fed »)
+- **Abandonnée** le 2026-11-27 : pas de conseil pendant la partie.
+- Raisons : app desktop nécessaire pour l'overlay, et règles Riot à risque (« game-session-specific information », « apps that dictate player decisions »).
+
+## 🗓️ V2 : build adapté aux habitudes des adversaires
+- **Idée** : au chargement, identifier les 5 adversaires, prédire leur build à partir de leurs habitudes, et adapter notre build en conséquence.
+- **Pourquoi** : personne ne relie le profil des adversaires (Porofessor) aux builds (U.GG, Mobalytics). Le gain est fort sur les builds hors méta (Shaco AP/AD, Varus létalité/on-hit, Ekko AP/tank…).
+- **Étapes** :
+  1. V2.0 : **runes adverses + champion → build prédit**. Spectator-v5 donne les runes, donc zéro requête d'historique.
+  2. V2.1 : affiner avec l'historique du joueur sur ce champion.
+- **Limites** :
+  - Adversaires anonymes en sélection des champions : on ne les connaît qu'au **chargement**, donc tout calculer en quelques secondes.
+  - Environ 100 appels API par utilisateur et par partie : cache par joueur, mise à jour en tâche de fond, parties récentes sur ce champion uniquement.
+  - Signal faible chez la plupart des joueurs : mélanger le profil avec la moyenne de son niveau, pondéré par le nombre de parties. N'afficher que les écarts nets.
+- **Règles Riot** : défendable (l'historique est visible dans le client, Porofessor fait pareil). Ne jamais traiter les joueurs masqués (mode streamer). Décrire la fonction dans la demande de clé de production. Voir [[Règles Riot]].
+- **À préparer dès maintenant** : l'analyse doit sortir ses résultats par joueur et par champion.
+- **À vérifier** : spectator-v5 renvoie-t-il toujours les runes et le PUUID des adversaires ?

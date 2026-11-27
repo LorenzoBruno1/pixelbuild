@@ -4,11 +4,11 @@ maj: 2026-11-27
 ---
 # Kill list pixelbuild.gg
 
-Principe : site web, interface latérale (second écran ou mobile). Le joueur saisit son Riot ID, la partie se charge, il clique sur qui est fed, et le build se recalcule. **Pas d'overlay ni d'app desktop pour le moment.**
+Principe : site web. Builds par champion et matchup, puis (V2) build adapté aux adversaires dès le chargement. **Pas de conseil pendant la partie, pas d'overlay.** Idées : [[Idées]]
 
 ## Phase 0 : cadrage
 - [x] Lire les règles Riot → [[Règles Riot]]
-- [ ] Faire valider la reco « en partie » auprès du support Riot
+- ~~Faire valider la reco en partie~~ : plus nécessaire (abandonnée)
 - [x] Clé de dev obtenue
 - [ ] Clé de production (une fois le prototype en ligne)
 - [ ] Nom de domaine pixelbuild.gg
@@ -43,10 +43,11 @@ Principe : site web, interface latérale (second écran ou mobile). Le joueur sa
 
 ## Phase 5 : moteur de reco
 - [ ] Avant la partie : Riot ID → spectator-v5 → compo → runes, sorts, build de départ
-- [ ] Pendant la partie : clic « fed » → prochain objet et suite du build, avec la raison (< 200 ms)
+- ~~Pendant la partie~~ : abandonné
+- [ ] V2 : build adapté aux habitudes des adversaires, voir [[Idées]]
 
 ## Phase 6 : interface
-- [ ] 5 adversaires, un clic par adversaire (neutre → en avance → très fed)
+- [ ] Page « ma partie » : Riot ID → compo adverse → build
 - [ ] Prochain objet en grand, suite du build, raison en une ligne, plusieurs options
 - [ ] Mobile, second écran, mode sombre, utilisable d'un seul pouce
 - [ ] Pages SEO champion × rôle, matchups, tier list

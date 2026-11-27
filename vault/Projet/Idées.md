@@ -23,7 +23,7 @@ Statuts : 💡 idée · ✅ retenue · 🗓️ planifiée · ❌ abandonnée
   - Signal faible chez la plupart des joueurs : mélanger le profil avec la moyenne de son niveau, pondéré par le nombre de parties. N'afficher que les écarts nets.
 - **Règles Riot** : défendable (l'historique est visible dans le client, Porofessor fait pareil). Ne jamais traiter les joueurs masqués (mode streamer). Décrire la fonction dans la demande de clé de production. Voir [[Règles Riot]].
 - **À préparer dès maintenant** : l'analyse doit sortir ses résultats par joueur et par champion.
-- **À vérifier** : spectator-v5 renvoie-t-il toujours les runes et le PUUID des adversaires ?
+- **Vérifié le 2026-11-27** : spectator-v5 ne donne que la **rune principale** (keystone) et les 2 arbres, pas les runes secondaires. Les joueurs masqués n'ont pas de PUUID. Aucun rôle n'est fourni. V2.0 repose donc sur rune principale + arbres + sorts d'invocateur.
 
 ## ✅ Le produit est un tracker (comme OP.GG / dpm.lol), pas un simple site de guides
 - Décidé le 2026-11-27. Chaque joueur a son profil et son dashboard, avec connexion **100 % Riot (RSO)** plus tard. Au lancement : pages statiques, sans login.

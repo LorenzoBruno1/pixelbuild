@@ -1,6 +1,9 @@
 import "server-only";
 import dd from "@/data/ddragon.json";
 import priors from "@/data/roles.json";
+import model from "@/data/builds/_comp_model.json";
+import profs from "@/data/builds/_profiles.json";
+import type { CompModel, Profiles } from "./plan";
 import type { ChampInfo, ChampionBuild } from "./recommend";
 import type { RolePriors } from "./roles";
 
@@ -39,4 +42,17 @@ export async function loadBuild(championId: string): Promise<ChampionBuild | nul
   } catch {
     return null;
   }
+}
+
+export const compModel = model as unknown as CompModel;
+export const profiles = profs as unknown as Profiles;
+
+const OFFENSE = /Attack Damage|Ability Power|Attack Speed|Critical|Lethality|Penetration/;
+const DEFENSE = /Health|Armor|Magic Resist|Heal and Shield|Regen|Tenacity/;
+/** 0..1: share of an item's stat lines that are damage. 0.5 when it has neither (plain boots, wards). */
+export function offense(id: number): number {
+  const stats = item(id)?.stats ?? [];
+  const off = stats.filter((s) => OFFENSE.test(s)).length;
+  const def = stats.filter((s) => !OFFENSE.test(s) && DEFENSE.test(s)).length;
+  return off + def ? off / (off + def) : 0.5;
 }

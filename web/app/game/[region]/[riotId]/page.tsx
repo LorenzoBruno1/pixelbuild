@@ -9,7 +9,8 @@ import { ButtonLink, StatePanel } from "@/components/StatePanel";
 import { Icon } from "@/components/Icon";
 import { parseRiotId, regionInfo } from "@/lib/regions";
 import { RiotError, getAccount, getActiveGame, getSoloRank, hasSummoner, type Participant } from "@/lib/riot";
-import { allChampions, championByKey, loadBuild, rolePriors, rune, spell } from "@/lib/dd";
+import { allChampions, championByKey, compModel, loadBuild, offense, profiles, rolePriors, rune, spell } from "@/lib/dd";
+import { compLifts, playstyle, twoBuilds, type RealRole } from "@/lib/plan";
 import { ROLES, recommend, type Role } from "@/lib/recommend";
 import { deduceRoles } from "@/lib/roles";
 
@@ -193,6 +194,8 @@ export default async function GamePage({ params, searchParams }: Props) {
   const build = myChamp ? await loadBuild(myChamp.id) : null;
   const enemyChamps = enemies.map((p) => championByKey(p.championId)).filter((c) => c !== null);
   const rec = build ? recommend(build, roleMap.get(me) ?? null, enemyChamps) : null;
+  const data = rec ? (rec.picks.data as RealRole) : null;
+  const players = (team: Participant[]) => team.flatMap((p) => { const champ = championByKey(p.championId); return champ ? [{ champ, role: roleMap.get(p) }] : []; });
   const minutes = Math.max(0, Math.floor((Date.now() - game.gameStartTime) / 60000));
 
   const allySlots = allies.map((p) => slotOf(p, roleMap.get(p), reg.platform, p === me));
@@ -227,10 +230,12 @@ export default async function GamePage({ params, searchParams }: Props) {
             championId={myChamp.id}
             championName={myChamp.name}
             patch={build.patch}
-            picks={rec.picks}
-            reasons={rec.reasons}
+            role={rec.picks.role}
+            data={data!}
             roles={Object.keys(build.roles) as Role[]}
             roleHref={(r) => `${self}?role=${r}`}
+            paths={twoBuilds(data!, compLifts(compModel, data!, enemyChamps, profiles), offense)}
+            style={playstyle({ champ: myChamp, role: rec.picks.role }, players(allies), players(enemies), data!.vs, profiles)}
           />
         ) : (
           <NoBuildData championName={myChamp?.name ?? "This champion"}>

@@ -44,3 +44,9 @@ Statuts : 💡 idée · ✅ retenue · 🗓️ planifiée · ❌ abandonnée
 ## 💡 JS de l'accueil sous 80 Ko
 - Mesuré le 2026-11-27 : 141 Ko gzip, dont environ 120 Ko pour le runtime Next.js et React. Notre code pèse quelques Ko. L'objectif de 80 Ko n'est pas atteignable avec Next.js App Router.
 - Pistes si ça devient prioritaire : accueil en HTML statique avec un petit formulaire sans React (moins de 5 Ko), ou attendre que Cache Components fonctionne sur Cloudflare. Lighthouse donne déjà 100 en performance (LCP 0,9 s).
+
+## 💡 Vrais archétypes « agressif / safe » et conseils de lane tirés des parties
+- Depuis le 2026-11-27 le site affiche deux builds (Aggressive, Safe) et un bloc « How to play this lane » (`web/lib/plan.ts`).
+- **Limite actuelle des builds** : le style vient des stats des objets (part de dégâts dans les stats Data Dragon), pas de la façon dont les parties ont été jouées. L'ordre des objets suit leur popularité.
+- **Limite actuelle des conseils** : ce sont des phrases-types choisies selon le profil mesuré de l'adversaire (Assassin, HeavyCC, Healer, Tank) et le taux de victoire du matchup. Elles ne connaissent pas les sorts précis.
+- **Idée** : que la session données sorte (1) des groupes de builds réels par champion et rôle (clustering des 4 premiers objets) avec leur taux de victoire selon le matchup de lane, (2) des stats de lane par matchup (or à 10 min, kills avant 6, premier sang) pour dire « lane gagnante avant le niveau 6 » avec des chiffres, (3) en botlane, le matchup en duo (ADC + support contre ADC + support).

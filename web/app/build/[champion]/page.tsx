@@ -4,7 +4,9 @@ import { Header } from "@/components/Header";
 import { Teams, type Slot } from "@/components/Draft";
 import { BuildView, NoBuildData } from "@/components/BuildView";
 import { ChampionPicker } from "@/components/ChampionPicker";
-import { allChampions, championById, loadBuild } from "@/lib/dd";
+import { allChampions, championById, compModel, loadBuild, offense, profiles, rolePriors } from "@/lib/dd";
+import { compLifts, playstyle, twoBuilds, type RealRole } from "@/lib/plan";
+import { deduceRoles } from "@/lib/roles";
 import { ROLES, pickRole, recommend, type Role } from "@/lib/recommend";
 
 type Props = { params: Promise<{ champion: string }>; searchParams: Promise<{ vs?: string; role?: string }> };
@@ -34,7 +36,11 @@ export default async function BuildPage({ params, searchParams }: Props) {
   const build = await loadBuild(me.id);
   const askedRole = ROLES.find((r) => r === roleParam) ?? null;
   const role = build ? pickRole(build, askedRole) : null;
-  const rec = build ? recommend(build, role, enemies as NonNullable<(typeof enemies)[number]>[]) : null;
+  const foes = enemies as NonNullable<(typeof enemies)[number]>[];
+  const rec = build ? recommend(build, role, foes) : null;
+  const data = rec ? (rec.picks.data as RealRole) : null;
+  // No spells to read here, so enemy roles come from champion habits only.
+  const foeRoles = deduceRoles(foes.map((c) => ({ championId: Number(c.key), spell1Id: 0, spell2Id: 0, tags: c.tags })), rolePriors);
 
   const href = (ids: string[], r: Role | null = role) => {
     const q = new URLSearchParams();
@@ -72,8 +78,10 @@ export default async function BuildPage({ params, searchParams }: Props) {
             <p className="mt-1 max-w-2xl text-sm text-mute">Add the champions you&apos;re facing: the build updates for that comp.</p>
           </div>
           {rec && build ? (
-            <BuildView championId={me.id} championName={me.name} patch={build.patch} picks={rec.picks} reasons={rec.reasons}
-              roles={Object.keys(build.roles) as Role[]} roleHref={(r) => href(enemyIds, r)} />
+            <BuildView championId={me.id} championName={me.name} patch={build.patch} role={rec.picks.role} data={data!}
+              roles={Object.keys(build.roles) as Role[]} roleHref={(r) => href(enemyIds, r)}
+              paths={twoBuilds(data!, compLifts(compModel, data!, foes, profiles), offense)}
+              style={playstyle({ champ: me, role: rec.picks.role }, [], foes.map((champ, i) => ({ champ, role: foeRoles[i] })), data!.vs, profiles)} />
           ) : (
             <NoBuildData championName={me.name} />
           )}

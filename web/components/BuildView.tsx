@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { LOW_SAMPLE, ROLES, type Picks, type Reason, type Role } from "@/lib/recommend";
+import { LOW_SAMPLE, ROLES, type Role } from "@/lib/recommend";
+import type { BuildPath, Playstyle, RealRole } from "@/lib/plan";
 import { abilities, item, rune, shard, spell } from "@/lib/dd";
 import { Icon } from "./Icon";
 import { Tip } from "./Tip";
@@ -30,9 +31,10 @@ function ItemIcon({ id, size = 32, className = "" }: { id: number; size?: number
 }
 
 function RuneIcon({ id, size, className = "rounded-full" }: { id: number; size: number; className?: string }) {
+  // Runes live in the right-hand column on wide screens: open the card leftward.
   const r = rune(id);
   return (
-    <Tip title={r?.name ?? `Rune ${id}`} card={r?.desc && <span className="mt-2 block">{r.desc}</span>}>
+    <Tip end title={r?.name ?? `Rune ${id}`} card={r?.desc && <span className="mt-2 block">{r.desc}</span>}>
       <Icon kind="rune" id={id} alt={r?.name ?? ""} size={size} className={className} tip />
     </Tip>
   );
@@ -61,67 +63,78 @@ function AbilityIcon({ championId, k, size = 34 }: { championId: string; k: stri
   );
 }
 
-function Items({ ids, size = 32 }: { ids: number[]; size?: number }) {
-  return (
-    <span className="flex shrink-0 items-center gap-1.5">
-      {ids.map((id, i) => (
-        <span key={i} className="flex items-center gap-1.5">
-          {i > 0 && <span aria-hidden className="text-mute">›</span>}
-          <ItemIcon id={id} size={size} />
-        </span>
-      ))}
-    </span>
-  );
-}
-
 function LowSample({ games }: { games: number }) {
   return games < LOW_SAMPLE ? <span className="cap ml-1.5 bg-enemy/15 px-1 text-[10px] text-enemy">Low sample</span> : null;
 }
 
-type Stat = { games: number; winRate: number; share?: number };
-function Stats({ s }: { s: Stat }) {
+/** Win rate, play rate and games on one quiet line. */
+function StatLine({ s }: { s: { games: number; winRate: number; share?: number } }) {
   return (
-    <dl className="grid shrink-0 grid-cols-3 gap-3 text-right text-sm sm:w-52">
-      <div><dt className="sr-only">Win rate</dt><dd className="font-semibold text-ink">{pct(s.winRate)}</dd></div>
-      <div><dt className="sr-only">Played by</dt><dd className="text-mute">{s.share !== undefined ? pct(s.share, 0) : "–"}</dd></div>
-      <div><dt className="sr-only">Games</dt><dd className="text-mute">{n(s.games)}<LowSample games={s.games} /></dd></div>
-    </dl>
+    <p className="text-xs text-mute">
+      <span className="font-semibold text-ink">{pct(s.winRate)}</span> win{s.share !== undefined && <> · {pct(s.share, 0)} play</>} · {n(s.games)} games
+      <LowSample games={s.games} />
+    </p>
   );
 }
 
-/** Tags the most played option and, when it differs and has enough games, the best win rate. */
-function tagsFor<T extends Stat>(opts: T[]) {
-  const mostPlayed = opts.reduce((a, b) => ((b.share ?? 0) > (a.share ?? 0) ? b : a), opts[0]);
-  const solid = opts.filter((o) => o.games >= LOW_SAMPLE);
-  const best = solid.reduce<T | undefined>((a, b) => (!a || b.winRate > a.winRate ? b : a), undefined);
-  return (o: T) => [o === mostPlayed && "Most played", best && best !== mostPlayed && o === best && "Best win rate"].filter(Boolean) as string[];
+function Panel({ title, children, accent }: { title: string; children: ReactNode; accent?: boolean }) {
+  return (
+    <section>
+      <h3 className={`cap inline-block px-3 py-1.5 text-sm font-bold ${accent ? "bg-gold text-night" : "bg-panel text-ink"}`}>{title}</h3>
+      <div className="border-t border-gold/40 pt-3">{children}</div>
+    </section>
+  );
 }
 
-function Row({ left, stat, tags = [], note }: { left: ReactNode; stat: Stat; tags?: string[]; note?: ReactNode }) {
+function Step({ label, children, name, sub, wide }: { label: string; children: ReactNode; name: string; sub?: string; wide?: boolean }) {
   return (
-    <li className="flex flex-col gap-2 border-t border-line py-3 first:border-t-0 sm:flex-row sm:items-center sm:gap-4">
-      <div className="min-w-0 flex-1 space-y-1">
-        <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-          {left}
-          {tags.map((t) => <span key={t} className="cap bg-ally/12 px-1.5 text-[11px] text-ally">{t}</span>)}
-        </div>
-        {note && <p className="text-sm text-mute">{note}</p>}
-      </div>
-      <Stats s={stat} />
+    <li className={`flex flex-col gap-1.5 ${wide ? "w-28" : "w-[4.75rem]"}`}>
+      <span className="cap text-[11px] font-bold text-mute">{label}</span>
+      <span className="flex h-12 items-center gap-1">{children}</span>
+      <span className="text-xs leading-tight text-ink">{name}</span>
+      {sub && <span className="text-[11px] leading-tight text-mute">{sub}</span>}
     </li>
   );
 }
 
-function Section({ title, children, id }: { title: string; children: ReactNode; id?: string }) {
+const STYLE_NAME = { aggressive: "Aggressive", safe: "Safe" } as const;
+const STYLE_NOTE = { aggressive: "More damage: for lanes you can win", safe: "More survival: for lanes you must not lose" } as const;
+
+/** One build, left to right: start, boots, then items in buying order. */
+function PathStrip({ path, suggested, solo }: { path: BuildPath; suggested: boolean; solo: boolean }) {
+  const adapted = path.items.filter((i) => i.adapted);
   return (
-    <section id={id}>
-      <div className="flex items-center justify-between border-b border-gold/40">
-        <h3 className="cap bg-panel px-3 py-1.5 text-sm font-bold text-ink">{title}</h3>
-        <div aria-hidden className="cap hidden w-52 grid-cols-3 gap-3 px-3 text-right text-[11px] text-mute sm:grid">
-          <span>Win rate</span><span>Played</span><span>Games</span>
-        </div>
-      </div>
-      <ul className="px-1 sm:px-3">{children}</ul>
+    <section className={`bg-night ring-1 ${suggested ? "ring-gold/60" : "ring-line"}`}>
+      <header className="flex flex-wrap items-center gap-x-3 border-b border-line">
+        <h3 className={`cap px-3 py-1.5 text-base font-bold ${suggested ? "bg-gold text-night" : "bg-panel text-ink"}`}>{solo ? "Main build" : STYLE_NAME[path.style]}</h3>
+        {!solo && <p className="text-xs text-mute">{STYLE_NOTE[path.style]}</p>}
+        {suggested && !solo && <p className="cap ml-auto px-3 text-[11px] font-bold text-gold">Suggested for this lane</p>}
+      </header>
+      <ol className="flex flex-wrap items-start gap-x-3 gap-y-4 p-3 sm:p-4">
+        {path.starter && (
+          <Step label="Start" wide name={path.starter.items.map(itemName).join(" + ")} sub={`${pct(path.starter.share, 0)} play`}>
+            {path.starter.items.map((id, i) => <ItemIcon key={i} id={id} size={30} />)}
+          </Step>
+        )}
+        {path.boots && (
+          <Step label="Boots" name={itemName(path.boots.item)} sub={`${pct(path.boots.share, 0)} play`}>
+            <ItemIcon id={path.boots.item} size={44} />
+          </Step>
+        )}
+        {path.items.map((it, i) => (
+          <Step key={it.item} label={i === 0 ? "First item" : `Item ${i + 1}`} name={itemName(it.item)}
+            sub={it.adapted ? "For this comp" : it.share !== undefined ? `${pct(it.share, 0)} play` : undefined}>
+            <ItemIcon id={it.item} size={i === 0 ? 48 : 44} className={it.adapted ? "ring-2 ring-gold" : ""} />
+          </Step>
+        ))}
+      </ol>
+      {adapted.length > 0 && (
+        <ul className="border-t border-line px-3 py-2 text-sm sm:px-4">
+          {adapted.map((it) => (
+            <li key={it.item}><span className="font-semibold text-gold-hi">{itemName(it.item)}</span> <span className="text-mute">{it.adapted}</span></li>
+          ))}
+        </ul>
+      )}
     </section>
   );
 }
@@ -133,170 +146,117 @@ function maxOrder(order: string) {
   return ["Q", "W", "E"].sort((a, b) => (at[a] ?? 99) - (at[b] ?? 99));
 }
 
+const VERDICT = {
+  favoured: ["Favoured lane", "text-ally"],
+  even: ["Even lane", "text-ink"],
+  hard: ["Hard lane", "text-enemy"],
+  unknown: ["Too few games for a verdict", "text-mute"],
+} as const;
+
 export function BuildView({
-  championId, championName, patch, picks, reasons, roles, roleHref,
+  championId, championName, patch, role, data, roles, roleHref, paths, style,
 }: {
   /** Data Dragon id, e.g. "Kaisa": used for the ability icons. */
   championId: string;
   championName: string;
   patch: string;
-  picks: Picks;
-  reasons: Reason[];
+  role: Role;
+  data: RealRole;
   roles: Role[];
   roleHref: (r: Role) => string;
+  paths: BuildPath[];
+  style: Playstyle;
 }) {
-  const d = picks.data;
-  const starter = d.starter[0];
-  const rush = picks.active.find((a) => a.rush);
-  const firstItem = rush?.item ?? d.core[0]?.items[0];
-  const coreTag = tagsFor(d.core), runeTag = tagsFor(d.runes), starterTag = tagsFor(d.starter);
-
+  const [verdict, tone] = VERDICT[style.verdict];
   return (
     <div className="space-y-4">
-      {/* First buy: the lower-third the page is built around. */}
-      <div className="lock-in flex flex-col bg-night ring-1 ring-gold/60 sm:flex-row">
-        <div className="cap flex items-center bg-gold px-3 py-1 text-base font-bold text-night sm:w-36 sm:px-4 sm:py-2 sm:text-xl">Buy first</div>
-        <div className="flex flex-1 flex-col gap-3 px-3 py-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-5 sm:px-4">
-          {starter && (
-            <div className="flex items-center gap-3">
-              <span className="sm:hidden"><Items ids={starter.items} size={44} /></span><span className="hidden sm:block"><Items ids={starter.items} size={56} /></span>
-              <div className="text-sm"><p className="cap text-lg font-bold leading-tight sm:text-2xl">{starter.items.map(itemName).join(" + ")}</p><p className="text-mute">{pct(starter.winRate)} · {pct(starter.share, 0)} start this</p></div>
-            </div>
-          )}
-          {firstItem && (
-            <>
-              <span aria-hidden className="cap text-sm text-gold sm:text-base">then</span>
-              <div className="flex items-center gap-3">
-                <ItemIcon id={firstItem} size={56} className="size-11 sm:size-14" />
-                <div className="text-sm">
-                  <p className="cap text-lg font-bold leading-tight sm:text-2xl">{itemName(firstItem)}</p>
-                  <p className="text-mute">{rush ? rush.reason : "First core item"}</p>
-                </div>
-              </div>
-            </>
-          )}
-        </div>
-      </div>
-
-      <div className="flex flex-wrap items-end justify-between gap-3 pt-2">
+      <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <h2 className="cap text-2xl font-bold leading-none sm:text-3xl">{championName} build</h2>
           <p className="mt-1 text-sm text-mute">
-            Patch {patch} · {n(d.games)} high-elo games · {pct(d.winRate)} win rate
+            Patch {patch} · {n(data.games)} high-elo games · {pct(data.winRate)} win rate<LowSample games={data.games} />
           </p>
         </div>
         <nav aria-label="Role" className="flex flex-wrap gap-1">
           {ROLES.filter((r) => roles.includes(r)).map((r) => (
-            <Link key={r} href={roleHref(r)} scroll={false} aria-current={r === picks.role ? "true" : undefined}
-              className={`cap px-2.5 py-1 text-xs font-bold ring-1 ${r === picks.role ? "bg-gold text-night ring-gold" : "text-mute ring-line hover:text-ink"}`}>
+            <Link key={r} href={roleHref(r)} scroll={false} aria-current={r === role ? "true" : undefined}
+              className={`cap px-2.5 py-1 text-xs font-bold ring-1 ${r === role ? "bg-gold text-night ring-gold" : "text-mute ring-line hover:text-ink"}`}>
               {ROLE_NAME[r]}
             </Link>
           ))}
         </nav>
       </div>
 
-      <div className="gap-x-10 xl:columns-2 [&>*]:mb-5 [&>*]:break-inside-avoid">
-      <section aria-label="Why">
-        <h3 className="cap inline-block bg-gold px-3 py-1.5 text-sm font-bold text-night">Why, for this game</h3>
-        {reasons.length ? (
-          <ul className="divide-y divide-line border-t border-gold/40 px-1 sm:px-3">
-            {reasons.map((r, i) => (
-              <li key={i} className="flex flex-wrap items-baseline gap-x-2 py-2 text-[15px]">
-                <span className="text-ink">{r.text}</span>
-                {r.champions.length > 0 && <span className="text-sm text-mute">({r.champions.join(", ")})</span>}
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <p className="border-t border-gold/40 px-1 py-3 text-[15px] text-mute sm:px-3">Nothing in this comp calls for a change: the standard build holds.</p>
-        )}
-      </section>
+      <div className="grid gap-x-8 gap-y-6 xl:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)]">
+        <div className="space-y-4">
+          {paths.map((p) => <PathStrip key={p.style} path={p} solo={paths.length === 1} suggested={paths.length === 1 || p.style === style.lean} />)}
 
-      <Section title="Starting items">
-        {d.starter.map((o, i) => (
-          <Row key={i} left={<><Items ids={o.items} /><span className="text-sm">{o.items.map(itemName).join(" + ")}</span></>} stat={o} tags={starterTag(o)} />
-        ))}
-      </Section>
-
-      <Section title="Boots">
-        {picks.boots.map((o, i) => (
-          <Row key={i} left={<><Items ids={[o.item]} /><span className="text-sm">{itemName(o.item)}</span></>} stat={o}
-            tags={o.matched ? ["Fits this game"] : []} note={o.matched} />
-        ))}
-      </Section>
-
-      <Section title="Core build">
-        {d.core.map((o, i) => (
-          <Row key={i} left={<><Items ids={o.items} /><span className="text-sm">{o.items.map(itemName).join(" › ")}</span></>} stat={o} tags={coreTag(o)} />
-        ))}
-      </Section>
-
-
-      <Section title="Situational">
-        {picks.active.map((o) => (
-          <Row key={o.item} left={<><Items ids={[o.item]} /><span className="text-sm">{itemName(o.item)}</span></>}
-            stat={o} tags={[o.rush ? "Rush" : "Fits this game"]}
-            note={<>{o.reason} · <span className="text-ink">+{(o.deltaWinRate * 100).toFixed(1)} pts</span> when bought</>} />
-        ))}
-        {picks.other.map((o) => (
-          <Row key={o.item} left={<><Items ids={[o.item]} /><span className="text-sm text-ink/80">{itemName(o.item)}</span></>}
-            stat={o} note={`${o.reason}. Not needed against this comp.`} />
-        ))}
-      </Section>
-
-      <Section title="Runes">
-        {d.runes.map((o, i) => (
-          <Row key={i} stat={o} tags={runeTag(o)}
-            left={
-              <div className="flex flex-wrap items-center gap-2">
-                <RuneIcon id={o.keystone} size={40} />
-                {o.perks.map((p) => <RuneIcon key={p} id={p} size={26} />)}
-                <span aria-hidden className="mx-1 h-5 w-px bg-line" />
-                {o.perks2.map((p) => <RuneIcon key={p} id={p} size={24} />)}
-                <span className="w-full text-sm sm:w-auto">
-                  {rune(o.keystone)?.name} · {rune(o.secondary)?.name} · <span className="text-mute">{o.shards.map(shard).join(", ")}</span>
-                </span>
-              </div>
-            } />
-        ))}
-      </Section>
-
-        <Section title="Summoner spells">
-          {d.spells.map((o, i) => (
-            <Row key={i} stat={o}
-              left={<span className="flex items-center gap-2">{o.spells.map((s) => <SpellIcon key={s} id={s} size={30} />)}<span className="text-sm">{o.spells.map((s) => spell(s)?.name).join(" + ")}</span></span>} />
-          ))}
-        </Section>
-        <Section title="Skill order">
-          {d.skillOrder.map((o, i) => (
-            <Row key={i} stat={o}
-              left={
-                <span className="flex items-center gap-2.5">
-                  {maxOrder(o.order).map((k, j) => (
-                    <span key={k} className="flex items-center gap-2.5">
-                      {j > 0 && <span aria-hidden className="text-mute">›</span>}
-                      <AbilityIcon championId={championId} k={k} />
+          <div className="grid gap-x-8 gap-y-5 pt-1 sm:grid-cols-2">
+            <Panel title="Summoner spells">
+              <ul className="space-y-3">
+                {data.spells.slice(0, 2).map((o, i) => (
+                  <li key={i} className="flex items-center gap-3">
+                    <span className="flex gap-1">{o.spells.map((s) => <SpellIcon key={s} id={s} size={32} />)}</span>
+                    <span><span className="block text-sm">{o.spells.map((s) => spell(s)?.name).join(" + ")}</span><StatLine s={o} /></span>
+                  </li>
+                ))}
+              </ul>
+            </Panel>
+            <Panel title="Skill order">
+              <ul className="space-y-3">
+                {data.skillOrder.slice(0, 2).map((o, i) => (
+                  <li key={i} className="space-y-1.5">
+                    <span className="flex items-center gap-2.5">
+                      {maxOrder(o.order).map((k, j) => (
+                        <span key={k} className="flex items-center gap-2.5">
+                          {j > 0 && <span aria-hidden className="text-mute">›</span>}
+                          <AbilityIcon championId={championId} k={k} />
+                        </span>
+                      ))}
                     </span>
-                  ))}
-                </span>
-              }
-              note={<span className="font-mono text-xs tracking-[0.2em] text-mute" aria-label={`Levels 1 to 18: ${[...o.order].join(" ")}`}>{o.order}</span>} />
-          ))}
-        </Section>
+                    <StatLine s={o} />
+                  </li>
+                ))}
+              </ul>
+            </Panel>
+          </div>
+        </div>
 
-      {picks.matchups.length > 0 && (
-        <section aria-label="Matchups">
-          <h3 className="cap inline-block bg-panel px-3 py-1.5 text-sm font-bold">Against these opponents</h3>
-          <ul className="divide-y divide-line border-t border-gold/40 px-1 sm:px-3">
-            {picks.matchups.map((m) => (
-              <li key={m.championId} className="flex flex-wrap items-baseline justify-between gap-2 py-2.5 text-[15px]">
-                <span>{m.note}</span>
-                <span className="text-sm text-mute">{pct(m.winRate)} in {n(m.games)} games<LowSample games={m.games} /></span>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
+        <div className="space-y-6">
+          <Panel title="Runes">
+            <ul className="space-y-4">
+              {data.runes.slice(0, 2).map((o, i) => (
+                <li key={i} className="space-y-1.5">
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <RuneIcon id={o.keystone} size={40} />
+                    {o.perks.map((p) => <RuneIcon key={p} id={p} size={26} />)}
+                    <span aria-hidden className="mx-1 h-5 w-px bg-line" />
+                    {o.perks2.map((p) => <RuneIcon key={p} id={p} size={24} />)}
+                  </div>
+                  <p className="text-sm">{rune(o.keystone)?.name} · {rune(o.secondary)?.name} <span className="text-mute">· {o.shards.map(shard).join(", ")}</span></p>
+                  <StatLine s={o} />
+                </li>
+              ))}
+            </ul>
+          </Panel>
+
+          <Panel title="How to play this lane" accent>
+            <p className={`cap text-lg font-bold leading-none ${tone}`}>{verdict}</p>
+            {style.matchups.some((m) => m.games) && (
+              <p className="mt-1.5 text-xs text-mute">
+                {style.matchups.filter((m) => m.games).map((m) => `vs ${m.name} ${pct(m.winRate!, 0)} (${n(m.games!)} games)`).join(" · ")}
+              </p>
+            )}
+            {style.lines.length > 0 ? (
+              <ul className="mt-3 space-y-2 text-[15px] leading-snug">
+                {style.lines.map((l) => <li key={l} className="border-l border-gold/50 pl-3">{l}</li>)}
+              </ul>
+            ) : (
+              <p className="mt-3 text-sm text-mute">Add your lane opponents to get advice for this matchup.</p>
+            )}
+            <p className="mt-3 text-[11px] text-mute">From matchup win rates and champion profiles measured in high-elo games.</p>
+          </Panel>
+        </div>
       </div>
     </div>
   );

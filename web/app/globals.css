@@ -23,7 +23,7 @@ html {
   scrollbar-color: var(--color-line) var(--color-deep);
   -webkit-tap-highlight-color: transparent;
 }
-body { font-family: var(--font-sans); font-variant-numeric: tabular-nums; }
+body { font-family: var(--font-sans); font-variant-numeric: tabular-nums; overflow-x: clip; }
 ::selection { background: var(--color-gold); color: var(--color-night); }
 :focus-visible { outline: 2px solid var(--color-gold); outline-offset: 2px; }
 input { caret-color: var(--color-gold); }

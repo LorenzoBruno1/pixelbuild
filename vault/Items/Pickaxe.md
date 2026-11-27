@@ -15,4 +15,7 @@ tags: [Damage]
 **Mène à :** [[The Collector]], [[Black Cleaver]], [[Death's Dance]], [[Infinity Edge]], [[Blade of The Ruined King]], [[The Brutalizer]], [[Endless Hunger]], [[Statikk Shiv]], [[Serpent's Fang]], [[Hexoptics C44]], [[Sterak's Gage]], [[Bloodthirster]], [[Guinsoo's Rageblade]], [[Hullbreaker]], [[Mercurial Scimitar]], [[Spear of Shojin]], [[Immortal Shieldbow]], [[The Collector]], [[Eclipse]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

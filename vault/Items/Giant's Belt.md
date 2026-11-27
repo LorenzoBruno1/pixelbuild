@@ -15,4 +15,7 @@ tags: [Health]
 **Mène à :** [[Heartsteel]], [[Protoplasm Harness]], [[Warmog's Armor]], [[Rylai's Crystal Scepter]], [[Winter's Approach]], [[Randuin's Omen]], [[Winter's Approach]], [[Titanic Hydra]], [[Jak'Sho, The Protean]], [[Chempunk Chainsword]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

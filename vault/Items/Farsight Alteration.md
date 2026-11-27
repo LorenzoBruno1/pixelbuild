@@ -16,4 +16,7 @@ Reveals a distant area for 2 seconds and leaves a Ward that expires upon spottin
 **Mène à :** -
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

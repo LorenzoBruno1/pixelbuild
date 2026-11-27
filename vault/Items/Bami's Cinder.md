@@ -19,4 +19,7 @@ After taking or dealing damage, deal magic damage to nearby enemies for 3 second
 **Mène à :** [[Sunfire Aegis]], [[Hollow Radiance]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

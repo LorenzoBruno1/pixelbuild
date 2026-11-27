@@ -19,4 +19,7 @@ Killing minions grants 1 gold, up to 100. Reaching the limit grants another 350 
 **Mène à :** -
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

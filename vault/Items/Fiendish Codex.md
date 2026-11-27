@@ -16,4 +16,7 @@ tags: [SpellDamage, CooldownReduction, AbilityHaste]
 **Mène à :** [[Archangel's Staff]], [[Nashor's Tooth]], [[Archangel's Staff]], [[Staff of Flowing Water]], [[Redemption]], [[Cryptbloom]], [[Bloodletter's Curse]], [[Staff of Flowing Water]], [[Horizon Focus]], [[Cosmic Drive]], [[Riftmaker]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

@@ -18,4 +18,7 @@ Recovery: Restores 10 Mana every 5 seconds. If you can't gain mana, restores 15 
 **Mène à :** -
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

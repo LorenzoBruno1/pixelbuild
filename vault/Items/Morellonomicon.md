@@ -20,4 +20,7 @@ Dealing magic damage to champions applies 40% Wounds for 3 seconds.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+- [[Karma]] Support : acheté dans 1% des parties (5), 60% de victoires
+
+## Acheté en réaction à la compo adverse
+-

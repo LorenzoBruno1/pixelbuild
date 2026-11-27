@@ -23,4 +23,13 @@ After casting your Ultimate, your next 3 basic attacks gain 50% Attack Speed and
 **Mène à :** -
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+- [[Yunara]] ADC : acheté dans 8% des parties (46), 41% de victoires
+- [[Zeri]] ADC : acheté dans 11% des parties (38), 71% de victoires
+- [[Twitch]] ADC : acheté dans 31% des parties (37), 54% de victoires
+- [[Olaf]] Top : acheté dans 8% des parties (19), 68% de victoires
+- [[Vayne]] ADC : acheté dans 26% des parties (14), 57% de victoires
+- [[Vayne]] Top : acheté dans 13% des parties (9), 56% de victoires
+
+## Acheté en réaction à la compo adverse
+- [[Vayne]] ADC si ≥ 2 assassins (8 parties)
+- [[Vayne]] ADC si ≥ 3 AD (8 parties)

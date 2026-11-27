@@ -18,4 +18,7 @@ Attacks deal 15 bonus physical damage On-Hit.
 **Mène à :** [[Terminus]], [[Blade of The Ruined King]], [[Nashor's Tooth]], [[Kraken Slayer]], [[Wit's End]], [[Guinsoo's Rageblade]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

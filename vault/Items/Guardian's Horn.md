@@ -17,4 +17,7 @@ Recovery: Restores 20 Health every 5 seconds.Undaunted: Blocks 15 damage from at
 **Mène à :** -
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

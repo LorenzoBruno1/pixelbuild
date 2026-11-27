@@ -15,4 +15,7 @@ tags: [SpellDamage]
 **Mène à :** [[Zhonya's Hourglass]], [[Shadowflame]], [[Rabadon's Deathcap]], [[Banshee's Veil]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

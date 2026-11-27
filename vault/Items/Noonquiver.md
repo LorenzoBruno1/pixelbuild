@@ -16,4 +16,7 @@ tags: [Damage, CriticalStrike]
 **Mène à :** [[Hexoptics C44]], [[Lord Dominik's Regards]], [[Immortal Shieldbow]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

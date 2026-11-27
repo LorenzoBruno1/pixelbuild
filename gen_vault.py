@@ -1,12 +1,23 @@
-"""Generate the Obsidian vault's game-data notes from Data Dragon (latest patch).
+"""Generate the Obsidian vault's game-data notes (latest patch).
 
-Usage: python3 gen_vault.py
-Rewrites vault/Champions, vault/Items, vault/Runes. Hand-written folders are never touched.
+Usage: python3 gen_vault.py          (run analyze.py first to include observed builds)
+Sources: Data Dragon (names, texts, stats), CommunityDragon game files (exact spell values per rank),
+data/builds/*.json (builds observed in high-elo games). Rewrites vault/Champions, vault/Items, vault/Runes only.
 """
-import json, os, re, shutil, urllib.request
+import collections, json, os, re, shutil, urllib.error, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 DD = "https://ddragon.leagueoflegends.com"
-VAULT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "vault")
+CD = "https://raw.communitydragon.org/latest/game/data/characters"
+ROOT = os.path.dirname(os.path.abspath(__file__))
+VAULT = os.path.join(ROOT, "vault")
+BUILDS = os.path.join(ROOT, "data", "builds")
+STAT = {0: "AP", 1: "Armor", 2: "AD", 3: "AS", 5: "MR", 6: "MS", 7: "Crit", 8: "Crit Dmg", 10: "AH", 11: "Max HP",
+        12: "Current HP", 13: "Missing HP", 18: "Lethality"}
+SHARDS = {5001: "Health Scaling", 5002: "Armor", 5003: "Magic Resist", 5005: "Attack Speed", 5007: "Ability Haste",
+          5008: "Adaptive Force", 5010: "Move Speed", 5011: "Health", 5013: "Tenacity & Slow Resist"}
+ROLES = {"TOP": "Top", "JUNGLE": "Jungle", "MIDDLE": "Mid", "BOTTOM": "ADC", "UTILITY": "Support"}
+COND = {"enemyAP": "AP", "enemyAD": "AD", "enemyTanks": "tanks", "enemyAssassins": "assassins", "enemyHealers": "healers", "enemyHeavyCC": "heavy CC"}
 
 
 def get(url):
@@ -35,21 +46,150 @@ def reset(folder):
     os.makedirs(path)
 
 
-def champions(v):
+def pct(x):
+    return f"{x * 100:.0f}%"
+
+
+def num(v):
+    return f"{v:.3g}" if isinstance(v, float) and v != int(v) else str(int(v))
+
+
+def ranks(values, n, offset=1):
+    vals = [num(v) for v in values[offset:offset + n]]
+    return vals[0] if len(set(vals)) == 1 else " / ".join(vals)
+
+
+def formula(calc, dv):
+    out = []
+    for p in calc.get("mFormulaParts", []):
+        t = p.get("__type", "")
+        stat = ("bonus " if p.get("mStatFormula") == 2 else "") + STAT.get(p.get("mStat", 0), f"stat{p.get('mStat')}")
+        if t == "NamedDataValueCalculationPart":
+            out.append(dv.get(p["mDataValue"], p["mDataValue"]))
+        elif t == "StatByCoefficientCalculationPart":
+            out.append(f"{p.get('mCoefficient', 0) * 100:.4g}% {stat}")
+        elif t == "StatByNamedDataValueCalculationPart":
+            v = dv.get(p["mDataValue"], p["mDataValue"])
+            out.append(f"{v} × {stat}" if not re.fullmatch(r"[\d. /]+", v) else
+                       " / ".join(f"{float(x) * 100:.4g}%" for x in v.split(" / ")) + f" {stat}")
+        elif t == "NumberCalculationPart":
+            out.append(num(p.get("mNumber", 0)))
+        elif t == "ByCharLevelInterpolationCalculationPart":
+            out.append(f"{num(p.get('mStartValue', 0))}→{num(p.get('mEndValue', 0))} (niv. 1→18)")
+        else:
+            out.append(t.replace("CalculationPart", ""))  # shortcut: nested part types shown by name, render them if notes need it
+    return " + ".join(out)
+
+
+def spell_numbers(sp, n):
+    """Exact values from the game files: cooldown, cost, every data value and calculation, per rank."""
+    if not sp:
+        return "_Valeurs non trouvées dans les fichiers du jeu._\n"
+    dv = {d["name"]: ranks(d.get("values", [0]), n) for d in sp.get("DataValues", []) if d.get("values")}
+    lines = []
+    if sp.get("cooldownTime"):
+        lines.append(f"- **Cooldown** : {ranks(sp['cooldownTime'], n)} s")
+    if sp.get("mana") and any(sp["mana"]):
+        lines.append(f"- **Coût** : {ranks(sp['mana'], n, 0)}")
+    rng = sp.get("castRangeDisplayOverride") or sp.get("castRange")
+    if rng and max(rng) < 25000:
+        lines.append(f"- **Portée** : {ranks(rng, n)}")
+    for name, calc in sp.get("mSpellCalculations", {}).items():
+        if isinstance(calc, dict) and calc.get("mFormulaParts"):
+            lines.append(f"- `{name}` = {formula(calc, dv)}")
+    if dv:
+        lines.append("- Valeurs : " + " · ".join(f"`{k}` {v}" for k, v in dv.items()))
+    return "\n".join(lines) + "\n"
+
+
+def game_files(cid):
+    try:
+        b = get(f"{CD}/{cid.lower()}/{cid.lower()}.bin.json")
+    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError):
+        return None
+    root = next((v for k, v in b.items() if k.endswith("/CharacterRecords/Root")), {})
+    spells = [b.get(p, {}).get("mSpell") for p in root.get("spells", [])]
+    passive = b.get(root.get("mCharacterPassiveSpell", ""), {}).get("mSpell")
+    return spells, passive
+
+
+def load_builds():
+    if not os.path.isdir(BUILDS):
+        return {}, {}
+    builds = {f[:-5]: json.load(open(os.path.join(BUILDS, f))) for f in os.listdir(BUILDS) if f.endswith(".json") and not f.startswith("_")}
+    prof_path = os.path.join(BUILDS, "_profiles.json")
+    return builds, (json.load(open(prof_path)) if os.path.exists(prof_path) else {})
+
+
+def build_section(b, names, item, rune, spell):
+    if not b:
+        return "_Pas encore de données de parties._\n"
+    out = [f"Source : {sum(r['games'] for r in b['roles'].values())} parties Maître+ (patchs {', '.join(sorted(b['patches']))}), patch de référence {b['patch']}.\n"]
+    for role, r in sorted(b["roles"].items(), key=lambda x: -x[1]["games"]):
+        low = " ⚠️ petit échantillon" if r["games"] < 30 else ""
+        out.append(f"### {ROLES.get(role, role)} : {r['games']} parties · {pct(r['winRate'])} de victoires{low}")
+        row = lambda x, label: f"| {label} | {x['games']} | {pct(x['share'])} | {pct(x['winRate'])} |"
+        out.append("| Choix | Parties | Part | Victoires |\n|---|---|---|---|")
+        out += [row(x, "1er objet : " + item(x["item"])) for x in r.get("firstItem", [])[:3]]
+        out += [row(x, "Core : " + " → ".join(item(i) for i in x["items"])) for x in r["core"]]
+        out += [row(x, "Bottes : " + item(x["item"])) for x in r["boots"] if "when" not in x]
+        out += [row(x, "Départ : " + " + ".join(item(i) for i in x["items"])) for x in r["starter"][:2]]
+        out += [row(x, "Sorts : " + " + ".join(spell(i) for i in x["spells"])) for x in r["spells"]]
+        out += [row(x, f"Compétences : {x['priority']} ({x['order']})") for x in r["skillOrder"]]
+        for x in r["runes"]:
+            label = (f"Runes : {rune(x['keystone'])} · {' · '.join(rune(i) for i in x['perks'])} / "
+                     f"{' · '.join(rune(i) for i in x['perks2'])} · {', '.join(SHARDS.get(i, str(i)) for i in x['shards'])}")
+            out.append(row(x, label))
+        if r.get("items"):
+            out.append("\n**Objets les plus achetés** : " + " · ".join(f"{item(x['item'])} {pct(x['share'])} ({pct(x['winRate'])} V)" for x in r["items"]))
+        sit = r["situational"] + [x for x in r["boots"] if "when" in x]
+        if sit:
+            out.append("\n**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :")
+            for x in sit:
+                (k, n), = x["when"].items()
+                extra = f", ×{x['lift']} plus souvent" if "lift" in x else ""
+                out.append(f"- {item(x['item'])} si ≥ {n} {COND[k]} ennemis : {x['reason']}, {x['games']} parties, {pct(x['winRate'])} V{extra}"
+                           + (", **acheté en 1er**" if x.get("rush") else ""))
+        vs = sorted(r["vs"].items(), key=lambda kv: -kv[1]["games"])[:10]
+        if vs:
+            out.append("\n**Face à (même poste)** : " + " · ".join(f"[[{names.get(int(c), c)}]] {pct(v['winRate'])} ({v['games']})" for c, v in vs))
+        out.append("")
+    return "\n".join(out)
+
+
+def champions(v, items_by_id, runes_by_id, spells_by_id, builds, profiles):
     reset("Champions")
     data = get(f"{DD}/cdn/{v}/data/en_US/championFull.json")["data"]
-    for c in data.values():
+    names = {int(c["key"]): fname(c["name"]) for c in data.values()}
+    with ThreadPoolExecutor(8) as ex:
+        files = dict(zip(data, ex.map(game_files, data)))
+    item = lambda i: f"[[{fname(items_by_id[i])}]]" if i in items_by_id else f"#{i}"
+    rune = lambda i: f"[[{fname(runes_by_id[i])}]]" if i in runes_by_id else str(i)
+    spell = lambda i: spells_by_id.get(i, str(i))
+    missing = 0
+    for cid, c in data.items():
         s = c["stats"]
+        gf = files[cid]
+        missing += gf is None
+        sp_files, passive_file = gf or ([None] * 4, None)
         spells = "\n".join(
-            f"### {k} · {sp['name']}\nCooldown: {sp['cooldownBurn']} · Coût: {sp['costBurn']}\n\n{clean(sp['description'])}\n"
-            for k, sp in zip("QWER", c["spells"])
+            f"### {k} · {sp['name']}\n{clean(sp['description'])}\n\n**Infobulle** : {clean(sp.get('tooltip'))}\n\n"
+            + spell_numbers(sp_files[j] if j < len(sp_files) else None, 3 if k == "R" else 5)
+            for j, (k, sp) in enumerate(zip("QWER", c["spells"]))
         )
         tips = "\n".join(f"- {t}" for t in c.get("enemytips", []))
+        ally = "\n".join(f"- {t}" for t in c.get("allytips", []))
+        p = profiles.get(cid)
+        profile = (f"Mesuré sur {p['n']} apparitions : **{pct(p['apShare'])} de dégâts magiques**, soins {p['healPerMin']}/min, "
+                   f"contrôle {p['ccPerMin']} s/min, encaisse {p['tankPerMin']}/min.\nTags : {' · '.join(f'#{t}' for t in p['tags']) or '-'}"
+                   if p else "_Pas encore mesuré._")
         write("Champions", c["name"], f"""---
 type: champion
-id: {c['id']}
+id: {cid}
+key: {c['key']}
 patch: "{v}"
 classes: [{', '.join(c['tags'])}]
+profile: [{', '.join(p['tags']) if p else ''}]
 resource: {c['partype'] or 'None'}
 attack: {c['info']['attack']}
 defense: {c['info']['defense']}
@@ -60,10 +200,16 @@ difficulty: {c['info']['difficulty']}
 
 Classes : {' · '.join(f'[[{t}]]' for t in c['tags'])}
 
+## Profil mesuré en partie
+{profile}
+
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
 |---|---|---|
 | PV | {s['hp']} | {s['hpperlevel']} |
+| Régén PV | {s['hpregen']} | {s['hpregenperlevel']} |
+| {c['partype'] or 'Ressource'} | {s['mp']} | {s['mpperlevel']} |
+| Régén ressource | {s['mpregen']} | {s['mpregenperlevel']} |
 | Armure | {s['armor']} | {s['armorperlevel']} |
 | RM | {s['spellblock']} | {s['spellblockperlevel']} |
 | AD | {s['attackdamage']} | {s['attackdamageperlevel']} |
@@ -74,30 +220,46 @@ Classes : {' · '.join(f'[[{t}]]' for t in c['tags'])}
 ## Passif · {c['passive']['name']}
 {clean(c['passive']['description'])}
 
+{spell_numbers(passive_file, 1)}
 ## Sorts
+_Valeurs exactes tirées des fichiers du jeu (CommunityDragon), rang par rang. Les `{{{{ noms }}}}` de l'infobulle renvoient aux formules._
+
 {spells}
-## Jouer contre
+## Builds observés (haut niveau)
+{build_section(builds.get(cid), names, item, rune, spell)}
+## Conseils
+**Avec :**
+{ally or '-'}
+
+**Contre :**
 {tips or '-'}
-
-## Builds observés
-_Rempli par l'analyse des parties (à venir)._
 """)
-    return len(data)
+    return len(data), missing
 
 
-def items(v):
+def items(v, data, builds, champ_names):
     reset("Items")
-    data = get(f"{DD}/cdn/{v}/data/en_US/item.json")["data"]
     # shortcut: Summoner's Rift buyable items only; Arena/ARAM-specific items skipped until we cover those modes
     sr = {i: it for i, it in data.items()
           if it.get("maps", {}).get("11") and it["gold"]["purchasable"] and it.get("inStore", True)
           and not it.get("requiredChampion") and not it.get("requiredAlly")}
+    usage = collections.defaultdict(list)  # item id -> (share, champion, role, games, winRate)
+    sit = collections.defaultdict(list)
+    for key, b in builds.items():
+        for role, r in b["roles"].items():
+            for x in r.get("items", []):
+                usage[str(x["item"])].append((x["share"], champ_names.get(key, key), role, x["games"], x["winRate"]))
+            for x in r["situational"] + [y for y in r["boots"] if "when" in y]:
+                (k, n), = x["when"].items()
+                sit[str(x["item"])].append(f"[[{champ_names.get(key, key)}]] {ROLES.get(role, role)} si ≥ {n} {COND[k]} ({x['games']} parties)")
     seen = set()
     for i, it in sorted(sr.items(), key=lambda kv: int(kv[0])):
         if it["name"] in seen:
             continue
         seen.add(it["name"])
         link = lambda ids: ", ".join(f"[[{fname(sr[x]['name'])}]]" for x in ids if x in sr) or "-"
+        users = sorted((u for u in usage[i] if u[3] >= 5), key=lambda u: -u[3])[:12]
+        users_md = "\n".join(f"- [[{c}]] {ROLES.get(r, r)} : acheté dans {pct(s)} des parties ({g}), {pct(w)} de victoires" for s, c, r, g, w in users)
         write("Items", it["name"], f"""---
 type: item
 id: {i}
@@ -115,14 +277,16 @@ tags: [{', '.join(it.get('tags', []))}]
 **Mène à :** {link(it.get('into', []))}
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+{users_md or '_Pas acheté comme objet légendaire dans nos parties._'}
+
+## Acheté en réaction à la compo adverse
+{chr(10).join('- ' + s for s in sit[i]) or '-'}
 """)
     return len(seen)
 
 
-def runes(v):
+def runes(v, trees):
     reset("Runes")
-    trees = get(f"{DD}/cdn/{v}/data/en_US/runesReforged.json")
     n = 0
     for t in trees:
         rows = []
@@ -138,4 +302,14 @@ def runes(v):
 
 if __name__ == "__main__":
     v = get(f"{DD}/api/versions.json")[0]
-    print(f"patch {v}: {champions(v)} champions, {items(v)} items, {runes(v)} runes")
+    item_data = get(f"{DD}/cdn/{v}/data/en_US/item.json")["data"]
+    trees = get(f"{DD}/cdn/{v}/data/en_US/runesReforged.json")
+    summs = get(f"{DD}/cdn/{v}/data/en_US/summoner.json")["data"]
+    items_by_id = {int(i): it["name"] for i, it in item_data.items()}
+    runes_by_id = {t["id"]: t["name"] for t in trees} | {r["id"]: r["name"] for t in trees for s in t["slots"] for r in s["runes"]}
+    spells_by_id = {int(s["key"]): s["name"] for s in summs.values()}
+    builds, profiles = load_builds()
+    champ_names = {c["id"]: fname(c["name"]) for c in get(f"{DD}/cdn/{v}/data/en_US/champion.json")["data"].values()}
+    nc, miss = champions(v, items_by_id, runes_by_id, spells_by_id, builds, profiles)
+    print(f"patch {v}: {nc} champions ({miss} without game files), {items(v, item_data, builds, champ_names)} items, "
+          f"{runes(v, trees)} runes, builds for {len(builds)} champions")

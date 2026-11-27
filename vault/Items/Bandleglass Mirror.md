@@ -17,4 +17,7 @@ tags: [SpellDamage, ManaRegen, CooldownReduction, AbilityHaste]
 **Mène à :** [[Shurelya's Battlesong]], [[Shurelya's Battlesong]], [[Echoes of Helia]], [[Moonstone Renewer]], [[Imperial Mandate]], [[Imperial Mandate]], [[Moonstone Renewer]], [[Echoes of Helia]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

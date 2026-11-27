@@ -15,4 +15,7 @@ tags: [Damage, Lane]
 **Mène à :** [[Vampiric Scepter]], [[Steel Sigil]], [[Tunneler]], [[Tiamat]], [[Noonquiver]], [[Caulfield's Warhammer]], [[Endless Hunger]], [[Manamune]], [[Youmuu's Ghostblade]], [[Manamune]], [[Hexoptics C44]], [[Yun Tal Wildarrows]], [[Last Whisper]], [[Phage]], [[Hearthbound Axe]], [[Hexdrinker]], [[Rectrix]], [[Executioner's Calling]], [[Serrated Dirk]], [[Voltaic Cyclosword]], [[Eclipse]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

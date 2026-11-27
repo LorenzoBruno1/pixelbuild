@@ -16,4 +16,7 @@ tags: [Damage, LifeSteal]
 **Mène à :** [[Blade of The Ruined King]], [[Hextech Gunblade]], [[Bloodthirster]], [[Ravenous Hydra]], [[Mercurial Scimitar]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

@@ -15,4 +15,7 @@ tags: [Health]
 **Mène à :** [[Dead Man's Plate]], [[Giant's Belt]], [[Sunfire Aegis]], [[Tunneler]], [[Mikael's Blessing]], [[Thornmail]], [[Moonstone Renewer]], [[Redemption]], [[Haunting Guise]], [[Kindlegem]], [[Spectre's Cowl]], [[Unending Despair]], [[Whispering Circlet]], [[Whispering Circlet]], [[Phage]], [[Sterak's Gage]], [[Winged Moonplate]], [[Thornmail]], [[Hextech Rocketbelt]], [[Spear of Shojin]], [[Crystalline Bracer]], [[Catalyst of Aeons]], [[Force of Nature]], [[Bami's Cinder]], [[Iceborn Gauntlet]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

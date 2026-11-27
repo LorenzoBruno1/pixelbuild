@@ -15,4 +15,7 @@ tags: [AttackSpeed]
 **Mène à :** [[Recurve Bow]], [[Zeal]], [[Dusk and Dawn]], [[Berserker's Greaves]], [[Phantom Dancer]], [[Hearthbound Axe]], [[Experimental Hexplate]], [[Scout's Slingshot]], [[Stridebreaker]], [[Navori Flickerblade]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

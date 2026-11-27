@@ -16,4 +16,7 @@ tags: [Health, CooldownReduction, AbilityHaste]
 **Mène à :** [[Black Cleaver]], [[Abyssal Mask]], [[Zeke's Convergence]], [[Abyssal Mask]], [[Locket of the Iron Solari]], [[Mikael's Blessing]], [[Morellonomicon]], [[Echoes of Helia]], [[Zeke's Convergence]], [[Knight's Vow]], [[Moonstone Renewer]], [[Redemption]], [[Unending Despair]], [[Dusk and Dawn]], [[Bandlepipes]], [[Protoplasm Harness]], [[Moonstone Renewer]], [[Spirit Visage]], [[Hextech Rocketbelt]], [[Winter's Approach]], [[Echoes of Helia]], [[Locket of the Iron Solari]], [[Mikael's Blessing]], [[Knight's Vow]], [[Winter's Approach]], [[Cosmic Drive]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

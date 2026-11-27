@@ -16,4 +16,10 @@ tags: [AttackSpeed, Boots]
 **Mène à :** [[Gunmetal Greaves]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+- [[Kalista]] ADC si ≥ 2 tanks (24 parties)
+- [[Kalista]] Top si ≥ 3 AD (8 parties)
+- [[Master Yi]] Jungle si ≥ 3 AP (13 parties)
+- [[Yunara]] ADC si ≥ 2 tanks (61 parties)

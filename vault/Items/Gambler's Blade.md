@@ -25,4 +25,7 @@ Champion takedowns grant a stack, each granting 10 bonus gold on kill. Also take
 **Mène à :** -
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

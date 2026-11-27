@@ -21,4 +21,16 @@ Healing or shielding an ally chains the effect to another ally (excluding yourse
 **Mène à :** -
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+- [[Karma]] Support : acheté dans 56% des parties (210), 53% de victoires
+- [[Janna]] Support : acheté dans 73% des parties (175), 46% de victoires
+- [[Lulu]] Support : acheté dans 24% des parties (135), 56% de victoires
+- [[Soraka]] Support : acheté dans 92% des parties (115), 50% de victoires
+- [[Nami]] Support : acheté dans 29% des parties (101), 56% de victoires
+- [[Milio]] Support : acheté dans 61% des parties (80), 50% de victoires
+- [[Yuumi]] Support : acheté dans 41% des parties (58), 43% de victoires
+- [[Ivern]] Jungle : acheté dans 68% des parties (57), 46% de victoires
+- [[Sona]] Support : acheté dans 22% des parties (38), 42% de victoires
+- [[Seraphine]] Support : acheté dans 19% des parties (36), 50% de victoires
+
+## Acheté en réaction à la compo adverse
+-

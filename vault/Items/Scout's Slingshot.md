@@ -19,4 +19,7 @@ Attacks reduce this cooldown by 1 second.
 **Mène à :** [[Fiendhunter Bolts]], [[Rapid Firecannon]], [[Statikk Shiv]], [[Yun Tal Wildarrows]], [[Runaan's Hurricane]], [[Stormrazor]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

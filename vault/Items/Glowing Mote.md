@@ -15,4 +15,7 @@ tags: [CooldownReduction]
 **Mène à :** [[The Brutalizer]], [[Glacial Buckler]], [[Caulfield's Warhammer]], [[Lost Chapter]], [[Kindlegem]], [[Sheen]], [[Fiendish Codex]], [[Ionian Boots of Lucidity]], [[Bandleglass Mirror]], [[Bami's Cinder]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

@@ -19,4 +19,7 @@ Enter Stasis for 2.5 seconds.
 **Mène à :** [[Zhonya's Hourglass]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

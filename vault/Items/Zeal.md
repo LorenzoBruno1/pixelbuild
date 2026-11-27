@@ -17,4 +17,7 @@ tags: [CriticalStrike, AttackSpeed, NonbootsMovement]
 **Mène à :** [[Fiendhunter Bolts]], [[Rapid Firecannon]], [[Phantom Dancer]], [[Runaan's Hurricane]], [[Navori Flickerblade]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

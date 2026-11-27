@@ -15,4 +15,7 @@ tags: [CriticalStrike]
 **Mène à :** [[The Collector]], [[Infinity Edge]], [[Zeal]], [[Noonquiver]], [[Mortal Reminder]], [[Essence Reaver]], [[Stormrazor]], [[The Collector]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

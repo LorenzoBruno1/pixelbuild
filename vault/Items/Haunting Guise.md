@@ -19,4 +19,7 @@ For each second in combat with enemy champions, deal 2% bonus damage, up to 6%.
 **Mène à :** [[Bloodletter's Curse]], [[Riftmaker]], [[Liandry's Torment]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

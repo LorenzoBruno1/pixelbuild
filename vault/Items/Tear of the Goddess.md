@@ -21,4 +21,7 @@ Attacks deal an additional 5 physical damage to minions.
 **Mène à :** [[Archangel's Staff]], [[Manamune]], [[Whispering Circlet]], [[Winter's Approach]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

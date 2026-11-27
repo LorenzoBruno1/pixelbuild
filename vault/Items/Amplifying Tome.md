@@ -15,4 +15,7 @@ tags: [SpellDamage]
 **Mène à :** [[Aether Wisp]], [[Shattered Armguard]], [[Seeker's Armguard]], [[Hextech Alternator]], [[Oblivion Orb]], [[Haunting Guise]], [[Hextech Gunblade]], [[Lost Chapter]], [[Imperial Mandate]], [[Fated Ashes]], [[Staff of Flowing Water]], [[Fiendish Codex]], [[Rylai's Crystal Scepter]], [[Guinsoo's Rageblade]], [[Blighting Jewel]], [[Ardent Censer]], [[Horizon Focus]], [[Verdant Barrier]], [[Bandleglass Mirror]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

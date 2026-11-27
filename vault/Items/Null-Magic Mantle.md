@@ -15,4 +15,7 @@ tags: [SpellBlock]
 **Mène à :** [[Negatron Cloak]], [[Quicksilver Sash]], [[Zeke's Convergence]], [[Locket of the Iron Solari]], [[Zeke's Convergence]], [[Spectre's Cowl]], [[Bandlepipes]], [[Hexdrinker]], [[Mercury's Treads]], [[Locket of the Iron Solari]], [[Verdant Barrier]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

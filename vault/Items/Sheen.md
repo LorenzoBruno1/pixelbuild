@@ -18,4 +18,7 @@ After using an Ability, your next Attack deals bonus physical damage On-Hit.
 **Mène à :** [[Trinity Force]], [[Lich Bane]], [[Dusk and Dawn]], [[Essence Reaver]], [[Iceborn Gauntlet]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

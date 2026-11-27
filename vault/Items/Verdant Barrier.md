@@ -19,4 +19,7 @@ Grants a Spell Shield that blocks the next enemy Ability.
 **Mène à :** [[Banshee's Veil]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

@@ -22,4 +22,7 @@ Gain bonus Health equal to 12% of your Item Health (0).
 **Mène à :** -
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+- [[Dr. Mundo]] Top : acheté dans 62% des parties (86), 48% de victoires
+
+## Acheté en réaction à la compo adverse
+-

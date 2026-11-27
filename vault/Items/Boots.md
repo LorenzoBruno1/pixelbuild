@@ -15,4 +15,7 @@ tags: [Boots]
 **Mène à :** [[Plated Steelcaps]], [[Gluttonous Greaves]], [[Berserker's Greaves]], [[Boots of Swiftness]], [[Sorcerer's Shoes]], [[Mercury's Treads]], [[Ionian Boots of Lucidity]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

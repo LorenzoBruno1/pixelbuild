@@ -1,0 +1,204 @@
+"""Turn data/raw games into per-champion build files (format: vault/Projet/Master prompt UI V1.md).
+
+Usage: python3 analyze.py
+Writes data/builds/{championKey}.json and data/builds/_profiles.json (enemy-profile tags measured from games).
+"""
+import collections, glob, gzip, json, os, urllib.request
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(ROOT, "data", "builds")
+DD = "https://ddragon.leagueoflegends.com"
+MIN_SIT = 10  # min games under a condition before an item can be called situational
+
+
+def dd(path):
+    req = urllib.request.Request(f"{DD}/{path}", headers={"User-Agent": "build-collector/0.1"})
+    return json.load(urllib.request.urlopen(req, timeout=60))
+
+
+def skill_priority(seq):
+    """'QWEQQRQWQ...' -> 'Q>W>E' : order in which Q/W/E got their 5th point (ties: points at level 18)."""
+    got, done = collections.Counter(), []
+    for s in seq:
+        got[s] += 1
+        if s != "R" and got[s] == 5:
+            done.append(s)
+    rest = sorted("QWE", key=lambda s: (-got[s], seq.find(s) % 99))  # ties: first leveled first
+    return ">".join(done + [s for s in rest if s not in done])
+
+
+assert skill_priority("QWEQQRQWQWRWWEEREE") == "Q>W>E"
+assert skill_priority("QEW") == "Q>E>W"
+
+
+def ratio(a, b):
+    return round(a / b, 3) if b else 0
+
+
+def top(counter, wins, total, n, key):
+    return [dict(key(k), games=g, winRate=ratio(wins[k], g), share=ratio(g, total)) for k, g in counter.most_common(n)]
+
+
+def main():
+    v = dd("api/versions.json")[0]
+    champs = {int(c["key"]): c for c in dd(f"cdn/{v}/data/en_US/champion.json")["data"].values()}
+    items = dd(f"cdn/{v}/data/en_US/item.json")["data"]
+    sr = {int(i): it for i, it in items.items() if it.get("maps", {}).get("11") and it["gold"]["purchasable"]}
+    boots = {i for i, it in sr.items() if "Boots" in it.get("tags", []) and it["gold"]["total"] > 300}
+    legendary = {i for i, it in sr.items() if not it.get("into") and it["gold"]["total"] >= 2200 and i not in boots}
+
+    games = []  # one row per participant
+    stats = collections.defaultdict(lambda: collections.Counter())  # championId -> summed per-minute stats
+    patches = collections.Counter()
+    for path in glob.glob(os.path.join(ROOT, "data", "raw", "*", "*.json.gz")):
+        d = json.load(gzip.open(path))
+        info = d["match"]["info"]
+        if info["gameDuration"] < 600:
+            continue
+        mins = info["gameDuration"] / 60
+        patches[".".join(info["gameVersion"].split(".")[:2])] += 1
+        parts = info["participants"]
+        for p in parts:
+            s = stats[p["championId"]]
+            s["n"] += 1
+            s["magic"] += p["magicDamageDealtToChampions"]
+            s["phys"] += p["physicalDamageDealtToChampions"]
+            s["heal"] += (p.get("totalHeal", 0) + p.get("totalHealsOnTeammates", 0)) / mins
+            s["cc"] += p.get("timeCCingOthers", 0) / mins
+            s["mitig"] += (p.get("damageSelfMitigated", 0) + p.get("totalDamageTaken", 0)) / mins
+        if not d["timeline"]:
+            continue
+        pid = {tp["participantId"]: tp["puuid"] for tp in d["timeline"]["info"]["participants"]}
+        buys, skills = collections.defaultdict(list), collections.defaultdict(str)
+        for f in d["timeline"]["info"]["frames"]:
+            for e in f["events"]:
+                if e.get("participantId") not in pid:  # 0 = no player (e.g. minion/turret events)
+                    continue
+                if e["type"] == "ITEM_PURCHASED":
+                    buys[pid[e["participantId"]]].append((e["timestamp"], e["itemId"]))
+                elif e["type"] == "ITEM_UNDO" and buys[pid[e["participantId"]]]:
+                    b = buys[pid[e["participantId"]]]
+                    if b[-1][1] == e.get("beforeId"):
+                        b.pop()
+                elif e["type"] == "SKILL_LEVEL_UP" and e.get("levelUpType") == "NORMAL":
+                    skills[pid[e["participantId"]]] += "QWER"[e["skillSlot"] - 1]
+        for p in parts:
+            if not p.get("teamPosition"):
+                continue
+            b = buys[p["puuid"]]
+            perks = p["perks"]["styles"]
+            games.append(dict(
+                champ=p["championId"], role=p["teamPosition"], win=p["win"], team=p["teamId"],
+                enemies=[q["championId"] for q in parts if q["teamId"] != p["teamId"]],
+                lane=next((q["championId"] for q in parts if q["teamId"] != p["teamId"] and q["teamPosition"] == p["teamPosition"]), None),
+                starter=tuple(sorted(i for t, i in b if t < 90_000)),
+                boots=next((i for t, i in b if i in boots), None),
+                legend=[i for i in dict.fromkeys(i for t, i in b if i in legendary)],
+                runes=(perks[0]["style"], tuple(x["perk"] for x in perks[0]["selections"]), perks[1]["style"],
+                       tuple(x["perk"] for x in perks[1]["selections"]),
+                       (p["perks"]["statPerks"]["offense"], p["perks"]["statPerks"]["flex"], p["perks"]["statPerks"]["defense"])),
+                spells=tuple(sorted((p["summoner1Id"], p["summoner2Id"]))),
+                skills=skills[p["puuid"]][:18],
+            ))
+
+    # enemy-profile tags measured from real games (thresholds: top quartile of the per-minute stat)
+    prof = {}
+    for c, s in stats.items():
+        n, dmg = s["n"], (s["magic"] + s["phys"]) or 1
+        prof[c] = dict(n=n, apShare=round(s["magic"] / dmg, 2), healPerMin=round(s["heal"] / n), ccPerMin=round(s["cc"] / n, 1),
+                       tankPerMin=round(s["mitig"] / n))
+    q = lambda k: sorted(x[k] for x in prof.values())[int(len(prof) * 0.75)]
+    hq, cq, tq = q("healPerMin"), q("ccPerMin"), q("tankPerMin")
+    for c, x in prof.items():
+        tags = champs[c]["tags"] if c in champs else []
+        x["tags"] = [t for t, ok in (("AP", x["apShare"] >= 0.6), ("AD", x["apShare"] <= 0.4), ("Healer", x["healPerMin"] >= hq),
+                                      ("HeavyCC", x["ccPerMin"] >= cq), ("Tank", x["tankPerMin"] >= tq or "Tank" in tags),
+                                      ("Assassin", "Assassin" in tags)) if ok]
+    conds = {"enemyAP": ("AP", 3, "vs magic damage"), "enemyAD": ("AD", 3, "vs physical damage"), "enemyTanks": ("Tank", 2, "vs tanks"),
+             "enemyAssassins": ("Assassin", 2, "vs burst"), "enemyHealers": ("Healer", 2, "Anti-heal"), "enemyHeavyCC": ("HeavyCC", 3, "vs crowd control")}
+
+    def met(g):
+        return {k for k, (tag, n, _) in conds.items() if sum(tag in prof.get(e, {}).get("tags", []) for e in g["enemies"]) >= n}
+
+    def situational(rows, pick):
+        """Items bought clearly more often when a condition holds: lift >= 1.5 and >= 15% of games under it."""
+        res = []
+        for k, (_, n, reason) in conds.items():
+            on = [g for g in rows if k in g["met"]]
+            off = [g for g in rows if k not in g["met"]]
+            if len(on) < MIN_SIT or not off:
+                continue
+            for i in {i for g in on for i in pick(g)}:
+                with_i = [g for g in on if i in pick(g)]
+                r_on, r_off = len(with_i) / len(on), sum(i in pick(g) for g in off) / len(off)
+                if r_on >= 0.15 and r_on >= 1.5 * r_off and len(with_i) >= 8:  # below 8 games the lift is mostly noise
+                    without = [g for g in on if i not in pick(g)]
+                    wr = sum(g["win"] for g in with_i) / len(with_i)
+                    res.append(dict(item=i, when={k: n}, reason=reason, games=len(with_i), winRate=round(wr, 3),
+                                    deltaWinRate=round(wr - (sum(g["win"] for g in without) / len(without) if without else wr), 3),
+                                    rush=sum(g["legend"][:1] == [i] for g in with_i) / len(with_i) >= 0.5, lift=round(r_on / (r_off or 0.01), 1)))
+        return sorted(res, key=lambda x: -x["lift"])[:8]
+
+    os.makedirs(OUT, exist_ok=True)
+    by = collections.defaultdict(list)
+    for g in games:
+        g["met"] = met(g)
+        by[(g["champ"], g["role"])].append(g)
+    total = len({id(g) for g in games}) / 10 or 1
+    patch = max(patches, key=lambda p: tuple(map(int, p.split("."))))
+
+    for c, champ in champs.items():
+        roles = {}
+        for (cc, role), rows in by.items():
+            if cc != c or len(rows) < 10:
+                continue
+            n = len(rows)
+            cnt = lambda f: (collections.Counter(f(g) for g in rows if f(g)), collections.Counter(f(g) for g in rows if f(g) and g["win"]))
+            st, sw = cnt(lambda g: g["starter"] or None)
+            bt, bw = cnt(lambda g: g["boots"])
+            co, cw = cnt(lambda g: (g["legend"][0],) + tuple(sorted(g["legend"][1:3])) if len(g["legend"]) >= 3 else None)  # 1st item fixed, 2nd/3rd any order
+            ru, rw = cnt(lambda g: g["runes"])
+            sp, sw2 = cnt(lambda g: g["spells"])
+            fi, fw = cnt(lambda g: g["legend"][0] if g["legend"] else None)
+            anyi = collections.Counter(i for g in rows for i in g["legend"])
+            anyw = collections.Counter(i for g in rows if g["win"] for i in g["legend"])
+            pr, pw = cnt(lambda g: skill_priority(g["skills"]) if len(g["skills"]) >= 9 else None)
+            rep = {k: collections.Counter(g["skills"] for g in rows if len(g["skills"]) >= 9 and skill_priority(g["skills"]) == k).most_common(1)[0][0] for k in pr}
+            vs = collections.defaultdict(lambda: [0, 0])
+            for g in rows:
+                if g["lane"]:
+                    vs[g["lane"]][0] += 1
+                    vs[g["lane"]][1] += g["win"]
+            sit_boots = situational(rows, lambda g: {g["boots"]} - {None})
+            roles[role] = dict(
+                games=n, winRate=ratio(sum(g["win"] for g in rows), n), pickRate=ratio(n, total),
+                starter=top(st, sw, n, 3, lambda k: {"items": list(k)}),
+                boots=top(bt, bw, n, 3, lambda k: {"item": k}) + [
+                    dict(item=s["item"], when=s["when"], reason=s["reason"], games=s["games"], winRate=s["winRate"], share=ratio(s["games"], n))
+                    for s in sit_boots],
+                core=top(co, cw, n, 3, lambda k: {"items": list(k)}),
+                firstItem=top(fi, fw, n, 4, lambda k: {"item": k}),
+                items=top(anyi, anyw, n, 12, lambda k: {"item": k}),
+                situational=situational(rows, lambda g: set(g["legend"])),
+                runes=top(ru, rw, n, 2, lambda k: {"primary": k[0], "keystone": k[1][0], "perks": list(k[1][1:]), "secondary": k[2],
+                                                    "perks2": list(k[3]), "shards": list(k[4])}),
+                skillOrder=top(pr, pw, n, 2, lambda k: {"priority": k, "order": rep[k]}),
+                spells=top(sp, sw2, n, 2, lambda k: {"spells": list(k)}),
+                vs={str(e): {"games": a, "winRate": ratio(w, a)} for e, (a, w) in sorted(vs.items(), key=lambda x: -x[1][0]) if a >= 3},
+            )
+        if roles:
+            with open(os.path.join(OUT, f"{champ['id']}.json"), "w") as f:
+                json.dump({"patch": patch, "patches": dict(patches), "champion": champ["id"], "roles": roles}, f, indent=1)
+    with open(os.path.join(OUT, "_profiles.json"), "w") as f:
+        json.dump({champs[c]["id"]: x for c, x in prof.items() if c in champs}, f, indent=1)
+
+    files = glob.glob(os.path.join(OUT, "[!_]*.json"))
+    assert len(files) >= 150, len(files)  # every champion should have at least one role with 10+ games
+    for path in files:
+        for r in json.load(open(path))["roles"].values():
+            assert 0 <= r["winRate"] <= 1 and all(0 <= x["share"] <= 1 for x in r["core"] + r["starter"])
+    print(f"{len(games)} champion-games, {len(files)} champions, patches {dict(patches)}")
+
+
+if __name__ == "__main__":
+    main()

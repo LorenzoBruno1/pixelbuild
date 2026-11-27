@@ -16,4 +16,7 @@ tags: [Damage, CooldownReduction, AbilityHaste]
 **Mène à :** [[Death's Dance]], [[Hubris]], [[Maw of Malmortius]], [[Endless Hunger]], [[Manamune]], [[Manamune]], [[Essence Reaver]], [[Ravenous Hydra]], [[Umbral Glaive]], [[Chempunk Chainsword]], [[Sundered Sky]], [[Eclipse]], [[Serylda's Grudge]], [[Axiom Arc]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

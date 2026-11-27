@@ -15,4 +15,7 @@ tags: [SpellDamage]
 **Mène à :** [[Actualizer]], [[Lich Bane]], [[Dawncore]], [[Void Staff]], [[Morellonomicon]], [[Nashor's Tooth]], [[Imperial Mandate]], [[Dusk and Dawn]], [[Rylai's Crystal Scepter]], [[Malignance]], [[Rod of Ages]], [[Dawncore]], [[Rod of Ages]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

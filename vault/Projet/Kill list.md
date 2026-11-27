@@ -17,10 +17,11 @@ Principe : site web. Builds par champion et matchup, puis (V2) build adapté aux
 
 ## Phase 1 : données fixes du jeu
 - [x] Data Dragon → `Champions/`, `Items/`, `Runes/` (`gen_vault.py`)
-- [ ] Mécaniques cachées et formules (wiki)
-- [ ] Historique des notes de patch → `Patches/`
+- [x] Valeurs exactes des sorts rang par rang et formules (CommunityDragon) → fiches champions
+- [x] Notes des patchs 26.23 et 26.22 → `Patches/` (plus anciens : à faire)
 - [ ] Classement des objets par rôle (anti-soin, pénétration, anti-burst…)
-- [ ] Classement des champions (part AD/AP, tank, soins, CC, dashs, courbe de puissance)
+- [x] Profils des champions mesurés en partie (part AP, soins, CC, tank) → `data/builds/_profiles.json` et fiches
+- [ ] Dashs et courbe de puissance
 
 ## Phase 2 : second brain
 - [x] Vault créé
@@ -28,16 +29,17 @@ Principe : site web. Builds par champion et matchup, puis (V2) build adapté aux
 
 ## Phase 3 : collecte
 - [x] Script `collect.py`
-- [ ] Top 100 EUW × 100 parties (en cours)
+- [x] 100+ parties Maître+ pour chacun des 173 champions (6 512 parties, 4 135 avec timeline)
 - [ ] Autres serveurs : KR, NA, BR, LAN, LAS, EUNE, TR, JP, OCE, VN, TW, SG, ME, RU
 - [ ] Passer au stockage Parquet et au dédoublonnage multi-régions
 - [ ] Élargir : top 1000 → Maître et plus → tous les rangs
 
 ## Phase 4 : analyse
-- [ ] Ordre d'achat horodaté par joueur
+- [x] Ordre d'achat horodaté par joueur (`analyze.py`)
 - [ ] État de la partie à chaque achat (qui est fed, compo, minute)
 - [ ] Définition mesurable de « fed » (en avance / très fed)
-- [ ] Build de référence par champion/rôle/patch, et écarts expliqués
+- [x] Build de référence par champion/rôle (1er objet, core, bottes, runes, sorts, compétences, matchups)
+- [x] Adaptations à la compo adverse (objets situationnels, V1 par lift)
 - [ ] Stats conditionnelles avec intervalles de confiance → V2 : modèle
 - [ ] Backtest
 

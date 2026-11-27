@@ -16,4 +16,7 @@ tags: [NonbootsMovement, SpellDamage]
 **Mène à :** [[Lich Bane]], [[Shurelya's Battlesong]], [[Shurelya's Battlesong]], [[Statikk Shiv]], [[Ardent Censer]], [[Ardent Censer]], [[Cosmic Drive]], [[Stormsurge]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

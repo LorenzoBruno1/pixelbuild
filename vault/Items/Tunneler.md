@@ -16,4 +16,7 @@ tags: [Health, Damage]
 **Mène à :** [[Overlord's Bloodmail]], [[Sterak's Gage]], [[Experimental Hexplate]], [[Edge of Night]], [[Hullbreaker]], [[Spear of Shojin]], [[Titanic Hydra]], [[Sundered Sky]]
 
 ## Quand les pros l'achètent
-_Rempli par l'analyse des parties (à venir)._
+_Pas acheté comme objet légendaire dans nos parties._
+
+## Acheté en réaction à la compo adverse
+-

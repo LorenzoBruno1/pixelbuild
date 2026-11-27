@@ -122,12 +122,12 @@ function Row({ s }: { s: Slot }) {
           {s.riotId !== undefined && <p className="truncate text-xs text-mute">{s.riotId}</p>}
         </div>
         {(s.spells || s.keystone || s.rank) && (
-          <div className="shrink-0 space-y-0.5 text-right">
-            <div className="flex justify-end gap-0.5">
+          <div className="flex shrink-0 items-center gap-2.5">
+            <div className="text-[11px] text-ink/90">{s.rank}</div>
+            <div className="grid grid-cols-2 gap-0.5">
               {s.spells?.map((sp) => <Icon key={sp.id} kind="spell" id={sp.id} alt={sp.name} size={16} />)}
-              {s.keystone && <Icon kind="rune" id={s.keystone.id} alt={s.keystone.name} size={16} className="rounded-full" />}
+              {s.keystone && <Icon kind="rune" id={s.keystone.id} alt={s.keystone.name} size={16} className="col-span-2 mx-auto rounded-full" />}
             </div>
-            <div className="text-[11px] leading-4 text-ink/90">{s.rank}</div>
           </div>
         )}
       </Wrap>

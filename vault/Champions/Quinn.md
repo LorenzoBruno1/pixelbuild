@@ -13,11 +13,11 @@ difficulty: 5
 ---
 # Quinn, Demacia's Wings
 
-Classes : [[Marksman]] · [[Assassin]]
+Classes : [[Classe Marksman]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 141 apparitions : **1% de dégâts magiques**, soins 182/min, contrôle 1.0 s/min, encaisse 1271/min.
-Tags : #AD · #Assassin
+Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -94,111 +94,10 @@ Recast: Quinn and Valor perform an aerial maneuver, dealing {{ damage }} physica
 ## Builds observés (haut niveau)
 Source : 104 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Top : 36 parties · 44% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Profane Hydra]] | 21 | 58% | 38% |
-| 1er objet : [[Stormrazor]] | 5 | 14% | 40% |
-| 1er objet : [[Blade of The Ruined King]] | 5 | 14% | 40% |
-| Core : [[Profane Hydra]] → [[Lord Dominik's Regards]] → [[Edge of Night]] | 3 | 8% | 67% |
-| Core : [[Stormrazor]] → [[Infinity Edge]] → [[Lord Dominik's Regards]] | 2 | 6% | 50% |
-| Core : [[Stormrazor]] → [[Infinity Edge]] → [[Immortal Shieldbow]] | 1 | 3% | 100% |
-| Bottes : [[Boots of Swiftness]] | 11 | 31% | 27% |
-| Bottes : [[Berserker's Greaves]] | 6 | 17% | 67% |
-| Bottes : [[Plated Steelcaps]] | 6 | 17% | 50% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 19 | 53% | 42% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 8 | 22% | 62% |
-| Sorts : Flash + Ignite | 33 | 92% | 46% |
-| Sorts : Exhaust + Flash | 3 | 8% | 33% |
-| Compétences : W>Q>E (EWQWWRWQWQRQQEEREE) | 25 | 69% | 40% |
-| Compétences : Q>W>E (EQWQQRQWQWRWWEE) | 6 | 17% | 33% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Absolute Focus]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health Scaling | 7 | 19% | 29% |
-| Runes : [[Press the Attack]] · [[Absorb Life]] · [[Legend Alacrity]] · [[Cut Down]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health Scaling | 3 | 8% | 33% |
-
-**Objets les plus achetés** : [[Profane Hydra]] 58% (38% V) · [[Lord Dominik's Regards]] 33% (50% V) · [[Edge of Night]] 31% (64% V) · [[The Collector]] 31% (46% V) · [[Infinity Edge]] 22% (62% V) · [[Blade of The Ruined King]] 17% (33% V) · [[Stormrazor]] 14% (40% V) · [[Serpent's Fang]] 11% (25% V) · [[Immortal Shieldbow]] 6% (50% V) · [[Mortal Reminder]] 6% (0% V) · [[Hexoptics C44]] 6% (0% V) · [[Guardian Angel]] 3% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[The Collector]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 50% V, ×2.7 plus souvent
-
-**Face à (même poste)** : [[Yone]] 67% (3)
-
-### Jungle : 31 parties · 52% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Profane Hydra]] | 17 | 55% | 59% |
-| 1er objet : [[Hubris]] | 5 | 16% | 40% |
-| 1er objet : [[Umbral Glaive]] | 3 | 10% | 67% |
-| Core : [[Profane Hydra]] → [[Lord Dominik's Regards]] → [[The Collector]] | 4 | 13% | 100% |
-| Core : [[Profane Hydra]] → [[Edge of Night]] → [[The Collector]] | 4 | 13% | 50% |
-| Core : [[Hubris]] → [[Lord Dominik's Regards]] → [[The Collector]] | 3 | 10% | 33% |
-| Bottes : [[Boots of Swiftness]] | 16 | 52% | 62% |
-| Bottes : [[Berserker's Greaves]] | 2 | 6% | 0% |
-| Bottes : [[Plated Steelcaps]] | 1 | 3% | 100% |
-| Départ : [[Scorchclaw Pup]] | 12 | 39% | 42% |
-| Départ : [[Scorchclaw Pup]] + [[Stealth Ward]] | 7 | 23% | 71% |
-| Sorts : Flash + Smite | 31 | 100% | 52% |
-| Compétences : W>Q>E (QEWQQRWWWWQRQEEERE) | 19 | 61% | 58% |
-| Compétences : Q>W>E (QEWQQRQWQWWRWEEERE) | 12 | 39% | 42% |
-| Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Cosmic Insight]] / [[Legend Alacrity]] · [[Cut Down]] · Attack Speed, Adaptive Force, Health Scaling | 9 | 29% | 78% |
-| Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Cosmic Insight]] / [[Cut Down]] · [[Legend Alacrity]] · Attack Speed, Adaptive Force, Health Scaling | 2 | 6% | 50% |
-
-**Objets les plus achetés** : [[The Collector]] 71% (55% V) · [[Lord Dominik's Regards]] 64% (60% V) · [[Profane Hydra]] 58% (56% V) · [[Edge of Night]] 36% (55% V) · [[Infinity Edge]] 29% (78% V) · [[Hubris]] 16% (40% V) · [[Umbral Glaive]] 16% (40% V) · [[Serpent's Fang]] 6% (100% V) · [[Voltaic Cyclosword]] 6% (50% V) · [[Bastionbreaker]] 6% (0% V) · [[Immortal Shieldbow]] 6% (100% V) · [[Guardian Angel]] 6% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Profane Hydra]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 33% V, ×2.1 plus souvent, **acheté en 1er**
-- [[Lord Dominik's Regards]] si ≥ 2 assassins ennemis : vs burst, 10 parties, 70% V, ×1.6 plus souvent
-
-**Face à (même poste)** : [[Nunu & Willump]] 100% (3) · [[Lee Sin]] 67% (3)
-
-### Mid : 25 parties · 64% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Profane Hydra]] | 21 | 84% | 71% |
-| 1er objet : [[Hubris]] | 2 | 8% | 50% |
-| 1er objet : [[The Collector]] | 1 | 4% | 0% |
-| Core : [[Profane Hydra]] → [[Lord Dominik's Regards]] → [[Edge of Night]] | 3 | 12% | 67% |
-| Core : [[Profane Hydra]] → [[Infinity Edge]] → [[Lord Dominik's Regards]] | 3 | 12% | 100% |
-| Core : [[Profane Hydra]] → [[Mortal Reminder]] → [[Immortal Shieldbow]] | 1 | 4% | 100% |
-| Bottes : [[Boots of Swiftness]] | 13 | 52% | 69% |
-| Bottes : [[Mercury's Treads]] | 5 | 20% | 80% |
-| Bottes : [[Gluttonous Greaves]] | 3 | 12% | 100% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 9 | 36% | 67% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 9 | 36% | 89% |
-| Sorts : Flash + Ignite | 23 | 92% | 65% |
-| Sorts : Exhaust + Flash | 2 | 8% | 50% |
-| Compétences : W>Q>E (EQWWWRWQWQRQQEEREE) | 20 | 80% | 70% |
-| Compétences : Q>W>E (EQWQQRQWQWRW) | 4 | 16% | 50% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Celerity]] · [[Scorch]] · Attack Speed, Adaptive Force, Health | 7 | 28% | 100% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Celerity]] · [[Scorch]] · Attack Speed, Adaptive Force, Health | 3 | 12% | 100% |
-
-**Objets les plus achetés** : [[Profane Hydra]] 92% (70% V) · [[Lord Dominik's Regards]] 32% (88% V) · [[Edge of Night]] 28% (43% V) · [[Infinity Edge]] 24% (100% V) · [[Immortal Shieldbow]] 20% (100% V) · [[The Collector]] 16% (50% V) · [[Mortal Reminder]] 12% (100% V) · [[Hubris]] 8% (50% V) · [[Hexoptics C44]] 4% (100% V) · [[Statikk Shiv]] 4% (0% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Boots of Swiftness]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 67% V
-
-**Face à (même poste)** : [[Ahri]] 100% (5)
-
-### ADC : 12 parties · 33% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Profane Hydra]] | 7 | 58% | 43% |
-| 1er objet : [[The Collector]] | 3 | 25% | 33% |
-| 1er objet : [[Stormrazor]] | 2 | 17% | 0% |
-| Core : [[Profane Hydra]] → [[Infinity Edge]] → [[Lord Dominik's Regards]] | 4 | 33% | 50% |
-| Core : [[The Collector]] → [[Infinity Edge]] → [[Lord Dominik's Regards]] | 1 | 8% | 100% |
-| Core : [[Profane Hydra]] → [[Infinity Edge]] → [[Mortal Reminder]] | 1 | 8% | 100% |
-| Bottes : [[Boots of Swiftness]] | 4 | 33% | 50% |
-| Bottes : [[Plated Steelcaps]] | 3 | 25% | 67% |
-| Bottes : [[Berserker's Greaves]] | 1 | 8% | 0% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 7 | 58% | 43% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 2 | 17% | 50% |
-| Sorts : Flash + Ignite | 9 | 75% | 44% |
-| Sorts : Flash + Barrier | 2 | 17% | 0% |
-| Compétences : W>Q>E (EQWWWRWQW) | 12 | 100% | 33% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Legend Alacrity]] · [[Cut Down]] · Attack Speed, Adaptive Force, Health | 4 | 33% | 50% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Celerity]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health | 3 | 25% | 33% |
-
-**Objets les plus achetés** : [[Profane Hydra]] 67% (38% V) · [[Lord Dominik's Regards]] 58% (43% V) · [[Infinity Edge]] 50% (67% V) · [[Stormrazor]] 25% (0% V) · [[The Collector]] 25% (33% V) · [[Hexoptics C44]] 25% (67% V) · [[Immortal Shieldbow]] 17% (100% V) · [[Mortal Reminder]] 8% (100% V) · [[Edge of Night]] 8% (0% V) · [[Bloodthirster]] 8% (100% V)
+- [[Quinn Top]] : 36 parties · 44% de victoires · 1er objet [[Profane Hydra]]
+- [[Quinn Jungle]] : 31 parties · 52% de victoires · 1er objet [[Profane Hydra]]
+- [[Quinn Mid]] : 25 parties · 64% de victoires · 1er objet [[Profane Hydra]] ⚠️ petit échantillon
+- [[Quinn ADC]] : 12 parties · 33% de victoires · 1er objet [[Profane Hydra]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

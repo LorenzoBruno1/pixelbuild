@@ -13,11 +13,11 @@ difficulty: 6
 ---
 # Smolder, the Fiery Fledgling
 
-Classes : [[Marksman]] · [[Mage]]
+Classes : [[Classe Marksman]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 229 apparitions : **21% de dégâts magiques**, soins 181/min, contrôle 0.4 s/min, encaisse 1214/min.
-Tags : #AD
+Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -109,58 +109,8 @@ Smolder's mom heals her son for {{ momhealcalc }} Health if she hits him.{{ spel
 ## Builds observés (haut niveau)
 Source : 123 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### ADC : 112 parties · 52% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Essence Reaver]] | 95 | 85% | 53% |
-| 1er objet : [[Infinity Edge]] | 6 | 5% | 50% |
-| 1er objet : [[Hexoptics C44]] | 3 | 3% | 67% |
-| Core : [[Essence Reaver]] → [[Black Cleaver]] → [[Spear of Shojin]] | 15 | 13% | 60% |
-| Core : [[Essence Reaver]] → [[Infinity Edge]] → [[Rapid Firecannon]] | 13 | 12% | 46% |
-| Core : [[Essence Reaver]] → [[Black Cleaver]] → [[Rapid Firecannon]] | 9 | 8% | 44% |
-| Bottes : [[Gluttonous Greaves]] | 40 | 36% | 55% |
-| Bottes : [[Ionian Boots of Lucidity]] | 34 | 30% | 53% |
-| Bottes : [[Boots of Swiftness]] | 21 | 19% | 48% |
-| Départ : [[Doran's Helm]] + [[Health Potion]] | 34 | 30% | 50% |
-| Départ : [[Doran's Helm]] + [[Health Potion]] + [[Stealth Ward]] | 29 | 26% | 55% |
-| Sorts : Flash + Barrier | 74 | 66% | 58% |
-| Sorts : Flash + Teleport | 21 | 19% | 48% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWE) | 104 | 93% | 53% |
-| Compétences : Q>E>W (QWEQQRQEQEREWEWR) | 5 | 4% | 40% |
-| Runes : [[Deathfire Touch]] · [[Nimbus Cloak]] · [[Celerity]] · [[Gathering Storm]] / [[Jack Of All Trades]] · [[Magical Footwear]] · Adaptive Force, Move Speed, Health Scaling | 25 | 22% | 52% |
-| Runes : [[Deathfire Touch]] · [[Nimbus Cloak]] · [[Celerity]] · [[Gathering Storm]] / [[Magical Footwear]] · [[Jack Of All Trades]] · Adaptive Force, Move Speed, Health Scaling | 15 | 13% | 40% |
-
-**Objets les plus achetés** : [[Essence Reaver]] 88% (52% V) · [[Rapid Firecannon]] 55% (56% V) · [[Infinity Edge]] 43% (58% V) · [[Black Cleaver]] 42% (53% V) · [[Spear of Shojin]] 39% (61% V) · [[Lord Dominik's Regards]] 20% (48% V) · [[Hexoptics C44]] 11% (67% V) · [[Guardian Angel]] 10% (36% V) · [[Endless Hunger]] 7% (62% V) · [[Mortal Reminder]] 4% (100% V) · [[Mercurial Scimitar]] 4% (50% V) · [[Bloodthirster]] 3% (67% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Boots of Swiftness]] si ≥ 2 healers ennemis : Anti-heal, 9 parties, 56% V
-
-**Face à (même poste)** : [[Ezreal]] 50% (14) · [[Jhin]] 62% (13) · [[Kai'Sa]] 55% (11) · [[Nilah]] 50% (6) · [[Xayah]] 60% (5) · [[Zeri]] 60% (5) · [[Caitlyn]] 50% (4) · [[Lucian]] 50% (4) · [[Kalista]] 33% (3) · [[Ziggs]] 100% (3)
-
-### Mid : 11 parties · 55% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Essence Reaver]] | 8 | 73% | 75% |
-| 1er objet : [[Hexoptics C44]] | 1 | 9% | 0% |
-| 1er objet : [[Black Cleaver]] | 1 | 9% | 0% |
-| Core : [[Essence Reaver]] → [[Lord Dominik's Regards]] → [[Spear of Shojin]] | 1 | 9% | 100% |
-| Core : [[Hexoptics C44]] → [[Infinity Edge]] → [[Rapid Firecannon]] | 1 | 9% | 0% |
-| Core : [[Essence Reaver]] → [[Black Cleaver]] → [[Maw of Malmortius]] | 1 | 9% | 100% |
-| Bottes : [[Ionian Boots of Lucidity]] | 4 | 36% | 25% |
-| Bottes : [[Plated Steelcaps]] | 2 | 18% | 100% |
-| Bottes : [[Gluttonous Greaves]] | 2 | 18% | 50% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 3 | 27% | 67% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 2 | 18% | 0% |
-| Sorts : Flash + Teleport | 8 | 73% | 38% |
-| Sorts : Exhaust + Flash | 2 | 18% | 100% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEERE) | 9 | 82% | 56% |
-| Compétences : Q>E>W (QWEQQRQWQWWREEEERW) | 2 | 18% | 50% |
-| Runes : [[Deathfire Touch]] · [[Nimbus Cloak]] · [[Celerity]] · [[Gathering Storm]] / [[Jack Of All Trades]] · [[Magical Footwear]] · Adaptive Force, Move Speed, Health Scaling | 3 | 27% | 67% |
-| Runes : [[Deathfire Touch]] · [[Nimbus Cloak]] · [[Celerity]] · [[Gathering Storm]] / [[Cosmic Insight]] · [[Magical Footwear]] · Adaptive Force, Move Speed, Health Scaling | 2 | 18% | 100% |
-
-**Objets les plus achetés** : [[Essence Reaver]] 82% (67% V) · [[Spear of Shojin]] 46% (80% V) · [[Rapid Firecannon]] 46% (20% V) · [[Infinity Edge]] 27% (0% V) · [[Black Cleaver]] 27% (67% V) · [[Lord Dominik's Regards]] 18% (50% V) · [[Endless Hunger]] 9% (100% V) · [[Hexoptics C44]] 9% (0% V) · [[Guardian Angel]] 9% (0% V) · [[Zhonya's Hourglass]] 9% (0% V) · [[Maw of Malmortius]] 9% (100% V) · [[Chempunk Chainsword]] 9% (100% V)
-
-**Face à (même poste)** : [[Yone]] 33% (3)
+- [[Smolder ADC]] : 112 parties · 52% de victoires · 1er objet [[Essence Reaver]]
+- [[Smolder Mid]] : 11 parties · 55% de victoires · 1er objet [[Essence Reaver]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

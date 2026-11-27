@@ -13,11 +13,11 @@ difficulty: 7
 ---
 # Kalista, the Spear of Vengeance
 
-Classes : [[Marksman]]
+Classes : [[Classe Marksman]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 501 apparitions : **18% de dégâts magiques**, soins 199/min, contrôle 0.6 s/min, encaisse 1366/min.
-Tags : #AD
+Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -102,86 +102,9 @@ Kalista teleports the Oathsworn ally to herself. They gain the ability to dash t
 ## Builds observés (haut niveau)
 Source : 359 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### ADC : 319 parties · 49% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Statikk Shiv]] | 311 | 98% | 49% |
-| 1er objet : [[Blade of The Ruined King]] | 7 | 2% | 57% |
-| Core : [[Statikk Shiv]] → [[Guinsoo's Rageblade]] → [[Terminus]] | 194 | 61% | 53% |
-| Core : [[Statikk Shiv]] → [[Guinsoo's Rageblade]] → [[Jak'Sho, The Protean]] | 11 | 3% | 64% |
-| Core : [[Statikk Shiv]] → [[Wit's End]] → [[Guinsoo's Rageblade]] | 8 | 2% | 50% |
-| Bottes : [[Gluttonous Greaves]] | 245 | 77% | 49% |
-| Bottes : [[Berserker's Greaves]] | 40 | 12% | 65% |
-| Bottes : [[Plated Steelcaps]] | 16 | 5% | 50% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 144 | 45% | 51% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 136 | 43% | 44% |
-| Sorts : Flash + Barrier | 139 | 44% | 50% |
-| Sorts : Exhaust + Flash | 97 | 30% | 50% |
-| Compétences : E>Q>W (EQWEEREQEQRQQW) | 305 | 96% | 50% |
-| Compétences : Q>E>W (EQWQQRQEQEREEWWR) | 5 | 2% | 20% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Sudden Impact]] · [[Treasure Hunter]] · Attack Speed, Adaptive Force, Health | 106 | 33% | 45% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Cut Down]] / [[Sudden Impact]] · [[Treasure Hunter]] · Attack Speed, Adaptive Force, Health | 76 | 24% | 41% |
-
-**Objets les plus achetés** : [[Statikk Shiv]] 98% (49% V) · [[Guinsoo's Rageblade]] 87% (51% V) · [[Terminus]] 65% (53% V) · [[Jak'Sho, The Protean]] 38% (51% V) · [[Randuin's Omen]] 12% (56% V) · [[Wit's End]] 8% (38% V) · [[Guardian Angel]] 5% (44% V) · [[Mercurial Scimitar]] 4% (36% V) · [[Blade of The Ruined King]] 3% (46% V) · [[Runaan's Hurricane]] 2% (50% V) · [[Kaenic Rookern]] 1% (0% V) · [[Bloodthirster]] 1% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Randuin's Omen]] si ≥ 2 assassins ennemis : vs burst, 26 parties, 54% V, ×2.6 plus souvent
-- [[Randuin's Omen]] si ≥ 3 AD ennemis : vs physical damage, 24 parties, 62% V, ×1.7 plus souvent
-- [[Berserker's Greaves]] si ≥ 2 tanks ennemis : vs tanks, 24 parties, 58% V
-
-**Face à (même poste)** : [[Jhin]] 68% (37) · [[Yunara]] 40% (35) · [[Ezreal]] 57% (30) · [[Kai'Sa]] 59% (22) · [[Corki]] 44% (18) · [[Aphelios]] 75% (12) · [[Varus]] 18% (11) · [[Lucian]] 46% (11) · [[Zeri]] 40% (10) · [[Tristana]] 60% (10)
-
-### Top : 26 parties · 58% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Statikk Shiv]] | 23 | 88% | 65% |
-| 1er objet : [[Guinsoo's Rageblade]] | 2 | 8% | 0% |
-| 1er objet : [[Blade of The Ruined King]] | 1 | 4% | 0% |
-| Core : [[Statikk Shiv]] → [[Guinsoo's Rageblade]] → [[Terminus]] | 13 | 50% | 54% |
-| Core : [[Statikk Shiv]] → [[Guinsoo's Rageblade]] → [[Jak'Sho, The Protean]] | 3 | 12% | 67% |
-| Core : [[Statikk Shiv]] → [[Hextech Gunblade]] → [[Terminus]] | 1 | 4% | 100% |
-| Bottes : [[Gluttonous Greaves]] | 11 | 42% | 64% |
-| Bottes : [[Berserker's Greaves]] | 10 | 38% | 40% |
-| Bottes : [[Plated Steelcaps]] | 4 | 15% | 75% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 15 | 58% | 53% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 9 | 35% | 67% |
-| Sorts : Exhaust + Flash | 20 | 77% | 60% |
-| Sorts : Flash + Barrier | 6 | 23% | 50% |
-| Compétences : E>Q>W (EQEQEREQEQRQWWWRW) | 22 | 85% | 64% |
-| Compétences : Q>E>W (EQEQQEQEQERRWWWRW) | 4 | 15% | 25% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health | 9 | 35% | 67% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Sudden Impact]] · [[Treasure Hunter]] · Attack Speed, Adaptive Force, Health | 3 | 12% | 33% |
-
-**Objets les plus achetés** : [[Guinsoo's Rageblade]] 96% (56% V) · [[Statikk Shiv]] 88% (65% V) · [[Terminus]] 62% (62% V) · [[Jak'Sho, The Protean]] 35% (44% V) · [[Blade of The Ruined King]] 15% (0% V) · [[Randuin's Omen]] 8% (0% V) · [[Hextech Gunblade]] 4% (100% V) · [[Mercurial Scimitar]] 4% (0% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Terminus]] si ≥ 3 AP ennemis : vs magic damage, 10 parties, 50% V, ×1.9 plus souvent
-- [[Berserker's Greaves]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 50% V
-- [[Gluttonous Greaves]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 56% V
-
-**Face à (même poste)** : [[Jayce]] 33% (3)
-
-### Mid : 14 parties · 64% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Statikk Shiv]] | 14 | 100% | 64% |
-| Core : [[Statikk Shiv]] → [[Guinsoo's Rageblade]] → [[Terminus]] | 9 | 64% | 67% |
-| Core : [[Statikk Shiv]] → [[Guinsoo's Rageblade]] → [[Jak'Sho, The Protean]] | 1 | 7% | 100% |
-| Bottes : [[Berserker's Greaves]] | 6 | 43% | 50% |
-| Bottes : [[Mercury's Treads]] | 3 | 21% | 100% |
-| Bottes : [[Gluttonous Greaves]] | 2 | 14% | 50% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 7 | 50% | 57% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 5 | 36% | 100% |
-| Sorts : Exhaust + Flash | 10 | 71% | 70% |
-| Sorts : Cleanse + Flash | 3 | 21% | 67% |
-| Compétences : E>Q>W (EQEQEQEQEQRRWWWWRW) | 13 | 93% | 62% |
-| Compétences : Q>E>W (EQEQEQQRQEERWW) | 1 | 7% | 100% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Triple Tonic]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health | 4 | 29% | 100% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health | 3 | 21% | 100% |
-
-**Objets les plus achetés** : [[Statikk Shiv]] 100% (64% V) · [[Guinsoo's Rageblade]] 93% (69% V) · [[Terminus]] 64% (67% V) · [[Jak'Sho, The Protean]] 29% (75% V) · [[Randuin's Omen]] 7% (100% V) · [[Wit's End]] 7% (100% V)
-
-**Face à (même poste)** : [[Twisted Fate]] 67% (3)
+- [[Kalista ADC]] : 319 parties · 49% de victoires · 1er objet [[Statikk Shiv]]
+- [[Kalista Top]] : 26 parties · 58% de victoires · 1er objet [[Statikk Shiv]] ⚠️ petit échantillon
+- [[Kalista Mid]] : 14 parties · 64% de victoires · 1er objet [[Statikk Shiv]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

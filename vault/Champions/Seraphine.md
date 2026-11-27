@@ -13,11 +13,11 @@ difficulty: 0
 ---
 # Seraphine, the Starry-Eyed Songstress
 
-Classes : [[Support]] · [[Mage]]
+Classes : [[Classe Support]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 329 apparitions : **87% de dégâts magiques**, soins 442/min, contrôle 1.1 s/min, encaisse 984/min.
-Tags : #AP · #Healer
+Profils : [[Profil AP]] · [[Profil Healer]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -97,59 +97,8 @@ Any champions struck (including allies) become part of the performance, extendin
 ## Builds observés (haut niveau)
 Source : 209 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Support : 186 parties · 51% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Echoes of Helia]] | 93 | 50% | 48% |
-| 1er objet : [[Rylai's Crystal Scepter]] | 53 | 28% | 58% |
-| 1er objet : [[Imperial Mandate]] | 12 | 6% | 67% |
-| Core : [[Rylai's Crystal Scepter]] → [[Malignance]] → [[Imperial Mandate]] | 5 | 3% | 100% |
-| Core : [[Rylai's Crystal Scepter]] → [[Imperial Mandate]] → [[Echoes of Helia]] | 3 | 2% | 67% |
-| Core : [[Echoes of Helia]] → [[Knight's Vow]] → [[Mikael's Blessing]] | 2 | 1% | 100% |
-| Bottes : [[Ionian Boots of Lucidity]] | 168 | 90% | 51% |
-| Bottes : [[Boots of Swiftness]] | 4 | 2% | 50% |
-| Bottes : [[Mercury's Treads]] | 1 | 0% | 100% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 88 | 47% | 48% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 42 | 23% | 52% |
-| Sorts : Flash + Heal | 159 | 86% | 51% |
-| Sorts : Exhaust + Flash | 26 | 14% | 54% |
-| Compétences : W>Q>E (QEWQQRWWWW) | 57 | 31% | 46% |
-| Compétences : Q>W>E (QEWQQRQWQWRWW) | 46 | 25% | 52% |
-| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Gathering Storm]] / [[Font of Life]] · [[Revitalize]] · Ability Haste, Adaptive Force, Health | 35 | 19% | 46% |
-| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Ability Haste, Adaptive Force, Health | 15 | 8% | 40% |
-
-**Objets les plus achetés** : [[Echoes of Helia]] 59% (50% V) · [[Rylai's Crystal Scepter]] 40% (57% V) · [[Imperial Mandate]] 25% (61% V) · [[Moonstone Renewer]] 19% (50% V) · [[Mikael's Blessing]] 13% (54% V) · [[Redemption]] 5% (60% V) · [[Malignance]] 5% (80% V) · [[Knight's Vow]] 4% (62% V) · [[Dawncore]] 3% (17% V) · [[Locket of the Iron Solari]] 2% (75% V) · [[Shurelya's Battlesong]] 2% (25% V) · [[Staff of Flowing Water]] 2% (100% V)
-
-**Face à (même poste)** : [[Thresh]] 36% (22) · [[Karma]] 62% (13) · [[Nami]] 31% (13) · [[Lulu]] 38% (13) · [[Nautilus]] 33% (12) · [[Rell]] 38% (8) · [[Blitzcrank]] 43% (7) · [[Alistar]] 33% (6) · [[Lux]] 67% (6) · [[Rakan]] 100% (6)
-
-### ADC : 23 parties · 39% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 15 | 65% | 40% |
-| 1er objet : [[Archangel's Staff]] | 4 | 17% | 50% |
-| 1er objet : [[Imperial Mandate]] | 2 | 9% | 50% |
-| Core : [[Blackfire Torch]] → [[Rylai's Crystal Scepter]] → [[Imperial Mandate]] | 5 | 22% | 40% |
-| Core : [[Blackfire Torch]] → [[Archangel's Staff]] → [[Rylai's Crystal Scepter]] | 4 | 17% | 50% |
-| Core : [[Blackfire Torch]] → [[Archangel's Staff]] → [[Imperial Mandate]] | 1 | 4% | 100% |
-| Bottes : [[Ionian Boots of Lucidity]] | 16 | 70% | 31% |
-| Bottes : [[Sorcerer's Shoes]] | 5 | 22% | 40% |
-| Bottes : [[Mercury's Treads]] | 1 | 4% | 100% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 13 | 56% | 38% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 9 | 39% | 44% |
-| Sorts : Flash + Teleport | 18 | 78% | 39% |
-| Sorts : Flash + Heal | 2 | 9% | 50% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 14 | 61% | 50% |
-| Compétences : Q>W>E (QEWQQRQWQWRWWEE) | 9 | 39% | 22% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Gathering Storm]] / [[Legend Haste]] · [[Cut Down]] · Ability Haste, Adaptive Force, Health Scaling | 3 | 13% | 33% |
-| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Gathering Storm]] / [[Presence of Mind]] · [[Legend Haste]] · Ability Haste, Adaptive Force, Health | 1 | 4% | 0% |
-
-**Objets les plus achetés** : [[Blackfire Torch]] 65% (40% V) · [[Rylai's Crystal Scepter]] 65% (47% V) · [[Imperial Mandate]] 56% (46% V) · [[Archangel's Staff]] 48% (64% V) · [[Dawncore]] 13% (33% V) · [[Staff of Flowing Water]] 9% (100% V) · [[Redemption]] 9% (100% V) · [[Echoes of Helia]] 9% (0% V) · [[Lich Bane]] 4% (0% V) · [[Cryptbloom]] 4% (100% V) · [[Shadowflame]] 4% (0% V) · [[Zhonya's Hourglass]] 4% (0% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Rylai's Crystal Scepter]] si ≥ 3 AP ennemis : vs magic damage, 9 parties, 44% V, ×1.9 plus souvent
-- [[Blackfire Torch]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 22% V, ×1.6 plus souvent, **acheté en 1er**
-
-**Face à (même poste)** : [[Ezreal]] 33% (3)
+- [[Seraphine Support]] : 186 parties · 51% de victoires · 1er objet [[Echoes of Helia]]
+- [[Seraphine ADC]] : 23 parties · 39% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

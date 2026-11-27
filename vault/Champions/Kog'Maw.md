@@ -13,11 +13,11 @@ difficulty: 6
 ---
 # Kog'Maw, the Mouth of the Abyss
 
-Classes : [[Marksman]] · [[Mage]]
+Classes : [[Classe Marksman]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 227 apparitions : **79% de dégâts magiques**, soins 152/min, contrôle 0.4 s/min, encaisse 1188/min.
-Tags : #AP
+Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -94,84 +94,9 @@ Subsequent shots within {{ manacostduration }} seconds cost an additional {{ bas
 ## Builds observés (haut niveau)
 Source : 157 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### ADC : 109 parties · 50% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Guinsoo's Rageblade]] | 45 | 41% | 49% |
-| 1er objet : [[Dusk and Dawn]] | 44 | 40% | 48% |
-| 1er objet : [[Luden's Echo]] | 12 | 11% | 58% |
-| Core : [[Guinsoo's Rageblade]] → [[Terminus]] → [[Navori Flickerblade]] | 19 | 17% | 47% |
-| Core : [[Dusk and Dawn]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 15 | 14% | 40% |
-| Core : [[Dusk and Dawn]] → [[Shadowflame]] → [[Stormsurge]] | 5 | 5% | 80% |
-| Bottes : [[Sorcerer's Shoes]] | 46 | 42% | 50% |
-| Bottes : [[Berserker's Greaves]] | 28 | 26% | 46% |
-| Bottes : [[Gluttonous Greaves]] | 22 | 20% | 64% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 35 | 32% | 51% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 26 | 24% | 54% |
-| Sorts : Flash + Ghost | 45 | 41% | 53% |
-| Sorts : Flash + Barrier | 28 | 26% | 46% |
-| Compétences : W>Q>E (WQEWWRWQWQRQQ) | 80 | 73% | 49% |
-| Compétences : W>E>Q (EQWEERWWWWRQ) | 13 | 12% | 54% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Bloodline]] · [[Last Stand]] / [[Conditioning]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health Scaling | 20 | 18% | 50% |
-| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Celerity]] · [[Gathering Storm]] / [[Presence of Mind]] · [[Last Stand]] · Adaptive Force, Move Speed, Health | 8 | 7% | 62% |
-
-**Objets les plus achetés** : [[Dusk and Dawn]] 49% (49% V) · [[Guinsoo's Rageblade]] 47% (49% V) · [[Shadowflame]] 42% (50% V) · [[Terminus]] 30% (48% V) · [[Navori Flickerblade]] 26% (57% V) · [[Rabadon's Deathcap]] 26% (54% V) · [[Wit's End]] 12% (77% V) · [[Luden's Echo]] 12% (54% V) · [[Stormsurge]] 11% (75% V) · [[Void Staff]] 11% (50% V) · [[Zhonya's Hourglass]] 9% (60% V) · [[Jak'Sho, The Protean]] 8% (56% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 50% V, ×4.4 plus souvent
-- [[Wit's End]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 75% V, ×2.3 plus souvent
-
-**Face à (même poste)** : [[Yunara]] 56% (9) · [[Jhin]] 62% (8) · [[Kai'Sa]] 29% (7) · [[Jinx]] 71% (7) · [[Kalista]] 17% (6) · [[Lucian]] 50% (6) · [[Corki]] 40% (5) · [[Zeri]] 40% (5) · [[Ezreal]] 75% (4) · [[Twitch]] 50% (4)
-
-### Mid : 31 parties · 42% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Dusk and Dawn]] | 23 | 74% | 35% |
-| 1er objet : [[Stormsurge]] | 3 | 10% | 0% |
-| 1er objet : [[Blackfire Torch]] | 2 | 6% | 100% |
-| Core : [[Dusk and Dawn]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 12 | 39% | 50% |
-| Core : [[Dusk and Dawn]] → [[Cryptbloom]] → [[Shadowflame]] | 1 | 3% | 100% |
-| Core : [[Stormsurge]] → [[Dusk and Dawn]] → [[Rabadon's Deathcap]] | 1 | 3% | 0% |
-| Bottes : [[Sorcerer's Shoes]] | 29 | 94% | 41% |
-| Bottes : [[Spellslinger's Shoes]] | 2 | 6% | 50% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 20 | 64% | 45% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 10 | 32% | 30% |
-| Sorts : Flash + Ghost | 18 | 58% | 39% |
-| Sorts : Flash + Teleport | 6 | 19% | 50% |
-| Compétences : W>Q>E (EWQEWRWWWQRQQQEREE) | 17 | 55% | 35% |
-| Compétences : Q>W>E (EQWQQRQWQWRWWEER) | 5 | 16% | 20% |
-| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Gathering Storm]] / [[Presence of Mind]] · [[Cut Down]] · Adaptive Force, Adaptive Force, Health Scaling | 3 | 10% | 33% |
-| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Gathering Storm]] / [[Cash Back]] · [[Cosmic Insight]] · Adaptive Force, Adaptive Force, Health | 2 | 6% | 0% |
-
-**Objets les plus achetés** : [[Dusk and Dawn]] 87% (33% V) · [[Shadowflame]] 81% (40% V) · [[Rabadon's Deathcap]] 52% (50% V) · [[Void Staff]] 16% (60% V) · [[Zhonya's Hourglass]] 16% (80% V) · [[Stormsurge]] 10% (0% V) · [[Blackfire Torch]] 6% (100% V) · [[Cryptbloom]] 6% (100% V) · [[Banshee's Veil]] 6% (50% V) · [[Guinsoo's Rageblade]] 3% (100% V) · [[Manamune]] 3% (100% V) · [[Archangel's Staff]] 3% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Rabadon's Deathcap]] si ≥ 2 assassins ennemis : vs burst, 12 parties, 58% V, ×1.9 plus souvent
-
-**Face à (même poste)** : [[Galio]] 50% (4) · [[Malzahar]] 100% (3)
-
-### Top : 17 parties · 53% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Dusk and Dawn]] | 14 | 82% | 43% |
-| 1er objet : [[Guinsoo's Rageblade]] | 2 | 12% | 100% |
-| 1er objet : [[Blade of The Ruined King]] | 1 | 6% | 100% |
-| Core : [[Dusk and Dawn]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 3 | 18% | 33% |
-| Core : [[Dusk and Dawn]] → [[Banshee's Veil]] → [[Shadowflame]] | 2 | 12% | 0% |
-| Core : [[Dusk and Dawn]] → [[Shadowflame]] → [[Stormsurge]] | 2 | 12% | 50% |
-| Bottes : [[Sorcerer's Shoes]] | 13 | 76% | 46% |
-| Bottes : [[Gluttonous Greaves]] | 1 | 6% | 100% |
-| Bottes : [[Berserker's Greaves]] | 1 | 6% | 100% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 10 | 59% | 50% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 3 | 18% | 67% |
-| Sorts : Flash + Ghost | 10 | 59% | 40% |
-| Sorts : Exhaust + Flash | 4 | 24% | 75% |
-| Compétences : W>Q>E (WQEWWRWQWQRQQEERE) | 14 | 82% | 50% |
-| Compétences : W>E>Q (EWQEERWWWWREEQQRQ) | 2 | 12% | 50% |
-| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Gathering Storm]] / [[Presence of Mind]] · [[Cut Down]] · Adaptive Force, Adaptive Force, Health Scaling | 3 | 18% | 67% |
-| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Celerity]] · [[Gathering Storm]] / [[Presence of Mind]] · [[Last Stand]] · Adaptive Force, Move Speed, Health | 3 | 18% | 67% |
-
-**Objets les plus achetés** : [[Dusk and Dawn]] 82% (43% V) · [[Shadowflame]] 65% (36% V) · [[Rabadon's Deathcap]] 24% (50% V) · [[Guinsoo's Rageblade]] 18% (100% V) · [[Banshee's Veil]] 12% (0% V) · [[Terminus]] 12% (100% V) · [[Stormsurge]] 12% (50% V) · [[Nashor's Tooth]] 12% (0% V) · [[Wit's End]] 6% (100% V) · [[Blade of The Ruined King]] 6% (100% V) · [[Void Staff]] 6% (100% V) · [[Cryptbloom]] 6% (0% V)
+- [[Kog'Maw ADC]] : 109 parties · 50% de victoires · 1er objet [[Guinsoo's Rageblade]]
+- [[Kog'Maw Mid]] : 31 parties · 42% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Kog'Maw Top]] : 17 parties · 53% de victoires · 1er objet [[Dusk and Dawn]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

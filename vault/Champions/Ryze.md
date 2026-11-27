@@ -13,11 +13,11 @@ difficulty: 7
 ---
 # Ryze, the Rune Mage
 
-Classes : [[Mage]]
+Classes : [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 200 apparitions : **95% de dégâts magiques**, soins 199/min, contrôle 0.9 s/min, encaisse 1597/min.
-Tags : #AP
+Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -102,62 +102,8 @@ Active: Ryze opens a portal to another location. After {{ chargetimetooltip }} s
 ## Builds observés (haut niveau)
 Source : 128 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Mid : 111 parties · 47% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Rod of Ages]] | 108 | 97% | 48% |
-| 1er objet : [[Archangel's Staff]] | 1 | 1% | 0% |
-| Core : [[Rod of Ages]] → [[Actualizer]] → [[Archangel's Staff]] | 57 | 51% | 54% |
-| Core : [[Rod of Ages]] → [[Archangel's Staff]] → [[Zhonya's Hourglass]] | 3 | 3% | 67% |
-| Core : [[Rod of Ages]] → [[Archangel's Staff]] → [[Void Staff]] | 2 | 2% | 50% |
-| Bottes : [[Mercury's Treads]] | 37 | 33% | 49% |
-| Bottes : [[Boots of Swiftness]] | 23 | 21% | 52% |
-| Bottes : [[Sorcerer's Shoes]] | 19 | 17% | 58% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 56 | 50% | 43% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 49 | 44% | 51% |
-| Sorts : Flash + Ghost | 69 | 62% | 49% |
-| Sorts : Flash + Teleport | 36 | 32% | 47% |
-| Compétences : Q>E>W (EQWQQRQEQEREEWWR) | 110 | 99% | 47% |
-| Compétences : E>Q>W (EQWQQREEEERQQW) | 1 | 1% | 0% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Scorch]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Move Speed, Health | 17 | 15% | 47% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Scorch]] / [[Bone Plating]] · [[Unflinching]] · Attack Speed, Move Speed, Health | 8 | 7% | 50% |
-
-**Objets les plus achetés** : [[Rod of Ages]] 97% (48% V) · [[Archangel's Staff]] 89% (48% V) · [[Actualizer]] 54% (55% V) · [[Zhonya's Hourglass]] 14% (75% V) · [[Rabadon's Deathcap]] 10% (73% V) · [[Void Staff]] 7% (50% V) · [[Riftmaker]] 1% (0% V) · [[Frozen Heart]] 1% (0% V) · [[Morellonomicon]] 1% (100% V) · [[Force of Nature]] 1% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Zhonya's Hourglass]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 67% V, ×1.5 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 27 parties, 41% V
-- [[Sorcerer's Shoes]] si ≥ 2 assassins ennemis : vs burst, 14 parties, 64% V
-- [[Boots of Swiftness]] si ≥ 3 AD ennemis : vs physical damage, 14 parties, 50% V
-- [[Ionian Boots of Lucidity]] si ≥ 2 healers ennemis : Anti-heal, 8 parties, 38% V
-- [[Sorcerer's Shoes]] si ≥ 3 AD ennemis : vs physical damage, 11 parties, 55% V
-- [[Ionian Boots of Lucidity]] si ≥ 2 assassins ennemis : vs burst, 12 parties, 33% V
-- [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 33% V
-
-**Face à (même poste)** : [[Ekko]] 75% (8) · [[Twisted Fate]] 50% (6) · [[Yone]] 50% (6) · [[Locke]] 33% (6) · [[Anivia]] 40% (5) · [[Ahri]] 40% (5) · [[Akali]] 60% (5) · [[Cassiopeia]] 25% (4) · [[Sylas]] 50% (4) · [[Viktor]] 50% (4)
-
-### Top : 17 parties · 71% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Rod of Ages]] | 15 | 88% | 73% |
-| 1er objet : [[Blackfire Torch]] | 1 | 6% | 0% |
-| 1er objet : [[Archangel's Staff]] | 1 | 6% | 100% |
-| Core : [[Rod of Ages]] → [[Actualizer]] → [[Archangel's Staff]] | 11 | 65% | 91% |
-| Core : [[Blackfire Torch]] → [[Actualizer]] → [[Archangel's Staff]] | 1 | 6% | 0% |
-| Bottes : [[Boots of Swiftness]] | 5 | 29% | 80% |
-| Bottes : [[Ionian Boots of Lucidity]] | 5 | 29% | 100% |
-| Bottes : [[Mercury's Treads]] | 3 | 18% | 67% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 10 | 59% | 80% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 3 | 18% | 67% |
-| Sorts : Flash + Teleport | 12 | 71% | 67% |
-| Sorts : Flash + Ghost | 5 | 29% | 80% |
-| Compétences : Q>E>W (EQWQQRQEQEREEWWRWW) | 17 | 100% | 71% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Overgrowth]] · [[Bone Plating]] · Attack Speed, Adaptive Force, Health | 2 | 12% | 100% |
-| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Celerity]] · [[Gathering Storm]] / [[Cash Back]] · [[Cosmic Insight]] · Adaptive Force, Move Speed, Health Scaling | 1 | 6% | 100% |
-
-**Objets les plus achetés** : [[Rod of Ages]] 88% (73% V) · [[Archangel's Staff]] 82% (86% V) · [[Actualizer]] 76% (85% V) · [[Rabadon's Deathcap]] 18% (67% V) · [[Zhonya's Hourglass]] 12% (100% V) · [[Stormsurge]] 6% (100% V) · [[Blackfire Torch]] 6% (0% V) · [[Randuin's Omen]] 6% (0% V) · [[Abyssal Mask]] 6% (0% V)
-
-**Face à (même poste)** : [[Teemo]] 100% (3)
+- [[Ryze Mid]] : 111 parties · 47% de victoires · 1er objet [[Rod of Ages]]
+- [[Ryze Top]] : 17 parties · 71% de victoires · 1er objet [[Rod of Ages]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

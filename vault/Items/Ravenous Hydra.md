@@ -22,16 +22,16 @@ Your Life Steal applies to this damage.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Fiora]] Top : acheté dans 95% des parties (188), 50% de victoires
-- [[Camille]] Top : acheté dans 66% des parties (152), 54% de victoires
-- [[Tryndamere]] Top : acheté dans 81% des parties (91), 38% de victoires
-- [[Olaf]] Top : acheté dans 19% des parties (45), 58% de victoires
-- [[Trundle]] Top : acheté dans 76% des parties (41), 49% de victoires
-- [[Tryndamere]] Mid : acheté dans 84% des parties (21), 48% de victoires
-- [[Camille]] Mid : acheté dans 77% des parties (10), 40% de victoires
-- [[Olaf]] ADC : acheté dans 100% des parties (10), 40% de victoires
+- [[Fiora Top]] : acheté dans 95% des parties (188), 50% de victoires
+- [[Camille Top]] : acheté dans 66% des parties (152), 54% de victoires
+- [[Tryndamere Top]] : acheté dans 81% des parties (91), 38% de victoires
+- [[Olaf Top]] : acheté dans 19% des parties (45), 58% de victoires
+- [[Trundle Top]] : acheté dans 76% des parties (41), 49% de victoires
+- [[Tryndamere Mid]] : acheté dans 84% des parties (21), 48% de victoires
+- [[Camille Mid]] : acheté dans 77% des parties (10), 40% de victoires
+- [[Olaf ADC]] : acheté dans 100% des parties (10), 40% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Olaf]] Top si ≥ 3 AP (20 parties)
-- [[Olaf]] Top si ≥ 2 healers (16 parties)
-- [[Olaf]] Top si ≥ 2 tanks (26 parties)
+- [[Olaf Top]] si ≥ 3 AP (20 parties)
+- [[Olaf Top]] si ≥ 2 healers (16 parties)
+- [[Olaf Top]] si ≥ 2 tanks (26 parties)

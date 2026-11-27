@@ -13,11 +13,11 @@ difficulty: 8
 ---
 # Zac, the Secret Weapon
 
-Classes : [[Tank]] · [[Fighter]]
+Classes : [[Classe Tank]] · [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 239 apparitions : **93% de dégâts magiques**, soins 1741/min, contrôle 1.5 s/min, encaisse 2794/min.
-Tags : #AP · #Healer · #HeavyCC · #Tank
+Profils : [[Profil AP]] · [[Profil Healer]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -102,82 +102,9 @@ Zac gains up to {{ endingms*100 }}% Move Speed over time and can cast Unstable M
 ## Builds observés (haut niveau)
 Source : 118 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Jungle : 94 parties · 50% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Hextech Rocketbelt]] | 49 | 52% | 55% |
-| 1er objet : [[Sunfire Aegis]] | 30 | 32% | 43% |
-| 1er objet : [[Spirit Visage]] | 4 | 4% | 50% |
-| Core : [[Hextech Rocketbelt]] → [[Spirit Visage]] → [[Sunfire Aegis]] | 19 | 20% | 63% |
-| Core : [[Sunfire Aegis]] → [[Spirit Visage]] → [[Thornmail]] | 6 | 6% | 50% |
-| Core : [[Hextech Rocketbelt]] → [[Sunfire Aegis]] → [[Randuin's Omen]] | 5 | 5% | 40% |
-| Bottes : [[Ionian Boots of Lucidity]] | 55 | 58% | 49% |
-| Bottes : [[Mercury's Treads]] | 20 | 21% | 55% |
-| Bottes : [[Plated Steelcaps]] | 12 | 13% | 50% |
-| Départ : [[Scorchclaw Pup]] + [[Stealth Ward]] | 26 | 28% | 46% |
-| Départ : [[Scorchclaw Pup]] | 21 | 22% | 38% |
-| Sorts : Flash + Smite | 94 | 100% | 50% |
-| Compétences : E>W>Q (WQEEEREWEWRWWQ) | 93 | 99% | 50% |
-| Runes : [[Aftershock]] · [[Font of Life]] · [[Conditioning]] · [[Revitalize]] / [[Legend Haste]] · [[Triumph]] · Ability Haste, Adaptive Force, Health Scaling | 21 | 22% | 67% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Last Stand]] / [[Cosmic Insight]] · [[Magical Footwear]] · Ability Haste, Adaptive Force, Health Scaling | 18 | 19% | 72% |
-
-**Objets les plus achetés** : [[Sunfire Aegis]] 80% (51% V) · [[Hextech Rocketbelt]] 58% (56% V) · [[Spirit Visage]] 52% (53% V) · [[Thornmail]] 16% (53% V) · [[Randuin's Omen]] 15% (29% V) · [[Liandry's Torment]] 8% (50% V) · [[Hollow Radiance]] 8% (62% V) · [[Jak'Sho, The Protean]] 8% (25% V) · [[Bloodletter's Curse]] 4% (25% V) · [[Unending Despair]] 4% (75% V) · [[Protoplasm Harness]] 4% (50% V) · [[Riftmaker]] 3% (33% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Randuin's Omen]] si ≥ 3 AD ennemis : vs physical damage, 12 parties, 33% V, ×6.8 plus souvent
-- [[Thornmail]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 56% V, ×1.7 plus souvent
-- [[Spirit Visage]] si ≥ 3 AP ennemis : vs magic damage, 29 parties, 55% V, ×1.6 plus souvent
-- [[Randuin's Omen]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 33% V, ×1.6 plus souvent
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 50% V
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 12 parties, 58% V
-
-**Face à (même poste)** : [[Lee Sin]] 50% (12) · [[Lillia]] 20% (5) · [[Jarvan IV]] 60% (5) · [[Cho'Gath]] 25% (4) · [[Fiddlesticks]] 75% (4) · [[Kha'Zix]] 33% (3) · [[Hecarim]] 67% (3) · [[Jayce]] 67% (3) · [[Naafiri]] 33% (3) · [[Skarner]] 0% (3)
-
-### Support : 14 parties · 29% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Zeke's Convergence]] | 5 | 36% | 60% |
-| 1er objet : [[Locket of the Iron Solari]] | 5 | 36% | 0% |
-| 1er objet : [[Spirit Visage]] | 1 | 7% | 0% |
-| Core : [[Zeke's Convergence]] → [[Spirit Visage]] → [[Locket of the Iron Solari]] | 1 | 7% | 100% |
-| Core : [[Locket of the Iron Solari]] → [[Protoplasm Harness]] → [[Zeke's Convergence]] | 1 | 7% | 0% |
-| Core : [[Zeke's Convergence]] → [[Protoplasm Harness]] → [[Thornmail]] | 1 | 7% | 100% |
-| Bottes : [[Plated Steelcaps]] | 5 | 36% | 40% |
-| Bottes : [[Ionian Boots of Lucidity]] | 4 | 29% | 0% |
-| Bottes : [[Mercury's Treads]] | 3 | 21% | 67% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 6 | 43% | 33% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] + [[Oracle Lens]] | 3 | 21% | 33% |
-| Sorts : Flash + Ignite | 7 | 50% | 29% |
-| Sorts : Flash + Heal | 5 | 36% | 20% |
-| Compétences : E>W>Q (QEWEEREWEWRWW) | 8 | 57% | 25% |
-| Compétences : E>Q>W (QEWEEREQEQRQ) | 3 | 21% | 33% |
-| Runes : [[Aftershock]] · [[Font of Life]] · [[Conditioning]] · [[Revitalize]] / [[Triumph]] · [[Legend Haste]] · Ability Haste, Health Scaling, Health Scaling | 4 | 29% | 0% |
-| Runes : [[Aftershock]] · [[Font of Life]] · [[Conditioning]] · [[Revitalize]] / [[Nimbus Cloak]] · [[Waterwalking]] · Ability Haste, Adaptive Force, Health Scaling | 1 | 7% | 100% |
-
-**Objets les plus achetés** : [[Zeke's Convergence]] 64% (33% V) · [[Locket of the Iron Solari]] 50% (14% V) · [[Protoplasm Harness]] 29% (50% V) · [[Spirit Visage]] 14% (50% V) · [[Frozen Heart]] 7% (0% V) · [[Knight's Vow]] 7% (0% V) · [[Thornmail]] 7% (100% V)
-
-### Top : 10 parties · 60% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Hollow Radiance]] | 4 | 40% | 50% |
-| 1er objet : [[Sunfire Aegis]] | 3 | 30% | 100% |
-| 1er objet : [[Riftmaker]] | 1 | 10% | 100% |
-| Core : [[Sunfire Aegis]] → [[Unending Despair]] → [[Spirit Visage]] | 1 | 10% | 100% |
-| Core : [[Spirit Visage]] → [[Unending Despair]] → [[Jak'Sho, The Protean]] | 1 | 10% | 0% |
-| Core : [[Hollow Radiance]] → [[Unending Despair]] → [[Spirit Visage]] | 1 | 10% | 0% |
-| Bottes : [[Ionian Boots of Lucidity]] | 5 | 50% | 80% |
-| Bottes : [[Plated Steelcaps]] | 2 | 20% | 100% |
-| Bottes : [[Mercury's Treads]] | 2 | 20% | 0% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] | 4 | 40% | 50% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] + [[Stealth Ward]] | 3 | 30% | 67% |
-| Sorts : Flash + Ignite | 6 | 60% | 83% |
-| Sorts : Flash + Teleport | 4 | 40% | 25% |
-| Compétences : W>E>Q (WQEWWRWEWEREEQQR) | 6 | 60% | 50% |
-| Compétences : E>W>Q (WQEEEREWEWRWWQQ) | 4 | 40% | 75% |
-| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Second Wind]] · [[Revitalize]] / [[Last Stand]] · [[Legend Haste]] · Attack Speed, Health Scaling, Health Scaling | 4 | 40% | 75% |
-| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Second Wind]] · [[Revitalize]] / [[Legend Haste]] · [[Last Stand]] · Attack Speed, Health Scaling, Health | 2 | 20% | 50% |
-
-**Objets les plus achetés** : [[Spirit Visage]] 40% (50% V) · [[Hollow Radiance]] 40% (50% V) · [[Sunfire Aegis]] 30% (100% V) · [[Unending Despair]] 30% (33% V) · [[Hextech Rocketbelt]] 20% (50% V) · [[Riftmaker]] 10% (100% V) · [[Imperial Mandate]] 10% (100% V) · [[Liandry's Torment]] 10% (100% V) · [[Jak'Sho, The Protean]] 10% (0% V) · [[Zeke's Convergence]] 10% (100% V) · [[Rabadon's Deathcap]] 10% (100% V)
+- [[Zac Jungle]] : 94 parties · 50% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Zac Support]] : 14 parties · 29% de victoires · 1er objet [[Zeke's Convergence]] ⚠️ petit échantillon
+- [[Zac Top]] : 10 parties · 60% de victoires · 1er objet [[Hollow Radiance]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -13,11 +13,11 @@ difficulty: 8
 ---
 # Vel'Koz, the Eye of the Void
 
-Classes : [[Mage]] · [[Support]]
+Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 319 apparitions : **97% de dégâts magiques**, soins 89/min, contrôle 1.0 s/min, encaisse 953/min.
-Tags : #AP
+Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -96,98 +96,9 @@ Enemies gain stacks of Deconstruction periodically while in the beam.{{ spellmod
 ## Builds observés (haut niveau)
 Source : 165 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### ADC : 72 parties · 53% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 50 | 69% | 50% |
-| 1er objet : [[Luden's Echo]] | 17 | 24% | 59% |
-| 1er objet : [[Shurelya's Battlesong]] | 2 | 3% | 50% |
-| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 9 | 12% | 78% |
-| Core : [[Blackfire Torch]] → [[Horizon Focus]] → [[Shadowflame]] | 3 | 4% | 33% |
-| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 3 | 4% | 67% |
-| Bottes : [[Ionian Boots of Lucidity]] | 32 | 44% | 53% |
-| Bottes : [[Boots of Swiftness]] | 21 | 29% | 48% |
-| Bottes : [[Sorcerer's Shoes]] | 17 | 24% | 59% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 36 | 50% | 58% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 32 | 44% | 53% |
-| Sorts : Flash + Teleport | 41 | 57% | 61% |
-| Sorts : Flash + Ghost | 12 | 17% | 42% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEER) | 68 | 94% | 52% |
-| Compétences : W>Q>E (QWEWWRWQWQRQQEE) | 4 | 6% | 75% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Gathering Storm]] / [[Legend Haste]] · [[Cut Down]] · Adaptive Force, Adaptive Force, Health Scaling | 10 | 14% | 80% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Gathering Storm]] / [[Cut Down]] · [[Legend Haste]] · Adaptive Force, Adaptive Force, Health Scaling | 7 | 10% | 86% |
-
-**Objets les plus achetés** : [[Blackfire Torch]] 71% (49% V) · [[Shadowflame]] 49% (54% V) · [[Horizon Focus]] 38% (52% V) · [[Rabadon's Deathcap]] 26% (63% V) · [[Zhonya's Hourglass]] 25% (56% V) · [[Luden's Echo]] 24% (59% V) · [[Liandry's Torment]] 12% (44% V) · [[Hextech Rocketbelt]] 8% (33% V) · [[Banshee's Veil]] 6% (50% V) · [[Shurelya's Battlesong]] 6% (75% V) · [[Stormsurge]] 4% (100% V) · [[Morellonomicon]] 1% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 12 parties, 50% V, ×1.9 plus souvent
-- [[Shadowflame]] si ≥ 2 assassins ennemis : vs burst, 23 parties, 48% V, ×1.8 plus souvent
-- [[Horizon Focus]] si ≥ 2 tanks ennemis : vs tanks, 15 parties, 73% V, ×1.7 plus souvent
-- [[Luden's Echo]] si ≥ 2 assassins ennemis : vs burst, 11 parties, 46% V, ×1.7 plus souvent, **acheté en 1er**
-- [[Sorcerer's Shoes]] si ≥ 2 healers ennemis : Anti-heal, 10 parties, 70% V
-- [[Boots of Swiftness]] si ≥ 3 AP ennemis : vs magic damage, 12 parties, 17% V
-
-**Face à (même poste)** : [[Kai'Sa]] 62% (8) · [[Yunara]] 50% (8) · [[Jhin]] 57% (7) · [[Caitlyn]] 40% (5) · [[Xayah]] 60% (5) · [[Ezreal]] 40% (5) · [[Sivir]] 25% (4)
-
-### Support : 51 parties · 43% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Luden's Echo]] | 18 | 35% | 50% |
-| 1er objet : [[Blackfire Torch]] | 12 | 24% | 33% |
-| 1er objet : [[Shurelya's Battlesong]] | 7 | 14% | 29% |
-| Core : [[Luden's Echo]] → [[Shurelya's Battlesong]] → [[Liandry's Torment]] | 1 | 2% | 100% |
-| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Horizon Focus]] | 1 | 2% | 100% |
-| Core : [[Luden's Echo]] → [[Kaenic Rookern]] → [[Cryptbloom]] | 1 | 2% | 100% |
-| Bottes : [[Ionian Boots of Lucidity]] | 18 | 35% | 50% |
-| Bottes : [[Boots of Swiftness]] | 17 | 33% | 59% |
-| Bottes : [[Sorcerer's Shoes]] | 14 | 28% | 21% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 30 | 59% | 37% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 12 | 24% | 58% |
-| Sorts : Flash + Heal | 43 | 84% | 40% |
-| Sorts : Exhaust + Flash | 5 | 10% | 40% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWE) | 47 | 92% | 45% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 9 | 18% | 33% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Legend Haste]] · [[Cut Down]] · Adaptive Force, Adaptive Force, Health | 4 | 8% | 25% |
-
-**Objets les plus achetés** : [[Horizon Focus]] 35% (56% V) · [[Luden's Echo]] 35% (50% V) · [[Shadowflame]] 29% (33% V) · [[Blackfire Torch]] 24% (33% V) · [[Shurelya's Battlesong]] 20% (50% V) · [[Liandry's Torment]] 10% (40% V) · [[Zhonya's Hourglass]] 10% (20% V) · [[Stormsurge]] 4% (50% V) · [[Banshee's Veil]] 4% (50% V) · [[Hextech Rocketbelt]] 4% (50% V) · [[Cosmic Drive]] 4% (50% V) · [[Cryptbloom]] 2% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Blackfire Torch]] si ≥ 3 AP ennemis : vs magic damage, 9 parties, 22% V, ×3.1 plus souvent, **acheté en 1er**
-- [[Luden's Echo]] si ≥ 2 assassins ennemis : vs burst, 13 parties, 62% V, ×1.8 plus souvent, **acheté en 1er**
-- [[Sorcerer's Shoes]] si ≥ 3 AP ennemis : vs magic damage, 9 parties, 33% V
-- [[Sorcerer's Shoes]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 11% V
-
-**Face à (même poste)** : [[Thresh]] 50% (4) · [[Rell]] 25% (4) · [[Nautilus]] 67% (3) · [[Rakan]] 33% (3) · [[Shaco]] 67% (3)
-
-### Mid : 42 parties · 48% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 25 | 60% | 48% |
-| 1er objet : [[Luden's Echo]] | 12 | 29% | 50% |
-| 1er objet : [[Malignance]] | 4 | 10% | 25% |
-| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 3 | 7% | 33% |
-| Core : [[Luden's Echo]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 2 | 5% | 0% |
-| Core : [[Luden's Echo]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 1 | 2% | 0% |
-| Bottes : [[Sorcerer's Shoes]] | 21 | 50% | 57% |
-| Bottes : [[Ionian Boots of Lucidity]] | 12 | 29% | 42% |
-| Bottes : [[Boots of Swiftness]] | 6 | 14% | 17% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 25 | 60% | 48% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 16 | 38% | 44% |
-| Sorts : Flash + Barrier | 20 | 48% | 50% |
-| Sorts : Flash + Teleport | 14 | 33% | 29% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEE) | 37 | 88% | 46% |
-| Compétences : W>Q>E (WQEWWRWQWQRQQE) | 5 | 12% | 60% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cut Down]] · [[Legend Haste]] · Adaptive Force, Adaptive Force, Health Scaling | 5 | 12% | 60% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 3 | 7% | 33% |
-
-**Objets les plus achetés** : [[Blackfire Torch]] 60% (48% V) · [[Shadowflame]] 45% (37% V) · [[Rabadon's Deathcap]] 31% (46% V) · [[Luden's Echo]] 29% (50% V) · [[Zhonya's Hourglass]] 24% (40% V) · [[Horizon Focus]] 21% (56% V) · [[Stormsurge]] 10% (50% V) · [[Malignance]] 10% (25% V) · [[Banshee's Veil]] 7% (67% V) · [[Liandry's Torment]] 5% (0% V) · [[Morellonomicon]] 5% (50% V) · [[Hextech Rocketbelt]] 5% (50% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Blackfire Torch]] si ≥ 2 tanks ennemis : vs tanks, 12 parties, 50% V, ×1.5 plus souvent, **acheté en 1er**
-- [[Ionian Boots of Lucidity]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 38% V
-- [[Sorcerer's Shoes]] si ≥ 3 AD ennemis : vs physical damage, 11 parties, 73% V
-
-**Face à (même poste)** : [[Aurora]] 60% (5) · [[Syndra]] 40% (5)
+- [[Vel'Koz ADC]] : 72 parties · 53% de victoires · 1er objet [[Blackfire Torch]]
+- [[Vel'Koz Support]] : 51 parties · 43% de victoires · 1er objet [[Luden's Echo]]
+- [[Vel'Koz Mid]] : 42 parties · 48% de victoires · 1er objet [[Blackfire Torch]]
 
 ## Conseils
 **Avec :**

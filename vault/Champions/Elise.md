@@ -13,11 +13,11 @@ difficulty: 9
 ---
 # Elise, the Spider Queen
 
-Classes : [[Assassin]] · [[Mage]]
+Classes : [[Classe Assassin]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 315 apparitions : **91% de dégâts magiques**, soins 317/min, contrôle 1.0 s/min, encaisse 1280/min.
-Tags : #AP · #Assassin
+Profils : [[Profil AP]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -100,83 +100,9 @@ Transforms into a menacing spider, reducing her attack range in exchange for Mov
 ## Builds observés (haut niveau)
 Source : 225 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Jungle : 124 parties · 52% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Lich Bane]] | 93 | 75% | 55% |
-| 1er objet : [[Stormsurge]] | 27 | 22% | 48% |
-| 1er objet : [[Shadowflame]] | 1 | 1% | 0% |
-| Core : [[Lich Bane]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 16 | 13% | 75% |
-| Core : [[Lich Bane]] → [[Void Staff]] → [[Shadowflame]] | 15 | 12% | 60% |
-| Core : [[Lich Bane]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 7 | 6% | 43% |
-| Bottes : [[Sorcerer's Shoes]] | 109 | 88% | 53% |
-| Bottes : [[Boots of Swiftness]] | 5 | 4% | 40% |
-| Bottes : [[Mercury's Treads]] | 1 | 1% | 0% |
-| Départ : [[Scorchclaw Pup]] + [[Oracle Lens]] | 26 | 21% | 42% |
-| Départ : [[Scorchclaw Pup]] | 22 | 18% | 59% |
-| Sorts : Flash + Smite | 124 | 100% | 52% |
-| Compétences : Q>W>E (WQEQQRQWQWRWWEERE) | 123 | 99% | 52% |
-| Runes : [[Stormraider's Surge]] · [[Nimbus Cloak]] · [[Transcendence]] · [[Waterwalking]] / [[Legend Alacrity]] · [[Cut Down]] · Attack Speed, Adaptive Force, Health Scaling | 24 | 19% | 42% |
-| Runes : [[Dark Harvest]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Triumph]] · [[Coup de Grace]] · Attack Speed, Adaptive Force, Health | 7 | 6% | 71% |
-
-**Objets les plus achetés** : [[Lich Bane]] 78% (55% V) · [[Shadowflame]] 68% (55% V) · [[Stormsurge]] 32% (48% V) · [[Rabadon's Deathcap]] 28% (69% V) · [[Void Staff]] 27% (58% V) · [[Zhonya's Hourglass]] 21% (38% V) · [[Banshee's Veil]] 8% (40% V) · [[Liandry's Torment]] 6% (14% V) · [[Cryptbloom]] 3% (50% V) · [[Morellonomicon]] 1% (100% V) · [[Rylai's Crystal Scepter]] 1% (0% V) · [[Hextech Rocketbelt]] 1% (0% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Rabadon's Deathcap]] si ≥ 2 tanks ennemis : vs tanks, 23 parties, 70% V, ×1.7 plus souvent
-
-**Face à (même poste)** : [[Lee Sin]] 50% (10) · [[Jarvan IV]] 43% (7) · [[Qiyana]] 43% (7) · [[Wukong]] 50% (6) · [[Vi]] 60% (5) · [[Graves]] 80% (5) · [[Kha'Zix]] 50% (4) · [[Rengar]] 75% (4) · [[Naafiri]] 75% (4) · [[Bel'Veth]] 33% (3)
-
-### Support : 91 parties · 47% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Stormsurge]] | 56 | 62% | 50% |
-| 1er objet : [[Hextech Rocketbelt]] | 19 | 21% | 42% |
-| 1er objet : [[Locket of the Iron Solari]] | 3 | 3% | 33% |
-| Core : [[Stormsurge]] → [[Void Staff]] → [[Shadowflame]] | 4 | 4% | 0% |
-| Core : [[Stormsurge]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 4 | 4% | 75% |
-| Core : [[Hextech Rocketbelt]] → [[Locket of the Iron Solari]] → [[Stormsurge]] | 1 | 1% | 100% |
-| Bottes : [[Sorcerer's Shoes]] | 64 | 70% | 50% |
-| Bottes : [[Ionian Boots of Lucidity]] | 21 | 23% | 48% |
-| Bottes : [[Mercury's Treads]] | 2 | 2% | 0% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Oracle Lens]] | 34 | 37% | 50% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 25 | 28% | 48% |
-| Sorts : Flash + Ignite | 84 | 92% | 49% |
-| Sorts : Flash + Heal | 5 | 6% | 20% |
-| Compétences : Q>W>E (EQWQQRQWQWRWWE) | 48 | 53% | 46% |
-| Compétences : Q>E>W (EQWQQRQEQERE) | 19 | 21% | 63% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Deep Ward]] · [[Relentless Hunter]] / [[Coup de Grace]] · [[Triumph]] · Adaptive Force, Adaptive Force, Health | 12 | 13% | 58% |
-| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Deep Ward]] · [[Relentless Hunter]] / [[Celerity]] · [[Waterwalking]] · Ability Haste, Move Speed, Health | 8 | 9% | 50% |
-
-**Objets les plus achetés** : [[Stormsurge]] 64% (52% V) · [[Shadowflame]] 45% (56% V) · [[Hextech Rocketbelt]] 24% (41% V) · [[Zhonya's Hourglass]] 12% (64% V) · [[Locket of the Iron Solari]] 9% (50% V) · [[Imperial Mandate]] 6% (20% V) · [[Knight's Vow]] 6% (60% V) · [[Void Staff]] 4% (0% V) · [[Bandlepipes]] 3% (33% V) · [[Rabadon's Deathcap]] 2% (50% V) · [[Mikael's Blessing]] 2% (50% V) · [[Morellonomicon]] 2% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Shadowflame]] si ≥ 2 healers ennemis : Anti-heal, 16 parties, 44% V, ×1.7 plus souvent
-- [[Ionian Boots of Lucidity]] si ≥ 3 AD ennemis : vs physical damage, 14 parties, 43% V
-
-**Face à (même poste)** : [[Alistar]] 40% (10) · [[Bard]] 86% (7) · [[Lulu]] 50% (6) · [[Karma]] 67% (6) · [[Janna]] 40% (5) · [[Pyke]] 0% (5) · [[Nami]] 40% (5) · [[Braum]] 25% (4) · [[Seraphine]] 75% (4) · [[Leona]] 50% (4)
-
-### Top : 10 parties · 40% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Lich Bane]] | 2 | 20% | 50% |
-| 1er objet : [[Stormsurge]] | 2 | 20% | 0% |
-| 1er objet : [[Hextech Rocketbelt]] | 1 | 10% | 0% |
-| Core : [[Lich Bane]] → [[Shadowflame]] → [[Liandry's Torment]] | 1 | 10% | 100% |
-| Core : [[Stormsurge]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 1 | 10% | 0% |
-| Core : [[Dusk and Dawn]] → [[Nashor's Tooth]] → [[Shadowflame]] | 1 | 10% | 0% |
-| Bottes : [[Sorcerer's Shoes]] | 5 | 50% | 60% |
-| Bottes : [[Ionian Boots of Lucidity]] | 3 | 30% | 33% |
-| Bottes : [[Plated Steelcaps]] | 1 | 10% | 0% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 5 | 50% | 20% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 2 | 20% | 50% |
-| Sorts : Flash + Ignite | 8 | 80% | 25% |
-| Sorts : Exhaust + Flash | 1 | 10% | 100% |
-| Compétences : Q>W>E (QEWQQRQWQEREWWWR) | 6 | 60% | 50% |
-| Compétences : Q>E>W (EQWQQEQEQEERRWW) | 3 | 30% | 0% |
-| Runes : [[Press the Attack]] · [[Presence of Mind]] · [[Legend Haste]] · [[Cut Down]] / [[Nimbus Cloak]] · [[Transcendence]] · Ability Haste, Move Speed, Health Scaling | 2 | 20% | 0% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Manaflow Band]] · [[Scorch]] · Attack Speed, Adaptive Force, Health | 2 | 20% | 0% |
-
-**Objets les plus achetés** : [[Shadowflame]] 50% (40% V) · [[Lich Bane]] 20% (50% V) · [[Liandry's Torment]] 20% (100% V) · [[Imperial Mandate]] 20% (50% V) · [[Stormsurge]] 20% (0% V) · [[Cosmic Drive]] 20% (50% V) · [[Nashor's Tooth]] 20% (50% V) · [[Hextech Rocketbelt]] 10% (0% V) · [[Rabadon's Deathcap]] 10% (0% V) · [[Dusk and Dawn]] 10% (0% V) · [[Rylai's Crystal Scepter]] 10% (100% V) · [[Dead Man's Plate]] 10% (100% V)
+- [[Elise Jungle]] : 124 parties · 52% de victoires · 1er objet [[Lich Bane]]
+- [[Elise Support]] : 91 parties · 47% de victoires · 1er objet [[Stormsurge]]
+- [[Elise Top]] : 10 parties · 40% de victoires · 1er objet [[Lich Bane]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

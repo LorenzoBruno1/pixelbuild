@@ -13,11 +13,11 @@ difficulty: 2
 ---
 # Varus, the Arrow of Retribution
 
-Classes : [[Marksman]] · [[Mage]]
+Classes : [[Classe Marksman]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 263 apparitions : **38% de dégâts magiques**, soins 142/min, contrôle 0.9 s/min, encaisse 1127/min.
-Tags : #AD
+Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -105,66 +105,8 @@ The corruption spreads from its target to uninfected enemy champions. If it reac
 ## Builds observés (haut niveau)
 Source : 167 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### ADC : 139 parties · 50% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Statikk Shiv]] | 83 | 60% | 51% |
-| 1er objet : [[Youmuu's Ghostblade]] | 36 | 26% | 44% |
-| 1er objet : [[Voltaic Cyclosword]] | 7 | 5% | 57% |
-| Core : [[Statikk Shiv]] → [[Guinsoo's Rageblade]] → [[Terminus]] | 43 | 31% | 51% |
-| Core : [[Youmuu's Ghostblade]] → [[Manamune]] → [[Edge of Night]] | 12 | 9% | 58% |
-| Core : [[Statikk Shiv]] → [[Dusk and Dawn]] → [[Guinsoo's Rageblade]] | 3 | 2% | 100% |
-| Bottes : [[Gluttonous Greaves]] | 60 | 43% | 55% |
-| Bottes : [[Boots of Swiftness]] | 26 | 19% | 42% |
-| Bottes : [[Ionian Boots of Lucidity]] | 16 | 12% | 62% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 49 | 35% | 51% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 48 | 34% | 54% |
-| Sorts : Flash + Barrier | 64 | 46% | 53% |
-| Sorts : Exhaust + Flash | 39 | 28% | 41% |
-| Compétences : Q>W>E (QWEQQRQWQWRWW) | 88 | 63% | 53% |
-| Compétences : Q>E>W (QEWQQRQEQEREEW) | 37 | 27% | 46% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cash Back]] · [[Triple Tonic]] · Attack Speed, Adaptive Force, Health | 19 | 14% | 53% |
-| Runes : [[Lethal Tempo]] · [[Absorb Life]] · [[Legend Alacrity]] · [[Cut Down]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health | 8 | 6% | 62% |
-
-**Objets les plus achetés** : [[Statikk Shiv]] 60% (51% V) · [[Guinsoo's Rageblade]] 50% (53% V) · [[Terminus]] 35% (49% V) · [[Youmuu's Ghostblade]] 27% (43% V) · [[Manamune]] 25% (54% V) · [[Jak'Sho, The Protean]] 16% (52% V) · [[Edge of Night]] 15% (48% V) · [[Voltaic Cyclosword]] 11% (40% V) · [[Zhonya's Hourglass]] 9% (69% V) · [[Serylda's Grudge]] 9% (33% V) · [[Serpent's Fang]] 8% (46% V) · [[Bastionbreaker]] 5% (43% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 11 parties, 73% V, ×5.0 plus souvent
-- [[Edge of Night]] si ≥ 2 assassins ennemis : vs burst, 16 parties, 50% V, ×2.9 plus souvent
-- [[Edge of Night]] si ≥ 3 AD ennemis : vs physical damage, 15 parties, 40% V, ×2.1 plus souvent
-- [[Voltaic Cyclosword]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 38% V, ×1.9 plus souvent
-- [[Jak'Sho, The Protean]] si ≥ 2 assassins ennemis : vs burst, 15 parties, 47% V, ×1.7 plus souvent
-- [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 11 parties, 46% V
-
-**Face à (même poste)** : [[Jhin]] 35% (20) · [[Caitlyn]] 64% (11) · [[Kalista]] 82% (11) · [[Yunara]] 46% (11) · [[Kai'Sa]] 30% (10) · [[Ezreal]] 50% (8) · [[Tristana]] 71% (7) · [[Corki]] 71% (7) · [[Jinx]] 33% (6) · [[Aphelios]] 60% (5)
-
-### Top : 28 parties · 68% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Statikk Shiv]] | 10 | 36% | 60% |
-| 1er objet : [[Experimental Hexplate]] | 9 | 32% | 56% |
-| 1er objet : [[Dusk and Dawn]] | 9 | 32% | 89% |
-| Core : [[Statikk Shiv]] → [[Guinsoo's Rageblade]] → [[Terminus]] | 5 | 18% | 60% |
-| Core : [[Dusk and Dawn]] → [[Hextech Rocketbelt]] → [[Shadowflame]] | 1 | 4% | 100% |
-| Core : [[Experimental Hexplate]] → [[Dusk and Dawn]] → [[Riftmaker]] | 1 | 4% | 0% |
-| Bottes : [[Plated Steelcaps]] | 11 | 39% | 91% |
-| Bottes : [[Mercury's Treads]] | 6 | 21% | 17% |
-| Bottes : [[Gluttonous Greaves]] | 5 | 18% | 60% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 7 | 25% | 71% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 6 | 21% | 83% |
-| Sorts : Exhaust + Flash | 14 | 50% | 79% |
-| Sorts : Flash + Ghost | 6 | 21% | 67% |
-| Compétences : W>Q>E (WQEWWRWQWQRQQEEREE) | 21 | 75% | 71% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEER) | 7 | 25% | 57% |
-| Runes : [[Press the Attack]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health | 2 | 7% | 0% |
-| Runes : [[Lethal Tempo]] · [[Absorb Life]] · [[Legend Alacrity]] · [[Cut Down]] / [[Bone Plating]] · [[Unflinching]] · Attack Speed, Adaptive Force, Health | 2 | 7% | 100% |
-
-**Objets les plus achetés** : [[Statikk Shiv]] 61% (65% V) · [[Dusk and Dawn]] 50% (79% V) · [[Experimental Hexplate]] 36% (60% V) · [[Guinsoo's Rageblade]] 32% (56% V) · [[Terminus]] 25% (71% V) · [[Zhonya's Hourglass]] 21% (67% V) · [[Riftmaker]] 14% (75% V) · [[Hextech Rocketbelt]] 7% (100% V) · [[Shadowflame]] 4% (100% V) · [[Jak'Sho, The Protean]] 4% (100% V) · [[Banshee's Veil]] 4% (0% V) · [[Void Staff]] 4% (0% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 88% V
-
-**Face à (même poste)** : [[Sion]] 67% (3) · [[Ambessa]] 67% (3) · [[Jax]] 100% (3)
+- [[Varus ADC]] : 139 parties · 50% de victoires · 1er objet [[Statikk Shiv]]
+- [[Varus Top]] : 28 parties · 68% de victoires · 1er objet [[Statikk Shiv]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

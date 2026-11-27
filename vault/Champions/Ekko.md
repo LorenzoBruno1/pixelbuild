@@ -13,11 +13,11 @@ difficulty: 8
 ---
 # Ekko, the Boy Who Shattered Time
 
-Classes : [[Assassin]] · [[Mage]]
+Classes : [[Classe Assassin]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 578 apparitions : **87% de dégâts magiques**, soins 338/min, contrôle 0.6 s/min, encaisse 1645/min.
-Tags : #AP · #Assassin
+Profils : [[Profil AP]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -97,114 +97,10 @@ Ekko shatters his timeline, becoming untargetable and rewinding to a more favora
 ## Builds observés (haut niveau)
 Source : 393 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Mid : 255 parties · 56% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Dusk and Dawn]] | 147 | 58% | 55% |
-| 1er objet : [[Stormsurge]] | 88 | 34% | 62% |
-| 1er objet : [[Lich Bane]] | 9 | 4% | 56% |
-| Core : [[Dusk and Dawn]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 54 | 21% | 57% |
-| Core : [[Stormsurge]] → [[Dusk and Dawn]] → [[Rabadon's Deathcap]] | 34 | 13% | 76% |
-| Core : [[Stormsurge]] → [[Dusk and Dawn]] → [[Shadowflame]] | 8 | 3% | 25% |
-| Bottes : [[Sorcerer's Shoes]] | 215 | 84% | 59% |
-| Bottes : [[Mercury's Treads]] | 28 | 11% | 46% |
-| Bottes : [[Plated Steelcaps]] | 2 | 1% | 0% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 70 | 28% | 60% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 65 | 26% | 55% |
-| Sorts : Flash + Teleport | 136 | 53% | 56% |
-| Sorts : Flash + Ignite | 113 | 44% | 58% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWR) | 255 | 100% | 56% |
-| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Legend Haste]] · [[Cut Down]] · Adaptive Force, Adaptive Force, Health | 69 | 27% | 55% |
-| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Cut Down]] · [[Legend Haste]] · Adaptive Force, Adaptive Force, Health | 39 | 15% | 72% |
-
-**Objets les plus achetés** : [[Dusk and Dawn]] 89% (57% V) · [[Shadowflame]] 48% (50% V) · [[Rabadon's Deathcap]] 44% (64% V) · [[Stormsurge]] 42% (62% V) · [[Void Staff]] 12% (60% V) · [[Hextech Gunblade]] 5% (69% V) · [[Zhonya's Hourglass]] 4% (82% V) · [[Lich Bane]] 4% (55% V) · [[Nashor's Tooth]] 3% (25% V) · [[Hextech Rocketbelt]] 2% (40% V) · [[Riftmaker]] 2% (25% V) · [[Banshee's Veil]] 1% (33% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Void Staff]] si ≥ 2 assassins ennemis : vs burst, 19 parties, 63% V, ×1.8 plus souvent
-- [[Mercury's Treads]] si ≥ 2 tanks ennemis : vs tanks, 23 parties, 48% V
-
-**Face à (même poste)** : [[Syndra]] 53% (15) · [[Sylas]] 57% (14) · [[Galio]] 71% (14) · [[Cassiopeia]] 50% (12) · [[Akali]] 40% (10) · [[Aurora]] 60% (10) · [[Locke]] 67% (9) · [[Taliyah]] 75% (8) · [[Ryze]] 25% (8) · [[Katarina]] 43% (7)
-
-### Jungle : 89 parties · 53% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Dusk and Dawn]] | 46 | 52% | 56% |
-| 1er objet : [[Nashor's Tooth]] | 38 | 43% | 47% |
-| 1er objet : [[Stormsurge]] | 3 | 3% | 67% |
-| Core : [[Dusk and Dawn]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 21 | 24% | 52% |
-| Core : [[Nashor's Tooth]] → [[Dusk and Dawn]] → [[Rabadon's Deathcap]] | 13 | 15% | 62% |
-| Core : [[Nashor's Tooth]] → [[Dusk and Dawn]] → [[Shadowflame]] | 7 | 8% | 43% |
-| Bottes : [[Sorcerer's Shoes]] | 56 | 63% | 61% |
-| Bottes : [[Mercury's Treads]] | 14 | 16% | 50% |
-| Bottes : [[Plated Steelcaps]] | 1 | 1% | 0% |
-| Départ : [[Scorchclaw Pup]] + [[Stealth Ward]] | 18 | 20% | 33% |
-| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 13 | 15% | 62% |
-| Sorts : Flash + Smite | 89 | 100% | 53% |
-| Compétences : Q>E>W (QWEQQRQEQEREEWWRWW) | 89 | 100% | 53% |
-| Runes : [[Dark Harvest]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Cosmic Insight]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 18 | 20% | 67% |
-| Runes : [[Dark Harvest]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Magical Footwear]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health Scaling | 11 | 12% | 18% |
-
-**Objets les plus achetés** : [[Dusk and Dawn]] 91% (53% V) · [[Shadowflame]] 51% (56% V) · [[Nashor's Tooth]] 49% (48% V) · [[Rabadon's Deathcap]] 49% (61% V) · [[Void Staff]] 19% (65% V) · [[Zhonya's Hourglass]] 17% (80% V) · [[Stormsurge]] 8% (43% V) · [[Lich Bane]] 3% (100% V) · [[Hextech Rocketbelt]] 3% (33% V) · [[Abyssal Mask]] 1% (100% V) · [[Morellonomicon]] 1% (100% V) · [[Cryptbloom]] 1% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Zhonya's Hourglass]] si ≥ 3 AD ennemis : vs physical damage, 13 parties, 77% V, ×4.4 plus souvent
-- [[Void Staff]] si ≥ 3 AD ennemis : vs physical damage, 13 parties, 69% V, ×2.2 plus souvent
-- [[Void Staff]] si ≥ 2 tanks ennemis : vs tanks, 11 parties, 64% V, ×1.7 plus souvent
-- [[Nashor's Tooth]] si ≥ 2 tanks ennemis : vs tanks, 28 parties, 46% V, ×1.6 plus souvent, **acheté en 1er**
-- [[Mercury's Treads]] si ≥ 2 tanks ennemis : vs tanks, 12 parties, 50% V
-
-**Face à (même poste)** : [[Lee Sin]] 43% (7) · [[Graves]] 60% (5) · [[Talon]] 20% (5) · [[Qiyana]] 75% (4) · [[Nidalee]] 50% (4) · [[Jarvan IV]] 75% (4) · [[Kha'Zix]] 50% (4) · [[Sylas]] 75% (4) · [[Hecarim]] 50% (4) · [[Rengar]] 67% (3)
-
-### ADC : 29 parties · 55% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Dusk and Dawn]] | 19 | 66% | 58% |
-| 1er objet : [[Stormsurge]] | 10 | 34% | 50% |
-| Core : [[Dusk and Dawn]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 8 | 28% | 50% |
-| Core : [[Stormsurge]] → [[Dusk and Dawn]] → [[Rabadon's Deathcap]] | 5 | 17% | 40% |
-| Core : [[Stormsurge]] → [[Dusk and Dawn]] → [[Shadowflame]] | 2 | 7% | 100% |
-| Bottes : [[Sorcerer's Shoes]] | 21 | 72% | 52% |
-| Bottes : [[Mercury's Treads]] | 5 | 17% | 80% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 12 | 41% | 58% |
-| Départ : [[Dark Seal]] + [[Refillable Potion]] + [[Stealth Ward]] | 8 | 28% | 38% |
-| Sorts : Flash + Teleport | 25 | 86% | 52% |
-| Sorts : Flash + Ignite | 3 | 10% | 100% |
-| Compétences : Q>E>W (QEWQQRQEQEREEW) | 29 | 100% | 55% |
-| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Legend Haste]] · [[Cut Down]] · Adaptive Force, Adaptive Force, Health | 13 | 45% | 62% |
-| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Cut Down]] · [[Legend Haste]] · Adaptive Force, Adaptive Force, Health | 12 | 41% | 50% |
-
-**Objets les plus achetés** : [[Dusk and Dawn]] 100% (55% V) · [[Shadowflame]] 62% (56% V) · [[Rabadon's Deathcap]] 52% (47% V) · [[Stormsurge]] 38% (55% V) · [[Void Staff]] 10% (67% V) · [[Cryptbloom]] 3% (100% V) · [[Hextech Gunblade]] 3% (100% V) · [[Nashor's Tooth]] 3% (0% V) · [[Zhonya's Hourglass]] 3% (0% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Shadowflame]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 50% V, ×1.5 plus souvent
-- [[Sorcerer's Shoes]] si ≥ 2 assassins ennemis : vs burst, 13 parties, 62% V
-
-**Face à (même poste)** : [[Kalista]] 100% (4) · [[Ezreal]] 67% (3)
-
-### Top : 20 parties · 50% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Dusk and Dawn]] | 14 | 70% | 57% |
-| 1er objet : [[Stormsurge]] | 3 | 15% | 0% |
-| 1er objet : [[Nashor's Tooth]] | 2 | 10% | 50% |
-| Core : [[Dusk and Dawn]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 3 | 15% | 67% |
-| Core : [[Nashor's Tooth]] → [[Dusk and Dawn]] → [[Shadowflame]] | 1 | 5% | 0% |
-| Core : [[Dusk and Dawn]] → [[Rabadon's Deathcap]] → [[Nashor's Tooth]] | 1 | 5% | 100% |
-| Bottes : [[Sorcerer's Shoes]] | 13 | 65% | 54% |
-| Bottes : [[Mercury's Treads]] | 2 | 10% | 50% |
-| Bottes : [[Plated Steelcaps]] | 2 | 10% | 100% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 9 | 45% | 56% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 8 | 40% | 38% |
-| Sorts : Flash + Ignite | 15 | 75% | 40% |
-| Sorts : Flash + Teleport | 3 | 15% | 67% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 20 | 100% | 50% |
-| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Legend Haste]] · [[Cut Down]] · Adaptive Force, Adaptive Force, Health | 6 | 30% | 33% |
-| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Cut Down]] · [[Legend Haste]] · Adaptive Force, Adaptive Force, Health | 4 | 20% | 50% |
-
-**Objets les plus achetés** : [[Dusk and Dawn]] 95% (47% V) · [[Shadowflame]] 40% (62% V) · [[Rabadon's Deathcap]] 35% (57% V) · [[Stormsurge]] 15% (0% V) · [[Nashor's Tooth]] 15% (67% V) · [[Riftmaker]] 10% (100% V) · [[Hextech Gunblade]] 5% (0% V) · [[Void Staff]] 5% (0% V) · [[Hextech Rocketbelt]] 5% (100% V) · [[Bloodletter's Curse]] 5% (100% V) · [[Randuin's Omen]] 5% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Sorcerer's Shoes]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 78% V
+- [[Ekko Mid]] : 255 parties · 56% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Ekko Jungle]] : 89 parties · 53% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Ekko ADC]] : 29 parties · 55% de victoires · 1er objet [[Dusk and Dawn]] ⚠️ petit échantillon
+- [[Ekko Top]] : 20 parties · 50% de victoires · 1er objet [[Dusk and Dawn]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

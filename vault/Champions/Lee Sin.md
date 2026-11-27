@@ -13,11 +13,11 @@ difficulty: 6
 ---
 # Lee Sin, the Blind Monk
 
-Classes : [[Fighter]] · [[Assassin]]
+Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 1102 apparitions : **14% de dégâts magiques**, soins 457/min, contrôle 0.8 s/min, encaisse 2126/min.
-Tags : #AD · #Healer · #Tank · #Assassin
+Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -101,80 +101,9 @@ Enemies the target collides with are briefly Knocked Up and take {{ damage }} pl
 ## Builds observés (haut niveau)
 Source : 726 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Jungle : 702 parties · 52% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Eclipse]] | 436 | 62% | 52% |
-| 1er objet : [[Profane Hydra]] | 138 | 20% | 49% |
-| 1er objet : [[Black Cleaver]] | 74 | 10% | 60% |
-| Core : [[Eclipse]] → [[Black Cleaver]] → [[Death's Dance]] | 137 | 20% | 57% |
-| Core : [[Eclipse]] → [[Guardian Angel]] → [[Black Cleaver]] | 32 | 5% | 72% |
-| Core : [[Profane Hydra]] → [[Edge of Night]] → [[Voltaic Cyclosword]] | 28 | 4% | 61% |
-| Bottes : [[Mercury's Treads]] | 276 | 39% | 59% |
-| Bottes : [[Plated Steelcaps]] | 201 | 29% | 54% |
-| Bottes : [[Ionian Boots of Lucidity]] | 20 | 3% | 35% |
-| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 216 | 31% | 50% |
-| Départ : [[Scorchclaw Pup]] + [[Stealth Ward]] | 97 | 14% | 55% |
-| Sorts : Flash + Smite | 702 | 100% | 52% |
-| Compétences : Q>W>E (EQWQQRQWQWRWWEER) | 607 | 86% | 52% |
-| Compétences : Q>E>W (EQWQQRQEQER) | 93 | 13% | 47% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 177 | 25% | 52% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Cut Down]] / [[Magical Footwear]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health | 57 | 8% | 58% |
-
-**Objets les plus achetés** : [[Eclipse]] 64% (53% V) · [[Black Cleaver]] 58% (56% V) · [[Death's Dance]] 43% (55% V) · [[Voltaic Cyclosword]] 21% (51% V) · [[Profane Hydra]] 21% (49% V) · [[Guardian Angel]] 16% (68% V) · [[Maw of Malmortius]] 12% (54% V) · [[Edge of Night]] 7% (56% V) · [[Bastionbreaker]] 5% (45% V) · [[Serpent's Fang]] 5% (51% V) · [[Sundered Sky]] 3% (55% V) · [[Hubris]] 3% (40% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Maw of Malmortius]] si ≥ 3 AP ennemis : vs magic damage, 48 parties, 50% V, ×2.5 plus souvent
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 159 parties, 50% V
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 154 parties, 57% V
-- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 41 parties, 51% V
-
-**Face à (même poste)** : [[Qiyana]] 56% (57) · [[Jarvan IV]] 51% (43) · [[Naafiri]] 51% (35) · [[Graves]] 52% (33) · [[Vi]] 42% (31) · [[Nidalee]] 55% (29) · [[Taliyah]] 48% (25) · [[Viego]] 56% (23) · [[Kha'Zix]] 46% (22) · [[Sylas]] 38% (21)
-
-### Top : 14 parties · 36% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Eclipse]] | 6 | 43% | 17% |
-| 1er objet : [[Ravenous Hydra]] | 2 | 14% | 50% |
-| 1er objet : [[Voltaic Cyclosword]] | 1 | 7% | 0% |
-| Core : [[Eclipse]] → [[Black Cleaver]] → [[Death's Dance]] | 1 | 7% | 0% |
-| Core : [[Hubris]] → [[Chempunk Chainsword]] → [[Voltaic Cyclosword]] | 1 | 7% | 100% |
-| Bottes : [[Plated Steelcaps]] | 5 | 36% | 60% |
-| Bottes : [[Mercury's Treads]] | 4 | 29% | 25% |
-| Bottes : [[Gluttonous Greaves]] | 1 | 7% | 0% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 5 | 36% | 40% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 4 | 29% | 25% |
-| Sorts : Flash + Ignite | 10 | 71% | 40% |
-| Sorts : Flash + Teleport | 4 | 29% | 25% |
-| Compétences : Q>W>E (EWQWWRQQWQRQWEER) | 6 | 43% | 17% |
-| Compétences : Q>E>W (EQWQQRQEQWREEEWR) | 4 | 29% | 75% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Shield Bash]] · [[Bone Plating]] · Adaptive Force, Adaptive Force, Health | 2 | 14% | 0% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 2 | 14% | 0% |
-
-**Objets les plus achetés** : [[Eclipse]] 43% (17% V) · [[Black Cleaver]] 36% (40% V) · [[Ravenous Hydra]] 21% (33% V) · [[Voltaic Cyclosword]] 21% (67% V) · [[Death's Dance]] 21% (67% V) · [[Profane Hydra]] 7% (100% V) · [[Sundered Sky]] 7% (100% V) · [[Hubris]] 7% (100% V) · [[Chempunk Chainsword]] 7% (100% V) · [[Trinity Force]] 7% (0% V)
-
-### Mid : 10 parties · 50% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Hubris]] | 4 | 40% | 50% |
-| 1er objet : [[Profane Hydra]] | 3 | 30% | 67% |
-| 1er objet : [[Eclipse]] | 2 | 20% | 0% |
-| Core : [[Ravenous Hydra]] → [[Death's Dance]] → [[Eclipse]] | 1 | 10% | 100% |
-| Core : [[Hubris]] → [[Bastionbreaker]] → [[Profane Hydra]] | 1 | 10% | 0% |
-| Core : [[Hubris]] → [[Profane Hydra]] → [[Voltaic Cyclosword]] | 1 | 10% | 100% |
-| Bottes : [[Ionian Boots of Lucidity]] | 5 | 50% | 60% |
-| Bottes : [[Mercury's Treads]] | 2 | 20% | 50% |
-| Bottes : [[Plated Steelcaps]] | 1 | 10% | 100% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 5 | 50% | 60% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] | 1 | 10% | 100% |
-| Sorts : Flash + Ignite | 9 | 90% | 56% |
-| Sorts : Flash + Teleport | 1 | 10% | 0% |
-| Compétences : Q>W>E (EQWQQRQWQWRWWEE) | 9 | 90% | 56% |
-| Compétences : Q>E>W (EQWQQRQEQEREEW) | 1 | 10% | 0% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Second Wind]] · [[Overgrowth]] · Adaptive Force, Adaptive Force, Health | 1 | 10% | 100% |
-| Runes : [[Conqueror]] · [[Absorb Life]] · [[Legend Alacrity]] · [[Cut Down]] / [[Revitalize]] · [[Second Wind]] · Adaptive Force, Adaptive Force, Health | 1 | 10% | 0% |
-
-**Objets les plus achetés** : [[Profane Hydra]] 60% (67% V) · [[Death's Dance]] 50% (60% V) · [[Hubris]] 40% (50% V) · [[Eclipse]] 30% (33% V) · [[Voltaic Cyclosword]] 30% (67% V) · [[Ravenous Hydra]] 10% (100% V) · [[Lord Dominik's Regards]] 10% (0% V) · [[Bastionbreaker]] 10% (0% V) · [[Serpent's Fang]] 10% (0% V) · [[Guardian Angel]] 10% (100% V) · [[Black Cleaver]] 10% (100% V) · [[Axiom Arc]] 10% (100% V)
+- [[Lee Sin Jungle]] : 702 parties · 52% de victoires · 1er objet [[Eclipse]]
+- [[Lee Sin Top]] : 14 parties · 36% de victoires · 1er objet [[Eclipse]] ⚠️ petit échantillon
+- [[Lee Sin Mid]] : 10 parties · 50% de victoires · 1er objet [[Hubris]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -13,11 +13,11 @@ difficulty: 5
 ---
 # Karma, the Enlightened One
 
-Classes : [[Mage]] · [[Support]]
+Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 592 apparitions : **89% de dégâts magiques**, soins 307/min, contrôle 1.1 s/min, encaisse 1180/min.
-Tags : #AP
+Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -102,33 +102,7 @@ Inner Flame: Deals an additional {{ rqimpactdamage }} magic damage and leaves be
 ## Builds observés (haut niveau)
 Source : 377 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Support : 377 parties · 46% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Echoes of Helia]] | 173 | 46% | 44% |
-| 1er objet : [[Moonstone Renewer]] | 93 | 25% | 53% |
-| 1er objet : [[Shurelya's Battlesong]] | 46 | 12% | 39% |
-| Core : [[Echoes of Helia]] → [[Redemption]] → [[Moonstone Renewer]] | 13 | 3% | 38% |
-| Core : [[Echoes of Helia]] → [[Mikael's Blessing]] → [[Moonstone Renewer]] | 10 | 3% | 100% |
-| Core : [[Shurelya's Battlesong]] → [[Moonstone Renewer]] → [[Echoes of Helia]] | 10 | 3% | 60% |
-| Bottes : [[Ionian Boots of Lucidity]] | 340 | 90% | 46% |
-| Bottes : [[Boots of Swiftness]] | 8 | 2% | 25% |
-| Bottes : [[Mercury's Treads]] | 5 | 1% | 80% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 174 | 46% | 45% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Oracle Lens]] | 93 | 25% | 50% |
-| Sorts : Flash + Heal | 342 | 91% | 46% |
-| Sorts : Exhaust + Flash | 22 | 6% | 36% |
-| Compétences : E>Q>W (QEWQQREEEERQQ) | 203 | 54% | 48% |
-| Compétences : Q>E>W (QEWQQRQEQEREEW) | 128 | 34% | 46% |
-| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Gathering Storm]] / [[Font of Life]] · [[Revitalize]] · Ability Haste, Adaptive Force, Health | 56 | 15% | 43% |
-| Runes : [[Summon Aery]] · [[Nimbus Cloak]] · [[Transcendence]] · [[Scorch]] / [[Font of Life]] · [[Revitalize]] · Ability Haste, Adaptive Force, Health | 15 | 4% | 60% |
-
-**Objets les plus achetés** : [[Echoes of Helia]] 60% (47% V) · [[Moonstone Renewer]] 56% (53% V) · [[Mikael's Blessing]] 23% (55% V) · [[Shurelya's Battlesong]] 23% (39% V) · [[Redemption]] 16% (48% V) · [[Dawncore]] 6% (48% V) · [[Knight's Vow]] 6% (52% V) · [[Ardent Censer]] 6% (52% V) · [[Staff of Flowing Water]] 4% (59% V) · [[Malignance]] 4% (56% V) · [[Locket of the Iron Solari]] 2% (67% V) · [[Morellonomicon]] 1% (60% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Redemption]] si ≥ 2 assassins ennemis : vs burst, 34 parties, 44% V, ×1.6 plus souvent
-
-**Face à (même poste)** : [[Nautilus]] 40% (42) · [[Lulu]] 22% (27) · [[Thresh]] 62% (24) · [[Nami]] 48% (21) · [[Bard]] 47% (19) · [[Leona]] 60% (15) · [[Janna]] 31% (13) · [[Seraphine]] 38% (13) · [[Blitzcrank]] 42% (12) · [[Alistar]] 42% (12)
+- [[Karma Support]] : 377 parties · 46% de victoires · 1er objet [[Echoes of Helia]]
 
 ## Conseils
 **Avec :**

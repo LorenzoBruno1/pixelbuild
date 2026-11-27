@@ -13,11 +13,11 @@ difficulty: 5
 ---
 # Tahm Kench, The River King
 
-Classes : [[Tank]] · [[Support]]
+Classes : [[Classe Tank]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 146 apparitions : **76% de dégâts magiques**, soins 436/min, contrôle 1.4 s/min, encaisse 2845/min.
-Tags : #AP · #Healer · #HeavyCC · #Tank
+Profils : [[Profil AP]] · [[Profil Healer]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -107,64 +107,8 @@ Ally Champions: Are devoured for up to {{ allyduration }} seconds and are grante
 ## Builds observés (haut niveau)
 Source : 97 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Support : 71 parties · 48% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Heartsteel]] | 49 | 69% | 51% |
-| 1er objet : [[Locket of the Iron Solari]] | 8 | 11% | 25% |
-| 1er objet : [[Knight's Vow]] | 6 | 8% | 50% |
-| Core : [[Heartsteel]] → [[Protoplasm Harness]] → [[Knight's Vow]] | 3 | 4% | 100% |
-| Core : [[Heartsteel]] → [[Thornmail]] → [[Randuin's Omen]] | 2 | 3% | 100% |
-| Core : [[Heartsteel]] → [[Unending Despair]] → [[Dusk and Dawn]] | 2 | 3% | 100% |
-| Bottes : [[Mercury's Treads]] | 29 | 41% | 48% |
-| Bottes : [[Plated Steelcaps]] | 20 | 28% | 60% |
-| Bottes : [[Boots of Swiftness]] | 14 | 20% | 50% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 30 | 42% | 57% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 26 | 37% | 50% |
-| Sorts : Flash + Ignite | 27 | 38% | 41% |
-| Sorts : Exhaust + Flash | 25 | 35% | 60% |
-| Compétences : Q>W>E (QWEQQRQWQWRW) | 52 | 73% | 52% |
-| Compétences : Q>E>W (QEWQQRQEQWR) | 9 | 13% | 44% |
-| Runes : [[Grasp of the Undying]] · [[Shield Bash]] · [[Second Wind]] · [[Unflinching]] / [[Triumph]] · [[Legend Alacrity]] · Adaptive Force, Adaptive Force, Tenacity & Slow Resist | 20 | 28% | 55% |
-| Runes : [[Grasp of the Undying]] · [[Shield Bash]] · [[Second Wind]] · [[Unflinching]] / [[Legend Alacrity]] · [[Triumph]] · Attack Speed, Health Scaling, Health Scaling | 12 | 17% | 17% |
-
-**Objets les plus achetés** : [[Heartsteel]] 70% (52% V) · [[Thornmail]] 27% (47% V) · [[Knight's Vow]] 16% (64% V) · [[Locket of the Iron Solari]] 14% (30% V) · [[Protoplasm Harness]] 13% (56% V) · [[Dusk and Dawn]] 10% (71% V) · [[Randuin's Omen]] 8% (67% V) · [[Unending Despair]] 8% (83% V) · [[Spirit Visage]] 7% (20% V) · [[Warmog's Armor]] 4% (100% V) · [[Mikael's Blessing]] 3% (50% V) · [[Bandlepipes]] 3% (50% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Knight's Vow]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 62% V, ×1.8 plus souvent, **acheté en 1er**
-- [[Knight's Vow]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 62% V, ×1.7 plus souvent
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 15 parties, 73% V
-- [[Boots of Swiftness]] si ≥ 2 tanks ennemis : vs tanks, 10 parties, 50% V
-
-**Face à (même poste)** : [[Leona]] 75% (4) · [[Rakan]] 75% (4) · [[Thresh]] 25% (4) · [[Lux]] 75% (4) · [[Taric]] 50% (4) · [[Blitzcrank]] 25% (4) · [[Pyke]] 0% (3) · [[Karma]] 33% (3) · [[Nautilus]] 100% (3) · [[Alistar]] 33% (3)
-
-### Top : 26 parties · 42% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Heartsteel]] | 21 | 81% | 43% |
-| 1er objet : [[Dusk and Dawn]] | 2 | 8% | 50% |
-| 1er objet : [[Thornmail]] | 1 | 4% | 0% |
-| Core : [[Heartsteel]] → [[Dusk and Dawn]] → [[Riftmaker]] | 2 | 8% | 100% |
-| Core : [[Heartsteel]] → [[Dusk and Dawn]] → [[Spirit Visage]] | 2 | 8% | 50% |
-| Core : [[Thornmail]] → [[Dusk and Dawn]] → [[Spirit Visage]] | 1 | 4% | 0% |
-| Bottes : [[Mercury's Treads]] | 17 | 65% | 41% |
-| Bottes : [[Plated Steelcaps]] | 7 | 27% | 43% |
-| Bottes : [[Boots of Swiftness]] | 1 | 4% | 100% |
-| Départ : [[Doran's Helm]] + [[Health Potion]] | 10 | 38% | 30% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] | 7 | 27% | 43% |
-| Sorts : Exhaust + Flash | 8 | 31% | 50% |
-| Sorts : Flash + Ignite | 8 | 31% | 25% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEERE) | 23 | 88% | 48% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 3 | 12% | 0% |
-| Runes : [[Grasp of the Undying]] · [[Shield Bash]] · [[Bone Plating]] · [[Unflinching]] / [[Triumph]] · [[Legend Alacrity]] · Adaptive Force, Adaptive Force, Tenacity & Slow Resist | 7 | 27% | 43% |
-| Runes : [[Grasp of the Undying]] · [[Shield Bash]] · [[Second Wind]] · [[Unflinching]] / [[Legend Alacrity]] · [[Triumph]] · Attack Speed, Health Scaling, Health Scaling | 5 | 19% | 60% |
-
-**Objets les plus achetés** : [[Heartsteel]] 88% (48% V) · [[Dusk and Dawn]] 58% (47% V) · [[Thornmail]] 15% (0% V) · [[Spirit Visage]] 12% (33% V) · [[Riftmaker]] 12% (100% V) · [[Unending Despair]] 8% (100% V) · [[Hollow Radiance]] 8% (0% V) · [[Frozen Heart]] 4% (0% V) · [[Randuin's Omen]] 4% (0% V) · [[Sunfire Aegis]] 4% (100% V) · [[Imperial Mandate]] 4% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Mercury's Treads]] si ≥ 2 tanks ennemis : vs tanks, 12 parties, 33% V
-
-**Face à (même poste)** : [[Sett]] 33% (3)
+- [[Tahm Kench Support]] : 71 parties · 48% de victoires · 1er objet [[Heartsteel]]
+- [[Tahm Kench Top]] : 26 parties · 42% de victoires · 1er objet [[Heartsteel]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

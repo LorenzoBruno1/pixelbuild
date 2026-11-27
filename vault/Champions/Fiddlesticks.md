@@ -13,11 +13,11 @@ difficulty: 9
 ---
 # Fiddlesticks, the Ancient Fear
 
-Classes : [[Mage]] · [[Support]]
+Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 167 apparitions : **98% de dégâts magiques**, soins 471/min, contrôle 1.8 s/min, encaisse 1540/min.
-Tags : #AP · #Healer · #HeavyCC
+Profils : [[Profil AP]] · [[Profil Healer]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -97,60 +97,8 @@ A murder of crows flock wildly around Fiddlesticks, dealing damage per second to
 ## Builds observés (haut niveau)
 Source : 100 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Jungle : 85 parties · 59% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Hextech Rocketbelt]] | 36 | 42% | 61% |
-| 1er objet : [[Stormsurge]] | 20 | 24% | 50% |
-| 1er objet : [[Malignance]] | 14 | 16% | 43% |
-| Core : [[Hextech Rocketbelt]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 9 | 11% | 78% |
-| Core : [[Stormsurge]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 7 | 8% | 57% |
-| Core : [[Hextech Rocketbelt]] → [[Malignance]] → [[Zhonya's Hourglass]] | 4 | 5% | 25% |
-| Bottes : [[Sorcerer's Shoes]] | 82 | 96% | 57% |
-| Bottes : [[Ionian Boots of Lucidity]] | 2 | 2% | 100% |
-| Départ : [[Gustwalker Hatchling]] | 64 | 75% | 62% |
-| Départ : [[Scorchclaw Pup]] | 13 | 15% | 54% |
-| Sorts : Flash + Smite | 85 | 100% | 59% |
-| Compétences : W>Q>E (WEWQWRWQWQRQQEEREE) | 83 | 98% | 59% |
-| Compétences : W>E>Q (WQEWWRWEWERQEQ) | 1 | 1% | 100% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Axiom Arcanist]] · [[Absolute Focus]] · Adaptive Force, Adaptive Force, Health | 25 | 29% | 64% |
-| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Axiom Arcanist]] · [[Absolute Focus]] · Adaptive Force, Adaptive Force, Health Scaling | 17 | 20% | 53% |
-
-**Objets les plus achetés** : [[Zhonya's Hourglass]] 51% (65% V) · [[Shadowflame]] 49% (67% V) · [[Hextech Rocketbelt]] 45% (63% V) · [[Malignance]] 25% (38% V) · [[Stormsurge]] 25% (52% V) · [[Void Staff]] 21% (72% V) · [[Liandry's Torment]] 11% (89% V) · [[Banshee's Veil]] 8% (71% V) · [[Cryptbloom]] 7% (83% V) · [[Rabadon's Deathcap]] 6% (60% V) · [[Abyssal Mask]] 1% (100% V) · [[Bloodletter's Curse]] 1% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Liandry's Torment]] si ≥ 2 healers ennemis : Anti-heal, 8 parties, 100% V, ×14.7 plus souvent, **acheté en 1er**
-- [[Void Staff]] si ≥ 2 assassins ennemis : vs burst, 13 parties, 69% V, ×2.8 plus souvent
-- [[Stormsurge]] si ≥ 2 assassins ennemis : vs burst, 14 parties, 50% V, ×2.1 plus souvent, **acheté en 1er**
-- [[Malignance]] si ≥ 3 AP ennemis : vs magic damage, 12 parties, 33% V, ×1.6 plus souvent, **acheté en 1er**
-- [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 26 parties, 69% V, ×1.6 plus souvent
-- [[Void Staff]] si ≥ 3 AP ennemis : vs magic damage, 10 parties, 80% V, ×1.5 plus souvent
-
-**Face à (même poste)** : [[Zyra]] 50% (6) · [[Jarvan IV]] 67% (6) · [[Naafiri]] 50% (4) · [[Viego]] 50% (4) · [[Zac]] 25% (4) · [[Lee Sin]] 75% (4) · [[Cho'Gath]] 33% (3) · [[Kha'Zix]] 100% (3) · [[Talon]] 67% (3) · [[Qiyana]] 67% (3)
-
-### Support : 15 parties · 33% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Malignance]] | 6 | 40% | 50% |
-| 1er objet : [[Dead Man's Plate]] | 3 | 20% | 33% |
-| 1er objet : [[Hextech Rocketbelt]] | 2 | 13% | 50% |
-| Core : [[Locket of the Iron Solari]] → [[Zhonya's Hourglass]] → [[Dead Man's Plate]] | 1 | 7% | 0% |
-| Core : [[Shurelya's Battlesong]] → [[Banshee's Veil]] → [[Zhonya's Hourglass]] | 1 | 7% | 0% |
-| Bottes : [[Boots of Swiftness]] | 7 | 47% | 29% |
-| Bottes : [[Sorcerer's Shoes]] | 3 | 20% | 67% |
-| Bottes : [[Ionian Boots of Lucidity]] | 2 | 13% | 50% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 13 | 87% | 23% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Health Potion]] | 1 | 7% | 100% |
-| Sorts : Flash + Heal | 8 | 53% | 38% |
-| Sorts : Flash + Ignite | 6 | 40% | 33% |
-| Compétences : Q>W>E (EQWQQRQWQWR) | 8 | 53% | 25% |
-| Compétences : Q>E>W (EQWQQRQEQWREE) | 2 | 13% | 0% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 3 | 20% | 0% |
-| Runes : [[Arcane Comet]] · [[Nimbus Cloak]] · [[Celerity]] · [[Scorch]] / [[Grisly Mementos]] · [[Relentless Hunter]] · Ability Haste, Move Speed, Health | 2 | 13% | 50% |
-
-**Objets les plus achetés** : [[Malignance]] 47% (43% V) · [[Dead Man's Plate]] 27% (25% V) · [[Zhonya's Hourglass]] 27% (25% V) · [[Hextech Rocketbelt]] 20% (33% V) · [[Bandlepipes]] 7% (0% V) · [[Locket of the Iron Solari]] 7% (0% V) · [[Cryptbloom]] 7% (0% V) · [[Void Staff]] 7% (0% V) · [[Zeke's Convergence]] 7% (0% V) · [[Knight's Vow]] 7% (0% V) · [[Liandry's Torment]] 7% (100% V) · [[Shurelya's Battlesong]] 7% (0% V)
-
-**Face à (même poste)** : [[Janna]] 33% (3)
+- [[Fiddlesticks Jungle]] : 85 parties · 59% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Fiddlesticks Support]] : 15 parties · 33% de victoires · 1er objet [[Malignance]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

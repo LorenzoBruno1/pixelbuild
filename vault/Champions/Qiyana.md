@@ -13,11 +13,11 @@ difficulty: 8
 ---
 # Qiyana, Empress of the Elements
 
-Classes : [[Assassin]]
+Classes : [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 710 apparitions : **8% de dégâts magiques**, soins 261/min, contrôle 0.7 s/min, encaisse 1380/min.
-Tags : #AD · #Assassin
+Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -103,86 +103,9 @@ Any river or brush the shockwave passes through also explode after a delay for t
 ## Builds observés (haut niveau)
 Source : 500 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Jungle : 377 parties · 49% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Voltaic Cyclosword]] | 213 | 56% | 53% |
-| 1er objet : [[Bastionbreaker]] | 66 | 18% | 41% |
-| 1er objet : [[Umbral Glaive]] | 43 | 11% | 46% |
-| Core : [[Voltaic Cyclosword]] → [[Bastionbreaker]] → [[Edge of Night]] | 75 | 20% | 57% |
-| Core : [[Voltaic Cyclosword]] → [[Bastionbreaker]] → [[Serpent's Fang]] | 27 | 7% | 59% |
-| Core : [[Voltaic Cyclosword]] → [[Bastionbreaker]] → [[Lord Dominik's Regards]] | 26 | 7% | 65% |
-| Bottes : [[Ionian Boots of Lucidity]] | 187 | 50% | 52% |
-| Bottes : [[Mercury's Treads]] | 36 | 10% | 53% |
-| Bottes : [[Plated Steelcaps]] | 12 | 3% | 50% |
-| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 85 | 22% | 56% |
-| Départ : [[Gustwalker Hatchling]] + [[Stealth Ward]] | 63 | 17% | 40% |
-| Sorts : Flash + Smite | 377 | 100% | 49% |
-| Compétences : Q>W>E (QWQEQRQWQWWRWEEERE) | 370 | 98% | 49% |
-| Compétences : Q>E>W (QWQEQRQEQEEREWW) | 4 | 1% | 25% |
-| Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Cosmic Insight]] / [[Sudden Impact]] · [[Treasure Hunter]] · Adaptive Force, Adaptive Force, Health | 121 | 32% | 51% |
-| Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Cosmic Insight]] / [[Sudden Impact]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 70 | 19% | 49% |
-
-**Objets les plus achetés** : [[Voltaic Cyclosword]] 92% (48% V) · [[Bastionbreaker]] 72% (51% V) · [[Edge of Night]] 48% (56% V) · [[Lord Dominik's Regards]] 30% (52% V) · [[Serpent's Fang]] 27% (46% V) · [[Serylda's Grudge]] 16% (51% V) · [[Umbral Glaive]] 14% (50% V) · [[Guardian Angel]] 11% (56% V) · [[Profane Hydra]] 8% (58% V) · [[Hubris]] 8% (38% V) · [[Axiom Arc]] 6% (55% V) · [[Mortal Reminder]] 5% (58% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Lord Dominik's Regards]] si ≥ 3 heavy CC ennemis : vs crowd control, 14 parties, 43% V, ×1.5 plus souvent
-- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 8 parties, 62% V
-
-**Face à (même poste)** : [[Lee Sin]] 44% (57) · [[Nidalee]] 33% (21) · [[Jarvan IV]] 55% (20) · [[Rengar]] 42% (19) · [[Sylas]] 41% (17) · [[Vi]] 73% (15) · [[Graves]] 54% (13) · [[Naafiri]] 62% (13) · [[Hecarim]] 27% (11) · [[Talon]] 46% (11)
-
-### Mid : 107 parties · 53% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Profane Hydra]] | 44 | 41% | 46% |
-| 1er objet : [[Hubris]] | 36 | 34% | 64% |
-| 1er objet : [[Voltaic Cyclosword]] | 22 | 21% | 50% |
-| Core : [[Profane Hydra]] → [[Serylda's Grudge]] → [[Voltaic Cyclosword]] | 7 | 6% | 43% |
-| Core : [[Profane Hydra]] → [[Serpent's Fang]] → [[Voltaic Cyclosword]] | 6 | 6% | 67% |
-| Core : [[Hubris]] → [[Serylda's Grudge]] → [[Serpent's Fang]] | 5 | 5% | 60% |
-| Bottes : [[Ionian Boots of Lucidity]] | 62 | 58% | 55% |
-| Bottes : [[Mercury's Treads]] | 20 | 19% | 60% |
-| Bottes : [[Gluttonous Greaves]] | 14 | 13% | 50% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 64 | 60% | 53% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 34 | 32% | 53% |
-| Sorts : Flash + Ignite | 100 | 94% | 55% |
-| Sorts : Flash + Teleport | 5 | 5% | 40% |
-| Compétences : Q>W>E (WQEQQRQWQWRWWE) | 102 | 95% | 55% |
-| Compétences : Q>E>W (WQEQQRQEQEREEWW) | 5 | 5% | 20% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Presence of Mind]] · [[Last Stand]] · Adaptive Force, Adaptive Force, Health | 22 | 21% | 68% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Last Stand]] · [[Presence of Mind]] · Adaptive Force, Adaptive Force, Health Scaling | 17 | 16% | 59% |
-
-**Objets les plus achetés** : [[Profane Hydra]] 63% (51% V) · [[Voltaic Cyclosword]] 60% (53% V) · [[Hubris]] 35% (65% V) · [[Serylda's Grudge]] 33% (51% V) · [[Serpent's Fang]] 31% (58% V) · [[Edge of Night]] 17% (67% V) · [[Lord Dominik's Regards]] 10% (64% V) · [[Death's Dance]] 9% (70% V) · [[Bastionbreaker]] 9% (30% V) · [[Umbral Glaive]] 6% (71% V) · [[Maw of Malmortius]] 3% (67% V) · [[Black Cleaver]] 1% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Serylda's Grudge]] si ≥ 3 AP ennemis : vs magic damage, 17 parties, 53% V, ×1.7 plus souvent
-- [[Mercury's Treads]] si ≥ 2 tanks ennemis : vs tanks, 13 parties, 69% V
-
-**Face à (même poste)** : [[Akali]] 57% (7) · [[Locke]] 50% (6) · [[Ahri]] 50% (6) · [[Akshan]] 80% (5) · [[Yone]] 40% (5) · [[Taliyah]] 50% (4) · [[Syndra]] 100% (4) · [[Fizz]] 100% (3) · [[Orianna]] 67% (3) · [[Twisted Fate]] 33% (3)
-
-### Top : 16 parties · 62% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Hubris]] | 9 | 56% | 67% |
-| 1er objet : [[Profane Hydra]] | 5 | 31% | 40% |
-| 1er objet : [[Voltaic Cyclosword]] | 2 | 12% | 100% |
-| Core : [[Hubris]] → [[Serylda's Grudge]] → [[Profane Hydra]] | 3 | 19% | 100% |
-| Core : [[Profane Hydra]] → [[Serpent's Fang]] → [[Voltaic Cyclosword]] | 1 | 6% | 0% |
-| Core : [[Hubris]] → [[Bastionbreaker]] → [[Voltaic Cyclosword]] | 1 | 6% | 0% |
-| Bottes : [[Ionian Boots of Lucidity]] | 8 | 50% | 62% |
-| Bottes : [[Gluttonous Greaves]] | 3 | 19% | 67% |
-| Bottes : [[Mercury's Treads]] | 2 | 12% | 50% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 8 | 50% | 50% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 6 | 38% | 83% |
-| Sorts : Flash + Ignite | 15 | 94% | 60% |
-| Sorts : Flash + Teleport | 1 | 6% | 100% |
-| Compétences : Q>W>E (WQEQQRQWQWRWWEEREE) | 16 | 100% | 62% |
-| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Alacrity]] · [[Last Stand]] / [[Sudden Impact]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health | 3 | 19% | 67% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Sudden Impact]] · [[Treasure Hunter]] · Adaptive Force, Adaptive Force, Health | 3 | 19% | 100% |
-
-**Objets les plus achetés** : [[Profane Hydra]] 56% (67% V) · [[Voltaic Cyclosword]] 56% (44% V) · [[Hubris]] 56% (67% V) · [[Serylda's Grudge]] 50% (62% V) · [[Serpent's Fang]] 25% (75% V) · [[Bastionbreaker]] 12% (50% V) · [[Maw of Malmortius]] 12% (0% V) · [[Edge of Night]] 12% (50% V) · [[Lord Dominik's Regards]] 12% (50% V) · [[Guardian Angel]] 12% (0% V) · [[Umbral Glaive]] 6% (0% V) · [[Mortal Reminder]] 6% (0% V)
-
-**Face à (même poste)** : [[Yone]] 67% (3)
+- [[Qiyana Jungle]] : 377 parties · 49% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Qiyana Mid]] : 107 parties · 53% de victoires · 1er objet [[Profane Hydra]]
+- [[Qiyana Top]] : 16 parties · 62% de victoires · 1er objet [[Hubris]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

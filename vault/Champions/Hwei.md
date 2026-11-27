@@ -13,11 +13,11 @@ difficulty: 9
 ---
 # Hwei, the Visionary
 
-Classes : [[Mage]] · [[Support]]
+Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 286 apparitions : **96% de dégâts magiques**, soins 90/min, contrôle 1.0 s/min, encaisse 1005/min.
-Tags : #AP
+Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -137,90 +137,9 @@ Upon completion, the vision shatters, dealing {{ damage }} magic damage.{{ spell
 ## Builds observés (haut niveau)
 Source : 169 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Mid : 86 parties · 45% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 76 | 88% | 45% |
-| 1er objet : [[Luden's Echo]] | 5 | 6% | 40% |
-| 1er objet : [[Archangel's Staff]] | 1 | 1% | 100% |
-| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 5 | 6% | 60% |
-| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 4 | 5% | 25% |
-| Core : [[Blackfire Torch]] → [[Shadowflame]] → [[Liandry's Torment]] | 3 | 4% | 67% |
-| Bottes : [[Sorcerer's Shoes]] | 41 | 48% | 51% |
-| Bottes : [[Ionian Boots of Lucidity]] | 29 | 34% | 55% |
-| Bottes : [[Mercury's Treads]] | 8 | 9% | 25% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 49 | 57% | 55% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 35 | 41% | 34% |
-| Sorts : Flash + Teleport | 80 | 93% | 44% |
-| Sorts : Flash + Ghost | 4 | 5% | 100% |
-| Compétences : Q>E>W (QEWQQRQEQEREEW) | 82 | 95% | 46% |
-| Compétences : Q>W>E (QWEQQRQWQW) | 3 | 4% | 33% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cut Down]] · [[Legend Haste]] · Attack Speed, Adaptive Force, Health Scaling | 20 | 23% | 40% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Legend Haste]] · [[Cut Down]] · Attack Speed, Adaptive Force, Health | 7 | 8% | 43% |
-
-**Objets les plus achetés** : [[Blackfire Torch]] 88% (45% V) · [[Shadowflame]] 34% (55% V) · [[Liandry's Torment]] 29% (44% V) · [[Rabadon's Deathcap]] 17% (47% V) · [[Hextech Rocketbelt]] 12% (30% V) · [[Zhonya's Hourglass]] 12% (50% V) · [[Stormsurge]] 9% (25% V) · [[Horizon Focus]] 7% (67% V) · [[Cryptbloom]] 6% (40% V) · [[Luden's Echo]] 6% (40% V) · [[Void Staff]] 5% (25% V) · [[Bloodletter's Curse]] 4% (67% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Hextech Rocketbelt]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 33% V, ×7.1 plus souvent
-- [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 56% V, ×7.1 plus souvent
-- [[Hextech Rocketbelt]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 38% V, ×3.6 plus souvent
-- [[Liandry's Torment]] si ≥ 2 tanks ennemis : vs tanks, 18 parties, 50% V, ×2.5 plus souvent
-- [[Rabadon's Deathcap]] si ≥ 3 AD ennemis : vs physical damage, 10 parties, 60% V, ×1.8 plus souvent
-- [[Shadowflame]] si ≥ 2 assassins ennemis : vs burst, 19 parties, 58% V, ×1.5 plus souvent
-- [[Ionian Boots of Lucidity]] si ≥ 3 AD ennemis : vs physical damage, 19 parties, 63% V
-
-**Face à (même poste)** : [[Ahri]] 62% (8) · [[Viktor]] 33% (6) · [[Mel]] 40% (5) · [[Lissandra]] 20% (5) · [[Locke]] 50% (4) · [[Kassadin]] 0% (4) · [[Sylas]] 50% (4) · [[Akali]] 67% (3) · [[Yasuo]] 67% (3) · [[Syndra]] 0% (3)
-
-### ADC : 69 parties · 54% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 60 | 87% | 55% |
-| 1er objet : [[Luden's Echo]] | 5 | 7% | 40% |
-| 1er objet : [[Archangel's Staff]] | 4 | 6% | 50% |
-| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 3 | 4% | 33% |
-| Core : [[Blackfire Torch]] → [[Cryptbloom]] → [[Echoes of Helia]] | 3 | 4% | 100% |
-| Core : [[Blackfire Torch]] → [[Shadowflame]] → [[Liandry's Torment]] | 2 | 3% | 100% |
-| Bottes : [[Sorcerer's Shoes]] | 37 | 54% | 60% |
-| Bottes : [[Ionian Boots of Lucidity]] | 29 | 42% | 48% |
-| Bottes : [[Plated Steelcaps]] | 1 | 1% | 100% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 38 | 55% | 50% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 30 | 44% | 57% |
-| Sorts : Flash + Teleport | 62 | 90% | 55% |
-| Sorts : Flash + Barrier | 3 | 4% | 67% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 69 | 100% | 54% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cut Down]] · [[Legend Haste]] · Attack Speed, Adaptive Force, Health Scaling | 7 | 10% | 71% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cut Down]] · [[Legend Haste]] · Attack Speed, Adaptive Force, Health Scaling | 5 | 7% | 0% |
-
-**Objets les plus achetés** : [[Blackfire Torch]] 87% (55% V) · [[Liandry's Torment]] 29% (55% V) · [[Shadowflame]] 28% (63% V) · [[Cryptbloom]] 20% (43% V) · [[Zhonya's Hourglass]] 17% (58% V) · [[Stormsurge]] 12% (75% V) · [[Rabadon's Deathcap]] 12% (38% V) · [[Horizon Focus]] 10% (57% V) · [[Hextech Rocketbelt]] 10% (86% V) · [[Archangel's Staff]] 10% (43% V) · [[Luden's Echo]] 7% (40% V) · [[Void Staff]] 7% (80% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Liandry's Torment]] si ≥ 2 tanks ennemis : vs tanks, 13 parties, 54% V, ×2.0 plus souvent
-- [[Shadowflame]] si ≥ 3 AD ennemis : vs physical damage, 11 parties, 64% V, ×1.7 plus souvent
-- [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 17 parties, 53% V
-
-**Face à (même poste)** : [[Jhin]] 44% (9) · [[Sivir]] 100% (7) · [[Corki]] 67% (6) · [[Kalista]] 60% (5) · [[Xayah]] 50% (4) · [[Ezreal]] 75% (4)
-
-### Support : 14 parties · 36% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 11 | 79% | 46% |
-| 1er objet : [[Imperial Mandate]] | 1 | 7% | 0% |
-| 1er objet : [[Luden's Echo]] | 1 | 7% | 0% |
-| Core : [[Blackfire Torch]] → [[Shadowflame]] → [[Bloodletter's Curse]] | 1 | 7% | 100% |
-| Core : [[Blackfire Torch]] → [[Shurelya's Battlesong]] → [[Rylai's Crystal Scepter]] | 1 | 7% | 0% |
-| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 1 | 7% | 0% |
-| Bottes : [[Ionian Boots of Lucidity]] | 9 | 64% | 44% |
-| Bottes : [[Sorcerer's Shoes]] | 4 | 29% | 25% |
-| Bottes : [[Boots of Swiftness]] | 1 | 7% | 0% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 8 | 57% | 62% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 4 | 29% | 0% |
-| Sorts : Flash + Heal | 10 | 71% | 40% |
-| Sorts : Exhaust + Flash | 3 | 21% | 33% |
-| Compétences : Q>E>W (QEWQQRQEQEREEW) | 12 | 86% | 33% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Presence of Mind]] · [[Legend Haste]] · Adaptive Force, Adaptive Force, Health Scaling | 2 | 14% | 0% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Presence of Mind]] · [[Cut Down]] · Adaptive Force, Adaptive Force, Health Scaling | 2 | 14% | 50% |
-
-**Objets les plus achetés** : [[Blackfire Torch]] 79% (46% V) · [[Liandry's Torment]] 21% (67% V) · [[Shadowflame]] 21% (33% V) · [[Imperial Mandate]] 14% (50% V) · [[Morellonomicon]] 14% (0% V) · [[Bloodletter's Curse]] 7% (100% V) · [[Rylai's Crystal Scepter]] 7% (0% V) · [[Shurelya's Battlesong]] 7% (0% V) · [[Zhonya's Hourglass]] 7% (0% V) · [[Horizon Focus]] 7% (0% V) · [[Luden's Echo]] 7% (0% V)
+- [[Hwei Mid]] : 86 parties · 45% de victoires · 1er objet [[Blackfire Torch]]
+- [[Hwei ADC]] : 69 parties · 54% de victoires · 1er objet [[Blackfire Torch]]
+- [[Hwei Support]] : 14 parties · 36% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

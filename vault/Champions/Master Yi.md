@@ -13,11 +13,11 @@ difficulty: 4
 ---
 # Master Yi, the Wuju Bladesman
 
-Classes : [[Fighter]] · [[Assassin]]
+Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 264 apparitions : **3% de dégâts magiques**, soins 329/min, contrôle 0.2 s/min, encaisse 1643/min.
-Tags : #AD · #Assassin
+Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -96,64 +96,8 @@ Active: Master Yi enters a trance, gaining {{ rmsbonus }}% Move Speed, {{ rasbon
 ## Builds observés (haut niveau)
 Source : 151 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Jungle : 137 parties · 49% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Kraken Slayer]] | 123 | 90% | 48% |
-| 1er objet : [[Yun Tal Wildarrows]] | 4 | 3% | 50% |
-| 1er objet : [[The Collector]] | 3 | 2% | 67% |
-| Core : [[Kraken Slayer]] → [[Lord Dominik's Regards]] → [[The Collector]] | 20 | 15% | 50% |
-| Core : [[Kraken Slayer]] → [[Guinsoo's Rageblade]] → [[Death's Dance]] | 10 | 7% | 50% |
-| Core : [[Kraken Slayer]] → [[Blade of The Ruined King]] → [[Death's Dance]] | 9 | 7% | 56% |
-| Bottes : [[Plated Steelcaps]] | 30 | 22% | 53% |
-| Bottes : [[Mercury's Treads]] | 25 | 18% | 68% |
-| Bottes : [[Berserker's Greaves]] | 24 | 18% | 42% |
-| Départ : [[Gustwalker Hatchling]] | 37 | 27% | 43% |
-| Départ : [[Gustwalker Hatchling]] + [[Stealth Ward]] | 17 | 12% | 41% |
-| Sorts : Flash + Smite | 128 | 93% | 49% |
-| Sorts : Ghost + Smite | 8 | 6% | 50% |
-| Compétences : Q>E>W (QEWQQRQEQEREE) | 128 | 93% | 49% |
-| Compétences : E>Q>W (QEWEEREQQERQQWWRWW) | 5 | 4% | 40% |
-| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Legend Alacrity]] · [[Triumph]] · Attack Speed, Adaptive Force, Health Scaling | 19 | 14% | 58% |
-| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Ultimate Hunter]] / [[Triumph]] · [[Coup de Grace]] · Adaptive Force, Adaptive Force, Health | 9 | 7% | 44% |
-
-**Objets les plus achetés** : [[Kraken Slayer]] 91% (48% V) · [[The Collector]] 37% (47% V) · [[Guinsoo's Rageblade]] 34% (53% V) · [[Death's Dance]] 28% (63% V) · [[Blade of The Ruined King]] 26% (46% V) · [[Lord Dominik's Regards]] 21% (59% V) · [[Immortal Shieldbow]] 11% (67% V) · [[Experimental Hexplate]] 9% (83% V) · [[Terminus]] 7% (70% V) · [[Guardian Angel]] 7% (80% V) · [[Endless Hunger]] 7% (89% V) · [[Infinity Edge]] 6% (62% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Immortal Shieldbow]] si ≥ 3 AD ennemis : vs physical damage, 11 parties, 64% V, ×2.4 plus souvent
-- [[Guinsoo's Rageblade]] si ≥ 2 tanks ennemis : vs tanks, 31 parties, 58% V, ×1.7 plus souvent
-- [[Blade of The Ruined King]] si ≥ 2 assassins ennemis : vs burst, 19 parties, 47% V, ×1.6 plus souvent
-- [[Gluttonous Greaves]] si ≥ 2 tanks ennemis : vs tanks, 14 parties, 79% V
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 14 parties, 50% V
-- [[Berserker's Greaves]] si ≥ 3 AP ennemis : vs magic damage, 13 parties, 38% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 20 parties, 65% V
-- [[Plated Steelcaps]] si ≥ 2 tanks ennemis : vs tanks, 20 parties, 55% V
-- [[Gluttonous Greaves]] si ≥ 3 AD ennemis : vs physical damage, 12 parties, 75% V
-
-**Face à (même poste)** : [[Hecarim]] 67% (9) · [[Graves]] 86% (7) · [[Nidalee]] 17% (6) · [[Lee Sin]] 67% (6) · [[Vi]] 33% (6) · [[Talon]] 0% (6) · [[Qiyana]] 67% (6) · [[Kha'Zix]] 80% (5) · [[Kindred]] 40% (5) · [[Naafiri]] 20% (5)
-
-### Top : 14 parties · 43% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Kraken Slayer]] | 4 | 29% | 25% |
-| 1er objet : [[Titanic Hydra]] | 4 | 29% | 50% |
-| 1er objet : [[Blade of The Ruined King]] | 3 | 21% | 67% |
-| Core : [[Blade of The Ruined King]] → [[Guinsoo's Rageblade]] → [[Kraken Slayer]] | 2 | 14% | 50% |
-| Core : [[Titanic Hydra]] → [[Experimental Hexplate]] → [[Maw of Malmortius]] | 2 | 14% | 100% |
-| Core : [[Kraken Slayer]] → [[Guinsoo's Rageblade]] → [[Titanic Hydra]] | 1 | 7% | 100% |
-| Bottes : [[Plated Steelcaps]] | 4 | 29% | 50% |
-| Bottes : [[Mercury's Treads]] | 4 | 29% | 50% |
-| Bottes : [[Gluttonous Greaves]] | 2 | 14% | 50% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 5 | 36% | 20% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 4 | 29% | 75% |
-| Sorts : Flash + Ignite | 12 | 86% | 50% |
-| Sorts : Exhaust + Ignite | 1 | 7% | 0% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 8 | 57% | 50% |
-| Compétences : E>Q>W (QEWEEREQEQRQQWWRWW) | 4 | 29% | 0% |
-| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Triumph]] · [[Legend Alacrity]] · Attack Speed, Adaptive Force, Health Scaling | 2 | 14% | 100% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Overgrowth]] · [[Bone Plating]] · Attack Speed, Adaptive Force, Health | 2 | 14% | 100% |
-
-**Objets les plus achetés** : [[Kraken Slayer]] 50% (43% V) · [[Titanic Hydra]] 50% (43% V) · [[Guinsoo's Rageblade]] 36% (40% V) · [[Death's Dance]] 29% (25% V) · [[Blade of The Ruined King]] 21% (67% V) · [[Experimental Hexplate]] 21% (67% V) · [[Terminus]] 14% (0% V) · [[The Collector]] 14% (0% V) · [[Maw of Malmortius]] 14% (100% V) · [[Ravenous Hydra]] 7% (0% V) · [[Serpent's Fang]] 7% (0% V) · [[Infinity Edge]] 7% (0% V)
+- [[Master Yi Jungle]] : 137 parties · 49% de victoires · 1er objet [[Kraken Slayer]]
+- [[Master Yi Top]] : 14 parties · 43% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

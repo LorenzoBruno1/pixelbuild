@@ -13,11 +13,11 @@ difficulty: 5
 ---
 # Cho'Gath, the Terror of the Void
 
-Classes : [[Tank]] · [[Mage]]
+Classes : [[Classe Tank]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 479 apparitions : **74% de dégâts magiques**, soins 413/min, contrôle 2.1 s/min, encaisse 2707/min.
-Tags : #AP · #Healer · #HeavyCC · #Tank
+Profils : [[Profil AP]] · [[Profil Healer]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -93,92 +93,9 @@ Devours an enemy unit, dealing a high amount of true damage. If the target is ki
 ## Builds observés (haut niveau)
 Source : 287 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Jungle : 190 parties · 46% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Heartsteel]] | 112 | 59% | 43% |
-| 1er objet : [[Hextech Rocketbelt]] | 64 | 34% | 50% |
-| 1er objet : [[Dead Man's Plate]] | 8 | 4% | 62% |
-| Core : [[Heartsteel]] → [[Dead Man's Plate]] → [[Force of Nature]] | 22 | 12% | 46% |
-| Core : [[Hextech Rocketbelt]] → [[Dead Man's Plate]] → [[Riftmaker]] | 8 | 4% | 50% |
-| Core : [[Hextech Rocketbelt]] → [[Dead Man's Plate]] → [[Force of Nature]] | 8 | 4% | 75% |
-| Bottes : [[Boots of Swiftness]] | 106 | 56% | 44% |
-| Bottes : [[Plated Steelcaps]] | 41 | 22% | 46% |
-| Bottes : [[Mercury's Treads]] | 35 | 18% | 54% |
-| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 36 | 19% | 36% |
-| Départ : [[Gustwalker Hatchling]] + [[Stealth Ward]] | 26 | 14% | 54% |
-| Sorts : Flash + Smite | 190 | 100% | 46% |
-| Compétences : E>W>Q (EQEWEREWEWRWWQQRQQ) | 121 | 64% | 50% |
-| Compétences : E>Q>W (EQEWEREQEQRQQWWRW) | 65 | 34% | 42% |
-| Runes : [[Hail of Blades]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Axiom Arcanist]] · [[Celerity]] · Adaptive Force, Move Speed, Health Scaling | 55 | 29% | 36% |
-| Runes : [[Hail of Blades]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Approach Velocity]] · [[Magical Footwear]] · Attack Speed, Move Speed, Health Scaling | 31 | 16% | 36% |
-
-**Objets les plus achetés** : [[Dead Man's Plate]] 65% (48% V) · [[Heartsteel]] 63% (42% V) · [[Hextech Rocketbelt]] 38% (48% V) · [[Force of Nature]] 30% (50% V) · [[Riftmaker]] 15% (59% V) · [[Randuin's Omen]] 14% (44% V) · [[Thornmail]] 11% (62% V) · [[Kaenic Rookern]] 10% (32% V) · [[Unending Despair]] 10% (44% V) · [[Jak'Sho, The Protean]] 10% (44% V) · [[Protoplasm Harness]] 2% (50% V) · [[Bandlepipes]] 2% (67% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Force of Nature]] si ≥ 3 AP ennemis : vs magic damage, 38 parties, 50% V, ×2.6 plus souvent
-- [[Randuin's Omen]] si ≥ 3 AD ennemis : vs physical damage, 19 parties, 47% V, ×2.1 plus souvent
-- [[Riftmaker]] si ≥ 2 tanks ennemis : vs tanks, 17 parties, 71% V, ×1.7 plus souvent
-- [[Randuin's Omen]] si ≥ 2 assassins ennemis : vs burst, 18 parties, 50% V, ×1.6 plus souvent
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 35 parties, 49% V
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 20 parties, 60% V
-
-**Face à (même poste)** : [[Lee Sin]] 62% (16) · [[Qiyana]] 40% (10) · [[Jarvan IV]] 67% (9) · [[Talon]] 56% (9) · [[Hecarim]] 50% (8) · [[Lillia]] 57% (7) · [[Kha'Zix]] 29% (7) · [[Briar]] 0% (5) · [[Nunu & Willump]] 60% (5) · [[Jayce]] 40% (5)
-
-### Top : 79 parties · 48% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Hextech Rocketbelt]] | 36 | 46% | 50% |
-| 1er objet : [[Heartsteel]] | 28 | 35% | 46% |
-| 1er objet : [[Frozen Heart]] | 2 | 2% | 100% |
-| Core : [[Hextech Rocketbelt]] → [[Dead Man's Plate]] → [[Riftmaker]] | 5 | 6% | 40% |
-| Core : [[Heartsteel]] → [[Thornmail]] → [[Hollow Radiance]] | 2 | 2% | 50% |
-| Core : [[Hextech Rocketbelt]] → [[Dead Man's Plate]] → [[Hollow Radiance]] | 2 | 2% | 50% |
-| Bottes : [[Plated Steelcaps]] | 30 | 38% | 53% |
-| Bottes : [[Boots of Swiftness]] | 23 | 29% | 44% |
-| Bottes : [[Mercury's Treads]] | 19 | 24% | 42% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 33 | 42% | 42% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 29 | 37% | 52% |
-| Sorts : Flash + Teleport | 51 | 65% | 51% |
-| Sorts : Flash + Ignite | 22 | 28% | 46% |
-| Compétences : E>W>Q (QEWEEREWEWRWWQQR) | 35 | 44% | 51% |
-| Compétences : E>Q>W (EQWEEREQEQRQQWWRW) | 26 | 33% | 46% |
-| Runes : [[Hail of Blades]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Axiom Arcanist]] · [[Celerity]] · Adaptive Force, Move Speed, Health Scaling | 23 | 29% | 44% |
-| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Conditioning]] · [[Overgrowth]] / [[Approach Velocity]] · [[Magical Footwear]] · Attack Speed, Health Scaling, Health Scaling | 5 | 6% | 80% |
-
-**Objets les plus achetés** : [[Hextech Rocketbelt]] 51% (48% V) · [[Heartsteel]] 37% (48% V) · [[Riftmaker]] 29% (39% V) · [[Dead Man's Plate]] 27% (48% V) · [[Thornmail]] 18% (50% V) · [[Hollow Radiance]] 13% (60% V) · [[Kaenic Rookern]] 10% (50% V) · [[Randuin's Omen]] 10% (62% V) · [[Unending Despair]] 10% (50% V) · [[Jak'Sho, The Protean]] 10% (38% V) · [[Force of Nature]] 8% (33% V) · [[Frozen Heart]] 5% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Hextech Rocketbelt]] si ≥ 3 AP ennemis : vs magic damage, 23 parties, 44% V, ×1.8 plus souvent, **acheté en 1er**
-- [[Riftmaker]] si ≥ 3 AP ennemis : vs magic damage, 13 parties, 38% V, ×1.7 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 14 parties, 43% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 16 parties, 56% V
-- [[Boots of Swiftness]] si ≥ 3 AD ennemis : vs physical damage, 12 parties, 50% V
-
-**Face à (même poste)** : [[Ambessa]] 40% (5) · [[Ornn]] 25% (4) · [[Jayce]] 0% (4) · [[Yone]] 33% (3) · [[Gwen]] 67% (3) · [[Zaahen]] 100% (3) · [[Mordekaiser]] 67% (3) · [[Irelia]] 0% (3) · [[Darius]] 67% (3) · [[Shen]] 33% (3)
-
-### Mid : 18 parties · 56% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Hextech Rocketbelt]] | 13 | 72% | 62% |
-| 1er objet : [[Heartsteel]] | 4 | 22% | 50% |
-| 1er objet : [[Riftmaker]] | 1 | 6% | 0% |
-| Core : [[Hextech Rocketbelt]] → [[Dead Man's Plate]] → [[Riftmaker]] | 3 | 17% | 33% |
-| Core : [[Hextech Rocketbelt]] → [[Dead Man's Plate]] → [[Jak'Sho, The Protean]] | 2 | 11% | 100% |
-| Core : [[Heartsteel]] → [[Dead Man's Plate]] → [[Force of Nature]] | 1 | 6% | 100% |
-| Bottes : [[Boots of Swiftness]] | 8 | 44% | 62% |
-| Bottes : [[Mercury's Treads]] | 5 | 28% | 40% |
-| Bottes : [[Plated Steelcaps]] | 2 | 11% | 100% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 11 | 61% | 64% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 4 | 22% | 50% |
-| Sorts : Flash + Ignite | 9 | 50% | 44% |
-| Sorts : Flash + Ghost | 6 | 33% | 67% |
-| Compétences : E>W>Q (QEQWEREEEWRWWW) | 8 | 44% | 38% |
-| Compétences : Q>W>E (QEWQQRQWQWRWWEE) | 4 | 22% | 50% |
-| Runes : [[Hail of Blades]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Axiom Arcanist]] · [[Celerity]] · Adaptive Force, Move Speed, Health Scaling | 7 | 39% | 43% |
-| Runes : [[Hail of Blades]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Approach Velocity]] · [[Magical Footwear]] · Adaptive Force, Adaptive Force, Health Scaling | 4 | 22% | 75% |
-
-**Objets les plus achetés** : [[Hextech Rocketbelt]] 78% (57% V) · [[Riftmaker]] 56% (70% V) · [[Dead Man's Plate]] 39% (57% V) · [[Heartsteel]] 22% (50% V) · [[Hollow Radiance]] 17% (67% V) · [[Force of Nature]] 11% (50% V) · [[Jak'Sho, The Protean]] 11% (100% V) · [[Randuin's Omen]] 11% (50% V) · [[Thornmail]] 6% (100% V) · [[Dusk and Dawn]] 6% (100% V) · [[Unending Despair]] 6% (0% V) · [[Stormsurge]] 6% (0% V)
+- [[Cho'Gath Jungle]] : 190 parties · 46% de victoires · 1er objet [[Heartsteel]]
+- [[Cho'Gath Top]] : 79 parties · 48% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Cho'Gath Mid]] : 18 parties · 56% de victoires · 1er objet [[Hextech Rocketbelt]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

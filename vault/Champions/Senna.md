@@ -13,11 +13,11 @@ difficulty: 7
 ---
 # Senna, the Redeemer
 
-Classes : [[Support]] · [[Marksman]]
+Classes : [[Classe Support]] · [[Classe Marksman]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 290 apparitions : **9% de dégâts magiques**, soins 585/min, contrôle 1.4 s/min, encaisse 1110/min.
-Tags : #AD · #Healer · #HeavyCC
+Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -101,57 +101,8 @@ Senna calls upon the relic stones of fallen Sentinels, splitting her relic canno
 ## Builds observés (haut niveau)
 Source : 168 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Support : 157 parties · 53% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Black Cleaver]] | 114 | 73% | 54% |
-| 1er objet : [[Statikk Shiv]] | 15 | 10% | 53% |
-| 1er objet : [[Serpent's Fang]] | 6 | 4% | 83% |
-| Core : [[Black Cleaver]] → [[Statikk Shiv]] → [[Rapid Firecannon]] | 10 | 6% | 60% |
-| Core : [[Black Cleaver]] → [[Infinity Edge]] → [[Rapid Firecannon]] | 8 | 5% | 38% |
-| Core : [[Black Cleaver]] → [[Infinity Edge]] → [[Statikk Shiv]] | 5 | 3% | 80% |
-| Bottes : [[Boots of Swiftness]] | 130 | 83% | 56% |
-| Bottes : [[Plated Steelcaps]] | 10 | 6% | 40% |
-| Bottes : [[Berserker's Greaves]] | 3 | 2% | 67% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 99 | 63% | 54% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 28 | 18% | 54% |
-| Sorts : Flash + Heal | 138 | 88% | 51% |
-| Sorts : Exhaust + Flash | 12 | 8% | 50% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWE) | 146 | 93% | 56% |
-| Compétences : Q>E>W (QWEQQRQEQEREEWW) | 2 | 1% | 50% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Gathering Storm]] / [[Magical Footwear]] · [[Jack Of All Trades]] · Attack Speed, Adaptive Force, Health | 17 | 11% | 53% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Gathering Storm]] / [[Jack Of All Trades]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health | 17 | 11% | 35% |
-
-**Objets les plus achetés** : [[Black Cleaver]] 81% (55% V) · [[Statikk Shiv]] 38% (60% V) · [[Rapid Firecannon]] 27% (57% V) · [[Infinity Edge]] 15% (50% V) · [[Hexoptics C44]] 12% (72% V) · [[Serpent's Fang]] 10% (62% V) · [[Chempunk Chainsword]] 8% (92% V) · [[Edge of Night]] 7% (64% V) · [[Phantom Dancer]] 4% (50% V) · [[Mortal Reminder]] 2% (25% V) · [[Echoes of Helia]] 2% (25% V) · [[Youmuu's Ghostblade]] 2% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Chempunk Chainsword]] si ≥ 2 healers ennemis : Anti-heal, 10 parties, 90% V, ×6.4 plus souvent
-- [[Infinity Edge]] si ≥ 3 AD ennemis : vs physical damage, 16 parties, 44% V, ×2.2 plus souvent
-
-**Face à (même poste)** : [[Nautilus]] 38% (16) · [[Bard]] 50% (10) · [[Alistar]] 50% (10) · [[Sona]] 30% (10) · [[Thresh]] 56% (9) · [[Lulu]] 44% (9) · [[Rakan]] 50% (8) · [[Karma]] 71% (7) · [[Nami]] 57% (7) · [[Rell]] 33% (6)
-
-### ADC : 11 parties · 27% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Statikk Shiv]] | 9 | 82% | 33% |
-| 1er objet : [[Blade of The Ruined King]] | 1 | 9% | 0% |
-| 1er objet : [[Dusk and Dawn]] | 1 | 9% | 0% |
-| Core : [[Statikk Shiv]] → [[Phantom Dancer]] → [[Black Cleaver]] | 3 | 27% | 33% |
-| Core : [[Statikk Shiv]] → [[Manamune]] → [[Black Cleaver]] | 3 | 27% | 67% |
-| Core : [[Statikk Shiv]] → [[Hexoptics C44]] → [[Lord Dominik's Regards]] | 1 | 9% | 0% |
-| Bottes : [[Boots of Swiftness]] | 9 | 82% | 22% |
-| Bottes : [[Plated Steelcaps]] | 2 | 18% | 50% |
-| Départ : [[Doran's Helm]] + [[Health Potion]] | 4 | 36% | 25% |
-| Départ : [[Doran's Helm]] + [[Health Potion]] + [[Stealth Ward]] | 3 | 27% | 33% |
-| Sorts : Flash + Barrier | 9 | 82% | 33% |
-| Sorts : Exhaust + Flash | 2 | 18% | 0% |
-| Compétences : Q>W>E (QWEQQRQWQWRWW) | 11 | 100% | 27% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Gathering Storm]] / [[Jack Of All Trades]] · [[Magical Footwear]] · Adaptive Force, Move Speed, Health Scaling | 2 | 18% | 50% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Gathering Storm]] / [[Magical Footwear]] · [[Jack Of All Trades]] · Adaptive Force, Move Speed, Health Scaling | 2 | 18% | 50% |
-
-**Objets les plus achetés** : [[Statikk Shiv]] 91% (30% V) · [[Black Cleaver]] 64% (43% V) · [[Hexoptics C44]] 46% (0% V) · [[Phantom Dancer]] 27% (33% V) · [[Manamune]] 27% (67% V) · [[Infinity Edge]] 18% (0% V) · [[Rapid Firecannon]] 18% (100% V) · [[Lord Dominik's Regards]] 9% (0% V) · [[Blade of The Ruined King]] 9% (0% V) · [[Mortal Reminder]] 9% (0% V) · [[Zhonya's Hourglass]] 9% (100% V) · [[Guardian Angel]] 9% (100% V)
-
-**Face à (même poste)** : [[Ezreal]] 33% (3)
+- [[Senna Support]] : 157 parties · 53% de victoires · 1er objet [[Black Cleaver]]
+- [[Senna ADC]] : 11 parties · 27% de victoires · 1er objet [[Statikk Shiv]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

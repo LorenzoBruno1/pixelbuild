@@ -13,11 +13,11 @@ difficulty: 5
 ---
 # Mel, the Soul's Reflection
 
-Classes : [[Mage]] · [[Support]]
+Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 248 apparitions : **93% de dégâts magiques**, soins 90/min, contrôle 1.1 s/min, encaisse 1143/min.
-Tags : #AP
+Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -116,66 +116,8 @@ Can only be cast when an enemy champion is affected by Overwhelm.{{ spellmodifie
 ## Builds observés (haut niveau)
 Source : 141 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### ADC : 87 parties · 46% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Archangel's Staff]] | 50 | 57% | 62% |
-| 1er objet : [[Blackfire Torch]] | 25 | 29% | 24% |
-| 1er objet : [[Luden's Echo]] | 11 | 13% | 27% |
-| Core : [[Archangel's Staff]] → [[Horizon Focus]] → [[Cosmic Drive]] | 17 | 20% | 59% |
-| Core : [[Archangel's Staff]] → [[Cryptbloom]] → [[Cosmic Drive]] | 16 | 18% | 75% |
-| Core : [[Luden's Echo]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 6 | 7% | 33% |
-| Bottes : [[Ionian Boots of Lucidity]] | 56 | 64% | 50% |
-| Bottes : [[Sorcerer's Shoes]] | 24 | 28% | 33% |
-| Bottes : [[Boots of Swiftness]] | 5 | 6% | 60% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 50 | 57% | 44% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 34 | 39% | 50% |
-| Sorts : Flash + Teleport | 73 | 84% | 44% |
-| Sorts : Flash + Ghost | 7 | 8% | 43% |
-| Compétences : Q>E>W (QEWQQRQEQEREEW) | 87 | 100% | 46% |
-| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Cut Down]] / [[Manaflow Band]] · [[Transcendence]] · Ability Haste, Adaptive Force, Health | 10 | 12% | 60% |
-| Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Jack Of All Trades]] / [[Manaflow Band]] · [[Transcendence]] · Ability Haste, Adaptive Force, Health | 6 | 7% | 33% |
-
-**Objets les plus achetés** : [[Cosmic Drive]] 62% (61% V) · [[Archangel's Staff]] 60% (60% V) · [[Rabadon's Deathcap]] 44% (53% V) · [[Cryptbloom]] 42% (62% V) · [[Blackfire Torch]] 29% (24% V) · [[Horizon Focus]] 29% (52% V) · [[Shadowflame]] 21% (22% V) · [[Luden's Echo]] 14% (25% V) · [[Zhonya's Hourglass]] 14% (75% V) · [[Liandry's Torment]] 13% (46% V) · [[Void Staff]] 8% (43% V) · [[Rylai's Crystal Scepter]] 7% (50% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Shadowflame]] si ≥ 2 tanks ennemis : vs tanks, 14 parties, 29% V, ×3.0 plus souvent
-- [[Liandry's Torment]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 38% V, ×2.3 plus souvent
-- [[Shadowflame]] si ≥ 3 AD ennemis : vs physical damage, 12 parties, 17% V, ×2.1 plus souvent
-- [[Luden's Echo]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 38% V, ×1.7 plus souvent, **acheté en 1er**
-- [[Sorcerer's Shoes]] si ≥ 2 healers ennemis : Anti-heal, 12 parties, 42% V
-- [[Sorcerer's Shoes]] si ≥ 3 AD ennemis : vs physical damage, 14 parties, 29% V
-
-**Face à (même poste)** : [[Jhin]] 43% (7) · [[Ezreal]] 43% (7) · [[Yunara]] 40% (5) · [[Caitlyn]] 100% (5) · [[Zeri]] 50% (4) · [[Corki]] 25% (4) · [[Lucian]] 25% (4) · [[Sivir]] 25% (4) · [[Kai'Sa]] 25% (4) · [[Kog'Maw]] 67% (3)
-
-### Mid : 54 parties · 50% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Luden's Echo]] | 24 | 44% | 42% |
-| 1er objet : [[Blackfire Torch]] | 24 | 44% | 54% |
-| 1er objet : [[Archangel's Staff]] | 5 | 9% | 60% |
-| Core : [[Luden's Echo]] → [[Shadowflame]] → [[Liandry's Torment]] | 4 | 7% | 25% |
-| Core : [[Luden's Echo]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 2 | 4% | 50% |
-| Core : [[Blackfire Torch]] → [[Hextech Rocketbelt]] → [[Shadowflame]] | 2 | 4% | 50% |
-| Bottes : [[Sorcerer's Shoes]] | 28 | 52% | 46% |
-| Bottes : [[Ionian Boots of Lucidity]] | 23 | 43% | 56% |
-| Bottes : [[Mercury's Treads]] | 1 | 2% | 0% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 29 | 54% | 45% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 25 | 46% | 56% |
-| Sorts : Flash + Teleport | 43 | 80% | 44% |
-| Sorts : Flash + Ghost | 9 | 17% | 89% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 50 | 93% | 48% |
-| Compétences : Q>W>E (QEWQQRQEQERWWWWREE) | 3 | 6% | 67% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Coup de Grace]] · [[Presence of Mind]] · Ability Haste, Adaptive Force, Health Scaling | 8 | 15% | 38% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Legend Haste]] · [[Cut Down]] · Attack Speed, Adaptive Force, Health | 7 | 13% | 71% |
-
-**Objets les plus achetés** : [[Shadowflame]] 57% (48% V) · [[Luden's Echo]] 44% (42% V) · [[Blackfire Torch]] 44% (54% V) · [[Rabadon's Deathcap]] 24% (62% V) · [[Cosmic Drive]] 17% (67% V) · [[Horizon Focus]] 15% (62% V) · [[Hextech Rocketbelt]] 13% (29% V) · [[Zhonya's Hourglass]] 13% (57% V) · [[Archangel's Staff]] 13% (57% V) · [[Cryptbloom]] 11% (50% V) · [[Liandry's Torment]] 11% (33% V) · [[Void Staff]] 9% (40% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Rabadon's Deathcap]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 56% V, ×2.8 plus souvent
-- [[Ionian Boots of Lucidity]] si ≥ 3 AP ennemis : vs magic damage, 14 parties, 64% V
-
-**Face à (même poste)** : [[Hwei]] 60% (5) · [[Syndra]] 50% (4) · [[Zoe]] 75% (4) · [[Akali]] 25% (4) · [[Ahri]] 50% (4)
+- [[Mel ADC]] : 87 parties · 46% de victoires · 1er objet [[Archangel's Staff]]
+- [[Mel Mid]] : 54 parties · 50% de victoires · 1er objet [[Luden's Echo]]
 
 ## Conseils
 **Avec :**

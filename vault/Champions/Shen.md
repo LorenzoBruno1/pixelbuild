@@ -13,11 +13,11 @@ difficulty: 4
 ---
 # Shen, the Eye of Twilight
 
-Classes : [[Tank]]
+Classes : [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 251 apparitions : **44% de dégâts magiques**, soins 175/min, contrôle 1.1 s/min, encaisse 2204/min.
-Tags : #Tank
+Profils : [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -99,88 +99,9 @@ Shen shields target allied champion from incoming damage, and soon after telepor
 ## Builds observés (haut niveau)
 Source : 153 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Top : 110 parties · 55% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Titanic Hydra]] | 97 | 88% | 56% |
-| 1er objet : [[Sunfire Aegis]] | 3 | 3% | 67% |
-| 1er objet : [[Kaenic Rookern]] | 2 | 2% | 50% |
-| Core : [[Titanic Hydra]] → [[Dusk and Dawn]] → [[Randuin's Omen]] | 4 | 4% | 75% |
-| Core : [[Titanic Hydra]] → [[Dusk and Dawn]] → [[Bandlepipes]] | 3 | 3% | 67% |
-| Core : [[Titanic Hydra]] → [[Kaenic Rookern]] → [[Dusk and Dawn]] | 3 | 3% | 0% |
-| Bottes : [[Plated Steelcaps]] | 62 | 56% | 60% |
-| Bottes : [[Mercury's Treads]] | 22 | 20% | 41% |
-| Bottes : [[Boots of Swiftness]] | 5 | 4% | 60% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] | 41 | 37% | 56% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] + [[Stealth Ward]] | 36 | 33% | 56% |
-| Sorts : Flash + Teleport | 60 | 55% | 50% |
-| Sorts : Flash + Ignite | 47 | 43% | 60% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 109 | 99% | 55% |
-| Compétences : E>Q>W (QEWQQREEEERQQWWRW) | 1 | 1% | 0% |
-| Runes : [[Grasp of the Undying]] · [[Shield Bash]] · [[Second Wind]] · [[Overgrowth]] / [[Approach Velocity]] · [[Biscuit Delivery]] · Attack Speed, Health Scaling, Health Scaling | 22 | 20% | 41% |
-| Runes : [[Grasp of the Undying]] · [[Shield Bash]] · [[Second Wind]] · [[Overgrowth]] / [[Approach Velocity]] · [[Triple Tonic]] · Attack Speed, Health Scaling, Health | 11 | 10% | 73% |
-
-**Objets les plus achetés** : [[Titanic Hydra]] 90% (57% V) · [[Dusk and Dawn]] 38% (62% V) · [[Kaenic Rookern]] 10% (55% V) · [[Randuin's Omen]] 8% (78% V) · [[Thornmail]] 7% (100% V) · [[Sunfire Aegis]] 7% (62% V) · [[Knight's Vow]] 6% (14% V) · [[Dead Man's Plate]] 6% (71% V) · [[Force of Nature]] 4% (50% V) · [[Bandlepipes]] 4% (50% V) · [[Jak'Sho, The Protean]] 4% (50% V) · [[Hollow Radiance]] 3% (67% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Kaenic Rookern]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 62% V, ×3.7 plus souvent
-- [[Dusk and Dawn]] si ≥ 3 AP ennemis : vs magic damage, 24 parties, 54% V, ×1.9 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 19 parties, 42% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 38 parties, 53% V
-
-**Face à (même poste)** : [[Warwick]] 67% (6) · [[Zaahen]] 60% (5) · [[Dr. Mundo]] 60% (5) · [[Yorick]] 0% (4) · [[Jayce]] 50% (4) · [[Ornn]] 25% (4) · [[Sion]] 50% (4) · [[Aatrox]] 75% (4) · [[Irelia]] 75% (4) · [[Camille]] 33% (3)
-
-### Support : 31 parties · 42% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Zeke's Convergence]] | 12 | 39% | 42% |
-| 1er objet : [[Protoplasm Harness]] | 6 | 19% | 50% |
-| 1er objet : [[Locket of the Iron Solari]] | 5 | 16% | 20% |
-| Core : [[Protoplasm Harness]] → [[Redemption]] → [[Locket of the Iron Solari]] | 1 | 3% | 100% |
-| Core : [[Locket of the Iron Solari]] → [[Bandlepipes]] → [[Abyssal Mask]] | 1 | 3% | 0% |
-| Core : [[Zeke's Convergence]] → [[Knight's Vow]] → [[Locket of the Iron Solari]] | 1 | 3% | 100% |
-| Bottes : [[Ionian Boots of Lucidity]] | 12 | 39% | 58% |
-| Bottes : [[Mercury's Treads]] | 10 | 32% | 30% |
-| Bottes : [[Plated Steelcaps]] | 5 | 16% | 40% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 16 | 52% | 44% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Oracle Lens]] | 6 | 19% | 50% |
-| Sorts : Flash + Heal | 20 | 64% | 50% |
-| Sorts : Flash + Ignite | 8 | 26% | 38% |
-| Compétences : E>Q>W (EQWEEREQEQRQ) | 18 | 58% | 44% |
-| Compétences : Q>E>W (EQWQQRQEQER) | 9 | 29% | 44% |
-| Runes : [[Aftershock]] · [[Shield Bash]] · [[Second Wind]] · [[Revitalize]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Attack Speed, Adaptive Force, Health Scaling | 3 | 10% | 33% |
-| Runes : [[Aftershock]] · [[Shield Bash]] · [[Bone Plating]] · [[Unflinching]] / [[Magical Footwear]] · [[Cosmic Insight]] · Attack Speed, Move Speed, Health | 2 | 6% | 0% |
-
-**Objets les plus achetés** : [[Locket of the Iron Solari]] 45% (57% V) · [[Zeke's Convergence]] 42% (38% V) · [[Protoplasm Harness]] 32% (50% V) · [[Knight's Vow]] 29% (67% V) · [[Bandlepipes]] 10% (33% V) · [[Heartsteel]] 10% (33% V) · [[Thornmail]] 6% (0% V) · [[Mikael's Blessing]] 6% (0% V) · [[Redemption]] 3% (100% V) · [[Abyssal Mask]] 3% (0% V) · [[Titanic Hydra]] 3% (0% V) · [[Force of Nature]] 3% (0% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Knight's Vow]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 62% V, ×5.8 plus souvent
-- [[Protoplasm Harness]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 50% V, ×2.9 plus souvent, **acheté en 1er**
-
-**Face à (même poste)** : [[Lulu]] 0% (3) · [[Alistar]] 33% (3)
-
-### Jungle : 12 parties · 50% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Protoplasm Harness]] | 8 | 67% | 38% |
-| 1er objet : [[Heartsteel]] | 1 | 8% | 100% |
-| 1er objet : [[Dusk and Dawn]] | 1 | 8% | 100% |
-| Core : [[Protoplasm Harness]] → [[Zeke's Convergence]] → [[Titanic Hydra]] | 1 | 8% | 100% |
-| Core : [[Protoplasm Harness]] → [[Knight's Vow]] → [[Titanic Hydra]] | 1 | 8% | 0% |
-| Core : [[Protoplasm Harness]] → [[Unending Despair]] → [[Abyssal Mask]] | 1 | 8% | 100% |
-| Bottes : [[Plated Steelcaps]] | 4 | 33% | 25% |
-| Bottes : [[Ionian Boots of Lucidity]] | 3 | 25% | 67% |
-| Bottes : [[Mercury's Treads]] | 2 | 17% | 50% |
-| Départ : [[Scorchclaw Pup]] + [[Stealth Ward]] | 3 | 25% | 33% |
-| Départ : [[Gustwalker Hatchling]] | 2 | 17% | 50% |
-| Sorts : Flash + Smite | 12 | 100% | 50% |
-| Compétences : Q>E>W (QEQWQRQEQE) | 12 | 100% | 50% |
-| Runes : [[Guardian]] · [[Shield Bash]] · [[Conditioning]] · [[Revitalize]] / [[Magical Footwear]] · [[Cosmic Insight]] · Ability Haste, Health Scaling, Health Scaling | 3 | 25% | 33% |
-| Runes : [[Guardian]] · [[Shield Bash]] · [[Conditioning]] · [[Overgrowth]] / [[Axiom Arcanist]] · [[Transcendence]] · Ability Haste, Health Scaling, Health | 2 | 17% | 50% |
-
-**Objets les plus achetés** : [[Protoplasm Harness]] 75% (44% V) · [[Dusk and Dawn]] 33% (75% V) · [[Titanic Hydra]] 25% (67% V) · [[Unending Despair]] 25% (67% V) · [[Knight's Vow]] 17% (50% V) · [[Zeke's Convergence]] 8% (100% V) · [[Heartsteel]] 8% (100% V) · [[Abyssal Mask]] 8% (100% V) · [[Bandlepipes]] 8% (100% V) · [[Sunfire Aegis]] 8% (0% V) · [[Frozen Heart]] 8% (100% V)
-
-**Face à (même poste)** : [[Nidalee]] 33% (3)
+- [[Shen Top]] : 110 parties · 55% de victoires · 1er objet [[Titanic Hydra]]
+- [[Shen Support]] : 31 parties · 42% de victoires · 1er objet [[Zeke's Convergence]]
+- [[Shen Jungle]] : 12 parties · 50% de victoires · 1er objet [[Protoplasm Harness]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

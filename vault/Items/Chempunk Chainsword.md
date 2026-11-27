@@ -20,7 +20,7 @@ Dealing physical damage applies 40% Wounds to enemy champions for 3 seconds.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Senna]] Support : acheté dans 8% des parties (13), 92% de victoires
+- [[Senna Support]] : acheté dans 8% des parties (13), 92% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Senna]] Support si ≥ 2 healers (10 parties)
+- [[Senna Support]] si ≥ 2 healers (10 parties)

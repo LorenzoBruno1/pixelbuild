@@ -13,11 +13,11 @@ difficulty: 7
 ---
 # Udyr, the Spirit Walker
 
-Classes : [[Fighter]] · [[Tank]]
+Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 215 apparitions : **38% de dégâts magiques**, soins 415/min, contrôle 1.1 s/min, encaisse 2511/min.
-Tags : #AD · #Healer · #Tank
+Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -132,67 +132,8 @@ Awaken: Unleash the storm, causing it to follow Udyr's last Attacked enemy, deal
 ## Builds observés (haut niveau)
 Source : 148 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Jungle : 114 parties · 44% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Spear of Shojin]] | 83 | 73% | 40% |
-| 1er objet : [[Liandry's Torment]] | 20 | 18% | 45% |
-| 1er objet : [[Death's Dance]] | 4 | 4% | 75% |
-| Core : [[Spear of Shojin]] → [[Black Cleaver]] → [[Death's Dance]] | 16 | 14% | 38% |
-| Core : [[Spear of Shojin]] → [[Experimental Hexplate]] → [[Death's Dance]] | 9 | 8% | 33% |
-| Core : [[Spear of Shojin]] → [[Maw of Malmortius]] → [[Death's Dance]] | 8 | 7% | 50% |
-| Bottes : [[Boots of Swiftness]] | 39 | 34% | 46% |
-| Bottes : [[Mercury's Treads]] | 37 | 32% | 49% |
-| Bottes : [[Plated Steelcaps]] | 32 | 28% | 38% |
-| Départ : [[Gustwalker Hatchling]] | 75 | 66% | 44% |
-| Départ : [[Gustwalker Hatchling]] + [[Stealth Ward]] | 17 | 15% | 41% |
-| Sorts : Flash + Smite | 111 | 97% | 44% |
-| Sorts : Ghost + Smite | 3 | 3% | 33% |
-| Compétences : Q>E>W (QRWEQQQEQEQEEEWWWW) | 87 | 76% | 44% |
-| Compétences : W>E>Q (QRWERRRWRWRWWWEEEE) | 10 | 9% | 50% |
-| Runes : [[Press the Attack]] · [[Triumph]] · [[Legend Haste]] · [[Coup de Grace]] / [[Magical Footwear]] · [[Approach Velocity]] · Adaptive Force, Adaptive Force, Tenacity & Slow Resist | 44 | 39% | 55% |
-| Runes : [[Press the Attack]] · [[Triumph]] · [[Legend Haste]] · [[Coup de Grace]] / [[Magical Footwear]] · [[Approach Velocity]] · Adaptive Force, Adaptive Force, Health Scaling | 19 | 17% | 32% |
-
-**Objets les plus achetés** : [[Spear of Shojin]] 76% (41% V) · [[Death's Dance]] 54% (40% V) · [[Black Cleaver]] 26% (40% V) · [[Liandry's Torment]] 18% (43% V) · [[Maw of Malmortius]] 18% (43% V) · [[Experimental Hexplate]] 18% (35% V) · [[Mortal Reminder]] 9% (30% V) · [[Dead Man's Plate]] 7% (38% V) · [[Frozen Heart]] 7% (25% V) · [[Randuin's Omen]] 7% (75% V) · [[Spirit Visage]] 6% (71% V) · [[Bloodletter's Curse]] 6% (14% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Experimental Hexplate]] si ≥ 3 AD ennemis : vs physical damage, 14 parties, 43% V, ×2.3 plus souvent
-- [[Liandry's Torment]] si ≥ 2 assassins ennemis : vs burst, 14 parties, 50% V, ×2.1 plus souvent, **acheté en 1er**
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 25 parties, 36% V
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 23 parties, 52% V
-
-**Face à (même poste)** : [[Kha'Zix]] 50% (8) · [[Jarvan IV]] 67% (6) · [[Talon]] 50% (6) · [[Kindred]] 40% (5) · [[Qiyana]] 20% (5) · [[Rengar]] 60% (5) · [[Kayn]] 80% (5) · [[Bel'Veth]] 0% (4) · [[Aatrox]] 0% (4) · [[Sylas]] 50% (4)
-
-### Top : 34 parties · 56% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Frozen Heart]] | 6 | 18% | 50% |
-| 1er objet : [[Unending Despair]] | 3 | 9% | 33% |
-| 1er objet : [[Heartsteel]] | 3 | 9% | 67% |
-| Core : [[Dusk and Dawn]] → [[Spirit Visage]] → [[Riftmaker]] | 2 | 6% | 50% |
-| Core : [[Unending Despair]] → [[Thornmail]] → [[Winter's Approach]] | 1 | 3% | 0% |
-| Core : [[Frozen Heart]] → [[Winter's Approach]] → [[Jak'Sho, The Protean]] | 1 | 3% | 0% |
-| Bottes : [[Plated Steelcaps]] | 11 | 32% | 46% |
-| Bottes : [[Mercury's Treads]] | 9 | 26% | 67% |
-| Bottes : [[Boots of Swiftness]] | 9 | 26% | 67% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 16 | 47% | 69% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 14 | 41% | 50% |
-| Sorts : Flash + Ignite | 22 | 65% | 50% |
-| Sorts : Flash + Teleport | 8 | 24% | 75% |
-| Compétences : W>E>Q (WRERRWRWRWRWWEEEE) | 19 | 56% | 53% |
-| Compétences : Q>E>W (QWEQQWQEQEQEEEW) | 11 | 32% | 55% |
-| Runes : [[Grasp of the Undying]] · [[Shield Bash]] · [[Second Wind]] · [[Revitalize]] / [[Biscuit Delivery]] · [[Approach Velocity]] · Adaptive Force, Adaptive Force, Tenacity & Slow Resist | 5 | 15% | 80% |
-| Runes : [[Grasp of the Undying]] · [[Shield Bash]] · [[Second Wind]] · [[Revitalize]] / [[Approach Velocity]] · [[Biscuit Delivery]] · Adaptive Force, Adaptive Force, Health | 4 | 12% | 0% |
-
-**Objets les plus achetés** : [[Frozen Heart]] 32% (64% V) · [[Spirit Visage]] 26% (89% V) · [[Winter's Approach]] 26% (44% V) · [[Liandry's Torment]] 15% (60% V) · [[Unending Despair]] 12% (25% V) · [[Randuin's Omen]] 12% (100% V) · [[Thornmail]] 12% (75% V) · [[Riftmaker]] 9% (67% V) · [[Death's Dance]] 9% (100% V) · [[Heartsteel]] 9% (67% V) · [[Zhonya's Hourglass]] 9% (33% V) · [[Dusk and Dawn]] 6% (50% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Frozen Heart]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 62% V, ×2.1 plus souvent, **acheté en 1er**
-- [[Frozen Heart]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 62% V, ×2.1 plus souvent, **acheté en 1er**
-- [[Plated Steelcaps]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 44% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 44% V
-
-**Face à (même poste)** : [[Olaf]] 40% (5) · [[Tryndamere]] 100% (3) · [[Fiora]] 67% (3)
+- [[Udyr Jungle]] : 114 parties · 44% de victoires · 1er objet [[Spear of Shojin]]
+- [[Udyr Top]] : 34 parties · 56% de victoires · 1er objet [[Frozen Heart]]
 
 ## Conseils
 **Avec :**

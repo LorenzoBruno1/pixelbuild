@@ -13,11 +13,11 @@ difficulty: 5
 ---
 # Ahri, the Nine-Tailed Fox
 
-Classes : [[Mage]] · [[Assassin]]
+Classes : [[Classe Mage]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 561 apparitions : **90% de dégâts magiques**, soins 218/min, contrôle 0.7 s/min, encaisse 1129/min.
-Tags : #AP · #Assassin
+Profils : [[Profil AP]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -95,57 +95,8 @@ Consuming a champion's Essence with Essence Theft during this period extends the
 ## Builds observés (haut niveau)
 Source : 310 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Mid : 300 parties · 51% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Malignance]] | 178 | 59% | 55% |
-| 1er objet : [[Blackfire Torch]] | 112 | 37% | 48% |
-| 1er objet : [[Luden's Echo]] | 4 | 1% | 25% |
-| Core : [[Malignance]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 18 | 6% | 67% |
-| Core : [[Malignance]] → [[Rabadon's Deathcap]] → [[Lich Bane]] | 17 | 6% | 53% |
-| Core : [[Malignance]] → [[Lich Bane]] → [[Zhonya's Hourglass]] | 14 | 5% | 57% |
-| Bottes : [[Ionian Boots of Lucidity]] | 168 | 56% | 51% |
-| Bottes : [[Sorcerer's Shoes]] | 90 | 30% | 51% |
-| Bottes : [[Mercury's Treads]] | 33 | 11% | 61% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 151 | 50% | 51% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 143 | 48% | 50% |
-| Sorts : Flash + Ignite | 162 | 54% | 47% |
-| Sorts : Flash + Teleport | 134 | 45% | 56% |
-| Compétences : Q>W>E (WQEQQRQWQWRWWEER) | 285 | 95% | 50% |
-| Compétences : Q>E>W (WQEQQRQEQEREEWWR) | 14 | 5% | 86% |
-| Runes : [[Electrocute]] · [[Taste of Blood]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Transcendence]] · Attack Speed, Adaptive Force, Health Scaling | 59 | 20% | 49% |
-| Runes : [[Electrocute]] · [[Taste of Blood]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Scorch]] · Attack Speed, Adaptive Force, Health | 30 | 10% | 53% |
-
-**Objets les plus achetés** : [[Malignance]] 59% (55% V) · [[Lich Bane]] 46% (55% V) · [[Blackfire Torch]] 38% (47% V) · [[Shadowflame]] 25% (49% V) · [[Zhonya's Hourglass]] 22% (59% V) · [[Rabadon's Deathcap]] 17% (58% V) · [[Cosmic Drive]] 10% (63% V) · [[Banshee's Veil]] 4% (69% V) · [[Hextech Rocketbelt]] 4% (77% V) · [[Cryptbloom]] 4% (55% V) · [[Void Staff]] 3% (78% V) · [[Stormsurge]] 2% (57% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Rabadon's Deathcap]] si ≥ 3 AP ennemis : vs magic damage, 26 parties, 50% V, ×1.6 plus souvent
-- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 10 parties, 50% V
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 21 parties, 43% V
-
-**Face à (même poste)** : [[Sylas]] 67% (21) · [[Syndra]] 50% (18) · [[Orianna]] 58% (12) · [[Zed]] 46% (11) · [[Yone]] 36% (11) · [[Twisted Fate]] 40% (10) · [[Yasuo]] 50% (10) · [[Lissandra]] 70% (10) · [[Aurora]] 56% (9) · [[Akali]] 100% (9)
-
-### Top : 10 parties · 60% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 6 | 60% | 67% |
-| 1er objet : [[Malignance]] | 4 | 40% | 50% |
-| Core : [[Blackfire Torch]] → [[Lich Bane]] → [[Zhonya's Hourglass]] | 1 | 10% | 100% |
-| Core : [[Malignance]] → [[Banshee's Veil]] → [[Cosmic Drive]] | 1 | 10% | 100% |
-| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Cosmic Drive]] | 1 | 10% | 100% |
-| Bottes : [[Ionian Boots of Lucidity]] | 8 | 80% | 75% |
-| Bottes : [[Sorcerer's Shoes]] | 1 | 10% | 0% |
-| Bottes : [[Boots of Swiftness]] | 1 | 10% | 0% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 7 | 70% | 71% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 3 | 30% | 33% |
-| Sorts : Flash + Ignite | 6 | 60% | 50% |
-| Sorts : Flash + Teleport | 2 | 20% | 50% |
-| Compétences : Q>W>E (WQEQQRQWQWRWWEEREE) | 7 | 70% | 57% |
-| Compétences : Q>E>W (WQEQQRQEQEREWE) | 2 | 20% | 100% |
-| Runes : [[Electrocute]] · [[Taste of Blood]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Transcendence]] · Attack Speed, Adaptive Force, Health Scaling | 3 | 30% | 33% |
-| Runes : [[Electrocute]] · [[Taste of Blood]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health | 1 | 10% | 100% |
-
-**Objets les plus achetés** : [[Blackfire Torch]] 60% (67% V) · [[Lich Bane]] 60% (67% V) · [[Malignance]] 40% (50% V) · [[Zhonya's Hourglass]] 20% (100% V) · [[Cosmic Drive]] 20% (100% V) · [[Banshee's Veil]] 20% (50% V) · [[Shadowflame]] 10% (0% V) · [[Rabadon's Deathcap]] 10% (0% V) · [[Cryptbloom]] 10% (100% V)
+- [[Ahri Mid]] : 300 parties · 51% de victoires · 1er objet [[Malignance]]
+- [[Ahri Top]] : 10 parties · 60% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

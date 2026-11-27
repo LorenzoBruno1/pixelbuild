@@ -13,11 +13,11 @@ difficulty: 8
 ---
 # Heimerdinger, the Revered Inventor
 
-Classes : [[Mage]] · [[Support]]
+Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 141 apparitions : **95% de dégâts magiques**, soins 73/min, contrôle 0.8 s/min, encaisse 973/min.
-Tags : #AP
+Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -121,77 +121,9 @@ Recast: Cancel this Ability.{{ spellmodifierdescriptionappend }}
 ## Builds observés (haut niveau)
 Source : 112 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Top : 82 parties · 43% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 44 | 54% | 50% |
-| 1er objet : [[Liandry's Torment]] | 22 | 27% | 36% |
-| 1er objet : [[Rabadon's Deathcap]] | 8 | 10% | 25% |
-| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Zhonya's Hourglass]] | 7 | 8% | 43% |
-| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 5 | 6% | 60% |
-| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Liandry's Torment]] | 3 | 4% | 33% |
-| Bottes : [[Sorcerer's Shoes]] | 57 | 70% | 39% |
-| Bottes : [[Boots of Swiftness]] | 7 | 8% | 29% |
-| Bottes : [[Ionian Boots of Lucidity]] | 3 | 4% | 33% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 51 | 62% | 41% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 23 | 28% | 52% |
-| Sorts : Flash + Teleport | 43 | 52% | 46% |
-| Sorts : Flash + Ignite | 18 | 22% | 56% |
-| Compétences : Q>W>E (QEWQQRQWQWRWWEERE) | 44 | 54% | 36% |
-| Compétences : W>Q>E (QEWWWRWQWQRQQEEREE) | 36 | 44% | 47% |
-| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Coup de Grace]] / [[Manaflow Band]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health | 15 | 18% | 33% |
-| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Cut Down]] / [[Manaflow Band]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health | 9 | 11% | 44% |
-
-**Objets les plus achetés** : [[Blackfire Torch]] 66% (50% V) · [[Rabadon's Deathcap]] 48% (49% V) · [[Liandry's Torment]] 46% (34% V) · [[Shadowflame]] 37% (30% V) · [[Zhonya's Hourglass]] 26% (48% V) · [[Bloodletter's Curse]] 6% (0% V) · [[Cryptbloom]] 5% (50% V) · [[Banshee's Veil]] 2% (100% V) · [[Void Staff]] 2% (0% V) · [[Luden's Echo]] 1% (0% V) · [[Stormsurge]] 1% (0% V) · [[Rylai's Crystal Scepter]] 1% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Liandry's Torment]] si ≥ 2 tanks ennemis : vs tanks, 23 parties, 35% V, ×1.6 plus souvent, **acheté en 1er**
-- [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 13 parties, 54% V, ×1.6 plus souvent
-
-**Face à (même poste)** : [[Irelia]] 29% (7) · [[K'Sante]] 40% (5) · [[Kennen]] 20% (5) · [[Jayce]] 50% (4) · [[Nasus]] 25% (4) · [[Akali]] 33% (3) · [[Syndra]] 67% (3) · [[Cho'Gath]] 33% (3) · [[Olaf]] 100% (3)
-
-### Mid : 16 parties · 69% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 14 | 88% | 71% |
-| 1er objet : [[Luden's Echo]] | 1 | 6% | 100% |
-| 1er objet : [[Liandry's Torment]] | 1 | 6% | 0% |
-| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Liandry's Torment]] | 3 | 19% | 100% |
-| Core : [[Blackfire Torch]] → [[Void Staff]] → [[Shadowflame]] | 1 | 6% | 100% |
-| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 1 | 6% | 100% |
-| Bottes : [[Sorcerer's Shoes]] | 10 | 62% | 60% |
-| Bottes : [[Boots of Swiftness]] | 1 | 6% | 100% |
-| Bottes : [[Plated Steelcaps]] | 1 | 6% | 100% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 14 | 88% | 64% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 1 | 6% | 100% |
-| Sorts : Flash + Teleport | 8 | 50% | 62% |
-| Sorts : Exhaust + Flash | 7 | 44% | 71% |
-| Compétences : W>Q>E (QEWWWRWQWQRQQEEREE) | 9 | 56% | 78% |
-| Compétences : Q>W>E (QEWQQRQWQWRWWE) | 7 | 44% | 57% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Presence of Mind]] · [[Coup de Grace]] · Adaptive Force, Adaptive Force, Health | 4 | 25% | 75% |
-| Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Cosmic Insight]] / [[Manaflow Band]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 3 | 19% | 67% |
-
-**Objets les plus achetés** : [[Blackfire Torch]] 88% (71% V) · [[Rabadon's Deathcap]] 50% (75% V) · [[Shadowflame]] 44% (71% V) · [[Liandry's Torment]] 25% (75% V) · [[Zhonya's Hourglass]] 19% (67% V) · [[Bloodletter's Curse]] 12% (0% V) · [[Void Staff]] 6% (100% V) · [[Luden's Echo]] 6% (100% V) · [[Rylai's Crystal Scepter]] 6% (100% V)
-
-### ADC : 14 parties · 64% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 13 | 93% | 62% |
-| 1er objet : [[Luden's Echo]] | 1 | 7% | 100% |
-| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 5 | 36% | 60% |
-| Core : [[Blackfire Torch]] → [[Cryptbloom]] → [[Shadowflame]] | 1 | 7% | 100% |
-| Core : [[Blackfire Torch]] → [[Void Staff]] → [[Liandry's Torment]] | 1 | 7% | 0% |
-| Bottes : [[Sorcerer's Shoes]] | 10 | 71% | 60% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 9 | 64% | 78% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 5 | 36% | 40% |
-| Sorts : Flash + Barrier | 6 | 43% | 50% |
-| Sorts : Flash + Teleport | 5 | 36% | 80% |
-| Compétences : Q>W>E (QEWQQRQWQWWRWE) | 10 | 71% | 60% |
-| Compétences : W>Q>E (QEWWWRWQWQRQ) | 4 | 29% | 75% |
-| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Cut Down]] / [[Cash Back]] · [[Triple Tonic]] · Adaptive Force, Adaptive Force, Health | 5 | 36% | 60% |
-| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Cut Down]] / [[Cash Back]] · [[Triple Tonic]] · Adaptive Force, Adaptive Force, Health Scaling | 2 | 14% | 50% |
-
-**Objets les plus achetés** : [[Blackfire Torch]] 93% (62% V) · [[Rabadon's Deathcap]] 71% (60% V) · [[Shadowflame]] 43% (67% V) · [[Zhonya's Hourglass]] 21% (67% V) · [[Void Staff]] 14% (0% V) · [[Cryptbloom]] 14% (100% V) · [[Banshee's Veil]] 7% (0% V) · [[Liandry's Torment]] 7% (0% V) · [[Luden's Echo]] 7% (100% V) · [[Stormsurge]] 7% (100% V)
+- [[Heimerdinger Top]] : 82 parties · 43% de victoires · 1er objet [[Blackfire Torch]]
+- [[Heimerdinger Mid]] : 16 parties · 69% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
+- [[Heimerdinger ADC]] : 14 parties · 64% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

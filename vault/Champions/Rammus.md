@@ -13,11 +13,11 @@ difficulty: 5
 ---
 # Rammus, the Armordillo
 
-Classes : [[Tank]]
+Classes : [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 137 apparitions : **64% de dégâts magiques**, soins 387/min, contrôle 1.6 s/min, encaisse 3172/min.
-Tags : #AP · #HeavyCC · #Tank
+Profils : [[Profil AP]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -104,61 +104,8 @@ The range of this Ability is increased by Rammus's Move Speed.{{ spellmodifierde
 ## Builds observés (haut niveau)
 Source : 98 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Jungle : 86 parties · 50% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Thornmail]] | 73 | 85% | 53% |
-| 1er objet : [[Jak'Sho, The Protean]] | 5 | 6% | 60% |
-| 1er objet : [[Protoplasm Harness]] | 3 | 4% | 33% |
-| Core : [[Thornmail]] → [[Dead Man's Plate]] → [[Jak'Sho, The Protean]] | 15 | 17% | 47% |
-| Core : [[Thornmail]] → [[Hollow Radiance]] → [[Jak'Sho, The Protean]] | 6 | 7% | 50% |
-| Core : [[Thornmail]] → [[Protoplasm Harness]] → [[Jak'Sho, The Protean]] | 3 | 4% | 67% |
-| Bottes : [[Mercury's Treads]] | 42 | 49% | 48% |
-| Bottes : [[Plated Steelcaps]] | 36 | 42% | 58% |
-| Bottes : [[Boots of Swiftness]] | 5 | 6% | 40% |
-| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Oracle Lens]] | 35 | 41% | 51% |
-| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 26 | 30% | 50% |
-| Sorts : Flash + Smite | 80 | 93% | 49% |
-| Sorts : Ghost + Smite | 5 | 6% | 60% |
-| Compétences : W>E>Q (WQEQQRWWWWREEEERQ) | 38 | 44% | 53% |
-| Compétences : W>Q>E (WQEWWRWQWEREQ) | 23 | 27% | 56% |
-| Runes : [[Aftershock]] · [[Font of Life]] · [[Conditioning]] · [[Unflinching]] / [[Legend Alacrity]] · [[Triumph]] · Attack Speed, Health Scaling, Health Scaling | 41 | 48% | 46% |
-| Runes : [[Aftershock]] · [[Font of Life]] · [[Conditioning]] · [[Unflinching]] / [[Celerity]] · [[Waterwalking]] · Attack Speed, Move Speed, Health Scaling | 14 | 16% | 36% |
-
-**Objets les plus achetés** : [[Thornmail]] 90% (53% V) · [[Jak'Sho, The Protean]] 58% (52% V) · [[Dead Man's Plate]] 34% (48% V) · [[Protoplasm Harness]] 17% (47% V) · [[Kaenic Rookern]] 16% (57% V) · [[Randuin's Omen]] 15% (54% V) · [[Hollow Radiance]] 14% (50% V) · [[Sunfire Aegis]] 9% (50% V) · [[Phantom Dancer]] 7% (83% V) · [[Force of Nature]] 7% (83% V) · [[Frozen Heart]] 2% (50% V) · [[Knight's Vow]] 2% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Randuin's Omen]] si ≥ 3 AD ennemis : vs physical damage, 12 parties, 50% V, ×7.5 plus souvent
-- [[Protoplasm Harness]] si ≥ 2 assassins ennemis : vs burst, 10 parties, 50% V, ×3.2 plus souvent
-- [[Protoplasm Harness]] si ≥ 3 AD ennemis : vs physical damage, 12 parties, 50% V, ×2.5 plus souvent
-- [[Dead Man's Plate]] si ≥ 2 healers ennemis : Anti-heal, 13 parties, 46% V, ×2.0 plus souvent
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 31 parties, 61% V
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 22 parties, 50% V
-
-**Face à (même poste)** : [[Graves]] 62% (13) · [[Lee Sin]] 62% (8) · [[Diana]] 0% (4) · [[Skarner]] 33% (3) · [[Nunu & Willump]] 67% (3) · [[Master Yi]] 67% (3) · [[Jarvan IV]] 0% (3) · [[Karthus]] 0% (3) · [[Shaco]] 33% (3) · [[Zyra]] 33% (3)
-
-### Support : 12 parties · 58% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Thornmail]] | 9 | 75% | 67% |
-| 1er objet : [[Jak'Sho, The Protean]] | 1 | 8% | 0% |
-| 1er objet : [[Zeke's Convergence]] | 1 | 8% | 0% |
-| Core : [[Thornmail]] → [[Dead Man's Plate]] → [[Jak'Sho, The Protean]] | 3 | 25% | 100% |
-| Core : [[Thornmail]] → [[Protoplasm Harness]] → [[Dead Man's Plate]] | 1 | 8% | 100% |
-| Core : [[Thornmail]] → [[Knight's Vow]] → [[Jak'Sho, The Protean]] | 1 | 8% | 0% |
-| Bottes : [[Plated Steelcaps]] | 5 | 42% | 60% |
-| Bottes : [[Mercury's Treads]] | 4 | 33% | 75% |
-| Bottes : [[Boots of Swiftness]] | 2 | 17% | 50% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 6 | 50% | 83% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 3 | 25% | 0% |
-| Sorts : Flash + Ignite | 6 | 50% | 67% |
-| Sorts : Exhaust + Flash | 2 | 17% | 50% |
-| Compétences : W>E>Q (WQEWWRQWEWREE) | 5 | 42% | 80% |
-| Compétences : Q>E>W (WEQQQRQEQER) | 4 | 33% | 50% |
-| Runes : [[Aftershock]] · [[Font of Life]] · [[Conditioning]] · [[Unflinching]] / [[Legend Alacrity]] · [[Triumph]] · Attack Speed, Health Scaling, Health Scaling | 5 | 42% | 80% |
-| Runes : [[Aftershock]] · [[Font of Life]] · [[Conditioning]] · [[Unflinching]] / [[Magical Footwear]] · [[Triple Tonic]] · Attack Speed, Move Speed, Health | 2 | 17% | 0% |
-
-**Objets les plus achetés** : [[Thornmail]] 75% (67% V) · [[Dead Man's Plate]] 42% (100% V) · [[Jak'Sho, The Protean]] 42% (60% V) · [[Protoplasm Harness]] 17% (100% V) · [[Randuin's Omen]] 17% (50% V) · [[Zeke's Convergence]] 17% (50% V) · [[Knight's Vow]] 8% (0% V) · [[Mikael's Blessing]] 8% (100% V)
+- [[Rammus Jungle]] : 86 parties · 50% de victoires · 1er objet [[Thornmail]]
+- [[Rammus Support]] : 12 parties · 58% de victoires · 1er objet [[Thornmail]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

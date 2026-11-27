@@ -13,11 +13,11 @@ difficulty: 9
 ---
 # Viktor, the Herald of the Arcane
 
-Classes : [[Mage]]
+Classes : [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 605 apparitions : **98% de dégâts magiques**, soins 74/min, contrôle 0.9 s/min, encaisse 1284/min.
-Tags : #AP
+Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -121,87 +121,9 @@ Upgraded: The storm moves {{ augmentboost*100 }}% faster. If a champion that the
 ## Builds observés (haut niveau)
 Source : 383 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Mid : 289 parties · 53% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 237 | 82% | 54% |
-| 1er objet : [[Luden's Echo]] | 36 | 12% | 47% |
-| 1er objet : [[Liandry's Torment]] | 8 | 3% | 75% |
-| Core : [[Blackfire Torch]] → [[Hextech Rocketbelt]] → [[Zhonya's Hourglass]] | 19 | 7% | 53% |
-| Core : [[Blackfire Torch]] → [[Lich Bane]] → [[Zhonya's Hourglass]] | 18 | 6% | 61% |
-| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Lich Bane]] | 9 | 3% | 56% |
-| Bottes : [[Sorcerer's Shoes]] | 109 | 38% | 55% |
-| Bottes : [[Ionian Boots of Lucidity]] | 89 | 31% | 51% |
-| Bottes : [[Mercury's Treads]] | 60 | 21% | 55% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 141 | 49% | 56% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 139 | 48% | 51% |
-| Sorts : Flash + Teleport | 242 | 84% | 55% |
-| Sorts : Flash + Ghost | 24 | 8% | 42% |
-| Compétences : E>Q>W (QEEWEREQEQRQQWWR) | 288 | 100% | 53% |
-| Compétences : Q>E>W (QEWQERQQQEREEWWR) | 1 | 0% | 100% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Bone Plating]] · [[Shield Bash]] · Attack Speed, Adaptive Force, Health Scaling | 55 | 19% | 44% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Scorch]] / [[Legend Haste]] · [[Cut Down]] · Attack Speed, Move Speed, Health | 18 | 6% | 50% |
-
-**Objets les plus achetés** : [[Blackfire Torch]] 82% (54% V) · [[Zhonya's Hourglass]] 29% (58% V) · [[Lich Bane]] 26% (57% V) · [[Hextech Rocketbelt]] 23% (57% V) · [[Liandry's Torment]] 23% (59% V) · [[Shadowflame]] 22% (53% V) · [[Rabadon's Deathcap]] 15% (51% V) · [[Luden's Echo]] 12% (47% V) · [[Void Staff]] 9% (60% V) · [[Cryptbloom]] 5% (50% V) · [[Cosmic Drive]] 3% (67% V) · [[Bloodletter's Curse]] 2% (50% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Rabadon's Deathcap]] si ≥ 3 AP ennemis : vs magic damage, 22 parties, 46% V, ×1.6 plus souvent
-- [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 49 parties, 55% V, ×1.6 plus souvent
-- [[Liandry's Torment]] si ≥ 2 healers ennemis : Anti-heal, 29 parties, 62% V, ×1.5 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 35 parties, 54% V
-
-**Face à (même poste)** : [[Syndra]] 52% (23) · [[Akali]] 57% (14) · [[Locke]] 50% (14) · [[Yone]] 42% (12) · [[Galio]] 42% (12) · [[Orianna]] 64% (11) · [[Xerath]] 20% (10) · [[Yasuo]] 60% (10) · [[Kassadin]] 50% (10) · [[Zed]] 40% (10)
-
-### ADC : 82 parties · 43% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 73 | 89% | 42% |
-| 1er objet : [[Luden's Echo]] | 5 | 6% | 40% |
-| 1er objet : [[Rod of Ages]] | 2 | 2% | 50% |
-| Core : [[Blackfire Torch]] → [[Lich Bane]] → [[Zhonya's Hourglass]] | 6 | 7% | 67% |
-| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 5 | 6% | 80% |
-| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Hextech Rocketbelt]] | 3 | 4% | 67% |
-| Bottes : [[Sorcerer's Shoes]] | 42 | 51% | 45% |
-| Bottes : [[Ionian Boots of Lucidity]] | 20 | 24% | 35% |
-| Bottes : [[Boots of Swiftness]] | 11 | 13% | 55% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 42 | 51% | 45% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 37 | 45% | 40% |
-| Sorts : Flash + Teleport | 67 | 82% | 46% |
-| Sorts : Exhaust + Flash | 8 | 10% | 25% |
-| Compétences : E>Q>W (QEEWEREQEQRQQ) | 81 | 99% | 43% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Scorch]] / [[Cut Down]] · [[Legend Haste]] · Attack Speed, Adaptive Force, Health | 12 | 15% | 42% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Shield Bash]] · [[Bone Plating]] · Attack Speed, Adaptive Force, Health | 10 | 12% | 20% |
-
-**Objets les plus achetés** : [[Blackfire Torch]] 89% (42% V) · [[Zhonya's Hourglass]] 29% (67% V) · [[Hextech Rocketbelt]] 26% (57% V) · [[Lich Bane]] 23% (47% V) · [[Shadowflame]] 22% (28% V) · [[Rabadon's Deathcap]] 18% (53% V) · [[Liandry's Torment]] 18% (33% V) · [[Void Staff]] 10% (12% V) · [[Cryptbloom]] 7% (33% V) · [[Stormsurge]] 7% (50% V) · [[Luden's Echo]] 6% (40% V) · [[Banshee's Veil]] 5% (25% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Hextech Rocketbelt]] si ≥ 2 assassins ennemis : vs burst, 14 parties, 57% V, ×2.2 plus souvent
-- [[Liandry's Torment]] si ≥ 3 AP ennemis : vs magic damage, 10 parties, 40% V, ×2.1 plus souvent
-- [[Hextech Rocketbelt]] si ≥ 3 AD ennemis : vs physical damage, 12 parties, 50% V, ×1.7 plus souvent
-- [[Ionian Boots of Lucidity]] si ≥ 3 AP ennemis : vs magic damage, 12 parties, 33% V
-
-**Face à (même poste)** : [[Jhin]] 67% (9) · [[Kai'Sa]] 38% (8) · [[Ezreal]] 33% (6) · [[Kalista]] 20% (5) · [[Karthus]] 40% (5) · [[Yunara]] 50% (4) · [[Aphelios]] 50% (4) · [[Zeri]] 67% (3) · [[Aurelion Sol]] 0% (3)
-
-### Top : 12 parties · 58% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 7 | 58% | 71% |
-| 1er objet : [[Luden's Echo]] | 2 | 17% | 50% |
-| 1er objet : [[Rod of Ages]] | 1 | 8% | 0% |
-| Core : [[Lich Bane]] → [[Rabadon's Deathcap]] → [[Stormsurge]] | 1 | 8% | 100% |
-| Core : [[Blackfire Torch]] → [[Lich Bane]] → [[Hextech Rocketbelt]] | 1 | 8% | 100% |
-| Bottes : [[Ionian Boots of Lucidity]] | 4 | 33% | 50% |
-| Bottes : [[Sorcerer's Shoes]] | 3 | 25% | 100% |
-| Bottes : [[Boots of Swiftness]] | 2 | 17% | 0% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 7 | 58% | 71% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 5 | 42% | 40% |
-| Sorts : Flash + Teleport | 10 | 83% | 70% |
-| Sorts : Flash + Ghost | 1 | 8% | 0% |
-| Compétences : E>Q>W (QEEWEREQEQRQQWWR) | 11 | 92% | 64% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Shield Bash]] · [[Bone Plating]] · Attack Speed, Adaptive Force, Health | 2 | 17% | 50% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Scorch]] / [[Cut Down]] · [[Legend Haste]] · Attack Speed, Adaptive Force, Health | 2 | 17% | 50% |
-
-**Objets les plus achetés** : [[Blackfire Torch]] 58% (71% V) · [[Lich Bane]] 33% (50% V) · [[Liandry's Torment]] 17% (50% V) · [[Luden's Echo]] 17% (50% V) · [[Shadowflame]] 17% (100% V) · [[Hextech Rocketbelt]] 17% (100% V) · [[Rod of Ages]] 8% (0% V) · [[Stormsurge]] 8% (100% V) · [[Rabadon's Deathcap]] 8% (100% V) · [[Zhonya's Hourglass]] 8% (100% V) · [[Cosmic Drive]] 8% (0% V)
+- [[Viktor Mid]] : 289 parties · 53% de victoires · 1er objet [[Blackfire Torch]]
+- [[Viktor ADC]] : 82 parties · 43% de victoires · 1er objet [[Blackfire Torch]]
+- [[Viktor Top]] : 12 parties · 58% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

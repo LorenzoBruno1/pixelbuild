@@ -13,11 +13,11 @@ difficulty: 7
 ---
 # Zyra, Rise of the Thorns
 
-Classes : [[Mage]] · [[Support]]
+Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 289 apparitions : **95% de dégâts magiques**, soins 173/min, contrôle 1.5 s/min, encaisse 979/min.
-Tags : #AP · #HeavyCC
+Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -101,76 +101,9 @@ Zyra's plants within the thicket become enraged, resetting their duration, gaini
 ## Builds observés (haut niveau)
 Source : 174 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Jungle : 128 parties · 54% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Liandry's Torment]] | 126 | 98% | 54% |
-| 1er objet : [[Blackfire Torch]] | 2 | 2% | 50% |
-| Core : [[Liandry's Torment]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 24 | 19% | 67% |
-| Core : [[Liandry's Torment]] → [[Rylai's Crystal Scepter]] → [[Zhonya's Hourglass]] | 7 | 6% | 71% |
-| Core : [[Liandry's Torment]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 5 | 4% | 80% |
-| Bottes : [[Sorcerer's Shoes]] | 103 | 80% | 56% |
-| Bottes : [[Ionian Boots of Lucidity]] | 8 | 6% | 38% |
-| Bottes : [[Boots of Swiftness]] | 5 | 4% | 40% |
-| Départ : [[Scorchclaw Pup]] + [[Stealth Ward]] | 49 | 38% | 53% |
-| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 46 | 36% | 54% |
-| Sorts : Flash + Smite | 128 | 100% | 54% |
-| Compétences : Q>E>W (QWEQQRQEQEREEWWRWW) | 98 | 77% | 57% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEEREE) | 28 | 22% | 43% |
-| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Cut Down]] · [[Legend Haste]] · Ability Haste, Adaptive Force, Health Scaling | 27 | 21% | 63% |
-| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Legend Haste]] · [[Cut Down]] · Adaptive Force, Move Speed, Health Scaling | 18 | 14% | 67% |
-
-**Objets les plus achetés** : [[Liandry's Torment]] 98% (54% V) · [[Shadowflame]] 52% (59% V) · [[Zhonya's Hourglass]] 38% (55% V) · [[Rylai's Crystal Scepter]] 16% (55% V) · [[Rabadon's Deathcap]] 9% (75% V) · [[Blackfire Torch]] 9% (55% V) · [[Void Staff]] 9% (36% V) · [[Cryptbloom]] 6% (38% V) · [[Bloodletter's Curse]] 6% (29% V) · [[Banshee's Veil]] 5% (100% V) · [[Imperial Mandate]] 3% (25% V) · [[Hextech Rocketbelt]] 2% (100% V)
-
-**Face à (même poste)** : [[Lee Sin]] 55% (11) · [[Taliyah]] 25% (8) · [[Nocturne]] 57% (7) · [[Nidalee]] 71% (7) · [[Fiddlesticks]] 50% (6) · [[Hecarim]] 67% (6) · [[Talon]] 60% (5) · [[Jayce]] 60% (5) · [[Graves]] 60% (5) · [[Kha'Zix]] 75% (4)
-
-### Support : 30 parties · 53% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Liandry's Torment]] | 23 | 77% | 56% |
-| 1er objet : [[Rylai's Crystal Scepter]] | 5 | 17% | 60% |
-| 1er objet : [[Blackfire Torch]] | 1 | 3% | 0% |
-| Core : [[Liandry's Torment]] → [[Rylai's Crystal Scepter]] → [[Cryptbloom]] | 1 | 3% | 100% |
-| Core : [[Liandry's Torment]] → [[Blackfire Torch]] → [[Shadowflame]] | 1 | 3% | 0% |
-| Core : [[Liandry's Torment]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 1 | 3% | 0% |
-| Bottes : [[Sorcerer's Shoes]] | 15 | 50% | 47% |
-| Bottes : [[Ionian Boots of Lucidity]] | 11 | 37% | 55% |
-| Bottes : [[Boots of Swiftness]] | 3 | 10% | 67% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 20 | 67% | 60% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 6 | 20% | 33% |
-| Sorts : Flash + Ignite | 13 | 43% | 69% |
-| Sorts : Flash + Heal | 10 | 33% | 40% |
-| Compétences : E>Q>W (EWQEEREQEQRQQWW) | 15 | 50% | 53% |
-| Compétences : Q>E>W (EWQQQRQEQEREEW) | 8 | 27% | 62% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Relentless Hunter]] · [[Taste of Blood]] · Adaptive Force, Adaptive Force, Health Scaling | 3 | 10% | 67% |
-| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Manaflow Band]] · [[Scorch]] · Adaptive Force, Adaptive Force, Health | 3 | 10% | 67% |
-
-**Objets les plus achetés** : [[Liandry's Torment]] 80% (54% V) · [[Rylai's Crystal Scepter]] 57% (65% V) · [[Zhonya's Hourglass]] 17% (60% V) · [[Cryptbloom]] 10% (67% V) · [[Blackfire Torch]] 10% (0% V) · [[Bloodletter's Curse]] 10% (33% V) · [[Imperial Mandate]] 7% (100% V) · [[Shadowflame]] 7% (0% V) · [[Morellonomicon]] 7% (50% V) · [[Mikael's Blessing]] 3% (0% V) · [[Shurelya's Battlesong]] 3% (100% V)
-
-**Face à (même poste)** : [[Lulu]] 40% (5) · [[Nautilus]] 75% (4)
-
-### ADC : 16 parties · 56% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Liandry's Torment]] | 12 | 75% | 50% |
-| 1er objet : [[Blackfire Torch]] | 4 | 25% | 75% |
-| Core : [[Blackfire Torch]] → [[Rylai's Crystal Scepter]] → [[Liandry's Torment]] | 2 | 12% | 50% |
-| Core : [[Liandry's Torment]] → [[Blackfire Torch]] → [[Rylai's Crystal Scepter]] | 2 | 12% | 100% |
-| Core : [[Liandry's Torment]] → [[Blackfire Torch]] → [[Bloodletter's Curse]] | 2 | 12% | 0% |
-| Bottes : [[Sorcerer's Shoes]] | 14 | 88% | 64% |
-| Bottes : [[Ionian Boots of Lucidity]] | 2 | 12% | 0% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 11 | 69% | 55% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 5 | 31% | 60% |
-| Sorts : Flash + Teleport | 15 | 94% | 53% |
-| Sorts : Exhaust + Flash | 1 | 6% | 100% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEE) | 13 | 81% | 54% |
-| Compétences : Q>E>W (QWEQQRQEQEREEWW) | 2 | 12% | 100% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Presence of Mind]] · [[Cut Down]] · Ability Haste, Move Speed, Health Scaling | 7 | 44% | 57% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Presence of Mind]] · [[Cut Down]] · Ability Haste, Adaptive Force, Health | 2 | 12% | 50% |
-
-**Objets les plus achetés** : [[Liandry's Torment]] 100% (56% V) · [[Blackfire Torch]] 81% (62% V) · [[Rylai's Crystal Scepter]] 31% (80% V) · [[Void Staff]] 25% (75% V) · [[Bloodletter's Curse]] 19% (33% V) · [[Shadowflame]] 12% (100% V) · [[Rabadon's Deathcap]] 12% (50% V) · [[Cryptbloom]] 6% (100% V) · [[Zhonya's Hourglass]] 6% (100% V)
-
-**Face à (même poste)** : [[Mel]] 33% (3)
+- [[Zyra Jungle]] : 128 parties · 54% de victoires · 1er objet [[Liandry's Torment]]
+- [[Zyra Support]] : 30 parties · 53% de victoires · 1er objet [[Liandry's Torment]]
+- [[Zyra ADC]] : 16 parties · 56% de victoires · 1er objet [[Liandry's Torment]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -13,11 +13,11 @@ difficulty: 7
 ---
 # Aurelion Sol, The Star Forger
 
-Classes : [[Mage]]
+Classes : [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 184 apparitions : **99% de dégâts magiques**, soins 101/min, contrôle 0.8 s/min, encaisse 1131/min.
-Tags : #AP
+Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -123,64 +123,8 @@ The Skies Descend: Aurelion Sol drags a constellation's worth of fury down from 
 ## Builds observés (haut niveau)
 Source : 114 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### ADC : 66 parties · 61% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Rylai's Crystal Scepter]] | 41 | 62% | 58% |
-| 1er objet : [[Blackfire Torch]] | 19 | 29% | 74% |
-| 1er objet : [[Liandry's Torment]] | 5 | 8% | 40% |
-| Core : [[Blackfire Torch]] → [[Rylai's Crystal Scepter]] → [[Liandry's Torment]] | 6 | 9% | 83% |
-| Core : [[Rylai's Crystal Scepter]] → [[Liandry's Torment]] → [[Bloodletter's Curse]] | 5 | 8% | 80% |
-| Core : [[Rylai's Crystal Scepter]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 4 | 6% | 75% |
-| Bottes : [[Sorcerer's Shoes]] | 32 | 48% | 66% |
-| Bottes : [[Plated Steelcaps]] | 8 | 12% | 88% |
-| Bottes : [[Mercury's Treads]] | 6 | 9% | 50% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 32 | 48% | 59% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 24 | 36% | 67% |
-| Sorts : Flash + Teleport | 41 | 62% | 58% |
-| Sorts : Exhaust + Flash | 13 | 20% | 69% |
-| Compétences : Q>W>E (QEWQQRQWQWRWWEE) | 43 | 65% | 51% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 23 | 35% | 78% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Scorch]] / [[Presence of Mind]] · [[Cut Down]] · Adaptive Force, Adaptive Force, Health | 9 | 14% | 56% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Transcendence]] · [[Gathering Storm]] / [[Presence of Mind]] · [[Cut Down]] · Adaptive Force, Health Scaling, Tenacity & Slow Resist | 5 | 8% | 20% |
-
-**Objets les plus achetés** : [[Rylai's Crystal Scepter]] 92% (64% V) · [[Liandry's Torment]] 61% (65% V) · [[Blackfire Torch]] 44% (66% V) · [[Bloodletter's Curse]] 38% (68% V) · [[Zhonya's Hourglass]] 23% (93% V) · [[Rabadon's Deathcap]] 12% (62% V) · [[Horizon Focus]] 8% (80% V) · [[Banshee's Veil]] 6% (100% V) · [[Morellonomicon]] 2% (100% V) · [[Shadowflame]] 2% (0% V) · [[Stormsurge]] 2% (0% V) · [[Archangel's Staff]] 2% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Bloodletter's Curse]] si ≥ 2 tanks ennemis : vs tanks, 16 parties, 75% V, ×1.9 plus souvent
-- [[Zhonya's Hourglass]] si ≥ 3 AD ennemis : vs physical damage, 10 parties, 100% V, ×1.8 plus souvent
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 88% V
-
-**Face à (même poste)** : [[Jhin]] 60% (10) · [[Corki]] 29% (7) · [[Yunara]] 83% (6) · [[Ezreal]] 75% (4) · [[Aphelios]] 50% (4) · [[Kai'Sa]] 100% (4) · [[Zeri]] 0% (3) · [[Viktor]] 100% (3) · [[Tristana]] 67% (3)
-
-### Mid : 48 parties · 42% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Rylai's Crystal Scepter]] | 35 | 73% | 43% |
-| 1er objet : [[Blackfire Torch]] | 13 | 27% | 38% |
-| Core : [[Blackfire Torch]] → [[Rylai's Crystal Scepter]] → [[Liandry's Torment]] | 6 | 12% | 67% |
-| Core : [[Rylai's Crystal Scepter]] → [[Void Staff]] → [[Liandry's Torment]] | 5 | 10% | 40% |
-| Core : [[Rylai's Crystal Scepter]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 4 | 8% | 25% |
-| Bottes : [[Sorcerer's Shoes]] | 25 | 52% | 48% |
-| Bottes : [[Mercury's Treads]] | 15 | 31% | 40% |
-| Bottes : [[Plated Steelcaps]] | 4 | 8% | 25% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 25 | 52% | 44% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 22 | 46% | 41% |
-| Sorts : Flash + Teleport | 41 | 85% | 44% |
-| Sorts : Exhaust + Flash | 5 | 10% | 20% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEER) | 30 | 62% | 43% |
-| Compétences : Q>E>W (EQWQQRQEQEREEW) | 18 | 38% | 39% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Scorch]] / [[Bone Plating]] · [[Overgrowth]] · Adaptive Force, Adaptive Force, Health Scaling | 9 | 19% | 56% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Scorch]] / [[Cut Down]] · [[Presence of Mind]] · Adaptive Force, Adaptive Force, Health Scaling | 5 | 10% | 20% |
-
-**Objets les plus achetés** : [[Rylai's Crystal Scepter]] 98% (43% V) · [[Liandry's Torment]] 56% (59% V) · [[Blackfire Torch]] 44% (48% V) · [[Zhonya's Hourglass]] 19% (33% V) · [[Void Staff]] 15% (43% V) · [[Banshee's Veil]] 8% (75% V) · [[Rabadon's Deathcap]] 8% (25% V) · [[Cryptbloom]] 8% (50% V) · [[Bloodletter's Curse]] 4% (0% V) · [[Kaenic Rookern]] 4% (0% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 11 parties, 36% V
-- [[Mercury's Treads]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 25% V
-- [[Sorcerer's Shoes]] si ≥ 3 AD ennemis : vs physical damage, 15 parties, 40% V
-
-**Face à (même poste)** : [[Syndra]] 75% (4) · [[Anivia]] 50% (4) · [[Locke]] 33% (3) · [[Twisted Fate]] 0% (3) · [[Galio]] 33% (3)
+- [[Aurelion Sol ADC]] : 66 parties · 61% de victoires · 1er objet [[Rylai's Crystal Scepter]]
+- [[Aurelion Sol Mid]] : 48 parties · 42% de victoires · 1er objet [[Rylai's Crystal Scepter]]
 
 ## Conseils
 **Avec :**

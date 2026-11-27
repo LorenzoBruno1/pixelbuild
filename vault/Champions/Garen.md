@@ -13,11 +13,11 @@ difficulty: 5
 ---
 # Garen, The Might of Demacia
 
-Classes : [[Fighter]] · [[Tank]]
+Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 294 apparitions : **0% de dégâts magiques**, soins 101/min, contrôle 1.2 s/min, encaisse 2499/min.
-Tags : #AD · #HeavyCC · #Tank
+Profils : [[Profil AD]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -92,66 +92,8 @@ Garen calls upon the might of Demacia to attempt to execute an enemy champion.
 ## Builds observés (haut niveau)
 Source : 163 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Top : 141 parties · 54% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Stridebreaker]] | 133 | 94% | 54% |
-| 1er objet : [[Trinity Force]] | 2 | 1% | 50% |
-| 1er objet : [[Spear of Shojin]] | 2 | 1% | 50% |
-| Core : [[Stridebreaker]] → [[Mortal Reminder]] → [[Phantom Dancer]] | 14 | 10% | 71% |
-| Core : [[Stridebreaker]] → [[Mortal Reminder]] → [[Youmuu's Ghostblade]] | 7 | 5% | 86% |
-| Core : [[Stridebreaker]] → [[Phantom Dancer]] → [[Youmuu's Ghostblade]] | 7 | 5% | 43% |
-| Bottes : [[Berserker's Greaves]] | 89 | 63% | 51% |
-| Bottes : [[Boots of Swiftness]] | 35 | 25% | 66% |
-| Bottes : [[Plated Steelcaps]] | 11 | 8% | 46% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 30 | 21% | 67% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] | 28 | 20% | 46% |
-| Sorts : Flash + Ignite | 120 | 85% | 52% |
-| Sorts : Flash + Ghost | 10 | 7% | 70% |
-| Compétences : E>Q>W (EQWEEREQEQRQQWWRWW) | 131 | 93% | 53% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 9 | 6% | 67% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Last Stand]] / [[Axiom Arcanist]] · [[Celerity]] · Adaptive Force, Adaptive Force, Health Scaling | 24 | 17% | 33% |
-| Runes : [[Stormraider's Surge]] · [[Axiom Arcanist]] · [[Celerity]] · [[Gathering Storm]] / [[Overgrowth]] · [[Second Wind]] · Adaptive Force, Adaptive Force, Health Scaling | 16 | 11% | 50% |
-
-**Objets les plus achetés** : [[Stridebreaker]] 96% (54% V) · [[Phantom Dancer]] 38% (56% V) · [[Mortal Reminder]] 29% (58% V) · [[Youmuu's Ghostblade]] 23% (50% V) · [[Dead Man's Plate]] 15% (71% V) · [[Black Cleaver]] 11% (62% V) · [[Death's Dance]] 10% (36% V) · [[Serpent's Fang]] 8% (42% V) · [[Lord Dominik's Regards]] 6% (44% V) · [[Sterak's Gage]] 5% (29% V) · [[Force of Nature]] 4% (67% V) · [[Spear of Shojin]] 4% (33% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Dead Man's Plate]] si ≥ 2 tanks ennemis : vs tanks, 14 parties, 64% V, ×2.4 plus souvent
-- [[Mortal Reminder]] si ≥ 2 healers ennemis : Anti-heal, 21 parties, 52% V, ×1.9 plus souvent
-- [[Dead Man's Plate]] si ≥ 2 healers ennemis : Anti-heal, 10 parties, 70% V, ×1.7 plus souvent
-- [[Youmuu's Ghostblade]] si ≥ 3 AP ennemis : vs magic damage, 16 parties, 44% V, ×1.6 plus souvent
-- [[Boots of Swiftness]] si ≥ 3 AP ennemis : vs magic damage, 18 parties, 56% V
-- [[Boots of Swiftness]] si ≥ 2 healers ennemis : Anti-heal, 16 parties, 56% V
-
-**Face à (même poste)** : [[Camille]] 30% (10) · [[Warwick]] 88% (8) · [[Darius]] 83% (6) · [[Kled]] 33% (6) · [[Malphite]] 40% (5) · [[Jax]] 40% (5) · [[Vladimir]] 60% (5) · [[Gnar]] 60% (5) · [[Trundle]] 75% (4) · [[Yorick]] 25% (4)
-
-### Mid : 22 parties · 46% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Stridebreaker]] | 19 | 86% | 53% |
-| 1er objet : [[Youmuu's Ghostblade]] | 2 | 9% | 0% |
-| 1er objet : [[Phantom Dancer]] | 1 | 4% | 0% |
-| Core : [[Stridebreaker]] → [[Mortal Reminder]] → [[Phantom Dancer]] | 2 | 9% | 50% |
-| Core : [[Stridebreaker]] → [[Phantom Dancer]] → [[Youmuu's Ghostblade]] | 2 | 9% | 100% |
-| Core : [[Youmuu's Ghostblade]] → [[Lord Dominik's Regards]] → [[Stridebreaker]] | 1 | 4% | 0% |
-| Bottes : [[Boots of Swiftness]] | 12 | 55% | 58% |
-| Bottes : [[Berserker's Greaves]] | 3 | 14% | 0% |
-| Bottes : [[Mercury's Treads]] | 3 | 14% | 33% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] + [[Stealth Ward]] | 8 | 36% | 50% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] | 5 | 23% | 60% |
-| Sorts : Flash + Ignite | 18 | 82% | 50% |
-| Sorts : Flash + Teleport | 2 | 9% | 0% |
-| Compétences : E>Q>W (EWQEEREQEQRQQWW) | 19 | 86% | 42% |
-| Compétences : Q>E>W (EWEQERQQQQREEWWRWW) | 2 | 9% | 100% |
-| Runes : [[Stormraider's Surge]] · [[Nimbus Cloak]] · [[Celerity]] · [[Gathering Storm]] / [[Overgrowth]] · [[Second Wind]] · Adaptive Force, Adaptive Force, Health | 3 | 14% | 100% |
-| Runes : [[Stormraider's Surge]] · [[Axiom Arcanist]] · [[Celerity]] · [[Gathering Storm]] / [[Overgrowth]] · [[Second Wind]] · Adaptive Force, Adaptive Force, Health Scaling | 3 | 14% | 0% |
-
-**Objets les plus achetés** : [[Stridebreaker]] 96% (48% V) · [[Youmuu's Ghostblade]] 55% (42% V) · [[Phantom Dancer]] 36% (50% V) · [[Voltaic Cyclosword]] 27% (50% V) · [[Mortal Reminder]] 18% (75% V) · [[Serpent's Fang]] 18% (50% V) · [[Lord Dominik's Regards]] 14% (33% V) · [[Dead Man's Plate]] 9% (50% V) · [[Infinity Edge]] 9% (50% V) · [[Force of Nature]] 9% (0% V) · [[Sterak's Gage]] 9% (50% V) · [[Death's Dance]] 4% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Youmuu's Ghostblade]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 56% V, ×1.7 plus souvent
-
-**Face à (même poste)** : [[Ahri]] 67% (3) · [[Yone]] 67% (3)
+- [[Garen Top]] : 141 parties · 54% de victoires · 1er objet [[Stridebreaker]]
+- [[Garen Mid]] : 22 parties · 46% de victoires · 1er objet [[Stridebreaker]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

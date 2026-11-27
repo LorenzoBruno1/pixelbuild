@@ -13,11 +13,11 @@ difficulty: 7
 ---
 # Talon, the Blade's Shadow
 
-Classes : [[Assassin]]
+Classes : [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 487 apparitions : **0% de dégâts magiques**, soins 402/min, contrôle 0.2 s/min, encaisse 1635/min.
-Tags : #AD · #Assassin
+Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -95,68 +95,8 @@ If Talon cancels the Invisibility with an Attack or with Noxian Diplomacy, the b
 ## Builds observés (haut niveau)
 Source : 325 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Jungle : 263 parties · 51% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Umbral Glaive]] | 147 | 56% | 48% |
-| 1er objet : [[Hubris]] | 67 | 26% | 55% |
-| 1er objet : [[Youmuu's Ghostblade]] | 19 | 7% | 53% |
-| Core : [[Umbral Glaive]] → [[Bastionbreaker]] → [[Voltaic Cyclosword]] | 37 | 14% | 54% |
-| Core : [[Umbral Glaive]] → [[Serpent's Fang]] → [[Voltaic Cyclosword]] | 21 | 8% | 57% |
-| Core : [[Umbral Glaive]] → [[Edge of Night]] → [[Voltaic Cyclosword]] | 19 | 7% | 53% |
-| Bottes : [[Boots of Swiftness]] | 78 | 30% | 58% |
-| Bottes : [[Ionian Boots of Lucidity]] | 57 | 22% | 56% |
-| Bottes : [[Mercury's Treads]] | 26 | 10% | 54% |
-| Départ : [[Gustwalker Hatchling]] | 51 | 19% | 65% |
-| Départ : [[Gustwalker Hatchling]] + [[Stealth Ward]] | 47 | 18% | 49% |
-| Sorts : Flash + Smite | 250 | 95% | 51% |
-| Sorts : Smite + Ignite | 13 | 5% | 62% |
-| Compétences : W>Q>E (WQEWWRWQWQRQQEEREE) | 259 | 98% | 52% |
-| Compétences : Q>W>E (WQEWWRWQQQQRWEEERE) | 2 | 1% | 0% |
-| Runes : [[Fleet Footwork]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Adaptive Force, Adaptive Force, Health Scaling | 59 | 22% | 58% |
-| Runes : [[Fleet Footwork]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Magical Footwear]] · [[Cosmic Insight]] · Adaptive Force, Adaptive Force, Health Scaling | 34 | 13% | 44% |
-
-**Objets les plus achetés** : [[Umbral Glaive]] 81% (50% V) · [[Voltaic Cyclosword]] 59% (55% V) · [[Edge of Night]] 35% (61% V) · [[Bastionbreaker]] 33% (57% V) · [[Serpent's Fang]] 30% (58% V) · [[Hubris]] 27% (53% V) · [[Lord Dominik's Regards]] 25% (54% V) · [[Youmuu's Ghostblade]] 18% (56% V) · [[Serylda's Grudge]] 13% (51% V) · [[Mortal Reminder]] 7% (63% V) · [[Guardian Angel]] 6% (75% V) · [[Death's Dance]] 6% (44% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Edge of Night]] si ≥ 3 heavy CC ennemis : vs crowd control, 12 parties, 67% V, ×1.7 plus souvent
-- [[Hubris]] si ≥ 3 AD ennemis : vs physical damage, 41 parties, 51% V, ×1.6 plus souvent, **acheté en 1er**
-- [[Hubris]] si ≥ 2 assassins ennemis : vs burst, 44 parties, 57% V, ×1.6 plus souvent, **acheté en 1er**
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 21 parties, 52% V
-- [[Boots of Swiftness]] si ≥ 3 heavy CC ennemis : vs crowd control, 12 parties, 50% V
-- [[Ionian Boots of Lucidity]] si ≥ 2 healers ennemis : Anti-heal, 24 parties, 50% V
-
-**Face à (même poste)** : [[Lee Sin]] 59% (17) · [[Hecarim]] 38% (16) · [[Naafiri]] 64% (14) · [[Kha'Zix]] 38% (13) · [[Jarvan IV]] 64% (11) · [[Qiyana]] 55% (11) · [[Graves]] 20% (10) · [[Ivern]] 56% (9) · [[Cho'Gath]] 44% (9) · [[Vi]] 22% (9)
-
-### Mid : 62 parties · 61% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Umbral Glaive]] | 20 | 32% | 65% |
-| 1er objet : [[Youmuu's Ghostblade]] | 13 | 21% | 46% |
-| 1er objet : [[Profane Hydra]] | 10 | 16% | 60% |
-| Core : [[Hubris]] → [[Black Cleaver]] → [[Death's Dance]] | 2 | 3% | 100% |
-| Core : [[Profane Hydra]] → [[Black Cleaver]] → [[Serpent's Fang]] | 2 | 3% | 50% |
-| Core : [[Youmuu's Ghostblade]] → [[Edge of Night]] → [[Voltaic Cyclosword]] | 2 | 3% | 50% |
-| Bottes : [[Ionian Boots of Lucidity]] | 28 | 45% | 57% |
-| Bottes : [[Mercury's Treads]] | 14 | 23% | 64% |
-| Bottes : [[Boots of Swiftness]] | 10 | 16% | 60% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 35 | 56% | 63% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 15 | 24% | 60% |
-| Sorts : Flash + Ignite | 59 | 95% | 61% |
-| Sorts : Cleanse + Flash | 3 | 5% | 67% |
-| Compétences : W>Q>E (WQEWWRWQWQRQQE) | 60 | 97% | 63% |
-| Compétences : Q>W>E (WQQEQRQWQWRWWEERE) | 2 | 3% | 0% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Sudden Impact]] · [[Treasure Hunter]] · Adaptive Force, Adaptive Force, Health | 10 | 16% | 80% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Last Stand]] / [[Sudden Impact]] · [[Treasure Hunter]] · Adaptive Force, Adaptive Force, Health | 5 | 8% | 60% |
-
-**Objets les plus achetés** : [[Youmuu's Ghostblade]] 37% (56% V) · [[Umbral Glaive]] 37% (70% V) · [[Voltaic Cyclosword]] 29% (50% V) · [[Edge of Night]] 24% (53% V) · [[Black Cleaver]] 23% (71% V) · [[Profane Hydra]] 21% (54% V) · [[Serpent's Fang]] 18% (46% V) · [[Hubris]] 16% (80% V) · [[Serylda's Grudge]] 16% (60% V) · [[Lord Dominik's Regards]] 13% (50% V) · [[Death's Dance]] 10% (83% V) · [[Eclipse]] 10% (50% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Serylda's Grudge]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 62% V, ×3.3 plus souvent
-- [[Umbral Glaive]] si ≥ 3 AP ennemis : vs magic damage, 18 parties, 72% V, ×2.4 plus souvent, **acheté en 1er**
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 12 parties, 67% V
-
-**Face à (même poste)** : [[Ahri]] 20% (5) · [[Akali]] 60% (5) · [[Aurora]] 67% (3) · [[Yasuo]] 33% (3) · [[Zed]] 67% (3) · [[Locke]] 67% (3) · [[Yone]] 100% (3) · [[Syndra]] 100% (3) · [[Ekko]] 33% (3)
+- [[Talon Jungle]] : 263 parties · 51% de victoires · 1er objet [[Umbral Glaive]]
+- [[Talon Mid]] : 62 parties · 61% de victoires · 1er objet [[Umbral Glaive]]
 
 ## Conseils
 **Avec :**

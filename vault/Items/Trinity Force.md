@@ -24,19 +24,19 @@ Attacking grants 20 Move Speed for 2 seconds.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Ezreal]] ADC : acheté dans 94% des parties (677), 45% de victoires
-- [[Camille]] Top : acheté dans 99% des parties (229), 53% de victoires
-- [[Jax]] Top : acheté dans 82% des parties (201), 55% de victoires
-- [[Gnar]] Top : acheté dans 94% des parties (185), 48% de victoires
-- [[Vi]] Jungle : acheté dans 86% des parties (169), 56% de victoires
-- [[Wukong]] Jungle : acheté dans 99% des parties (154), 45% de victoires
-- [[Corki]] ADC : acheté dans 37% des parties (144), 52% de victoires
-- [[Zaahen]] Top : acheté dans 78% des parties (112), 58% de victoires
-- [[Kindred]] Jungle : acheté dans 48% des parties (96), 49% de victoires
-- [[Yorick]] Top : acheté dans 58% des parties (94), 46% de victoires
-- [[Fiora]] Top : acheté dans 42% des parties (82), 61% de victoires
-- [[Nasus]] Top : acheté dans 73% des parties (60), 53% de victoires
+- [[Ezreal ADC]] : acheté dans 94% des parties (677), 45% de victoires
+- [[Camille Top]] : acheté dans 99% des parties (229), 53% de victoires
+- [[Jax Top]] : acheté dans 82% des parties (201), 55% de victoires
+- [[Gnar Top]] : acheté dans 94% des parties (185), 48% de victoires
+- [[Vi Jungle]] : acheté dans 86% des parties (169), 56% de victoires
+- [[Wukong Jungle]] : acheté dans 99% des parties (154), 45% de victoires
+- [[Corki ADC]] : acheté dans 37% des parties (144), 52% de victoires
+- [[Zaahen Top]] : acheté dans 78% des parties (112), 58% de victoires
+- [[Kindred Jungle]] : acheté dans 48% des parties (96), 49% de victoires
+- [[Yorick Top]] : acheté dans 58% des parties (94), 46% de victoires
+- [[Fiora Top]] : acheté dans 42% des parties (82), 61% de victoires
+- [[Nasus Top]] : acheté dans 73% des parties (60), 53% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Nasus]] Mid si ≥ 3 AD (21 parties)
-- [[Corki]] Top si ≥ 2 assassins (10 parties)
+- [[Nasus Mid]] si ≥ 3 AD (21 parties)
+- [[Corki Top]] si ≥ 2 assassins (10 parties)

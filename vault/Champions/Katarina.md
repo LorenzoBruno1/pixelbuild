@@ -13,11 +13,11 @@ difficulty: 8
 ---
 # Katarina, the Sinister Blade
 
-Classes : [[Assassin]] · [[Mage]]
+Classes : [[Classe Assassin]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 351 apparitions : **74% de dégâts magiques**, soins 185/min, contrôle 0.1 s/min, encaisse 1505/min.
-Tags : #AP · #Assassin
+Profils : [[Profil AP]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -94,93 +94,9 @@ Total over {{ duration }} seconds to each enemy: {{ totaldamagecalc }} magic dam
 ## Builds observés (haut niveau)
 Source : 222 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Mid : 165 parties · 47% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Lich Bane]] | 81 | 49% | 54% |
-| 1er objet : [[Kraken Slayer]] | 55 | 33% | 42% |
-| 1er objet : [[Hextech Gunblade]] | 10 | 6% | 50% |
-| Core : [[Lich Bane]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 32 | 19% | 59% |
-| Core : [[Kraken Slayer]] → [[Terminus]] → [[Death's Dance]] | 13 | 8% | 69% |
-| Core : [[Kraken Slayer]] → [[Blade of The Ruined King]] → [[Terminus]] | 12 | 7% | 42% |
-| Bottes : [[Sorcerer's Shoes]] | 91 | 55% | 54% |
-| Bottes : [[Mercury's Treads]] | 28 | 17% | 46% |
-| Bottes : [[Plated Steelcaps]] | 15 | 9% | 47% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 36 | 22% | 42% |
-| Départ : [[Dark Seal]] + [[Refillable Potion]] + [[Stealth Ward]] | 22 | 13% | 46% |
-| Sorts : Flash + Ignite | 146 | 88% | 49% |
-| Sorts : Flash + Teleport | 13 | 8% | 23% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWR) | 133 | 81% | 51% |
-| Compétences : E>Q>W (QEWQQREEEERQQWWRWW) | 32 | 19% | 31% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Triumph]] · [[Coup de Grace]] · Adaptive Force, Adaptive Force, Health | 16 | 10% | 31% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Coup de Grace]] · [[Triumph]] · Adaptive Force, Adaptive Force, Health Scaling | 16 | 10% | 62% |
-
-**Objets les plus achetés** : [[Lich Bane]] 51% (55% V) · [[Shadowflame]] 51% (52% V) · [[Kraken Slayer]] 36% (39% V) · [[Zhonya's Hourglass]] 25% (54% V) · [[Terminus]] 24% (50% V) · [[Blade of The Ruined King]] 16% (31% V) · [[Rabadon's Deathcap]] 12% (45% V) · [[Death's Dance]] 12% (60% V) · [[Nashor's Tooth]] 8% (36% V) · [[Hextech Gunblade]] 7% (50% V) · [[Void Staff]] 7% (36% V) · [[Stormsurge]] 6% (33% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Death's Dance]] si ≥ 3 AD ennemis : vs physical damage, 16 parties, 62% V, ×3.4 plus souvent
-- [[Death's Dance]] si ≥ 2 assassins ennemis : vs burst, 15 parties, 60% V, ×2.9 plus souvent
-- [[Blade of The Ruined King]] si ≥ 2 tanks ennemis : vs tanks, 16 parties, 25% V, ×1.7 plus souvent
-
-**Face à (même poste)** : [[Syndra]] 46% (11) · [[Zed]] 62% (8) · [[Ekko]] 57% (7) · [[Yone]] 43% (7) · [[Locke]] 50% (6) · [[Akali]] 33% (6) · [[Akshan]] 40% (5) · [[Zoe]] 60% (5) · [[Orianna]] 80% (5) · [[Fizz]] 40% (5)
-
-### ADC : 46 parties · 52% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Kraken Slayer]] | 36 | 78% | 50% |
-| 1er objet : [[Stridebreaker]] | 7 | 15% | 57% |
-| 1er objet : [[Lich Bane]] | 2 | 4% | 50% |
-| Core : [[Kraken Slayer]] → [[Terminus]] → [[Death's Dance]] | 10 | 22% | 60% |
-| Core : [[Kraken Slayer]] → [[Blade of The Ruined King]] → [[Terminus]] | 9 | 20% | 67% |
-| Core : [[Stridebreaker]] → [[Experimental Hexplate]] → [[Kraken Slayer]] | 4 | 9% | 75% |
-| Bottes : [[Plated Steelcaps]] | 15 | 33% | 60% |
-| Bottes : [[Gluttonous Greaves]] | 13 | 28% | 38% |
-| Bottes : [[Mercury's Treads]] | 5 | 11% | 40% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 17 | 37% | 71% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 9 | 20% | 56% |
-| Sorts : Flash + Barrier | 16 | 35% | 44% |
-| Sorts : Flash + Ignite | 13 | 28% | 69% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 24 | 52% | 46% |
-| Compétences : E>Q>W (QEWQQREEEEQRQWWW) | 20 | 44% | 65% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Cash Back]] · [[Triple Tonic]] · Adaptive Force, Adaptive Force, Health | 7 | 15% | 43% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Cash Back]] · [[Biscuit Delivery]] · Adaptive Force, Adaptive Force, Health | 5 | 11% | 60% |
-
-**Objets les plus achetés** : [[Kraken Slayer]] 91% (52% V) · [[Terminus]] 67% (52% V) · [[Death's Dance]] 35% (69% V) · [[Blade of The Ruined King]] 30% (57% V) · [[Experimental Hexplate]] 30% (57% V) · [[Stridebreaker]] 22% (50% V) · [[Jak'Sho, The Protean]] 13% (67% V) · [[Lich Bane]] 6% (67% V) · [[Shadowflame]] 6% (67% V) · [[Kaenic Rookern]] 2% (100% V) · [[Zhonya's Hourglass]] 2% (0% V) · [[Nashor's Tooth]] 2% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Blade of The Ruined King]] si ≥ 2 tanks ennemis : vs tanks, 11 parties, 55% V, ×2.1 plus souvent
-- [[Death's Dance]] si ≥ 3 AD ennemis : vs physical damage, 11 parties, 73% V, ×1.8 plus souvent
-- [[Experimental Hexplate]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 56% V, ×1.5 plus souvent
-- [[Blade of The Ruined King]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 67% V, ×1.5 plus souvent
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 13 parties, 69% V
-- [[Gluttonous Greaves]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 50% V
-
-**Face à (même poste)** : [[Kai'Sa]] 33% (9) · [[Ezreal]] 75% (4) · [[Xayah]] 33% (3) · [[Yunara]] 67% (3) · [[Yasuo]] 33% (3)
-
-### Top : 11 parties · 46% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Kraken Slayer]] | 3 | 27% | 67% |
-| 1er objet : [[Hextech Gunblade]] | 2 | 18% | 50% |
-| 1er objet : [[Lich Bane]] | 2 | 18% | 50% |
-| Core : [[Kraken Slayer]] → [[Terminus]] → [[Death's Dance]] | 2 | 18% | 50% |
-| Core : [[Stridebreaker]] → [[Terminus]] → [[Kraken Slayer]] | 1 | 9% | 100% |
-| Core : [[Kraken Slayer]] → [[Blade of The Ruined King]] → [[Terminus]] | 1 | 9% | 100% |
-| Bottes : [[Sorcerer's Shoes]] | 4 | 36% | 25% |
-| Bottes : [[Gluttonous Greaves]] | 3 | 27% | 67% |
-| Bottes : [[Plated Steelcaps]] | 2 | 18% | 100% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 3 | 27% | 100% |
-| Départ : [[Dark Seal]] + [[Refillable Potion]] + [[Stealth Ward]] | 2 | 18% | 50% |
-| Sorts : Flash + Ignite | 8 | 73% | 50% |
-| Sorts : Exhaust + Flash | 1 | 9% | 100% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWR) | 8 | 73% | 25% |
-| Compétences : E>Q>W (QEWQQREEEERQQWWR) | 3 | 27% | 100% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Bone Plating]] · [[Overgrowth]] · Adaptive Force, Adaptive Force, Health | 2 | 18% | 100% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Triumph]] · [[Coup de Grace]] · Adaptive Force, Adaptive Force, Health Scaling | 1 | 9% | 0% |
-
-**Objets les plus achetés** : [[Kraken Slayer]] 36% (75% V) · [[Terminus]] 36% (75% V) · [[Nashor's Tooth]] 36% (25% V) · [[Shadowflame]] 36% (25% V) · [[Rabadon's Deathcap]] 27% (33% V) · [[Titanic Hydra]] 18% (50% V) · [[Hextech Gunblade]] 18% (50% V) · [[Death's Dance]] 18% (50% V) · [[Lich Bane]] 18% (50% V) · [[Void Staff]] 18% (50% V) · [[Stridebreaker]] 9% (100% V) · [[Blade of The Ruined King]] 9% (100% V)
-
-**Face à (même poste)** : [[Renekton]] 0% (3)
+- [[Katarina Mid]] : 165 parties · 47% de victoires · 1er objet [[Lich Bane]]
+- [[Katarina ADC]] : 46 parties · 52% de victoires · 1er objet [[Kraken Slayer]]
+- [[Katarina Top]] : 11 parties · 46% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

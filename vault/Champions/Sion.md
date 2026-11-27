@@ -13,11 +13,11 @@ difficulty: 5
 ---
 # Sion, The Undead Juggernaut
 
-Classes : [[Tank]] · [[Fighter]]
+Classes : [[Classe Tank]] · [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 348 apparitions : **37% de dégâts magiques**, soins 337/min, contrôle 1.4 s/min, encaisse 3972/min.
-Tags : #AD · #HeavyCC · #Tank
+Profils : [[Profil AD]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -98,94 +98,9 @@ At the end of the charge, Sion deals between {{ mindamagetotal }} and {{ maxdama
 ## Builds observés (haut niveau)
 Source : 204 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Top : 157 parties · 52% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Hollow Radiance]] | 30 | 19% | 53% |
-| 1er objet : [[Unending Despair]] | 29 | 18% | 66% |
-| 1er objet : [[Sunfire Aegis]] | 29 | 18% | 48% |
-| Core : [[Sunfire Aegis]] → [[Unending Despair]] → [[Thornmail]] | 4 | 2% | 50% |
-| Core : [[Sunfire Aegis]] → [[Unending Despair]] → [[Spirit Visage]] | 4 | 2% | 50% |
-| Core : [[Hollow Radiance]] → [[Unending Despair]] → [[Randuin's Omen]] | 3 | 2% | 33% |
-| Bottes : [[Plated Steelcaps]] | 101 | 64% | 54% |
-| Bottes : [[Mercury's Treads]] | 30 | 19% | 40% |
-| Bottes : [[Boots of Swiftness]] | 19 | 12% | 63% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] + [[Stealth Ward]] | 57 | 36% | 54% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] | 37 | 24% | 49% |
-| Sorts : Flash + Teleport | 149 | 95% | 52% |
-| Sorts : Flash + Ignite | 5 | 3% | 40% |
-| Compétences : Q>W>E (WQEQQRQWQWRWWEEREE) | 145 | 92% | 51% |
-| Compétences : Q>E>W (QWEQQRQEQEREEWWRW) | 10 | 6% | 50% |
-| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Conditioning]] · [[Overgrowth]] / [[Approach Velocity]] · [[Cash Back]] · Attack Speed, Adaptive Force, Health Scaling | 22 | 14% | 55% |
-| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Conditioning]] · [[Overgrowth]] / [[Legend Haste]] · [[Triumph]] · Attack Speed, Adaptive Force, Health Scaling | 11 | 7% | 55% |
-
-**Objets les plus achetés** : [[Unending Despair]] 59% (50% V) · [[Hollow Radiance]] 24% (55% V) · [[Sunfire Aegis]] 22% (54% V) · [[Kaenic Rookern]] 20% (55% V) · [[Thornmail]] 19% (70% V) · [[Titanic Hydra]] 18% (59% V) · [[Randuin's Omen]] 17% (50% V) · [[Heartsteel]] 15% (29% V) · [[Spirit Visage]] 13% (60% V) · [[Jak'Sho, The Protean]] 12% (47% V) · [[Frozen Heart]] 8% (69% V) · [[Knight's Vow]] 4% (71% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Kaenic Rookern]] si ≥ 3 AP ennemis : vs magic damage, 23 parties, 48% V, ×3.5 plus souvent, **acheté en 1er**
-- [[Jak'Sho, The Protean]] si ≥ 3 AP ennemis : vs magic damage, 13 parties, 38% V, ×2.6 plus souvent
-- [[Thornmail]] si ≥ 3 AD ennemis : vs physical damage, 20 parties, 75% V, ×2.4 plus souvent
-- [[Heartsteel]] si ≥ 2 healers ennemis : Anti-heal, 12 parties, 17% V, ×2.3 plus souvent, **acheté en 1er**
-- [[Hollow Radiance]] si ≥ 3 AP ennemis : vs magic damage, 24 parties, 50% V, ×2.1 plus souvent, **acheté en 1er**
-- [[Heartsteel]] si ≥ 2 tanks ennemis : vs tanks, 13 parties, 31% V, ×1.8 plus souvent, **acheté en 1er**
-- [[Thornmail]] si ≥ 2 healers ennemis : Anti-heal, 13 parties, 77% V, ×1.8 plus souvent
-- [[Sunfire Aegis]] si ≥ 2 healers ennemis : Anti-heal, 15 parties, 67% V, ×1.8 plus souvent, **acheté en 1er**
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 24 parties, 42% V
-- [[Boots of Swiftness]] si ≥ 2 tanks ennemis : vs tanks, 11 parties, 55% V
-
-**Face à (même poste)** : [[Jayce]] 64% (11) · [[Pantheon]] 86% (7) · [[Ambessa]] 67% (6) · [[Irelia]] 83% (6) · [[Yone]] 50% (6) · [[Yorick]] 40% (5) · [[Teemo]] 60% (5) · [[Darius]] 50% (4) · [[Dr. Mundo]] 75% (4) · [[Gangplank]] 50% (4)
-
-### Mid : 28 parties · 50% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Hollow Radiance]] | 12 | 43% | 67% |
-| 1er objet : [[Heartsteel]] | 10 | 36% | 50% |
-| 1er objet : [[Titanic Hydra]] | 3 | 11% | 0% |
-| Core : [[Hollow Radiance]] → [[Unending Despair]] → [[Spirit Visage]] | 3 | 11% | 100% |
-| Core : [[Spirit Visage]] → [[Unending Despair]] → [[Randuin's Omen]] | 1 | 4% | 100% |
-| Core : [[Hollow Radiance]] → [[Unending Despair]] → [[Heartsteel]] | 1 | 4% | 0% |
-| Bottes : [[Plated Steelcaps]] | 11 | 39% | 55% |
-| Bottes : [[Mercury's Treads]] | 9 | 32% | 56% |
-| Bottes : [[Boots of Swiftness]] | 5 | 18% | 40% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] + [[Stealth Ward]] | 9 | 32% | 44% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] | 8 | 29% | 50% |
-| Sorts : Flash + Teleport | 23 | 82% | 52% |
-| Sorts : Teleport + Ignite | 3 | 11% | 67% |
-| Compétences : Q>W>E (WQEQQRQWQWRWWEERE) | 26 | 93% | 46% |
-| Compétences : W>Q>E (WQEWWRWQWQRQQEER) | 2 | 7% | 100% |
-| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Conditioning]] · [[Overgrowth]] / [[Approach Velocity]] · [[Cash Back]] · Attack Speed, Adaptive Force, Health Scaling | 5 | 18% | 20% |
-| Runes : [[Grasp of the Undying]] · [[Shield Bash]] · [[Second Wind]] · [[Overgrowth]] / [[Biscuit Delivery]] · [[Approach Velocity]] · Attack Speed, Adaptive Force, Health Scaling | 2 | 7% | 50% |
-
-**Objets les plus achetés** : [[Unending Despair]] 46% (46% V) · [[Hollow Radiance]] 43% (67% V) · [[Heartsteel]] 43% (42% V) · [[Titanic Hydra]] 32% (67% V) · [[Spirit Visage]] 18% (100% V) · [[Randuin's Omen]] 14% (50% V) · [[Thornmail]] 14% (75% V) · [[Overlord's Bloodmail]] 11% (67% V) · [[Jak'Sho, The Protean]] 11% (67% V) · [[Force of Nature]] 7% (100% V) · [[Locket of the Iron Solari]] 7% (100% V) · [[Knight's Vow]] 7% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Hollow Radiance]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 50% V, ×1.7 plus souvent, **acheté en 1er**
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 50% V
-
-**Face à (même poste)** : [[Ahri]] 50% (4) · [[Yasuo]] 25% (4)
-
-### Jungle : 19 parties · 47% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Heartsteel]] | 9 | 47% | 44% |
-| 1er objet : [[Youmuu's Ghostblade]] | 4 | 21% | 75% |
-| 1er objet : [[Serpent's Fang]] | 2 | 10% | 0% |
-| Core : [[Heartsteel]] → [[Overlord's Bloodmail]] → [[Unending Despair]] | 3 | 16% | 67% |
-| Core : [[Serpent's Fang]] → [[Mortal Reminder]] → [[Axiom Arc]] | 2 | 10% | 0% |
-| Core : [[Overlord's Bloodmail]] → [[Unending Despair]] → [[Heartsteel]] | 1 | 5% | 0% |
-| Bottes : [[Boots of Swiftness]] | 8 | 42% | 38% |
-| Bottes : [[Plated Steelcaps]] | 6 | 32% | 67% |
-| Bottes : [[Mercury's Treads]] | 3 | 16% | 33% |
-| Départ : [[Mosstomper Seedling]] + [[Stealth Ward]] | 4 | 21% | 75% |
-| Départ : [[Gustwalker Hatchling]] + [[Stealth Ward]] | 3 | 16% | 0% |
-| Sorts : Flash + Smite | 16 | 84% | 50% |
-| Sorts : Ghost + Smite | 3 | 16% | 33% |
-| Compétences : Q>W>E (WQQEQRQWQWRWWEE) | 13 | 68% | 38% |
-| Compétences : Q>E>W (WQQEQRQEQEREEW) | 6 | 32% | 67% |
-| Runes : [[Grasp of the Undying]] · [[Shield Bash]] · [[Conditioning]] · [[Overgrowth]] / [[Magical Footwear]] · [[Approach Velocity]] · Attack Speed, Health Scaling, Health Scaling | 4 | 21% | 75% |
-| Runes : [[Grasp of the Undying]] · [[Shield Bash]] · [[Conditioning]] · [[Overgrowth]] / [[Cash Back]] · [[Approach Velocity]] · Attack Speed, Adaptive Force, Health Scaling | 2 | 10% | 0% |
-
-**Objets les plus achetés** : [[Heartsteel]] 58% (46% V) · [[Unending Despair]] 37% (57% V) · [[Youmuu's Ghostblade]] 32% (67% V) · [[Overlord's Bloodmail]] 26% (60% V) · [[Axiom Arc]] 21% (50% V) · [[The Collector]] 21% (25% V) · [[Serpent's Fang]] 16% (33% V) · [[Lord Dominik's Regards]] 16% (100% V) · [[Spirit Visage]] 16% (33% V) · [[Mortal Reminder]] 10% (0% V) · [[Titanic Hydra]] 10% (50% V) · [[Voltaic Cyclosword]] 10% (50% V)
+- [[Sion Top]] : 157 parties · 52% de victoires · 1er objet [[Hollow Radiance]]
+- [[Sion Mid]] : 28 parties · 50% de victoires · 1er objet [[Hollow Radiance]] ⚠️ petit échantillon
+- [[Sion Jungle]] : 19 parties · 47% de victoires · 1er objet [[Heartsteel]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

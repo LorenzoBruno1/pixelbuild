@@ -13,11 +13,11 @@ difficulty: 8
 ---
 # Rengar, the Pridestalker
 
-Classes : [[Assassin]] · [[Fighter]]
+Classes : [[Classe Assassin]] · [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 273 apparitions : **6% de dégâts magiques**, soins 528/min, contrôle 0.6 s/min, encaisse 1658/min.
-Tags : #AD · #Healer · #Assassin
+Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -114,56 +114,8 @@ After {{ fadetime }} seconds, Rengar becomes Camouflaged and can leap without be
 ## Builds observés (haut niveau)
 Source : 198 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Jungle : 187 parties · 50% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Umbral Glaive]] | 157 | 84% | 52% |
-| 1er objet : [[Hubris]] | 13 | 7% | 38% |
-| 1er objet : [[Youmuu's Ghostblade]] | 6 | 3% | 33% |
-| Core : [[Umbral Glaive]] → [[Lord Dominik's Regards]] → [[Edge of Night]] | 21 | 11% | 57% |
-| Core : [[Umbral Glaive]] → [[Edge of Night]] → [[Profane Hydra]] | 18 | 10% | 67% |
-| Core : [[Umbral Glaive]] → [[Lord Dominik's Regards]] → [[Profane Hydra]] | 15 | 8% | 53% |
-| Bottes : [[Ionian Boots of Lucidity]] | 66 | 35% | 61% |
-| Bottes : [[Plated Steelcaps]] | 5 | 3% | 100% |
-| Bottes : [[Boots of Swiftness]] | 5 | 3% | 60% |
-| Départ : [[Gustwalker Hatchling]] + [[Stealth Ward]] | 80 | 43% | 50% |
-| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 52 | 28% | 54% |
-| Sorts : Flash + Smite | 187 | 100% | 50% |
-| Compétences : Q>E>W (QWEQQRQEQEREEWWRWW) | 180 | 96% | 51% |
-| Compétences : Q>W>E (QWEQQRQEQWRWEWW) | 5 | 3% | 60% |
-| Runes : [[Fleet Footwork]] · [[Triumph]] · [[Legend Alacrity]] · [[Cut Down]] / [[Sudden Impact]] · [[Ultimate Hunter]] · Attack Speed, Adaptive Force, Health Scaling | 77 | 41% | 53% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Cut Down]] / [[Sudden Impact]] · [[Ultimate Hunter]] · Attack Speed, Adaptive Force, Health Scaling | 16 | 9% | 50% |
-
-**Objets les plus achetés** : [[Umbral Glaive]] 87% (51% V) · [[Lord Dominik's Regards]] 50% (56% V) · [[Profane Hydra]] 50% (62% V) · [[Edge of Night]] 43% (60% V) · [[Serpent's Fang]] 29% (56% V) · [[Voltaic Cyclosword]] 9% (47% V) · [[Infinity Edge]] 8% (50% V) · [[Hubris]] 8% (43% V) · [[Mortal Reminder]] 5% (50% V) · [[Youmuu's Ghostblade]] 4% (43% V) · [[Guardian Angel]] 3% (80% V) · [[Bastionbreaker]] 3% (40% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Edge of Night]] si ≥ 3 heavy CC ennemis : vs crowd control, 12 parties, 75% V, ×1.7 plus souvent
-
-**Face à (même poste)** : [[Qiyana]] 58% (19) · [[Lee Sin]] 39% (18) · [[Jarvan IV]] 22% (9) · [[Viego]] 25% (8) · [[Kha'Zix]] 75% (8) · [[Nidalee]] 33% (6) · [[Naafiri]] 60% (5) · [[Rek'Sai]] 80% (5) · [[Graves]] 80% (5) · [[Vi]] 60% (5)
-
-### Support : 11 parties · 36% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Locket of the Iron Solari]] | 6 | 55% | 17% |
-| 1er objet : [[Umbral Glaive]] | 5 | 46% | 60% |
-| Core : [[Locket of the Iron Solari]] → [[Knight's Vow]] → [[Mikael's Blessing]] | 2 | 18% | 0% |
-| Core : [[Umbral Glaive]] → [[Edge of Night]] → [[Voltaic Cyclosword]] | 1 | 9% | 100% |
-| Core : [[Locket of the Iron Solari]] → [[Protoplasm Harness]] → [[Knight's Vow]] | 1 | 9% | 0% |
-| Bottes : [[Ionian Boots of Lucidity]] | 4 | 36% | 50% |
-| Bottes : [[Plated Steelcaps]] | 3 | 27% | 0% |
-| Bottes : [[Mercury's Treads]] | 2 | 18% | 50% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 10 | 91% | 30% |
-| Départ : [[Long Sword]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] + [[Oracle Lens]] | 1 | 9% | 100% |
-| Sorts : Flash + Ignite | 10 | 91% | 40% |
-| Sorts : Exhaust + Flash | 1 | 9% | 0% |
-| Compétences : E>W>Q (EWQEEREWEWR) | 6 | 55% | 17% |
-| Compétences : Q>E>W (QWEQQRQEQEREEW) | 5 | 46% | 60% |
-| Runes : [[Arcane Comet]] · [[Nimbus Cloak]] · [[Transcendence]] · [[Scorch]] / [[Sudden Impact]] · [[Sixth Sense]] · Ability Haste, Adaptive Force, Health | 6 | 55% | 17% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Triumph]] · [[Cut Down]] · Adaptive Force, Adaptive Force, Health | 2 | 18% | 50% |
-
-**Objets les plus achetés** : [[Locket of the Iron Solari]] 55% (17% V) · [[Umbral Glaive]] 46% (60% V) · [[Knight's Vow]] 46% (20% V) · [[Profane Hydra]] 27% (33% V) · [[Edge of Night]] 18% (50% V) · [[Mikael's Blessing]] 18% (0% V) · [[Voltaic Cyclosword]] 9% (100% V) · [[Abyssal Mask]] 9% (0% V) · [[Protoplasm Harness]] 9% (0% V) · [[Mortal Reminder]] 9% (0% V)
-
-**Face à (même poste)** : [[Alistar]] 33% (3)
+- [[Rengar Jungle]] : 187 parties · 50% de victoires · 1er objet [[Umbral Glaive]]
+- [[Rengar Support]] : 11 parties · 36% de victoires · 1er objet [[Locket of the Iron Solari]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

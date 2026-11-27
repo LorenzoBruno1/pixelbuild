@@ -13,11 +13,11 @@ difficulty: 5
 ---
 # Zoe, the Aspect of Twilight
 
-Classes : [[Mage]]
+Classes : [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 359 apparitions : **89% de dégâts magiques**, soins 112/min, contrôle 1.3 s/min, encaisse 912/min.
-Tags : #AP · #HeavyCC
+Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -100,85 +100,9 @@ Blink to a nearby position for 1 second. Then blink back.
 ## Builds observés (haut niveau)
 Source : 253 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Mid : 151 parties · 54% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Luden's Echo]] | 114 | 76% | 58% |
-| 1er objet : [[Blackfire Torch]] | 20 | 13% | 45% |
-| 1er objet : [[Lich Bane]] | 11 | 7% | 64% |
-| Core : [[Luden's Echo]] → [[Lich Bane]] → [[Shadowflame]] | 10 | 7% | 30% |
-| Core : [[Luden's Echo]] → [[Rabadon's Deathcap]] → [[Lich Bane]] | 6 | 4% | 100% |
-| Core : [[Luden's Echo]] → [[Lich Bane]] → [[Zhonya's Hourglass]] | 6 | 4% | 83% |
-| Bottes : [[Sorcerer's Shoes]] | 89 | 59% | 54% |
-| Bottes : [[Ionian Boots of Lucidity]] | 45 | 30% | 53% |
-| Bottes : [[Mercury's Treads]] | 7 | 5% | 57% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 81 | 54% | 58% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 64 | 42% | 47% |
-| Sorts : Flash + Ignite | 145 | 96% | 54% |
-| Sorts : Flash + Barrier | 4 | 3% | 75% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 150 | 99% | 55% |
-| Compétences : E>Q>W (EQWQQREEEEQQRWWWR) | 1 | 1% | 0% |
-| Runes : [[Electrocute]] · [[Taste of Blood]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Nimbus Cloak]] · [[Scorch]] · Attack Speed, Adaptive Force, Health | 28 | 18% | 57% |
-| Runes : [[Electrocute]] · [[Taste of Blood]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Scorch]] · [[Nimbus Cloak]] · Attack Speed, Adaptive Force, Health | 9 | 6% | 56% |
-
-**Objets les plus achetés** : [[Luden's Echo]] 79% (58% V) · [[Lich Bane]] 51% (60% V) · [[Horizon Focus]] 22% (47% V) · [[Shadowflame]] 17% (52% V) · [[Zhonya's Hourglass]] 15% (64% V) · [[Blackfire Torch]] 13% (45% V) · [[Rabadon's Deathcap]] 8% (83% V) · [[Cryptbloom]] 7% (55% V) · [[Void Staff]] 5% (50% V) · [[Banshee's Veil]] 5% (62% V) · [[Imperial Mandate]] 5% (0% V) · [[Hextech Rocketbelt]] 3% (40% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 16 parties, 62% V, ×3.8 plus souvent
-
-**Face à (même poste)** : [[Syndra]] 40% (10) · [[Orianna]] 50% (8) · [[Yone]] 57% (7) · [[Twisted Fate]] 57% (7) · [[Zed]] 33% (6) · [[LeBlanc]] 50% (6) · [[Katarina]] 40% (5) · [[Ekko]] 80% (5) · [[Aurora]] 60% (5) · [[Mel]] 25% (4)
-
-### Support : 69 parties · 55% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Imperial Mandate]] | 41 | 59% | 61% |
-| 1er objet : [[Shurelya's Battlesong]] | 14 | 20% | 50% |
-| 1er objet : [[Luden's Echo]] | 9 | 13% | 44% |
-| Core : [[Imperial Mandate]] → [[Cryptbloom]] → [[Horizon Focus]] | 3 | 4% | 67% |
-| Core : [[Imperial Mandate]] → [[Shurelya's Battlesong]] → [[Horizon Focus]] | 2 | 3% | 0% |
-| Core : [[Stormsurge]] → [[Blackfire Torch]] → [[Shadowflame]] | 1 | 1% | 0% |
-| Bottes : [[Ionian Boots of Lucidity]] | 57 | 83% | 56% |
-| Bottes : [[Sorcerer's Shoes]] | 10 | 14% | 50% |
-| Bottes : [[Boots of Swiftness]] | 2 | 3% | 50% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 29 | 42% | 66% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 13 | 19% | 54% |
-| Sorts : Flash + Ignite | 45 | 65% | 53% |
-| Sorts : Flash + Heal | 20 | 29% | 65% |
-| Compétences : Q>E>W (QEWQQRQEQ) | 35 | 51% | 51% |
-| Compétences : E>Q>W (EQWEEREQEQR) | 26 | 38% | 58% |
-| Runes : [[Summon Aery]] · [[Nimbus Cloak]] · [[Celerity]] · [[Scorch]] / [[Cash Back]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health | 8 | 12% | 50% |
-| Runes : [[Summon Aery]] · [[Nimbus Cloak]] · [[Transcendence]] · [[Scorch]] / [[Legend Haste]] · [[Presence of Mind]] · Ability Haste, Move Speed, Health | 6 | 9% | 67% |
-
-**Objets les plus achetés** : [[Imperial Mandate]] 62% (63% V) · [[Horizon Focus]] 46% (59% V) · [[Shurelya's Battlesong]] 25% (47% V) · [[Luden's Echo]] 14% (40% V) · [[Stormsurge]] 7% (80% V) · [[Cryptbloom]] 4% (67% V) · [[Blackfire Torch]] 3% (50% V) · [[Shadowflame]] 3% (0% V) · [[Cosmic Drive]] 3% (50% V) · [[Locket of the Iron Solari]] 3% (50% V) · [[Lich Bane]] 3% (0% V) · [[Rabadon's Deathcap]] 3% (0% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Luden's Echo]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 50% V, ×3.5 plus souvent, **acheté en 1er**
-
-**Face à (même poste)** : [[Lulu]] 50% (6) · [[Rell]] 50% (6) · [[Nautilus]] 80% (5) · [[Thresh]] 50% (4) · [[Morgana]] 33% (3) · [[Yuumi]] 67% (3) · [[Nami]] 33% (3) · [[Alistar]] 0% (3) · [[Lux]] 100% (3)
-
-### Top : 33 parties · 36% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 18 | 55% | 39% |
-| 1er objet : [[Luden's Echo]] | 12 | 36% | 33% |
-| 1er objet : [[Void Staff]] | 1 | 3% | 0% |
-| Core : [[Blackfire Torch]] → [[Winter's Approach]] → [[Imperial Mandate]] | 9 | 27% | 56% |
-| Core : [[Blackfire Torch]] → [[Imperial Mandate]] → [[Cosmic Drive]] | 2 | 6% | 50% |
-| Core : [[Blackfire Torch]] → [[Cryptbloom]] → [[Cosmic Drive]] | 2 | 6% | 0% |
-| Bottes : [[Ionian Boots of Lucidity]] | 21 | 64% | 33% |
-| Bottes : [[Sorcerer's Shoes]] | 7 | 21% | 29% |
-| Bottes : [[Boots of Swiftness]] | 3 | 9% | 67% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 26 | 79% | 38% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 6 | 18% | 17% |
-| Sorts : Flash + Ignite | 33 | 100% | 36% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 31 | 94% | 36% |
-| Compétences : E>Q>W (QEWQQREEEEQQWRW) | 2 | 6% | 50% |
-| Runes : [[Summon Aery]] · [[Nimbus Cloak]] · [[Transcendence]] · [[Scorch]] / [[Legend Haste]] · [[Cut Down]] · Attack Speed, Move Speed, Health | 6 | 18% | 67% |
-| Runes : [[Electrocute]] · [[Taste of Blood]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Nimbus Cloak]] · [[Scorch]] · Attack Speed, Adaptive Force, Health | 3 | 9% | 0% |
-
-**Objets les plus achetés** : [[Blackfire Torch]] 55% (39% V) · [[Imperial Mandate]] 39% (46% V) · [[Luden's Echo]] 36% (33% V) · [[Winter's Approach]] 30% (50% V) · [[Cosmic Drive]] 18% (33% V) · [[Lich Bane]] 18% (33% V) · [[Horizon Focus]] 15% (40% V) · [[Rabadon's Deathcap]] 12% (25% V) · [[Shadowflame]] 9% (0% V) · [[Void Staff]] 9% (33% V) · [[Cryptbloom]] 9% (0% V) · [[Hextech Rocketbelt]] 6% (100% V)
-
-**Face à (même poste)** : [[Jayce]] 33% (3)
+- [[Zoe Mid]] : 151 parties · 54% de victoires · 1er objet [[Luden's Echo]]
+- [[Zoe Support]] : 69 parties · 55% de victoires · 1er objet [[Imperial Mandate]]
+- [[Zoe Top]] : 33 parties · 36% de victoires · 1er objet [[Blackfire Torch]]
 
 ## Conseils
 **Avec :**

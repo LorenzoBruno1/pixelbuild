@@ -13,11 +13,11 @@ difficulty: 5
 ---
 # Locke, the Ashen Exorcist
 
-Classes : [[Assassin]] · [[Mage]]
+Classes : [[Classe Assassin]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 564 apparitions : **94% de dégâts magiques**, soins 427/min, contrôle 0.5 s/min, encaisse 1503/min.
-Tags : #AP · #Healer · #Assassin
+Profils : [[Profil AP]] · [[Profil Healer]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -115,76 +115,9 @@ After the duration ends, if at least one champion was sealed, the artifact lands
 ## Builds observés (haut niveau)
 Source : 381 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Mid : 336 parties · 48% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Lich Bane]] | 265 | 79% | 51% |
-| 1er objet : [[Stormsurge]] | 66 | 20% | 36% |
-| 1er objet : [[Dusk and Dawn]] | 3 | 1% | 67% |
-| Core : [[Lich Bane]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 29 | 9% | 52% |
-| Core : [[Lich Bane]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 28 | 8% | 50% |
-| Core : [[Lich Bane]] → [[Shadowflame]] → [[Stormsurge]] | 24 | 7% | 46% |
-| Bottes : [[Sorcerer's Shoes]] | 242 | 72% | 48% |
-| Bottes : [[Mercury's Treads]] | 66 | 20% | 50% |
-| Bottes : [[Ionian Boots of Lucidity]] | 9 | 3% | 44% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 159 | 47% | 46% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 156 | 46% | 48% |
-| Sorts : Flash + Ignite | 214 | 64% | 50% |
-| Sorts : Flash + Teleport | 119 | 35% | 44% |
-| Compétences : Q>W>E (QEWQQRQWQWRWWE) | 176 | 52% | 49% |
-| Compétences : Q>E>W (QEWQQRQEQEREEW) | 160 | 48% | 47% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Ultimate Hunter]] / [[Bone Plating]] · [[Revitalize]] · Adaptive Force, Adaptive Force, Health Scaling | 31 | 9% | 48% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Cut Down]] · [[Triumph]] · Adaptive Force, Adaptive Force, Health | 24 | 7% | 50% |
-
-**Objets les plus achetés** : [[Lich Bane]] 91% (49% V) · [[Shadowflame]] 53% (51% V) · [[Stormsurge]] 44% (43% V) · [[Zhonya's Hourglass]] 30% (53% V) · [[Rabadon's Deathcap]] 26% (54% V) · [[Bloodletter's Curse]] 8% (42% V) · [[Void Staff]] 7% (48% V) · [[Banshee's Veil]] 4% (77% V) · [[Hextech Rocketbelt]] 2% (86% V) · [[Dusk and Dawn]] 1% (50% V) · [[Riftmaker]] 1% (100% V) · [[Guardian Angel]] 0% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Zhonya's Hourglass]] si ≥ 3 AD ennemis : vs physical damage, 63 parties, 52% V, ×1.6 plus souvent
-- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 13 parties, 54% V
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 37 parties, 65% V
-
-**Face à (même poste)** : [[Syndra]] 43% (28) · [[Galio]] 62% (21) · [[Yone]] 65% (20) · [[Akali]] 37% (19) · [[Orianna]] 50% (14) · [[Viktor]] 50% (14) · [[Yasuo]] 64% (11) · [[Ekko]] 33% (9) · [[Twisted Fate]] 11% (9) · [[Zed]] 56% (9)
-
-### Jungle : 34 parties · 47% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Lich Bane]] | 34 | 100% | 47% |
-| Core : [[Lich Bane]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 14 | 41% | 43% |
-| Core : [[Lich Bane]] → [[Shadowflame]] → [[Stormsurge]] | 5 | 15% | 40% |
-| Core : [[Lich Bane]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 2 | 6% | 100% |
-| Bottes : [[Sorcerer's Shoes]] | 30 | 88% | 53% |
-| Bottes : [[Mercury's Treads]] | 2 | 6% | 0% |
-| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 9 | 26% | 44% |
-| Départ : [[Scorchclaw Pup]] + [[Health Potion]] | 6 | 18% | 100% |
-| Sorts : Flash + Smite | 34 | 100% | 47% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWR) | 32 | 94% | 44% |
-| Compétences : Q>W>E (QEWQQRQWQWR) | 2 | 6% | 100% |
-| Runes : [[Dark Harvest]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Triumph]] · [[Coup de Grace]] · Adaptive Force, Adaptive Force, Health | 7 | 21% | 57% |
-| Runes : [[Dark Harvest]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Triumph]] · [[Coup de Grace]] · Adaptive Force, Adaptive Force, Health Scaling | 4 | 12% | 50% |
-
-**Objets les plus achetés** : [[Lich Bane]] 100% (47% V) · [[Shadowflame]] 74% (52% V) · [[Zhonya's Hourglass]] 50% (41% V) · [[Stormsurge]] 29% (40% V) · [[Rabadon's Deathcap]] 24% (62% V) · [[Void Staff]] 12% (0% V) · [[Morellonomicon]] 3% (0% V) · [[Guardian Angel]] 3% (100% V)
-
-**Face à (même poste)** : [[Jarvan IV]] 67% (3) · [[Talon]] 33% (3) · [[Lee Sin]] 0% (3) · [[Ambessa]] 33% (3)
-
-### ADC : 11 parties · 46% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Lich Bane]] | 9 | 82% | 33% |
-| 1er objet : [[Stormsurge]] | 2 | 18% | 100% |
-| Core : [[Lich Bane]] → [[Rabadon's Deathcap]] → [[Bloodletter's Curse]] | 1 | 9% | 0% |
-| Core : [[Lich Bane]] → [[Shadowflame]] → [[Stormsurge]] | 1 | 9% | 0% |
-| Core : [[Lich Bane]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 1 | 9% | 0% |
-| Bottes : [[Sorcerer's Shoes]] | 10 | 91% | 50% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 7 | 64% | 29% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 4 | 36% | 75% |
-| Sorts : Flash + Ignite | 9 | 82% | 33% |
-| Sorts : Flash + Teleport | 2 | 18% | 100% |
-| Compétences : Q>E>W (QEWQQRQEQERE) | 7 | 64% | 43% |
-| Compétences : Q>W>E (QEWQQRQWQWRWW) | 4 | 36% | 50% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Ultimate Hunter]] / [[Bone Plating]] · [[Revitalize]] · Adaptive Force, Adaptive Force, Health Scaling | 2 | 18% | 50% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Cut Down]] · [[Triumph]] · Adaptive Force, Adaptive Force, Health | 2 | 18% | 0% |
-
-**Objets les plus achetés** : [[Lich Bane]] 91% (40% V) · [[Shadowflame]] 82% (44% V) · [[Rabadon's Deathcap]] 36% (25% V) · [[Stormsurge]] 27% (67% V) · [[Zhonya's Hourglass]] 18% (100% V) · [[Bloodletter's Curse]] 9% (0% V) · [[Void Staff]] 9% (100% V)
+- [[Locke Mid]] : 336 parties · 48% de victoires · 1er objet [[Lich Bane]]
+- [[Locke Jungle]] : 34 parties · 47% de victoires · 1er objet [[Lich Bane]]
+- [[Locke ADC]] : 11 parties · 46% de victoires · 1er objet [[Lich Bane]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

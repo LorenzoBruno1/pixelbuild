@@ -13,11 +13,11 @@ difficulty: 3
 ---
 # Rek'Sai, the Void Burrower
 
-Classes : [[Fighter]] · [[Tank]]
+Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 202 apparitions : **20% de dégâts magiques**, soins 691/min, contrôle 1.0 s/min, encaisse 2145/min.
-Tags : #AD · #Healer · #Tank
+Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -96,66 +96,8 @@ Rek'Sai passively marks targets by damaging them. She can activate this ability 
 ## Builds observés (haut niveau)
 Source : 156 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Jungle : 135 parties · 51% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Titanic Hydra]] | 72 | 53% | 42% |
-| 1er objet : [[Stridebreaker]] | 47 | 35% | 66% |
-| 1er objet : [[Black Cleaver]] | 7 | 5% | 43% |
-| Core : [[Titanic Hydra]] → [[Spear of Shojin]] → [[Death's Dance]] | 16 | 12% | 44% |
-| Core : [[Stridebreaker]] → [[Sterak's Gage]] → [[Spear of Shojin]] | 8 | 6% | 50% |
-| Core : [[Titanic Hydra]] → [[Sterak's Gage]] → [[Spear of Shojin]] | 5 | 4% | 40% |
-| Bottes : [[Mercury's Treads]] | 49 | 36% | 51% |
-| Bottes : [[Plated Steelcaps]] | 47 | 35% | 57% |
-| Bottes : [[Boots of Swiftness]] | 3 | 2% | 67% |
-| Départ : [[Scorchclaw Pup]] + [[Stealth Ward]] | 30 | 22% | 50% |
-| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 26 | 19% | 62% |
-| Sorts : Flash + Smite | 135 | 100% | 51% |
-| Compétences : Q>E>W (QWEQQRQEQEREEWWRW) | 78 | 58% | 51% |
-| Compétences : E>Q>W (QWEEEREQEQRQQWW) | 56 | 42% | 52% |
-| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Legend Alacrity]] · [[Coup de Grace]] · Adaptive Force, Adaptive Force, Health | 33 | 24% | 30% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 19 | 14% | 58% |
-
-**Objets les plus achetés** : [[Spear of Shojin]] 64% (48% V) · [[Titanic Hydra]] 58% (45% V) · [[Stridebreaker]] 35% (66% V) · [[Death's Dance]] 27% (57% V) · [[Sterak's Gage]] 20% (48% V) · [[Black Cleaver]] 16% (64% V) · [[Serpent's Fang]] 16% (57% V) · [[Guardian Angel]] 10% (46% V) · [[Spirit Visage]] 6% (62% V) · [[Mortal Reminder]] 6% (38% V) · [[Force of Nature]] 3% (75% V) · [[Eclipse]] 3% (75% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Black Cleaver]] si ≥ 2 assassins ennemis : vs burst, 14 parties, 79% V, ×2.1 plus souvent
-- [[Sterak's Gage]] si ≥ 3 AP ennemis : vs magic damage, 17 parties, 53% V, ×1.7 plus souvent
-- [[Serpent's Fang]] si ≥ 2 assassins ennemis : vs burst, 12 parties, 58% V, ×1.6 plus souvent
-- [[Black Cleaver]] si ≥ 2 healers ennemis : Anti-heal, 11 parties, 55% V, ×1.5 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 32 parties, 44% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 27 parties, 59% V
-- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 8 parties, 25% V
-
-**Face à (même poste)** : [[Lee Sin]] 61% (18) · [[Jarvan IV]] 38% (8) · [[Naafiri]] 43% (7) · [[Kha'Zix]] 50% (6) · [[Rengar]] 20% (5) · [[Nidalee]] 40% (5) · [[Taliyah]] 60% (5) · [[Graves]] 20% (5) · [[Cho'Gath]] 50% (4) · [[Bel'Veth]] 75% (4)
-
-### Top : 21 parties · 24% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Titanic Hydra]] | 19 | 90% | 26% |
-| 1er objet : [[Serpent's Fang]] | 1 | 5% | 0% |
-| 1er objet : [[Sunfire Aegis]] | 1 | 5% | 0% |
-| Core : [[Serpent's Fang]] → [[Maw of Malmortius]] → [[Titanic Hydra]] | 1 | 5% | 0% |
-| Core : [[Titanic Hydra]] → [[Sterak's Gage]] → [[Spear of Shojin]] | 1 | 5% | 0% |
-| Core : [[Titanic Hydra]] → [[Guardian Angel]] → [[Spear of Shojin]] | 1 | 5% | 100% |
-| Bottes : [[Plated Steelcaps]] | 12 | 57% | 25% |
-| Bottes : [[Mercury's Treads]] | 6 | 29% | 17% |
-| Bottes : [[Boots of Swiftness]] | 1 | 5% | 0% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] + [[Stealth Ward]] | 11 | 52% | 36% |
-| Départ : [[Doran's Helm]] + [[Health Potion]] + [[Stealth Ward]] | 5 | 24% | 20% |
-| Sorts : Flash + Teleport | 14 | 67% | 29% |
-| Sorts : Flash + Ignite | 5 | 24% | 20% |
-| Compétences : E>Q>W (WQEEEREQEQRQQ) | 13 | 62% | 31% |
-| Compétences : Q>E>W (QWEEQRQQEQREE) | 7 | 33% | 14% |
-| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Second Wind]] · [[Unflinching]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health | 2 | 10% | 50% |
-| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Second Wind]] · [[Overgrowth]] / [[Legend Alacrity]] · [[Coup de Grace]] · Adaptive Force, Adaptive Force, Health Scaling | 2 | 10% | 50% |
-
-**Objets les plus achetés** : [[Titanic Hydra]] 95% (25% V) · [[Spear of Shojin]] 33% (14% V) · [[Spirit Visage]] 14% (0% V) · [[Serpent's Fang]] 10% (0% V) · [[Hullbreaker]] 10% (50% V) · [[Death's Dance]] 10% (0% V) · [[Maw of Malmortius]] 5% (0% V) · [[Immortal Shieldbow]] 5% (0% V) · [[Sterak's Gage]] 5% (0% V) · [[Guardian Angel]] 5% (100% V) · [[Sunfire Aegis]] 5% (0% V) · [[Stridebreaker]] 5% (0% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 38% V
-
-**Face à (même poste)** : [[Ambessa]] 0% (3)
+- [[Rek'Sai Jungle]] : 135 parties · 51% de victoires · 1er objet [[Titanic Hydra]]
+- [[Rek'Sai Top]] : 21 parties · 24% de victoires · 1er objet [[Titanic Hydra]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

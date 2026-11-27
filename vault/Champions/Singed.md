@@ -13,11 +13,11 @@ difficulty: 5
 ---
 # Singed, the Mad Chemist
 
-Classes : [[Tank]] · [[Mage]]
+Classes : [[Classe Tank]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 205 apparitions : **95% de dégâts magiques**, soins 194/min, contrôle 1.3 s/min, encaisse 2004/min.
-Tags : #AP · #HeavyCC · #Tank
+Profils : [[Profil AP]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -89,59 +89,8 @@ Singed drinks a potent brew of chemicals, granting him increased combat stats, a
 ## Builds observés (haut niveau)
 Source : 121 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Top : 110 parties · 54% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Liandry's Torment]] | 57 | 52% | 53% |
-| 1er objet : [[Rylai's Crystal Scepter]] | 36 | 33% | 58% |
-| 1er objet : [[Hextech Rocketbelt]] | 3 | 3% | 67% |
-| Core : [[Liandry's Torment]] → [[Protoplasm Harness]] → [[Rylai's Crystal Scepter]] | 9 | 8% | 67% |
-| Core : [[Liandry's Torment]] → [[Rylai's Crystal Scepter]] → [[Randuin's Omen]] | 5 | 4% | 20% |
-| Core : [[Rylai's Crystal Scepter]] → [[Protoplasm Harness]] → [[Liandry's Torment]] | 5 | 4% | 80% |
-| Bottes : [[Boots of Swiftness]] | 60 | 55% | 48% |
-| Bottes : [[Plated Steelcaps]] | 30 | 27% | 57% |
-| Bottes : [[Mercury's Treads]] | 14 | 13% | 57% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 51 | 46% | 53% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 35 | 32% | 54% |
-| Sorts : Flash + Ghost | 53 | 48% | 53% |
-| Sorts : Flash + Ignite | 36 | 33% | 50% |
-| Compétences : Q>E>W (QEQWQRQEQEREEWWRWW) | 100 | 91% | 53% |
-| Compétences : Q>W>E (QEQWQRQWQWRWWEER) | 8 | 7% | 75% |
-| Runes : [[Deathfire Touch]] · [[Nimbus Cloak]] · [[Celerity]] · [[Scorch]] / [[Last Stand]] · [[Triumph]] · Adaptive Force, Adaptive Force, Health | 9 | 8% | 67% |
-| Runes : [[Deathfire Touch]] · [[Nimbus Cloak]] · [[Celerity]] · [[Scorch]] / [[Cash Back]] · [[Cosmic Insight]] · Adaptive Force, Adaptive Force, Health Scaling | 8 | 7% | 50% |
-
-**Objets les plus achetés** : [[Rylai's Crystal Scepter]] 70% (56% V) · [[Liandry's Torment]] 68% (53% V) · [[Protoplasm Harness]] 29% (62% V) · [[Dead Man's Plate]] 13% (50% V) · [[Jak'Sho, The Protean]] 9% (70% V) · [[Bloodletter's Curse]] 7% (50% V) · [[Randuin's Omen]] 6% (43% V) · [[Zeke's Convergence]] 6% (57% V) · [[Riftmaker]] 6% (67% V) · [[Hextech Rocketbelt]] 6% (67% V) · [[Zhonya's Hourglass]] 6% (100% V) · [[Kaenic Rookern]] 4% (40% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Dead Man's Plate]] si ≥ 3 AD ennemis : vs physical damage, 11 parties, 55% V, ×3.4 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 10 parties, 70% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 21 parties, 62% V
-- [[Plated Steelcaps]] si ≥ 2 tanks ennemis : vs tanks, 18 parties, 50% V
-- [[Boots of Swiftness]] si ≥ 2 healers ennemis : Anti-heal, 29 parties, 55% V
-
-**Face à (même poste)** : [[Ambessa]] 62% (8) · [[Camille]] 67% (6) · [[Kayle]] 67% (6) · [[Fiora]] 40% (5) · [[Darius]] 40% (5) · [[Irelia]] 25% (4) · [[Rumble]] 25% (4) · [[Garen]] 25% (4) · [[K'Sante]] 75% (4) · [[Nasus]] 33% (3)
-
-### Mid : 11 parties · 73% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Liandry's Torment]] | 8 | 73% | 75% |
-| 1er objet : [[Protoplasm Harness]] | 1 | 9% | 0% |
-| 1er objet : [[Rylai's Crystal Scepter]] | 1 | 9% | 100% |
-| Core : [[Liandry's Torment]] → [[Rylai's Crystal Scepter]] → [[Dead Man's Plate]] | 1 | 9% | 0% |
-| Core : [[Liandry's Torment]] → [[Protoplasm Harness]] → [[Riftmaker]] | 1 | 9% | 100% |
-| Core : [[Liandry's Torment]] → [[Protoplasm Harness]] → [[Rylai's Crystal Scepter]] | 1 | 9% | 100% |
-| Bottes : [[Boots of Swiftness]] | 8 | 73% | 75% |
-| Bottes : [[Mercury's Treads]] | 2 | 18% | 50% |
-| Bottes : [[Plated Steelcaps]] | 1 | 9% | 100% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 5 | 46% | 60% |
-| Départ : [[Dark Seal]] + [[Refillable Potion]] | 2 | 18% | 50% |
-| Sorts : Flash + Ghost | 5 | 46% | 80% |
-| Sorts : Flash + Ignite | 4 | 36% | 75% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 11 | 100% | 73% |
-| Runes : [[Deathfire Touch]] · [[Nimbus Cloak]] · [[Celerity]] · [[Scorch]] / [[Triumph]] · [[Last Stand]] · Adaptive Force, Adaptive Force, Health | 2 | 18% | 50% |
-| Runes : [[Deathfire Touch]] · [[Nimbus Cloak]] · [[Celerity]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 1 | 9% | 100% |
-
-**Objets les plus achetés** : [[Liandry's Torment]] 82% (78% V) · [[Rylai's Crystal Scepter]] 55% (83% V) · [[Protoplasm Harness]] 46% (80% V) · [[Dead Man's Plate]] 36% (75% V) · [[Riftmaker]] 18% (100% V) · [[Randuin's Omen]] 9% (0% V) · [[Hextech Rocketbelt]] 9% (100% V) · [[Zhonya's Hourglass]] 9% (100% V)
+- [[Singed Top]] : 110 parties · 54% de victoires · 1er objet [[Liandry's Torment]]
+- [[Singed Mid]] : 11 parties · 73% de victoires · 1er objet [[Liandry's Torment]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

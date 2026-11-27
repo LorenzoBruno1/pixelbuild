@@ -13,11 +13,11 @@ difficulty: 5
 ---
 # Trundle, the Troll King
 
-Classes : [[Fighter]] · [[Tank]]
+Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 120 apparitions : **13% de dégâts magiques**, soins 611/min, contrôle 0.9 s/min, encaisse 2460/min.
-Tags : #AD · #Healer · #Tank
+Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -87,90 +87,9 @@ Trundle immediately steals a percent of his target's Health, Armor and Magic Res
 ## Builds observés (haut niveau)
 Source : 103 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Top : 54 parties · 52% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Ravenous Hydra]] | 38 | 70% | 47% |
-| 1er objet : [[Trinity Force]] | 10 | 18% | 50% |
-| 1er objet : [[Blade of The Ruined King]] | 3 | 6% | 67% |
-| Core : [[Ravenous Hydra]] → [[Trinity Force]] → [[Hullbreaker]] | 8 | 15% | 62% |
-| Core : [[Ravenous Hydra]] → [[Trinity Force]] → [[Death's Dance]] | 3 | 6% | 33% |
-| Core : [[Ravenous Hydra]] → [[Trinity Force]] → [[Randuin's Omen]] | 3 | 6% | 67% |
-| Bottes : [[Plated Steelcaps]] | 30 | 56% | 50% |
-| Bottes : [[Boots of Swiftness]] | 13 | 24% | 69% |
-| Bottes : [[Mercury's Treads]] | 9 | 17% | 44% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 15 | 28% | 27% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 7 | 13% | 71% |
-| Sorts : Flash + Ignite | 30 | 56% | 50% |
-| Sorts : Exhaust + Flash | 11 | 20% | 46% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEEREE) | 51 | 94% | 49% |
-| Compétences : W>Q>E (QWEQQRWWWWRQQEEREE) | 3 | 6% | 100% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Bone Plating]] · [[Demolish]] · Attack Speed, Adaptive Force, Health Scaling | 17 | 32% | 41% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Bone Plating]] · [[Demolish]] · Attack Speed, Adaptive Force, Health | 4 | 7% | 50% |
-
-**Objets les plus achetés** : [[Ravenous Hydra]] 76% (49% V) · [[Trinity Force]] 68% (54% V) · [[Hullbreaker]] 30% (75% V) · [[Blade of The Ruined King]] 22% (50% V) · [[Death's Dance]] 11% (33% V) · [[Spirit Visage]] 9% (20% V) · [[Randuin's Omen]] 7% (75% V) · [[Wit's End]] 6% (33% V) · [[Mortal Reminder]] 4% (50% V) · [[Experimental Hexplate]] 4% (100% V) · [[Sterak's Gage]] 4% (50% V) · [[Thornmail]] 4% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Blade of The Ruined King]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 44% V, ×2.6 plus souvent
-- [[Blade of The Ruined King]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 56% V, ×2.1 plus souvent
-- [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 19 parties, 53% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 21 parties, 57% V
-
-**Face à (même poste)** : [[Garen]] 25% (4) · [[Dr. Mundo]] 33% (3) · [[Tryndamere]] 100% (3) · [[Irelia]] 67% (3) · [[Olaf]] 67% (3)
-
-### Jungle : 37 parties · 54% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Trinity Force]] | 33 | 89% | 58% |
-| 1er objet : [[Ravenous Hydra]] | 2 | 5% | 50% |
-| 1er objet : [[Titanic Hydra]] | 1 | 3% | 0% |
-| Core : [[Trinity Force]] → [[Spirit Visage]] → [[Dead Man's Plate]] | 7 | 19% | 71% |
-| Core : [[Trinity Force]] → [[Bandlepipes]] → [[Zeke's Convergence]] | 5 | 14% | 60% |
-| Core : [[Trinity Force]] → [[Spirit Visage]] → [[Randuin's Omen]] | 2 | 5% | 50% |
-| Bottes : [[Mercury's Treads]] | 19 | 51% | 53% |
-| Bottes : [[Plated Steelcaps]] | 16 | 43% | 62% |
-| Bottes : [[Boots of Swiftness]] | 1 | 3% | 0% |
-| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 9 | 24% | 44% |
-| Départ : [[Gustwalker Hatchling]] + [[Stealth Ward]] | 7 | 19% | 43% |
-| Sorts : Flash + Smite | 36 | 97% | 53% |
-| Sorts : Ghost + Smite | 1 | 3% | 100% |
-| Compétences : Q>W>E (QWQEQRQWQWRWWEERE) | 26 | 70% | 65% |
-| Compétences : W>Q>E (QWEQQRWWWWRQQE) | 8 | 22% | 38% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Approach Velocity]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 10 | 27% | 50% |
-| Runes : [[Press the Attack]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Approach Velocity]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 9 | 24% | 67% |
-
-**Objets les plus achetés** : [[Trinity Force]] 92% (56% V) · [[Dead Man's Plate]] 54% (60% V) · [[Spirit Visage]] 49% (56% V) · [[Bandlepipes]] 19% (57% V) · [[Zeke's Convergence]] 14% (60% V) · [[Randuin's Omen]] 11% (25% V) · [[Ravenous Hydra]] 8% (33% V) · [[Blade of The Ruined King]] 8% (100% V) · [[Titanic Hydra]] 8% (33% V) · [[Guardian Angel]] 5% (100% V) · [[Sterak's Gage]] 5% (0% V) · [[Thornmail]] 5% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Dead Man's Plate]] si ≥ 3 AD ennemis : vs physical damage, 13 parties, 62% V, ×1.8 plus souvent
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 13 parties, 62% V
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 11 parties, 46% V
-- [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 12 parties, 67% V
-
-**Face à (même poste)** : [[Lee Sin]] 50% (4) · [[Udyr]] 67% (3) · [[Sejuani]] 33% (3) · [[Briar]] 67% (3)
-
-### Support : 12 parties · 58% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Bandlepipes]] | 6 | 50% | 67% |
-| 1er objet : [[Locket of the Iron Solari]] | 2 | 17% | 50% |
-| 1er objet : [[Imperial Mandate]] | 1 | 8% | 100% |
-| Core : [[Locket of the Iron Solari]] → [[Zeke's Convergence]] → [[Randuin's Omen]] | 1 | 8% | 100% |
-| Core : [[Mikael's Blessing]] → [[Bandlepipes]] → [[Knight's Vow]] | 1 | 8% | 0% |
-| Core : [[Zeke's Convergence]] → [[Bandlepipes]] → [[Thornmail]] | 1 | 8% | 100% |
-| Bottes : [[Plated Steelcaps]] | 6 | 50% | 67% |
-| Bottes : [[Ionian Boots of Lucidity]] | 3 | 25% | 33% |
-| Bottes : [[Mercury's Treads]] | 1 | 8% | 0% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 5 | 42% | 60% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Oracle Lens]] | 3 | 25% | 33% |
-| Sorts : Flash + Heal | 6 | 50% | 67% |
-| Sorts : Exhaust + Flash | 4 | 33% | 50% |
-| Compétences : E>Q>W (QEWQQREEEERQW) | 6 | 50% | 50% |
-| Compétences : Q>W>E (QEWQQRQWQWRW) | 3 | 25% | 100% |
-| Runes : [[Press the Attack]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Approach Velocity]] · [[Cash Back]] · Attack Speed, Adaptive Force, Health | 2 | 17% | 50% |
-| Runes : [[Guardian]] · [[Font of Life]] · [[Second Wind]] · [[Revitalize]] / [[Approach Velocity]] · [[Hextech Flashtraption]] · Ability Haste, Move Speed, Health Scaling | 1 | 8% | 0% |
-
-**Objets les plus achetés** : [[Bandlepipes]] 67% (62% V) · [[Zeke's Convergence]] 50% (83% V) · [[Knight's Vow]] 33% (25% V) · [[Locket of the Iron Solari]] 17% (50% V) · [[Imperial Mandate]] 8% (100% V) · [[Randuin's Omen]] 8% (100% V) · [[Mikael's Blessing]] 8% (0% V) · [[Thornmail]] 8% (100% V)
+- [[Trundle Top]] : 54 parties · 52% de victoires · 1er objet [[Ravenous Hydra]]
+- [[Trundle Jungle]] : 37 parties · 54% de victoires · 1er objet [[Trinity Force]]
+- [[Trundle Support]] : 12 parties · 58% de victoires · 1er objet [[Bandlepipes]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

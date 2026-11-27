@@ -13,11 +13,11 @@ difficulty: 4
 ---
 # Shyvana, the Half-Dragon
 
-Classes : [[Fighter]] · [[Tank]]
+Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 209 apparitions : **44% de dégâts magiques**, soins 323/min, contrôle 0.5 s/min, encaisse 2293/min.
-Tags : #Tank
+Profils : [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -120,56 +120,8 @@ While transformed, Shyvana's basic Abilities are upgraded, she gains {{ calc_bon
 ## Builds observés (haut niveau)
 Source : 127 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Jungle : 112 parties · 43% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Trinity Force]] | 52 | 46% | 48% |
-| 1er objet : [[Kraken Slayer]] | 46 | 41% | 41% |
-| 1er objet : [[Experimental Hexplate]] | 6 | 5% | 50% |
-| Core : [[Trinity Force]] → [[Spear of Shojin]] → [[Death's Dance]] | 23 | 20% | 48% |
-| Core : [[Kraken Slayer]] → [[Dusk and Dawn]] → [[Death's Dance]] | 18 | 16% | 44% |
-| Core : [[Experimental Hexplate]] → [[Spear of Shojin]] → [[Death's Dance]] | 3 | 3% | 67% |
-| Bottes : [[Mercury's Treads]] | 51 | 46% | 49% |
-| Bottes : [[Plated Steelcaps]] | 40 | 36% | 45% |
-| Bottes : [[Gluttonous Greaves]] | 2 | 2% | 50% |
-| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 24 | 21% | 46% |
-| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 23 | 20% | 44% |
-| Sorts : Flash + Smite | 112 | 100% | 43% |
-| Compétences : Q>W>E (QEWQQRQWQWRWWE) | 75 | 67% | 41% |
-| Compétences : Q>E>W (QEWQQRQEQEREEW) | 34 | 30% | 47% |
-| Runes : [[Press the Attack]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Magical Footwear]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health Scaling | 26 | 23% | 38% |
-| Runes : [[Press the Attack]] · [[Triumph]] · [[Legend Haste]] · [[Last Stand]] / [[Cosmic Insight]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 18 | 16% | 50% |
-
-**Objets les plus achetés** : [[Death's Dance]] 52% (50% V) · [[Trinity Force]] 50% (48% V) · [[Spear of Shojin]] 46% (42% V) · [[Kraken Slayer]] 42% (43% V) · [[Dusk and Dawn]] 33% (38% V) · [[Jak'Sho, The Protean]] 13% (47% V) · [[Experimental Hexplate]] 9% (50% V) · [[Sterak's Gage]] 6% (71% V) · [[Guardian Angel]] 4% (75% V) · [[Maw of Malmortius]] 3% (33% V) · [[Randuin's Omen]] 3% (67% V) · [[Riftmaker]] 3% (33% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 31 parties, 52% V
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 28 parties, 46% V
-
-**Face à (même poste)** : [[Qiyana]] 22% (9) · [[Hecarim]] 38% (8) · [[Graves]] 67% (6) · [[Lee Sin]] 40% (5) · [[Lillia]] 50% (4) · [[Kayn]] 50% (4) · [[Jarvan IV]] 25% (4) · [[Nidalee]] 25% (4) · [[Cho'Gath]] 67% (3) · [[Viego]] 33% (3)
-
-### Top : 15 parties · 47% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Experimental Hexplate]] | 9 | 60% | 44% |
-| 1er objet : [[Trinity Force]] | 3 | 20% | 67% |
-| 1er objet : [[Liandry's Torment]] | 1 | 7% | 0% |
-| Core : [[Experimental Hexplate]] → [[Overlord's Bloodmail]] → [[Trinity Force]] | 1 | 7% | 0% |
-| Core : [[Trinity Force]] → [[Experimental Hexplate]] → [[Death's Dance]] | 1 | 7% | 0% |
-| Core : [[Dusk and Dawn]] → [[Spear of Shojin]] → [[Riftmaker]] | 1 | 7% | 100% |
-| Bottes : [[Plated Steelcaps]] | 7 | 47% | 29% |
-| Bottes : [[Mercury's Treads]] | 2 | 13% | 50% |
-| Bottes : [[Ionian Boots of Lucidity]] | 2 | 13% | 50% |
-| Départ : [[Doran's Helm]] + [[Health Potion]] | 5 | 33% | 100% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 3 | 20% | 33% |
-| Sorts : Flash + Ignite | 9 | 60% | 67% |
-| Sorts : Flash + Teleport | 6 | 40% | 17% |
-| Compétences : Q>W>E (EQWQQRQWQWRWWEER) | 6 | 40% | 50% |
-| Compétences : W>Q>E (WQEWWRWQWQRQ) | 6 | 40% | 50% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Unflinching]] · [[Second Wind]] · Attack Speed, Adaptive Force, Health | 1 | 7% | 100% |
-| Runes : [[Grasp of the Undying]] · [[Shield Bash]] · [[Bone Plating]] · [[Overgrowth]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health | 1 | 7% | 0% |
-
-**Objets les plus achetés** : [[Experimental Hexplate]] 67% (40% V) · [[Trinity Force]] 47% (43% V) · [[Liandry's Torment]] 13% (0% V) · [[Dusk and Dawn]] 13% (50% V) · [[Death's Dance]] 13% (50% V) · [[Spear of Shojin]] 13% (100% V) · [[Kaenic Rookern]] 7% (100% V) · [[Overlord's Bloodmail]] 7% (0% V) · [[Riftmaker]] 7% (100% V) · [[Sterak's Gage]] 7% (100% V) · [[Hextech Rocketbelt]] 7% (0% V)
+- [[Shyvana Jungle]] : 112 parties · 43% de victoires · 1er objet [[Trinity Force]]
+- [[Shyvana Top]] : 15 parties · 47% de victoires · 1er objet [[Experimental Hexplate]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

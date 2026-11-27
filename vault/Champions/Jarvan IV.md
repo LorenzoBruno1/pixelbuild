@@ -13,11 +13,11 @@ difficulty: 5
 ---
 # Jarvan IV, the Exemplar of Demacia
 
-Classes : [[Fighter]] · [[Tank]]
+Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 644 apparitions : **8% de dégâts magiques**, soins 291/min, contrôle 0.8 s/min, encaisse 2034/min.
-Tags : #AD · #Tank
+Profils : [[Profil AD]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -97,58 +97,8 @@ Jarvan can Recast to collapse the terrain.{{ spellmodifierdescriptionappend }}
 ## Builds observés (haut niveau)
 Source : 396 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Jungle : 382 parties · 52% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Profane Hydra]] | 162 | 42% | 51% |
-| 1er objet : [[Eclipse]] | 107 | 28% | 51% |
-| 1er objet : [[Black Cleaver]] | 68 | 18% | 62% |
-| Core : [[Eclipse]] → [[Black Cleaver]] → [[Death's Dance]] | 27 | 7% | 67% |
-| Core : [[Profane Hydra]] → [[Bastionbreaker]] → [[Voltaic Cyclosword]] | 19 | 5% | 68% |
-| Core : [[Profane Hydra]] → [[Death's Dance]] → [[Axiom Arc]] | 18 | 5% | 50% |
-| Bottes : [[Plated Steelcaps]] | 131 | 34% | 62% |
-| Bottes : [[Mercury's Treads]] | 123 | 32% | 51% |
-| Bottes : [[Ionian Boots of Lucidity]] | 33 | 9% | 46% |
-| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 113 | 30% | 58% |
-| Départ : [[Scorchclaw Pup]] + [[Stealth Ward]] | 65 | 17% | 48% |
-| Sorts : Flash + Smite | 382 | 100% | 52% |
-| Compétences : Q>E>W (EQWQQRQEQEREEWWR) | 375 | 98% | 52% |
-| Compétences : Q>W>E (EQWQQRQWQWREWEW) | 2 | 0% | 50% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 112 | 29% | 49% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Cut Down]] / [[Magical Footwear]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health Scaling | 23 | 6% | 39% |
-
-**Objets les plus achetés** : [[Profane Hydra]] 45% (50% V) · [[Death's Dance]] 44% (60% V) · [[Black Cleaver]] 40% (58% V) · [[Eclipse]] 30% (51% V) · [[Voltaic Cyclosword]] 23% (56% V) · [[Guardian Angel]] 18% (70% V) · [[Axiom Arc]] 13% (52% V) · [[Bastionbreaker]] 11% (62% V) · [[Serpent's Fang]] 9% (56% V) · [[Maw of Malmortius]] 8% (53% V) · [[Sundered Sky]] 8% (38% V) · [[Endless Hunger]] 7% (57% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Black Cleaver]] si ≥ 3 heavy CC ennemis : vs crowd control, 16 parties, 56% V, ×1.6 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 85 parties, 51% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 85 parties, 58% V
-- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 13 parties, 69% V
-
-**Face à (même poste)** : [[Lee Sin]] 49% (43) · [[Qiyana]] 45% (20) · [[Sylas]] 56% (16) · [[Graves]] 50% (16) · [[Naafiri]] 60% (15) · [[Nidalee]] 64% (14) · [[Jayce]] 38% (13) · [[Hecarim]] 54% (13) · [[Kha'Zix]] 54% (13) · [[Talon]] 36% (11)
-
-### Support : 14 parties · 71% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Zeke's Convergence]] | 7 | 50% | 86% |
-| 1er objet : [[Umbral Glaive]] | 3 | 21% | 67% |
-| 1er objet : [[Locket of the Iron Solari]] | 1 | 7% | 0% |
-| Core : [[Zeke's Convergence]] → [[Protoplasm Harness]] → [[Knight's Vow]] | 1 | 7% | 100% |
-| Core : [[Zeke's Convergence]] → [[Redemption]] → [[Locket of the Iron Solari]] | 1 | 7% | 100% |
-| Core : [[Umbral Glaive]] → [[Axiom Arc]] → [[Voltaic Cyclosword]] | 1 | 7% | 0% |
-| Bottes : [[Mercury's Treads]] | 4 | 29% | 75% |
-| Bottes : [[Plated Steelcaps]] | 4 | 29% | 75% |
-| Bottes : [[Ionian Boots of Lucidity]] | 3 | 21% | 67% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 7 | 50% | 71% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Oracle Lens]] | 4 | 29% | 75% |
-| Sorts : Flash + Ignite | 6 | 43% | 67% |
-| Sorts : Flash + Heal | 4 | 29% | 100% |
-| Compétences : Q>E>W (EQWQQRQEQERE) | 7 | 50% | 71% |
-| Compétences : E>W>Q (EQWEEREWEWRQWW) | 3 | 21% | 100% |
-| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Triumph]] · [[Legend Haste]] · Attack Speed, Health Scaling, Health | 2 | 14% | 100% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Relentless Hunter]] · [[Sudden Impact]] · Attack Speed, Adaptive Force, Health Scaling | 2 | 14% | 50% |
-
-**Objets les plus achetés** : [[Zeke's Convergence]] 64% (78% V) · [[Locket of the Iron Solari]] 43% (67% V) · [[Umbral Glaive]] 29% (75% V) · [[Protoplasm Harness]] 14% (100% V) · [[Voltaic Cyclosword]] 14% (50% V) · [[Serpent's Fang]] 14% (100% V) · [[Edge of Night]] 14% (50% V) · [[Knight's Vow]] 7% (100% V) · [[Redemption]] 7% (100% V) · [[Axiom Arc]] 7% (0% V) · [[Hollow Radiance]] 7% (100% V) · [[Titanic Hydra]] 7% (100% V)
+- [[Jarvan IV Jungle]] : 382 parties · 52% de victoires · 1er objet [[Profane Hydra]]
+- [[Jarvan IV Support]] : 14 parties · 71% de victoires · 1er objet [[Zeke's Convergence]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

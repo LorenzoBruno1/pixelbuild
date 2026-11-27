@@ -13,11 +13,11 @@ difficulty: 5
 ---
 # Aurora, the Witch Between Worlds
 
-Classes : [[Mage]] · [[Assassin]]
+Classes : [[Classe Mage]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 321 apparitions : **93% de dégâts magiques**, soins 165/min, contrôle 0.3 s/min, encaisse 1127/min.
-Tags : #AP · #Assassin
+Profils : [[Profil AP]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -112,83 +112,9 @@ Aurora can Recast this Ability to end the effect early.{{ spellmodifierdescripti
 ## Builds observés (haut niveau)
 Source : 232 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Mid : 172 parties · 47% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Stormsurge]] | 109 | 63% | 50% |
-| 1er objet : [[Luden's Echo]] | 30 | 17% | 53% |
-| 1er objet : [[Blackfire Torch]] | 17 | 10% | 47% |
-| Core : [[Stormsurge]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 31 | 18% | 55% |
-| Core : [[Luden's Echo]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 7 | 4% | 86% |
-| Core : [[Stormsurge]] → [[Void Staff]] → [[Shadowflame]] | 6 | 4% | 17% |
-| Bottes : [[Sorcerer's Shoes]] | 152 | 88% | 49% |
-| Bottes : [[Mercury's Treads]] | 11 | 6% | 55% |
-| Bottes : [[Ionian Boots of Lucidity]] | 4 | 2% | 25% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 94 | 55% | 48% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 71 | 41% | 45% |
-| Sorts : Flash + Teleport | 96 | 56% | 48% |
-| Sorts : Flash + Ignite | 73 | 42% | 45% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWR) | 169 | 98% | 47% |
-| Compétences : E>Q>W (EQEWEREQEQRQQW) | 3 | 2% | 33% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Scorch]] · Attack Speed, Adaptive Force, Health | 29 | 17% | 48% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Scorch]] · Attack Speed, Adaptive Force, Health | 19 | 11% | 63% |
-
-**Objets les plus achetés** : [[Stormsurge]] 72% (50% V) · [[Shadowflame]] 69% (52% V) · [[Rabadon's Deathcap]] 37% (58% V) · [[Luden's Echo]] 18% (52% V) · [[Horizon Focus]] 13% (64% V) · [[Zhonya's Hourglass]] 11% (53% V) · [[Blackfire Torch]] 10% (47% V) · [[Void Staff]] 10% (41% V) · [[Cryptbloom]] 5% (50% V) · [[Hextech Rocketbelt]] 5% (38% V) · [[Malignance]] 4% (14% V) · [[Liandry's Torment]] 2% (25% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Blackfire Torch]] si ≥ 2 assassins ennemis : vs burst, 14 parties, 57% V, ×4.1 plus souvent, **acheté en 1er**
-- [[Luden's Echo]] si ≥ 2 tanks ennemis : vs tanks, 18 parties, 50% V, ×1.9 plus souvent, **acheté en 1er**
-- [[Horizon Focus]] si ≥ 3 AD ennemis : vs physical damage, 14 parties, 64% V, ×1.8 plus souvent
-
-**Face à (même poste)** : [[Ekko]] 40% (10) · [[Ahri]] 44% (9) · [[Syndra]] 67% (9) · [[Sylas]] 44% (9) · [[Akali]] 62% (8) · [[Yone]] 25% (8) · [[Viktor]] 38% (8) · [[Orianna]] 25% (8) · [[Locke]] 71% (7) · [[Fizz]] 67% (6)
-
-### Top : 45 parties · 33% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Stormsurge]] | 25 | 56% | 40% |
-| 1er objet : [[Luden's Echo]] | 7 | 16% | 14% |
-| 1er objet : [[Liandry's Torment]] | 7 | 16% | 29% |
-| Core : [[Stormsurge]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 8 | 18% | 50% |
-| Core : [[Stormsurge]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 3 | 7% | 33% |
-| Core : [[Luden's Echo]] → [[Shadowflame]] → [[Stormsurge]] | 2 | 4% | 50% |
-| Bottes : [[Sorcerer's Shoes]] | 33 | 73% | 30% |
-| Bottes : [[Ionian Boots of Lucidity]] | 4 | 9% | 50% |
-| Bottes : [[Mercury's Treads]] | 3 | 7% | 67% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 23 | 51% | 30% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 22 | 49% | 36% |
-| Sorts : Flash + Teleport | 23 | 51% | 35% |
-| Sorts : Flash + Ignite | 20 | 44% | 35% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 45 | 100% | 33% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Scorch]] · Attack Speed, Adaptive Force, Health | 11 | 24% | 18% |
-| Runes : [[Electrocute]] · [[Taste of Blood]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Transcendence]] · Attack Speed, Adaptive Force, Health Scaling | 4 | 9% | 25% |
-
-**Objets les plus achetés** : [[Stormsurge]] 62% (39% V) · [[Shadowflame]] 53% (38% V) · [[Rabadon's Deathcap]] 22% (40% V) · [[Void Staff]] 22% (30% V) · [[Liandry's Torment]] 20% (33% V) · [[Luden's Echo]] 16% (14% V) · [[Zhonya's Hourglass]] 16% (29% V) · [[Bloodletter's Curse]] 11% (40% V) · [[Hextech Rocketbelt]] 9% (50% V) · [[Blackfire Torch]] 9% (50% V) · [[Banshee's Veil]] 7% (33% V) · [[Cryptbloom]] 2% (0% V)
-
-**Face à (même poste)** : [[Renekton]] 67% (3) · [[Mordekaiser]] 0% (3)
-
-### ADC : 15 parties · 67% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Stormsurge]] | 11 | 73% | 55% |
-| 1er objet : [[Luden's Echo]] | 3 | 20% | 100% |
-| 1er objet : [[Blackfire Torch]] | 1 | 7% | 100% |
-| Core : [[Luden's Echo]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 2 | 13% | 100% |
-| Core : [[Stormsurge]] → [[Void Staff]] → [[Shadowflame]] | 2 | 13% | 50% |
-| Core : [[Stormsurge]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 2 | 13% | 50% |
-| Bottes : [[Sorcerer's Shoes]] | 14 | 93% | 64% |
-| Bottes : [[Ionian Boots of Lucidity]] | 1 | 7% | 100% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 7 | 47% | 71% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 4 | 27% | 50% |
-| Sorts : Flash + Teleport | 7 | 47% | 71% |
-| Sorts : Exhaust + Flash | 4 | 27% | 75% |
-| Compétences : Q>E>W (QEQWQRQEQEREEWW) | 15 | 100% | 67% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Scorch]] · Attack Speed, Adaptive Force, Health | 4 | 27% | 75% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Scorch]] · Adaptive Force, Adaptive Force, Health | 2 | 13% | 50% |
-
-**Objets les plus achetés** : [[Stormsurge]] 73% (55% V) · [[Shadowflame]] 67% (60% V) · [[Rabadon's Deathcap]] 67% (60% V) · [[Void Staff]] 27% (50% V) · [[Luden's Echo]] 20% (100% V) · [[Horizon Focus]] 20% (67% V) · [[Cryptbloom]] 7% (100% V) · [[Liandry's Torment]] 7% (0% V) · [[Zhonya's Hourglass]] 7% (100% V) · [[Blackfire Torch]] 7% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Stormsurge]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 56% V, ×2.2 plus souvent, **acheté en 1er**
+- [[Aurora Mid]] : 172 parties · 47% de victoires · 1er objet [[Stormsurge]]
+- [[Aurora Top]] : 45 parties · 33% de victoires · 1er objet [[Stormsurge]]
+- [[Aurora ADC]] : 15 parties · 67% de victoires · 1er objet [[Stormsurge]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -13,11 +13,11 @@ difficulty: 9
 ---
 # Shaco, the Demon Jester
 
-Classes : [[Assassin]]
+Classes : [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 268 apparitions : **54% de dégâts magiques**, soins 219/min, contrôle 1.0 s/min, encaisse 1146/min.
-Tags : #Assassin
+Profils : [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -111,63 +111,8 @@ Mini Jack in the Boxes deal {{ aoedamage }} magic damage, or {{ stdamage }} magi
 ## Builds observés (haut niveau)
 Source : 165 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Jungle : 94 parties · 53% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 29 | 31% | 59% |
-| 1er objet : [[Umbral Glaive]] | 21 | 22% | 76% |
-| 1er objet : [[Youmuu's Ghostblade]] | 16 | 17% | 38% |
-| Core : [[Blackfire Torch]] → [[Imperial Mandate]] → [[Liandry's Torment]] | 7 | 7% | 57% |
-| Core : [[Umbral Glaive]] → [[Lord Dominik's Regards]] → [[Voltaic Cyclosword]] | 5 | 5% | 60% |
-| Core : [[Liandry's Torment]] → [[Cryptbloom]] → [[Imperial Mandate]] | 4 | 4% | 25% |
-| Bottes : [[Ionian Boots of Lucidity]] | 41 | 44% | 61% |
-| Bottes : [[Berserker's Greaves]] | 22 | 23% | 36% |
-| Bottes : [[Boots of Swiftness]] | 8 | 8% | 50% |
-| Départ : [[Gustwalker Hatchling]] | 21 | 22% | 62% |
-| Départ : [[Gustwalker Hatchling]] + [[Stealth Ward]] | 16 | 17% | 56% |
-| Sorts : Smite + Ignite | 91 | 97% | 54% |
-| Sorts : Flash + Smite | 3 | 3% | 33% |
-| Compétences : W>E>Q (WQEWWRWEWEREEQQR) | 50 | 53% | 60% |
-| Compétences : E>Q>W (WQEWWREEEERQQQQR) | 27 | 29% | 37% |
-| Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Jack Of All Trades]] / [[Sudden Impact]] · [[Ultimate Hunter]] · Ability Haste, Adaptive Force, Health Scaling | 10 | 11% | 60% |
-| Runes : [[Arcane Comet]] · [[Axiom Arcanist]] · [[Transcendence]] · [[Gathering Storm]] / [[Legend Haste]] · [[Cut Down]] · Ability Haste, Adaptive Force, Health Scaling | 8 | 8% | 38% |
-
-**Objets les plus achetés** : [[Imperial Mandate]] 34% (62% V) · [[Blackfire Torch]] 32% (60% V) · [[Voltaic Cyclosword]] 29% (56% V) · [[Liandry's Torment]] 27% (60% V) · [[Umbral Glaive]] 23% (73% V) · [[The Collector]] 21% (30% V) · [[Lord Dominik's Regards]] 20% (42% V) · [[Youmuu's Ghostblade]] 20% (42% V) · [[Serpent's Fang]] 17% (56% V) · [[Infinity Edge]] 11% (30% V) · [[Profane Hydra]] 11% (60% V) · [[Shadowflame]] 7% (86% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Youmuu's Ghostblade]] si ≥ 3 AP ennemis : vs magic damage, 12 parties, 50% V, ×2.1 plus souvent, **acheté en 1er**
-- [[Lord Dominik's Regards]] si ≥ 2 tanks ennemis : vs tanks, 11 parties, 27% V, ×2.0 plus souvent
-- [[The Collector]] si ≥ 3 AP ennemis : vs magic damage, 11 parties, 46% V, ×1.5 plus souvent
-
-**Face à (même poste)** : [[Lee Sin]] 40% (10) · [[Graves]] 38% (8) · [[Nunu & Willump]] 20% (5) · [[Hecarim]] 60% (5) · [[Bel'Veth]] 50% (4) · [[Nidalee]] 50% (4) · [[Taliyah]] 50% (4) · [[Cho'Gath]] 67% (3) · [[Zyra]] 33% (3) · [[Jayce]] 67% (3)
-
-### Support : 71 parties · 49% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Youmuu's Ghostblade]] | 50 | 70% | 50% |
-| 1er objet : [[Blackfire Torch]] | 11 | 16% | 36% |
-| 1er objet : [[Umbral Glaive]] | 5 | 7% | 40% |
-| Core : [[Youmuu's Ghostblade]] → [[Infinity Edge]] → [[The Collector]] | 28 | 39% | 46% |
-| Core : [[Youmuu's Ghostblade]] → [[The Collector]] → [[Serpent's Fang]] | 4 | 6% | 75% |
-| Core : [[Umbral Glaive]] → [[Bastionbreaker]] → [[Profane Hydra]] | 2 | 3% | 50% |
-| Bottes : [[Berserker's Greaves]] | 50 | 70% | 50% |
-| Bottes : [[Ionian Boots of Lucidity]] | 11 | 16% | 55% |
-| Bottes : [[Sorcerer's Shoes]] | 2 | 3% | 50% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 49 | 69% | 49% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Oracle Lens]] | 5 | 7% | 40% |
-| Sorts : Exhaust + Ignite | 60 | 84% | 48% |
-| Sorts : Flash + Ignite | 9 | 13% | 56% |
-| Compétences : E>Q>W (QEWEEREQEQRQQ) | 54 | 76% | 48% |
-| Compétences : W>E>Q (WQEWWRWEWEREE) | 14 | 20% | 50% |
-| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Legend Haste]] · [[Coup de Grace]] · Adaptive Force, Adaptive Force, Health | 50 | 70% | 50% |
-| Runes : [[First Strike]] · [[Magical Footwear]] · [[Triple Tonic]] · [[Jack Of All Trades]] / [[Sudden Impact]] · [[Treasure Hunter]] · Attack Speed, Adaptive Force, Health | 3 | 4% | 67% |
-
-**Objets les plus achetés** : [[The Collector]] 73% (50% V) · [[Youmuu's Ghostblade]] 72% (51% V) · [[Infinity Edge]] 42% (50% V) · [[Blackfire Torch]] 17% (42% V) · [[Imperial Mandate]] 13% (67% V) · [[Lord Dominik's Regards]] 11% (50% V) · [[Liandry's Torment]] 7% (40% V) · [[Umbral Glaive]] 7% (40% V) · [[Bastionbreaker]] 6% (50% V) · [[Serpent's Fang]] 6% (75% V) · [[Profane Hydra]] 3% (50% V) · [[Voltaic Cyclosword]] 3% (0% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Infinity Edge]] si ≥ 2 healers ennemis : Anti-heal, 11 parties, 55% V, ×1.6 plus souvent
-
-**Face à (même poste)** : [[Nautilus]] 57% (7) · [[Thresh]] 50% (6) · [[Nami]] 17% (6) · [[Yuumi]] 50% (4) · [[Alistar]] 25% (4) · [[Leona]] 75% (4) · [[Bard]] 33% (3) · [[Vel'Koz]] 33% (3) · [[Seraphine]] 67% (3)
+- [[Shaco Jungle]] : 94 parties · 53% de victoires · 1er objet [[Blackfire Torch]]
+- [[Shaco Support]] : 71 parties · 49% de victoires · 1er objet [[Youmuu's Ghostblade]]
 
 ## Conseils
 **Avec :**

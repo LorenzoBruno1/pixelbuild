@@ -13,11 +13,11 @@ difficulty: 5
 ---
 # Neeko, the Curious Chameleon
 
-Classes : [[Mage]] · [[Support]]
+Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 203 apparitions : **89% de dégâts magiques**, soins 144/min, contrôle 1.5 s/min, encaisse 1093/min.
-Tags : #AP · #HeavyCC
+Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -100,55 +100,8 @@ This Ability can be prepared in secret if Neeko is disguised. {{ delaybeforepass
 ## Builds observés (haut niveau)
 Source : 131 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Support : 112 parties · 53% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Hextech Rocketbelt]] | 108 | 96% | 53% |
-| 1er objet : [[Zeke's Convergence]] | 1 | 1% | 100% |
-| Core : [[Hextech Rocketbelt]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 2 | 2% | 50% |
-| Core : [[Hextech Rocketbelt]] → [[Zhonya's Hourglass]] → [[Morellonomicon]] | 2 | 2% | 100% |
-| Core : [[Hextech Rocketbelt]] → [[Frozen Heart]] → [[Abyssal Mask]] | 2 | 2% | 100% |
-| Bottes : [[Ionian Boots of Lucidity]] | 98 | 88% | 53% |
-| Bottes : [[Sorcerer's Shoes]] | 5 | 4% | 20% |
-| Bottes : [[Boots of Swiftness]] | 3 | 3% | 100% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 39 | 35% | 59% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Oracle Lens]] | 30 | 27% | 53% |
-| Sorts : Flash + Heal | 93 | 83% | 53% |
-| Sorts : Flash + Ignite | 15 | 13% | 60% |
-| Compétences : Q>E>W (QEWQQRQEQER) | 83 | 74% | 53% |
-| Compétences : E>Q>W (QEWQQREEEERW) | 11 | 10% | 36% |
-| Runes : [[Arcane Comet]] · [[Nimbus Cloak]] · [[Celerity]] · [[Scorch]] / [[Magical Footwear]] · [[Cosmic Insight]] · Adaptive Force, Adaptive Force, Health | 13 | 12% | 54% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 12 | 11% | 50% |
-
-**Objets les plus achetés** : [[Hextech Rocketbelt]] 96% (53% V) · [[Frozen Heart]] 18% (50% V) · [[Zhonya's Hourglass]] 18% (70% V) · [[Abyssal Mask]] 9% (50% V) · [[Imperial Mandate]] 4% (50% V) · [[Morellonomicon]] 4% (50% V) · [[Stormsurge]] 3% (33% V) · [[Locket of the Iron Solari]] 3% (67% V) · [[Mikael's Blessing]] 3% (100% V) · [[Knight's Vow]] 2% (100% V) · [[Shadowflame]] 2% (50% V) · [[Cryptbloom]] 1% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Frozen Heart]] si ≥ 3 AD ennemis : vs physical damage, 13 parties, 54% V, ×2.1 plus souvent
-- [[Frozen Heart]] si ≥ 2 assassins ennemis : vs burst, 14 parties, 43% V, ×1.8 plus souvent
-
-**Face à (même poste)** : [[Nautilus]] 82% (11) · [[Alistar]] 20% (10) · [[Lulu]] 71% (7) · [[Rakan]] 43% (7) · [[Karma]] 29% (7) · [[Pyke]] 60% (5) · [[Pantheon]] 40% (5) · [[Bard]] 100% (4) · [[Janna]] 100% (4) · [[Renata Glasc]] 25% (4)
-
-### Mid : 19 parties · 58% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Hextech Rocketbelt]] | 17 | 90% | 59% |
-| 1er objet : [[Luden's Echo]] | 1 | 5% | 100% |
-| 1er objet : [[Stormsurge]] | 1 | 5% | 0% |
-| Core : [[Hextech Rocketbelt]] → [[Shadowflame]] → [[Stormsurge]] | 3 | 16% | 67% |
-| Core : [[Luden's Echo]] → [[Zhonya's Hourglass]] → [[Imperial Mandate]] | 1 | 5% | 100% |
-| Core : [[Hextech Rocketbelt]] → [[Rabadon's Deathcap]] → [[Stormsurge]] | 1 | 5% | 0% |
-| Bottes : [[Sorcerer's Shoes]] | 9 | 47% | 78% |
-| Bottes : [[Ionian Boots of Lucidity]] | 7 | 37% | 43% |
-| Bottes : [[Plated Steelcaps]] | 2 | 10% | 50% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 16 | 84% | 56% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 3 | 16% | 67% |
-| Sorts : Flash + Teleport | 10 | 53% | 40% |
-| Sorts : Flash + Ignite | 9 | 47% | 78% |
-| Compétences : Q>E>W (QWEQQRQEQEEREWWW) | 19 | 100% | 58% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Scorch]] / [[Cosmic Insight]] · [[Triple Tonic]] · Attack Speed, Adaptive Force, Health | 5 | 26% | 40% |
-| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Scorch]] / [[Sudden Impact]] · [[Ultimate Hunter]] · Attack Speed, Adaptive Force, Health | 2 | 10% | 100% |
-
-**Objets les plus achetés** : [[Hextech Rocketbelt]] 95% (56% V) · [[Stormsurge]] 47% (56% V) · [[Shadowflame]] 42% (50% V) · [[Zhonya's Hourglass]] 26% (60% V) · [[Rabadon's Deathcap]] 10% (50% V) · [[Luden's Echo]] 5% (100% V) · [[Imperial Mandate]] 5% (100% V)
+- [[Neeko Support]] : 112 parties · 53% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Neeko Mid]] : 19 parties · 58% de victoires · 1er objet [[Hextech Rocketbelt]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

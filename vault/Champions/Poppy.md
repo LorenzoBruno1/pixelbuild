@@ -13,11 +13,11 @@ difficulty: 6
 ---
 # Poppy, Keeper of the Hammer
 
-Classes : [[Tank]] · [[Fighter]]
+Classes : [[Classe Tank]] · [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 242 apparitions : **17% de dégâts magiques**, soins 170/min, contrôle 1.4 s/min, encaisse 2059/min.
-Tags : #AD · #HeavyCC · #Tank
+Profils : [[Profil AD]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -101,66 +101,8 @@ An uncharged swing deals {{ halfdamage }} physical damage and Knocks Up for {{ k
 ## Builds observés (haut niveau)
 Source : 150 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Support : 121 parties · 58% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Locket of the Iron Solari]] | 48 | 40% | 73% |
-| 1er objet : [[Dead Man's Plate]] | 38 | 31% | 50% |
-| 1er objet : [[Knight's Vow]] | 15 | 12% | 47% |
-| Core : [[Dead Man's Plate]] → [[Knight's Vow]] → [[Locket of the Iron Solari]] | 2 | 2% | 0% |
-| Core : [[Locket of the Iron Solari]] → [[Knight's Vow]] → [[Abyssal Mask]] | 2 | 2% | 100% |
-| Core : [[Locket of the Iron Solari]] → [[Protoplasm Harness]] → [[Knight's Vow]] | 2 | 2% | 100% |
-| Bottes : [[Boots of Swiftness]] | 57 | 47% | 60% |
-| Bottes : [[Plated Steelcaps]] | 27 | 22% | 41% |
-| Bottes : [[Mercury's Treads]] | 22 | 18% | 86% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 44 | 36% | 59% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 29 | 24% | 55% |
-| Sorts : Flash + Heal | 68 | 56% | 63% |
-| Sorts : Flash + Ignite | 35 | 29% | 51% |
-| Compétences : Q>E>W (EQWQQRQEQER) | 55 | 46% | 53% |
-| Compétences : W>Q>E (QEWQQRWWWWRE) | 23 | 19% | 65% |
-| Runes : [[Aftershock]] · [[Font of Life]] · [[Bone Plating]] · [[Unflinching]] / [[Cosmic Insight]] · [[Hextech Flashtraption]] · Adaptive Force, Adaptive Force, Health Scaling | 13 | 11% | 69% |
-| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Cosmic Insight]] · [[Hextech Flashtraption]] · Adaptive Force, Adaptive Force, Health Scaling | 7 | 6% | 43% |
-
-**Objets les plus achetés** : [[Locket of the Iron Solari]] 55% (67% V) · [[Dead Man's Plate]] 36% (52% V) · [[Knight's Vow]] 36% (64% V) · [[Protoplasm Harness]] 12% (73% V) · [[Mikael's Blessing]] 5% (50% V) · [[Force of Nature]] 4% (80% V) · [[Randuin's Omen]] 3% (25% V) · [[Abyssal Mask]] 2% (67% V) · [[Jak'Sho, The Protean]] 2% (67% V) · [[Sundered Sky]] 2% (0% V) · [[Bandlepipes]] 2% (67% V) · [[Thornmail]] 2% (50% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Protoplasm Harness]] si ≥ 2 assassins ennemis : vs burst, 14 parties, 71% V, ×8.3 plus souvent, **acheté en 1er**
-- [[Protoplasm Harness]] si ≥ 3 AD ennemis : vs physical damage, 11 parties, 82% V, ×1.9 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 16 parties, 88% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 22 parties, 50% V
-- [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 22 parties, 50% V
-- [[Plated Steelcaps]] si ≥ 2 healers ennemis : Anti-heal, 12 parties, 42% V
-
-**Face à (même poste)** : [[Alistar]] 58% (26) · [[Rell]] 50% (10) · [[Nautilus]] 22% (9) · [[Bard]] 67% (6) · [[Leona]] 50% (6) · [[Renata Glasc]] 83% (6) · [[Pyke]] 80% (5) · [[Rakan]] 40% (5) · [[Pantheon]] 80% (5) · [[Thresh]] 50% (4)
-
-### Top : 29 parties · 31% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Sunfire Aegis]] | 7 | 24% | 14% |
-| 1er objet : [[Sundered Sky]] | 7 | 24% | 29% |
-| 1er objet : [[Hollow Radiance]] | 6 | 21% | 33% |
-| Core : [[Hollow Radiance]] → [[Winter's Approach]] → [[Spear of Shojin]] | 1 | 3% | 100% |
-| Core : [[Sunfire Aegis]] → [[Spirit Visage]] → [[Jak'Sho, The Protean]] | 1 | 3% | 0% |
-| Core : [[Sundered Sky]] → [[Spirit Visage]] → [[Winter's Approach]] | 1 | 3% | 0% |
-| Bottes : [[Plated Steelcaps]] | 17 | 59% | 35% |
-| Bottes : [[Mercury's Treads]] | 7 | 24% | 14% |
-| Bottes : [[Boots of Swiftness]] | 2 | 7% | 50% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] + [[Stealth Ward]] | 9 | 31% | 22% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] | 8 | 28% | 38% |
-| Sorts : Flash + Teleport | 22 | 76% | 32% |
-| Sorts : Flash + Ignite | 7 | 24% | 29% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 24 | 83% | 29% |
-| Compétences : Q>W>E (QEWQQRQEQWRWWEWRE) | 5 | 17% | 40% |
-| Runes : [[Grasp of the Undying]] · [[Shield Bash]] · [[Second Wind]] · [[Overgrowth]] / [[Last Stand]] · [[Presence of Mind]] · Adaptive Force, Adaptive Force, Health | 4 | 14% | 25% |
-| Runes : [[Grasp of the Undying]] · [[Shield Bash]] · [[Second Wind]] · [[Overgrowth]] / [[Manaflow Band]] · [[Scorch]] · Adaptive Force, Adaptive Force, Health | 3 | 10% | 0% |
-
-**Objets les plus achetés** : [[Winter's Approach]] 34% (30% V) · [[Sunfire Aegis]] 28% (25% V) · [[Sundered Sky]] 28% (38% V) · [[Hollow Radiance]] 24% (43% V) · [[Iceborn Gauntlet]] 21% (67% V) · [[Eclipse]] 14% (25% V) · [[Spirit Visage]] 10% (33% V) · [[Jak'Sho, The Protean]] 10% (0% V) · [[Dead Man's Plate]] 10% (0% V) · [[Randuin's Omen]] 10% (67% V) · [[Trinity Force]] 7% (0% V) · [[Kaenic Rookern]] 7% (0% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Plated Steelcaps]] si ≥ 2 healers ennemis : Anti-heal, 9 parties, 11% V
-
-**Face à (même poste)** : [[Garen]] 33% (3) · [[Fiora]] 0% (3) · [[Teemo]] 67% (3)
+- [[Poppy Support]] : 121 parties · 58% de victoires · 1er objet [[Locket of the Iron Solari]]
+- [[Poppy Top]] : 29 parties · 31% de victoires · 1er objet [[Sunfire Aegis]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

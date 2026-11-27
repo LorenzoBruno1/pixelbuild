@@ -13,11 +13,11 @@ difficulty: 0
 ---
 # Akshan, the Rogue Sentinel
 
-Classes : [[Marksman]] · [[Assassin]]
+Classes : [[Classe Marksman]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 199 apparitions : **8% de dégâts magiques**, soins 137/min, contrôle 0.1 s/min, encaisse 1281/min.
-Tags : #AD · #Assassin
+Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -112,83 +112,9 @@ Recast: Akshan unleashes the stored bullets, each dealing at least {{ damageperb
 ## Builds observés (haut niveau)
 Source : 142 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Mid : 117 parties · 44% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[The Collector]] | 96 | 82% | 48% |
-| 1er objet : [[Voltaic Cyclosword]] | 8 | 7% | 12% |
-| 1er objet : [[Stormrazor]] | 4 | 3% | 25% |
-| Core : [[The Collector]] → [[Infinity Edge]] → [[Lord Dominik's Regards]] | 30 | 26% | 60% |
-| Core : [[The Collector]] → [[Hexoptics C44]] → [[Lord Dominik's Regards]] | 9 | 8% | 22% |
-| Core : [[The Collector]] → [[Infinity Edge]] → [[Mortal Reminder]] | 7 | 6% | 43% |
-| Bottes : [[Berserker's Greaves]] | 73 | 62% | 48% |
-| Bottes : [[Mercury's Treads]] | 22 | 19% | 46% |
-| Bottes : [[Plated Steelcaps]] | 12 | 10% | 42% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 79 | 68% | 47% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 26 | 22% | 42% |
-| Sorts : Flash + Ignite | 76 | 65% | 37% |
-| Sorts : Exhaust + Flash | 19 | 16% | 47% |
-| Compétences : Q>E>W (EQQWQRQEQEREEWW) | 102 | 87% | 45% |
-| Compétences : Q>W>E (EQQWQRQEQERWWWWREE) | 13 | 11% | 31% |
-| Runes : [[Press the Attack]] · [[Presence of Mind]] · [[Legend Alacrity]] · [[Cut Down]] / [[Absolute Focus]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health | 53 | 45% | 57% |
-| Runes : [[Press the Attack]] · [[Presence of Mind]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Relentless Hunter]] · [[Sudden Impact]] · Adaptive Force, Adaptive Force, Health Scaling | 9 | 8% | 11% |
-
-**Objets les plus achetés** : [[The Collector]] 92% (44% V) · [[Infinity Edge]] 55% (55% V) · [[Lord Dominik's Regards]] 49% (40% V) · [[Hexoptics C44]] 24% (46% V) · [[Rapid Firecannon]] 21% (32% V) · [[Mortal Reminder]] 14% (53% V) · [[Voltaic Cyclosword]] 7% (12% V) · [[Stormrazor]] 6% (14% V) · [[Immortal Shieldbow]] 5% (67% V) · [[Guardian Angel]] 4% (60% V) · [[Edge of Night]] 3% (25% V) · [[Kraken Slayer]] 3% (50% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Mortal Reminder]] si ≥ 3 AD ennemis : vs physical damage, 10 parties, 60% V, ×1.8 plus souvent
-- [[Hexoptics C44]] si ≥ 2 healers ennemis : Anti-heal, 14 parties, 36% V, ×1.7 plus souvent
-- [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 11 parties, 46% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 44% V
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 14 parties, 36% V
-
-**Face à (même poste)** : [[Yone]] 38% (13) · [[Syndra]] 50% (10) · [[Fizz]] 80% (5) · [[Twisted Fate]] 20% (5) · [[Katarina]] 60% (5) · [[Viktor]] 40% (5) · [[Qiyana]] 20% (5) · [[Ahri]] 50% (4) · [[Akali]] 50% (4) · [[Taliyah]] 67% (3)
-
-### Top : 13 parties · 46% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[The Collector]] | 7 | 54% | 43% |
-| 1er objet : [[Kraken Slayer]] | 2 | 15% | 50% |
-| 1er objet : [[Stormrazor]] | 1 | 8% | 0% |
-| Core : [[The Collector]] → [[Infinity Edge]] → [[Lord Dominik's Regards]] | 1 | 8% | 100% |
-| Core : [[Hexoptics C44]] → [[Mortal Reminder]] → [[The Collector]] | 1 | 8% | 100% |
-| Core : [[The Collector]] → [[Infinity Edge]] → [[Mortal Reminder]] | 1 | 8% | 0% |
-| Bottes : [[Plated Steelcaps]] | 5 | 38% | 40% |
-| Bottes : [[Berserker's Greaves]] | 4 | 31% | 50% |
-| Bottes : [[Mercury's Treads]] | 1 | 8% | 100% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 6 | 46% | 67% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 5 | 38% | 40% |
-| Sorts : Flash + Ignite | 11 | 85% | 36% |
-| Sorts : Exhaust + Flash | 2 | 15% | 100% |
-| Compétences : Q>E>W (QEQWQRQEQEREEWWR) | 13 | 100% | 46% |
-| Runes : [[Press the Attack]] · [[Presence of Mind]] · [[Legend Alacrity]] · [[Cut Down]] / [[Shield Bash]] · [[Bone Plating]] · Attack Speed, Adaptive Force, Health | 3 | 23% | 33% |
-| Runes : [[Press the Attack]] · [[Presence of Mind]] · [[Legend Alacrity]] · [[Cut Down]] / [[Absolute Focus]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health Scaling | 2 | 15% | 50% |
-
-**Objets les plus achetés** : [[The Collector]] 77% (50% V) · [[Lord Dominik's Regards]] 38% (80% V) · [[Infinity Edge]] 23% (33% V) · [[Rapid Firecannon]] 23% (67% V) · [[Hexoptics C44]] 23% (33% V) · [[Stormrazor]] 15% (50% V) · [[Mortal Reminder]] 15% (50% V) · [[Immortal Shieldbow]] 15% (50% V) · [[Kraken Slayer]] 15% (50% V) · [[Voltaic Cyclosword]] 8% (100% V) · [[Statikk Shiv]] 8% (0% V)
-
-**Face à (même poste)** : [[Jayce]] 33% (3)
-
-### ADC : 12 parties · 42% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[The Collector]] | 11 | 92% | 46% |
-| 1er objet : [[Stormrazor]] | 1 | 8% | 0% |
-| Core : [[The Collector]] → [[Infinity Edge]] → [[Lord Dominik's Regards]] | 2 | 17% | 50% |
-| Core : [[The Collector]] → [[Hexoptics C44]] → [[Lord Dominik's Regards]] | 2 | 17% | 100% |
-| Core : [[The Collector]] → [[Hexoptics C44]] → [[Rapid Firecannon]] | 1 | 8% | 0% |
-| Bottes : [[Berserker's Greaves]] | 5 | 42% | 40% |
-| Bottes : [[Gluttonous Greaves]] | 2 | 17% | 0% |
-| Bottes : [[Mercury's Treads]] | 1 | 8% | 100% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 5 | 42% | 60% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 3 | 25% | 33% |
-| Sorts : Flash + Ignite | 7 | 58% | 29% |
-| Sorts : Exhaust + Flash | 3 | 25% | 67% |
-| Compétences : Q>E>W (QEQWQRQEQEEREW) | 11 | 92% | 46% |
-| Compétences : E>Q>W (QEQWQRQEEERE) | 1 | 8% | 0% |
-| Runes : [[Press the Attack]] · [[Presence of Mind]] · [[Legend Alacrity]] · [[Cut Down]] / [[Cash Back]] · [[Triple Tonic]] · Attack Speed, Adaptive Force, Health | 3 | 25% | 0% |
-| Runes : [[Press the Attack]] · [[Presence of Mind]] · [[Legend Alacrity]] · [[Cut Down]] / [[Absolute Focus]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health | 3 | 25% | 67% |
-
-**Objets les plus achetés** : [[The Collector]] 92% (46% V) · [[Hexoptics C44]] 50% (50% V) · [[Infinity Edge]] 50% (50% V) · [[Lord Dominik's Regards]] 33% (75% V) · [[Rapid Firecannon]] 17% (0% V) · [[Mortal Reminder]] 17% (0% V) · [[Bloodthirster]] 8% (0% V) · [[Stormrazor]] 8% (0% V)
+- [[Akshan Mid]] : 117 parties · 44% de victoires · 1er objet [[The Collector]]
+- [[Akshan Top]] : 13 parties · 46% de victoires · 1er objet [[The Collector]] ⚠️ petit échantillon
+- [[Akshan ADC]] : 12 parties · 42% de victoires · 1er objet [[The Collector]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

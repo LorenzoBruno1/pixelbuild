@@ -13,11 +13,11 @@ difficulty: 5
 ---
 # Gragas, the Rabble Rouser
 
-Classes : [[Fighter]] · [[Mage]]
+Classes : [[Classe Fighter]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 264 apparitions : **92% de dégâts magiques**, soins 377/min, contrôle 1.5 s/min, encaisse 1811/min.
-Tags : #AP · #HeavyCC
+Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -97,115 +97,10 @@ Gragas hurls his cask to a location, dealing damage and knocking back enemies ca
 ## Builds observés (haut niveau)
 Source : 165 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Top : 102 parties · 48% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Rod of Ages]] | 29 | 28% | 55% |
-| 1er objet : [[Lich Bane]] | 24 | 24% | 50% |
-| 1er objet : [[Archangel's Staff]] | 13 | 13% | 46% |
-| Core : [[Lich Bane]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 5 | 5% | 80% |
-| Core : [[Rod of Ages]] → [[Winter's Approach]] → [[Cosmic Drive]] | 4 | 4% | 100% |
-| Core : [[Rod of Ages]] → [[Archangel's Staff]] → [[Cosmic Drive]] | 3 | 3% | 67% |
-| Bottes : [[Ionian Boots of Lucidity]] | 59 | 58% | 51% |
-| Bottes : [[Sorcerer's Shoes]] | 23 | 22% | 39% |
-| Bottes : [[Mercury's Treads]] | 6 | 6% | 50% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 48 | 47% | 46% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 34 | 33% | 47% |
-| Sorts : Flash + Teleport | 82 | 80% | 45% |
-| Sorts : Flash + Ignite | 18 | 18% | 61% |
-| Compétences : Q>E>W (EWQQQRQEQEREEWWRWW) | 84 | 82% | 50% |
-| Compétences : Q>W>E (EWQQQRQWQWRWWEEREE) | 11 | 11% | 55% |
-| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Adaptive Force, Adaptive Force, Health Scaling | 22 | 22% | 41% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Adaptive Force, Adaptive Force, Health Scaling | 6 | 6% | 67% |
-
-**Objets les plus achetés** : [[Lich Bane]] 36% (54% V) · [[Rod of Ages]] 28% (55% V) · [[Archangel's Staff]] 26% (50% V) · [[Hextech Rocketbelt]] 24% (36% V) · [[Cosmic Drive]] 20% (60% V) · [[Shadowflame]] 18% (56% V) · [[Winter's Approach]] 14% (79% V) · [[Zhonya's Hourglass]] 10% (70% V) · [[Luden's Echo]] 6% (50% V) · [[Stormsurge]] 6% (33% V) · [[Imperial Mandate]] 6% (50% V) · [[Rabadon's Deathcap]] 5% (80% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Zhonya's Hourglass]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 62% V, ×5.1 plus souvent
-- [[Winter's Approach]] si ≥ 2 assassins ennemis : vs burst, 10 parties, 100% V, ×2.0 plus souvent
-- [[Winter's Approach]] si ≥ 3 AP ennemis : vs magic damage, 9 parties, 67% V, ×1.9 plus souvent
-- [[Cosmic Drive]] si ≥ 3 AP ennemis : vs magic damage, 12 parties, 58% V, ×1.6 plus souvent
-- [[Sorcerer's Shoes]] si ≥ 2 assassins ennemis : vs burst, 16 parties, 38% V
-
-**Face à (même poste)** : [[Ambessa]] 67% (9) · [[Ornn]] 50% (6) · [[Jayce]] 50% (6) · [[Ivern]] 60% (5) · [[Olaf]] 60% (5) · [[Jax]] 80% (5) · [[Irelia]] 25% (4) · [[K'Sante]] 75% (4) · [[Pantheon]] 50% (4) · [[Camille]] 33% (3)
-
-### Jungle : 30 parties · 63% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Lich Bane]] | 24 | 80% | 71% |
-| 1er objet : [[Stormsurge]] | 4 | 13% | 25% |
-| 1er objet : [[Hextech Rocketbelt]] | 2 | 7% | 50% |
-| Core : [[Lich Bane]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 4 | 13% | 75% |
-| Core : [[Lich Bane]] → [[Shadowflame]] → [[Stormsurge]] | 3 | 10% | 100% |
-| Core : [[Lich Bane]] → [[Hextech Rocketbelt]] → [[Imperial Mandate]] | 2 | 7% | 50% |
-| Bottes : [[Sorcerer's Shoes]] | 24 | 80% | 67% |
-| Bottes : [[Ionian Boots of Lucidity]] | 3 | 10% | 33% |
-| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 11 | 37% | 73% |
-| Départ : [[Gustwalker Hatchling]] + [[Stealth Ward]] | 5 | 17% | 40% |
-| Sorts : Flash + Smite | 30 | 100% | 63% |
-| Compétences : Q>E>W (WEQQQRQEQEREEWW) | 27 | 90% | 63% |
-| Compétences : Q>W>E (WQEQQRQWQWRWWEERE) | 3 | 10% | 67% |
-| Runes : [[Dark Harvest]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Transcendence]] · [[Waterwalking]] · Adaptive Force, Adaptive Force, Health Scaling | 5 | 17% | 80% |
-| Runes : [[Dark Harvest]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Cosmic Insight]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 4 | 13% | 50% |
-
-**Objets les plus achetés** : [[Lich Bane]] 83% (68% V) · [[Shadowflame]] 60% (72% V) · [[Zhonya's Hourglass]] 37% (64% V) · [[Stormsurge]] 30% (67% V) · [[Hextech Rocketbelt]] 23% (43% V) · [[Cryptbloom]] 10% (33% V) · [[Imperial Mandate]] 10% (67% V) · [[Rabadon's Deathcap]] 7% (100% V) · [[Void Staff]] 7% (100% V) · [[Archangel's Staff]] 3% (100% V) · [[Banshee's Veil]] 3% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Zhonya's Hourglass]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 67% V, ×3.0 plus souvent
-- [[Sorcerer's Shoes]] si ≥ 2 healers ennemis : Anti-heal, 12 parties, 58% V
-
-**Face à (même poste)** : [[Lee Sin]] 33% (3) · [[Hecarim]] 67% (3)
-
-### Mid : 19 parties · 58% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Luden's Echo]] | 9 | 47% | 56% |
-| 1er objet : [[Lich Bane]] | 6 | 32% | 67% |
-| 1er objet : [[Rod of Ages]] | 2 | 10% | 50% |
-| Core : [[Lich Bane]] → [[Shadowflame]] → [[Stormsurge]] | 2 | 10% | 100% |
-| Core : [[Luden's Echo]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 2 | 10% | 0% |
-| Core : [[Lich Bane]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 1 | 5% | 100% |
-| Bottes : [[Sorcerer's Shoes]] | 13 | 68% | 69% |
-| Bottes : [[Ionian Boots of Lucidity]] | 5 | 26% | 20% |
-| Bottes : [[Boots of Swiftness]] | 1 | 5% | 100% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 9 | 47% | 56% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 6 | 32% | 33% |
-| Sorts : Flash + Ignite | 13 | 68% | 62% |
-| Sorts : Flash + Teleport | 6 | 32% | 50% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 17 | 90% | 53% |
-| Compétences : Q>W>E (EWQQQRQWQWWRWEEEER) | 2 | 10% | 100% |
-| Runes : [[Stormraider's Surge]] · [[Nimbus Cloak]] · [[Transcendence]] · [[Scorch]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Adaptive Force, Adaptive Force, Health Scaling | 2 | 10% | 100% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Manaflow Band]] · [[Scorch]] · Adaptive Force, Adaptive Force, Health | 1 | 5% | 100% |
-
-**Objets les plus achetés** : [[Luden's Echo]] 47% (56% V) · [[Lich Bane]] 42% (62% V) · [[Shadowflame]] 42% (62% V) · [[Stormsurge]] 37% (86% V) · [[Rabadon's Deathcap]] 26% (40% V) · [[Zhonya's Hourglass]] 16% (33% V) · [[Archangel's Staff]] 10% (0% V) · [[Rod of Ages]] 10% (50% V) · [[Void Staff]] 5% (100% V) · [[Imperial Mandate]] 5% (0% V) · [[Cryptbloom]] 5% (0% V) · [[Hextech Rocketbelt]] 5% (0% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Sorcerer's Shoes]] si ≥ 2 assassins ennemis : vs burst, 11 parties, 64% V
-
-### Support : 14 parties · 36% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Locket of the Iron Solari]] | 5 | 36% | 20% |
-| 1er objet : [[Hextech Rocketbelt]] | 4 | 29% | 75% |
-| 1er objet : [[Imperial Mandate]] | 2 | 14% | 0% |
-| Core : [[Hextech Rocketbelt]] → [[Locket of the Iron Solari]] → [[Imperial Mandate]] | 1 | 7% | 100% |
-| Bottes : [[Ionian Boots of Lucidity]] | 11 | 79% | 46% |
-| Bottes : [[Mercury's Treads]] | 2 | 14% | 0% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 5 | 36% | 60% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] + [[Oracle Lens]] | 3 | 21% | 33% |
-| Sorts : Flash + Ignite | 7 | 50% | 43% |
-| Sorts : Flash + Heal | 6 | 43% | 33% |
-| Compétences : E>W>Q (EWQEEREWEWR) | 8 | 57% | 25% |
-| Compétences : Q>E>W (EWQQQRQEQER) | 3 | 21% | 100% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Deep Ward]] · [[Relentless Hunter]] / [[Manaflow Band]] · [[Scorch]] · Adaptive Force, Adaptive Force, Health Scaling | 3 | 21% | 100% |
-| Runes : [[Aftershock]] · [[Font of Life]] · [[Bone Plating]] · [[Unflinching]] / [[Hextech Flashtraption]] · [[Cosmic Insight]] · Ability Haste, Adaptive Force, Health | 1 | 7% | 100% |
-
-**Objets les plus achetés** : [[Locket of the Iron Solari]] 71% (40% V) · [[Hextech Rocketbelt]] 43% (50% V) · [[Imperial Mandate]] 36% (40% V) · [[Knight's Vow]] 21% (33% V) · [[Zeke's Convergence]] 7% (100% V) · [[Protoplasm Harness]] 7% (0% V) · [[Mikael's Blessing]] 7% (0% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Ionian Boots of Lucidity]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 44% V
-
-**Face à (même poste)** : [[Alistar]] 67% (3) · [[Rell]] 0% (3)
+- [[Gragas Top]] : 102 parties · 48% de victoires · 1er objet [[Rod of Ages]]
+- [[Gragas Jungle]] : 30 parties · 63% de victoires · 1er objet [[Lich Bane]]
+- [[Gragas Mid]] : 19 parties · 58% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
+- [[Gragas Support]] : 14 parties · 36% de victoires · 1er objet [[Locket of the Iron Solari]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -13,11 +13,11 @@ difficulty: 6
 ---
 # Nasus, the Curator of the Sands
 
-Classes : [[Fighter]] · [[Tank]]
+Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 209 apparitions : **25% de dégâts magiques**, soins 476/min, contrôle 0.7 s/min, encaisse 2755/min.
-Tags : #AD · #Healer · #Tank
+Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -91,68 +91,8 @@ While the storm rages, nearby enemies take {{ damagecalc }} of their maximum Hea
 ## Builds observés (haut niveau)
 Source : 125 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Top : 82 parties · 45% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Trinity Force]] | 54 | 66% | 52% |
-| 1er objet : [[Frozen Heart]] | 9 | 11% | 44% |
-| 1er objet : [[Iceborn Gauntlet]] | 8 | 10% | 25% |
-| Core : [[Trinity Force]] → [[Spirit Visage]] → [[Frozen Heart]] | 11 | 13% | 46% |
-| Core : [[Trinity Force]] → [[Bandlepipes]] → [[Spirit Visage]] | 3 | 4% | 0% |
-| Core : [[Trinity Force]] → [[Frozen Heart]] → [[Force of Nature]] | 3 | 4% | 67% |
-| Bottes : [[Ionian Boots of Lucidity]] | 41 | 50% | 37% |
-| Bottes : [[Plated Steelcaps]] | 16 | 20% | 62% |
-| Bottes : [[Mercury's Treads]] | 15 | 18% | 60% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] | 29 | 35% | 28% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] + [[Stealth Ward]] | 22 | 27% | 55% |
-| Sorts : Flash + Ghost | 35 | 43% | 43% |
-| Sorts : Ghost + Teleport | 24 | 29% | 33% |
-| Compétences : Q>W>E (QEWQQRQWQWRWWEERE) | 73 | 89% | 41% |
-| Compétences : Q>E>W (QEQEERQQWQREEWWWRW) | 6 | 7% | 67% |
-| Runes : [[Fleet Footwork]] · [[Triumph]] · [[Legend Haste]] · [[Last Stand]] / [[Second Wind]] · [[Unflinching]] · Ability Haste, Health Scaling, Health Scaling | 23 | 28% | 30% |
-| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Second Wind]] · [[Overgrowth]] / [[Cash Back]] · [[Approach Velocity]] · Ability Haste, Move Speed, Tenacity & Slow Resist | 5 | 6% | 60% |
-
-**Objets les plus achetés** : [[Trinity Force]] 73% (53% V) · [[Frozen Heart]] 50% (49% V) · [[Spirit Visage]] 34% (43% V) · [[Randuin's Omen]] 16% (46% V) · [[Iceborn Gauntlet]] 15% (25% V) · [[Jak'Sho, The Protean]] 8% (57% V) · [[Bandlepipes]] 8% (43% V) · [[Sterak's Gage]] 6% (80% V) · [[Thornmail]] 6% (60% V) · [[Force of Nature]] 6% (80% V) · [[Dead Man's Plate]] 5% (25% V) · [[Essence Reaver]] 4% (33% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Frozen Heart]] si ≥ 3 AD ennemis : vs physical damage, 26 parties, 50% V, ×1.6 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 11 parties, 55% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 13 parties, 62% V
-- [[Plated Steelcaps]] si ≥ 2 healers ennemis : Anti-heal, 9 parties, 56% V
-- [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 29 parties, 41% V
-
-**Face à (même poste)** : [[Irelia]] 29% (7) · [[Jayce]] 17% (6) · [[Gnar]] 40% (5) · [[Renekton]] 40% (5) · [[Olaf]] 60% (5) · [[Akali]] 50% (4) · [[Aatrox]] 0% (4) · [[Heimerdinger]] 75% (4) · [[Singed]] 67% (3) · [[Garen]] 33% (3)
-
-### Mid : 43 parties · 58% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Trinity Force]] | 27 | 63% | 67% |
-| 1er objet : [[Spirit Visage]] | 7 | 16% | 29% |
-| 1er objet : [[Essence Reaver]] | 3 | 7% | 67% |
-| Core : [[Spirit Visage]] → [[Trinity Force]] → [[Frozen Heart]] | 3 | 7% | 33% |
-| Core : [[Trinity Force]] → [[Bandlepipes]] → [[Jak'Sho, The Protean]] | 2 | 5% | 50% |
-| Core : [[Trinity Force]] → [[Spirit Visage]] → [[Frozen Heart]] | 2 | 5% | 0% |
-| Bottes : [[Ionian Boots of Lucidity]] | 31 | 72% | 58% |
-| Bottes : [[Mercury's Treads]] | 5 | 12% | 40% |
-| Bottes : [[Boots of Swiftness]] | 4 | 9% | 75% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] | 15 | 35% | 60% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] + [[Stealth Ward]] | 15 | 35% | 67% |
-| Sorts : Flash + Ghost | 33 | 77% | 58% |
-| Sorts : Flash + Teleport | 3 | 7% | 33% |
-| Compétences : Q>W>E (QEQWQRQWQWRWWEERE) | 42 | 98% | 60% |
-| Compétences : Q>E>W (QEWQQRQEQEEREWW) | 1 | 2% | 0% |
-| Runes : [[Fleet Footwork]] · [[Triumph]] · [[Legend Haste]] · [[Last Stand]] / [[Second Wind]] · [[Unflinching]] · Ability Haste, Health Scaling, Health Scaling | 9 | 21% | 56% |
-| Runes : [[Fleet Footwork]] · [[Presence of Mind]] · [[Legend Haste]] · [[Last Stand]] / [[Second Wind]] · [[Overgrowth]] · Ability Haste, Health Scaling, Health Scaling | 4 | 9% | 75% |
-
-**Objets les plus achetés** : [[Trinity Force]] 77% (61% V) · [[Spirit Visage]] 46% (45% V) · [[Frozen Heart]] 30% (46% V) · [[Bandlepipes]] 26% (82% V) · [[Jak'Sho, The Protean]] 12% (20% V) · [[Iceborn Gauntlet]] 9% (50% V) · [[Force of Nature]] 9% (75% V) · [[Thornmail]] 9% (75% V) · [[Randuin's Omen]] 9% (100% V) · [[Essence Reaver]] 7% (67% V) · [[Protoplasm Harness]] 5% (0% V) · [[Sterak's Gage]] 5% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Spirit Visage]] si ≥ 2 assassins ennemis : vs burst, 15 parties, 40% V, ×2.9 plus souvent
-- [[Frozen Heart]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 33% V, ×2.0 plus souvent
-- [[Spirit Visage]] si ≥ 3 AP ennemis : vs magic damage, 10 parties, 40% V, ×1.7 plus souvent
-- [[Trinity Force]] si ≥ 3 AD ennemis : vs physical damage, 21 parties, 48% V, ×1.5 plus souvent, **acheté en 1er**
-
-**Face à (même poste)** : [[Kassadin]] 80% (5) · [[Akali]] 50% (4) · [[Ekko]] 33% (3) · [[Syndra]] 67% (3)
+- [[Nasus Top]] : 82 parties · 45% de victoires · 1er objet [[Trinity Force]]
+- [[Nasus Mid]] : 43 parties · 58% de victoires · 1er objet [[Trinity Force]]
 
 ## Conseils
 **Avec :**

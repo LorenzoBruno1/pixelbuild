@@ -13,11 +13,11 @@ difficulty: 3
 ---
 # Olaf, the Berserker
 
-Classes : [[Fighter]] · [[Tank]]
+Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 385 apparitions : **1% de dégâts magiques**, soins 503/min, contrôle 0.5 s/min, encaisse 2201/min.
-Tags : #AD · #Healer · #Tank
+Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -101,79 +101,9 @@ Additionally, Olaf gains {{ haste*100 }}% Move Speed towards enemy champions for
 ## Builds observés (haut niveau)
 Source : 265 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Top : 237 parties · 51% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Experimental Hexplate]] | 99 | 42% | 48% |
-| 1er objet : [[Stridebreaker]] | 95 | 40% | 50% |
-| 1er objet : [[Ravenous Hydra]] | 37 | 16% | 65% |
-| Core : [[Stridebreaker]] → [[Experimental Hexplate]] → [[Death's Dance]] | 27 | 11% | 59% |
-| Core : [[Experimental Hexplate]] → [[Death's Dance]] → [[Stridebreaker]] | 21 | 9% | 43% |
-| Core : [[Ravenous Hydra]] → [[Experimental Hexplate]] → [[Death's Dance]] | 8 | 3% | 50% |
-| Bottes : [[Plated Steelcaps]] | 160 | 68% | 54% |
-| Bottes : [[Boots of Swiftness]] | 27 | 11% | 48% |
-| Bottes : [[Ionian Boots of Lucidity]] | 6 | 2% | 33% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 88 | 37% | 53% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 70 | 30% | 49% |
-| Sorts : Exhaust + Flash | 103 | 44% | 43% |
-| Sorts : Flash + Ghost | 78 | 33% | 59% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 206 | 87% | 50% |
-| Compétences : E>Q>W (QEWEEREQEQRQQWWRWW) | 30 | 13% | 50% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Biscuit Delivery]] · [[Approach Velocity]] · Adaptive Force, Adaptive Force, Health | 46 | 19% | 54% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Approach Velocity]] · [[Biscuit Delivery]] · Adaptive Force, Adaptive Force, Health | 28 | 12% | 46% |
-
-**Objets les plus achetés** : [[Experimental Hexplate]] 71% (51% V) · [[Stridebreaker]] 62% (47% V) · [[Death's Dance]] 47% (56% V) · [[Ravenous Hydra]] 19% (58% V) · [[Maw of Malmortius]] 16% (49% V) · [[Fiendhunter Bolts]] 8% (68% V) · [[Sterak's Gage]] 5% (58% V) · [[Randuin's Omen]] 3% (25% V) · [[Sundered Sky]] 1% (100% V) · [[Thornmail]] 1% (33% V) · [[Immortal Shieldbow]] 1% (100% V) · [[Force of Nature]] 1% (50% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Maw of Malmortius]] si ≥ 3 AP ennemis : vs magic damage, 19 parties, 53% V, ×2.2 plus souvent
-- [[Ravenous Hydra]] si ≥ 3 AP ennemis : vs magic damage, 20 parties, 55% V, ×1.7 plus souvent, **acheté en 1er**
-- [[Ravenous Hydra]] si ≥ 2 healers ennemis : Anti-heal, 16 parties, 56% V, ×1.7 plus souvent, **acheté en 1er**
-- [[Ravenous Hydra]] si ≥ 2 tanks ennemis : vs tanks, 26 parties, 58% V, ×1.6 plus souvent, **acheté en 1er**
-- [[Boots of Swiftness]] si ≥ 2 healers ennemis : Anti-heal, 11 parties, 64% V
-- [[Boots of Swiftness]] si ≥ 3 AP ennemis : vs magic damage, 12 parties, 58% V
-
-**Face à (même poste)** : [[Jayce]] 57% (21) · [[Camille]] 47% (19) · [[Jax]] 56% (16) · [[K'Sante]] 67% (12) · [[Gnar]] 88% (8) · [[Mordekaiser]] 62% (8) · [[Akali]] 38% (8) · [[Kled]] 50% (8) · [[Pantheon]] 67% (6) · [[Ambessa]] 67% (6)
-
-### Jungle : 18 parties · 72% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Sundered Sky]] | 7 | 39% | 86% |
-| 1er objet : [[Experimental Hexplate]] | 7 | 39% | 71% |
-| 1er objet : [[Stridebreaker]] | 2 | 11% | 100% |
-| Core : [[Sundered Sky]] → [[Death's Dance]] → [[Stridebreaker]] | 5 | 28% | 80% |
-| Core : [[Experimental Hexplate]] → [[Death's Dance]] → [[Stridebreaker]] | 2 | 11% | 50% |
-| Core : [[Ravenous Hydra]] → [[Experimental Hexplate]] → [[Death's Dance]] | 1 | 6% | 0% |
-| Bottes : [[Plated Steelcaps]] | 10 | 56% | 50% |
-| Bottes : [[Gluttonous Greaves]] | 1 | 6% | 100% |
-| Bottes : [[Boots of Swiftness]] | 1 | 6% | 100% |
-| Départ : [[Gustwalker Hatchling]] + [[Stealth Ward]] | 8 | 44% | 88% |
-| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 4 | 22% | 75% |
-| Sorts : Ghost + Smite | 10 | 56% | 90% |
-| Sorts : Flash + Smite | 8 | 44% | 50% |
-| Compétences : Q>E>W (QEQWQRQEQEREEWWR) | 18 | 100% | 72% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Approach Velocity]] · [[Magical Footwear]] · Adaptive Force, Adaptive Force, Health Scaling | 7 | 39% | 86% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Approach Velocity]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 2 | 11% | 50% |
-
-**Objets les plus achetés** : [[Death's Dance]] 78% (64% V) · [[Stridebreaker]] 67% (83% V) · [[Experimental Hexplate]] 50% (67% V) · [[Sundered Sky]] 39% (86% V) · [[Trinity Force]] 6% (0% V) · [[Ravenous Hydra]] 6% (0% V) · [[Sterak's Gage]] 6% (100% V) · [[Randuin's Omen]] 6% (100% V) · [[Mortal Reminder]] 6% (0% V) · [[Maw of Malmortius]] 6% (100% V)
-
-### ADC : 10 parties · 40% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Ravenous Hydra]] | 9 | 90% | 33% |
-| 1er objet : [[Hubris]] | 1 | 10% | 100% |
-| Core : [[Ravenous Hydra]] → [[Lord Dominik's Regards]] → [[Death's Dance]] | 2 | 20% | 50% |
-| Core : [[Ravenous Hydra]] → [[Experimental Hexplate]] → [[Death's Dance]] | 1 | 10% | 100% |
-| Core : [[Ravenous Hydra]] → [[Maw of Malmortius]] → [[Death's Dance]] | 1 | 10% | 100% |
-| Bottes : [[Plated Steelcaps]] | 6 | 60% | 33% |
-| Bottes : [[Boots of Swiftness]] | 1 | 10% | 100% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 6 | 60% | 33% |
-| Départ : [[Long Sword]] + [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 1 | 10% | 100% |
-| Sorts : Flash + Ghost | 10 | 100% | 40% |
-| Compétences : Q>E>W (QWQEQRQEQE) | 10 | 100% | 40% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Cash Back]] · [[Approach Velocity]] · Attack Speed, Adaptive Force, Health Scaling | 3 | 30% | 0% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Magical Footwear]] · [[Approach Velocity]] · Adaptive Force, Adaptive Force, Health | 3 | 30% | 67% |
-
-**Objets les plus achetés** : [[Ravenous Hydra]] 100% (40% V) · [[Death's Dance]] 60% (50% V) · [[Experimental Hexplate]] 30% (33% V) · [[Maw of Malmortius]] 30% (67% V) · [[Lord Dominik's Regards]] 30% (67% V) · [[Spirit Visage]] 10% (100% V) · [[Hubris]] 10% (100% V)
+- [[Olaf Top]] : 237 parties · 51% de victoires · 1er objet [[Experimental Hexplate]]
+- [[Olaf Jungle]] : 18 parties · 72% de victoires · 1er objet [[Sundered Sky]] ⚠️ petit échantillon
+- [[Olaf ADC]] : 10 parties · 40% de victoires · 1er objet [[Ravenous Hydra]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

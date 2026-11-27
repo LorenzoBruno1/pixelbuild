@@ -13,11 +13,11 @@ difficulty: 7
 ---
 # Akali, the Rogue Assassin
 
-Classes : [[Assassin]]
+Classes : [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 726 apparitions : **93% de dégâts magiques**, soins 203/min, contrôle 0.1 s/min, encaisse 1508/min.
-Tags : #AP · #Assassin
+Profils : [[Profil AP]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -98,66 +98,8 @@ Akali can Recast after {{ cooldownbetweencasts }} seconds to execute a piercing 
 ## Builds observés (haut niveau)
 Source : 449 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Mid : 317 parties · 51% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Hextech Gunblade]] | 272 | 86% | 50% |
-| 1er objet : [[Hextech Rocketbelt]] | 25 | 8% | 60% |
-| 1er objet : [[Stormsurge]] | 15 | 5% | 53% |
-| Core : [[Hextech Gunblade]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 64 | 20% | 55% |
-| Core : [[Hextech Gunblade]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 20 | 6% | 70% |
-| Core : [[Hextech Gunblade]] → [[Void Staff]] → [[Shadowflame]] | 12 | 4% | 42% |
-| Bottes : [[Sorcerer's Shoes]] | 232 | 73% | 55% |
-| Bottes : [[Mercury's Treads]] | 72 | 23% | 47% |
-| Bottes : [[Plated Steelcaps]] | 1 | 0% | 0% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 87 | 27% | 56% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 80 | 25% | 54% |
-| Sorts : Flash + Ignite | 189 | 60% | 52% |
-| Sorts : Flash + Teleport | 124 | 39% | 52% |
-| Compétences : Q>E>W (QWEQQRQEQEREEWWRW) | 316 | 100% | 51% |
-| Compétences : Q>W>E (QWEQQRQWQERWWEWR) | 1 | 0% | 100% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Overgrowth]] · [[Second Wind]] · Adaptive Force, Adaptive Force, Health Scaling | 38 | 12% | 42% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Ultimate Hunter]] / [[Second Wind]] · [[Overgrowth]] · Adaptive Force, Adaptive Force, Health | 20 | 6% | 60% |
-
-**Objets les plus achetés** : [[Hextech Gunblade]] 88% (51% V) · [[Shadowflame]] 68% (52% V) · [[Zhonya's Hourglass]] 31% (57% V) · [[Rabadon's Deathcap]] 15% (51% V) · [[Stormsurge]] 13% (54% V) · [[Hextech Rocketbelt]] 10% (68% V) · [[Void Staff]] 10% (57% V) · [[Banshee's Veil]] 5% (67% V) · [[Liandry's Torment]] 2% (62% V) · [[Riftmaker]] 2% (60% V) · [[Lich Bane]] 1% (100% V) · [[Bloodletter's Curse]] 1% (50% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Rabadon's Deathcap]] si ≥ 2 healers ennemis : Anti-heal, 22 parties, 50% V, ×1.9 plus souvent
-- [[Stormsurge]] si ≥ 2 assassins ennemis : vs burst, 25 parties, 52% V, ×1.6 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 43 parties, 42% V
-- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 12 parties, 50% V
-
-**Face à (même poste)** : [[Syndra]] 50% (24) · [[Yone]] 50% (20) · [[Locke]] 63% (19) · [[Twisted Fate]] 53% (15) · [[Yasuo]] 43% (14) · [[Viktor]] 43% (14) · [[Sylas]] 73% (11) · [[Zed]] 46% (11) · [[Ekko]] 60% (10) · [[Ahri]] 0% (9)
-
-### Top : 132 parties · 51% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Hextech Gunblade]] | 108 | 82% | 53% |
-| 1er objet : [[Liandry's Torment]] | 7 | 5% | 43% |
-| 1er objet : [[Stormsurge]] | 6 | 4% | 50% |
-| Core : [[Hextech Gunblade]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 22 | 17% | 64% |
-| Core : [[Hextech Gunblade]] → [[Void Staff]] → [[Shadowflame]] | 7 | 5% | 57% |
-| Core : [[Hextech Gunblade]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 6 | 4% | 33% |
-| Bottes : [[Sorcerer's Shoes]] | 104 | 79% | 51% |
-| Bottes : [[Mercury's Treads]] | 14 | 11% | 64% |
-| Bottes : [[Plated Steelcaps]] | 3 | 2% | 33% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 50 | 38% | 50% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 45 | 34% | 58% |
-| Sorts : Flash + Ignite | 102 | 77% | 52% |
-| Sorts : Flash + Teleport | 19 | 14% | 58% |
-| Compétences : Q>E>W (QWEQQRQEQEREEWWRWW) | 132 | 100% | 51% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Nimbus Cloak]] · [[Scorch]] · Adaptive Force, Adaptive Force, Health Scaling | 11 | 8% | 18% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Overgrowth]] · [[Second Wind]] · Adaptive Force, Adaptive Force, Health Scaling | 10 | 8% | 30% |
-
-**Objets les plus achetés** : [[Hextech Gunblade]] 82% (53% V) · [[Shadowflame]] 61% (50% V) · [[Zhonya's Hourglass]] 31% (63% V) · [[Void Staff]] 14% (58% V) · [[Stormsurge]] 13% (76% V) · [[Rabadon's Deathcap]] 9% (50% V) · [[Liandry's Torment]] 8% (60% V) · [[Lich Bane]] 6% (50% V) · [[Hextech Rocketbelt]] 6% (50% V) · [[Riftmaker]] 5% (43% V) · [[Banshee's Veil]] 2% (100% V) · [[Cryptbloom]] 1% (0% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Zhonya's Hourglass]] si ≥ 3 heavy CC ennemis : vs crowd control, 11 parties, 64% V, ×2.2 plus souvent
-- [[Stormsurge]] si ≥ 3 AD ennemis : vs physical damage, 11 parties, 82% V, ×1.8 plus souvent
-- [[Stormsurge]] si ≥ 2 tanks ennemis : vs tanks, 10 parties, 60% V, ×1.6 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 75% V
-
-**Face à (même poste)** : [[Olaf]] 62% (8) · [[Jax]] 33% (6) · [[Ambessa]] 33% (6) · [[Jayce]] 50% (6) · [[Yone]] 67% (6) · [[Irelia]] 60% (5) · [[Gnar]] 50% (4) · [[Cassiopeia]] 50% (4) · [[Garen]] 75% (4) · [[Galio]] 25% (4)
+- [[Akali Mid]] : 317 parties · 51% de victoires · 1er objet [[Hextech Gunblade]]
+- [[Akali Top]] : 132 parties · 51% de victoires · 1er objet [[Hextech Gunblade]]
 
 ## Conseils
 **Avec :**

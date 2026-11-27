@@ -13,11 +13,11 @@ difficulty: 7
 ---
 # Kayle, the Righteous
 
-Classes : [[Marksman]] · [[Mage]]
+Classes : [[Classe Marksman]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 158 apparitions : **74% de dégâts magiques**, soins 376/min, contrôle 0.3 s/min, encaisse 1234/min.
-Tags : #AP
+Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -98,56 +98,8 @@ Kayle makes an ally invulnerable and calls upon former Aspects of Justice to pur
 ## Builds observés (haut niveau)
 Source : 103 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Top : 67 parties · 55% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Nashor's Tooth]] | 60 | 90% | 60% |
-| 1er objet : [[Dusk and Dawn]] | 1 | 2% | 0% |
-| 1er objet : [[Statikk Shiv]] | 1 | 2% | 100% |
-| Core : [[Nashor's Tooth]] → [[Dusk and Dawn]] → [[Rabadon's Deathcap]] | 26 | 39% | 62% |
-| Core : [[Nashor's Tooth]] → [[Dusk and Dawn]] → [[Shadowflame]] | 5 | 8% | 80% |
-| Core : [[Nashor's Tooth]] → [[Dusk and Dawn]] → [[Rylai's Crystal Scepter]] | 1 | 2% | 100% |
-| Bottes : [[Boots of Swiftness]] | 57 | 85% | 54% |
-| Bottes : [[Berserker's Greaves]] | 5 | 8% | 60% |
-| Bottes : [[Plated Steelcaps]] | 4 | 6% | 75% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 14 | 21% | 50% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 12 | 18% | 83% |
-| Sorts : Flash + Teleport | 32 | 48% | 50% |
-| Sorts : Exhaust + Flash | 16 | 24% | 62% |
-| Compétences : E>Q>W (EQWEEREQEQRQQWWRWW) | 36 | 54% | 58% |
-| Compétences : Q>E>W (EQWQQRQEQEREEWWRWW) | 29 | 43% | 55% |
-| Runes : [[Press the Attack]] · [[Absorb Life]] · [[Legend Alacrity]] · [[Last Stand]] / [[Celerity]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health Scaling | 10 | 15% | 70% |
-| Runes : [[Lethal Tempo]] · [[Absorb Life]] · [[Legend Alacrity]] · [[Last Stand]] / [[Celerity]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health Scaling | 3 | 4% | 100% |
-
-**Objets les plus achetés** : [[Nashor's Tooth]] 90% (60% V) · [[Dusk and Dawn]] 73% (61% V) · [[Rabadon's Deathcap]] 43% (62% V) · [[Shadowflame]] 25% (53% V) · [[Void Staff]] 8% (80% V) · [[Guinsoo's Rageblade]] 4% (0% V) · [[Banshee's Veil]] 4% (67% V) · [[Rylai's Crystal Scepter]] 3% (50% V) · [[Zhonya's Hourglass]] 3% (50% V) · [[Experimental Hexplate]] 2% (100% V) · [[Randuin's Omen]] 2% (100% V) · [[Phantom Dancer]] 2% (100% V)
-
-**Face à (même poste)** : [[Singed]] 33% (6) · [[Olaf]] 40% (5) · [[Irelia]] 75% (4) · [[K'Sante]] 75% (4) · [[Ambessa]] 25% (4) · [[Gangplank]] 25% (4) · [[Yone]] 100% (3) · [[Camille]] 67% (3) · [[Jayce]] 0% (3) · [[Garen]] 33% (3)
-
-### Mid : 36 parties · 58% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Nashor's Tooth]] | 33 | 92% | 61% |
-| 1er objet : [[Guinsoo's Rageblade]] | 1 | 3% | 100% |
-| 1er objet : [[Kraken Slayer]] | 1 | 3% | 0% |
-| Core : [[Nashor's Tooth]] → [[Dusk and Dawn]] → [[Rabadon's Deathcap]] | 19 | 53% | 68% |
-| Core : [[Nashor's Tooth]] → [[Dusk and Dawn]] → [[Shadowflame]] | 1 | 3% | 0% |
-| Bottes : [[Boots of Swiftness]] | 33 | 92% | 61% |
-| Bottes : [[Berserker's Greaves]] | 2 | 6% | 50% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 13 | 36% | 54% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] | 11 | 31% | 73% |
-| Sorts : Flash + Ghost | 17 | 47% | 53% |
-| Sorts : Flash + Teleport | 15 | 42% | 60% |
-| Compétences : Q>E>W (EWQQQRQEQEREEWWRWW) | 25 | 69% | 72% |
-| Compétences : E>Q>W (EWQEEREQEQRQQW) | 10 | 28% | 30% |
-| Runes : [[Press the Attack]] · [[Presence of Mind]] · [[Legend Alacrity]] · [[Last Stand]] / [[Celerity]] · [[Gathering Storm]] · Adaptive Force, Adaptive Force, Health Scaling | 6 | 17% | 67% |
-| Runes : [[Press the Attack]] · [[Presence of Mind]] · [[Legend Alacrity]] · [[Last Stand]] / [[Nimbus Cloak]] · [[Celerity]] · Adaptive Force, Adaptive Force, Health Scaling | 6 | 17% | 83% |
-
-**Objets les plus achetés** : [[Nashor's Tooth]] 94% (62% V) · [[Dusk and Dawn]] 72% (62% V) · [[Rabadon's Deathcap]] 56% (65% V) · [[Shadowflame]] 17% (67% V) · [[Void Staff]] 11% (100% V) · [[Banshee's Veil]] 6% (50% V) · [[Phantom Dancer]] 6% (100% V) · [[Guinsoo's Rageblade]] 3% (100% V) · [[Rapid Firecannon]] 3% (100% V) · [[Kraken Slayer]] 3% (0% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Dusk and Dawn]] si ≥ 2 tanks ennemis : vs tanks, 12 parties, 67% V, ×1.5 plus souvent
-
-**Face à (même poste)** : [[Syndra]] 33% (3) · [[Taliyah]] 67% (3) · [[Ekko]] 33% (3)
+- [[Kayle Top]] : 67 parties · 55% de victoires · 1er objet [[Nashor's Tooth]]
+- [[Kayle Mid]] : 36 parties · 58% de victoires · 1er objet [[Nashor's Tooth]]
 
 ## Conseils
 **Avec :**

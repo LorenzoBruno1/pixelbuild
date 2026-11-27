@@ -13,11 +13,11 @@ difficulty: 3
 ---
 # Volibear, the Relentless Storm
 
-Classes : [[Fighter]] · [[Tank]]
+Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 173 apparitions : **46% de dégâts magiques**, soins 325/min, contrôle 1.0 s/min, encaisse 2464/min.
-Tags : #Tank
+Profils : [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -113,62 +113,8 @@ Upon landing, Volibear cracks the earth, Disabling nearby towers for {{ towerdis
 ## Builds observés (haut niveau)
 Source : 114 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Top : 101 parties · 50% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Dusk and Dawn]] | 29 | 29% | 52% |
-| 1er objet : [[Statikk Shiv]] | 27 | 27% | 41% |
-| 1er objet : [[Winter's Approach]] | 9 | 9% | 56% |
-| Core : [[Statikk Shiv]] → [[Dusk and Dawn]] → [[Riftmaker]] | 4 | 4% | 50% |
-| Core : [[Dusk and Dawn]] → [[Spirit Visage]] → [[Navori Flickerblade]] | 3 | 3% | 67% |
-| Core : [[Winter's Approach]] → [[Unending Despair]] → [[Spirit Visage]] | 3 | 3% | 67% |
-| Bottes : [[Plated Steelcaps]] | 40 | 40% | 42% |
-| Bottes : [[Ionian Boots of Lucidity]] | 18 | 18% | 67% |
-| Bottes : [[Mercury's Treads]] | 17 | 17% | 47% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 31 | 31% | 39% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 20 | 20% | 50% |
-| Sorts : Flash + Ignite | 54 | 54% | 41% |
-| Sorts : Exhaust + Flash | 30 | 30% | 63% |
-| Compétences : W>Q>E (EQWWWRWQWQRQQEEREE) | 74 | 73% | 55% |
-| Compétences : Q>W>E (QEWQQRQWQWWRWEEERE) | 16 | 16% | 38% |
-| Runes : [[Grasp of the Undying]] · [[Shield Bash]] · [[Second Wind]] · [[Revitalize]] / [[Legend Haste]] · [[Presence of Mind]] · Attack Speed, Adaptive Force, Health Scaling | 4 | 4% | 25% |
-| Runes : [[Press the Attack]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Triple Tonic]] · [[Jack Of All Trades]] · Attack Speed, Adaptive Force, Tenacity & Slow Resist | 4 | 4% | 50% |
-
-**Objets les plus achetés** : [[Dusk and Dawn]] 42% (50% V) · [[Statikk Shiv]] 33% (48% V) · [[Spirit Visage]] 22% (68% V) · [[Navori Flickerblade]] 18% (44% V) · [[Riftmaker]] 15% (60% V) · [[Unending Despair]] 12% (58% V) · [[Winter's Approach]] 11% (64% V) · [[Hextech Gunblade]] 10% (20% V) · [[Thornmail]] 7% (14% V) · [[Randuin's Omen]] 7% (0% V) · [[Zeke's Convergence]] 7% (57% V) · [[Black Cleaver]] 7% (71% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Spirit Visage]] si ≥ 3 AP ennemis : vs magic damage, 11 parties, 82% V, ×1.8 plus souvent
-- [[Navori Flickerblade]] si ≥ 3 AD ennemis : vs physical damage, 12 parties, 33% V, ×1.6 plus souvent
-- [[Navori Flickerblade]] si ≥ 2 tanks ennemis : vs tanks, 11 parties, 36% V, ×1.5 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 11 parties, 55% V
-- [[Ionian Boots of Lucidity]] si ≥ 3 AP ennemis : vs magic damage, 11 parties, 82% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 31 parties, 42% V
-- [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 26 parties, 46% V
-- [[Ionian Boots of Lucidity]] si ≥ 2 healers ennemis : Anti-heal, 8 parties, 75% V
-
-**Face à (même poste)** : [[Irelia]] 50% (8) · [[Camille]] 17% (6) · [[Aatrox]] 20% (5) · [[Yorick]] 75% (4) · [[Renekton]] 100% (4) · [[Riven]] 75% (4) · [[Yone]] 25% (4) · [[Gnar]] 33% (3) · [[Mordekaiser]] 33% (3) · [[Ornn]] 33% (3)
-
-### Jungle : 13 parties · 31% de victoires ⚠️ petit échantillon
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Dusk and Dawn]] | 7 | 54% | 29% |
-| 1er objet : [[Statikk Shiv]] | 2 | 15% | 0% |
-| 1er objet : [[Nashor's Tooth]] | 1 | 8% | 0% |
-| Core : [[Dusk and Dawn]] → [[Spirit Visage]] → [[Navori Flickerblade]] | 1 | 8% | 100% |
-| Core : [[Dusk and Dawn]] → [[Spirit Visage]] → [[Statikk Shiv]] | 1 | 8% | 0% |
-| Core : [[Dusk and Dawn]] → [[Randuin's Omen]] → [[Navori Flickerblade]] | 1 | 8% | 0% |
-| Bottes : [[Mercury's Treads]] | 5 | 38% | 20% |
-| Bottes : [[Plated Steelcaps]] | 4 | 31% | 25% |
-| Bottes : [[Ionian Boots of Lucidity]] | 1 | 8% | 100% |
-| Départ : [[Gustwalker Hatchling]] | 4 | 31% | 25% |
-| Départ : [[Gustwalker Hatchling]] + [[Stealth Ward]] | 4 | 31% | 50% |
-| Sorts : Flash + Smite | 13 | 100% | 31% |
-| Compétences : Q>W>E (EWQQQRQWWQRWWEERE) | 8 | 62% | 38% |
-| Compétences : W>Q>E (WEQQQRWWWWRQ) | 5 | 38% | 20% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Haste]] · [[Last Stand]] / [[Jack Of All Trades]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 3 | 23% | 33% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Haste]] · [[Last Stand]] / [[Magical Footwear]] · [[Jack Of All Trades]] · Attack Speed, Adaptive Force, Health Scaling | 3 | 23% | 33% |
-
-**Objets les plus achetés** : [[Dusk and Dawn]] 54% (29% V) · [[Statikk Shiv]] 38% (20% V) · [[Navori Flickerblade]] 31% (25% V) · [[Spirit Visage]] 23% (33% V) · [[Black Cleaver]] 15% (50% V) · [[Trinity Force]] 15% (50% V) · [[Randuin's Omen]] 8% (0% V) · [[Nashor's Tooth]] 8% (0% V) · [[Shadowflame]] 8% (0% V) · [[Riftmaker]] 8% (0% V) · [[Thornmail]] 8% (0% V) · [[Spear of Shojin]] 8% (100% V)
+- [[Volibear Top]] : 101 parties · 50% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Volibear Jungle]] : 13 parties · 31% de victoires · 1er objet [[Dusk and Dawn]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

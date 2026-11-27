@@ -13,11 +13,11 @@ difficulty: 9
 ---
 # LeBlanc, the Deceiver
 
-Classes : [[Assassin]] · [[Mage]]
+Classes : [[Classe Assassin]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
 Mesuré sur 407 apparitions : **93% de dégâts magiques**, soins 132/min, contrôle 0.6 s/min, encaisse 1135/min.
-Tags : #AP · #Assassin
+Profils : [[Profil AP]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -109,64 +109,8 @@ Mimicked Ethereal Chains deals {{ re1damage }} magic damage when shackled and {{
 ## Builds observés (haut niveau)
 Source : 232 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-### Mid : 196 parties · 43% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Luden's Echo]] | 151 | 77% | 44% |
-| 1er objet : [[Stormsurge]] | 16 | 8% | 62% |
-| 1er objet : [[Blackfire Torch]] | 13 | 7% | 23% |
-| Core : [[Luden's Echo]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 19 | 10% | 47% |
-| Core : [[Luden's Echo]] → [[Shadowflame]] → [[Stormsurge]] | 14 | 7% | 50% |
-| Core : [[Luden's Echo]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 12 | 6% | 50% |
-| Bottes : [[Sorcerer's Shoes]] | 150 | 76% | 43% |
-| Bottes : [[Ionian Boots of Lucidity]] | 22 | 11% | 50% |
-| Bottes : [[Mercury's Treads]] | 20 | 10% | 35% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 105 | 54% | 40% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 86 | 44% | 46% |
-| Sorts : Flash + Ignite | 173 | 88% | 44% |
-| Sorts : Flash + Teleport | 20 | 10% | 40% |
-| Compétences : W>Q>E (WQEWWRWQWQRQQEE) | 191 | 97% | 44% |
-| Compétences : Q>W>E (WQEQQRQWQWRWW) | 4 | 2% | 50% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Gathering Storm]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 27 | 14% | 37% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Absorb Life]] · [[Cut Down]] · Attack Speed, Adaptive Force, Health | 13 | 7% | 31% |
-
-**Objets les plus achetés** : [[Luden's Echo]] 78% (43% V) · [[Shadowflame]] 58% (46% V) · [[Stormsurge]] 31% (55% V) · [[Rabadon's Deathcap]] 27% (49% V) · [[Zhonya's Hourglass]] 14% (43% V) · [[Void Staff]] 11% (52% V) · [[Banshee's Veil]] 10% (37% V) · [[Cryptbloom]] 9% (47% V) · [[Blackfire Torch]] 7% (23% V) · [[Hextech Gunblade]] 5% (40% V) · [[Malignance]] 3% (33% V) · [[Liandry's Torment]] 2% (33% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Blackfire Torch]] si ≥ 2 healers ennemis : Anti-heal, 9 parties, 22% V, ×5.4 plus souvent, **acheté en 1er**
-- [[Void Staff]] si ≥ 2 tanks ennemis : vs tanks, 13 parties, 46% V, ×2.1 plus souvent
-- [[Shadowflame]] si ≥ 3 AD ennemis : vs physical damage, 68 parties, 46% V, ×1.5 plus souvent
-- [[Ionian Boots of Lucidity]] si ≥ 3 AP ennemis : vs magic damage, 13 parties, 54% V
-
-**Face à (même poste)** : [[Syndra]] 50% (18) · [[Galio]] 56% (9) · [[Twisted Fate]] 25% (8) · [[Orianna]] 38% (8) · [[Vladimir]] 29% (7) · [[Zed]] 43% (7) · [[Viktor]] 14% (7) · [[Fizz]] 57% (7) · [[Locke]] 14% (7) · [[Ekko]] 43% (7)
-
-### Support : 36 parties · 36% de victoires
-| Choix | Parties | Part | Victoires |
-|---|---|---|---|
-| 1er objet : [[Luden's Echo]] | 18 | 50% | 28% |
-| 1er objet : [[Stormsurge]] | 14 | 39% | 43% |
-| 1er objet : [[Blackfire Torch]] | 2 | 6% | 100% |
-| Core : [[Stormsurge]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 3 | 8% | 33% |
-| Core : [[Stormsurge]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 1 | 3% | 100% |
-| Core : [[Luden's Echo]] → [[Cryptbloom]] → [[Zhonya's Hourglass]] | 1 | 3% | 100% |
-| Bottes : [[Sorcerer's Shoes]] | 23 | 64% | 35% |
-| Bottes : [[Ionian Boots of Lucidity]] | 7 | 19% | 43% |
-| Bottes : [[Mercury's Treads]] | 1 | 3% | 0% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 15 | 42% | 47% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 7 | 19% | 14% |
-| Sorts : Flash + Ignite | 32 | 89% | 34% |
-| Sorts : Exhaust + Ignite | 2 | 6% | 50% |
-| Compétences : W>Q>E (WEQWWRWQWQRQQE) | 29 | 81% | 38% |
-| Compétences : Q>W>E (WEQQQRQWQWRWWEE) | 4 | 11% | 25% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Gathering Storm]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 4 | 11% | 0% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Deep Ward]] · [[Treasure Hunter]] / [[Manaflow Band]] · [[Scorch]] · Adaptive Force, Adaptive Force, Health | 4 | 11% | 25% |
-
-**Objets les plus achetés** : [[Stormsurge]] 50% (39% V) · [[Luden's Echo]] 50% (28% V) · [[Shadowflame]] 36% (38% V) · [[Zhonya's Hourglass]] 25% (33% V) · [[Cryptbloom]] 8% (100% V) · [[Rabadon's Deathcap]] 6% (100% V) · [[Blackfire Torch]] 6% (100% V) · [[Void Staff]] 3% (0% V) · [[Liandry's Torment]] 3% (100% V) · [[Lich Bane]] 3% (100% V) · [[Hextech Rocketbelt]] 3% (0% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Shadowflame]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 22% V, ×1.6 plus souvent
-
-**Face à (même poste)** : [[Nautilus]] 33% (3) · [[Bard]] 67% (3)
+- [[LeBlanc Mid]] : 196 parties · 43% de victoires · 1er objet [[Luden's Echo]]
+- [[LeBlanc Support]] : 36 parties · 36% de victoires · 1er objet [[Luden's Echo]]
 
 ## Conseils
 **Avec :**

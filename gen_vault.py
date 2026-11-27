@@ -2,7 +2,7 @@
 
 Usage: python3 gen_vault.py          (run analyze.py first to include observed builds)
 Sources: Data Dragon (names, texts, stats), CommunityDragon game files (exact spell values per rank),
-data/builds/*.json (builds observed in high-elo games). Rewrites vault/Champions, vault/Items, vault/Runes only.
+web/data/builds/*.json (builds observed in high-elo games). Rewrites vault/Champions, vault/Items, vault/Runes only.
 """
 import collections, json, os, re, shutil, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -11,7 +11,7 @@ DD = "https://ddragon.leagueoflegends.com"
 CD = "https://raw.communitydragon.org/latest/game/data/characters"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 VAULT = os.path.join(ROOT, "vault")
-BUILDS = os.path.join(ROOT, "data", "builds")
+BUILDS = os.path.join(ROOT, "web", "data", "builds")
 STAT = {0: "AP", 1: "Armor", 2: "AD", 3: "AS", 5: "MR", 6: "MS", 7: "Crit", 8: "Crit Dmg", 10: "AH", 11: "Max HP",
         12: "Current HP", 13: "Missing HP", 18: "Lethality"}
 SHARDS = {5001: "Health Scaling", 5002: "Armor", 5003: "Magic Resist", 5005: "Attack Speed", 5007: "Ability Haste",

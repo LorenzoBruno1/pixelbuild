@@ -1,12 +1,12 @@
 """Turn data/raw games into per-champion build files (format: vault/Projet/Master prompt UI V1.md).
 
 Usage: python3 analyze.py
-Writes data/builds/{championKey}.json and data/builds/_profiles.json (enemy-profile tags measured from games).
+Writes web/data/builds/{championKey}.json and web/data/builds/_profiles.json (enemy-profile tags measured from games).
 """
 import collections, glob, gzip, json, os, urllib.request
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(ROOT, "data", "builds")
+OUT = os.path.join(ROOT, "web", "data", "builds")  # read by the site and by gen_vault.py
 DD = "https://ddragon.leagueoflegends.com"
 MIN_SIT = 10  # min games under a condition before an item can be called situational
 

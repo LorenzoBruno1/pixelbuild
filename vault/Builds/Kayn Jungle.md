@@ -43,4 +43,4 @@ Champion : [[Kayn]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 15 parties, 60% V
 - [[Mercury's Treads]] si ≥ 2 tanks ennemis : vs tanks, 16 parties, 75% V
 
-**Face à (même poste)** : [[Graves]] 38% (8) · [[Lee Sin]] 75% (8) · [[Kindred]] 86% (7) · [[Wukong]] 33% (6) · [[Kha'Zix]] 20% (5) · [[Udyr]] 20% (5) · [[Shyvana]] 50% (4) · [[Jarvan IV]] 75% (4) · [[Nidalee]] 100% (4) · [[Naafiri]] 33% (3)
+**Face à (même poste)** : [[Graves]] 38% (8) · [[Lee Sin]] 75% (8) · [[Kindred]] 86% (7) · [[Wukong]] 33% (6) · [[Kha'Zix]] 20% (5) · [[Udyr]] 20% (5)

@@ -39,4 +39,4 @@ Champion : [[Yasuo]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 - [[Lord Dominik's Regards]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 22% V, ×2.2 plus souvent
 - [[Infinity Edge]] si ≥ 3 AP ennemis : vs magic damage, 24 parties, 54% V, ×1.8 plus souvent
 
-**Face à (même poste)** : [[Kalista]] 50% (6) · [[Ezreal]] 33% (6) · [[Jhin]] 33% (6) · [[Corki]] 20% (5) · [[Yunara]] 80% (5) · [[Zeri]] 75% (4) · [[Kog'Maw]] 0% (3) · [[Draven]] 67% (3) · [[Kai'Sa]] 33% (3) · [[Jinx]] 33% (3)
+**Face à (même poste)** : [[Kalista]] 50% (6) · [[Ezreal]] 33% (6) · [[Jhin]] 33% (6) · [[Corki]] 20% (5) · [[Yunara]] 80% (5)

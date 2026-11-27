@@ -43,4 +43,4 @@ Champion : [[Hwei]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Shadowflame]] si ≥ 2 assassins ennemis : vs burst, 19 parties, 58% V, ×1.5 plus souvent
 - [[Ionian Boots of Lucidity]] si ≥ 3 AD ennemis : vs physical damage, 19 parties, 63% V
 
-**Face à (même poste)** : [[Ahri]] 62% (8) · [[Viktor]] 33% (6) · [[Mel]] 40% (5) · [[Lissandra]] 20% (5) · [[Locke]] 50% (4) · [[Kassadin]] 0% (4) · [[Sylas]] 50% (4) · [[Akali]] 67% (3) · [[Yasuo]] 67% (3) · [[Syndra]] 0% (3)
+**Face à (même poste)** : [[Ahri]] 62% (8) · [[Viktor]] 33% (6) · [[Mel]] 40% (5) · [[Lissandra]] 20% (5)

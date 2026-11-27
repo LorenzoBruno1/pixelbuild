@@ -40,4 +40,4 @@ Champion : [[Taliyah]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 - [[Shadowflame]] si ≥ 2 tanks ennemis : vs tanks, 11 parties, 36% V, ×1.5 plus souvent
 - [[Shadowflame]] si ≥ 2 healers ennemis : Anti-heal, 8 parties, 38% V, ×1.5 plus souvent
 
-**Face à (même poste)** : [[Kai'Sa]] 43% (7) · [[Kalista]] 80% (5) · [[Ezreal]] 75% (4) · [[Jinx]] 75% (4) · [[Yunara]] 50% (4)
+**Face à (même poste)** : [[Kai'Sa]] 43% (7) · [[Kalista]] 80% (5)

@@ -37,4 +37,4 @@ Champion : [[Xerath]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 - [[Horizon Focus]] si ≥ 3 AD ennemis : vs physical damage, 20 parties, 45% V, ×1.7 plus souvent
 - [[Blackfire Torch]] si ≥ 2 assassins ennemis : vs burst, 12 parties, 17% V, ×1.6 plus souvent, **acheté en 1er**
 
-**Face à (même poste)** : [[Kai'Sa]] 33% (6) · [[Corki]] 50% (4) · [[Jhin]] 25% (4) · [[Miss Fortune]] 33% (3) · [[Zeri]] 33% (3) · [[Yasuo]] 100% (3) · [[Mel]] 67% (3) · [[Ezreal]] 100% (3) · [[Yunara]] 67% (3)
+**Face à (même poste)** : [[Kai'Sa]] 33% (6)

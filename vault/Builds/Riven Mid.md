@@ -37,4 +37,4 @@ Champion : [[Riven]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Lord Dominik's Regards]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 62% V, ×4.6 plus souvent
 - [[Maw of Malmortius]] si ≥ 3 AP ennemis : vs magic damage, 15 parties, 67% V, ×1.8 plus souvent
 
-**Face à (même poste)** : [[Zed]] 60% (5) · [[Syndra]] 25% (4) · [[Ahri]] 67% (3) · [[Kassadin]] 67% (3) · [[Locke]] 100% (3)
+**Face à (même poste)** : [[Zed]] 60% (5)

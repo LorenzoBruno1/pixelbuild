@@ -41,4 +41,4 @@ Champion : [[Singed]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 2 tanks ennemis : vs tanks, 18 parties, 50% V
 - [[Boots of Swiftness]] si ≥ 2 healers ennemis : Anti-heal, 29 parties, 55% V
 
-**Face à (même poste)** : [[Ambessa]] 62% (8) · [[Camille]] 67% (6) · [[Kayle]] 67% (6) · [[Fiora]] 40% (5) · [[Darius]] 40% (5) · [[Irelia]] 25% (4) · [[Rumble]] 25% (4) · [[Garen]] 25% (4) · [[K'Sante]] 75% (4) · [[Nasus]] 33% (3)
+**Face à (même poste)** : [[Ambessa]] 62% (8) · [[Camille]] 67% (6) · [[Kayle]] 67% (6) · [[Fiora]] 40% (5) · [[Darius]] 40% (5)

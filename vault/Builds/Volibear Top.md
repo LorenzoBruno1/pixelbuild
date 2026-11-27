@@ -44,4 +44,4 @@ Champion : [[Volibear]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 26 parties, 46% V
 - [[Ionian Boots of Lucidity]] si ≥ 2 healers ennemis : Anti-heal, 8 parties, 75% V
 
-**Face à (même poste)** : [[Irelia]] 50% (8) · [[Camille]] 17% (6) · [[Aatrox]] 20% (5) · [[Yorick]] 75% (4) · [[Renekton]] 100% (4) · [[Riven]] 75% (4) · [[Yone]] 25% (4) · [[Gnar]] 33% (3) · [[Mordekaiser]] 33% (3) · [[Ornn]] 33% (3)
+**Face à (même poste)** : [[Irelia]] 50% (8) · [[Camille]] 17% (6) · [[Aatrox]] 20% (5)

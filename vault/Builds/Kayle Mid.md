@@ -34,5 +34,3 @@ Champion : [[Kayle]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Dusk and Dawn]] si ≥ 2 tanks ennemis : vs tanks, 12 parties, 67% V, ×1.5 plus souvent
-
-**Face à (même poste)** : [[Syndra]] 33% (3) · [[Taliyah]] 67% (3) · [[Ekko]] 33% (3)

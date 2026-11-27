@@ -39,4 +39,4 @@ Champion : [[Amumu]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 - [[Knight's Vow]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 44% V, ×3.0 plus souvent
 - [[Ionian Boots of Lucidity]] si ≥ 3 AD ennemis : vs physical damage, 35 parties, 43% V
 
-**Face à (même poste)** : [[Thresh]] 60% (10) · [[Alistar]] 29% (7) · [[Pyke]] 40% (5) · [[Karma]] 80% (5) · [[Lulu]] 75% (4) · [[Milio]] 33% (3) · [[Yuumi]] 67% (3) · [[Nautilus]] 67% (3) · [[Leona]] 33% (3) · [[Bard]] 33% (3)
+**Face à (même poste)** : [[Thresh]] 60% (10) · [[Alistar]] 29% (7) · [[Pyke]] 40% (5) · [[Karma]] 80% (5)

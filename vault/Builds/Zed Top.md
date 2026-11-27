@@ -37,5 +37,3 @@ Champion : [[Zed]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Lord Dominik's Regards]] si ≥ 3 AD ennemis : vs physical damage, 10 parties, 60% V, ×1.7 plus souvent
 - [[Bastionbreaker]] si ≥ 3 AP ennemis : vs magic damage, 12 parties, 67% V, ×1.6 plus souvent
-
-**Face à (même poste)** : [[Malphite]] 50% (4) · [[Jayce]] 50% (4) · [[Singed]] 33% (3)

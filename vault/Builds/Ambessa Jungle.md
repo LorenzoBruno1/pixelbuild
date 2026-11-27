@@ -37,4 +37,4 @@ Champion : [[Ambessa]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Voltaic Cyclosword]] si ≥ 2 assassins ennemis : vs burst, 15 parties, 53% V, ×1.6 plus souvent
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 11 parties, 64% V
 
-**Face à (même poste)** : [[Qiyana]] 57% (7) · [[Taliyah]] 67% (6) · [[Lee Sin]] 60% (5) · [[Kha'Zix]] 0% (4) · [[Jayce]] 25% (4) · [[Shyvana]] 0% (3) · [[Morgana]] 100% (3) · [[Nocturne]] 33% (3) · [[Locke]] 67% (3) · [[Ivern]] 33% (3)
+**Face à (même poste)** : [[Qiyana]] 57% (7) · [[Taliyah]] 67% (6) · [[Lee Sin]] 60% (5)

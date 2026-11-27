@@ -29,5 +29,3 @@ Champion : [[Locke]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 | Runes : [[Dark Harvest]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Triumph]] · [[Coup de Grace]] · Adaptive Force, Adaptive Force, Health Scaling | 4 | 12% | 50% |
 
 **Objets les plus achetés** : [[Lich Bane]] 100% (47% V) · [[Shadowflame]] 74% (52% V) · [[Zhonya's Hourglass]] 50% (41% V) · [[Stormsurge]] 29% (40% V) · [[Rabadon's Deathcap]] 24% (62% V) · [[Void Staff]] 12% (0% V) · [[Morellonomicon]] 3% (0% V) · [[Guardian Angel]] 3% (100% V)
-
-**Face à (même poste)** : [[Jarvan IV]] 67% (3) · [[Talon]] 33% (3) · [[Lee Sin]] 0% (3) · [[Ambessa]] 33% (3)

@@ -36,5 +36,3 @@ Champion : [[Tahm Kench]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Mercury's Treads]] si ≥ 2 tanks ennemis : vs tanks, 12 parties, 33% V
-
-**Face à (même poste)** : [[Sett]] 33% (3)

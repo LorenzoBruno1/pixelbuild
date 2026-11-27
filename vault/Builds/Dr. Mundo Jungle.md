@@ -36,4 +36,4 @@ Champion : [[Dr. Mundo]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Spirit Visage]] si ≥ 2 tanks ennemis : vs tanks, 18 parties, 56% V, ×1.5 plus souvent
 
-**Face à (même poste)** : [[Lee Sin]] 20% (5) · [[Master Yi]] 33% (3) · [[Taliyah]] 67% (3) · [[Elise]] 100% (3) · [[Jayce]] 0% (3) · [[Graves]] 100% (3) · [[Qiyana]] 33% (3)
+**Face à (même poste)** : [[Lee Sin]] 20% (5)

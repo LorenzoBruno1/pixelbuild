@@ -39,5 +39,3 @@ Champion : [[Pantheon]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 50% V
 - [[Ionian Boots of Lucidity]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 44% V
 - [[Ionian Boots of Lucidity]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 44% V
-
-**Face à (même poste)** : [[Galio]] 33% (3) · [[Orianna]] 33% (3) · [[Aurora]] 33% (3)

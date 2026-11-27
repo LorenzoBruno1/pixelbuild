@@ -32,5 +32,3 @@ Champion : [[Fiddlesticks]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 | Runes : [[Arcane Comet]] · [[Nimbus Cloak]] · [[Celerity]] · [[Scorch]] / [[Grisly Mementos]] · [[Relentless Hunter]] · Ability Haste, Move Speed, Health | 2 | 13% | 50% |
 
 **Objets les plus achetés** : [[Malignance]] 47% (43% V) · [[Dead Man's Plate]] 27% (25% V) · [[Zhonya's Hourglass]] 27% (25% V) · [[Hextech Rocketbelt]] 20% (33% V) · [[Bandlepipes]] 7% (0% V) · [[Locket of the Iron Solari]] 7% (0% V) · [[Cryptbloom]] 7% (0% V) · [[Void Staff]] 7% (0% V) · [[Zeke's Convergence]] 7% (0% V) · [[Knight's Vow]] 7% (0% V) · [[Liandry's Torment]] 7% (100% V) · [[Shurelya's Battlesong]] 7% (0% V)
-
-**Face à (même poste)** : [[Janna]] 33% (3)

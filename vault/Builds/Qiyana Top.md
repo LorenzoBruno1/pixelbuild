@@ -32,5 +32,3 @@ Champion : [[Qiyana]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 | Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Sudden Impact]] · [[Treasure Hunter]] · Adaptive Force, Adaptive Force, Health | 3 | 19% | 100% |
 
 **Objets les plus achetés** : [[Profane Hydra]] 56% (67% V) · [[Voltaic Cyclosword]] 56% (44% V) · [[Hubris]] 56% (67% V) · [[Serylda's Grudge]] 50% (62% V) · [[Serpent's Fang]] 25% (75% V) · [[Bastionbreaker]] 12% (50% V) · [[Maw of Malmortius]] 12% (0% V) · [[Edge of Night]] 12% (50% V) · [[Lord Dominik's Regards]] 12% (50% V) · [[Guardian Angel]] 12% (0% V) · [[Umbral Glaive]] 6% (0% V) · [[Mortal Reminder]] 6% (0% V)
-
-**Face à (même poste)** : [[Yone]] 67% (3)

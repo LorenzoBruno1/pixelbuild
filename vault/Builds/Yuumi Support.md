@@ -32,4 +32,4 @@ Champion : [[Yuumi]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
 **Objets les plus achetés** : [[Mikael's Blessing]] 64% (40% V) · [[Ardent Censer]] 60% (42% V) · [[Moonstone Renewer]] 41% (43% V) · [[Knight's Vow]] 24% (47% V) · [[Echoes of Helia]] 9% (38% V) · [[Staff of Flowing Water]] 6% (38% V) · [[Dawncore]] 6% (25% V) · [[Redemption]] 4% (20% V) · [[Shurelya's Battlesong]] 1% (0% V)
 
-**Face à (même poste)** : [[Lulu]] 47% (19) · [[Alistar]] 46% (11) · [[Karma]] 62% (8) · [[Janna]] 29% (7) · [[Thresh]] 17% (6) · [[Blitzcrank]] 33% (6) · [[Nami]] 20% (5) · [[Nautilus]] 80% (5) · [[Soraka]] 0% (5) · [[Lux]] 25% (4)
+**Face à (même poste)** : [[Lulu]] 47% (19) · [[Alistar]] 46% (11) · [[Karma]] 62% (8) · [[Janna]] 29% (7) · [[Thresh]] 17% (6) · [[Blitzcrank]] 33% (6) · [[Nami]] 20% (5) · [[Nautilus]] 80% (5) · [[Soraka]] 0% (5)

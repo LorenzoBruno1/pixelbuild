@@ -38,4 +38,4 @@ Champion : [[Taric]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 2 tanks ennemis : vs tanks, 12 parties, 67% V
 - [[Boots of Swiftness]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 38% V
 
-**Face à (même poste)** : [[Alistar]] 44% (16) · [[Lulu]] 43% (7) · [[Nautilus]] 29% (7) · [[Karma]] 60% (5) · [[Renata Glasc]] 20% (5) · [[Bard]] 40% (5) · [[Rakan]] 80% (5) · [[Leona]] 0% (4) · [[Thresh]] 75% (4) · [[Yuumi]] 100% (4)
+**Face à (même poste)** : [[Alistar]] 44% (16) · [[Lulu]] 43% (7) · [[Nautilus]] 29% (7) · [[Karma]] 60% (5) · [[Renata Glasc]] 20% (5) · [[Bard]] 40% (5) · [[Rakan]] 80% (5)

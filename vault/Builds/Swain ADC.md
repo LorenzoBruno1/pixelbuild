@@ -39,4 +39,4 @@ Champion : [[Swain]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 18 parties, 44% V
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 18 parties, 39% V
 
-**Face à (même poste)** : [[Ezreal]] 33% (9) · [[Kai'Sa]] 57% (7) · [[Yunara]] 50% (6) · [[Jhin]] 25% (4) · [[Zeri]] 25% (4) · [[Aphelios]] 50% (4) · [[Samira]] 75% (4)
+**Face à (même poste)** : [[Ezreal]] 33% (9) · [[Kai'Sa]] 57% (7) · [[Yunara]] 50% (6)

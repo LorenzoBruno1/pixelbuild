@@ -38,4 +38,4 @@ Champion : [[Vex]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Stormsurge]] si ≥ 3 AD ennemis : vs physical damage, 14 parties, 36% V, ×1.7 plus souvent, **acheté en 1er**
 - [[Zhonya's Hourglass]] si ≥ 3 AD ennemis : vs physical damage, 16 parties, 50% V, ×1.5 plus souvent
 
-**Face à (même poste)** : [[LeBlanc]] 17% (6) · [[Yone]] 60% (5) · [[Sylas]] 50% (4) · [[Twisted Fate]] 50% (4) · [[Anivia]] 50% (4) · [[Locke]] 100% (4) · [[Ekko]] 25% (4) · [[Syndra]] 67% (3) · [[Lux]] 67% (3) · [[Ahri]] 33% (3)
+**Face à (même poste)** : [[LeBlanc]] 17% (6) · [[Yone]] 60% (5)

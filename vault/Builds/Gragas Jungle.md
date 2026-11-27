@@ -35,5 +35,3 @@ Champion : [[Gragas]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Zhonya's Hourglass]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 67% V, ×3.0 plus souvent
 - [[Sorcerer's Shoes]] si ≥ 2 healers ennemis : Anti-heal, 12 parties, 58% V
-
-**Face à (même poste)** : [[Lee Sin]] 33% (3) · [[Hecarim]] 67% (3)

@@ -37,5 +37,3 @@ Champion : [[Seraphine]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Rylai's Crystal Scepter]] si ≥ 3 AP ennemis : vs magic damage, 9 parties, 44% V, ×1.9 plus souvent
 - [[Blackfire Torch]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 22% V, ×1.6 plus souvent, **acheté en 1er**
-
-**Face à (même poste)** : [[Ezreal]] 33% (3)

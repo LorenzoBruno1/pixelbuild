@@ -33,5 +33,3 @@ Champion : [[Swain]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 | Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Last Stand]] / [[Conditioning]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health Scaling | 2 | 8% | 100% |
 
 **Objets les plus achetés** : [[Rylai's Crystal Scepter]] 79% (37% V) · [[Liandry's Torment]] 46% (46% V) · [[Zhonya's Hourglass]] 42% (40% V) · [[Blackfire Torch]] 33% (12% V) · [[Malignance]] 29% (57% V) · [[Spirit Visage]] 17% (0% V) · [[Randuin's Omen]] 12% (100% V) · [[Frozen Heart]] 4% (100% V) · [[Bloodletter's Curse]] 4% (100% V) · [[Luden's Echo]] 4% (0% V) · [[Force of Nature]] 4% (100% V) · [[Abyssal Mask]] 4% (100% V)
-
-**Face à (même poste)** : [[Galio]] 100% (3)

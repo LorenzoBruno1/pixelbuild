@@ -44,4 +44,4 @@ Champion : [[Irelia]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 17 parties, 47% V
 - [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 13 parties, 62% V
 
-**Face à (même poste)** : [[Syndra]] 38% (8) · [[Lissandra]] 75% (4) · [[Yone]] 75% (4) · [[Diana]] 67% (3) · [[Yasuo]] 33% (3) · [[Zed]] 67% (3) · [[Vladimir]] 67% (3) · [[Viktor]] 33% (3) · [[Aurora]] 0% (3) · [[Ekko]] 0% (3)
+**Face à (même poste)** : [[Syndra]] 38% (8)

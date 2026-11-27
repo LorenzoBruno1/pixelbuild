@@ -39,4 +39,4 @@ Champion : [[Corki]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[The Collector]] si ≥ 3 AP ennemis : vs magic damage, 10 parties, 60% V, ×2.0 plus souvent
 - [[Mercury's Treads]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 25% V
 
-**Face à (même poste)** : [[Yone]] 0% (5) · [[Akali]] 25% (4) · [[Sylas]] 0% (3) · [[Ekko]] 33% (3) · [[Syndra]] 0% (3) · [[Locke]] 100% (3)
+**Face à (même poste)** : [[Yone]] 0% (5)

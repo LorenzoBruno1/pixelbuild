@@ -32,5 +32,3 @@ Champion : [[Zilean]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 | Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health Scaling | 1 | 4% | 100% |
 
 **Objets les plus achetés** : [[Archangel's Staff]] 83% (40% V) · [[Cosmic Drive]] 21% (80% V) · [[Horizon Focus]] 12% (33% V) · [[Locket of the Iron Solari]] 12% (33% V) · [[Luden's Echo]] 8% (100% V) · [[Mikael's Blessing]] 8% (50% V) · [[Bandlepipes]] 8% (50% V) · [[Hextech Rocketbelt]] 4% (100% V) · [[Kaenic Rookern]] 4% (0% V) · [[Imperial Mandate]] 4% (0% V) · [[Morellonomicon]] 4% (100% V) · [[Abyssal Mask]] 4% (0% V)
-
-**Face à (même poste)** : [[Syndra]] 0% (3) · [[Yone]] 0% (3)

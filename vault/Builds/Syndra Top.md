@@ -31,5 +31,3 @@ Champion : [[Syndra]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 | Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Triple Tonic]] · [[Cosmic Insight]] · Attack Speed, Move Speed, Health | 1 | 8% | 100% |
 
 **Objets les plus achetés** : [[Blackfire Torch]] 92% (64% V) · [[Cryptbloom]] 33% (75% V) · [[Cosmic Drive]] 33% (75% V) · [[Hextech Rocketbelt]] 25% (33% V) · [[Rabadon's Deathcap]] 17% (100% V) · [[Imperial Mandate]] 17% (50% V) · [[Stormsurge]] 17% (50% V) · [[Banshee's Veil]] 8% (100% V) · [[Zhonya's Hourglass]] 8% (100% V)
-
-**Face à (même poste)** : [[Heimerdinger]] 33% (3)

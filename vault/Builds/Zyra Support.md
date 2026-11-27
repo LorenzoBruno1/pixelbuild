@@ -34,4 +34,4 @@ Champion : [[Zyra]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
 **Objets les plus achetés** : [[Liandry's Torment]] 80% (54% V) · [[Rylai's Crystal Scepter]] 57% (65% V) · [[Zhonya's Hourglass]] 17% (60% V) · [[Cryptbloom]] 10% (67% V) · [[Blackfire Torch]] 10% (0% V) · [[Bloodletter's Curse]] 10% (33% V) · [[Imperial Mandate]] 7% (100% V) · [[Shadowflame]] 7% (0% V) · [[Morellonomicon]] 7% (50% V) · [[Mikael's Blessing]] 3% (0% V) · [[Shurelya's Battlesong]] 3% (100% V)
 
-**Face à (même poste)** : [[Lulu]] 40% (5) · [[Nautilus]] 75% (4)
+**Face à (même poste)** : [[Lulu]] 40% (5)

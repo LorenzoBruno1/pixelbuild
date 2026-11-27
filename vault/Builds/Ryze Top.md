@@ -31,5 +31,3 @@ Champion : [[Ryze]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 | Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Celerity]] · [[Gathering Storm]] / [[Cash Back]] · [[Cosmic Insight]] · Adaptive Force, Move Speed, Health Scaling | 1 | 6% | 100% |
 
 **Objets les plus achetés** : [[Rod of Ages]] 88% (73% V) · [[Archangel's Staff]] 82% (86% V) · [[Actualizer]] 76% (85% V) · [[Rabadon's Deathcap]] 18% (67% V) · [[Zhonya's Hourglass]] 12% (100% V) · [[Stormsurge]] 6% (100% V) · [[Blackfire Torch]] 6% (0% V) · [[Randuin's Omen]] 6% (0% V) · [[Abyssal Mask]] 6% (0% V)
-
-**Face à (même poste)** : [[Teemo]] 100% (3)

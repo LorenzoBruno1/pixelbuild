@@ -142,11 +142,6 @@ export function BuildView({
         </nav>
       </div>
 
-      <p className="text-xs text-mute">
-        <span className="cap mr-2 bg-panel px-1.5 py-0.5 text-[11px] text-gold">Preview data</span>
-        These numbers are placeholders until this patch&apos;s match data lands.
-      </p>
-
       <div className="gap-x-10 xl:columns-2 [&>*]:mb-5 [&>*]:break-inside-avoid">
       <section aria-label="Why">
         <h3 className="cap inline-block bg-gold px-3 py-1.5 text-sm font-bold text-night">Why, for this game</h3>

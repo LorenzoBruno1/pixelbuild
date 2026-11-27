@@ -37,5 +37,3 @@ Champion : [[Aurelion Sol]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 11 parties, 36% V
 - [[Mercury's Treads]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 25% V
 - [[Sorcerer's Shoes]] si ≥ 3 AD ennemis : vs physical damage, 15 parties, 40% V
-
-**Face à (même poste)** : [[Syndra]] 75% (4) · [[Anivia]] 50% (4) · [[Locke]] 33% (3) · [[Twisted Fate]] 0% (3) · [[Galio]] 33% (3)

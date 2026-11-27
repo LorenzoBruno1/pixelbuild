@@ -33,5 +33,3 @@ Champion : [[Gwen]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 | Runes : [[Stormraider's Surge]] · [[Nimbus Cloak]] · [[Absolute Focus]] · [[Gathering Storm]] / [[Cash Back]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health | 3 | 11% | 33% |
 
 **Objets les plus achetés** : [[Dusk and Dawn]] 86% (42% V) · [[Shadowflame]] 75% (52% V) · [[Rabadon's Deathcap]] 54% (73% V) · [[Riftmaker]] 21% (33% V) · [[Zhonya's Hourglass]] 18% (80% V) · [[Nashor's Tooth]] 18% (20% V) · [[Void Staff]] 11% (67% V) · [[Lich Bane]] 7% (50% V) · [[Bloodletter's Curse]] 4% (100% V) · [[Banshee's Veil]] 4% (100% V) · [[Zeke's Convergence]] 4% (0% V)
-
-**Face à (même poste)** : [[Hecarim]] 67% (3) · [[Rek'Sai]] 33% (3)

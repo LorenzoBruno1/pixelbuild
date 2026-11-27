@@ -39,4 +39,4 @@ Champion : [[Diana]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 18 parties, 50% V
 - [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 10 parties, 60% V
 
-**Face à (même poste)** : [[Lee Sin]] 43% (7) · [[Graves]] 67% (6) · [[Qiyana]] 20% (5) · [[Jarvan IV]] 60% (5) · [[Cho'Gath]] 60% (5) · [[Nidalee]] 50% (4) · [[Kha'Zix]] 50% (4) · [[Rammus]] 100% (4) · [[Taliyah]] 100% (3) · [[Evelynn]] 0% (3)
+**Face à (même poste)** : [[Lee Sin]] 43% (7) · [[Graves]] 67% (6) · [[Qiyana]] 20% (5) · [[Jarvan IV]] 60% (5) · [[Cho'Gath]] 60% (5)

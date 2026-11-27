@@ -38,4 +38,4 @@ Champion : [[Xin Zhao]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 37 parties, 54% V
 - [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 31 parties, 48% V
 
-**Face à (même poste)** : [[Lee Sin]] 27% (11) · [[Viego]] 50% (8) · [[Kindred]] 50% (8) · [[Jayce]] 71% (7) · [[Zed]] 60% (5) · [[Jarvan IV]] 40% (5) · [[Qiyana]] 20% (5) · [[Rengar]] 60% (5) · [[Nocturne]] 50% (4) · [[Hecarim]] 25% (4)
+**Face à (même poste)** : [[Lee Sin]] 27% (11) · [[Viego]] 50% (8) · [[Kindred]] 50% (8) · [[Jayce]] 71% (7) · [[Zed]] 60% (5) · [[Jarvan IV]] 40% (5) · [[Qiyana]] 20% (5) · [[Rengar]] 60% (5)

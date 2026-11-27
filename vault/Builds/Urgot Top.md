@@ -41,4 +41,4 @@ Champion : [[Urgot]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Boots of Swiftness]] si ≥ 3 AP ennemis : vs magic damage, 13 parties, 69% V
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 45 parties, 53% V
 
-**Face à (même poste)** : [[Fiora]] 88% (8) · [[Jayce]] 57% (7) · [[Tryndamere]] 80% (5) · [[Kled]] 60% (5) · [[Aatrox]] 100% (4) · [[K'Sante]] 50% (4) · [[Yorick]] 25% (4) · [[Dr. Mundo]] 0% (4) · [[Gnar]] 33% (3) · [[Camille]] 67% (3)
+**Face à (même poste)** : [[Fiora]] 88% (8) · [[Jayce]] 57% (7) · [[Tryndamere]] 80% (5) · [[Kled]] 60% (5)

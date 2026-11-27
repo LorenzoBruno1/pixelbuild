@@ -39,4 +39,4 @@ Champion : [[Talon]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Umbral Glaive]] si ≥ 3 AP ennemis : vs magic damage, 18 parties, 72% V, ×2.4 plus souvent, **acheté en 1er**
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 12 parties, 67% V
 
-**Face à (même poste)** : [[Ahri]] 20% (5) · [[Akali]] 60% (5) · [[Aurora]] 67% (3) · [[Yasuo]] 33% (3) · [[Zed]] 67% (3) · [[Locke]] 67% (3) · [[Yone]] 100% (3) · [[Syndra]] 100% (3) · [[Ekko]] 33% (3)
+**Face à (même poste)** : [[Ahri]] 20% (5) · [[Akali]] 60% (5)

@@ -1,0 +1,244 @@
+{
+  "patch": "16.23",
+  "champion": "Ahri",
+  "roles": {
+    "MIDDLE": {
+      "games": 1880,
+      "winRate": 0.512,
+      "pickRate": 0.092,
+      "starter": [
+        {
+          "items": [
+            1056,
+            2003
+          ],
+          "games": 1579,
+          "winRate": 0.515,
+          "share": 0.84
+        },
+        {
+          "items": [
+            1082,
+            2003
+          ],
+          "games": 263,
+          "winRate": 0.505,
+          "share": 0.14
+        }
+      ],
+      "boots": [
+        {
+          "item": 3020,
+          "games": 1354,
+          "winRate": 0.52,
+          "share": 0.72
+        },
+        {
+          "item": 3158,
+          "games": 338,
+          "winRate": 0.51,
+          "share": 0.18
+        },
+        {
+          "item": 3111,
+          "when": {
+            "enemyHeavyCC": 2
+          },
+          "reason": "Tenacity vs heavy CC",
+          "games": 150,
+          "winRate": 0.53,
+          "share": 0.08
+        }
+      ],
+      "core": [
+        {
+          "items": [
+            6655,
+            3089,
+            4645
+          ],
+          "games": 827,
+          "winRate": 0.53,
+          "share": 0.44
+        },
+        {
+          "items": [
+            3116,
+            3089,
+            4645
+          ],
+          "games": 414,
+          "winRate": 0.52,
+          "share": 0.22
+        },
+        {
+          "items": [
+            6653,
+            3157,
+            3089
+          ],
+          "games": 282,
+          "winRate": 0.515,
+          "share": 0.15
+        }
+      ],
+      "situational": [
+        {
+          "item": 3157,
+          "when": {
+            "enemyAssassins": 2
+          },
+          "reason": "Stasis vs assassins",
+          "games": 520,
+          "winRate": 0.55,
+          "deltaWinRate": 0.04,
+          "rush": true
+        },
+        {
+          "item": 3102,
+          "when": {
+            "enemyHeavyCC": 2
+          },
+          "reason": "Spell shield vs pick CC",
+          "games": 240,
+          "winRate": 0.535,
+          "deltaWinRate": 0.02
+        },
+        {
+          "item": 3165,
+          "when": {
+            "enemyHealers": 2
+          },
+          "reason": "Anti-heal",
+          "games": 160,
+          "winRate": 0.54,
+          "deltaWinRate": 0.03
+        },
+        {
+          "item": 3135,
+          "when": {
+            "enemyTanks": 2
+          },
+          "reason": "Magic pen vs tanks",
+          "games": 410,
+          "winRate": 0.545,
+          "deltaWinRate": 0.03
+        }
+      ],
+      "runes": [
+        {
+          "primary": 8100,
+          "keystone": 8112,
+          "perks": [
+            8126,
+            8140,
+            8135
+          ],
+          "secondary": 8200,
+          "perks2": [
+            8226,
+            8237
+          ],
+          "shards": [
+            5008,
+            5008,
+            5011
+          ],
+          "games": 1147,
+          "winRate": 0.52,
+          "share": 0.61
+        },
+        {
+          "primary": 8200,
+          "keystone": 8229,
+          "perks": [
+            8226,
+            8210,
+            8237
+          ],
+          "secondary": 8300,
+          "perks2": [
+            8304,
+            8347
+          ],
+          "shards": [
+            5008,
+            5008,
+            5011
+          ],
+          "games": 414,
+          "winRate": 0.51,
+          "share": 0.22
+        },
+        {
+          "primary": 8000,
+          "keystone": 8010,
+          "perks": [
+            9111,
+            9105,
+            8299
+          ],
+          "secondary": 8100,
+          "perks2": [
+            8139,
+            8135
+          ],
+          "shards": [
+            5008,
+            5008,
+            5011
+          ],
+          "games": 113,
+          "winRate": 0.53,
+          "share": 0.06
+        }
+      ],
+      "skillOrder": [
+        {
+          "order": "QWEQQRQWQWRWWEEREE",
+          "games": 1523,
+          "winRate": 0.515,
+          "share": 0.81
+        },
+        {
+          "order": "QEWQQRQEQERWEWWRWE",
+          "games": 263,
+          "winRate": 0.505,
+          "share": 0.14
+        }
+      ],
+      "spells": [
+        {
+          "spells": [
+            4,
+            14
+          ],
+          "games": 1090,
+          "winRate": 0.52,
+          "share": 0.58
+        },
+        {
+          "spells": [
+            4,
+            12
+          ],
+          "games": 714,
+          "winRate": 0.505,
+          "share": 0.38
+        }
+      ],
+      "vs": {
+        "238": {
+          "games": 64,
+          "winRate": 0.46,
+          "note": "Zed: Seeker's Armguard on first back"
+        },
+        "105": {
+          "games": 51,
+          "winRate": 0.48,
+          "note": "Fizz: hold E until he uses Playful/Trickster"
+        }
+      }
+    }
+  }
+}

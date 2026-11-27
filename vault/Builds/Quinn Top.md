@@ -36,5 +36,3 @@ Champion : [[Quinn]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[The Collector]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 50% V, ×2.7 plus souvent
-
-**Face à (même poste)** : [[Yone]] 67% (3)

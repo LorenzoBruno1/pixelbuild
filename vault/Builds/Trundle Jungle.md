@@ -39,5 +39,3 @@ Champion : [[Trundle]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 13 parties, 62% V
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 11 parties, 46% V
 - [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 12 parties, 67% V
-
-**Face à (même poste)** : [[Lee Sin]] 50% (4) · [[Udyr]] 67% (3) · [[Sejuani]] 33% (3) · [[Briar]] 67% (3)

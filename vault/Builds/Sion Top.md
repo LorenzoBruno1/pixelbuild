@@ -46,4 +46,4 @@ Champion : [[Sion]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 24 parties, 42% V
 - [[Boots of Swiftness]] si ≥ 2 tanks ennemis : vs tanks, 11 parties, 55% V
 
-**Face à (même poste)** : [[Jayce]] 64% (11) · [[Pantheon]] 86% (7) · [[Ambessa]] 67% (6) · [[Irelia]] 83% (6) · [[Yone]] 50% (6) · [[Yorick]] 40% (5) · [[Teemo]] 60% (5) · [[Darius]] 50% (4) · [[Dr. Mundo]] 75% (4) · [[Gangplank]] 50% (4)
+**Face à (même poste)** : [[Jayce]] 64% (11) · [[Pantheon]] 86% (7) · [[Ambessa]] 67% (6) · [[Irelia]] 83% (6) · [[Yone]] 50% (6) · [[Yorick]] 40% (5) · [[Teemo]] 60% (5)

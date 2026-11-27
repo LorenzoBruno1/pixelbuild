@@ -33,5 +33,3 @@ Champion : [[Anivia]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 | Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Scorch]] / [[Bone Plating]] · [[Unflinching]] · Attack Speed, Adaptive Force, Health | 4 | 10% | 50% |
 
 **Objets les plus achetés** : [[Rod of Ages]] 95% (47% V) · [[Malignance]] 50% (40% V) · [[Liandry's Torment]] 25% (40% V) · [[Archangel's Staff]] 25% (90% V) · [[Zhonya's Hourglass]] 25% (50% V) · [[Void Staff]] 8% (67% V) · [[Bloodletter's Curse]] 8% (33% V) · [[Winter's Approach]] 5% (0% V) · [[Imperial Mandate]] 2% (0% V) · [[Cryptbloom]] 2% (100% V) · [[Hextech Rocketbelt]] 2% (100% V) · [[Frozen Heart]] 2% (100% V)
-
-**Face à (même poste)** : [[Teemo]] 25% (4) · [[Gnar]] 67% (3) · [[Sion]] 100% (3) · [[Jayce]] 67% (3) · [[K'Sante]] 100% (3)

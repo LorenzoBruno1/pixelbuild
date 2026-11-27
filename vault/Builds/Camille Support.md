@@ -44,4 +44,4 @@ Champion : [[Camille]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 21 parties, 52% V
 - [[Plated Steelcaps]] si ≥ 2 tanks ennemis : vs tanks, 15 parties, 53% V
 
-**Face à (même poste)** : [[Alistar]] 54% (13) · [[Leona]] 40% (10) · [[Rell]] 50% (8) · [[Lulu]] 43% (7) · [[Nautilus]] 83% (6) · [[Bard]] 33% (6) · [[Anivia]] 100% (4) · [[Pyke]] 50% (4) · [[Nami]] 0% (4) · [[Seraphine]] 25% (4)
+**Face à (même poste)** : [[Alistar]] 54% (13) · [[Leona]] 40% (10) · [[Rell]] 50% (8) · [[Lulu]] 43% (7) · [[Nautilus]] 83% (6) · [[Bard]] 33% (6)

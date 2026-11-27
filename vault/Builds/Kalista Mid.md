@@ -30,5 +30,3 @@ Champion : [[Kalista]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 | Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health | 3 | 21% | 100% |
 
 **Objets les plus achetés** : [[Statikk Shiv]] 100% (64% V) · [[Guinsoo's Rageblade]] 93% (69% V) · [[Terminus]] 64% (67% V) · [[Jak'Sho, The Protean]] 29% (75% V) · [[Randuin's Omen]] 7% (100% V) · [[Wit's End]] 7% (100% V)
-
-**Face à (même poste)** : [[Twisted Fate]] 67% (3)

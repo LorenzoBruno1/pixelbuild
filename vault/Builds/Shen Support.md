@@ -37,5 +37,3 @@ Champion : [[Shen]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Knight's Vow]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 62% V, ×5.8 plus souvent
 - [[Protoplasm Harness]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 50% V, ×2.9 plus souvent, **acheté en 1er**
-
-**Face à (même poste)** : [[Lulu]] 0% (3) · [[Alistar]] 33% (3)

@@ -38,5 +38,3 @@ Champion : [[Kalista]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Terminus]] si ≥ 3 AP ennemis : vs magic damage, 10 parties, 50% V, ×1.9 plus souvent
 - [[Berserker's Greaves]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 50% V
 - [[Gluttonous Greaves]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 56% V
-
-**Face à (même poste)** : [[Jayce]] 33% (3)

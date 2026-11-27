@@ -38,4 +38,4 @@ Champion : [[Soraka]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 - [[Mikael's Blessing]] si ≥ 3 AD ennemis : vs physical damage, 13 parties, 46% V, ×2.0 plus souvent
 - [[Redemption]] si ≥ 2 assassins ennemis : vs burst, 25 parties, 60% V, ×1.7 plus souvent
 
-**Face à (même poste)** : [[Lulu]] 38% (13) · [[Nami]] 50% (8) · [[Karma]] 62% (8) · [[Alistar]] 86% (7) · [[Thresh]] 14% (7) · [[Sona]] 50% (6) · [[Seraphine]] 67% (6) · [[Janna]] 40% (5) · [[Yuumi]] 100% (5) · [[Blitzcrank]] 25% (4)
+**Face à (même poste)** : [[Lulu]] 38% (13) · [[Nami]] 50% (8) · [[Karma]] 62% (8) · [[Alistar]] 86% (7) · [[Thresh]] 14% (7) · [[Sona]] 50% (6) · [[Seraphine]] 67% (6) · [[Janna]] 40% (5) · [[Yuumi]] 100% (5)

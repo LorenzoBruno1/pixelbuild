@@ -40,4 +40,4 @@ Champion : [[Ziggs]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 - [[Zhonya's Hourglass]] si ≥ 3 AD ennemis : vs physical damage, 10 parties, 70% V, ×2.0 plus souvent
 - [[Blackfire Torch]] si ≥ 2 tanks ennemis : vs tanks, 18 parties, 44% V, ×1.5 plus souvent, **acheté en 1er**
 
-**Face à (même poste)** : [[Ezreal]] 23% (13) · [[Kai'Sa]] 40% (10) · [[Jhin]] 50% (8) · [[Kalista]] 71% (7) · [[Yunara]] 83% (6) · [[Zeri]] 67% (6) · [[Draven]] 50% (4) · [[Caitlyn]] 67% (3) · [[Xayah]] 67% (3) · [[Smolder]] 0% (3)
+**Face à (même poste)** : [[Ezreal]] 23% (13) · [[Kai'Sa]] 40% (10) · [[Jhin]] 50% (8) · [[Kalista]] 71% (7) · [[Yunara]] 83% (6) · [[Zeri]] 67% (6)

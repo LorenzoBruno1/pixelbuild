@@ -32,5 +32,3 @@ Champion : [[Skarner]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 | Runes : [[Hail of Blades]] · [[Cheap Shot]] · [[Deep Ward]] · [[Treasure Hunter]] / [[Cosmic Insight]] · [[Hextech Flashtraption]] · Adaptive Force, Adaptive Force, Health | 1 | 6% | 0% |
 
 **Objets les plus achetés** : [[Zeke's Convergence]] 53% (22% V) · [[Titanic Hydra]] 29% (40% V) · [[Locket of the Iron Solari]] 24% (75% V) · [[Protoplasm Harness]] 24% (50% V) · [[Knight's Vow]] 18% (33% V) · [[Heartsteel]] 12% (50% V) · [[Dead Man's Plate]] 6% (100% V) · [[Mikael's Blessing]] 6% (0% V) · [[Bandlepipes]] 6% (0% V) · [[Spirit Visage]] 6% (0% V)
-
-**Face à (même poste)** : [[Alistar]] 50% (4)

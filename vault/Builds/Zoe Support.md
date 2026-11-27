@@ -37,4 +37,4 @@ Champion : [[Zoe]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Luden's Echo]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 50% V, ×3.5 plus souvent, **acheté en 1er**
 
-**Face à (même poste)** : [[Lulu]] 50% (6) · [[Rell]] 50% (6) · [[Nautilus]] 80% (5) · [[Thresh]] 50% (4) · [[Morgana]] 33% (3) · [[Yuumi]] 67% (3) · [[Nami]] 33% (3) · [[Alistar]] 0% (3) · [[Lux]] 100% (3)
+**Face à (même poste)** : [[Lulu]] 50% (6) · [[Rell]] 50% (6) · [[Nautilus]] 80% (5)

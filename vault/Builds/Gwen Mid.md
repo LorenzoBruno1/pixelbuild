@@ -35,5 +35,3 @@ Champion : [[Gwen]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Sorcerer's Shoes]] si ≥ 3 AP ennemis : vs magic damage, 15 parties, 53% V
-
-**Face à (même poste)** : [[LeBlanc]] 50% (4) · [[Yone]] 67% (3)

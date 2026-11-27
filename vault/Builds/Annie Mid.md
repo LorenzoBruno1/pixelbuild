@@ -38,4 +38,4 @@ Champion : [[Annie]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 10 parties, 70% V
 - [[Ionian Boots of Lucidity]] si ≥ 2 assassins ennemis : vs burst, 12 parties, 58% V
 
-**Face à (même poste)** : [[Yone]] 71% (7) · [[Locke]] 57% (7) · [[Viktor]] 50% (6) · [[Galio]] 20% (5) · [[Akali]] 80% (5) · [[Sylas]] 60% (5) · [[Fizz]] 20% (5) · [[Twisted Fate]] 60% (5) · [[Syndra]] 40% (5) · [[Anivia]] 75% (4)
+**Face à (même poste)** : [[Yone]] 71% (7) · [[Locke]] 57% (7) · [[Viktor]] 50% (6) · [[Galio]] 20% (5) · [[Akali]] 80% (5) · [[Sylas]] 60% (5) · [[Fizz]] 20% (5) · [[Twisted Fate]] 60% (5) · [[Syndra]] 40% (5)

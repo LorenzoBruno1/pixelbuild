@@ -32,5 +32,3 @@ Champion : [[Anivia]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 | Runes : [[Electrocute]] · [[Cheap Shot]] · [[Deep Ward]] · [[Relentless Hunter]] / [[Presence of Mind]] · [[Cut Down]] · Attack Speed, Adaptive Force, Health Scaling | 4 | 20% | 25% |
 
 **Objets les plus achetés** : [[Rod of Ages]] 95% (63% V) · [[Liandry's Torment]] 35% (86% V) · [[Zhonya's Hourglass]] 30% (67% V) · [[Archangel's Staff]] 20% (75% V) · [[Malignance]] 15% (33% V) · [[Rabadon's Deathcap]] 15% (67% V) · [[Bloodletter's Curse]] 15% (67% V) · [[Cryptbloom]] 5% (100% V) · [[Luden's Echo]] 5% (100% V) · [[Shurelya's Battlesong]] 5% (0% V) · [[Hextech Rocketbelt]] 5% (100% V) · [[Banshee's Veil]] 5% (100% V)
-
-**Face à (même poste)** : [[Jhin]] 67% (3)

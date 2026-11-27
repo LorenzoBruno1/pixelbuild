@@ -40,4 +40,4 @@ Champion : [[Sylas]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 - [[Ionian Boots of Lucidity]] si ≥ 3 AD ennemis : vs physical damage, 14 parties, 50% V
 - [[Ionian Boots of Lucidity]] si ≥ 2 assassins ennemis : vs burst, 11 parties, 46% V
 
-**Face à (même poste)** : [[Alistar]] 43% (7) · [[Karma]] 33% (6) · [[Lulu]] 20% (5) · [[Rell]] 20% (5) · [[Zilean]] 50% (4) · [[Pyke]] 25% (4) · [[Thresh]] 67% (3) · [[Bard]] 33% (3) · [[Nautilus]] 67% (3)
+**Face à (même poste)** : [[Alistar]] 43% (7) · [[Karma]] 33% (6) · [[Lulu]] 20% (5) · [[Rell]] 20% (5)

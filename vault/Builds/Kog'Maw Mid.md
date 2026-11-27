@@ -35,5 +35,3 @@ Champion : [[Kog'Maw]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Rabadon's Deathcap]] si ≥ 2 assassins ennemis : vs burst, 12 parties, 58% V, ×1.9 plus souvent
-
-**Face à (même poste)** : [[Galio]] 50% (4) · [[Malzahar]] 100% (3)

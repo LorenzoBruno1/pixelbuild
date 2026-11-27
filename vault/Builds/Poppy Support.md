@@ -42,4 +42,4 @@ Champion : [[Poppy]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 22 parties, 50% V
 - [[Plated Steelcaps]] si ≥ 2 healers ennemis : Anti-heal, 12 parties, 42% V
 
-**Face à (même poste)** : [[Alistar]] 58% (26) · [[Rell]] 50% (10) · [[Nautilus]] 22% (9) · [[Bard]] 67% (6) · [[Leona]] 50% (6) · [[Renata Glasc]] 83% (6) · [[Pyke]] 80% (5) · [[Rakan]] 40% (5) · [[Pantheon]] 80% (5) · [[Thresh]] 50% (4)
+**Face à (même poste)** : [[Alistar]] 58% (26) · [[Rell]] 50% (10) · [[Nautilus]] 22% (9) · [[Bard]] 67% (6) · [[Leona]] 50% (6) · [[Renata Glasc]] 83% (6) · [[Pyke]] 80% (5) · [[Rakan]] 40% (5) · [[Pantheon]] 80% (5)

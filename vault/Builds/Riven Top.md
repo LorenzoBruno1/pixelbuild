@@ -39,4 +39,4 @@ Champion : [[Riven]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Eclipse]] si ≥ 2 tanks ennemis : vs tanks, 17 parties, 47% V, ×2.0 plus souvent, **acheté en 1er**
 - [[Eclipse]] si ≥ 2 healers ennemis : Anti-heal, 10 parties, 40% V, ×1.5 plus souvent, **acheté en 1er**
 
-**Face à (même poste)** : [[Ambessa]] 100% (7) · [[Yone]] 50% (4) · [[Olaf]] 50% (4) · [[Jax]] 75% (4) · [[Volibear]] 25% (4) · [[Rumble]] 67% (3) · [[K'Sante]] 33% (3) · [[Fiora]] 33% (3) · [[Jayce]] 33% (3) · [[Renekton]] 67% (3)
+**Face à (même poste)** : [[Ambessa]] 100% (7)

@@ -37,5 +37,3 @@ Champion : [[Brand]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Liandry's Torment]] si ≥ 2 tanks ennemis : vs tanks, 11 parties, 82% V, ×1.6 plus souvent
 - [[Sorcerer's Shoes]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 78% V
-
-**Face à (même poste)** : [[Blitzcrank]] 67% (3) · [[Leona]] 100% (3) · [[Nami]] 67% (3) · [[Janna]] 67% (3)

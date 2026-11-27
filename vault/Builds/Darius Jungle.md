@@ -35,5 +35,3 @@ Champion : [[Darius]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Force of Nature]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 62% V, ×2.0 plus souvent
 - [[Dead Man's Plate]] si ≥ 3 AD ennemis : vs physical damage, 12 parties, 50% V, ×1.5 plus souvent
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 50% V
-
-**Face à (même poste)** : [[Cho'Gath]] 33% (3) · [[Bel'Veth]] 33% (3) · [[Lee Sin]] 67% (3)

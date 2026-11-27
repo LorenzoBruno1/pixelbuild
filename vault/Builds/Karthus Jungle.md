@@ -34,4 +34,4 @@ Champion : [[Karthus]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Rabadon's Deathcap]] si ≥ 3 AP ennemis : vs magic damage, 10 parties, 40% V, ×1.7 plus souvent
 
-**Face à (même poste)** : [[Hecarim]] 60% (5) · [[Talon]] 20% (5) · [[Jarvan IV]] 25% (4) · [[Kindred]] 33% (3) · [[Naafiri]] 33% (3) · [[Nocturne]] 33% (3) · [[Rammus]] 100% (3) · [[Rengar]] 33% (3)
+**Face à (même poste)** : [[Hecarim]] 60% (5) · [[Talon]] 20% (5)

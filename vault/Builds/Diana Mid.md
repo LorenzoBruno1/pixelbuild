@@ -37,4 +37,4 @@ Champion : [[Diana]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Zhonya's Hourglass]] si ≥ 3 AD ennemis : vs physical damage, 14 parties, 64% V, ×2.0 plus souvent
 
-**Face à (même poste)** : [[Locke]] 60% (5) · [[Viktor]] 20% (5) · [[Ekko]] 25% (4) · [[Irelia]] 33% (3) · [[Sylas]] 67% (3) · [[Lissandra]] 100% (3)
+**Face à (même poste)** : [[Locke]] 60% (5) · [[Viktor]] 20% (5)

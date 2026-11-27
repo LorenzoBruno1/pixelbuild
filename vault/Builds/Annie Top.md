@@ -41,5 +41,3 @@ Champion : [[Annie]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Hextech Rocketbelt]] si ≥ 2 assassins ennemis : vs burst, 12 parties, 67% V, ×1.9 plus souvent, **acheté en 1er**
 - [[Bloodletter's Curse]] si ≥ 3 AD ennemis : vs physical damage, 10 parties, 50% V, ×1.6 plus souvent
 - [[Sorcerer's Shoes]] si ≥ 2 assassins ennemis : vs burst, 16 parties, 50% V
-
-**Face à (même poste)** : [[Sion]] 50% (4) · [[Jayce]] 33% (3) · [[Malphite]] 33% (3)

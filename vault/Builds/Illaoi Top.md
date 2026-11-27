@@ -41,4 +41,4 @@ Champion : [[Illaoi]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 22 parties, 41% V
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 28 parties, 39% V
 
-**Face à (même poste)** : [[Renekton]] 60% (5) · [[Mordekaiser]] 20% (5) · [[Aatrox]] 25% (4) · [[Ornn]] 33% (3) · [[Sion]] 0% (3) · [[Yorick]] 100% (3) · [[Shen]] 67% (3) · [[Volibear]] 100% (3) · [[Yone]] 33% (3)
+**Face à (même poste)** : [[Renekton]] 60% (5) · [[Mordekaiser]] 20% (5)

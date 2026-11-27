@@ -40,4 +40,4 @@ Champion : [[Anivia]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Liandry's Torment]] si ≥ 2 assassins ennemis : vs burst, 16 parties, 31% V, ×1.6 plus souvent
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 10 parties, 50% V
 
-**Face à (même poste)** : [[Syndra]] 29% (7) · [[Ryze]] 60% (5) · [[Akali]] 20% (5) · [[Orianna]] 60% (5) · [[Xerath]] 25% (4) · [[Annie]] 25% (4) · [[Aurora]] 50% (4) · [[Fizz]] 75% (4) · [[Ahri]] 50% (4) · [[Locke]] 50% (4)
+**Face à (même poste)** : [[Syndra]] 29% (7) · [[Ryze]] 60% (5) · [[Akali]] 20% (5) · [[Orianna]] 60% (5)

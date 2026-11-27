@@ -34,5 +34,3 @@ Champion : [[Ekko]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Shadowflame]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 50% V, ×1.5 plus souvent
 - [[Sorcerer's Shoes]] si ≥ 2 assassins ennemis : vs burst, 13 parties, 62% V
-
-**Face à (même poste)** : [[Kalista]] 100% (4) · [[Ezreal]] 67% (3)

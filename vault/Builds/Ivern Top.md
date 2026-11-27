@@ -38,4 +38,4 @@ Champion : [[Ivern]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Nashor's Tooth]] si ≥ 2 healers ennemis : Anti-heal, 9 parties, 56% V, ×1.5 plus souvent, **acheté en 1er**
 - [[Sorcerer's Shoes]] si ≥ 2 healers ennemis : Anti-heal, 8 parties, 50% V
 
-**Face à (même poste)** : [[Jayce]] 40% (5) · [[Gragas]] 40% (5) · [[Yone]] 25% (4) · [[K'Sante]] 33% (3) · [[Fiora]] 100% (3)
+**Face à (même poste)** : [[Jayce]] 40% (5) · [[Gragas]] 40% (5)

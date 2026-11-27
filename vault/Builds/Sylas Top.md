@@ -38,4 +38,4 @@ Champion : [[Sylas]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Riftmaker]] si ≥ 3 AP ennemis : vs magic damage, 14 parties, 64% V, ×1.7 plus souvent
 - [[Riftmaker]] si ≥ 2 tanks ennemis : vs tanks, 16 parties, 56% V, ×1.7 plus souvent
 
-**Face à (même poste)** : [[Malphite]] 60% (10) · [[Jayce]] 60% (5) · [[Gnar]] 100% (4)
+**Face à (même poste)** : [[Malphite]] 60% (10) · [[Jayce]] 60% (5)

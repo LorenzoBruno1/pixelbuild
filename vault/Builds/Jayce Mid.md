@@ -43,4 +43,4 @@ Champion : [[Jayce]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 13 parties, 46% V
 - [[Boots of Swiftness]] si ≥ 3 AP ennemis : vs magic damage, 9 parties, 56% V
 
-**Face à (même poste)** : [[Yone]] 71% (7) · [[Syndra]] 80% (5) · [[Akali]] 25% (4) · [[Ahri]] 67% (3) · [[Kassadin]] 33% (3) · [[Lux]] 33% (3) · [[Cassiopeia]] 67% (3) · [[Ekko]] 33% (3)
+**Face à (même poste)** : [[Yone]] 71% (7) · [[Syndra]] 80% (5)

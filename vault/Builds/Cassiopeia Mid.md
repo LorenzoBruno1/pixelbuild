@@ -39,4 +39,4 @@ Champion : [[Cassiopeia]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 20 parties, 65% V
 - [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 8 parties, 62% V
 
-**Face à (même poste)** : [[Yone]] 64% (14) · [[Syndra]] 46% (13) · [[Ekko]] 50% (12) · [[Orianna]] 25% (12) · [[Locke]] 80% (5) · [[Ahri]] 40% (5) · [[LeBlanc]] 40% (5) · [[Sylas]] 80% (5) · [[Ryze]] 75% (4) · [[Azir]] 75% (4)
+**Face à (même poste)** : [[Yone]] 64% (14) · [[Syndra]] 46% (13) · [[Ekko]] 50% (12) · [[Orianna]] 25% (12) · [[Locke]] 80% (5) · [[Ahri]] 40% (5) · [[LeBlanc]] 40% (5) · [[Sylas]] 80% (5)

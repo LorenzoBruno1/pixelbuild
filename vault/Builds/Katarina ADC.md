@@ -42,4 +42,4 @@ Champion : [[Katarina]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 13 parties, 69% V
 - [[Gluttonous Greaves]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 50% V
 
-**Face à (même poste)** : [[Kai'Sa]] 33% (9) · [[Ezreal]] 75% (4) · [[Xayah]] 33% (3) · [[Yunara]] 67% (3) · [[Yasuo]] 33% (3)
+**Face à (même poste)** : [[Kai'Sa]] 33% (9)

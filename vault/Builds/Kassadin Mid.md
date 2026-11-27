@@ -43,4 +43,4 @@ Champion : [[Kassadin]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 10 parties, 40% V
 - [[Plated Steelcaps]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 67% V
 
-**Face à (même poste)** : [[Viktor]] 50% (10) · [[Twisted Fate]] 33% (6) · [[Nasus]] 20% (5) · [[Yasuo]] 40% (5) · [[Ekko]] 80% (5) · [[Tristana]] 50% (4) · [[Galio]] 75% (4) · [[Hwei]] 100% (4) · [[Akali]] 50% (4) · [[Yone]] 50% (4)
+**Face à (même poste)** : [[Viktor]] 50% (10) · [[Twisted Fate]] 33% (6) · [[Nasus]] 20% (5) · [[Yasuo]] 40% (5) · [[Ekko]] 80% (5)

@@ -41,4 +41,4 @@ Champion : [[Akshan]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 44% V
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 14 parties, 36% V
 
-**Face à (même poste)** : [[Yone]] 38% (13) · [[Syndra]] 50% (10) · [[Fizz]] 80% (5) · [[Twisted Fate]] 20% (5) · [[Katarina]] 60% (5) · [[Viktor]] 40% (5) · [[Qiyana]] 20% (5) · [[Ahri]] 50% (4) · [[Akali]] 50% (4) · [[Taliyah]] 67% (3)
+**Face à (même poste)** : [[Yone]] 38% (13) · [[Syndra]] 50% (10) · [[Fizz]] 80% (5) · [[Twisted Fate]] 20% (5) · [[Katarina]] 60% (5) · [[Viktor]] 40% (5) · [[Qiyana]] 20% (5)

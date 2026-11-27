@@ -42,4 +42,4 @@ Champion : [[Pantheon]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 56% V
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 14 parties, 43% V
 
-**Face à (même poste)** : [[Jarvan IV]] 40% (5) · [[Nidalee]] 25% (4) · [[Talon]] 25% (4) · [[Viego]] 100% (3) · [[Naafiri]] 33% (3) · [[Lee Sin]] 33% (3)
+**Face à (même poste)** : [[Jarvan IV]] 40% (5)

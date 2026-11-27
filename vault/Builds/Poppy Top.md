@@ -36,5 +36,3 @@ Champion : [[Poppy]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Plated Steelcaps]] si ≥ 2 healers ennemis : Anti-heal, 9 parties, 11% V
-
-**Face à (même poste)** : [[Garen]] 33% (3) · [[Fiora]] 0% (3) · [[Teemo]] 67% (3)

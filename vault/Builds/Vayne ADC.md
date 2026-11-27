@@ -39,4 +39,4 @@ Champion : [[Vayne]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 - [[Stormrazor]] si ≥ 2 assassins ennemis : vs burst, 10 parties, 50% V, ×1.6 plus souvent
 - [[Fiendhunter Bolts]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 38% V, ×1.5 plus souvent
 
-**Face à (même poste)** : [[Kai'Sa]] 62% (8) · [[Jhin]] 60% (5) · [[Ezreal]] 50% (4) · [[Tristana]] 67% (3) · [[Yunara]] 33% (3)
+**Face à (même poste)** : [[Kai'Sa]] 62% (8) · [[Jhin]] 60% (5)

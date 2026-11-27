@@ -37,4 +37,4 @@ Champion : [[Lux]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 - [[Shadowflame]] si ≥ 2 assassins ennemis : vs burst, 10 parties, 20% V, ×1.9 plus souvent
 - [[Shadowflame]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 50% V, ×1.5 plus souvent
 
-**Face à (même poste)** : [[Jhin]] 20% (5) · [[Kai'Sa]] 67% (3) · [[Sivir]] 33% (3) · [[Ezreal]] 0% (3)
+**Face à (même poste)** : [[Jhin]] 20% (5)

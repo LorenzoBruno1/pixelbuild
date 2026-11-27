@@ -40,4 +40,4 @@ Champion : [[Sejuani]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 16 parties, 50% V
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 31 parties, 52% V
 
-**Face à (même poste)** : [[Graves]] 67% (6) · [[Rengar]] 50% (4) · [[Kha'Zix]] 50% (4) · [[Evelynn]] 75% (4) · [[Qiyana]] 100% (3) · [[Trundle]] 67% (3) · [[Sylas]] 67% (3) · [[Cho'Gath]] 67% (3) · [[Lillia]] 100% (3)
+**Face à (même poste)** : [[Graves]] 67% (6)

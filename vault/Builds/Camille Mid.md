@@ -29,5 +29,3 @@ Champion : [[Camille]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 | Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Deep Ward]] · [[Relentless Hunter]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health | 1 | 8% | 100% |
 
 **Objets les plus achetés** : [[Trinity Force]] 100% (46% V) · [[Ravenous Hydra]] 77% (40% V) · [[Death's Dance]] 54% (29% V) · [[Sterak's Gage]] 15% (0% V) · [[Spear of Shojin]] 8% (0% V)
-
-**Face à (même poste)** : [[Galio]] 33% (3)

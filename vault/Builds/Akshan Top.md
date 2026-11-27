@@ -32,5 +32,3 @@ Champion : [[Akshan]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 | Runes : [[Press the Attack]] · [[Presence of Mind]] · [[Legend Alacrity]] · [[Cut Down]] / [[Absolute Focus]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health Scaling | 2 | 15% | 50% |
 
 **Objets les plus achetés** : [[The Collector]] 77% (50% V) · [[Lord Dominik's Regards]] 38% (80% V) · [[Infinity Edge]] 23% (33% V) · [[Rapid Firecannon]] 23% (67% V) · [[Hexoptics C44]] 23% (33% V) · [[Stormrazor]] 15% (50% V) · [[Mortal Reminder]] 15% (50% V) · [[Immortal Shieldbow]] 15% (50% V) · [[Kraken Slayer]] 15% (50% V) · [[Voltaic Cyclosword]] 8% (100% V) · [[Statikk Shiv]] 8% (0% V)
-
-**Face à (même poste)** : [[Jayce]] 33% (3)

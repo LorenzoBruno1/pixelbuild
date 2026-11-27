@@ -33,4 +33,4 @@ Champion : [[Tristana]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
 **Objets les plus achetés** : [[Yun Tal Wildarrows]] 72% (38% V) · [[Infinity Edge]] 59% (56% V) · [[Navori Flickerblade]] 45% (38% V) · [[Lord Dominik's Regards]] 33% (63% V) · [[Kraken Slayer]] 12% (14% V) · [[Hexoptics C44]] 10% (83% V) · [[Mortal Reminder]] 9% (0% V) · [[The Collector]] 9% (60% V) · [[Guardian Angel]] 5% (67% V) · [[Bloodthirster]] 3% (100% V) · [[Blade of The Ruined King]] 2% (0% V) · [[Immortal Shieldbow]] 2% (100% V)
 
-**Face à (même poste)** : [[Syndra]] 71% (7) · [[Ahri]] 75% (4) · [[Kassadin]] 50% (4) · [[Sylas]] 25% (4) · [[Orianna]] 25% (4) · [[Locke]] 67% (3) · [[Galio]] 33% (3)
+**Face à (même poste)** : [[Syndra]] 71% (7)

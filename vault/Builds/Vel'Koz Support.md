@@ -38,5 +38,3 @@ Champion : [[Vel'Koz]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 - [[Luden's Echo]] si ≥ 2 assassins ennemis : vs burst, 13 parties, 62% V, ×1.8 plus souvent, **acheté en 1er**
 - [[Sorcerer's Shoes]] si ≥ 3 AP ennemis : vs magic damage, 9 parties, 33% V
 - [[Sorcerer's Shoes]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 11% V
-
-**Face à (même poste)** : [[Thresh]] 50% (4) · [[Rell]] 25% (4) · [[Nautilus]] 67% (3) · [[Rakan]] 33% (3) · [[Shaco]] 67% (3)

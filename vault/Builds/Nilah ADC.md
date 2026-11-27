@@ -42,4 +42,4 @@ Champion : [[Nilah]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 12 parties, 58% V
 - [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 11 parties, 55% V
 
-**Face à (même poste)** : [[Ezreal]] 80% (10) · [[Kai'Sa]] 67% (9) · [[Jhin]] 50% (8) · [[Corki]] 14% (7) · [[Smolder]] 50% (6) · [[Tristana]] 50% (6) · [[Jinx]] 50% (6) · [[Kalista]] 60% (5) · [[Yunara]] 60% (5) · [[Samira]] 50% (4)
+**Face à (même poste)** : [[Ezreal]] 80% (10) · [[Kai'Sa]] 67% (9) · [[Jhin]] 50% (8) · [[Corki]] 14% (7) · [[Smolder]] 50% (6) · [[Tristana]] 50% (6) · [[Jinx]] 50% (6) · [[Kalista]] 60% (5) · [[Yunara]] 60% (5)

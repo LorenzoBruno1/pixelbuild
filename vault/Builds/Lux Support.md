@@ -37,4 +37,4 @@ Champion : [[Lux]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Shurelya's Battlesong]] si ≥ 3 AD ennemis : vs physical damage, 16 parties, 38% V, ×1.6 plus souvent, **acheté en 1er**
 
-**Face à (même poste)** : [[Nautilus]] 43% (7) · [[Blitzcrank]] 29% (7) · [[Seraphine]] 33% (6) · [[Karma]] 33% (6) · [[Lulu]] 0% (5) · [[Alistar]] 20% (5) · [[Janna]] 40% (5) · [[Yuumi]] 75% (4) · [[Taric]] 25% (4) · [[Tahm Kench]] 25% (4)
+**Face à (même poste)** : [[Nautilus]] 43% (7) · [[Blitzcrank]] 29% (7) · [[Seraphine]] 33% (6) · [[Karma]] 33% (6) · [[Lulu]] 0% (5) · [[Alistar]] 20% (5) · [[Janna]] 40% (5)

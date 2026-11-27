@@ -36,4 +36,4 @@ Champion : [[Aatrox]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Mercury's Treads]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 50% V
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 14 parties, 43% V
 
-**Face à (même poste)** : [[Lee Sin]] 60% (5) · [[Udyr]] 100% (4) · [[Jarvan IV]] 33% (3) · [[Elise]] 33% (3) · [[Graves]] 67% (3)
+**Face à (même poste)** : [[Lee Sin]] 60% (5)

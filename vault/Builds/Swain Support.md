@@ -38,4 +38,4 @@ Champion : [[Swain]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 13 parties, 46% V
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 13 parties, 23% V
 
-**Face à (même poste)** : [[Nautilus]] 29% (7) · [[Rakan]] 17% (6) · [[Alistar]] 60% (5) · [[Thresh]] 25% (4) · [[Leona]] 0% (3) · [[Nami]] 100% (3) · [[Rell]] 33% (3) · [[Bard]] 33% (3)
+**Face à (même poste)** : [[Nautilus]] 29% (7) · [[Rakan]] 17% (6) · [[Alistar]] 60% (5)

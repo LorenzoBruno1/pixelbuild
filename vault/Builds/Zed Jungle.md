@@ -37,4 +37,4 @@ Champion : [[Zed]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Lord Dominik's Regards]] si ≥ 2 assassins ennemis : vs burst, 14 parties, 50% V, ×2.1 plus souvent
 - [[Lord Dominik's Regards]] si ≥ 2 tanks ennemis : vs tanks, 13 parties, 62% V, ×1.5 plus souvent
 
-**Face à (même poste)** : [[Lee Sin]] 25% (8) · [[Qiyana]] 43% (7) · [[Xin Zhao]] 40% (5) · [[Jarvan IV]] 50% (4) · [[Nidalee]] 50% (4) · [[Naafiri]] 67% (3) · [[Vi]] 0% (3)
+**Face à (même poste)** : [[Lee Sin]] 25% (8) · [[Qiyana]] 43% (7) · [[Xin Zhao]] 40% (5)

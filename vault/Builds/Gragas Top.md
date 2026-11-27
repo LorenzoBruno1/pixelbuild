@@ -41,4 +41,4 @@ Champion : [[Gragas]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Cosmic Drive]] si ≥ 3 AP ennemis : vs magic damage, 12 parties, 58% V, ×1.6 plus souvent
 - [[Sorcerer's Shoes]] si ≥ 2 assassins ennemis : vs burst, 16 parties, 38% V
 
-**Face à (même poste)** : [[Ambessa]] 67% (9) · [[Ornn]] 50% (6) · [[Jayce]] 50% (6) · [[Ivern]] 60% (5) · [[Olaf]] 60% (5) · [[Jax]] 80% (5) · [[Irelia]] 25% (4) · [[K'Sante]] 75% (4) · [[Pantheon]] 50% (4) · [[Camille]] 33% (3)
+**Face à (même poste)** : [[Ambessa]] 67% (9) · [[Ornn]] 50% (6) · [[Jayce]] 50% (6) · [[Ivern]] 60% (5) · [[Olaf]] 60% (5) · [[Jax]] 80% (5)

@@ -38,4 +38,4 @@ Champion : [[Milio]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 - [[Shurelya's Battlesong]] si ≥ 2 assassins ennemis : vs burst, 11 parties, 73% V, ×2.4 plus souvent
 - [[Ardent Censer]] si ≥ 3 heavy CC ennemis : vs crowd control, 10 parties, 40% V, ×1.7 plus souvent, **acheté en 1er**
 
-**Face à (même poste)** : [[Nautilus]] 46% (13) · [[Nami]] 50% (12) · [[Alistar]] 78% (9) · [[Karma]] 25% (8) · [[Lulu]] 71% (7) · [[Blitzcrank]] 71% (7) · [[Thresh]] 29% (7) · [[Rell]] 33% (6) · [[Zilean]] 100% (5) · [[Seraphine]] 0% (4)
+**Face à (même poste)** : [[Nautilus]] 46% (13) · [[Nami]] 50% (12) · [[Alistar]] 78% (9) · [[Karma]] 25% (8) · [[Lulu]] 71% (7) · [[Blitzcrank]] 71% (7) · [[Thresh]] 29% (7) · [[Rell]] 33% (6) · [[Zilean]] 100% (5)

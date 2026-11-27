@@ -37,4 +37,4 @@ Champion : [[Zilean]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Mikael's Blessing]] si ≥ 3 AP ennemis : vs magic damage, 16 parties, 50% V, ×2.0 plus souvent
 
-**Face à (même poste)** : [[Lulu]] 27% (11) · [[Nami]] 57% (7) · [[Nautilus]] 50% (6) · [[Sona]] 20% (5) · [[Milio]] 0% (5) · [[Karma]] 100% (5) · [[Sylas]] 50% (4) · [[Soraka]] 75% (4) · [[Bard]] 25% (4) · [[Alistar]] 33% (3)
+**Face à (même poste)** : [[Lulu]] 27% (11) · [[Nami]] 57% (7) · [[Nautilus]] 50% (6) · [[Sona]] 20% (5) · [[Milio]] 0% (5) · [[Karma]] 100% (5)

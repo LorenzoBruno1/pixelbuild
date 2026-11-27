@@ -43,4 +43,4 @@ Champion : [[Vladimir]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Ionian Boots of Lucidity]] si ≥ 3 AD ennemis : vs physical damage, 16 parties, 69% V
 - [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 15 parties, 53% V
 
-**Face à (même poste)** : [[LeBlanc]] 71% (7) · [[Yone]] 57% (7) · [[Fizz]] 83% (6) · [[Ahri]] 60% (5) · [[Malzahar]] 60% (5) · [[Syndra]] 60% (5) · [[Sylas]] 75% (4) · [[Akali]] 50% (4) · [[Ekko]] 25% (4) · [[Viktor]] 25% (4)
+**Face à (même poste)** : [[LeBlanc]] 71% (7) · [[Yone]] 57% (7) · [[Fizz]] 83% (6) · [[Ahri]] 60% (5) · [[Malzahar]] 60% (5) · [[Syndra]] 60% (5)

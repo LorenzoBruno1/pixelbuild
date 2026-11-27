@@ -39,4 +39,4 @@ Champion : [[Yasuo]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Mortal Reminder]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 44% V, ×1.6 plus souvent
 - [[Death's Dance]] si ≥ 3 AD ennemis : vs physical damage, 11 parties, 46% V, ×1.5 plus souvent
 
-**Face à (même poste)** : [[Renekton]] 29% (7) · [[Gnar]] 83% (6) · [[Ambessa]] 50% (6) · [[Yone]] 25% (4) · [[Jayce]] 0% (4) · [[K'Sante]] 100% (4) · [[Ornn]] 33% (3) · [[Zaahen]] 100% (3) · [[Teemo]] 67% (3)
+**Face à (même poste)** : [[Renekton]] 29% (7) · [[Gnar]] 83% (6) · [[Ambessa]] 50% (6)

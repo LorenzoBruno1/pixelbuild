@@ -37,5 +37,3 @@ Champion : [[Ezreal]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Lich Bane]] si ≥ 2 assassins ennemis : vs burst, 14 parties, 43% V, ×1.9 plus souvent
 - [[Manamune]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 33% V, ×1.8 plus souvent
-
-**Face à (même poste)** : [[Locke]] 33% (3) · [[Sylas]] 33% (3) · [[Syndra]] 0% (3)

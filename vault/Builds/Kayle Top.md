@@ -34,4 +34,4 @@ Champion : [[Kayle]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
 **Objets les plus achetés** : [[Nashor's Tooth]] 90% (60% V) · [[Dusk and Dawn]] 73% (61% V) · [[Rabadon's Deathcap]] 43% (62% V) · [[Shadowflame]] 25% (53% V) · [[Void Staff]] 8% (80% V) · [[Guinsoo's Rageblade]] 4% (0% V) · [[Banshee's Veil]] 4% (67% V) · [[Rylai's Crystal Scepter]] 3% (50% V) · [[Zhonya's Hourglass]] 3% (50% V) · [[Experimental Hexplate]] 2% (100% V) · [[Randuin's Omen]] 2% (100% V) · [[Phantom Dancer]] 2% (100% V)
 
-**Face à (même poste)** : [[Singed]] 33% (6) · [[Olaf]] 40% (5) · [[Irelia]] 75% (4) · [[K'Sante]] 75% (4) · [[Ambessa]] 25% (4) · [[Gangplank]] 25% (4) · [[Yone]] 100% (3) · [[Camille]] 67% (3) · [[Jayce]] 0% (3) · [[Garen]] 33% (3)
+**Face à (même poste)** : [[Singed]] 33% (6) · [[Olaf]] 40% (5)

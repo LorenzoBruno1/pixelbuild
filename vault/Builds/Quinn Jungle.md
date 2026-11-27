@@ -36,5 +36,3 @@ Champion : [[Quinn]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Profane Hydra]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 33% V, ×2.1 plus souvent, **acheté en 1er**
 - [[Lord Dominik's Regards]] si ≥ 2 assassins ennemis : vs burst, 10 parties, 70% V, ×1.6 plus souvent
-
-**Face à (même poste)** : [[Nunu & Willump]] 100% (3) · [[Lee Sin]] 67% (3)

@@ -40,4 +40,4 @@ Champion : [[Xerath]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Stormsurge]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 50% V, ×1.8 plus souvent
 - [[Malignance]] si ≥ 2 assassins ennemis : vs burst, 13 parties, 54% V, ×1.8 plus souvent, **acheté en 1er**
 
-**Face à (même poste)** : [[Viktor]] 80% (10) · [[Syndra]] 70% (10) · [[Sylas]] 20% (5) · [[Anivia]] 75% (4) · [[Ahri]] 25% (4) · [[Yone]] 50% (4) · [[Annie]] 50% (4) · [[LeBlanc]] 50% (4) · [[Zoe]] 25% (4) · [[Malzahar]] 100% (3)
+**Face à (même poste)** : [[Viktor]] 80% (10) · [[Syndra]] 70% (10) · [[Sylas]] 20% (5)

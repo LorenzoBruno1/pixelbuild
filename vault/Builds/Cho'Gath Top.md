@@ -41,4 +41,4 @@ Champion : [[Cho'Gath]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 16 parties, 56% V
 - [[Boots of Swiftness]] si ≥ 3 AD ennemis : vs physical damage, 12 parties, 50% V
 
-**Face à (même poste)** : [[Ambessa]] 40% (5) · [[Ornn]] 25% (4) · [[Jayce]] 0% (4) · [[Yone]] 33% (3) · [[Gwen]] 67% (3) · [[Zaahen]] 100% (3) · [[Mordekaiser]] 67% (3) · [[Irelia]] 0% (3) · [[Darius]] 67% (3) · [[Shen]] 33% (3)
+**Face à (même poste)** : [[Ambessa]] 40% (5)

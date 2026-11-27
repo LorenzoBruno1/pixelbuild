@@ -42,4 +42,4 @@ Champion : [[Rumble]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 27 parties, 48% V
 - [[Sorcerer's Shoes]] si ≥ 3 AP ennemis : vs magic damage, 18 parties, 67% V
 
-**Face à (même poste)** : [[Fiora]] 50% (10) · [[Teemo]] 78% (9) · [[Jayce]] 67% (6) · [[Jax]] 50% (6) · [[Ambessa]] 0% (6) · [[Yone]] 60% (5) · [[Pantheon]] 50% (4) · [[Galio]] 50% (4) · [[Singed]] 75% (4) · [[K'Sante]] 75% (4)
+**Face à (même poste)** : [[Fiora]] 50% (10) · [[Teemo]] 78% (9) · [[Jayce]] 67% (6) · [[Jax]] 50% (6) · [[Ambessa]] 0% (6) · [[Yone]] 60% (5)

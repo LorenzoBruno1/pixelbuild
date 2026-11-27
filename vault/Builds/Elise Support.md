@@ -38,4 +38,4 @@ Champion : [[Elise]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 - [[Shadowflame]] si ≥ 2 healers ennemis : Anti-heal, 16 parties, 44% V, ×1.7 plus souvent
 - [[Ionian Boots of Lucidity]] si ≥ 3 AD ennemis : vs physical damage, 14 parties, 43% V
 
-**Face à (même poste)** : [[Alistar]] 40% (10) · [[Bard]] 86% (7) · [[Lulu]] 50% (6) · [[Karma]] 67% (6) · [[Janna]] 40% (5) · [[Pyke]] 0% (5) · [[Nami]] 40% (5) · [[Braum]] 25% (4) · [[Seraphine]] 75% (4) · [[Leona]] 50% (4)
+**Face à (même poste)** : [[Alistar]] 40% (10) · [[Bard]] 86% (7) · [[Lulu]] 50% (6) · [[Karma]] 67% (6) · [[Janna]] 40% (5) · [[Pyke]] 0% (5) · [[Nami]] 40% (5)

@@ -40,4 +40,4 @@ Champion : [[Shen]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 19 parties, 42% V
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 38 parties, 53% V
 
-**Face à (même poste)** : [[Warwick]] 67% (6) · [[Zaahen]] 60% (5) · [[Dr. Mundo]] 60% (5) · [[Yorick]] 0% (4) · [[Jayce]] 50% (4) · [[Ornn]] 25% (4) · [[Sion]] 50% (4) · [[Aatrox]] 75% (4) · [[Irelia]] 75% (4) · [[Camille]] 33% (3)
+**Face à (même poste)** : [[Warwick]] 67% (6) · [[Zaahen]] 60% (5) · [[Dr. Mundo]] 60% (5)

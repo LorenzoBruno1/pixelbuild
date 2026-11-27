@@ -33,5 +33,3 @@ Champion : [[Morgana]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Blackfire Torch]] si ≥ 2 assassins ennemis : vs burst, 11 parties, 27% V, ×2.0 plus souvent, **acheté en 1er**
-
-**Face à (même poste)** : [[Ambessa]] 0% (3)

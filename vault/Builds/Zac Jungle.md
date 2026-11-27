@@ -40,4 +40,4 @@ Champion : [[Zac]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 50% V
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 12 parties, 58% V
 
-**Face à (même poste)** : [[Lee Sin]] 50% (12) · [[Lillia]] 20% (5) · [[Jarvan IV]] 60% (5) · [[Cho'Gath]] 25% (4) · [[Fiddlesticks]] 75% (4) · [[Kha'Zix]] 33% (3) · [[Hecarim]] 67% (3) · [[Jayce]] 67% (3) · [[Naafiri]] 33% (3) · [[Skarner]] 0% (3)
+**Face à (même poste)** : [[Lee Sin]] 50% (12) · [[Lillia]] 20% (5) · [[Jarvan IV]] 60% (5)

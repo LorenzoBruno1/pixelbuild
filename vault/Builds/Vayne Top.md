@@ -42,4 +42,4 @@ Champion : [[Vayne]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 50% V
 - [[Plated Steelcaps]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 56% V
 
-**Face à (même poste)** : [[Olaf]] 50% (6) · [[Aatrox]] 100% (4) · [[Jayce]] 50% (4) · [[K'Sante]] 50% (4)
+**Face à (même poste)** : [[Olaf]] 50% (6)

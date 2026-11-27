@@ -37,4 +37,4 @@ Champion : [[Zoe]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 16 parties, 62% V, ×3.8 plus souvent
 
-**Face à (même poste)** : [[Syndra]] 40% (10) · [[Orianna]] 50% (8) · [[Yone]] 57% (7) · [[Twisted Fate]] 57% (7) · [[Zed]] 33% (6) · [[LeBlanc]] 50% (6) · [[Katarina]] 40% (5) · [[Ekko]] 80% (5) · [[Aurora]] 60% (5) · [[Mel]] 25% (4)
+**Face à (même poste)** : [[Syndra]] 40% (10) · [[Orianna]] 50% (8) · [[Yone]] 57% (7) · [[Twisted Fate]] 57% (7) · [[Zed]] 33% (6) · [[LeBlanc]] 50% (6) · [[Katarina]] 40% (5) · [[Ekko]] 80% (5) · [[Aurora]] 60% (5)

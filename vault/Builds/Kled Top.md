@@ -41,4 +41,4 @@ Champion : [[Kled]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 15 parties, 40% V
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 44 parties, 46% V
 
-**Face à (même poste)** : [[Yorick]] 50% (8) · [[Olaf]] 50% (8) · [[Garen]] 67% (6) · [[Zaahen]] 0% (5) · [[Renekton]] 20% (5) · [[Urgot]] 40% (5) · [[Darius]] 50% (4) · [[K'Sante]] 0% (4) · [[Jayce]] 50% (4) · [[Yone]] 50% (4)
+**Face à (même poste)** : [[Yorick]] 50% (8) · [[Olaf]] 50% (8) · [[Garen]] 67% (6) · [[Zaahen]] 0% (5) · [[Renekton]] 20% (5) · [[Urgot]] 40% (5)

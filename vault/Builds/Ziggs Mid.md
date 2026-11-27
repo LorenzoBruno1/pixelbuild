@@ -30,5 +30,3 @@ Champion : [[Ziggs]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 | Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Cosmic Insight]] / [[Manaflow Band]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health Scaling | 3 | 15% | 100% |
 
 **Objets les plus achetés** : [[Shadowflame]] 65% (46% V) · [[Luden's Echo]] 55% (36% V) · [[Blackfire Torch]] 45% (56% V) · [[Zhonya's Hourglass]] 35% (43% V) · [[Liandry's Torment]] 20% (50% V) · [[Archangel's Staff]] 20% (75% V) · [[Rabadon's Deathcap]] 15% (67% V) · [[Horizon Focus]] 10% (50% V) · [[Morellonomicon]] 5% (100% V) · [[Stormsurge]] 5% (0% V)
-
-**Face à (même poste)** : [[Katarina]] 33% (3)

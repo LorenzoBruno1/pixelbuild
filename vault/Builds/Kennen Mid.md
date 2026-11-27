@@ -33,5 +33,3 @@ Champion : [[Kennen]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 | Runes : [[Electrocute]] · [[Taste of Blood]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Scorch]] · [[Nimbus Cloak]] · Attack Speed, Adaptive Force, Health | 2 | 15% | 50% |
 
 **Objets les plus achetés** : [[Hextech Rocketbelt]] 62% (50% V) · [[Shadowflame]] 54% (57% V) · [[Stormsurge]] 38% (40% V) · [[Void Staff]] 23% (100% V) · [[Hextech Gunblade]] 15% (50% V) · [[Zhonya's Hourglass]] 15% (0% V) · [[Rabadon's Deathcap]] 15% (50% V) · [[Banshee's Veil]] 8% (100% V)
-
-**Face à (même poste)** : [[Katarina]] 75% (4)

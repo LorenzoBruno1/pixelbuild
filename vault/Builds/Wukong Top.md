@@ -39,5 +39,3 @@ Champion : [[Wukong]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Black Cleaver]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 50% V, ×1.7 plus souvent
 - [[Black Cleaver]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 33% V, ×1.7 plus souvent
 - [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 44% V
-
-**Face à (même poste)** : [[Darius]] 0% (3)

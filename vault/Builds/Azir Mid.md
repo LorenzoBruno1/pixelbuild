@@ -38,4 +38,4 @@ Champion : [[Azir]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Liandry's Torment]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 11% V, ×6.4 plus souvent
 - [[Zhonya's Hourglass]] si ≥ 3 AD ennemis : vs physical damage, 16 parties, 56% V, ×2.0 plus souvent
 
-**Face à (même poste)** : [[Yasuo]] 57% (7) · [[Viktor]] 29% (7) · [[Akali]] 71% (7) · [[Yone]] 33% (6) · [[Ekko]] 60% (5) · [[Galio]] 50% (4) · [[Zed]] 0% (4) · [[Orianna]] 50% (4) · [[Cassiopeia]] 25% (4) · [[Anivia]] 75% (4)
+**Face à (même poste)** : [[Yasuo]] 57% (7) · [[Viktor]] 29% (7) · [[Akali]] 71% (7) · [[Yone]] 33% (6) · [[Ekko]] 60% (5)

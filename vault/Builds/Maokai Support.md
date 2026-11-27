@@ -41,4 +41,4 @@ Champion : [[Maokai]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 33% V
 - [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 38% V
 
-**Face à (même poste)** : [[Alistar]] 20% (10) · [[Bard]] 50% (4) · [[Braum]] 50% (4) · [[Lulu]] 75% (4) · [[Rell]] 50% (4) · [[Rakan]] 25% (4) · [[Nami]] 67% (3) · [[Nautilus]] 100% (3)
+**Face à (même poste)** : [[Alistar]] 20% (10)

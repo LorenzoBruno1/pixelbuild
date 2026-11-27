@@ -38,4 +38,4 @@ Champion : [[Morgana]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 - [[Rylai's Crystal Scepter]] si ≥ 2 tanks ennemis : vs tanks, 21 parties, 52% V, ×1.9 plus souvent
 - [[Rylai's Crystal Scepter]] si ≥ 2 healers ennemis : Anti-heal, 14 parties, 64% V, ×1.5 plus souvent, **acheté en 1er**
 
-**Face à (même poste)** : [[Karma]] 25% (8) · [[Thresh]] 38% (8) · [[Nautilus]] 33% (6) · [[Leona]] 67% (6) · [[Blitzcrank]] 50% (6) · [[Rakan]] 60% (5) · [[Alistar]] 100% (4) · [[Braum]] 67% (3) · [[Zoe]] 67% (3) · [[Seraphine]] 67% (3)
+**Face à (même poste)** : [[Karma]] 25% (8) · [[Thresh]] 38% (8) · [[Nautilus]] 33% (6) · [[Leona]] 67% (6) · [[Blitzcrank]] 50% (6) · [[Rakan]] 60% (5)

@@ -38,4 +38,4 @@ Champion : [[Kog'Maw]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 - [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 50% V, ×4.4 plus souvent
 - [[Wit's End]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 75% V, ×2.3 plus souvent
 
-**Face à (même poste)** : [[Yunara]] 56% (9) · [[Jhin]] 62% (8) · [[Kai'Sa]] 29% (7) · [[Jinx]] 71% (7) · [[Kalista]] 17% (6) · [[Lucian]] 50% (6) · [[Corki]] 40% (5) · [[Zeri]] 40% (5) · [[Ezreal]] 75% (4) · [[Twitch]] 50% (4)
+**Face à (même poste)** : [[Yunara]] 56% (9) · [[Jhin]] 62% (8) · [[Kai'Sa]] 29% (7) · [[Jinx]] 71% (7) · [[Kalista]] 17% (6) · [[Lucian]] 50% (6) · [[Corki]] 40% (5) · [[Zeri]] 40% (5)

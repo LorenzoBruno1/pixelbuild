@@ -38,4 +38,4 @@ Champion : [[Hwei]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 - [[Shadowflame]] si ≥ 3 AD ennemis : vs physical damage, 11 parties, 64% V, ×1.7 plus souvent
 - [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 17 parties, 53% V
 
-**Face à (même poste)** : [[Jhin]] 44% (9) · [[Sivir]] 100% (7) · [[Corki]] 67% (6) · [[Kalista]] 60% (5) · [[Xayah]] 50% (4) · [[Ezreal]] 75% (4)
+**Face à (même poste)** : [[Jhin]] 44% (9) · [[Sivir]] 100% (7) · [[Corki]] 67% (6) · [[Kalista]] 60% (5)

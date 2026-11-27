@@ -45,4 +45,4 @@ Champion : [[Ornn]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 21 parties, 38% V
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 49 parties, 53% V
 
-**Face à (même poste)** : [[Yone]] 46% (11) · [[Jayce]] 43% (7) · [[Gragas]] 50% (6) · [[Gwen]] 60% (5) · [[Aatrox]] 50% (4) · [[Shen]] 75% (4) · [[Cho'Gath]] 75% (4) · [[Warwick]] 50% (4) · [[Illaoi]] 67% (3) · [[Gnar]] 100% (3)
+**Face à (même poste)** : [[Yone]] 46% (11) · [[Jayce]] 43% (7) · [[Gragas]] 50% (6) · [[Gwen]] 60% (5)

@@ -184,7 +184,8 @@ def main():
                                                     "perks2": list(k[3]), "shards": list(k[4])}),
                 skillOrder=top(pr, pw, n, 2, lambda k: {"priority": k, "order": rep[k]}),
                 spells=top(sp, sw2, n, 2, lambda k: {"spells": list(k)}),
-                vs={str(e): {"games": a, "winRate": ratio(w, a)} for e, (a, w) in sorted(vs.items(), key=lambda x: -x[1][0]) if a >= 3},
+                vs={str(e): {"games": a, "winRate": ratio(w, a), "note": f"vs {champs[e]['name'] if e in champs else e}: {round(100 * w / a)}% win rate over {a} high-elo games"}
+                    for e, (a, w) in sorted(vs.items(), key=lambda x: -x[1][0]) if a >= 5},
             )
         if roles:
             with open(os.path.join(OUT, f"{champ['id']}.json"), "w") as f:

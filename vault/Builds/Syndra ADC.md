@@ -41,4 +41,4 @@ Champion : [[Syndra]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 - [[Ionian Boots of Lucidity]] si ≥ 2 assassins ennemis : vs burst, 13 parties, 54% V
 - [[Ionian Boots of Lucidity]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 88% V
 
-**Face à (même poste)** : [[Jhin]] 33% (9) · [[Draven]] 40% (5) · [[Ezreal]] 20% (5) · [[Caitlyn]] 50% (4) · [[Kai'Sa]] 75% (4) · [[Riven]] 67% (3) · [[Kalista]] 100% (3)
+**Face à (même poste)** : [[Jhin]] 33% (9) · [[Draven]] 40% (5) · [[Ezreal]] 20% (5)

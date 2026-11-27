@@ -39,5 +39,3 @@ Champion : [[Tahm Kench]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 - [[Knight's Vow]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 62% V, ×1.7 plus souvent
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 15 parties, 73% V
 - [[Boots of Swiftness]] si ≥ 2 tanks ennemis : vs tanks, 10 parties, 50% V
-
-**Face à (même poste)** : [[Leona]] 75% (4) · [[Rakan]] 75% (4) · [[Thresh]] 25% (4) · [[Lux]] 75% (4) · [[Taric]] 50% (4) · [[Blitzcrank]] 25% (4) · [[Pyke]] 0% (3) · [[Karma]] 33% (3) · [[Nautilus]] 100% (3) · [[Alistar]] 33% (3)

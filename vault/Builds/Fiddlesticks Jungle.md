@@ -40,4 +40,4 @@ Champion : [[Fiddlesticks]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 26 parties, 69% V, ×1.6 plus souvent
 - [[Void Staff]] si ≥ 3 AP ennemis : vs magic damage, 10 parties, 80% V, ×1.5 plus souvent
 
-**Face à (même poste)** : [[Zyra]] 50% (6) · [[Jarvan IV]] 67% (6) · [[Naafiri]] 50% (4) · [[Viego]] 50% (4) · [[Zac]] 25% (4) · [[Lee Sin]] 75% (4) · [[Cho'Gath]] 33% (3) · [[Kha'Zix]] 100% (3) · [[Talon]] 67% (3) · [[Qiyana]] 67% (3)
+**Face à (même poste)** : [[Zyra]] 50% (6) · [[Jarvan IV]] 67% (6)

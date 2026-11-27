@@ -46,4 +46,4 @@ Champion : [[Nocturne]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 50% V
 - [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 20 parties, 65% V
 
-**Face à (même poste)** : [[Lee Sin]] 50% (12) · [[Jarvan IV]] 14% (7) · [[Zyra]] 43% (7) · [[Naafiri]] 83% (6) · [[Vi]] 50% (6) · [[Nidalee]] 60% (5) · [[Talon]] 60% (5) · [[Kha'Zix]] 25% (4) · [[Xin Zhao]] 50% (4) · [[Viego]] 33% (3)
+**Face à (même poste)** : [[Lee Sin]] 50% (12) · [[Jarvan IV]] 14% (7) · [[Zyra]] 43% (7) · [[Naafiri]] 83% (6) · [[Vi]] 50% (6) · [[Nidalee]] 60% (5) · [[Talon]] 60% (5)

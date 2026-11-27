@@ -41,4 +41,4 @@ Champion : [[Mel]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 - [[Sorcerer's Shoes]] si ≥ 2 healers ennemis : Anti-heal, 12 parties, 42% V
 - [[Sorcerer's Shoes]] si ≥ 3 AD ennemis : vs physical damage, 14 parties, 29% V
 
-**Face à (même poste)** : [[Jhin]] 43% (7) · [[Ezreal]] 43% (7) · [[Yunara]] 40% (5) · [[Caitlyn]] 100% (5) · [[Zeri]] 50% (4) · [[Corki]] 25% (4) · [[Lucian]] 25% (4) · [[Sivir]] 25% (4) · [[Kai'Sa]] 25% (4) · [[Kog'Maw]] 67% (3)
+**Face à (même poste)** : [[Jhin]] 43% (7) · [[Ezreal]] 43% (7) · [[Yunara]] 40% (5) · [[Caitlyn]] 100% (5)

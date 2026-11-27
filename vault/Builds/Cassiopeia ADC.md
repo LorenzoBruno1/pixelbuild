@@ -36,5 +36,3 @@ Champion : [[Cassiopeia]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Blackfire Torch]] si ≥ 3 AP ennemis : vs magic damage, 9 parties, 56% V, ×1.7 plus souvent, **acheté en 1er**
-
-**Face à (même poste)** : [[Jhin]] 25% (4) · [[Ezreal]] 100% (3) · [[Zeri]] 67% (3)

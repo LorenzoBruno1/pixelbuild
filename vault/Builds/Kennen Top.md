@@ -40,4 +40,4 @@ Champion : [[Kennen]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 10 parties, 60% V, ×1.6 plus souvent
 - [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 44% V
 
-**Face à (même poste)** : [[Jax]] 38% (8) · [[Zaahen]] 20% (5) · [[Yorick]] 20% (5) · [[Heimerdinger]] 80% (5) · [[Teemo]] 0% (5) · [[Darius]] 67% (3) · [[Ambessa]] 33% (3) · [[Gnar]] 67% (3) · [[Olaf]] 67% (3) · [[Gangplank]] 67% (3)
+**Face à (même poste)** : [[Jax]] 38% (8) · [[Zaahen]] 20% (5) · [[Yorick]] 20% (5) · [[Heimerdinger]] 80% (5) · [[Teemo]] 0% (5)

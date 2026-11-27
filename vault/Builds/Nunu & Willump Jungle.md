@@ -42,4 +42,4 @@ Champion : [[Nunu & Willump]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 25 parties, 56% V
 - [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 26 parties, 62% V
 
-**Face à (même poste)** : [[Lee Sin]] 12% (8) · [[Cho'Gath]] 40% (5) · [[Shaco]] 80% (5) · [[Jarvan IV]] 20% (5) · [[Sylas]] 50% (4) · [[Qiyana]] 75% (4) · [[Graves]] 0% (3) · [[Kha'Zix]] 67% (3) · [[Jayce]] 33% (3) · [[Rammus]] 33% (3)
+**Face à (même poste)** : [[Lee Sin]] 12% (8) · [[Cho'Gath]] 40% (5) · [[Shaco]] 80% (5) · [[Jarvan IV]] 20% (5)

@@ -37,5 +37,3 @@ Champion : [[Lucian]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Lord Dominik's Regards]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 67% V, ×2.3 plus souvent
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 10 parties, 40% V
-
-**Face à (même poste)** : [[Ekko]] 0% (4) · [[Viktor]] 33% (3) · [[Locke]] 67% (3) · [[Kassadin]] 33% (3) · [[Zoe]] 33% (3)

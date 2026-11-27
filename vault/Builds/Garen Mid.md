@@ -36,5 +36,3 @@ Champion : [[Garen]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Youmuu's Ghostblade]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 56% V, ×1.7 plus souvent
-
-**Face à (même poste)** : [[Ahri]] 67% (3) · [[Yone]] 67% (3)

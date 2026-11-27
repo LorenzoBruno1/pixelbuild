@@ -40,4 +40,4 @@ Champion : [[Lux]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Shadowflame]] si ≥ 3 AD ennemis : vs physical damage, 17 parties, 82% V, ×2.1 plus souvent
 - [[Shadowflame]] si ≥ 2 tanks ennemis : vs tanks, 17 parties, 76% V, ×1.7 plus souvent
 
-**Face à (même poste)** : [[Zed]] 83% (6) · [[Twisted Fate]] 40% (5) · [[Syndra]] 80% (5) · [[Locke]] 40% (5) · [[Ekko]] 25% (4) · [[Viktor]] 33% (3) · [[Vex]] 33% (3) · [[Orianna]] 67% (3) · [[Jayce]] 67% (3) · [[Yasuo]] 67% (3)
+**Face à (même poste)** : [[Zed]] 83% (6) · [[Twisted Fate]] 40% (5) · [[Syndra]] 80% (5) · [[Locke]] 40% (5)

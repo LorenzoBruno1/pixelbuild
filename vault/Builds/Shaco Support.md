@@ -37,4 +37,4 @@ Champion : [[Shaco]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Infinity Edge]] si ≥ 2 healers ennemis : Anti-heal, 11 parties, 55% V, ×1.6 plus souvent
 
-**Face à (même poste)** : [[Nautilus]] 57% (7) · [[Thresh]] 50% (6) · [[Nami]] 17% (6) · [[Yuumi]] 50% (4) · [[Alistar]] 25% (4) · [[Leona]] 75% (4) · [[Bard]] 33% (3) · [[Vel'Koz]] 33% (3) · [[Seraphine]] 67% (3)
+**Face à (même poste)** : [[Nautilus]] 57% (7) · [[Thresh]] 50% (6) · [[Nami]] 17% (6)

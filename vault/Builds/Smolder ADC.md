@@ -37,4 +37,4 @@ Champion : [[Smolder]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Boots of Swiftness]] si ≥ 2 healers ennemis : Anti-heal, 9 parties, 56% V
 
-**Face à (même poste)** : [[Ezreal]] 50% (14) · [[Jhin]] 62% (13) · [[Kai'Sa]] 55% (11) · [[Nilah]] 50% (6) · [[Xayah]] 60% (5) · [[Zeri]] 60% (5) · [[Caitlyn]] 50% (4) · [[Lucian]] 50% (4) · [[Kalista]] 33% (3) · [[Ziggs]] 100% (3)
+**Face à (même poste)** : [[Ezreal]] 50% (14) · [[Jhin]] 62% (13) · [[Kai'Sa]] 55% (11) · [[Nilah]] 50% (6) · [[Xayah]] 60% (5) · [[Zeri]] 60% (5)

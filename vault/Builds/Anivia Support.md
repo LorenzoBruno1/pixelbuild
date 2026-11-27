@@ -39,4 +39,4 @@ Champion : [[Anivia]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 - [[Zhonya's Hourglass]] si ≥ 3 AD ennemis : vs physical damage, 19 parties, 58% V, ×1.5 plus souvent
 - [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 14 parties, 57% V, ×1.5 plus souvent
 
-**Face à (même poste)** : [[Rakan]] 20% (5) · [[Lulu]] 80% (5) · [[Bard]] 60% (5) · [[Camille]] 0% (4) · [[Leona]] 75% (4) · [[Alistar]] 25% (4) · [[Renata Glasc]] 50% (4) · [[Nami]] 100% (3) · [[Pyke]] 33% (3) · [[Nautilus]] 100% (3)
+**Face à (même poste)** : [[Rakan]] 20% (5) · [[Lulu]] 80% (5) · [[Bard]] 60% (5)

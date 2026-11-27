@@ -40,4 +40,4 @@ Champion : [[Brand]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Boots of Swiftness]] si ≥ 3 AD ennemis : vs physical damage, 16 parties, 69% V
 - [[Sorcerer's Shoes]] si ≥ 2 assassins ennemis : vs burst, 11 parties, 27% V
 
-**Face à (même poste)** : [[Locke]] 62% (8) · [[Syndra]] 75% (4) · [[Taliyah]] 75% (4) · [[Viktor]] 33% (3) · [[Yasuo]] 33% (3) · [[Akali]] 33% (3) · [[Katarina]] 33% (3) · [[Galio]] 33% (3)
+**Face à (même poste)** : [[Locke]] 62% (8)

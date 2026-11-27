@@ -32,5 +32,3 @@ Champion : [[Zoe]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 | Runes : [[Electrocute]] · [[Taste of Blood]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Nimbus Cloak]] · [[Scorch]] · Attack Speed, Adaptive Force, Health | 3 | 9% | 0% |
 
 **Objets les plus achetés** : [[Blackfire Torch]] 55% (39% V) · [[Imperial Mandate]] 39% (46% V) · [[Luden's Echo]] 36% (33% V) · [[Winter's Approach]] 30% (50% V) · [[Cosmic Drive]] 18% (33% V) · [[Lich Bane]] 18% (33% V) · [[Horizon Focus]] 15% (40% V) · [[Rabadon's Deathcap]] 12% (25% V) · [[Shadowflame]] 9% (0% V) · [[Void Staff]] 9% (33% V) · [[Cryptbloom]] 9% (0% V) · [[Hextech Rocketbelt]] 6% (100% V)
-
-**Face à (même poste)** : [[Jayce]] 33% (3)

@@ -31,5 +31,3 @@ Champion : [[Senna]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 | Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Gathering Storm]] / [[Magical Footwear]] · [[Jack Of All Trades]] · Adaptive Force, Move Speed, Health Scaling | 2 | 18% | 50% |
 
 **Objets les plus achetés** : [[Statikk Shiv]] 91% (30% V) · [[Black Cleaver]] 64% (43% V) · [[Hexoptics C44]] 46% (0% V) · [[Phantom Dancer]] 27% (33% V) · [[Manamune]] 27% (67% V) · [[Infinity Edge]] 18% (0% V) · [[Rapid Firecannon]] 18% (100% V) · [[Lord Dominik's Regards]] 9% (0% V) · [[Blade of The Ruined King]] 9% (0% V) · [[Mortal Reminder]] 9% (0% V) · [[Zhonya's Hourglass]] 9% (100% V) · [[Guardian Angel]] 9% (100% V)
-
-**Face à (même poste)** : [[Ezreal]] 33% (3)

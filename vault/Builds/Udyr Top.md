@@ -40,4 +40,4 @@ Champion : [[Udyr]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 44% V
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 44% V
 
-**Face à (même poste)** : [[Olaf]] 40% (5) · [[Tryndamere]] 100% (3) · [[Fiora]] 67% (3)
+**Face à (même poste)** : [[Olaf]] 40% (5)

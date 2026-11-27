@@ -31,5 +31,3 @@ Champion : [[Zyra]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 | Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Presence of Mind]] · [[Cut Down]] · Ability Haste, Adaptive Force, Health | 2 | 12% | 50% |
 
 **Objets les plus achetés** : [[Liandry's Torment]] 100% (56% V) · [[Blackfire Torch]] 81% (62% V) · [[Rylai's Crystal Scepter]] 31% (80% V) · [[Void Staff]] 25% (75% V) · [[Bloodletter's Curse]] 19% (33% V) · [[Shadowflame]] 12% (100% V) · [[Rabadon's Deathcap]] 12% (50% V) · [[Cryptbloom]] 6% (100% V) · [[Zhonya's Hourglass]] 6% (100% V)
-
-**Face à (même poste)** : [[Mel]] 33% (3)

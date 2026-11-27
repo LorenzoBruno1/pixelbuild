@@ -40,4 +40,4 @@ Champion : [[Sett]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 32 parties, 53% V
 - [[Boots of Swiftness]] si ≥ 2 assassins ennemis : vs burst, 11 parties, 64% V
 
-**Face à (même poste)** : [[Irelia]] 60% (10) · [[Fiora]] 43% (7) · [[Malphite]] 67% (6) · [[Zaahen]] 33% (6) · [[Jax]] 20% (5) · [[Ambessa]] 50% (4) · [[K'Sante]] 25% (4) · [[Akali]] 25% (4) · [[Olaf]] 75% (4) · [[Mordekaiser]] 0% (3)
+**Face à (même poste)** : [[Irelia]] 60% (10) · [[Fiora]] 43% (7) · [[Malphite]] 67% (6) · [[Zaahen]] 33% (6) · [[Jax]] 20% (5)

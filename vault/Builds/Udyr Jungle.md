@@ -40,4 +40,4 @@ Champion : [[Udyr]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 25 parties, 36% V
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 23 parties, 52% V
 
-**Face à (même poste)** : [[Kha'Zix]] 50% (8) · [[Jarvan IV]] 67% (6) · [[Talon]] 50% (6) · [[Kindred]] 40% (5) · [[Qiyana]] 20% (5) · [[Rengar]] 60% (5) · [[Kayn]] 80% (5) · [[Bel'Veth]] 0% (4) · [[Aatrox]] 0% (4) · [[Sylas]] 50% (4)
+**Face à (même poste)** : [[Kha'Zix]] 50% (8) · [[Jarvan IV]] 67% (6) · [[Talon]] 50% (6) · [[Kindred]] 40% (5) · [[Qiyana]] 20% (5) · [[Rengar]] 60% (5) · [[Kayn]] 80% (5)

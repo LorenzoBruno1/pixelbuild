@@ -32,5 +32,3 @@ Champion : [[Rengar]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 | Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Triumph]] · [[Cut Down]] · Adaptive Force, Adaptive Force, Health | 2 | 18% | 50% |
 
 **Objets les plus achetés** : [[Locket of the Iron Solari]] 55% (17% V) · [[Umbral Glaive]] 46% (60% V) · [[Knight's Vow]] 46% (20% V) · [[Profane Hydra]] 27% (33% V) · [[Edge of Night]] 18% (50% V) · [[Mikael's Blessing]] 18% (0% V) · [[Voltaic Cyclosword]] 9% (100% V) · [[Abyssal Mask]] 9% (0% V) · [[Protoplasm Harness]] 9% (0% V) · [[Mortal Reminder]] 9% (0% V)
-
-**Face à (même poste)** : [[Alistar]] 33% (3)

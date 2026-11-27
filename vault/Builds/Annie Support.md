@@ -39,4 +39,4 @@ Champion : [[Annie]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 - [[Boots of Swiftness]] si ≥ 3 AP ennemis : vs magic damage, 11 parties, 46% V
 - [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 38% V
 
-**Face à (même poste)** : [[Alistar]] 50% (6) · [[Lulu]] 0% (3)
+**Face à (même poste)** : [[Alistar]] 50% (6)

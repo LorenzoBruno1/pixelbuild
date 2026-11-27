@@ -40,4 +40,4 @@ Champion : [[Twitch]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 - [[Runaan's Hurricane]] si ≥ 2 tanks ennemis : vs tanks, 27 parties, 63% V, ×1.6 plus souvent
 - [[Rabadon's Deathcap]] si ≥ 2 healers ennemis : Anti-heal, 8 parties, 25% V, ×1.5 plus souvent
 
-**Face à (même poste)** : [[Yunara]] 64% (11) · [[Kai'Sa]] 22% (9) · [[Ezreal]] 25% (8) · [[Aphelios]] 38% (8) · [[Kalista]] 57% (7) · [[Zeri]] 71% (7) · [[Jhin]] 50% (6) · [[Draven]] 60% (5) · [[Corki]] 50% (4) · [[Tristana]] 75% (4)
+**Face à (même poste)** : [[Yunara]] 64% (11) · [[Kai'Sa]] 22% (9) · [[Ezreal]] 25% (8) · [[Aphelios]] 38% (8) · [[Kalista]] 57% (7) · [[Zeri]] 71% (7) · [[Jhin]] 50% (6) · [[Draven]] 60% (5)

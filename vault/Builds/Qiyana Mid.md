@@ -38,4 +38,4 @@ Champion : [[Qiyana]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Serylda's Grudge]] si ≥ 3 AP ennemis : vs magic damage, 17 parties, 53% V, ×1.7 plus souvent
 - [[Mercury's Treads]] si ≥ 2 tanks ennemis : vs tanks, 13 parties, 69% V
 
-**Face à (même poste)** : [[Akali]] 57% (7) · [[Locke]] 50% (6) · [[Ahri]] 50% (6) · [[Akshan]] 80% (5) · [[Yone]] 40% (5) · [[Taliyah]] 50% (4) · [[Syndra]] 100% (4) · [[Fizz]] 100% (3) · [[Orianna]] 67% (3) · [[Twisted Fate]] 33% (3)
+**Face à (même poste)** : [[Akali]] 57% (7) · [[Locke]] 50% (6) · [[Ahri]] 50% (6) · [[Akshan]] 80% (5) · [[Yone]] 40% (5)

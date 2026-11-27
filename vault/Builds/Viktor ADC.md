@@ -39,4 +39,4 @@ Champion : [[Viktor]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 - [[Hextech Rocketbelt]] si ≥ 3 AD ennemis : vs physical damage, 12 parties, 50% V, ×1.7 plus souvent
 - [[Ionian Boots of Lucidity]] si ≥ 3 AP ennemis : vs magic damage, 12 parties, 33% V
 
-**Face à (même poste)** : [[Jhin]] 67% (9) · [[Kai'Sa]] 38% (8) · [[Ezreal]] 33% (6) · [[Kalista]] 20% (5) · [[Karthus]] 40% (5) · [[Yunara]] 50% (4) · [[Aphelios]] 50% (4) · [[Zeri]] 67% (3) · [[Aurelion Sol]] 0% (3)
+**Face à (même poste)** : [[Jhin]] 67% (9) · [[Kai'Sa]] 38% (8) · [[Ezreal]] 33% (6) · [[Kalista]] 20% (5) · [[Karthus]] 40% (5)

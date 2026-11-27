@@ -41,4 +41,4 @@ Champion : [[Nasus]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 2 healers ennemis : Anti-heal, 9 parties, 56% V
 - [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 29 parties, 41% V
 
-**Face à (même poste)** : [[Irelia]] 29% (7) · [[Jayce]] 17% (6) · [[Gnar]] 40% (5) · [[Renekton]] 40% (5) · [[Olaf]] 60% (5) · [[Akali]] 50% (4) · [[Aatrox]] 0% (4) · [[Heimerdinger]] 75% (4) · [[Singed]] 67% (3) · [[Garen]] 33% (3)
+**Face à (même poste)** : [[Irelia]] 29% (7) · [[Jayce]] 17% (6) · [[Gnar]] 40% (5) · [[Renekton]] 40% (5) · [[Olaf]] 60% (5)

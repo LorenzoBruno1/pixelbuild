@@ -39,4 +39,4 @@ Champion : [[Ekko]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Nashor's Tooth]] si ≥ 2 tanks ennemis : vs tanks, 28 parties, 46% V, ×1.6 plus souvent, **acheté en 1er**
 - [[Mercury's Treads]] si ≥ 2 tanks ennemis : vs tanks, 12 parties, 50% V
 
-**Face à (même poste)** : [[Lee Sin]] 43% (7) · [[Graves]] 60% (5) · [[Talon]] 20% (5) · [[Qiyana]] 75% (4) · [[Nidalee]] 50% (4) · [[Jarvan IV]] 75% (4) · [[Kha'Zix]] 50% (4) · [[Sylas]] 75% (4) · [[Hecarim]] 50% (4) · [[Rengar]] 67% (3)
+**Face à (même poste)** : [[Lee Sin]] 43% (7) · [[Graves]] 60% (5) · [[Talon]] 20% (5)

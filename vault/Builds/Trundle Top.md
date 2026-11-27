@@ -39,5 +39,3 @@ Champion : [[Trundle]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Blade of The Ruined King]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 56% V, ×2.1 plus souvent
 - [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 19 parties, 53% V
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 21 parties, 57% V
-
-**Face à (même poste)** : [[Garen]] 25% (4) · [[Dr. Mundo]] 33% (3) · [[Tryndamere]] 100% (3) · [[Irelia]] 67% (3) · [[Olaf]] 67% (3)

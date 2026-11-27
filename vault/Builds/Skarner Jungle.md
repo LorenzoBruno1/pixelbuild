@@ -39,4 +39,4 @@ Champion : [[Skarner]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 18 parties, 56% V
 - [[Mercury's Treads]] si ≥ 2 tanks ennemis : vs tanks, 21 parties, 52% V
 
-**Face à (même poste)** : [[Lee Sin]] 14% (14) · [[Qiyana]] 25% (4) · [[Graves]] 75% (4) · [[Rengar]] 50% (4) · [[Master Yi]] 67% (3) · [[Rammus]] 67% (3) · [[Jayce]] 0% (3) · [[Kha'Zix]] 67% (3) · [[Sylas]] 67% (3) · [[Naafiri]] 67% (3)
+**Face à (même poste)** : [[Lee Sin]] 14% (14)

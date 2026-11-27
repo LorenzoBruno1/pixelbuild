@@ -36,5 +36,3 @@ Champion : [[LeBlanc]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Shadowflame]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 22% V, ×1.6 plus souvent
-
-**Face à (même poste)** : [[Nautilus]] 33% (3) · [[Bard]] 67% (3)

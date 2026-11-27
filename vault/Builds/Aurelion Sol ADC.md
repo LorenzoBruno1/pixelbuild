@@ -39,4 +39,4 @@ Champion : [[Aurelion Sol]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 - [[Zhonya's Hourglass]] si ≥ 3 AD ennemis : vs physical damage, 10 parties, 100% V, ×1.8 plus souvent
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 88% V
 
-**Face à (même poste)** : [[Jhin]] 60% (10) · [[Corki]] 29% (7) · [[Yunara]] 83% (6) · [[Ezreal]] 75% (4) · [[Aphelios]] 50% (4) · [[Kai'Sa]] 100% (4) · [[Zeri]] 0% (3) · [[Viktor]] 100% (3) · [[Tristana]] 67% (3)
+**Face à (même poste)** : [[Jhin]] 60% (10) · [[Corki]] 29% (7) · [[Yunara]] 83% (6)

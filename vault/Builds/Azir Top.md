@@ -35,5 +35,3 @@ Champion : [[Azir]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Sorcerer's Shoes]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 67% V
 - [[Sorcerer's Shoes]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 75% V
-
-**Face à (même poste)** : [[Yone]] 67% (3) · [[Irelia]] 67% (3)

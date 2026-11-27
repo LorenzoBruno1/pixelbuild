@@ -38,4 +38,4 @@ Champion : [[Malzahar]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Zhonya's Hourglass]] si ≥ 3 AP ennemis : vs magic damage, 9 parties, 33% V, ×1.8 plus souvent
 - [[Malignance]] si ≥ 3 AD ennemis : vs physical damage, 10 parties, 40% V, ×1.6 plus souvent, **acheté en 1er**
 
-**Face à (même poste)** : [[Twisted Fate]] 43% (7) · [[LeBlanc]] 50% (6) · [[Zed]] 33% (6) · [[Yone]] 80% (5) · [[Vladimir]] 40% (5) · [[Lissandra]] 40% (5) · [[Akali]] 50% (4) · [[Fizz]] 100% (3) · [[Xerath]] 0% (3) · [[Kog'Maw]] 0% (3)
+**Face à (même poste)** : [[Twisted Fate]] 43% (7) · [[LeBlanc]] 50% (6) · [[Zed]] 33% (6) · [[Yone]] 80% (5) · [[Vladimir]] 40% (5) · [[Lissandra]] 40% (5)

@@ -40,4 +40,4 @@ Champion : [[Ivern]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Malignance]] si ≥ 3 AP ennemis : vs magic damage, 10 parties, 60% V, ×1.5 plus souvent, **acheté en 1er**
 - [[Staff of Flowing Water]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 38% V, ×1.5 plus souvent
 
-**Face à (même poste)** : [[Talon]] 44% (9) · [[Jarvan IV]] 50% (8) · [[Lee Sin]] 88% (8) · [[Taliyah]] 40% (5) · [[Qiyana]] 0% (4) · [[Graves]] 0% (3) · [[Ambessa]] 67% (3)
+**Face à (même poste)** : [[Talon]] 44% (9) · [[Jarvan IV]] 50% (8) · [[Lee Sin]] 88% (8) · [[Taliyah]] 40% (5)

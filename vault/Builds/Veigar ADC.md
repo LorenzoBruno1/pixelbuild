@@ -41,4 +41,4 @@ Champion : [[Veigar]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 - [[Ionian Boots of Lucidity]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 62% V
 - [[Sorcerer's Shoes]] si ≥ 2 healers ennemis : Anti-heal, 10 parties, 60% V
 
-**Face à (même poste)** : [[Jhin]] 60% (5) · [[Yunara]] 25% (4) · [[Kalista]] 100% (4) · [[Ezreal]] 33% (3)
+**Face à (même poste)** : [[Jhin]] 60% (5)

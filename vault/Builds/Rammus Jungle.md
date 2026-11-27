@@ -42,4 +42,4 @@ Champion : [[Rammus]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 31 parties, 61% V
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 22 parties, 50% V
 
-**Face à (même poste)** : [[Graves]] 62% (13) · [[Lee Sin]] 62% (8) · [[Diana]] 0% (4) · [[Skarner]] 33% (3) · [[Nunu & Willump]] 67% (3) · [[Master Yi]] 67% (3) · [[Jarvan IV]] 0% (3) · [[Karthus]] 0% (3) · [[Shaco]] 33% (3) · [[Zyra]] 33% (3)
+**Face à (même poste)** : [[Graves]] 62% (13) · [[Lee Sin]] 62% (8)

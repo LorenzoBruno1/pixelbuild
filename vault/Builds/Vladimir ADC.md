@@ -33,4 +33,4 @@ Champion : [[Vladimir]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 
 **Objets les plus achetés** : [[Stormsurge]] 85% (52% V) · [[Rabadon's Deathcap]] 67% (67% V) · [[Void Staff]] 26% (71% V) · [[Liandry's Torment]] 22% (50% V) · [[Riftmaker]] 18% (60% V) · [[Zhonya's Hourglass]] 18% (100% V) · [[Cryptbloom]] 15% (75% V) · [[Shadowflame]] 7% (50% V) · [[Hextech Rocketbelt]] 7% (100% V) · [[Banshee's Veil]] 4% (100% V) · [[Cosmic Drive]] 4% (100% V)
 
-**Face à (même poste)** : [[Jhin]] 0% (5) · [[Kai'Sa]] 100% (4) · [[Yunara]] 67% (3)
+**Face à (même poste)** : [[Jhin]] 0% (5)

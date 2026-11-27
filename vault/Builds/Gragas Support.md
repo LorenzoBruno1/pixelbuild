@@ -33,5 +33,3 @@ Champion : [[Gragas]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Ionian Boots of Lucidity]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 44% V
-
-**Face à (même poste)** : [[Alistar]] 67% (3) · [[Rell]] 0% (3)

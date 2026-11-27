@@ -1,0 +1,380 @@
+{
+ "patch": "16.23",
+ "patches": {
+  "16.23": 2892,
+  "16.19": 41,
+  "16.21": 782,
+  "16.17": 18,
+  "16.22": 2585,
+  "16.18": 26,
+  "16.20": 23
+ },
+ "champion": "Belveth",
+ "roles": {
+  "JUNGLE": {
+   "games": 120,
+   "winRate": 0.525,
+   "pickRate": 0.029,
+   "starter": [
+    {
+     "items": [
+      1102,
+      3340
+     ],
+     "games": 50,
+     "winRate": 0.58,
+     "share": 0.417
+    },
+    {
+     "items": [
+      1103,
+      3340
+     ],
+     "games": 13,
+     "winRate": 0.538,
+     "share": 0.108
+    },
+    {
+     "items": [
+      1103,
+      2003,
+      3340
+     ],
+     "games": 12,
+     "winRate": 0.417,
+     "share": 0.1
+    }
+   ],
+   "boots": [
+    {
+     "item": 3111,
+     "games": 46,
+     "winRate": 0.609,
+     "share": 0.383
+    },
+    {
+     "item": 3047,
+     "games": 41,
+     "winRate": 0.61,
+     "share": 0.342
+    },
+    {
+     "item": 3008,
+     "games": 3,
+     "winRate": 0.667,
+     "share": 0.025
+    },
+    {
+     "item": 3111,
+     "when": {
+      "enemyAP": 3
+     },
+     "reason": "vs magic damage",
+     "games": 29,
+     "winRate": 0.517,
+     "share": 0.242
+    },
+    {
+     "item": 3047,
+     "when": {
+      "enemyAD": 3
+     },
+     "reason": "vs physical damage",
+     "games": 26,
+     "winRate": 0.577,
+     "share": 0.217
+    },
+    {
+     "item": 3047,
+     "when": {
+      "enemyHealers": 2
+     },
+     "reason": "Anti-heal",
+     "games": 19,
+     "winRate": 0.579,
+     "share": 0.158
+    },
+    {
+     "item": 3047,
+     "when": {
+      "enemyAssassins": 2
+     },
+     "reason": "vs burst",
+     "games": 26,
+     "winRate": 0.654,
+     "share": 0.217
+    }
+   ],
+   "core": [
+    {
+     "items": [
+      6672,
+      3153,
+      6333
+     ],
+     "games": 35,
+     "winRate": 0.771,
+     "share": 0.292
+    },
+    {
+     "items": [
+      6672,
+      3124,
+      3153
+     ],
+     "games": 12,
+     "winRate": 0.583,
+     "share": 0.1
+    },
+    {
+     "items": [
+      6672,
+      6333,
+      6631
+     ],
+     "games": 5,
+     "winRate": 0.8,
+     "share": 0.042
+    }
+   ],
+   "firstItem": [
+    {
+     "item": 6672,
+     "games": 119,
+     "winRate": 0.529,
+     "share": 0.992
+    },
+    {
+     "item": 3032,
+     "games": 1,
+     "winRate": 0.0,
+     "share": 0.008
+    }
+   ],
+   "items": [
+    {
+     "item": 6672,
+     "games": 119,
+     "winRate": 0.529,
+     "share": 0.992
+    },
+    {
+     "item": 3153,
+     "games": 77,
+     "winRate": 0.61,
+     "share": 0.642
+    },
+    {
+     "item": 6333,
+     "games": 56,
+     "winRate": 0.714,
+     "share": 0.467
+    },
+    {
+     "item": 3302,
+     "games": 26,
+     "winRate": 0.692,
+     "share": 0.217
+    },
+    {
+     "item": 3124,
+     "games": 24,
+     "winRate": 0.458,
+     "share": 0.2
+    },
+    {
+     "item": 3091,
+     "games": 15,
+     "winRate": 0.8,
+     "share": 0.125
+    },
+    {
+     "item": 6631,
+     "games": 10,
+     "winRate": 0.5,
+     "share": 0.083
+    },
+    {
+     "item": 3026,
+     "games": 9,
+     "winRate": 0.778,
+     "share": 0.075
+    },
+    {
+     "item": 6665,
+     "games": 8,
+     "winRate": 0.625,
+     "share": 0.067
+    },
+    {
+     "item": 3143,
+     "games": 6,
+     "winRate": 0.5,
+     "share": 0.05
+    },
+    {
+     "item": 3036,
+     "games": 4,
+     "winRate": 0.5,
+     "share": 0.033
+    },
+    {
+     "item": 3032,
+     "games": 3,
+     "winRate": 0.0,
+     "share": 0.025
+    }
+   ],
+   "situational": [
+    {
+     "item": 3302,
+     "when": {
+      "enemyTanks": 2
+     },
+     "reason": "vs tanks",
+     "games": 17,
+     "winRate": 0.588,
+     "deltaWinRate": 0.115,
+     "rush": false,
+     "lift": 2.2
+    },
+    {
+     "item": 3091,
+     "when": {
+      "enemyAP": 3
+     },
+     "reason": "vs magic damage",
+     "games": 9,
+     "winRate": 0.778,
+     "deltaWinRate": 0.349,
+     "rush": false,
+     "lift": 2.0
+    },
+    {
+     "item": 3124,
+     "when": {
+      "enemyAP": 3
+     },
+     "reason": "vs magic damage",
+     "games": 14,
+     "winRate": 0.214,
+     "deltaWinRate": -0.38,
+     "rush": false,
+     "lift": 1.9
+    }
+   ],
+   "runes": [
+    {
+     "primary": 8000,
+     "keystone": 8005,
+     "perks": [
+      9111,
+      9104,
+      8014
+     ],
+     "secondary": 8300,
+     "perks2": [
+      8321,
+      8313
+     ],
+     "shards": [
+      5008,
+      5008,
+      5011
+     ],
+     "games": 44,
+     "winRate": 0.614,
+     "share": 0.367
+    },
+    {
+     "primary": 8000,
+     "keystone": 8008,
+     "perks": [
+      9111,
+      9104,
+      8014
+     ],
+     "secondary": 8300,
+     "perks2": [
+      8321,
+      8313
+     ],
+     "shards": [
+      5008,
+      5008,
+      5011
+     ],
+     "games": 10,
+     "winRate": 0.3,
+     "share": 0.083
+    }
+   ],
+   "skillOrder": [
+    {
+     "priority": "Q>E>W",
+     "order": "QEWQQRQEQEEREWWWRW",
+     "games": 120,
+     "winRate": 0.525,
+     "share": 1.0
+    }
+   ],
+   "spells": [
+    {
+     "spells": [
+      4,
+      11
+     ],
+     "games": 119,
+     "winRate": 0.529,
+     "share": 0.992
+    },
+    {
+     "spells": [
+      3,
+      11
+     ],
+     "games": 1,
+     "winRate": 0.0,
+     "share": 0.008
+    }
+   ],
+   "vs": {
+    "246": {
+     "games": 9,
+     "winRate": 0.333,
+     "note": "vs Qiyana: 33% win rate over 9 high-elo games"
+    },
+    "76": {
+     "games": 8,
+     "winRate": 0.375,
+     "note": "vs Nidalee: 38% win rate over 8 high-elo games"
+    },
+    "163": {
+     "games": 6,
+     "winRate": 0.833,
+     "note": "vs Taliyah: 83% win rate over 6 high-elo games"
+    },
+    "59": {
+     "games": 6,
+     "winRate": 0.167,
+     "note": "vs Jarvan IV: 17% win rate over 6 high-elo games"
+    },
+    "203": {
+     "games": 6,
+     "winRate": 0.333,
+     "note": "vs Kindred: 33% win rate over 6 high-elo games"
+    },
+    "91": {
+     "games": 5,
+     "winRate": 0.6,
+     "note": "vs Talon: 60% win rate over 5 high-elo games"
+    },
+    "64": {
+     "games": 5,
+     "winRate": 0.6,
+     "note": "vs Lee Sin: 60% win rate over 5 high-elo games"
+    }
+   }
+  }
+ }
+}

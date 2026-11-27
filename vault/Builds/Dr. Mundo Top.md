@@ -40,4 +40,4 @@ Champion : [[Dr. Mundo]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Dead Man's Plate]] si ≥ 3 AD ennemis : vs physical damage, 20 parties, 65% V, ×1.6 plus souvent
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 28 parties, 50% V
 
-**Face à (même poste)** : [[Jayce]] 50% (8) · [[Renekton]] 43% (7) · [[Malphite]] 0% (6) · [[Aatrox]] 40% (5) · [[Gwen]] 80% (5) · [[Shen]] 40% (5) · [[Sion]] 25% (4) · [[Yone]] 75% (4) · [[Urgot]] 100% (4) · [[Jax]] 50% (4)
+**Face à (même poste)** : [[Jayce]] 50% (8) · [[Renekton]] 43% (7) · [[Malphite]] 0% (6) · [[Aatrox]] 40% (5) · [[Gwen]] 80% (5) · [[Shen]] 40% (5)

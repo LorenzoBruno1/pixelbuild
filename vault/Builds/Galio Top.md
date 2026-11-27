@@ -37,5 +37,3 @@ Champion : [[Galio]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 9 parties, 22% V
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 33% V
-
-**Face à (même poste)** : [[Yone]] 0% (4) · [[Akali]] 75% (4) · [[Rumble]] 50% (4)

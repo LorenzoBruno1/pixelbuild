@@ -35,4 +35,4 @@ Champion : [[Elise]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Rabadon's Deathcap]] si ≥ 2 tanks ennemis : vs tanks, 23 parties, 70% V, ×1.7 plus souvent
 
-**Face à (même poste)** : [[Lee Sin]] 50% (10) · [[Jarvan IV]] 43% (7) · [[Qiyana]] 43% (7) · [[Wukong]] 50% (6) · [[Vi]] 60% (5) · [[Graves]] 80% (5) · [[Kha'Zix]] 50% (4) · [[Rengar]] 75% (4) · [[Naafiri]] 75% (4) · [[Bel'Veth]] 33% (3)
+**Face à (même poste)** : [[Lee Sin]] 50% (10) · [[Jarvan IV]] 43% (7) · [[Qiyana]] 43% (7) · [[Wukong]] 50% (6) · [[Vi]] 60% (5) · [[Graves]] 80% (5)

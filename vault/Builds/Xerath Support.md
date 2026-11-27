@@ -32,5 +32,3 @@ Champion : [[Xerath]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 | Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Adaptive Force, Adaptive Force, Health Scaling | 5 | 18% | 60% |
 
 **Objets les plus achetés** : [[Luden's Echo]] 96% (31% V) · [[Horizon Focus]] 33% (33% V) · [[Shadowflame]] 26% (57% V) · [[Stormsurge]] 18% (40% V) · [[Rabadon's Deathcap]] 4% (100% V) · [[Zhonya's Hourglass]] 4% (0% V) · [[Blackfire Torch]] 4% (100% V) · [[Liandry's Torment]] 4% (100% V) · [[Morellonomicon]] 4% (0% V)
-
-**Face à (même poste)** : [[Nami]] 0% (3) · [[Lulu]] 0% (3) · [[Tahm Kench]] 100% (3)

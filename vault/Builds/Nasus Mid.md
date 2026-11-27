@@ -40,4 +40,4 @@ Champion : [[Nasus]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Spirit Visage]] si ≥ 3 AP ennemis : vs magic damage, 10 parties, 40% V, ×1.7 plus souvent
 - [[Trinity Force]] si ≥ 3 AD ennemis : vs physical damage, 21 parties, 48% V, ×1.5 plus souvent, **acheté en 1er**
 
-**Face à (même poste)** : [[Kassadin]] 80% (5) · [[Akali]] 50% (4) · [[Ekko]] 33% (3) · [[Syndra]] 67% (3)
+**Face à (même poste)** : [[Kassadin]] 80% (5)

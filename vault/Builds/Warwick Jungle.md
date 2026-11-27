@@ -38,5 +38,3 @@ Champion : [[Warwick]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Blade of The Ruined King]] si ≥ 2 tanks ennemis : vs tanks, 14 parties, 36% V, ×2.6 plus souvent
 - [[Stridebreaker]] si ≥ 2 tanks ennemis : vs tanks, 10 parties, 50% V, ×1.8 plus souvent, **acheté en 1er**
 - [[Mercury's Treads]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 62% V
-
-**Face à (même poste)** : [[Ekko]] 67% (3) · [[Lee Sin]] 33% (3)

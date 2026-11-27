@@ -42,4 +42,4 @@ Champion : [[Rek'Sai]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 27 parties, 59% V
 - [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 8 parties, 25% V
 
-**Face à (même poste)** : [[Lee Sin]] 61% (18) · [[Jarvan IV]] 38% (8) · [[Naafiri]] 43% (7) · [[Kha'Zix]] 50% (6) · [[Rengar]] 20% (5) · [[Nidalee]] 40% (5) · [[Taliyah]] 60% (5) · [[Graves]] 20% (5) · [[Cho'Gath]] 50% (4) · [[Bel'Veth]] 75% (4)
+**Face à (même poste)** : [[Lee Sin]] 61% (18) · [[Jarvan IV]] 38% (8) · [[Naafiri]] 43% (7) · [[Kha'Zix]] 50% (6) · [[Rengar]] 20% (5) · [[Nidalee]] 40% (5) · [[Taliyah]] 60% (5) · [[Graves]] 20% (5)

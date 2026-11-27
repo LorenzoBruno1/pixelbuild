@@ -36,4 +36,4 @@ Champion : [[Samira]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 13 parties, 46% V
 
-**Face à (même poste)** : [[Jhin]] 65% (17) · [[Ezreal]] 64% (11) · [[Kai'Sa]] 30% (10) · [[Jinx]] 67% (6) · [[Corki]] 60% (5) · [[Aphelios]] 60% (5) · [[Nilah]] 50% (4) · [[Yunara]] 75% (4) · [[Swain]] 25% (4) · [[Lucian]] 0% (4)
+**Face à (même poste)** : [[Jhin]] 65% (17) · [[Ezreal]] 64% (11) · [[Kai'Sa]] 30% (10) · [[Jinx]] 67% (6) · [[Corki]] 60% (5) · [[Aphelios]] 60% (5)

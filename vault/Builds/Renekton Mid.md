@@ -33,5 +33,3 @@ Champion : [[Renekton]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 | Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Last Stand]] / [[Second Wind]] · [[Overgrowth]] · Adaptive Force, Adaptive Force, Health | 1 | 9% | 0% |
 
 **Objets les plus achetés** : [[Eclipse]] 55% (67% V) · [[Death's Dance]] 46% (100% V) · [[Black Cleaver]] 27% (0% V) · [[Stridebreaker]] 27% (67% V) · [[Spear of Shojin]] 18% (100% V) · [[Sterak's Gage]] 18% (100% V) · [[Hubris]] 18% (50% V) · [[Axiom Arc]] 18% (50% V) · [[Zeke's Convergence]] 9% (0% V) · [[Endless Hunger]] 9% (100% V)
-
-**Face à (même poste)** : [[Yasuo]] 50% (4)

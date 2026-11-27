@@ -37,4 +37,4 @@ Champion : [[Neeko]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 - [[Frozen Heart]] si ≥ 3 AD ennemis : vs physical damage, 13 parties, 54% V, ×2.1 plus souvent
 - [[Frozen Heart]] si ≥ 2 assassins ennemis : vs burst, 14 parties, 43% V, ×1.8 plus souvent
 
-**Face à (même poste)** : [[Nautilus]] 82% (11) · [[Alistar]] 20% (10) · [[Lulu]] 71% (7) · [[Rakan]] 43% (7) · [[Karma]] 29% (7) · [[Pyke]] 60% (5) · [[Pantheon]] 40% (5) · [[Bard]] 100% (4) · [[Janna]] 100% (4) · [[Renata Glasc]] 25% (4)
+**Face à (même poste)** : [[Nautilus]] 82% (11) · [[Alistar]] 20% (10) · [[Lulu]] 71% (7) · [[Rakan]] 43% (7) · [[Karma]] 29% (7) · [[Pyke]] 60% (5) · [[Pantheon]] 40% (5)

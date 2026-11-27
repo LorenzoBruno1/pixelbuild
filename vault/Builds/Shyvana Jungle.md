@@ -37,4 +37,4 @@ Champion : [[Shyvana]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 31 parties, 52% V
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 28 parties, 46% V
 
-**Face à (même poste)** : [[Qiyana]] 22% (9) · [[Hecarim]] 38% (8) · [[Graves]] 67% (6) · [[Lee Sin]] 40% (5) · [[Lillia]] 50% (4) · [[Kayn]] 50% (4) · [[Jarvan IV]] 25% (4) · [[Nidalee]] 25% (4) · [[Cho'Gath]] 67% (3) · [[Viego]] 33% (3)
+**Face à (même poste)** : [[Qiyana]] 22% (9) · [[Hecarim]] 38% (8) · [[Graves]] 67% (6) · [[Lee Sin]] 40% (5)

@@ -2,8 +2,8 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { recommend, profileOf, type ChampInfo, type ChampionBuild } from "./recommend.ts";
 import dd from "../data/ddragon.json" with { type: "json" };
-import kaisa from "../data/builds/Kaisa.json" with { type: "json" };
-import ahri from "../data/builds/Ahri.json" with { type: "json" };
+import kaisa from "./fixtures/Kaisa.json" with { type: "json" };
+import ahri from "./fixtures/Ahri.json" with { type: "json" };
 
 const byId = Object.fromEntries(Object.entries(dd.champions).map(([key, c]) => [c.id, { key, ...c }])) as Record<string, ChampInfo>;
 const team = (...ids: string[]) => ids.map((id) => byId[id]);

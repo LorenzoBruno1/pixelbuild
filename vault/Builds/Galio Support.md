@@ -41,4 +41,4 @@ Champion : [[Galio]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 15 parties, 60% V
 - [[Mercury's Treads]] si ≥ 2 healers ennemis : Anti-heal, 8 parties, 50% V
 
-**Face à (même poste)** : [[Alistar]] 33% (6) · [[Nautilus]] 40% (5) · [[Senna]] 50% (4) · [[Seraphine]] 67% (3) · [[Thresh]] 100% (3)
+**Face à (même poste)** : [[Alistar]] 33% (6) · [[Nautilus]] 40% (5)

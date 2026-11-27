@@ -31,5 +31,3 @@ Champion : [[Shen]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 | Runes : [[Guardian]] · [[Shield Bash]] · [[Conditioning]] · [[Overgrowth]] / [[Axiom Arcanist]] · [[Transcendence]] · Ability Haste, Health Scaling, Health | 2 | 17% | 50% |
 
 **Objets les plus achetés** : [[Protoplasm Harness]] 75% (44% V) · [[Dusk and Dawn]] 33% (75% V) · [[Titanic Hydra]] 25% (67% V) · [[Unending Despair]] 25% (67% V) · [[Knight's Vow]] 17% (50% V) · [[Zeke's Convergence]] 8% (100% V) · [[Heartsteel]] 8% (100% V) · [[Abyssal Mask]] 8% (100% V) · [[Bandlepipes]] 8% (100% V) · [[Sunfire Aegis]] 8% (0% V) · [[Frozen Heart]] 8% (100% V)
-
-**Face à (même poste)** : [[Nidalee]] 33% (3)

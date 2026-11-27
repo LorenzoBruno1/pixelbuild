@@ -42,4 +42,4 @@ Champion : [[Vel'Koz]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 - [[Sorcerer's Shoes]] si ≥ 2 healers ennemis : Anti-heal, 10 parties, 70% V
 - [[Boots of Swiftness]] si ≥ 3 AP ennemis : vs magic damage, 12 parties, 17% V
 
-**Face à (même poste)** : [[Kai'Sa]] 62% (8) · [[Yunara]] 50% (8) · [[Jhin]] 57% (7) · [[Caitlyn]] 40% (5) · [[Xayah]] 60% (5) · [[Ezreal]] 40% (5) · [[Sivir]] 25% (4)
+**Face à (même poste)** : [[Kai'Sa]] 62% (8) · [[Yunara]] 50% (8) · [[Jhin]] 57% (7) · [[Caitlyn]] 40% (5) · [[Xayah]] 60% (5) · [[Ezreal]] 40% (5)

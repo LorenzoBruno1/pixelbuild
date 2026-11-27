@@ -33,5 +33,3 @@ Champion : [[Katarina]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 | Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Triumph]] · [[Coup de Grace]] · Adaptive Force, Adaptive Force, Health Scaling | 1 | 9% | 0% |
 
 **Objets les plus achetés** : [[Kraken Slayer]] 36% (75% V) · [[Terminus]] 36% (75% V) · [[Nashor's Tooth]] 36% (25% V) · [[Shadowflame]] 36% (25% V) · [[Rabadon's Deathcap]] 27% (33% V) · [[Titanic Hydra]] 18% (50% V) · [[Hextech Gunblade]] 18% (50% V) · [[Death's Dance]] 18% (50% V) · [[Lich Bane]] 18% (50% V) · [[Void Staff]] 18% (50% V) · [[Stridebreaker]] 9% (100% V) · [[Blade of The Ruined King]] 9% (100% V)
-
-**Face à (même poste)** : [[Renekton]] 0% (3)

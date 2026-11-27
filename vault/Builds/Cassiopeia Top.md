@@ -32,5 +32,3 @@ Champion : [[Cassiopeia]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 | Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Coup de Grace]] · [[Presence of Mind]] · Adaptive Force, Adaptive Force, Health Scaling | 3 | 8% | 67% |
 
 **Objets les plus achetés** : [[Archangel's Staff]] 62% (58% V) · [[Rod of Ages]] 62% (50% V) · [[Rylai's Crystal Scepter]] 51% (45% V) · [[Bloodletter's Curse]] 23% (22% V) · [[Liandry's Torment]] 18% (57% V) · [[Zhonya's Hourglass]] 15% (50% V) · [[Rabadon's Deathcap]] 8% (33% V) · [[Riftmaker]] 5% (50% V) · [[Blackfire Torch]] 5% (0% V) · [[Morellonomicon]] 3% (0% V) · [[Actualizer]] 3% (0% V)
-
-**Face à (même poste)** : [[Akali]] 50% (4) · [[Ornn]] 33% (3) · [[Olaf]] 67% (3)

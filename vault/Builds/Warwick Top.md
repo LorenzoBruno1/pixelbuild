@@ -44,4 +44,4 @@ Champion : [[Warwick]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 2 healers ennemis : Anti-heal, 9 parties, 44% V
 - [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 50% V
 
-**Face à (même poste)** : [[Ambessa]] 62% (8) · [[Garen]] 12% (8) · [[K'Sante]] 29% (7) · [[Darius]] 33% (6) · [[Shen]] 33% (6) · [[Olaf]] 20% (5) · [[Yorick]] 75% (4) · [[Jax]] 25% (4) · [[Jayce]] 75% (4) · [[Renekton]] 50% (4)
+**Face à (même poste)** : [[Ambessa]] 62% (8) · [[Garen]] 12% (8) · [[K'Sante]] 29% (7) · [[Darius]] 33% (6) · [[Shen]] 33% (6) · [[Olaf]] 20% (5)

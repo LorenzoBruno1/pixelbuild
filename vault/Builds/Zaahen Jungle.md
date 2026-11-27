@@ -37,5 +37,3 @@ Champion : [[Zaahen]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Stridebreaker]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 50% V, ×1.8 plus souvent
 - [[Plated Steelcaps]] si ≥ 2 healers ennemis : Anti-heal, 8 parties, 50% V
 - [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 11 parties, 46% V
-
-**Face à (même poste)** : [[Elise]] 33% (3) · [[Wukong]] 100% (3) · [[Qiyana]] 33% (3)

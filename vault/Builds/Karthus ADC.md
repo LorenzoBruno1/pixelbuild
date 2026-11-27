@@ -38,4 +38,4 @@ Champion : [[Karthus]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 - [[Void Staff]] si ≥ 3 AD ennemis : vs physical damage, 11 parties, 73% V, ×1.8 plus souvent
 - [[Liandry's Torment]] si ≥ 2 healers ennemis : Anti-heal, 16 parties, 56% V, ×1.5 plus souvent
 
-**Face à (même poste)** : [[Jhin]] 78% (9) · [[Yunara]] 43% (7) · [[Sivir]] 57% (7) · [[Ezreal]] 83% (6) · [[Viktor]] 60% (5) · [[Corki]] 40% (5) · [[Kai'Sa]] 50% (4) · [[Miss Fortune]] 100% (4) · [[Ashe]] 50% (4) · [[Lucian]] 25% (4)
+**Face à (même poste)** : [[Jhin]] 78% (9) · [[Yunara]] 43% (7) · [[Sivir]] 57% (7) · [[Ezreal]] 83% (6) · [[Viktor]] 60% (5) · [[Corki]] 40% (5)

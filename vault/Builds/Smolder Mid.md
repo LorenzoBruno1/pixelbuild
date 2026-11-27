@@ -33,5 +33,3 @@ Champion : [[Smolder]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 | Runes : [[Deathfire Touch]] · [[Nimbus Cloak]] · [[Celerity]] · [[Gathering Storm]] / [[Cosmic Insight]] · [[Magical Footwear]] · Adaptive Force, Move Speed, Health Scaling | 2 | 18% | 100% |
 
 **Objets les plus achetés** : [[Essence Reaver]] 82% (67% V) · [[Spear of Shojin]] 46% (80% V) · [[Rapid Firecannon]] 46% (20% V) · [[Infinity Edge]] 27% (0% V) · [[Black Cleaver]] 27% (67% V) · [[Lord Dominik's Regards]] 18% (50% V) · [[Endless Hunger]] 9% (100% V) · [[Hexoptics C44]] 9% (0% V) · [[Guardian Angel]] 9% (0% V) · [[Zhonya's Hourglass]] 9% (0% V) · [[Maw of Malmortius]] 9% (100% V) · [[Chempunk Chainsword]] 9% (100% V)
-
-**Face à (même poste)** : [[Yone]] 33% (3)

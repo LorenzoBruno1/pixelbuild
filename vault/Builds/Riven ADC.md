@@ -37,4 +37,4 @@ Champion : [[Riven]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Mercury's Treads]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 75% V
 
-**Face à (même poste)** : [[Jhin]] 43% (7) · [[Kai'Sa]] 71% (7) · [[Zeri]] 67% (6) · [[Ezreal]] 100% (5) · [[Yunara]] 100% (3) · [[Sivir]] 33% (3) · [[Syndra]] 33% (3) · [[Kog'Maw]] 100% (3)
+**Face à (même poste)** : [[Jhin]] 43% (7) · [[Kai'Sa]] 71% (7) · [[Zeri]] 67% (6) · [[Ezreal]] 100% (5)

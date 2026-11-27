@@ -37,5 +37,3 @@ Champion : [[Sion]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Hollow Radiance]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 50% V, ×1.7 plus souvent, **acheté en 1er**
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 50% V
-
-**Face à (même poste)** : [[Ahri]] 50% (4) · [[Yasuo]] 25% (4)

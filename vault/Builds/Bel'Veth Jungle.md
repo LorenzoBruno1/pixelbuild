@@ -41,4 +41,4 @@ Champion : [[Bel'Veth]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 2 healers ennemis : Anti-heal, 19 parties, 58% V
 - [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 26 parties, 65% V
 
-**Face à (même poste)** : [[Qiyana]] 33% (9) · [[Nidalee]] 38% (8) · [[Taliyah]] 83% (6) · [[Jarvan IV]] 17% (6) · [[Kindred]] 33% (6) · [[Talon]] 60% (5) · [[Lee Sin]] 60% (5) · [[Viego]] 50% (4) · [[Rek'Sai]] 25% (4) · [[Shaco]] 50% (4)
+**Face à (même poste)** : [[Qiyana]] 33% (9) · [[Nidalee]] 38% (8) · [[Taliyah]] 83% (6) · [[Jarvan IV]] 17% (6) · [[Kindred]] 33% (6) · [[Talon]] 60% (5) · [[Lee Sin]] 60% (5)

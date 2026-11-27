@@ -40,4 +40,4 @@ Champion : [[Gwen]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 2 healers ennemis : Anti-heal, 20 parties, 40% V
 - [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 25 parties, 40% V
 
-**Face à (même poste)** : [[Yorick]] 71% (7) · [[Ambessa]] 29% (7) · [[Ornn]] 40% (5) · [[Yone]] 40% (5) · [[Dr. Mundo]] 20% (5) · [[Jax]] 25% (4) · [[Renekton]] 75% (4) · [[K'Sante]] 50% (4) · [[Sion]] 75% (4) · [[Jayce]] 25% (4)
+**Face à (même poste)** : [[Yorick]] 71% (7) · [[Ambessa]] 29% (7) · [[Ornn]] 40% (5) · [[Yone]] 40% (5) · [[Dr. Mundo]] 20% (5)

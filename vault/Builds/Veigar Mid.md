@@ -44,4 +44,4 @@ Champion : [[Veigar]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Sorcerer's Shoes]] si ≥ 2 healers ennemis : Anti-heal, 8 parties, 38% V
 - [[Ionian Boots of Lucidity]] si ≥ 2 assassins ennemis : vs burst, 15 parties, 47% V
 
-**Face à (même poste)** : [[Viktor]] 50% (8) · [[Ahri]] 80% (5) · [[Lissandra]] 60% (5) · [[Locke]] 0% (3) · [[Twisted Fate]] 33% (3) · [[Kassadin]] 33% (3) · [[Syndra]] 33% (3)
+**Face à (même poste)** : [[Viktor]] 50% (8) · [[Ahri]] 80% (5) · [[Lissandra]] 60% (5)

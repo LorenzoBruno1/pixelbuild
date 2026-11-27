@@ -38,4 +38,4 @@ Champion : [[Heimerdinger]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Liandry's Torment]] si ≥ 2 tanks ennemis : vs tanks, 23 parties, 35% V, ×1.6 plus souvent, **acheté en 1er**
 - [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 13 parties, 54% V, ×1.6 plus souvent
 
-**Face à (même poste)** : [[Irelia]] 29% (7) · [[K'Sante]] 40% (5) · [[Kennen]] 20% (5) · [[Jayce]] 50% (4) · [[Nasus]] 25% (4) · [[Akali]] 33% (3) · [[Syndra]] 67% (3) · [[Cho'Gath]] 33% (3) · [[Olaf]] 100% (3)
+**Face à (même poste)** : [[Irelia]] 29% (7) · [[K'Sante]] 40% (5) · [[Kennen]] 20% (5)

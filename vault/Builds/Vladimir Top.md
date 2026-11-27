@@ -40,4 +40,4 @@ Champion : [[Vladimir]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Sorcerer's Shoes]] si ≥ 3 AD ennemis : vs physical damage, 12 parties, 42% V
 - [[Sorcerer's Shoes]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 78% V
 
-**Face à (même poste)** : [[Garen]] 40% (5) · [[Ornn]] 100% (3) · [[Jayce]] 33% (3)
+**Face à (même poste)** : [[Garen]] 40% (5)

@@ -42,4 +42,4 @@ Champion : [[Garen]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Boots of Swiftness]] si ≥ 3 AP ennemis : vs magic damage, 18 parties, 56% V
 - [[Boots of Swiftness]] si ≥ 2 healers ennemis : Anti-heal, 16 parties, 56% V
 
-**Face à (même poste)** : [[Camille]] 30% (10) · [[Warwick]] 88% (8) · [[Darius]] 83% (6) · [[Kled]] 33% (6) · [[Malphite]] 40% (5) · [[Jax]] 40% (5) · [[Vladimir]] 60% (5) · [[Gnar]] 60% (5) · [[Trundle]] 75% (4) · [[Yorick]] 25% (4)
+**Face à (même poste)** : [[Camille]] 30% (10) · [[Warwick]] 88% (8) · [[Darius]] 83% (6) · [[Kled]] 33% (6) · [[Malphite]] 40% (5) · [[Jax]] 40% (5) · [[Vladimir]] 60% (5) · [[Gnar]] 60% (5)

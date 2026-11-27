@@ -39,5 +39,3 @@ Champion : [[Skarner]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Winter's Approach]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 62% V, ×1.6 plus souvent
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 67% V
 - [[Plated Steelcaps]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 62% V
-
-**Face à (même poste)** : [[Darius]] 67% (3)

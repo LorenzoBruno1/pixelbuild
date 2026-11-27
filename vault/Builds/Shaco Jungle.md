@@ -39,4 +39,4 @@ Champion : [[Shaco]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Lord Dominik's Regards]] si ≥ 2 tanks ennemis : vs tanks, 11 parties, 27% V, ×2.0 plus souvent
 - [[The Collector]] si ≥ 3 AP ennemis : vs magic damage, 11 parties, 46% V, ×1.5 plus souvent
 
-**Face à (même poste)** : [[Lee Sin]] 40% (10) · [[Graves]] 38% (8) · [[Nunu & Willump]] 20% (5) · [[Hecarim]] 60% (5) · [[Bel'Veth]] 50% (4) · [[Nidalee]] 50% (4) · [[Taliyah]] 50% (4) · [[Cho'Gath]] 67% (3) · [[Zyra]] 33% (3) · [[Jayce]] 67% (3)
+**Face à (même poste)** : [[Lee Sin]] 40% (10) · [[Graves]] 38% (8) · [[Nunu & Willump]] 20% (5) · [[Hecarim]] 60% (5)

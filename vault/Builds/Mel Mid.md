@@ -38,4 +38,4 @@ Champion : [[Mel]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Rabadon's Deathcap]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 56% V, ×2.8 plus souvent
 - [[Ionian Boots of Lucidity]] si ≥ 3 AP ennemis : vs magic damage, 14 parties, 64% V
 
-**Face à (même poste)** : [[Hwei]] 60% (5) · [[Syndra]] 50% (4) · [[Zoe]] 75% (4) · [[Akali]] 25% (4) · [[Ahri]] 50% (4)
+**Face à (même poste)** : [[Hwei]] 60% (5)

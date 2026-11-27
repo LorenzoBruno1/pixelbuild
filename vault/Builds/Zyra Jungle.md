@@ -32,4 +32,4 @@ Champion : [[Zyra]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
 **Objets les plus achetés** : [[Liandry's Torment]] 98% (54% V) · [[Shadowflame]] 52% (59% V) · [[Zhonya's Hourglass]] 38% (55% V) · [[Rylai's Crystal Scepter]] 16% (55% V) · [[Rabadon's Deathcap]] 9% (75% V) · [[Blackfire Torch]] 9% (55% V) · [[Void Staff]] 9% (36% V) · [[Cryptbloom]] 6% (38% V) · [[Bloodletter's Curse]] 6% (29% V) · [[Banshee's Veil]] 5% (100% V) · [[Imperial Mandate]] 3% (25% V) · [[Hextech Rocketbelt]] 2% (100% V)
 
-**Face à (même poste)** : [[Lee Sin]] 55% (11) · [[Taliyah]] 25% (8) · [[Nocturne]] 57% (7) · [[Nidalee]] 71% (7) · [[Fiddlesticks]] 50% (6) · [[Hecarim]] 67% (6) · [[Talon]] 60% (5) · [[Jayce]] 60% (5) · [[Graves]] 60% (5) · [[Kha'Zix]] 75% (4)
+**Face à (même poste)** : [[Lee Sin]] 55% (11) · [[Taliyah]] 25% (8) · [[Nocturne]] 57% (7) · [[Nidalee]] 71% (7) · [[Fiddlesticks]] 50% (6) · [[Hecarim]] 67% (6) · [[Talon]] 60% (5) · [[Jayce]] 60% (5) · [[Graves]] 60% (5)

@@ -46,4 +46,4 @@ Champion : [[Briar]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 - [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 26 parties, 58% V
 - [[Plated Steelcaps]] si ≥ 2 healers ennemis : Anti-heal, 18 parties, 50% V
 
-**Face à (même poste)** : [[Taliyah]] 50% (6) · [[Lee Sin]] 17% (6) · [[Cho'Gath]] 100% (5) · [[Graves]] 80% (5) · [[Naafiri]] 50% (4) · [[Bel'Veth]] 25% (4) · [[Udyr]] 100% (4) · [[Nidalee]] 33% (3) · [[Trundle]] 33% (3) · [[Diana]] 33% (3)
+**Face à (même poste)** : [[Taliyah]] 50% (6) · [[Lee Sin]] 17% (6) · [[Cho'Gath]] 100% (5) · [[Graves]] 80% (5)

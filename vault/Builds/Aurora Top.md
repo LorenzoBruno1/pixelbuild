@@ -32,5 +32,3 @@ Champion : [[Aurora]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 | Runes : [[Electrocute]] · [[Taste of Blood]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Transcendence]] · Attack Speed, Adaptive Force, Health Scaling | 4 | 9% | 25% |
 
 **Objets les plus achetés** : [[Stormsurge]] 62% (39% V) · [[Shadowflame]] 53% (38% V) · [[Rabadon's Deathcap]] 22% (40% V) · [[Void Staff]] 22% (30% V) · [[Liandry's Torment]] 20% (33% V) · [[Luden's Echo]] 16% (14% V) · [[Zhonya's Hourglass]] 16% (29% V) · [[Bloodletter's Curse]] 11% (40% V) · [[Hextech Rocketbelt]] 9% (50% V) · [[Blackfire Torch]] 9% (50% V) · [[Banshee's Veil]] 7% (33% V) · [[Cryptbloom]] 2% (0% V)
-
-**Face à (même poste)** : [[Renekton]] 67% (3) · [[Mordekaiser]] 0% (3)

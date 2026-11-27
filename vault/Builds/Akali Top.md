@@ -39,4 +39,4 @@ Champion : [[Akali]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Stormsurge]] si ≥ 2 tanks ennemis : vs tanks, 10 parties, 60% V, ×1.6 plus souvent
 - [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 75% V
 
-**Face à (même poste)** : [[Olaf]] 62% (8) · [[Jax]] 33% (6) · [[Ambessa]] 33% (6) · [[Jayce]] 50% (6) · [[Yone]] 67% (6) · [[Irelia]] 60% (5) · [[Gnar]] 50% (4) · [[Cassiopeia]] 50% (4) · [[Garen]] 75% (4) · [[Galio]] 25% (4)
+**Face à (même poste)** : [[Olaf]] 62% (8) · [[Jax]] 33% (6) · [[Ambessa]] 33% (6) · [[Jayce]] 50% (6) · [[Yone]] 67% (6) · [[Irelia]] 60% (5)

@@ -43,4 +43,4 @@ Champion : [[Ryze]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 - [[Ionian Boots of Lucidity]] si ≥ 2 assassins ennemis : vs burst, 12 parties, 33% V
 - [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 33% V
 
-**Face à (même poste)** : [[Ekko]] 75% (8) · [[Twisted Fate]] 50% (6) · [[Yone]] 50% (6) · [[Locke]] 33% (6) · [[Anivia]] 40% (5) · [[Ahri]] 40% (5) · [[Akali]] 60% (5) · [[Cassiopeia]] 25% (4) · [[Sylas]] 50% (4) · [[Viktor]] 50% (4)
+**Face à (même poste)** : [[Ekko]] 75% (8) · [[Twisted Fate]] 50% (6) · [[Yone]] 50% (6) · [[Locke]] 33% (6) · [[Anivia]] 40% (5) · [[Ahri]] 40% (5) · [[Akali]] 60% (5)

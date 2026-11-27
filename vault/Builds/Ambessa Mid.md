@@ -36,5 +36,3 @@ Champion : [[Ambessa]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
 - [[Eclipse]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 38% V, ×1.6 plus souvent, **acheté en 1er**
-
-**Face à (même poste)** : [[Galio]] 67% (3)

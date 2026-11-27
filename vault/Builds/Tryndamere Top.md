@@ -43,4 +43,4 @@ Champion : [[Tryndamere]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 - [[Phantom Dancer]] si ≥ 3 AP ennemis : vs magic damage, 13 parties, 54% V, ×1.5 plus souvent
 - [[Infinity Edge]] si ≥ 3 AP ennemis : vs magic damage, 10 parties, 60% V, ×1.5 plus souvent
 
-**Face à (même poste)** : [[Ambessa]] 50% (6) · [[Urgot]] 20% (5) · [[Jayce]] 60% (5) · [[Teemo]] 40% (5) · [[Malphite]] 25% (4) · [[K'Sante]] 50% (4) · [[Olaf]] 75% (4) · [[Warwick]] 0% (4) · [[Darius]] 50% (4) · [[Udyr]] 0% (3)
+**Face à (même poste)** : [[Ambessa]] 50% (6) · [[Urgot]] 20% (5) · [[Jayce]] 60% (5) · [[Teemo]] 40% (5)

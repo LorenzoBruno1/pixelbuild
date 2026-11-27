@@ -32,3 +32,15 @@ Statuts : 💡 idée · ✅ retenue · 🗓️ planifiée · ❌ abandonnée
   - base de données des joueurs et des parties, et rafraîchissement en tâche de fond (quotas Riot) ;
   - abonnement plus tard (offre gratuite obligatoire, voir [[Règles Riot]]).
 - **Stack retenue** : Next.js + TypeScript + Tailwind, hébergé sur Cloudflare (OpenNext). Score : Next.js 70 %, Astro 30 % pour un tracker, à cause des dashboards, des profils dynamiques et de l'authentification. Pubs dès le départ, avec des emplacements de taille réservée.
+
+## 💡 Profils d'adversaires tirés des vraies parties (soins, CC)
+- Noté le 2026-11-27 pendant la V1 UI. Data Dragon n'indique ni les soins ni le contrôle (CC) d'un champion : la V1 utilise une liste faite à la main (`HEALERS`, `HEAVY_CC` dans `web/lib/recommend.ts`).
+- **Idée** : calculer ces profils depuis match-v5 (`totalHeal`, `timeCCingOthers`, part de dégâts AD/AP par champion) et les livrer avec les builds. `recommend()` les lit au lieu des listes.
+
+## 💡 Cache partagé des appels Riot (Cloudflare KV ou Cache API)
+- V1 : cache en mémoire par instance de Worker (30 s pour la partie, 10 min pour les rangs). Suffit avec une clé de dev.
+- Avec du trafic réel, passer à un cache partagé pour qu'une même partie consultée par 10 joueurs ne coûte qu'un appel.
+
+## 💡 JS de l'accueil sous 80 Ko
+- Mesuré le 2026-11-27 : 141 Ko gzip, dont environ 120 Ko pour le runtime Next.js et React. Notre code pèse quelques Ko. L'objectif de 80 Ko n'est pas atteignable avec Next.js App Router.
+- Pistes si ça devient prioritaire : accueil en HTML statique avec un petit formulaire sans React (moins de 5 Ko), ou attendre que Cache Components fonctionne sur Cloudflare. Lighthouse donne déjà 100 en performance (LCP 0,9 s).

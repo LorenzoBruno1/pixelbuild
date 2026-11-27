@@ -74,6 +74,11 @@ La session données produira ces fichiers. En attendant, crée des **données fa
   }
 }
 ```
+- **Champs ajoutés par la session UI (2026-11-27), à produire aussi par la session données :**
+  - `situational[].rush` (booléen, optionnel) : à acheter avant le core quand la condition `when` est remplie (ex. Zhonya contre 2 assassins).
+  - `boots[].when` et `boots[].reason` (optionnels) : même format que pour les objets situationnels ; les bottes qui correspondent à la compo passent en tête.
+  - Clés possibles de `when` (seuil « au moins N adversaires ») : `enemyAD`, `enemyAP`, `enemyTanks`, `enemyAssassins`, `enemyHealers`, `enemyHeavyCC`. `reason` est court (« Anti-heal ») : le site ajoute lui-même le décompte et les noms (« Anti-heal: 3 enemy healers (Soraka, Aatrox, Vladimir) »).
+  - Rôle des champions : `web/data/roles.json` (nombre de parties par champion et par poste, tiré de `data/raw` par `web/scripts/role-priors.mjs`). À régénérer quand la collecte grossit.
 - Tous les nombres sont des ratios entre 0 et 1, ou des comptes.
 - Affiche toujours `games` : sous 30 parties, montre un badge « low sample ».
 - L'adaptation à la compo (quels objets situationnels mettre en avant, et la raison affichée) se calcule **côté serveur, dans une fonction pure et testée** : `recommend(build, myRole, enemies) → { picks, reasons }`. Elle s'appuie sur des tags de profil des adversaires (AD/AP, healers, tanks, assassins, CC lourd) dérivés de Data Dragon (`tags` et `info`). C'est cette fonction qui deviendra intelligente quand les vraies données arriveront.

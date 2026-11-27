@@ -1,0 +1,272 @@
+{
+  "patch": "16.23",
+  "champion": "Skarner",
+  "roles": {
+    "JUNGLE": {
+      "games": 640,
+      "winRate": 0.531,
+      "pickRate": 0.051,
+      "starter": [
+        {
+          "items": [
+            1103,
+            2003
+          ],
+          "games": 563,
+          "winRate": 0.53,
+          "share": 0.88
+        }
+      ],
+      "boots": [
+        {
+          "item": 3047,
+          "when": {
+            "enemyAD": 3
+          },
+          "reason": "Armor vs heavy AD",
+          "games": 301,
+          "winRate": 0.535,
+          "share": 0.47
+        },
+        {
+          "item": 3111,
+          "when": {
+            "enemyAP": 2
+          },
+          "reason": "Magic resist and tenacity",
+          "games": 282,
+          "winRate": 0.53,
+          "share": 0.44
+        }
+      ],
+      "core": [
+        {
+          "items": [
+            6664,
+            3068,
+            6665
+          ],
+          "games": 294,
+          "winRate": 0.54,
+          "share": 0.46
+        },
+        {
+          "items": [
+            3084,
+            6665,
+            3075
+          ],
+          "games": 154,
+          "winRate": 0.53,
+          "share": 0.24
+        }
+      ],
+      "situational": [
+        {
+          "item": 3075,
+          "when": {
+            "enemyHealers": 2
+          },
+          "reason": "Anti-heal",
+          "games": 120,
+          "winRate": 0.55,
+          "deltaWinRate": 0.03
+        },
+        {
+          "item": 4401,
+          "when": {
+            "enemyAP": 3
+          },
+          "reason": "Magic resist vs AP",
+          "games": 70,
+          "winRate": 0.545,
+          "deltaWinRate": 0.02
+        },
+        {
+          "item": 8020,
+          "when": {
+            "enemyAP": 2
+          },
+          "reason": "Team magic resist",
+          "games": 64,
+          "winRate": 0.54,
+          "deltaWinRate": 0.02
+        },
+        {
+          "item": 3742,
+          "when": {
+            "enemyHeavyCC": 2
+          },
+          "reason": "Engage speed",
+          "games": 41,
+          "winRate": 0.53,
+          "deltaWinRate": 0.01
+        }
+      ],
+      "runes": [
+        {
+          "primary": 8400,
+          "keystone": 8437,
+          "perks": [
+            8401,
+            8444,
+            8451
+          ],
+          "secondary": 8300,
+          "perks2": [
+            8304,
+            8347
+          ],
+          "shards": [
+            5005,
+            5001,
+            5011
+          ],
+          "games": 320,
+          "winRate": 0.535,
+          "share": 0.5
+        },
+        {
+          "primary": 8000,
+          "keystone": 8010,
+          "perks": [
+            9111,
+            9105,
+            8299
+          ],
+          "secondary": 8400,
+          "perks2": [
+            8444,
+            8451
+          ],
+          "shards": [
+            5005,
+            5001,
+            5011
+          ],
+          "games": 173,
+          "winRate": 0.525,
+          "share": 0.27
+        }
+      ],
+      "skillOrder": [
+        {
+          "order": "QEWQQRQEQERWEWWRWE",
+          "games": 448,
+          "winRate": 0.53,
+          "share": 0.7
+        }
+      ],
+      "spells": [
+        {
+          "spells": [
+            11,
+            4
+          ],
+          "games": 627,
+          "winRate": 0.531,
+          "share": 0.98
+        }
+      ],
+      "vs": {
+        "104": {
+          "games": 19,
+          "winRate": 0.5,
+          "note": "Graves: track him, gank around his clears"
+        }
+      }
+    },
+    "TOP": {
+      "games": 180,
+      "winRate": 0.512,
+      "pickRate": 0.012,
+      "starter": [
+        {
+          "items": [
+            1054,
+            2003
+          ],
+          "games": 144,
+          "winRate": 0.51,
+          "share": 0.8
+        }
+      ],
+      "boots": [
+        {
+          "item": 3047,
+          "games": 108,
+          "winRate": 0.515,
+          "share": 0.6
+        }
+      ],
+      "core": [
+        {
+          "items": [
+            6664,
+            3068,
+            3075
+          ],
+          "games": 94,
+          "winRate": 0.52,
+          "share": 0.52
+        }
+      ],
+      "situational": [
+        {
+          "item": 3075,
+          "when": {
+            "enemyHealers": 2
+          },
+          "reason": "Anti-heal",
+          "games": 22,
+          "winRate": 0.53,
+          "deltaWinRate": 0.02
+        }
+      ],
+      "runes": [
+        {
+          "primary": 8400,
+          "keystone": 8437,
+          "perks": [
+            8446,
+            8444,
+            8451
+          ],
+          "secondary": 8300,
+          "perks2": [
+            8304,
+            8347
+          ],
+          "shards": [
+            5005,
+            5001,
+            5011
+          ],
+          "games": 126,
+          "winRate": 0.515,
+          "share": 0.7
+        }
+      ],
+      "skillOrder": [
+        {
+          "order": "QEWQQRQEQERWEWWRWE",
+          "games": 135,
+          "winRate": 0.51,
+          "share": 0.75
+        }
+      ],
+      "spells": [
+        {
+          "spells": [
+            4,
+            12
+          ],
+          "games": 162,
+          "winRate": 0.512,
+          "share": 0.9
+        }
+      ],
+      "vs": {}
+    }
+  }
+}

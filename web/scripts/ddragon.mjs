@@ -1,0 +1,92 @@
+// Build step: pulls the latest Data Dragon into data/ddragon.json and WebP icons into public/dd/.
+// Skips everything when the version on disk is already the latest.
+import fs from "node:fs/promises";
+import path from "node:path";
+import sharp from "sharp";
+
+const DD = "https://ddragon.leagueoflegends.com";
+const UA = { "User-Agent": "pixelbuild-build/1.0" };
+const root = path.resolve(import.meta.dirname, "..");
+const outJson = path.join(root, "data/ddragon.json");
+const outImg = path.join(root, "public/dd");
+
+const get = async (url, type = "json") => {
+  for (let i = 0; i < 4; i++) {
+    const r = await fetch(url, { headers: UA });
+    if (r.ok) return type === "json" ? r.json() : Buffer.from(await r.arrayBuffer());
+    if (r.status === 404) throw new Error(`404 ${url}`);
+    await new Promise((s) => setTimeout(s, 500 * (i + 1)));
+  }
+  throw new Error(`failed ${url}`);
+};
+
+const [version] = await get(`${DD}/api/versions.json`);
+const current = await fs.readFile(outJson, "utf8").then(JSON.parse).catch(() => null);
+const marker = path.join(outImg, ".version");
+if (current?.version === version && (await fs.readFile(marker, "utf8").catch(() => "")) === version) {
+  console.log(`ddragon ${version} already present`);
+  process.exit(0);
+}
+
+const base = `${DD}/cdn/${version}/data/en_US`;
+const [champ, item, runes, summ] = await Promise.all(
+  ["champion", "item", "runesReforged", "summoner"].map((f) => get(`${base}/${f}.json`)),
+);
+
+const champions = {};
+for (const c of Object.values(champ.data))
+  champions[c.key] = { id: c.id, name: c.name, tags: c.tags, info: c.info, partype: c.partype };
+
+// Summoner's Rift, purchasable, not a hidden/ornn-upgrade variant.
+const items = {};
+for (const [id, it] of Object.entries(item.data)) {
+  if (!it.maps?.["11"] || !it.gold?.purchasable || it.inStore === false || it.requiredChampion) continue;
+  items[id] = { name: it.name, gold: it.gold.total, tags: it.tags ?? [], plaintext: it.plaintext ?? "" };
+}
+
+const runeMap = {};
+const styles = {};
+for (const s of runes) {
+  styles[s.id] = { name: s.name, icon: s.icon };
+  for (const slot of s.slots) for (const r of slot.runes) runeMap[r.id] = { name: r.name, icon: r.icon, style: s.id };
+}
+
+const spells = {};
+for (const s of Object.values(summ.data))
+  if (s.modes.includes("CLASSIC")) spells[s.key] = { id: s.id, name: s.name };
+
+await fs.mkdir(path.dirname(outJson), { recursive: true });
+await fs.writeFile(
+  outJson,
+  JSON.stringify({ version, champions, items, runes: runeMap, styles, spells }),
+);
+
+// Icons -> WebP. Limited concurrency to stay polite with the CDN.
+const jobs = [
+  ...Object.values(champions).map((c) => [`${DD}/cdn/${version}/img/champion/${c.id}.png`, `champion/${c.id}.webp`, 96]),
+  ...Object.keys(items).map((id) => [`${DD}/cdn/${version}/img/item/${id}.png`, `item/${id}.webp`, 64]),
+  ...Object.entries(runeMap).map(([id, r]) => [`${DD}/cdn/img/${r.icon}`, `rune/${id}.webp`, 64]),
+  ...Object.entries(styles).map(([id, s]) => [`${DD}/cdn/img/${s.icon}`, `rune/${id}.webp`, 64]),
+  ...Object.values(spells).map((s) => [`${DD}/cdn/${version}/img/spell/${s.id}.png`, `spell/${s.id}.webp`, 64]),
+  // Loading-screen art (308x560 portrait): the draft columns.
+  ...Object.values(champions).map((c) => [`${DD}/cdn/img/champion/loading/${c.id}_0.jpg`, `loading/${c.id}.webp`, [240, 436]]),
+];
+for (const d of ["champion", "item", "rune", "spell", "loading"]) await fs.mkdir(path.join(outImg, d), { recursive: true });
+
+let n = 0;
+const worker = async () => {
+  while (jobs.length) {
+    const [url, file, size] = jobs.pop();
+    try {
+      const png = await get(url, "buf");
+      const [w, h] = Array.isArray(size) ? size : [size, size];
+      await sharp(png).resize(w, h, { fit: "cover" }).webp({ quality: Array.isArray(size) ? 68 : 82 }).toFile(path.join(outImg, file));
+      n++;
+    } catch (e) {
+      console.warn(String(e.message ?? e));
+    }
+  }
+};
+await Promise.all(Array.from({ length: 12 }, worker));
+await fs.writeFile(marker, version);
+console.log(`ddragon ${version}: ${Object.keys(champions).length} champions, ${Object.keys(items).length} items, ${n} icons`);

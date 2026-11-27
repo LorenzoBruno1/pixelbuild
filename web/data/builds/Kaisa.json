@@ -1,0 +1,263 @@
+{
+  "patch": "16.23",
+  "champion": "Kaisa",
+  "roles": {
+    "BOTTOM": {
+      "games": 1240,
+      "winRate": 0.521,
+      "pickRate": 0.118,
+      "starter": [
+        {
+          "items": [
+            1055,
+            2003
+          ],
+          "games": 1104,
+          "winRate": 0.52,
+          "share": 0.89
+        },
+        {
+          "items": [
+            1083,
+            2003
+          ],
+          "games": 112,
+          "winRate": 0.505,
+          "share": 0.09
+        }
+      ],
+      "boots": [
+        {
+          "item": 3006,
+          "games": 980,
+          "winRate": 0.53,
+          "share": 0.79
+        },
+        {
+          "item": 3047,
+          "when": {
+            "enemyAD": 3
+          },
+          "reason": "Armor vs heavy AD",
+          "games": 149,
+          "winRate": 0.54,
+          "share": 0.12
+        },
+        {
+          "item": 3111,
+          "when": {
+            "enemyHeavyCC": 2
+          },
+          "reason": "Tenacity vs heavy CC",
+          "games": 87,
+          "winRate": 0.52,
+          "share": 0.07
+        }
+      ],
+      "core": [
+        {
+          "items": [
+            6672,
+            3115,
+            3124
+          ],
+          "games": 608,
+          "winRate": 0.55,
+          "share": 0.49
+        },
+        {
+          "items": [
+            6672,
+            3031,
+            3036
+          ],
+          "games": 384,
+          "winRate": 0.53,
+          "share": 0.31
+        },
+        {
+          "items": [
+            3115,
+            4633,
+            3089
+          ],
+          "games": 99,
+          "winRate": 0.51,
+          "share": 0.08
+        }
+      ],
+      "situational": [
+        {
+          "item": 3033,
+          "when": {
+            "enemyHealers": 2
+          },
+          "reason": "Anti-heal",
+          "games": 140,
+          "winRate": 0.56,
+          "deltaWinRate": 0.04
+        },
+        {
+          "item": 3157,
+          "when": {
+            "enemyAssassins": 2
+          },
+          "reason": "Stasis vs dive",
+          "games": 210,
+          "winRate": 0.55,
+          "deltaWinRate": 0.03,
+          "rush": true
+        },
+        {
+          "item": 3026,
+          "when": {
+            "enemyAD": 3
+          },
+          "reason": "Second life vs AD burst",
+          "games": 95,
+          "winRate": 0.54,
+          "deltaWinRate": 0.02
+        },
+        {
+          "item": 3139,
+          "when": {
+            "enemyHeavyCC": 3
+          },
+          "reason": "Cleanse vs hard CC",
+          "games": 61,
+          "winRate": 0.53,
+          "deltaWinRate": 0.02
+        },
+        {
+          "item": 3036,
+          "when": {
+            "enemyTanks": 2
+          },
+          "reason": "Armor pen vs tanks",
+          "games": 330,
+          "winRate": 0.55,
+          "deltaWinRate": 0.03
+        }
+      ],
+      "runes": [
+        {
+          "primary": 8000,
+          "keystone": 8008,
+          "perks": [
+            9111,
+            9104,
+            8014
+          ],
+          "secondary": 8100,
+          "perks2": [
+            8139,
+            8135
+          ],
+          "shards": [
+            5005,
+            5008,
+            5011
+          ],
+          "games": 694,
+          "winRate": 0.53,
+          "share": 0.56
+        },
+        {
+          "primary": 8100,
+          "keystone": 9923,
+          "perks": [
+            8143,
+            8140,
+            8135
+          ],
+          "secondary": 8000,
+          "perks2": [
+            9111,
+            9104
+          ],
+          "shards": [
+            5005,
+            5008,
+            5011
+          ],
+          "games": 372,
+          "winRate": 0.52,
+          "share": 0.3
+        },
+        {
+          "primary": 8000,
+          "keystone": 8005,
+          "perks": [
+            9111,
+            9104,
+            8299
+          ],
+          "secondary": 8300,
+          "perks2": [
+            8304,
+            8347
+          ],
+          "shards": [
+            5005,
+            5008,
+            5011
+          ],
+          "games": 112,
+          "winRate": 0.51,
+          "share": 0.09
+        }
+      ],
+      "skillOrder": [
+        {
+          "order": "QWEQQRQWQWRWWEEREE",
+          "games": 905,
+          "winRate": 0.53,
+          "share": 0.73
+        },
+        {
+          "order": "QEWQQRQEQERWEWWRWE",
+          "games": 260,
+          "winRate": 0.51,
+          "share": 0.21
+        }
+      ],
+      "spells": [
+        {
+          "spells": [
+            4,
+            7
+          ],
+          "games": 1153,
+          "winRate": 0.52,
+          "share": 0.93
+        },
+        {
+          "spells": [
+            4,
+            21
+          ],
+          "games": 62,
+          "winRate": 0.5,
+          "share": 0.05
+        }
+      ],
+      "vs": {
+        "238": {
+          "games": 42,
+          "winRate": 0.47,
+          "note": "Zed: Zhonya-like Stasis first back"
+        },
+        "119": {
+          "games": 88,
+          "winRate": 0.46,
+          "note": "Draven lane: Doran's Blade, play for level 6"
+        },
+        "222": {
+          "games": 120,
+          "winRate": 0.54,
+          "note": "Jinx: punish her weak level 1-3"
+        }
+      }
+    }
+  }
+}

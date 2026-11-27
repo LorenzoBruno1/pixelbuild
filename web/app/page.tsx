@@ -1,69 +1,64 @@
-import Image from "next/image";
+import Link from "next/link";
+import { Logo } from "@/components/Header";
+import { SearchForm } from "@/components/SearchForm";
+import { AdSlot } from "@/components/AdSlot";
+
+// Decorative 5v5 draft behind the search. Fixed set: the page stays fully static.
+const ALLY = ["Ornn", "LeeSin", "Ahri", "Kaisa", "Thresh"];
+const ENEMY = ["Leona", "Jinx", "Zed", "Khazix", "Darius"];
+
+function Art({ id, i, tint }: { id: string; i: number; tint: string }) {
+  return (
+    <div className="lock relative min-w-0 flex-1 overflow-hidden" style={{ "--i": i } as React.CSSProperties}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={`/dd/loading/${id}.webp`} alt="" width={240} height={436} className="h-full w-full object-cover object-top opacity-60" />
+      <div className={`absolute inset-x-0 top-0 h-[3px] ${tint}`} />
+    </div>
+  );
+}
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
+    <main>
+      <section className="relative flex min-h-[100svh] flex-col overflow-hidden bg-deep">
+        <div aria-hidden className="absolute inset-0 flex gap-1">
+          <div className="flex flex-1 gap-1">{ALLY.map((id, i) => <Art key={id} id={id} i={2 * (4 - i)} tint="bg-ally" />)}</div>
+          <div className="w-px bg-gold/50" />
+          <div className="flex flex-1 flex-row-reverse gap-1">{ENEMY.map((id, i) => <Art key={id} id={id} i={2 * (4 - i) + 1} tint="bg-enemy" />)}</div>
+          <div className="absolute inset-0 bg-gradient-to-b from-deep/10 via-deep/75 to-deep" />
+        </div>
+
+        <header className="relative z-10 flex items-center justify-between px-5 py-5 sm:px-8">
+          <Logo />
+          <Link href="/build" className="cap text-sm text-mute hover:text-ink">Builds</Link>
+        </header>
+
+        <div className="relative z-10 mx-auto flex w-full max-w-3xl flex-1 flex-col justify-center px-5 pb-10 sm:px-8">
+          <h1 className="cap text-[2.75rem] font-bold leading-[0.95] text-balance sm:text-7xl">
+            The build for the game <span className="text-gold">you&apos;re about to play</span>
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+          <p className="mt-5 max-w-xl text-lg text-ink/80 text-pretty">
+            Type your Riot ID at the loading screen. See both teams, then what to buy first against this exact comp, and why.
+          </p>
+          <div className="lock-in mt-8"><SearchForm variant="hero" /></div>
+          <p className="mt-4 text-sm text-mute">
+            No live game? <Link href="/build" className="text-ink underline decoration-gold/60 hover:decoration-gold">Build against any comp</Link>
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+        <ol className="relative z-10 mx-auto grid w-full max-w-5xl gap-px border-t border-line text-sm sm:grid-cols-3">
+          {[
+            ["Riot ID", "Type it once the loading screen starts. Your server is remembered."],
+            ["Both teams", "Ten champions, ranks, spells and keystones, roles guessed for you."],
+            ["What to buy, and why", "Options with win rate, play rate and games, adapted to this enemy comp."],
+          ].map(([t, d], i) => (
+            <li key={t} className="flex gap-3 px-5 py-5 sm:px-6">
+              <span className="cap text-2xl font-bold leading-none text-gold">{i + 1}</span>
+              <span><span className="cap block font-bold text-ink">{t}</span><span className="text-mute">{d}</span></span>
+            </li>
+          ))}
+        </ol>
+      </section>
+      <div className="py-8"><AdSlot size="leaderboard" /></div>
+    </main>
   );
 }

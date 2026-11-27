@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-27T16:38:51+00:00",
+  "title": "Design System: pixelbuild.gg",
+  "extensions": {
+    "colorMeta": {
+      "night": {
+        "role": "neutral",
+        "displayName": "Broadcast Night",
+        "canonical": "oklch(17.2% 0.032 268.9)",
+        "tonalRamp": [
+          "#060a18",
+          "#1e2432",
+          "#3a3f4e",
+          "#585d6a",
+          "#7c808b",
+          "#a1a4ad",
+          "#c8cad0",
+          "#eceef4"
+        ]
+      },
+      "deep": {
+        "role": "neutral",
+        "displayName": "Deep Field",
+        "canonical": "oklch(15.1% 0.025 267.1)",
+        "tonalRamp": [
+          "#070b16",
+          "#1f242f",
+          "#3b404a",
+          "#595e67",
+          "#7d8088",
+          "#a2a4ab",
+          "#c9cacf",
+          "#eceef3"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Studio Panel",
+        "canonical": "oklch(21.6% 0.049 268.2)",
+        "tonalRamp": [
+          "#04091e",
+          "#1a233b",
+          "#373f56",
+          "#555d72",
+          "#798092",
+          "#9fa4b3",
+          "#c6cad5",
+          "#ebeef7"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(29.0% 0.055 267.2)",
+        "tonalRamp": [
+          "#04091f",
+          "#18233e",
+          "#343f5b",
+          "#525d77",
+          "#768097",
+          "#9ca4b8",
+          "#c4cad9",
+          "#eaeef9"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(94.8% 0.013 262.4)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232426",
+          "#3e4042",
+          "#5c5e61",
+          "#7e8085",
+          "#a1a5ab",
+          "#c6cbd2",
+          "#eaeff8"
+        ]
+      },
+      "mute": {
+        "role": "neutral",
+        "displayName": "Muted Steel",
+        "canonical": "oklch(68.6% 0.047 266.7)",
+        "tonalRamp": [
+          "#080b13",
+          "#1e2430",
+          "#384050",
+          "#545d73",
+          "#75809a",
+          "#98a4c2",
+          "#bfcae5",
+          "#e4efff"
+        ]
+      },
+      "ally": {
+        "role": "secondary",
+        "displayName": "Ally Blue",
+        "canonical": "oklch(70.9% 0.160 248.1)",
+        "tonalRamp": [
+          "#000b23",
+          "#002549",
+          "#004271",
+          "#14619d",
+          "#2b85cf",
+          "#45abff",
+          "#7ed2ff",
+          "#aef6ff"
+        ]
+      },
+      "enemy": {
+        "role": "tertiary",
+        "displayName": "Enemy Red",
+        "canonical": "oklch(67.6% 0.213 19.8)",
+        "tonalRamp": [
+          "#260000",
+          "#4e000a",
+          "#79091e",
+          "#a72334",
+          "#dc3d4d",
+          "#ff636e",
+          "#ff979b",
+          "#ffc4c5"
+        ]
+      },
+      "gold": {
+        "role": "primary",
+        "displayName": "Trophy Gold",
+        "canonical": "oklch(74.1% 0.103 84.8)",
+        "tonalRamp": [
+          "#120900",
+          "#2f2204",
+          "#4f3d15",
+          "#715a29",
+          "#987c3f",
+          "#c2a057",
+          "#e6c684",
+          "#ffebb2"
+        ]
+      },
+      "gold-hi": {
+        "role": "primary",
+        "displayName": "Lit Gold",
+        "canonical": "oklch(83.2% 0.094 86.2)",
+        "tonalRamp": [
+          "#100a02",
+          "#2c230f",
+          "#4b3e22",
+          "#6c5b36",
+          "#937e4e",
+          "#bca167",
+          "#e6c782",
+          "#ffebaf"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home hero headline only; 2.75rem on phone."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Champion build title; state-panel titles at 3rem."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "First-buy item names, live-game page title."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reasons, matchups, row text and every number (tabular figures)."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Section labels, team headings, chips, buttons."
+      },
+      "micro": {
+        "displayName": "Micro",
+        "purpose": "Role codes, You tags, option tags, stat column headers."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "lock",
+        "value": "280ms steps(4, end), 70ms stagger via --i",
+        "purpose": "Draft lock-in: clip-path reveal from the seam outward with a brightness flash."
+      },
+      {
+        "name": "lock-in",
+        "value": "400ms cubic-bezier(0.16, 1, 0.3, 1), 700ms delay",
+        "purpose": "First-buy bar and hero search fade up 6px after the draft locks."
+      },
+      {
+        "name": "skel",
+        "value": "1.2s linear infinite",
+        "purpose": "Skeleton pulse while ranks stream in."
+      },
+      {
+        "name": "color-hover",
+        "value": "150ms (Tailwind transition-colors default)",
+        "purpose": "Gold button hover to gold-hi."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Gold action fill: Check again, Lock in.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Check again</a>",
+      "css": ".ds-btn-primary { font-family: var(--font-display, 'Saira Condensed', 'Arial Narrow', sans-serif); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; display: inline-flex; align-items: center; height: 44px; padding: 0 20px; font-size: 16px; background: var(--color-gold, #c9a65b); color: var(--color-night, #0a0f1e); text-decoration: none; border-radius: 0; transition: background-color 150ms; } .ds-btn-primary:hover { background: var(--color-gold-hi, #e3c47f); } .ds-btn-primary:focus-visible { outline: 2px solid var(--color-gold, #c9a65b); outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Hairline-ring secondary action on state panels.",
+      "html": "<a class=\"ds-btn-secondary\" href=\"#\">Search again</a>",
+      "css": ".ds-btn-secondary { font-family: var(--font-display, 'Saira Condensed', 'Arial Narrow', sans-serif); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; display: inline-flex; align-items: center; height: 44px; padding: 0 20px; font-size: 16px; color: var(--color-ink, #e9eef7); background: transparent; box-shadow: inset 0 0 0 1px var(--color-line, #1f2a47); text-decoration: none; } .ds-btn-secondary:hover { box-shadow: inset 0 0 0 1px var(--color-mute, #8d9ab8); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--color-gold, #c9a65b); outline-offset: 2px; }"
+    },
+    {
+      "name": "Riot ID Search (hero)",
+      "kind": "input",
+      "refersTo": "search-hero",
+      "description": "Field, server select and gold submit fused into one square bar.",
+      "html": "<form class=\"ds-search\"><input class=\"ds-search-input\" placeholder=\"Name#TAG\" aria-label=\"Riot ID\"><select class=\"ds-search-select\" aria-label=\"Server\"><option>EUW</option></select><button class=\"ds-search-btn\" type=\"submit\">Lock in</button></form>",
+      "css": ".ds-search { display: flex; align-items: stretch; height: 72px; background: rgba(10,15,30,0.9); box-shadow: inset 0 0 0 1px var(--color-line, #1f2a47); } .ds-search:focus-within { box-shadow: inset 0 0 0 1px var(--color-gold, #c9a65b); } .ds-search-input { flex: 1; min-width: 0; background: transparent; border: 0; padding: 0 16px; font: 400 20px var(--font-sans, Barlow, system-ui, sans-serif); color: var(--color-ink, #e9eef7); caret-color: var(--color-gold, #c9a65b); outline: none; } .ds-search-input::placeholder { color: rgba(141,154,184,0.8); } .ds-search-select { font-family: var(--font-display, 'Saira Condensed', sans-serif); text-transform: uppercase; letter-spacing: 0.08em; font-size: 16px; padding: 0 16px; background: transparent; color: var(--color-mute, #8d9ab8); border: 0; border-left: 1px solid var(--color-line, #1f2a47); outline: none; } .ds-search-select:hover { color: var(--color-ink, #e9eef7); } .ds-search-btn { font-family: var(--font-display, 'Saira Condensed', 'Arial Narrow', sans-serif); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; font-size: 20px; padding: 0 32px; border: 0; background: var(--color-gold, #c9a65b); color: var(--color-night, #0a0f1e); cursor: pointer; transition: background-color 150ms; } .ds-search-btn:hover { background: var(--color-gold-hi, #e3c47f); } .ds-search-btn:focus-visible { outline: 2px solid var(--color-gold, #c9a65b); outline-offset: 2px; }"
+    },
+    {
+      "name": "Header",
+      "kind": "nav",
+      "refersTo": "search-compact",
+      "description": "Slim night header: wordmark, Builds link, compact search right.",
+      "html": "<header class=\"ds-header\"><a class=\"ds-logo\" href=\"#\">pixel<span class=\"ds-g\">build</span><span class=\"ds-m\">.gg</span></a><a class=\"ds-nav\" href=\"#\">Builds</a><span class=\"ds-mini\"><span class=\"ds-mini-in\">Name#TAG</span><span class=\"ds-mini-go\">Go</span></span></header>",
+      "css": ".ds-header { display: flex; align-items: center; gap: 24px; padding: 12px 32px; background: var(--color-night, #0a0f1e); border-bottom: 1px solid var(--color-line, #1f2a47); } .ds-logo { font-family: var(--font-display, 'Saira Condensed', 'Arial Narrow', sans-serif); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; letter-spacing: 0.04em; font-size: 20px; color: var(--color-ink, #e9eef7); text-decoration: none; } .ds-g { color: var(--color-gold, #c9a65b); } .ds-m { color: var(--color-mute, #8d9ab8); } .ds-nav { font-family: var(--font-display, 'Saira Condensed', sans-serif); text-transform: uppercase; letter-spacing: 0.08em; font-size: 14px; color: var(--color-mute, #8d9ab8); text-decoration: none; } .ds-nav:hover { color: var(--color-ink, #e9eef7); } .ds-nav:focus-visible { outline: 2px solid var(--color-gold, #c9a65b); outline-offset: 2px; } .ds-mini { margin-left: auto; display: flex; height: 40px; min-width: 22rem; box-shadow: inset 0 0 0 1px var(--color-line, #1f2a47); } .ds-mini-in { flex: 1; display: flex; align-items: center; padding: 0 16px; font-size: 14px; color: var(--color-mute, #8d9ab8); } .ds-mini-go { font-family: var(--font-display, 'Saira Condensed', 'Arial Narrow', sans-serif); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; display: flex; align-items: center; padding: 0 12px; font-size: 12px; background: var(--color-gold, #c9a65b); color: var(--color-night, #0a0f1e); }"
+    },
+    {
+      "name": "Role Chips",
+      "kind": "chip",
+      "refersTo": "role-chip",
+      "description": "Role correction chips; active role in gold.",
+      "html": "<nav class=\"ds-roles\"><a class=\"ds-chip ds-chip-on\" href=\"#\">Top</a><a class=\"ds-chip\" href=\"#\">Jungle</a><a class=\"ds-chip\" href=\"#\">Mid</a></nav>",
+      "css": ".ds-roles { display: flex; gap: 4px; } .ds-chip { font-family: var(--font-display, 'Saira Condensed', 'Arial Narrow', sans-serif); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; font-size: 12px; padding: 4px 10px; color: var(--color-mute, #8d9ab8); box-shadow: inset 0 0 0 1px var(--color-line, #1f2a47); text-decoration: none; } .ds-chip:hover { color: var(--color-ink, #e9eef7); } .ds-chip:focus-visible { outline: 2px solid var(--color-gold, #c9a65b); outline-offset: 2px; } .ds-chip-on { background: var(--color-gold, #c9a65b); color: var(--color-night, #0a0f1e); box-shadow: inset 0 0 0 1px var(--color-gold, #c9a65b); }"
+    },
+    {
+      "name": "Option Tags",
+      "kind": "chip",
+      "refersTo": "",
+      "description": "Tinted caption tags on build rows; red tint flags low sample.",
+      "html": "<span class=\"ds-tag\">Most played</span> <span class=\"ds-tag ds-tag-low\">Low sample</span>",
+      "css": ".ds-tag { font-family: var(--font-display, 'Saira Condensed', sans-serif); text-transform: uppercase; letter-spacing: 0.08em; font-size: 11px; padding: 0 6px; background: rgba(63,167,255,0.12); color: var(--color-ally, #3fa7ff); } .ds-tag-low { font-size: 10px; padding: 0 4px; background: rgba(255,77,94,0.15); color: var(--color-enemy, #ff4d5e); }"
+    },
+    {
+      "name": "First-Buy Lower Third",
+      "kind": "custom",
+      "refersTo": "first-buy-label",
+      "description": "Signature: gold label block plus the first item and its reason.",
+      "html": "<div class=\"ds-fb\"><div class=\"ds-fb-label\">Buy first</div><div class=\"ds-fb-body\"><span class=\"ds-fb-icon\"></span><div><p class=\"ds-fb-name\">Doran's Blade + Health Potion</p><p class=\"ds-fb-why\">54.1% · 71% start this</p></div><span class=\"ds-fb-then\">then</span><span class=\"ds-fb-icon\"></span><div><p class=\"ds-fb-name\">Executioner's Calling</p><p class=\"ds-fb-why\">3 healers on the enemy team</p></div></div></div>",
+      "css": ".ds-fb { display: flex; background: var(--color-night, #0a0f1e); box-shadow: inset 0 0 0 1px rgba(201,166,91,0.6); } .ds-fb-label { font-family: var(--font-display, 'Saira Condensed', 'Arial Narrow', sans-serif); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; width: 144px; display: flex; align-items: center; padding: 8px 16px; font-size: 20px; background: var(--color-gold, #c9a65b); color: var(--color-night, #0a0f1e); } .ds-fb-body { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding: 12px 16px; } .ds-fb-icon { width: 56px; height: 56px; border-radius: 2px; background: var(--color-panel, #101830); } .ds-fb-name { font-family: var(--font-display, 'Saira Condensed', 'Arial Narrow', sans-serif); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; margin: 0; font-size: 24px; line-height: 1.25; color: var(--color-ink, #e9eef7); } .ds-fb-why { margin: 0; font-size: 14px; color: var(--color-mute, #8d9ab8); font-variant-numeric: tabular-nums; } .ds-fb-then { font-family: var(--font-display, 'Saira Condensed', sans-serif); text-transform: uppercase; letter-spacing: 0.08em; font-size: 16px; color: var(--color-gold, #c9a65b); }"
+    },
+    {
+      "name": "Draft Column",
+      "kind": "card",
+      "refersTo": "draft-column",
+      "description": "Signature: tall loading-art column with team bar, role code and lower name block.",
+      "html": "<div class=\"ds-col\"><div class=\"ds-col-bar\"></div><div class=\"ds-col-top\"><span class=\"ds-col-role\">Top</span><span class=\"ds-col-you\">You</span></div><div class=\"ds-col-shade\"></div><div class=\"ds-col-foot\"><p class=\"ds-col-name\">Fiora</p><p class=\"ds-col-id\">Rank 1#POT</p><p class=\"ds-col-rank\">Challenger · 3418 LP</p></div></div>",
+      "css": ".ds-col { position: relative; display: flex; flex-direction: column; width: 132px; height: 300px; overflow: hidden; background: var(--color-panel, #101830); box-shadow: inset 0 0 0 2px var(--color-gold, #c9a65b); } .ds-col-bar { position: absolute; inset: 0 0 auto 0; height: 3px; background: var(--color-gold, #c9a65b); z-index: 2; } .ds-col-shade { position: absolute; inset: auto 0 0 0; height: 75%; background: linear-gradient(to top, #070b16, rgba(7,11,22,0.8), transparent); } .ds-col-top { position: relative; z-index: 2; display: flex; justify-content: space-between; padding: 8px; } .ds-col-role { font-family: var(--font-display, 'Saira Condensed', 'Arial Narrow', sans-serif); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; font-size: 12px; padding: 0 4px; background: rgba(7,11,22,0.8); color: var(--color-ink, #e9eef7); } .ds-col-you { font-family: var(--font-display, 'Saira Condensed', 'Arial Narrow', sans-serif); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; font-size: 12px; padding: 0 4px; background: var(--color-gold, #c9a65b); color: var(--color-night, #0a0f1e); } .ds-col-foot { position: relative; z-index: 2; margin-top: auto; padding: 10px; } .ds-col-name { font-family: var(--font-display, 'Saira Condensed', 'Arial Narrow', sans-serif); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; margin: 0; font-size: 18px; line-height: 1.25; color: var(--color-ink, #e9eef7); } .ds-col-id { margin: 0; font-size: 12px; color: var(--color-mute, #8d9ab8); } .ds-col-rank { margin: 0; font-size: 12px; color: rgba(233,238,247,0.9); font-variant-numeric: tabular-nums; } @media (prefers-reduced-motion: no-preference) { .ds-col { animation: ds-lock 280ms steps(4, end) both; } } @keyframes ds-lock { from { clip-path: inset(0 0 100% 0); filter: brightness(2.2) saturate(0); } to { clip-path: inset(0 0 0 0); filter: none; } }"
+    },
+    {
+      "name": "Section Label",
+      "kind": "custom",
+      "refersTo": "section-label",
+      "description": "Solid label block on a 40% gold rule with stat column headers.",
+      "html": "<div class=\"ds-sec\"><h3 class=\"ds-sec-label\">Core build</h3><div class=\"ds-sec-cols\"><span>Win rate</span><span>Played</span><span>Games</span></div></div>",
+      "css": ".ds-sec { display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(201,166,91,0.4); } .ds-sec-label { font-family: var(--font-display, 'Saira Condensed', 'Arial Narrow', sans-serif); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; margin: 0; font-size: 14px; padding: 6px 12px; background: var(--color-panel, #101830); color: var(--color-ink, #e9eef7); } .ds-sec-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; width: 256px; padding: 0 16px; text-align: right; font-family: var(--font-display, 'Saira Condensed', sans-serif); text-transform: uppercase; letter-spacing: 0.08em; font-size: 11px; color: var(--color-mute, #8d9ab8); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Broadcast Desk",
+    "overview": "Every surface reads like an esports broadcast graphic laid over a night studio: ten tall loading-art columns locked in across a centre seam, then flat lower-third bars and an analyst's ruled table underneath. The ground is near-black navy, the information sits on hairlines, and colour is a team signal, never decoration. It is precise and calm: dense where the player scans numbers, loud only in the one gold bar that answers \"what do I buy first\".\n\nDepth comes from the champion art itself, darkened by a bottom gradient into the ground so names and ranks read on top of it. Everything else is flat: no shadows, no cards with soft corners, no glass. Structure is drawn with 1px lines and solid colour label blocks, the grammar of a TV lower third.\n\nThe build is server-rendered with almost no client motion. The one signature motion is the draft lock-in, a stepped clip-path reveal from the seam outward, removed entirely under reduced motion.",
+    "keyCharacteristics": [
+      "Night navy ground, two tones deep (night for surfaces, deep for the page field).",
+      "Team colour as the only chromatic code: ally blue left, enemy red right, gold for the player and for action.",
+      "Saira Condensed caps for every label and name; Barlow with tabular figures for prose and numbers.",
+      "Square corners everywhere; 2px only on game icons.",
+      "Hairline rules and solid label blocks instead of cards and shadows."
+    ],
+    "rules": [
+      {
+        "name": "The Team Code Rule",
+        "body": "Blue is always the ally side, red always the enemy side, and they never trade places. On desktop allies sit left and enemies right, mirrored so lane faces lane.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Warm Accent Rule",
+        "body": "Gold is the only warm colour. At full strength it marks the player, the first buy and the primary action (plus \"build\" in the wordmark); at 40-60% it draws the seam and the rules that frame the answer. The contract wanted gold reserved for \"you\" and the first buy alone; the build also spends it on actions, chips and focus.",
+        "section": "colors"
+      },
+      {
+        "name": "The Caption Caps Rule",
+        "body": "Every label, name and button uses the caption style (Saira Condensed, uppercase, 0.08em). Sentences never do.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "Numbers are Barlow with tabular-nums so win rate, share and games align in their fixed 3-column stat grid.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Studio Rule",
+        "body": "Surfaces never lift. Separation is a tone step, a 1px line, or a solid label block.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep ally blue on the left and enemy red on the right, with the gold seam between them.",
+      "**Do** set every label, name and button in Saira Condensed caps with 0.08em tracking.",
+      "**Do** put win rate, share and game count beside every option, in Barlow tabular figures, with a \"Low sample\" tag under the threshold.",
+      "**Do** separate with 1px hairline rings and tone steps (deep, night, panel).",
+      "**Do** reserve fixed boxes for ads so nothing shifts.",
+      "**Do** wrap all motion in `prefers-reduced-motion: no-preference`."
+    ],
+    "donts": [
+      "**Don't** round containers, buttons or inputs; only Data Dragon icons get 2px.",
+      "**Don't** add box-shadows or blur; the studio is flat.",
+      "**Don't** use ally blue or enemy red for anything that isn't a team, a tag tint, or an error.",
+      "**Don't** set sentences in caps or numbers in the condensed face where they must align in a column."
+    ]
+  }
+}

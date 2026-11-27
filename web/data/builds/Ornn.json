@@ -1,0 +1,209 @@
+{
+  "patch": "16.23",
+  "champion": "Ornn",
+  "roles": {
+    "TOP": {
+      "games": 960,
+      "winRate": 0.524,
+      "pickRate": 0.064,
+      "starter": [
+        {
+          "items": [
+            1054,
+            2003
+          ],
+          "games": 682,
+          "winRate": 0.525,
+          "share": 0.71
+        },
+        {
+          "items": [
+            1120
+          ],
+          "games": 211,
+          "winRate": 0.52,
+          "share": 0.22
+        }
+      ],
+      "boots": [
+        {
+          "item": 3047,
+          "when": {
+            "enemyAD": 3
+          },
+          "reason": "Armor vs heavy AD",
+          "games": 528,
+          "winRate": 0.53,
+          "share": 0.55
+        },
+        {
+          "item": 3111,
+          "when": {
+            "enemyAP": 2
+          },
+          "reason": "Magic resist and tenacity",
+          "games": 384,
+          "winRate": 0.52,
+          "share": 0.4
+        }
+      ],
+      "core": [
+        {
+          "items": [
+            6664,
+            3068,
+            3075
+          ],
+          "games": 394,
+          "winRate": 0.53,
+          "share": 0.41
+        },
+        {
+          "items": [
+            6664,
+            6665,
+            3065
+          ],
+          "games": 269,
+          "winRate": 0.525,
+          "share": 0.28
+        },
+        {
+          "items": [
+            3084,
+            6665,
+            3075
+          ],
+          "games": 173,
+          "winRate": 0.52,
+          "share": 0.18
+        }
+      ],
+      "situational": [
+        {
+          "item": 3075,
+          "when": {
+            "enemyHealers": 2
+          },
+          "reason": "Anti-heal",
+          "games": 210,
+          "winRate": 0.545,
+          "deltaWinRate": 0.03
+        },
+        {
+          "item": 4401,
+          "when": {
+            "enemyAP": 3
+          },
+          "reason": "Magic resist vs AP",
+          "games": 130,
+          "winRate": 0.54,
+          "deltaWinRate": 0.02
+        },
+        {
+          "item": 3143,
+          "when": {
+            "enemyAD": 3
+          },
+          "reason": "Crit reduction vs AD",
+          "games": 90,
+          "winRate": 0.535,
+          "deltaWinRate": 0.02
+        },
+        {
+          "item": 8020,
+          "when": {
+            "enemyAP": 2
+          },
+          "reason": "Team magic resist",
+          "games": 75,
+          "winRate": 0.53,
+          "deltaWinRate": 0.01
+        }
+      ],
+      "runes": [
+        {
+          "primary": 8400,
+          "keystone": 8437,
+          "perks": [
+            8446,
+            8444,
+            8451
+          ],
+          "secondary": 8300,
+          "perks2": [
+            8304,
+            8347
+          ],
+          "shards": [
+            5005,
+            5001,
+            5011
+          ],
+          "games": 499,
+          "winRate": 0.53,
+          "share": 0.52
+        },
+        {
+          "primary": 8300,
+          "keystone": 8351,
+          "perks": [
+            8306,
+            8313,
+            8347
+          ],
+          "secondary": 8400,
+          "perks2": [
+            8444,
+            8451
+          ],
+          "shards": [
+            5005,
+            5001,
+            5011
+          ],
+          "games": 298,
+          "winRate": 0.52,
+          "share": 0.31
+        }
+      ],
+      "skillOrder": [
+        {
+          "order": "QWEQQRQWQWRWWEEREE",
+          "games": 557,
+          "winRate": 0.525,
+          "share": 0.58
+        },
+        {
+          "order": "QEWQQRQEQERWEWWRWE",
+          "games": 346,
+          "winRate": 0.52,
+          "share": 0.36
+        }
+      ],
+      "spells": [
+        {
+          "spells": [
+            4,
+            12
+          ],
+          "games": 912,
+          "winRate": 0.524,
+          "share": 0.95
+        }
+      ],
+      "vs": {
+        "122": {
+          "games": 38,
+          "winRate": 0.49,
+          "note": "Darius: never take long trades, Bone Plating"
+        },
+        "114": {
+          "games": 22,
+          "winRate": 0.45,
+          "note": "Fiora: E/Q her lunge, don't feed vitals"
+        }
+      }
+    }
+  }
+}

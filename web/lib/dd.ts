@@ -20,8 +20,10 @@ export const allChampions = () =>
 
 export type Item = { name: string; gold: number; plaintext: string; stats: string[]; effects: { kind: string; name: string; text: string }[] };
 export const item = (id: number): Item | undefined => (dd.items as unknown as Record<string, Item>)[id];
-export const rune = (id: number) => (dd.runes as Record<string, { name: string }>)[id] ?? (dd.styles as Record<string, { name: string }>)[id];
-export const spell = (id: number) => (dd.spells as Record<string, { id: string; name: string }>)[id];
+export const rune = (id: number): { name: string; desc?: string } | undefined => (dd.runes as Record<string, { name: string; desc: string }>)[id] ?? (dd.styles as Record<string, { name: string }>)[id];
+export const spell = (id: number) => (dd.spells as Record<string, { id: string; name: string; desc: string; cd: string }>)[id];
+/** Q, W, E, R of a champion (Data Dragon id), in that order. */
+export const abilities = (championId: string) => (dd.abilities as Record<string, { name: string; desc: string; cd: string }[]>)[championId] ?? [];
 
 // Stat shards are not in Data Dragon.
 const SHARDS: Record<number, string> = {

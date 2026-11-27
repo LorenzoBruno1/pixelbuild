@@ -23,15 +23,15 @@ const get = async (url, type = "json") => {
 const [version] = await get(`${DD}/api/versions.json`);
 const current = await fs.readFile(outJson, "utf8").then(JSON.parse).catch(() => null);
 const marker = path.join(outImg, ".version");
-const SCHEMA = 2; // bump when the shape of ddragon.json changes
+const SCHEMA = 3; // bump when the shape of ddragon.json changes
 if (current?.schema === SCHEMA && current?.version === version && (await fs.readFile(marker, "utf8").catch(() => "")) === version) {
   console.log(`ddragon ${version} already present`);
   process.exit(0);
 }
 
 const base = `${DD}/cdn/${version}/data/en_US`;
-const [champ, item, runes, summ] = await Promise.all(
-  ["champion", "item", "runesReforged", "summoner"].map((f) => get(`${base}/${f}.json`)),
+const [champ, item, runes, summ, full] = await Promise.all(
+  ["champion", "item", "runesReforged", "summoner", "championFull"].map((f) => get(`${base}/${f}.json`)),
 );
 
 const champions = {};
@@ -53,6 +53,16 @@ function parseItem(description) {
   return { stats, effects };
 }
 
+// Champion abilities (Q, W, E, R) for the skill-order icons and their hover cards.
+const abilities = {};
+const abilityIcons = [];
+for (const c of Object.values(full.data)) {
+  abilities[c.id] = c.spells.map((sp, i) => {
+    abilityIcons.push([`${DD}/cdn/${version}/img/spell/${sp.image.full}`, `ability/${c.id}${"QWER"[i]}.webp`, 64]);
+    return { name: sp.name, desc: strip(sp.description), cd: sp.cooldownBurn };
+  });
+}
+
 // Summoner's Rift, purchasable, not a hidden/ornn-upgrade variant.
 const items = {};
 for (const [id, it] of Object.entries(item.data)) {
@@ -64,21 +74,22 @@ const runeMap = {};
 const styles = {};
 for (const s of runes) {
   styles[s.id] = { name: s.name, icon: s.icon };
-  for (const slot of s.slots) for (const r of slot.runes) runeMap[r.id] = { name: r.name, icon: r.icon, style: s.id };
+  for (const slot of s.slots) for (const r of slot.runes) runeMap[r.id] = { name: r.name, icon: r.icon, style: s.id, desc: strip(r.shortDesc ?? "") };
 }
 
 const spells = {};
 for (const s of Object.values(summ.data))
-  if (s.modes.includes("CLASSIC")) spells[s.key] = { id: s.id, name: s.name };
+  if (s.modes.includes("CLASSIC")) spells[s.key] = { id: s.id, name: s.name, desc: strip(s.description ?? ""), cd: s.cooldownBurn };
 
 await fs.mkdir(path.dirname(outJson), { recursive: true });
 await fs.writeFile(
   outJson,
-  JSON.stringify({ schema: SCHEMA, version, champions, items, runes: runeMap, styles, spells }),
+  JSON.stringify({ schema: SCHEMA, version, abilities, champions, items, runes: runeMap, styles, spells }),
 );
 
 // Icons -> WebP. Limited concurrency to stay polite with the CDN.
 const jobs = [
+  ...abilityIcons,
   ...Object.values(champions).map((c) => [`${DD}/cdn/${version}/img/champion/${c.id}.png`, `champion/${c.id}.webp`, 96]),
   ...Object.keys(items).map((id) => [`${DD}/cdn/${version}/img/item/${id}.png`, `item/${id}.webp`, 64]),
   ...Object.entries(runeMap).map(([id, r]) => [`${DD}/cdn/img/${r.icon}`, `rune/${id}.webp`, 64]),
@@ -87,7 +98,7 @@ const jobs = [
   // Loading-screen art (308x560 portrait): the draft columns.
   ...Object.values(champions).map((c) => [`${DD}/cdn/img/champion/loading/${c.id}_0.jpg`, `loading/${c.id}.webp`, [240, 436]]),
 ];
-for (const d of ["champion", "item", "rune", "spell", "loading"]) await fs.mkdir(path.join(outImg, d), { recursive: true });
+for (const d of ["champion", "item", "rune", "spell", "loading", "ability"]) await fs.mkdir(path.join(outImg, d), { recursive: true });
 
 let n = 0;
 const worker = async () => {

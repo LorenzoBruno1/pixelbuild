@@ -224,6 +224,7 @@ export default async function GamePage({ params, searchParams }: Props) {
       <div className="min-w-0">
         {myChamp && rec && build ? (
           <BuildView
+            championId={myChamp.id}
             championName={myChamp.name}
             patch={build.patch}
             picks={rec.picks}

@@ -72,7 +72,7 @@ export default async function BuildPage({ params, searchParams }: Props) {
             <p className="mt-1 max-w-2xl text-sm text-mute">Add the champions you&apos;re facing: the build updates for that comp.</p>
           </div>
           {rec && build ? (
-            <BuildView championName={me.name} patch={build.patch} picks={rec.picks} reasons={rec.reasons}
+            <BuildView championId={me.id} championName={me.name} patch={build.patch} picks={rec.picks} reasons={rec.reasons}
               roles={Object.keys(build.roles) as Role[]} roleHref={(r) => href(enemyIds, r)} />
           ) : (
             <NoBuildData championName={me.name} />

@@ -1,31 +1,21 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { LOW_SAMPLE, ROLES, type Picks, type Reason, type Role } from "@/lib/recommend";
-import { item, rune, shard, spell } from "@/lib/dd";
+import { abilities, item, rune, shard, spell } from "@/lib/dd";
 import { Icon } from "./Icon";
+import { Tip } from "./Tip";
 
 const ROLE_NAME: Record<Role, string> = { TOP: "Top", JUNGLE: "Jungle", MIDDLE: "Mid", BOTTOM: "Bot", UTILITY: "Support" };
 const pct = (x: number, d = 1) => `${(x * 100).toFixed(d)}%`;
 const n = (x: number) => x.toLocaleString("en-US");
 const itemName = (id: number) => item(id)?.name ?? `Item ${id}`;
 
-/** Item icon with a hover / focus card: name, cost, stats, passives and actives. CSS only. */
 function ItemIcon({ id, size = 32, className = "" }: { id: number; size?: number; className?: string }) {
   const it = item(id);
   return (
-    <span tabIndex={0} className="group/tip relative inline-flex shrink-0 cursor-help">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={`/dd/item/${id}.webp`} alt={itemName(id)} width={size} height={size} loading="lazy" decoding="async" className={`rounded-xs bg-panel ${className}`} />
-      <span role="tooltip" className="pointer-events-none invisible absolute left-0 top-full z-50 mt-2 block w-72 max-w-[80vw] bg-panel p-3 text-left font-sans text-sm font-normal normal-case leading-snug tracking-normal text-ink opacity-0 shadow-[0_12px_32px_rgb(0_0_0/0.6)] ring-1 ring-gold/50 transition-opacity duration-100 group-hover/tip:visible group-hover/tip:opacity-100 group-focus/tip:visible group-focus/tip:opacity-100">
-        <span className="flex items-baseline justify-between gap-3">
-          <span className="cap text-base font-bold">{itemName(id)}</span>
-          {it && <span className="whitespace-nowrap font-semibold text-gold">{it.gold > 0 ? `${n(it.gold)} gold` : "Free"}</span>}
-        </span>
-        {it?.stats.length ? (
-          <span className="mt-2 block text-mute">
-            {it.stats.map((s) => <span key={s} className="block">{s}</span>)}
-          </span>
-        ) : null}
+    <Tip title={itemName(id)} aside={it && (it.gold > 0 ? `${n(it.gold)} gold` : "Free")}
+      card={<>
+        {it?.stats.length ? <span className="mt-2 block text-mute">{it.stats.map((s) => <span key={s} className="block">{s}</span>)}</span> : null}
         {it?.effects.map((e, i) => (
           <span key={i} className="mt-2 block">
             {e.name && <span className="font-semibold text-gold-hi">{e.name === e.kind ? e.kind : `${e.kind} · ${e.name}`}: </span>}
@@ -33,8 +23,41 @@ function ItemIcon({ id, size = 32, className = "" }: { id: number; size?: number
           </span>
         ))}
         {it && !it.effects.length && it.plaintext && <span className="mt-2 block">{it.plaintext}</span>}
+      </>}>
+      <Icon kind="item" id={id} alt={itemName(id)} size={size} className={className} tip />
+    </Tip>
+  );
+}
+
+function RuneIcon({ id, size, className = "rounded-full" }: { id: number; size: number; className?: string }) {
+  const r = rune(id);
+  return (
+    <Tip title={r?.name ?? `Rune ${id}`} card={r?.desc && <span className="mt-2 block">{r.desc}</span>}>
+      <Icon kind="rune" id={id} alt={r?.name ?? ""} size={size} className={className} tip />
+    </Tip>
+  );
+}
+
+function SpellIcon({ id, size }: { id: number; size: number }) {
+  const sp = spell(id);
+  return (
+    <Tip title={sp?.name ?? `Spell ${id}`} aside={sp?.cd ? `${sp.cd}s cooldown` : undefined} card={sp?.desc && <span className="mt-2 block">{sp.desc}</span>}>
+      <Icon kind="spell" id={sp?.id ?? id} alt={sp?.name ?? ""} size={size} tip />
+    </Tip>
+  );
+}
+
+/** A champion ability (Q, W, E or R) with its key in the corner. */
+function AbilityIcon({ championId, k, size = 34 }: { championId: string; k: string; size?: number }) {
+  const a = abilities(championId)["QWER".indexOf(k)];
+  if (!a) return <span className="cap text-base font-bold">{k}</span>;
+  return (
+    <Tip title={`${k} · ${a.name}`} aside={a.cd ? `${a.cd}s` : undefined} card={<span className="mt-2 block">{a.desc}</span>}>
+      <span className="relative inline-flex">
+        <Icon kind="ability" id={`${championId}${k}`} alt={`${k}: ${a.name}`} size={size} tip />
+        <span aria-hidden className="cap absolute -bottom-1 -right-1 bg-deep px-1 text-[11px] font-bold leading-4 text-ink ring-1 ring-line">{k}</span>
       </span>
-    </span>
+    </Tip>
   );
 }
 
@@ -111,8 +134,10 @@ function maxOrder(order: string) {
 }
 
 export function BuildView({
-  championName, patch, picks, reasons, roles, roleHref,
+  championId, championName, patch, picks, reasons, roles, roleHref,
 }: {
+  /** Data Dragon id, e.g. "Kaisa": used for the ability icons. */
+  championId: string;
   championName: string;
   patch: string;
   picks: Picks;
@@ -224,10 +249,10 @@ export function BuildView({
           <Row key={i} stat={o} tags={runeTag(o)}
             left={
               <div className="flex flex-wrap items-center gap-2">
-                <Icon kind="rune" id={o.keystone} alt={rune(o.keystone)?.name ?? ""} size={40} className="rounded-full" />
-                {o.perks.map((p) => <Icon key={p} kind="rune" id={p} alt={rune(p)?.name ?? ""} size={26} className="rounded-full" />)}
+                <RuneIcon id={o.keystone} size={40} />
+                {o.perks.map((p) => <RuneIcon key={p} id={p} size={26} />)}
                 <span aria-hidden className="mx-1 h-5 w-px bg-line" />
-                {o.perks2.map((p) => <Icon key={p} kind="rune" id={p} alt={rune(p)?.name ?? ""} size={24} className="rounded-full" />)}
+                {o.perks2.map((p) => <RuneIcon key={p} id={p} size={24} />)}
                 <span className="w-full text-sm sm:w-auto">
                   {rune(o.keystone)?.name} · {rune(o.secondary)?.name} · <span className="text-mute">{o.shards.map(shard).join(", ")}</span>
                 </span>
@@ -239,13 +264,22 @@ export function BuildView({
         <Section title="Summoner spells">
           {d.spells.map((o, i) => (
             <Row key={i} stat={o}
-              left={<span className="flex items-center gap-2">{o.spells.map((s) => <Icon key={s} kind="spell" id={spell(s)?.id ?? s} alt={spell(s)?.name ?? ""} size={30} />)}<span className="text-sm">{o.spells.map((s) => spell(s)?.name).join(" + ")}</span></span>} />
+              left={<span className="flex items-center gap-2">{o.spells.map((s) => <SpellIcon key={s} id={s} size={30} />)}<span className="text-sm">{o.spells.map((s) => spell(s)?.name).join(" + ")}</span></span>} />
           ))}
         </Section>
         <Section title="Skill order">
           {d.skillOrder.map((o, i) => (
             <Row key={i} stat={o}
-              left={<span className="cap text-base font-bold">{maxOrder(o.order).join(" › ")}</span>}
+              left={
+                <span className="flex items-center gap-2.5">
+                  {maxOrder(o.order).map((k, j) => (
+                    <span key={k} className="flex items-center gap-2.5">
+                      {j > 0 && <span aria-hidden className="text-mute">›</span>}
+                      <AbilityIcon championId={championId} k={k} />
+                    </span>
+                  ))}
+                </span>
+              }
               note={<span className="font-mono text-xs tracking-[0.2em] text-mute" aria-label={`Levels 1 to 18: ${[...o.order].join(" ")}`}>{o.order}</span>} />
           ))}
         </Section>

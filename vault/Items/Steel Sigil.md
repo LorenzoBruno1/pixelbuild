@@ -1,0 +1,19 @@
+---
+type: item
+id: 2019
+patch: "16.23.1"
+gold: 1100
+tags: [Armor, Damage]
+---
+# Steel Sigil
+
+**Prix :** 1100 (recette 150) · Revente 770
+
+15 Attack Damage
+30 Armor
+
+**Se construit à partir de :** [[Cloth Armor]], [[Long Sword]], [[Cloth Armor]]
+**Mène à :** [[Death's Dance]], [[Guardian Angel]]
+
+## Quand les pros l'achètent
+_Rempli par l'analyse des parties (à venir)._

@@ -1,0 +1,15 @@
+---
+type: rune
+id: 8226
+tree: Sorcery
+patch: "16.23.1"
+---
+# Manaflow Band
+
+Arbre : [[Sorcery]]
+
+Hitting an enemy champion with an ability permanently increases your maximum mana by 25, up to 250 mana.
+
+After reaching 250 bonus mana, restore 1% of your missing mana every 5 seconds.
+
+Cooldown: 15 seconds

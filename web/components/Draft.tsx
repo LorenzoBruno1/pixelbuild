@@ -3,7 +3,23 @@ import type { ReactNode } from "react";
 import type { Role } from "@/lib/recommend";
 import { Icon } from "./Icon";
 
-export const ROLE_CODE: Record<Role, string> = { TOP: "Top", JUNGLE: "Jgl", MIDDLE: "Mid", BOTTOM: "Bot", UTILITY: "Sup" };
+const ROLE_NAME: Record<Role, string> = { TOP: "Top", JUNGLE: "Jungle", MIDDLE: "Mid", BOTTOM: "Bot", UTILITY: "Support" };
+// Our own lane marks (Riot's position icons are not in Data Dragon): the map as a square, the lane drawn bold.
+const ROLE_PATH: Record<Role, React.ReactNode> = {
+  TOP: <><path d="M2.5 13.5v-11h11" strokeWidth="3" /><path d="M13.5 6.5v7h-7" strokeWidth="1" opacity=".35" /></>,
+  BOTTOM: <><path d="M13.5 2.5v11h-11" strokeWidth="3" /><path d="M2.5 9.5v-7h7" strokeWidth="1" opacity=".35" /></>,
+  MIDDLE: <><path d="M3 13 13 3" strokeWidth="3" /><path d="M2.5 8.5v-6h6M13.5 7.5v6h-6" strokeWidth="1" opacity=".35" /></>,
+  JUNGLE: <path d="M8 14V8M8 10 4 2.5c2.5 1 4 3 4 5.5 0-2.5 1.5-4.5 4-5.5L8 10" strokeWidth="1.6" fill="currentColor" strokeLinejoin="round" />,
+  UTILITY: <path d="M8 2 13 4v4c0 3-2 5-5 6-3-1-5-3-5-6V4z" strokeWidth="1.4" fill="currentColor" fillOpacity=".3" strokeLinejoin="round" />,
+};
+export function RoleIcon({ role, className = "" }: { role: Role; className?: string }) {
+  return (
+    <svg viewBox="0 0 16 16" role="img" aria-label={ROLE_NAME[role]} fill="none" stroke="currentColor" strokeLinecap="square" className={`shrink-0 ${className}`}>
+      <title>{ROLE_NAME[role]}</title>
+      {ROLE_PATH[role]}
+    </svg>
+  );
+}
 
 export type Slot = {
   champ: { id: string; name: string } | null;
@@ -30,9 +46,9 @@ function IntroColumn({ s, side, i }: { s: Slot; side: "ally" | "enemy"; i: numbe
       )}
       <div className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-deep via-deep/70 to-transparent" />
       <div className="absolute inset-x-0 bottom-0 z-10 p-1.5 sm:p-4">
-        <p className="cap text-[10px] font-bold text-mute sm:text-sm">
-          {s.role && ROLE_CODE[s.role]}
-          {s.me && <span className="ml-1.5 bg-gold px-1 text-night">You</span>}
+        <p className="cap flex items-center gap-1.5 text-[10px] font-bold text-mute sm:text-sm">
+          {s.role && <RoleIcon role={s.role} className="size-3.5 text-ink sm:size-5" />}
+          {s.me && <span className="bg-gold px-1 text-night">You</span>}
         </p>
         <p className="cap text-[11px] font-bold leading-tight tracking-[0.01em] [overflow-wrap:normal] sm:text-2xl sm:tracking-[0.06em]">{s.champ?.name}</p>
         {s.riotId && <p className="hidden truncate text-sm text-mute sm:block">{s.riotId}</p>}
@@ -100,7 +116,7 @@ function Row({ s }: { s: Slot }) {
         )}
         <div className="min-w-0 flex-1">
           <p className="flex items-baseline gap-1.5">
-            {s.role && <span className="cap text-[10px] font-bold text-mute">{ROLE_CODE[s.role]}</span>}
+            {s.role && <RoleIcon role={s.role} className="size-3.5 translate-y-0.5 text-mute" />}
             <span className={`cap truncate text-sm font-bold ${s.champ ? (s.me ? "text-gold" : "text-ink") : "text-mute"}`}>{s.champ?.name ?? s.hrefLabel ?? "Empty"}</span>
           </p>
           {s.riotId !== undefined && <p className="truncate text-xs text-mute">{s.riotId}</p>}

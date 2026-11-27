@@ -24,3 +24,11 @@ Statuts : 💡 idée · ✅ retenue · 🗓️ planifiée · ❌ abandonnée
 - **Règles Riot** : défendable (l'historique est visible dans le client, Porofessor fait pareil). Ne jamais traiter les joueurs masqués (mode streamer). Décrire la fonction dans la demande de clé de production. Voir [[Règles Riot]].
 - **À préparer dès maintenant** : l'analyse doit sortir ses résultats par joueur et par champion.
 - **À vérifier** : spectator-v5 renvoie-t-il toujours les runes et le PUUID des adversaires ?
+
+## ✅ Le produit est un tracker (comme OP.GG / dpm.lol), pas un simple site de guides
+- Décidé le 2026-11-27. Chaque joueur a son profil et son dashboard, avec connexion **100 % Riot (RSO)** plus tard. Au lancement : pages statiques, sans login.
+- Conséquences :
+  - pages profil dynamiques, des millions d'URL possibles, rendues à la demande et mises en cache ;
+  - base de données des joueurs et des parties, et rafraîchissement en tâche de fond (quotas Riot) ;
+  - abonnement plus tard (offre gratuite obligatoire, voir [[Règles Riot]]).
+- **Stack retenue** : Next.js + TypeScript + Tailwind, hébergé sur Cloudflare (OpenNext). Score : Next.js 70 %, Astro 30 % pour un tracker, à cause des dashboards, des profils dynamiques et de l'authentification. Pubs dès le départ, avec des emplacements de taille réservée.

@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { Logo } from "@/components/Header";
 import { SearchForm } from "@/components/SearchForm";
-import { AdSlot } from "@/components/AdSlot";
 
 // One question, one field. On submit the Riot ID travels to the header of the game page.
 export default function Home() {
@@ -27,7 +26,6 @@ export default function Home() {
           </p>
         </div>
       </section>
-      <div className="py-8"><AdSlot size="leaderboard" /></div>
     </main>
   );
 }

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Header } from "@/components/Header";
-import { AdSlot } from "@/components/AdSlot";
 import { Teams, type Slot } from "@/components/Draft";
 import { BuildView, NoBuildData } from "@/components/BuildView";
 import { ChampionPicker } from "@/components/ChampionPicker";
@@ -56,8 +55,7 @@ export default async function BuildPage({ params, searchParams }: Props) {
   return (
     <>
       <Header />
-      <div className="py-2"><AdSlot size="leaderboard" /></div>
-      <main className="mx-auto grid max-w-[1600px] gap-x-8 gap-y-4 px-3 pb-12 sm:px-6 lg:grid-cols-[300px_minmax(0,1fr)]">
+      <main className="mx-auto grid max-w-[1600px] gap-x-8 gap-y-4 px-3 pb-12 pt-4 sm:px-6 lg:grid-cols-[300px_minmax(0,1fr)]">
         <aside className="space-y-4 lg:sticky lg:top-[4.5rem] lg:self-start">
           <Teams allies={allies} enemies={enemySlots} allyLabel="You"
             enemyLabel={enemies.length ? `Opponents · ${enemies.length}/5 · click to remove` : "Opponents · 0/5"} />
@@ -66,7 +64,6 @@ export default async function BuildPage({ params, searchParams }: Props) {
               <ChampionPicker champions={allChampions()} hrefTemplate={href([...enemyIds, "{id}"])} label="Add an enemy" disabled={[me.id, ...enemyIds]} />
             </div>
           )}
-          <div className="hidden lg:block"><AdSlot size="rectangle" /></div>
         </aside>
 
         <div className="min-w-0 space-y-4">

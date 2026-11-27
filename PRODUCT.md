@@ -17,7 +17,7 @@ The build adapts to the enemy composition of the live game (anti-heal because th
 
 ## Operating Context
 - Data: Riot API (account-v1, spectator-v5, league-v4) on the server only, Data Dragon for static assets, and high-elo build aggregates produced by a separate data session (`collect.py`).
-- Business model: ads from day one (reserved slots, CLS ≈ 0). Premium later, with a mandatory free tier.
+- Business model: no ads at launch (decided 2026-11-27). Ads later, in reserved slots so content never shifts. Premium later, with a mandatory free tier.
 
 ## Capabilities and Constraints
 - V1: home (Riot ID + server), live game page, manual-comp build page `/build/[champion]`, error states (not found, wrong server, quota, hidden player, not in game). No login, profiles, history, tier list or in-game advice in V1.
@@ -41,7 +41,7 @@ The build adapts to the enemy composition of the live game (anti-heal because th
 2. Numbers next to every choice, with the sample size visible: never a bare recommendation.
 3. Offer options, never orders.
 4. Speed is a feature: server-rendered, almost no JavaScript.
-5. Ads take reserved space and never shift the content.
+5. When ads come, they take reserved space and never shift the content.
 
 ## Accessibility & Inclusion
 WCAG AA contrast, full keyboard use, `prefers-reduced-motion` respected, and win rates never shown by colour alone.

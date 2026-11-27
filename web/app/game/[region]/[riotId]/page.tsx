@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Header } from "@/components/Header";
-import { AdSlot } from "@/components/AdSlot";
 import { Intro, Teams, type Slot } from "@/components/Draft";
 import { BuildView, NoBuildData } from "@/components/BuildView";
 import { ChampionPicker } from "@/components/ChampionPicker";
@@ -104,7 +103,6 @@ export default async function GamePage({ params, searchParams }: Props) {
   const shell = (body: React.ReactNode) => (
     <>
       <Header riotId={id ? `${id.name}#${id.tag}` : raw} region={region} />
-      <div className="py-2"><AdSlot size="leaderboard" /></div>
       {body}
     </>
   );
@@ -201,7 +199,7 @@ export default async function GamePage({ params, searchParams }: Props) {
   const enemySlots = enemies.map((p) => slotOf(p, roleMap.get(p), reg.platform, false));
 
   return shell(
-    <main className="mx-auto grid max-w-[1600px] gap-x-8 gap-y-4 px-3 pb-12 sm:px-6 lg:grid-cols-[300px_minmax(0,1fr)]">
+    <main className="mx-auto grid max-w-[1600px] gap-x-8 gap-y-4 px-3 pb-12 pt-4 sm:px-6 lg:grid-cols-[300px_minmax(0,1fr)]">
       <h1 className="sr-only">{account.gameName}#{account.tagLine} live game</h1>
       {/* The face-off plays once on arrival, not again when the role is corrected. */}
       {!roleParam && <Intro allies={allySlots} enemies={enemySlots} />}
@@ -221,7 +219,6 @@ export default async function GamePage({ params, searchParams }: Props) {
             })}
           </div>
         )}
-        <div className="hidden lg:block"><AdSlot size="rectangle" /></div>
       </aside>
 
       <div className="min-w-0">

@@ -3,7 +3,6 @@ import type { ReactNode } from "react";
 import { LOW_SAMPLE, ROLES, type Picks, type Reason, type Role } from "@/lib/recommend";
 import { item, rune, shard, spell } from "@/lib/dd";
 import { Icon } from "./Icon";
-import { AdSlot } from "./AdSlot";
 
 const ROLE_NAME: Record<Role, string> = { TOP: "Top", JUNGLE: "Jungle", MIDDLE: "Mid", BOTTOM: "Bot", UTILITY: "Support" };
 const pct = (x: number, d = 1) => `${(x * 100).toFixed(d)}%`;
@@ -207,7 +206,6 @@ export function BuildView({
         ))}
       </Section>
 
-      <div className="lg:hidden"><AdSlot size="rectangle" className="my-2" /></div>
 
       <Section title="Situational">
         {picks.active.map((o) => (

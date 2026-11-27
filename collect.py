@@ -20,9 +20,9 @@ seen = set()  # match ids already on disk or in flight
 
 
 def get(host, path):
-    # shortcut: fixed 1.25s spacing per cluster fits the dev key (100 req / 2 min / region); token bucket with a production key
+    # shortcut: fixed 1.5s spacing per cluster = 80 req / 2 min, leaving ~20 for the UI session on the shared dev key; token bucket with a production key
     while True:
-        time.sleep(1.25)
+        time.sleep(1.5)
         req = urllib.request.Request(f"https://{host}.api.riotgames.com{path}",
                                      headers={"X-Riot-Token": KEY, "User-Agent": "build-collector/0.1"})
         try:

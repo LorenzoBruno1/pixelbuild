@@ -3,22 +3,23 @@ import { SearchForm } from "./SearchForm";
 
 export function Logo({ className = "" }: { className?: string }) {
   return (
-    <Link href="/" className={`cap text-xl font-bold tracking-[0.04em] text-ink ${className}`} aria-label="pixelbuild.gg home">
-      pixel<span className="text-gold">build</span><span className="text-mute">.gg</span>
+    <Link href="/" className={`cap shrink-0 text-xl font-bold tracking-[0.04em] text-ink ${className}`} aria-label="pixelbuild.gg home">
+      pixel<span className="text-gold">build</span><span className="hidden text-mute sm:inline">.gg</span>
     </Link>
   );
 }
 
+/** One fixed-height row: the Riot ID sits top-left, right after the logo. */
 export function Header({ riotId, region }: { riotId?: string; region?: string }) {
   return (
-    <header className="flex flex-wrap items-center gap-x-6 gap-y-3 border-b border-line bg-night px-4 py-3 sm:px-8">
+    <header className="sticky top-0 z-50 flex h-14 items-center gap-3 border-b border-line bg-night px-3 sm:gap-5 sm:px-6">
       <Logo />
-      <nav className="cap text-sm text-mute">
-        <Link href="/build" className="hover:text-ink">Builds</Link>
-      </nav>
-      <div className="ml-auto w-full sm:w-auto sm:min-w-[22rem]">
+      <div className="min-w-0 max-w-sm flex-1">
         <SearchForm variant="compact" defaultValue={riotId} defaultRegion={region} />
       </div>
+      <nav className="cap ml-auto hidden text-sm text-mute sm:block">
+        <Link href="/build" className="hover:text-ink">Builds</Link>
+      </nav>
     </header>
   );
 }

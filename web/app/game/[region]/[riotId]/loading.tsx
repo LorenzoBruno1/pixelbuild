@@ -1,16 +1,17 @@
-import { AdSlot } from "@/components/AdSlot";
+"use client";
+import { useParams } from "next/navigation";
+import { Header } from "@/components/Header";
+import { IntroSkeleton } from "@/components/Draft";
+import { parseRiotId } from "@/lib/regions";
 
+/** The typed Riot ID lands in the header (view transition), and the face-off slots wait for the champions. */
 export default function Loading() {
+  const { region, riotId } = useParams<{ region: string; riotId: string }>();
+  const id = parseRiotId(decodeURIComponent(riotId));
   return (
-    <div aria-busy className="space-y-6">
-      <div className="h-[65px] border-b border-line bg-night" />
-      <AdSlot size="leaderboard" />
-      <p className="cap px-4 text-lg font-bold text-mute sm:px-8">Finding the live game…</p>
-      <div className="grid grid-cols-5 gap-1 px-2 sm:px-6 md:flex lg:px-8">
-        {Array.from({ length: 10 }, (_, i) => (
-          <div key={i} className={`skel h-[148px] flex-1 sm:h-[220px] lg:h-[300px] ${i === 4 ? "md:mr-12" : ""}`} />
-        ))}
-      </div>
-    </div>
+    <>
+      <Header riotId={id ? `${id.name}#${id.tag}` : undefined} region={region} />
+      <IntroSkeleton />
+    </>
   );
 }

@@ -30,7 +30,7 @@ function LowSample({ games }: { games: number }) {
 type Stat = { games: number; winRate: number; share?: number };
 function Stats({ s }: { s: Stat }) {
   return (
-    <dl className="grid shrink-0 grid-cols-3 gap-3 text-right text-sm sm:w-64">
+    <dl className="grid shrink-0 grid-cols-3 gap-3 text-right text-sm sm:w-52">
       <div><dt className="sr-only">Win rate</dt><dd className="font-semibold text-ink">{pct(s.winRate)}</dd></div>
       <div><dt className="sr-only">Played by</dt><dd className="text-mute">{s.share !== undefined ? pct(s.share, 0) : "–"}</dd></div>
       <div><dt className="sr-only">Games</dt><dd className="text-mute">{n(s.games)}<LowSample games={s.games} /></dd></div>
@@ -66,7 +66,7 @@ function Section({ title, children, id }: { title: string; children: ReactNode; 
     <section id={id}>
       <div className="flex items-center justify-between border-b border-gold/40">
         <h3 className="cap bg-panel px-3 py-1.5 text-sm font-bold text-ink">{title}</h3>
-        <div aria-hidden className="cap hidden w-64 grid-cols-3 gap-3 px-4 text-right text-[11px] text-mute sm:grid">
+        <div aria-hidden className="cap hidden w-52 grid-cols-3 gap-3 px-3 text-right text-[11px] text-mute sm:grid">
           <span>Win rate</span><span>Played</span><span>Games</span>
         </div>
       </div>
@@ -147,6 +147,7 @@ export function BuildView({
         These numbers are placeholders until this patch&apos;s match data lands.
       </p>
 
+      <div className="gap-x-10 xl:columns-2 [&>*]:mb-5 [&>*]:break-inside-avoid">
       <section aria-label="Why">
         <h3 className="cap inline-block bg-gold px-3 py-1.5 text-sm font-bold text-night">Why, for this game</h3>
         {reasons.length ? (
@@ -182,7 +183,7 @@ export function BuildView({
         ))}
       </Section>
 
-      <AdSlot size="rectangle" className="my-2 lg:hidden" />
+      <div className="lg:hidden"><AdSlot size="rectangle" className="my-2" /></div>
 
       <Section title="Situational">
         {picks.active.map((o) => (
@@ -213,7 +214,6 @@ export function BuildView({
         ))}
       </Section>
 
-      <div className="grid gap-4 md:grid-cols-2">
         <Section title="Summoner spells">
           {d.spells.map((o, i) => (
             <Row key={i} stat={o}
@@ -227,7 +227,6 @@ export function BuildView({
               note={<span className="font-mono text-xs tracking-[0.2em] text-mute" aria-label={`Levels 1 to 18: ${[...o.order].join(" ")}`}>{o.order}</span>} />
           ))}
         </Section>
-      </div>
 
       {picks.matchups.length > 0 && (
         <section aria-label="Matchups">
@@ -242,6 +241,7 @@ export function BuildView({
           </ul>
         </section>
       )}
+      </div>
     </div>
   );
 }
@@ -251,7 +251,7 @@ export function NoBuildData({ championName, children }: { championName: string; 
     <div className="space-y-5 bg-night px-5 py-8 ring-1 ring-line">
       <h2 className="cap text-2xl font-bold">{championName}: no build data yet</h2>
       <p className="mt-2 max-w-prose text-mute">
-        We&apos;re still collecting high-elo games for {championName}. The teams above are live; the build will show here as soon as we have enough games.
+        We&apos;re still collecting high-elo games for {championName}. The teams are live; the build will show here as soon as we have enough games.
       </p>
       {children}
     </div>

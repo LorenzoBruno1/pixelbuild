@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { ViewTransition, useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { REGIONS, parseRiotId, riotIdSlug } from "@/lib/regions";
 
@@ -30,12 +30,14 @@ export function SearchForm({ variant = "hero", defaultValue = "", defaultRegion 
   const hero = variant === "hero";
   return (
     <form onSubmit={submit} noValidate className={hero ? "w-full" : "w-full max-w-md"} role="search">
+      <ViewTransition name="riot-id" share="morph" default="none">
       <div className={`flex items-stretch bg-night/90 ring-1 ring-line focus-within:ring-gold ${hero ? "h-16 sm:h-[72px]" : "h-10"}`}>
         <label className="sr-only" htmlFor={`riot-${variant}`}>Riot ID</label>
         <input
           id={`riot-${variant}`}
           name="riotId"
           defaultValue={defaultValue}
+          autoFocus={hero}
           autoComplete="off"
           autoCapitalize="off"
           spellCheck={false}
@@ -63,6 +65,7 @@ export function SearchForm({ variant = "hero", defaultValue = "", defaultRegion 
           {busy ? "Loading" : hero ? "Lock in" : "Go"}
         </button>
       </div>
+      </ViewTransition>
       <p id={`err-${variant}`} role="alert" className={`text-sm text-enemy ${error ? "mt-2" : "sr-only"}`}>{error}</p>
     </form>
   );

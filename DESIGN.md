@@ -256,3 +256,13 @@ Every build section opens with a solid label block (panel fill, or gold fill for
 - **Don't** add box-shadows or blur; the studio is flat.
 - **Don't** use ally blue or enemy red for anything that isn't a team, a tag tint, or an error.
 - **Don't** set sentences in caps or numbers in the condensed face where they must align in a column.
+
+## Flow revision (2026-11-27)
+
+Requested by Lorenzo after the first build; this section overrides earlier layout notes where they differ.
+
+- **Home** is a single question and one field ("What's your Riot ID?"), like a chat prompt. No art behind it. A 3px strip, half enemy red and half ally blue, is the only brand cue.
+- **Riot ID travel**: the search bar is a shared element (`<ViewTransition name="riot-id">` in `SearchForm`). On submit it morphs from the centre of the home page to the header, top-left, right after the logo (450 ms).
+- **Face-off intro** (`Intro` in `components/Draft.tsx`): under the header, enemies on top (red), your team below (blue), a gold "VS" between them. Columns lock in one by one, VS punches once, then the whole stage shrinks toward the team list after 1.9 s. `loading.tsx` shows the same geometry as skeleton slots, so champions lock into them. Not rendered with `prefers-reduced-motion`, and not replayed when the role is corrected (`?role=`).
+- **Working layout**: a 300px left column (compact teams, enemies first, then bans and a 300x250 ad) and the build on the right taking the rest (about 78% at 1440px). The build flows in two columns from `xl`. On phones the teams become two icon strips with player details behind a disclosure.
+- The header is one sticky 56px row on every page except home.

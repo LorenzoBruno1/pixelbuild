@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Header } from "@/components/Header";
 import { AdSlot } from "@/components/AdSlot";
-import { Draft, type Slot } from "@/components/Draft";
+import { Teams, type Slot } from "@/components/Draft";
 import { BuildView, NoBuildData } from "@/components/BuildView";
 import { ChampionPicker } from "@/components/ChampionPicker";
 import { allChampions, championById, loadBuild } from "@/lib/dd";
@@ -45,7 +45,7 @@ export default async function BuildPage({ params, searchParams }: Props) {
     return `/build/${me.id}${s ? `?${s}` : ""}`;
   };
 
-  const allies: Slot[] = [{ champ: { id: me.id, name: me.name }, role: role ?? undefined, me: true }, ...Array.from({ length: 4 }, () => ({ champ: null, hrefLabel: "Ally" }))];
+  const allies: Slot[] = [{ champ: { id: me.id, name: me.name }, role: role ?? undefined, me: true }];
   const enemySlots: Slot[] = Array.from({ length: 5 }, (_, i) => {
     const c = enemies[i];
     return c
@@ -56,30 +56,30 @@ export default async function BuildPage({ params, searchParams }: Props) {
   return (
     <>
       <Header />
-      <div className="py-3"><AdSlot size="leaderboard" /></div>
-      <main className="space-y-6 pb-12">
-        <div className="px-3 sm:px-6 lg:px-8">
-          <h1 className="cap text-2xl font-bold sm:text-3xl">{me.name} vs your enemy comp</h1>
-          <p className="mt-1 max-w-2xl text-[15px] text-mute">
-            Add the champions you&apos;re facing. The build below updates for this comp: anti-heal against healers, armor against heavy AD, stasis against assassins.
-          </p>
-        </div>
-
-        <Draft allies={allies} enemies={enemySlots} allyLabel="You" enemyLabel={enemies.length === 5 ? "Opponents · 5/5 · click one to swap" : `Opponents · ${enemies.length}/5`} />
-
-        <div className="mx-auto flex max-w-[1400px] gap-6 px-3 sm:px-6 lg:px-8">
-          <div className="min-w-0 flex-1 space-y-6">
-            {enemies.length < 5 && <div id="picker" className="scroll-mt-4 bg-night p-4 ring-1 ring-line">
+      <div className="py-2"><AdSlot size="leaderboard" /></div>
+      <main className="mx-auto grid max-w-[1600px] gap-x-8 gap-y-4 px-3 pb-12 sm:px-6 lg:grid-cols-[300px_minmax(0,1fr)]">
+        <aside className="space-y-4 lg:sticky lg:top-[4.5rem] lg:self-start">
+          <Teams allies={allies} enemies={enemySlots} allyLabel="You"
+            enemyLabel={enemies.length ? `Opponents · ${enemies.length}/5 · click to remove` : "Opponents · 0/5"} />
+          {enemies.length < 5 && (
+            <div id="picker" className="scroll-mt-20">
               <ChampionPicker champions={allChampions()} hrefTemplate={href([...enemyIds, "{id}"])} label="Add an enemy" disabled={[me.id, ...enemyIds]} />
-            </div>}
-            {rec && build ? (
-              <BuildView championName={me.name} patch={build.patch} picks={rec.picks} reasons={rec.reasons}
-                roles={Object.keys(build.roles) as Role[]} roleHref={(r) => href(enemyIds, r)} />
-            ) : (
-              <NoBuildData championName={me.name} />
-            )}
+            </div>
+          )}
+          <div className="hidden lg:block"><AdSlot size="rectangle" /></div>
+        </aside>
+
+        <div className="min-w-0 space-y-4">
+          <div>
+            <h1 className="cap text-2xl font-bold sm:text-3xl">{me.name} vs your enemy comp</h1>
+            <p className="mt-1 max-w-2xl text-sm text-mute">Add the champions you&apos;re facing: the build updates for that comp.</p>
           </div>
-          <aside className="sticky top-4 hidden self-start lg:block"><AdSlot size="skyscraper" /></aside>
+          {rec && build ? (
+            <BuildView championName={me.name} patch={build.patch} picks={rec.picks} reasons={rec.reasons}
+              roles={Object.keys(build.roles) as Role[]} roleHref={(r) => href(enemyIds, r)} />
+          ) : (
+            <NoBuildData championName={me.name} />
+          )}
         </div>
       </main>
     </>

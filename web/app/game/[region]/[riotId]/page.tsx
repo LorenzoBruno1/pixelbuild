@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Header } from "@/components/Header";
 import { AdSlot } from "@/components/AdSlot";
-import { Draft, type Slot } from "@/components/Draft";
+import { Intro, Teams, type Slot } from "@/components/Draft";
 import { BuildView, NoBuildData } from "@/components/BuildView";
 import { ChampionPicker } from "@/components/ChampionPicker";
 import { ButtonLink, StatePanel } from "@/components/StatePanel";
@@ -27,14 +27,22 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+const APEX: Record<string, string> = { CHALLENGER: "Chall", GRANDMASTER: "GM", MASTER: "Master" };
+const DIVISION: Record<string, string> = { I: "1", II: "2", III: "3", IV: "4" };
+
 async function RankLine({ platform, puuid }: { platform: string; puuid: string }) {
   try {
     const r = await getSoloRank(platform, puuid);
     if (!r) return <span className="text-mute">Unranked</span>;
-    const apex = ["MASTER", "GRANDMASTER", "CHALLENGER"].includes(r.tier);
-    const tier = r.tier[0] + r.tier.slice(1).toLowerCase();
+    const full = r.tier[0] + r.tier.slice(1).toLowerCase();
+    // Short form for the narrow team list; the full tier stays in the tooltip.
+    const short = APEX[r.tier] ?? `${r.tier[0]}${DIVISION[r.rank] ?? ""}`;
     const wr = Math.round((100 * r.wins) / Math.max(1, r.wins + r.losses));
-    return <span><span className="whitespace-nowrap">{tier}{apex ? "" : ` ${r.rank}`} · {r.leaguePoints} LP</span> <span className="whitespace-nowrap text-mute">{wr}% WR</span></span>;
+    return (
+      <span className="whitespace-nowrap" title={`${full}${APEX[r.tier] ? "" : ` ${r.rank}`}, ${r.leaguePoints} LP, ${wr}% win rate`}>
+        {short} {r.leaguePoints} LP <span className="text-mute">· {wr}%</span>
+      </span>
+    );
   } catch {
     return <span className="text-mute">Rank unavailable</span>;
   }
@@ -52,7 +60,7 @@ function slotOf(p: Participant, role: Role | undefined, platform: string, me: bo
     spells: [p.spell1Id, p.spell2Id].map((s) => spell(s)).filter(Boolean),
     keystone: p.perks?.perkIds?.[0] ? { id: p.perks.perkIds[0], name: rune(p.perks.perkIds[0])?.name ?? "Keystone" } : undefined,
     rank: hidden || p.bot ? undefined : (
-      <Suspense fallback={<span className="skel inline-block h-3 w-24 align-middle" />}>
+      <Suspense fallback={<span className="skel inline-block h-3 w-20 align-middle" />}>
         <RankLine platform={platform} puuid={p.puuid!} />
       </Suspense>
     ),
@@ -70,7 +78,7 @@ export default async function GamePage({ params, searchParams }: Props) {
   const shell = (body: React.ReactNode) => (
     <>
       <Header riotId={id ? `${id.name}#${id.tag}` : raw} region={region} />
-      <div className="py-3"><AdSlot size="leaderboard" /></div>
+      <div className="py-2"><AdSlot size="leaderboard" /></div>
       {body}
     </>
   );
@@ -161,62 +169,54 @@ export default async function GamePage({ params, searchParams }: Props) {
   const build = myChamp ? await loadBuild(myChamp.id) : null;
   const enemyChamps = enemies.map((p) => championByKey(p.championId)).filter((c) => c !== null);
   const rec = build ? recommend(build, roleMap.get(me) ?? null, enemyChamps) : null;
-  const bans = (t: number) => game.bannedChampions.filter((b) => b.teamId === t && b.championId > 0);
   const minutes = Math.max(0, Math.floor((Date.now() - game.gameStartTime) / 60000));
 
+  const allySlots = allies.map((p) => slotOf(p, roleMap.get(p), reg.platform, p === me));
+  const enemySlots = enemies.map((p) => slotOf(p, roleMap.get(p), reg.platform, false));
+
   return shell(
-    <main className="space-y-6 pb-12">
-      <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 px-3 sm:px-6 lg:px-8">
-        <h1 className="cap text-xl font-bold sm:text-2xl">
-          {account.gameName}<span className="text-mute">#{account.tagLine}</span> · live game
-        </h1>
-        <p className="text-sm text-mute">
+    <main className="mx-auto grid max-w-[1600px] gap-x-8 gap-y-4 px-3 pb-12 sm:px-6 lg:grid-cols-[300px_minmax(0,1fr)]">
+      <h1 className="sr-only">{account.gameName}#{account.tagLine} live game</h1>
+      {/* The face-off plays once on arrival, not again when the role is corrected. */}
+      {!roleParam && <Intro allies={allySlots} enemies={enemySlots} />}
+
+      <aside className="space-y-4 lg:sticky lg:top-[4.5rem] lg:self-start">
+        <p className="text-xs text-mute">
           {reg.label} · {QUEUES[game.gameQueueConfigId] ?? game.gameMode} · {game.gameStartTime > 0 ? `${minutes} min in` : "loading screen"}
           {classic && " · roles are guessed"}
         </p>
-      </div>
+        <Teams allies={allySlots} enemies={enemySlots} />
+        {game.bannedChampions.some((b) => b.championId > 0) && (
+          <div className="flex flex-wrap items-center gap-1 text-xs text-mute">
+            <span className="cap mr-1">Bans</span>
+            {game.bannedChampions.map((b) => {
+              const c = championByKey(b.championId);
+              return c && <Icon key={`${b.teamId}-${b.pickTurn}`} kind="champion" id={c.id} alt={`${c.name} banned`} size={22} className="grayscale" />;
+            })}
+          </div>
+        )}
+        <div className="hidden lg:block"><AdSlot size="rectangle" /></div>
+      </aside>
 
-      <Draft
-        allies={allies.map((p) => slotOf(p, roleMap.get(p), reg.platform, p === me))}
-        enemies={enemies.map((p) => slotOf(p, roleMap.get(p), reg.platform, false))}
-      />
-
-      {game.bannedChampions.length > 0 && (
-        <div className="flex flex-wrap items-center justify-between gap-3 px-3 text-xs text-mute sm:px-6 lg:px-8">
-          {[me.teamId, me.teamId === 100 ? 200 : 100].map((t) => (
-            <div key={t} className="flex items-center gap-1.5">
-              <span className="cap mr-1">Bans</span>
-              {bans(t).map((b) => {
-                const c = championByKey(b.championId);
-                return c && <Icon key={b.pickTurn} kind="champion" id={c.id} alt={`${c.name} banned`} size={24} className="grayscale" />;
-              })}
-            </div>
-          ))}
-        </div>
-      )}
-
-      <div className="mx-auto flex max-w-[1400px] gap-6 px-3 sm:px-6 lg:px-8">
-        <div className="min-w-0 flex-1">
-          {myChamp && rec && build ? (
-            <BuildView
-              championName={myChamp.name}
-              patch={build.patch}
-              picks={rec.picks}
-              reasons={rec.reasons}
-              roles={Object.keys(build.roles) as Role[]}
-              roleHref={(r) => `${self}?role=${r}`}
+      <div className="min-w-0">
+        {myChamp && rec && build ? (
+          <BuildView
+            championName={myChamp.name}
+            patch={build.patch}
+            picks={rec.picks}
+            reasons={rec.reasons}
+            roles={Object.keys(build.roles) as Role[]}
+            roleHref={(r) => `${self}?role=${r}`}
+          />
+        ) : (
+          <NoBuildData championName={myChamp?.name ?? "This champion"}>
+            <ChampionPicker
+              champions={allChampions()}
+              hrefTemplate={`/build/{id}?vs=${enemyChamps.map((c) => c.id).join(",")}`}
+              label="See another champion's build against these opponents"
             />
-          ) : (
-            <NoBuildData championName={myChamp?.name ?? "This champion"}>
-              <ChampionPicker
-                champions={allChampions()}
-                hrefTemplate={`/build/{id}?vs=${enemyChamps.map((c) => c.id).join(",")}`}
-                label="See another champion's build against these opponents"
-              />
-            </NoBuildData>
-          )}
-        </div>
-        <aside className="sticky top-4 hidden self-start lg:block"><AdSlot size="skyscraper" /></aside>
+          </NoBuildData>
+        )}
       </div>
     </main>,
   );

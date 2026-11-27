@@ -47,3 +47,15 @@ a { text-underline-offset: 3px; }
 .skel { background: linear-gradient(90deg, #151f3a 0, #1d2a4b 50%, #151f3a 100%); background-size: 200% 100%; }
 @media (prefers-reduced-motion: no-preference) { .skel { animation: skel 1.2s linear infinite; } }
 @keyframes skel { to { background-position: -200% 0; } }
+
+/* Face-off intro: plays once over the game page, then shrinks toward the team list. No motion: never shown. */
+.intro { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .intro { display: flex; transform-origin: 0 0; animation: intro-out 450ms cubic-bezier(0.7, 0, 0.2, 1) 1900ms forwards; }
+  .intro .vs { animation: vs 520ms cubic-bezier(0.16, 1, 0.3, 1) 850ms; }
+}
+@keyframes intro-out { to { transform: scale(0.2); opacity: 0; visibility: hidden; } }
+@keyframes vs { 35% { transform: scale(1.9); } }
+
+/* The Riot ID bar travelling from the home page to the header. */
+::view-transition-group(.morph) { animation-duration: 450ms; animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1); }

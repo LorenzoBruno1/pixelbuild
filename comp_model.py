@@ -1,0 +1,120 @@
+"""Whole-comp adaptation model: how high-elo players change their items against the full enemy team.
+
+The enemy team is reduced to 6 traits (measured profiles). For each (role, champion class) group and each item,
+a ridge logistic regression learns how each trait moves the purchase odds, starting from the champion's own
+purchase rate (offset). Champions of a group share the slopes, so rare champions benefit from the whole class.
+Only slopes at least 2 standard errors from zero are kept.
+
+p(item | champion, role, enemies) = sigmoid( logit(base rate of the champion-role) + w . z(enemies) )
+"""
+import numpy as np
+
+FEATURES = ["enemyAPShare", "healers", "tanks", "assassins", "heavyCC", "ranged"]
+LABELS = {"enemyAPShare": "magic damage", "healers": "healers", "tanks": "tanks", "assassins": "assassins",
+          "heavyCC": "heavy crowd control", "ranged": "ranged champions"}
+TAG = {"healers": "Healer", "tanks": "Tank", "assassins": "Assassin", "heavyCC": "HeavyCC"}
+MIN_RATE, MIN_GAMES, RIDGE, Z_KEEP = 0.03, 20, 2.0, 2.0
+
+
+def traits(enemies, prof, ranged):
+    p = [prof.get(e, {}) for e in enemies]
+    return [float(np.mean([x.get("apShare", 0.5) for x in p])) if p else 0.5,
+            *[sum(TAG[f] in x.get("tags", []) for x in p) for f in ("healers", "tanks", "assassins", "heavyCC")],
+            sum(e in ranged for e in enemies)]
+
+
+def targets(g):
+    """Items that define the build: first 4 completed items + boots."""
+    return set(g["legend"][:4]) | ({g["boots"]} if g["boots"] else set())
+
+
+def logit(p):
+    p = min(max(p, 0.01), 0.99)
+    return float(np.log(p / (1 - p)))
+
+
+def fit_one(Z, y, off):
+    w = np.zeros(Z.shape[1])
+    for _ in range(25):  # Newton steps with ridge
+        p = 1 / (1 + np.exp(-(off + Z @ w)))
+        H = Z.T @ (Z * (p * (1 - p))[:, None]) + RIDGE * np.eye(Z.shape[1])
+        step = np.linalg.solve(H, Z.T @ (y - p) - RIDGE * w)
+        w += step
+        if np.abs(step).max() < 1e-6:
+            break
+    se = np.sqrt(np.diag(np.linalg.inv(H)))
+    return np.where(np.abs(w) / se >= Z_KEEP, w, 0.0)
+
+
+def group_of(champ, role):
+    return f"{role}|{champ['tags'][0]}"
+
+
+def fit(rows, champs, prof):
+    """rows: participant-games with champ, role, enemies, legend, boots. Returns the model dict (JSON-ready)."""
+    ranged = {c for c, ch in champs.items() if ch["stats"]["attackrange"] >= 350}
+    X = np.array([traits(g["enemies"], prof, ranged) for g in rows])
+    mean, std = X.mean(0), X.std(0) + 1e-9
+    Z = (X - mean) / std
+    base = {}  # (champ, role) -> {item: smoothed share}
+    by_cr = {}
+    for i, g in enumerate(rows):
+        by_cr.setdefault((g["champ"], g["role"]), []).append(i)
+    for key, idx in by_cr.items():
+        cnt = {}
+        for i in idx:
+            for it in targets(rows[i]):
+                cnt[it] = cnt.get(it, 0) + 1
+        base[key] = {it: (k + 0.5) / (len(idx) + 1) for it, k in cnt.items()}
+    groups = {}
+    by_group = {}
+    for i, g in enumerate(rows):
+        if g["champ"] in champs:
+            by_group.setdefault(group_of(champs[g["champ"]], g["role"]), []).append(i)
+    for gk, idx in by_group.items():
+        cnt = {}
+        for i in idx:
+            for it in targets(rows[i]):
+                cnt[it] = cnt.get(it, 0) + 1
+        items = {}
+        for it, k in cnt.items():
+            if k < MIN_GAMES or k / len(idx) < MIN_RATE:
+                continue
+            y = np.array([it in targets(rows[i]) for i in idx], dtype=float)
+            off = np.array([logit(base[(rows[i]["champ"], rows[i]["role"])].get(it, 0.5 / (len(by_cr[(rows[i]["champ"], rows[i]["role"])]) + 1)))
+                            for i in idx])
+            w = fit_one(Z[idx], y, off)
+            if w.any():
+                items[str(it)] = [round(float(v), 3) for v in w]
+        groups[gk] = {"games": len(idx), "items": items}
+    return {"features": FEATURES, "mean": mean.round(4).tolist(), "std": std.round(4).tolist(),
+            "ranged": sorted(ranged), "groups": groups}, base
+
+
+def predict(model, champ, role, enemies, rates, prof, names=None):
+    """rates: the champion-role's {item: share}. Returns items sorted by how much this comp raises them."""
+    z = (np.array(traits(enemies, prof, set(model["ranged"]))) - model["mean"]) / model["std"]
+    out = []
+    for it, w in model["groups"].get(group_of(champ, role), {}).get("items", {}).items():
+        b = rates.get(it) or rates.get(int(it))
+        if not b:
+            continue  # never recommend an item this champion does not build
+        contrib = np.array(w) * z
+        p = 1 / (1 + np.exp(-(logit(b) + contrib.sum())))
+        top = int(np.argmax(np.abs(contrib)))
+        f, more = FEATURES[top], z[top] > 0
+        because = (LABELS[f] if more else ("physical damage" if f == "enemyAPShare" else "few " + LABELS[f])) if contrib[top] else None
+        who = [names.get(e, e) if names else e for e in enemies if TAG.get(f) in prof.get(e, {}).get("tags", [])] if f in TAG and more else []
+        out.append(dict(item=int(it), base=round(b, 3), p=round(float(p), 3), lift=round(float(p - b), 3), because=because, champions=who))
+    return sorted(out, key=lambda x: -x["lift"])
+
+
+def _selftest():
+    rng = np.random.default_rng(0)
+    Z = rng.normal(size=(2000, 2))
+    y = (rng.random(2000) < 1 / (1 + np.exp(-(1.5 * Z[:, 0])))).astype(float)
+    w = fit_one(Z, y, np.zeros(2000))
+    assert 1.2 < w[0] < 1.8 and w[1] == 0, w  # recovers the true slope, drops the null one
+
+
+_selftest()

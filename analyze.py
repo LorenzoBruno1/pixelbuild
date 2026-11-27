@@ -5,6 +5,8 @@ Writes web/data/builds/{championKey}.json and web/data/builds/_profiles.json (en
 """
 import collections, glob, gzip, json, os, urllib.request
 
+import comp_model
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "web", "data", "builds")  # read by the site and by gen_vault.py
 DD = "https://ddragon.leagueoflegends.com"
@@ -147,6 +149,9 @@ def main():
     total = len({id(g) for g in games}) / 10 or 1
     patch = max(patches, key=lambda p: tuple(map(int, p.split("."))))
 
+    model, base = comp_model.fit(games, champs, prof)
+    with open(os.path.join(OUT, "_comp_model.json"), "w") as f:
+        json.dump(model, f)
     for c, champ in champs.items():
         roles = {}
         for (cc, role), rows in by.items():
@@ -184,6 +189,8 @@ def main():
                                                     "perks2": list(k[3]), "shards": list(k[4])}),
                 skillOrder=top(pr, pw, n, 2, lambda k: {"priority": k, "order": rep[k]}),
                 spells=top(sp, sw2, n, 2, lambda k: {"spells": list(k)}),
+                group=comp_model.group_of(champ, role),
+                itemRates={str(i): round(b, 3) for i, b in sorted(base[(c, role)].items(), key=lambda kv: -kv[1]) if b * (n + 1) >= 2.5},  # bought at least twice: rare counter-items stay candidates
                 vs={str(e): {"games": a, "winRate": ratio(w, a), "note": f"vs {champs[e]['name'] if e in champs else e}: {round(100 * w / a)}% win rate over {a} high-elo games"}
                     for e, (a, w) in sorted(vs.items(), key=lambda x: -x[1][0]) if a >= 5},
             )
@@ -198,7 +205,8 @@ def main():
     for path in files:
         for r in json.load(open(path))["roles"].values():
             assert 0 <= r["winRate"] <= 1 and all(0 <= x["share"] <= 1 for x in r["core"] + r["starter"])
-    print(f"{len(games)} champion-games, {len(files)} champions, patches {dict(patches)}")
+    kept = sum(len(g["items"]) for g in model["groups"].values())
+    print(f"{len(games)} champion-games, {len(files)} champions, patches {dict(patches)}, comp model: {len(model['groups'])} groups, {kept} item slopes")
 
 
 if __name__ == "__main__":

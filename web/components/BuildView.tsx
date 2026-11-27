@@ -5,13 +5,14 @@ import type { BuildPath, Playstyle, RealRole } from "@/lib/plan";
 import { abilities, item, rune, shard, spell } from "@/lib/dd";
 import { Icon } from "./Icon";
 import { Tip } from "./Tip";
+import { Matchups } from "./Matchups";
 
 const ROLE_NAME: Record<Role, string> = { TOP: "Top", JUNGLE: "Jungle", MIDDLE: "Mid", BOTTOM: "Bot", UTILITY: "Support" };
 const pct = (x: number, d = 1) => `${(x * 100).toFixed(d)}%`;
 const n = (x: number) => x.toLocaleString("en-US");
 const itemName = (id: number) => item(id)?.name ?? `Item ${id}`;
 
-function ItemIcon({ id, size = 32, className = "" }: { id: number; size?: number; className?: string }) {
+export function ItemIcon({ id, size = 32, className = "" }: { id: number; size?: number; className?: string }) {
   const it = item(id);
   return (
     <Tip title={itemName(id)} aside={it && (it.gold > 0 ? `${n(it.gold)} gold` : "Free")}
@@ -43,7 +44,7 @@ function RuneIcon({ id, size, className = "rounded-full" }: { id: number; size: 
 function SpellIcon({ id, size }: { id: number; size: number }) {
   const sp = spell(id);
   return (
-    <Tip title={sp?.name ?? `Spell ${id}`} aside={sp?.cd ? `${sp.cd}s cooldown` : undefined} card={sp?.desc && <span className="mt-2 block">{sp.desc}</span>}>
+    <Tip end title={sp?.name ?? `Spell ${id}`} aside={sp?.cd ? `${sp.cd}s cooldown` : undefined} card={sp?.desc && <span className="mt-2 block">{sp.desc}</span>}>
       <Icon kind="spell" id={sp?.id ?? id} alt={sp?.name ?? ""} size={size} tip />
     </Tip>
   );
@@ -54,7 +55,7 @@ function AbilityIcon({ championId, k, size = 34 }: { championId: string; k: stri
   const a = abilities(championId)["QWER".indexOf(k)];
   if (!a) return <span className="cap text-base font-bold">{k}</span>;
   return (
-    <Tip title={`${k} · ${a.name}`} aside={a.cd ? `${a.cd}s` : undefined} card={<span className="mt-2 block">{a.desc}</span>}>
+    <Tip end title={`${k} · ${a.name}`} aside={a.cd ? `${a.cd}s` : undefined} card={<span className="mt-2 block">{a.desc}</span>}>
       <span className="relative inline-flex">
         <Icon kind="ability" id={`${championId}${k}`} alt={`${k}: ${a.name}`} size={size} tip />
         <span aria-hidden className="cap absolute -bottom-1 -right-1 bg-deep px-1 text-[11px] font-bold leading-4 text-ink ring-1 ring-line">{k}</span>
@@ -146,12 +147,6 @@ function maxOrder(order: string) {
   return ["Q", "W", "E"].sort((a, b) => (at[a] ?? 99) - (at[b] ?? 99));
 }
 
-const VERDICT = {
-  favoured: ["Favoured lane", "text-ally"],
-  even: ["Even lane", "text-ink"],
-  hard: ["Hard lane", "text-enemy"],
-  unknown: ["Too few games for a verdict", "text-mute"],
-} as const;
 
 export function BuildView({
   championId, championName, patch, role, data, roles, roleHref, paths, style,
@@ -167,7 +162,6 @@ export function BuildView({
   paths: BuildPath[];
   style: Playstyle;
 }) {
-  const [verdict, tone] = VERDICT[style.verdict];
   return (
     <div className="space-y-4">
       <div className="flex flex-wrap items-end justify-between gap-3">
@@ -188,38 +182,10 @@ export function BuildView({
       </div>
 
       <div className="grid gap-x-8 gap-y-6 xl:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)]">
-        <div className="space-y-4">
+        <div className="min-w-0 space-y-4">
           {paths.map((p) => <PathStrip key={p.style} path={p} solo={paths.length === 1} suggested={paths.length === 1 || p.style === style.lean} />)}
 
-          <div className="grid gap-x-8 gap-y-5 pt-1 sm:grid-cols-2">
-            <Panel title="Summoner spells">
-              <ul className="space-y-3">
-                {data.spells.slice(0, 2).map((o, i) => (
-                  <li key={i} className="flex items-center gap-3">
-                    <span className="flex gap-1">{o.spells.map((s) => <SpellIcon key={s} id={s} size={32} />)}</span>
-                    <span><span className="block text-sm">{o.spells.map((s) => spell(s)?.name).join(" + ")}</span><StatLine s={o} /></span>
-                  </li>
-                ))}
-              </ul>
-            </Panel>
-            <Panel title="Skill order">
-              <ul className="space-y-3">
-                {data.skillOrder.slice(0, 2).map((o, i) => (
-                  <li key={i} className="space-y-1.5">
-                    <span className="flex items-center gap-2.5">
-                      {maxOrder(o.order).map((k, j) => (
-                        <span key={k} className="flex items-center gap-2.5">
-                          {j > 0 && <span aria-hidden className="text-mute">›</span>}
-                          <AbilityIcon championId={championId} k={k} />
-                        </span>
-                      ))}
-                    </span>
-                    <StatLine s={o} />
-                  </li>
-                ))}
-              </ul>
-            </Panel>
-          </div>
+          <Matchups style={style} />
         </div>
 
         <div className="space-y-6">
@@ -240,21 +206,32 @@ export function BuildView({
             </ul>
           </Panel>
 
-          <Panel title="How to play this lane" accent>
-            <p className={`cap text-lg font-bold leading-none ${tone}`}>{verdict}</p>
-            {style.matchups.some((m) => m.games) && (
-              <p className="mt-1.5 text-xs text-mute">
-                {style.matchups.filter((m) => m.games).map((m) => `vs ${m.name} ${pct(m.winRate!, 0)} (${n(m.games!)} games)`).join(" · ")}
-              </p>
-            )}
-            {style.lines.length > 0 ? (
-              <ul className="mt-3 space-y-2 text-[15px] leading-snug">
-                {style.lines.map((l) => <li key={l} className="border-l border-gold/50 pl-3">{l}</li>)}
-              </ul>
-            ) : (
-              <p className="mt-3 text-sm text-mute">Add your lane opponents to get advice for this matchup.</p>
-            )}
-            <p className="mt-3 text-[11px] text-mute">From matchup win rates and champion profiles measured in high-elo games.</p>
+          <Panel title="Summoner spells">
+            <ul className="space-y-3">
+              {data.spells.slice(0, 2).map((o, i) => (
+                <li key={i} className="flex items-center gap-3">
+                  <span className="flex gap-1">{o.spells.map((s) => <SpellIcon key={s} id={s} size={32} />)}</span>
+                  <span><span className="block text-sm">{o.spells.map((s) => spell(s)?.name).join(" + ")}</span><StatLine s={o} /></span>
+                </li>
+              ))}
+            </ul>
+          </Panel>
+          <Panel title="Skill order">
+            <ul className="space-y-3">
+              {data.skillOrder.slice(0, 2).map((o, i) => (
+                <li key={i} className="space-y-1.5">
+                  <span className="flex items-center gap-2.5">
+                    {maxOrder(o.order).map((k, j) => (
+                      <span key={k} className="flex items-center gap-2.5">
+                        {j > 0 && <span aria-hidden className="text-mute">›</span>}
+                        <AbilityIcon championId={championId} k={k} />
+                      </span>
+                    ))}
+                  </span>
+                  <StatLine s={o} />
+                </li>
+              ))}
+            </ul>
           </Panel>
         </div>
       </div>

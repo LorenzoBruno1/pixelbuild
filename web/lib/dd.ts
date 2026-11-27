@@ -3,6 +3,7 @@ import dd from "@/data/ddragon.json";
 import priors from "@/data/roles.json";
 import model from "@/data/builds/_comp_model.json";
 import profs from "@/data/builds/_profiles.json";
+import sheets from "@/data/sheets.json";
 import type { CompModel, Profiles } from "./plan";
 import type { ChampInfo, ChampionBuild } from "./recommend";
 import type { RolePriors } from "./roles";
@@ -56,3 +57,7 @@ export function offense(id: number): number {
   const def = stats.filter((s) => !OFFENSE.test(s) && DEFENSE.test(s)).length;
   return off + def ? off / (off + def) : 0.5;
 }
+
+/** Editorial "how to play against" notes per champion (data/sheets.json). Ratings are 1 to 5. */
+export type Sheet = { kind: string; danger: string; when: string; notes: string[]; jungle?: string; early: number; kill: number; scaling: number };
+export const sheet = (championId: string): Sheet | undefined => (sheets as Record<string, Sheet>)[championId];

@@ -56,3 +56,10 @@ Statuts : 💡 idée · ✅ retenue · 🗓️ planifiée · ❌ abandonnée
 - Exemples : Aatrox derrière → Maw of Malmortius (20 % contre 7 % devant) ; Ahri devant → Rabadon's plus tôt.
 - Affiché **avant la partie**, comme un plan conditionnel. Ce n'est pas un conseil en direct, qui reste abandonné.
 - Limite : par matchup précis, les échantillons sont encore petits (seuil de 5 décisions). La grande collecte en cours va les remplir.
+
+## Matchups mesurés (demande pour la session données, 2026-11-27)
+La carte de matchup affiche aujourd'hui : taux de victoire mesuré + objet « si tu es en avance / en retard » (mesurés), et des notes + 3 notes sur 5 (pression early, menace de kill, scaling) **éditoriales**, une fiche par champion adverse (`web/data/sheets.json`), pas par paire de champions.
+Pour arriver au niveau d'un guide écrit à la main :
+- Remplacer les 3 notes éditoriales par des mesures par champion-rôle : écart d'or à 15 min, kills en solo avant 15 min, taux de victoire par durée de partie (scaling).
+- Plus de parties par matchup : la plupart ont moins de 10 parties, donc pas de verdict.
+- Notes par paire (ex. Diana contre Lee Sin) : à écrire à la main par un joueur expert, ou générées puis relues. Non fait.

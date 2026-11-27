@@ -66,10 +66,8 @@ test("playstyle: bot lane reads both lane opponents, the partner and the jungler
     { champ: byId.Viego, role: "JUNGLE" as const }, { champ: byId.Garen, role: "TOP" as const },
   ];
   const s = playstyle(me, allies, enemies, seraphine.roles.UTILITY.vs, P);
-  assert.deepEqual(s.matchups.map((m) => m.name), ["Xayah", "Rakan"]);
-  assert.ok(s.lines.some((l) => l.startsWith("Rakan")));
-  assert.ok(s.lines.some((l) => l.includes("Caitlyn")));
-  assert.ok(!s.lines.some((l) => l.includes("Garen")), "top laner is not our lane");
+  assert.deepEqual(s.foes.map((f) => [f.champ.name, f.where]), [["Xayah", "lane"], ["Rakan", "lane"], ["Viego", "jungle"], ["Garen", "other"]]);
+  assert.ok(s.partner?.includes("Caitlyn"));
   assert.ok(["aggressive", "safe"].includes(s.lean));
 });
 
@@ -82,5 +80,16 @@ test("playstyle: verdict follows the matchup win rate, and a solo lane faces one
   const good = playstyle(me, [me], [zed], { [byId.Zed.key]: { games: 50, winRate: 0.6, note: "" } }, P);
   assert.equal(good.verdict, "favoured");
   assert.equal(good.lean, "aggressive");
+  assert.equal(good.foes[0].verdict, "favoured");
   assert.equal(playstyle(me, [me], [zed], {}, P).verdict, "unknown");
+  assert.equal(playstyle(me, [me], [zed], { [byId.Zed.key]: { games: 6, winRate: 0.9, note: "" } }, P).foes[0].verdict, "unknown", "too few games");
+});
+
+test("sheets: every champion has matchup notes in the expected shape", async () => {
+  const sheets = (await import("../data/sheets.json", { with: { type: "json" } })).default as Record<string, any>;
+  for (const c of Object.values(byId)) {
+    const s = sheets[c.id];
+    assert.ok(s && s.kind && s.danger && s.when && s.notes.length === 2, c.id);
+    for (const k of ["early", "kill", "scaling"]) assert.ok(s[k] >= 1 && s[k] <= 5, `${c.id} ${k}`);
+  }
 });

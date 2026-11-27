@@ -59,3 +59,11 @@ a { text-underline-offset: 3px; }
 
 /* The Riot ID bar travelling from the home page to the header. */
 ::view-transition-group(.morph) { animation-duration: 450ms; animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1); }
+
+/* Matchup tabs without JavaScript: the checked radio in tab N shows panel N. */
+.panels > * { display: none; }
+.tabs:has(.tab:nth-child(1) input:checked) .panels > :nth-child(1),
+.tabs:has(.tab:nth-child(2) input:checked) .panels > :nth-child(2),
+.tabs:has(.tab:nth-child(3) input:checked) .panels > :nth-child(3),
+.tabs:has(.tab:nth-child(4) input:checked) .panels > :nth-child(4),
+.tabs:has(.tab:nth-child(5) input:checked) .panels > :nth-child(5) { display: block; }

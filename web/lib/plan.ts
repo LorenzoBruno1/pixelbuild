@@ -63,6 +63,7 @@ export type RealRole = RoleBuild & {
   items?: (Stat & { item: number })[];
   group?: string;
   itemRates?: Record<string, number>;
+  vs: Record<string, RoleBuild["vs"][string] & { byLaneState?: Foe["byLaneState"] }>;
 };
 
 export type Style = "aggressive" | "safe";
@@ -126,67 +127,69 @@ export function twoBuilds(data: RealRole, lifts: Lift[], offense: (item: number)
   return same(paths[0], paths[1]) ? [paths[0]] : paths;
 }
 
-/* ---------- Playstyle for this lane ---------- */
+/* ---------- Matchups ---------- */
 
 export type Player = { champ: ChampInfo; role?: Role };
+export type Verdict = "favoured" | "even" | "hard" | "unknown";
+type LaneItem = { secondItem: number; games: number; of: number };
+/** One enemy, with what we measured against them. Lane opponents first, then the jungler, then the rest. */
+export type Foe = {
+  champ: ChampInfo;
+  where: "lane" | "jungle" | "other";
+  verdict: Verdict;
+  games?: number;
+  winRate?: number;
+  /** Second item bought most often when ahead / behind in this matchup. */
+  byLaneState?: { ahead?: LaneItem; behind?: LaneItem };
+};
 export type Playstyle = {
-  verdict: "favoured" | "even" | "hard" | "unknown";
+  /** Over the lane opponents together. */
+  verdict: Verdict;
   lean: Style;
-  /** Lane opponents with their matchup numbers when we have them. */
-  matchups: { name: string; games?: number; winRate?: number }[];
-  lines: string[];
+  foes: Foe[];
+  /** How to play with your lane partner (bot lane only). */
+  partner?: string;
 };
 
 const BOT: Role[] = ["BOTTOM", "UTILITY"];
+/** Below this many games a matchup win rate is noise: no verdict. */
+export const MIN_MATCHUP_GAMES = 10;
+const verdictOf = (games: number, winRate: number | null): Verdict =>
+  winRate === null || games < MIN_MATCHUP_GAMES ? "unknown" : winRate > 0.52 ? "favoured" : winRate < 0.48 ? "hard" : "even";
 
-function threat(c: ChampInfo, p: Profile | undefined, partner?: string): string {
-  const tags = p?.tags ?? [];
-  const n = c.name;
-  if (tags.includes("Assassin")) return `${n} kills in one rotation after level 6: keep your escape for them and don't push without vision.`;
-  if (tags.includes("HeavyCC") && (tags.includes("Tank") || c.tags.includes("Support") || c.tags.includes("Tank")))
-    return `${n} has hard engage: stay out of range when your Flash is down${partner ? `, and don't stand next to ${partner}` : ""}.`;
-  if (tags.includes("Healer")) return `${n} heals back poke: short trades are wasted, commit to all-ins or wait for anti-heal.`;
-  if (tags.includes("Tank")) return `${n} wins long fights: trade short and step back before the second rotation.`;
-  if (tags.includes("HeavyCC")) return `${n} sets up kills with crowd control: dodge the key spell, then trade while it is down.`;
-  if (c.tags.includes("Marksman")) return `${n} out-scales with items: take your trades in the first levels, before the first back.`;
-  if (c.tags.includes("Mage")) return `${n} pokes from range: move sideways in the wave and fight when the main spell is down.`;
-  return `${n} wants extended trades: fight around your cooldowns, not theirs.`;
-}
-
-export function playstyle(me: Player, allies: Player[], enemies: Player[], vs: RoleBuild["vs"], profiles: Profiles): Playstyle {
+export function playstyle(me: Player, allies: Player[], enemies: Player[], vs: RealRole["vs"], profiles: Profiles): Playstyle {
   const role = me.role;
   const inLane = (p: Player) => !!role && !!p.role && (BOT.includes(role) ? BOT.includes(p.role) : p.role === role);
   const laners = enemies.filter(inLane);
   const partner = role && BOT.includes(role) ? allies.find((a) => a.champ.id !== me.champ.id && inLane(a)) : undefined;
   const jungler = role === "JUNGLE" ? undefined : enemies.find((e) => e.role === "JUNGLE");
-  // Without roles (manual comp with few picks) we can still read the matchup numbers.
-  const faced = laners.length ? laners : enemies;
 
-  const matchups = faced.map((e) => ({ name: e.champ.name, ...(vs[e.champ.key] && { games: vs[e.champ.key].games, winRate: vs[e.champ.key].winRate }) }));
-  const known = matchups.filter((m) => (m.games ?? 0) >= 10);
-  const games = known.reduce((s, m) => s + m.games!, 0);
-  const wr = games ? known.reduce((s, m) => s + m.winRate! * m.games!, 0) / games : null;
-  const verdict = wr === null ? "unknown" : wr > 0.52 ? "favoured" : wr < 0.48 ? "hard" : "even";
+  const foe = (e: Player, where: Foe["where"]): Foe => {
+    const m = vs[e.champ.key];
+    return { champ: e.champ, where, verdict: verdictOf(m?.games ?? 0, m?.winRate ?? null), ...(m && { games: m.games, winRate: m.winRate, byLaneState: m.byLaneState }) };
+  };
+  const foes = [
+    ...laners.map((e) => foe(e, "lane")),
+    ...(jungler ? [foe(jungler, "jungle")] : []),
+    ...enemies.filter((e) => !laners.includes(e) && e !== jungler).map((e) => foe(e, "other")),
+  ];
 
-  const lines: string[] = [];
-  for (const e of laners) lines.push(threat(e.champ, profiles[e.champ.id], partner?.champ.name));
+  // Without roles (manual comp with few picks) every enemy counts toward the verdict.
+  const known = (laners.length ? foes.filter((f) => f.where === "lane") : foes).filter((f) => (f.games ?? 0) >= MIN_MATCHUP_GAMES);
+  const games = known.reduce((s, f) => s + f.games!, 0);
+  const verdict = verdictOf(games, games ? known.reduce((s, f) => s + f.winRate! * f.games!, 0) / games : null);
+
+  let line: string | undefined;
   if (partner) {
     const t = profiles[partner.champ.id]?.tags ?? [];
     const n = partner.champ.name;
-    lines.push(
-      t.includes("HeavyCC") ? `Play around ${n}'s engage: be in range to follow up the moment it lands.`
+    line = t.includes("HeavyCC") ? `Play around ${n}'s engage: be in range to follow up the moment it lands.`
       : t.includes("Healer") ? `${n} keeps you healthy: trade often, long lanes are yours.`
       : partner.champ.tags.includes("Marksman") ? `${n} is your win condition: keep them alive first, look for plays second.`
-      : `Trade at the same time as ${n}: two spell rotations together win the lane.`,
-    );
-  }
-  if (jungler) {
-    const t = profiles[jungler.champ.id]?.tags ?? [];
-    if (t.includes("Assassin") || t.includes("HeavyCC"))
-      lines.push(`${jungler.champ.name} ganks hard: keep the wave on your side when you don't see them on the map.`);
+      : `Trade at the same time as ${n}: two spell rotations together win the lane.`;
   }
 
   const dangers = [...laners, ...(jungler ? [jungler] : [])].filter((e) => (profiles[e.champ.id]?.tags ?? []).some((t) => t === "Assassin" || t === "HeavyCC")).length;
   const lean: Style = verdict === "favoured" ? "aggressive" : verdict === "hard" ? "safe" : dangers >= 2 ? "safe" : "aggressive";
-  return { verdict, lean, matchups, lines };
+  return { verdict, lean, foes, ...(line && { partner: line }) };
 }

@@ -69,10 +69,16 @@ def run(cluster, champs, target, start):
         for tier in ("challenger", "grandmaster", "master"):
             league = get(pf, f"/lol/league/v4/{tier}leagues/by-queue/RANKED_SOLO_5x5")
             players += [(e["leaguePoints"], pf, e["puuid"]) for e in (league or {}).get("entries", [])]
-    players.sort(reverse=True)
+    players.sort()  # ascending: pop() gives the best LP
     print(f"[{cluster}] {len(players)} Master+ players", flush=True)
+    follow, visited, n = [], set(), 0  # follow = players seen on a rare champion: likely mains, crawled first
 
-    for n, (lp, pf, puuid) in enumerate(players, 1):
+    while follow or players:
+        lp, pf, puuid = follow.pop() if follow else players.pop()
+        if puuid in visited:
+            continue
+        visited.add(puuid)
+        n += 1
         ids = get(cluster, f"/lol/match/v5/matches/by-puuid/{puuid}/ids?queue=420&startTime={start}&count=100") or []
         for mid in ids:
             with lock:
@@ -90,13 +96,18 @@ def run(cluster, champs, target, start):
                 keep = not remake and any(counts.get(p["championId"], 0) < target for p in parts)
             timeline = get(cluster, f"/lol/match/v5/matches/{mid}/timeline") if keep else None
             save(mid, match, timeline)
-            if timeline:
-                with lock:
+            with lock:
+                if timeline:
                     for p in parts:
                         counts[p["championId"]] = counts.get(p["championId"], 0) + 1
+                rare = set(sorted(missing(champs, target), key=lambda c: counts.get(c, 0))[:30])
+            for p in parts:
+                if p["championId"] in rare and p.get("puuid") and p["puuid"] not in visited:
+                    follow.append(("follow " + p["championName"], mid.split("_")[0].lower(), p["puuid"]))
         with lock:
             left = missing(champs, target)
-        print(f"[{cluster}] player {n}/{len(players)} ({pf} {lp} LP): {len(left)} champions under {target}", flush=True)
+        print(f"[{cluster}] player {n} ({pf} {lp}{'' if str(lp).startswith('follow') else ' LP'}): "
+              f"{len(left)} champions under {target}, {len(follow)} rare-champion players queued", flush=True)
 
 
 def main(target=100, days=30):

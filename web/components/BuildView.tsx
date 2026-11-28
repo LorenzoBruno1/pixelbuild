@@ -177,17 +177,14 @@ function FirstBack({ plans }: { plans: BackPlan[] }) {
 /** Every purchase in order, items mixed, so the player only reads the next line. */
 function Steps({ build, steps }: { build: Build; steps: Step[] }) {
   const line = "mb-1 flex items-center gap-2.5 rounded-2xl px-2 py-1.5";
-  // null = the starting items, then every purchase; split into two columns that read top to bottom.
+  // null = the starting items, then every purchase.
   const rows: (Step | null)[] = [...(build.starter ? [null] : []), ...steps];
-  const half = Math.ceil(rows.length / 2);
   return (
     <section className="card rise p-5" style={{ "--i": 3 } as React.CSSProperties}>
       <h3 className="hud"><span className="hud-n">03</span>Step by step <span className="font-sans text-xs font-normal text-mute max-sm:hidden">on each back, buy the next line you can afford</span></h3>
-      <div className="mt-4 grid gap-x-5 md:grid-cols-2">
-        {[rows.slice(0, half), rows.slice(half)].map((col, c) => (
-          <ol key={c} className="tl">
-            {col.map((x, j) => {
-              const i = c * half + j;
+      {/* one grid, read like text: 1 left, 2 right, 3 under 1... */}
+      <ol className="mt-4 grid items-center gap-x-5 md:grid-cols-2">
+            {rows.map((x, i) => {
               if (!x) return (
                 <li key="start" className={`lift ${line}`}>
                   <span className="node">1</span>
@@ -217,9 +214,7 @@ function Steps({ build, steps }: { build: Build; steps: Step[] }) {
                 </li>
               );
             })}
-          </ol>
-        ))}
-      </div>
+      </ol>
     </section>
   );
 }

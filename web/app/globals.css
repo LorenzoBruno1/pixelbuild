@@ -86,8 +86,7 @@ a { text-underline-offset: 3px; }
 .slot { display: inline-flex; padding: 3px; border-radius: 18px; background: linear-gradient(140deg, rgb(255 255 255 / 0.5), rgb(255 255 255 / 0.08)) ; box-shadow: 0 10px 26px -10px rgb(0 0 0 / 0.9); transition: box-shadow 180ms; }
 .slot:hover { box-shadow: 0 0 0 1px rgb(255 255 255 / 0.5), 0 14px 34px -8px rgb(110 100 255 / 0.95); }
 .slot img { border-radius: 15px; }
-/* Timeline: a hairline runs through the step numbers; finishing an item is a lit capsule. */
-.tl > li::before { content: ""; position: absolute; left: 1.17rem; top: -0.2rem; bottom: -0.2rem; width: 1px; background: rgb(255 255 255 / 0.1); }
+/* Steps: numbered nodes; finishing an item is a lit capsule. */
 .node { position: relative; display: grid; place-items: center; width: 1.4rem; height: 1.4rem; flex: none; border-radius: 999px; font-size: 0.68rem; font-weight: 700; color: var(--color-mute); background: #14162a; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.14); }
 .fin { border: 1px solid transparent; background: linear-gradient(90deg, #1b2452, #10222e) padding-box, var(--brand) border-box; box-shadow: 0 0 26px -10px rgb(62 166 255 / 0.9); }
 .fin .node { color: #fff; background: var(--brand); box-shadow: 0 0 14px rgb(110 100 255 / 0.9); }

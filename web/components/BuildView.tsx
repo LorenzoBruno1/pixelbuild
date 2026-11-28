@@ -287,7 +287,7 @@ function Hero({ me, mate, foe, foe2, role, patch, data, style, roles, roleHref }
           <h2 className={name}>{me.name}</h2>
           {mate && <p className="mt-2"><Chip c={mate} pre="with" /></p>}
         </div>
-        {foe && <span aria-label="versus" className="grad-text glow-text self-center font-display text-4xl font-bold italic tracking-tighter sm:text-6xl">VS</span>}
+        {foe && <span aria-label="versus" className="grad-text self-center px-[0.18em] font-display text-4xl font-bold italic leading-none sm:text-6xl [filter:drop-shadow(0_0_18px_rgb(110_120_255/0.8))]">VS</span>}
         {foe && (
           <div className="min-w-0 text-right">
             <p className="cap text-[10px] font-bold text-enemy">Lane opponent</p>

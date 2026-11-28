@@ -53,8 +53,9 @@ a { text-underline-offset: 3px; }
   box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.08), 0 16px 40px -18px rgb(0 0 0 / 0.7);
 }
 /* Team-tinted rows: colour fades out from a glowing left edge. */
-.tint-ally, .tint-enemy, .tint-gold { --c: var(--color-ally); background: linear-gradient(90deg, color-mix(in oklab, var(--c) 30%, transparent), color-mix(in oklab, var(--c) 7%, transparent)); box-shadow: inset 3px 0 0 var(--c); }
+.tint-ally, .tint-enemy, .tint-gold, .tint-label { --c: var(--color-ally); background: linear-gradient(90deg, color-mix(in oklab, var(--c) 30%, transparent), color-mix(in oklab, var(--c) 7%, transparent)); box-shadow: inset 3px 0 0 var(--c); }
 .tint-enemy { --c: var(--color-enemy); }
+.tint-label { --c: var(--color-label); }
 .tint-gold { --c: var(--color-gold); box-shadow: inset 3px 0 0 var(--c), 0 0 24px -6px color-mix(in oklab, var(--c) 60%, transparent); }
 /* Brand gradient as text, as a button, and as a glow. */
 .grad-text { background: var(--brand); -webkit-background-clip: text; background-clip: text; color: transparent; }

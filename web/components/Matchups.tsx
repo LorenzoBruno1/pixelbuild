@@ -97,7 +97,7 @@ export function Matchups({ style }: { style: Playstyle }) {
         <p className="pt-3 text-sm text-mute">Add the enemy champions to see how each matchup plays.</p>
       ) : (
         <>
-          <div role="radiogroup" aria-label="Enemy champion" className="flex gap-1.5 overflow-x-auto py-3">
+          <div role="radiogroup" aria-label="Enemy champion" className="-mx-3 flex gap-2 overflow-x-auto p-3">
             {foes.map((f, i) => (
               <label key={f.champ.id} className="tab min-w-14 max-w-[4.5rem] flex-1 cursor-pointer">
                 <input type="radio" name="foe" defaultChecked={i === 0} className="peer sr-only" />

@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { compLifts, laneSwing, playstyle, twoBuilds, type CompModel, type Profiles, type RealRole } from "./plan.ts";
+import { bestBuild, compLifts, laneSwing, playstyle, type CompModel, type Profiles, type RealRole } from "./plan.ts";
 import type { ChampInfo } from "./recommend.ts";
 import dd from "../data/ddragon.json" with { type: "json" };
 import model from "../data/builds/_comp_model.json" with { type: "json" };
@@ -39,23 +39,38 @@ test("the comp changes the lifts", () => {
   assert.notDeepEqual(a.map((l) => [l.item, l.p.toFixed(3)]), b.map((l) => [l.item, l.p.toFixed(3)]));
 });
 
-test("two builds: aggressive carries more damage than safe, no duplicate items", () => {
-  const data = seraphine.roles.UTILITY as unknown as RealRole;
-  const paths = twoBuilds(data, [], offense);
-  assert.equal(paths.length, 2);
-  const [agg, safe] = paths;
-  assert.equal(agg.style, "aggressive");
-  assert.ok(mean(agg.items.map((i) => i.item)) > mean(safe.items.map((i) => i.item)));
-  for (const p of paths) assert.equal(new Set(p.items.map((i) => i.item)).size, p.items.length);
-  assert.ok(agg.starter && agg.boots && safe.starter && safe.boots);
+test("best build: one build, 5 different items in order, none are boots, start and boots set", () => {
+  for (const data of [seraphine.roles.UTILITY, kaisa.roles.BOTTOM] as unknown as RealRole[]) {
+    const b = bestBuild(data, [], offense);
+    const ids = b.slots.map((s) => s.item);
+    assert.equal(ids.length, 5);
+    assert.equal(new Set(ids).size, 5);
+    assert.equal(ids[0], data.firstItem![0].item);
+    assert.ok(b.starter && b.boots);
+    assert.ok(!ids.some((i) => data.boots.some((o) => o.item === i)));
+    for (const s of b.slots) for (const w of s.swaps) assert.notEqual(w.item, s.item);
+  }
 });
 
-test("items lifted by the comp land in a path with their reason", () => {
+test("items lifted by the comp land in the build with their reason", () => {
   const data = kaisa.roles.BOTTOM as unknown as RealRole;
-  const item = data.items![4].item;
-  const paths = twoBuilds(data, [{ item, base: 0.1, p: 0.3, lift: 0.2, because: "assassins", champions: ["Zed"] }], offense);
-  const hit = paths.flatMap((p) => p.items).find((i) => i.item === item);
-  assert.match(hit!.adapted!, /10% → 30%.*assassins: Zed/);
+  const item = data.items![8].item;
+  const b = bestBuild(data, [{ item, base: 0.1, p: 0.3, lift: 0.2, because: "assassins", champions: ["Zed"] }], offense);
+  assert.match(b.slots.find((s) => s.item === item)!.adapted!, /10% → 30%.*assassins: Zed/);
+});
+
+test("lane state and comp-matched boots become conditions on the right slot", () => {
+  const base = kaisa.roles.BOTTOM as unknown as RealRole;
+  const third = bestBuild(base, [], offense).slots[2].item;
+  const other = base.items!.find((o) => !bestBuild(base, [], offense).slots.some((s) => s.item === o.item))!.item;
+  const shift = (item: number) => ({ item, slot: "thirdItem" as const, favoredWhen: "ahead" as const, aheadShare: 0.5, behindShare: 0.1, aheadGames: 200, behindGames: 200 });
+  const b = bestBuild({ ...base, gameState: { ...base.gameState!, shifts: [shift(third), shift(other)] } }, [], offense,
+    [{ ...base.boots[1], matched: "vs magic damage: 3 enemy AP threats" }, base.boots[0]]);
+  assert.deepEqual(b.slots[2].swaps.map((w) => [w.item, w.kind]), [[other, "ahead"]]); // the slot's own item is not a swap
+  assert.match(b.slots[2].swaps[0].text, /50% .* ahead, 10% when behind/);
+  assert.equal(b.boots!.item, base.boots[0].item, "the most played boots stay the pick");
+  assert.deepEqual(b.boots!.swaps.map((w) => [w.item, w.kind]), [[base.boots[1].item, "comp"]]);
+  assert.match(b.boots!.swaps[0].text, /magic damage/);
 });
 
 test("playstyle: bot lane reads both lane opponents, the partner and the jungler", () => {

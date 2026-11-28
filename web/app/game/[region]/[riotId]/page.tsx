@@ -10,7 +10,7 @@ import { Icon } from "@/components/Icon";
 import { parseRiotId, regionInfo } from "@/lib/regions";
 import { RiotError, getAccount, getActiveGame, getSoloRank, hasSummoner, type Participant } from "@/lib/riot";
 import { allChampions, championByKey, compModel, loadBuild, offense, profiles, rolePriors, rune, spell } from "@/lib/dd";
-import { compLifts, playstyle, twoBuilds, type RealRole } from "@/lib/plan";
+import { bestBuild, compLifts, playstyle, type RealRole } from "@/lib/plan";
 import { ROLES, recommend, type Role } from "@/lib/recommend";
 import { deduceRoles } from "@/lib/roles";
 
@@ -234,7 +234,7 @@ export default async function GamePage({ params, searchParams }: Props) {
             data={data!}
             roles={Object.keys(build.roles) as Role[]}
             roleHref={(r) => `${self}?role=${r}`}
-            paths={twoBuilds(data!, compLifts(compModel, data!, enemyChamps, profiles), offense)}
+            build={bestBuild(data!, compLifts(compModel, data!, enemyChamps, profiles), offense, rec.picks.boots)}
             style={playstyle({ champ: myChamp, role: rec.picks.role }, players(allies), players(enemies), data!.vs, profiles)}
           />
         ) : (

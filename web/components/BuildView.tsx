@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { LOW_SAMPLE, ROLES, type Role } from "@/lib/recommend";
-import { laneSwing, type BuildPath, type Playstyle, type RealRole } from "@/lib/plan";
+import type { Build, Playstyle, RealRole, Swap } from "@/lib/plan";
 import { abilities, item, rune, shard, spell } from "@/lib/dd";
 import { Icon } from "./Icon";
 import { Tip } from "./Tip";
@@ -87,13 +87,14 @@ function Panel({ title, children, accent }: { title: string; children: ReactNode
   );
 }
 
-function Step({ label, children, name, sub, wide }: { label: string; children: ReactNode; name: string; sub?: string; wide?: boolean }) {
+function Step({ label, children, name, sub, wide, extra }: { label: string; children: ReactNode; name: string; sub?: string; wide?: boolean; extra?: ReactNode }) {
   return (
-    <li className={`flex flex-col gap-1.5 ${wide ? "w-32" : "w-[4.75rem]"}`}>
+    <li className={`flex flex-col gap-1.5 ${wide ? "w-28" : "w-[4.9rem]"}`}>
       <span className="cap text-[10px] font-bold text-label">{label}</span>
       <span className="flex h-12 items-center gap-1">{children}</span>
       <span className="text-xs leading-tight text-ink">{name}</span>
       {sub && <span className="text-[11px] leading-tight text-mute">{sub}</span>}
+      {extra}
     </li>
   );
 }
@@ -103,23 +104,42 @@ const stack = (ids: number[]) => [...ids.reduce((m, id) => m.set(id, (m.get(id) 
 /** Data Dragon versions run 10 behind the public patch name (16.23 is patch 26.23). */
 const patchName = (v: string) => v.replace(/^(\d+)/, (m) => String(Number(m) + 10));
 
-const STYLE_NAME = { aggressive: "Aggressive", safe: "Safe" } as const;
-const STYLE_NOTE = { aggressive: "More damage: for lanes you can win", safe: "More survival: for lanes you must not lose" } as const;
+const KIND = {
+  ahead: ["Winning lane", "tint-ally", "text-ally"],
+  behind: ["Losing lane", "tint-enemy", "text-enemy"],
+  comp: ["For this comp", "tint-gold", "text-gold"],
+  damage: ["More damage", "tint-gold", "text-gold"],
+  safe: ["Safer", "tint-label", "text-label"],
+  option: ["Also played", "tint-label", "text-label"],
+} as const;
 
-/** One build, left to right: start, boots, then items in buying order. */
-function PathStrip({ path, suggested, solo }: { path: BuildPath; suggested: boolean; solo: boolean }) {
-  const adapted = path.items.filter((i) => i.adapted);
+/** The swaps of a slot, right under its item: a small icon and when to take it. */
+function Swaps({ swaps }: { swaps: Swap[] }) {
+  return swaps.map((w) => (
+    <span key={w.kind} className={`mt-0.5 flex items-center gap-1 rounded-lg py-1 pl-1.5 pr-0.5 ${KIND[w.kind][1]}`}>
+      <ItemIcon id={w.item} size={22} />
+      <span className={`text-[10px] font-bold leading-tight ${KIND[w.kind][2]}`}>{KIND[w.kind][0]}</span>
+    </span>
+  ));
+}
+
+/** The one build we recommend, left to right in buying order, with the conditions that change a slot. */
+function BuildCard({ build }: { build: Build }) {
+  const steps = [...(build.boots ? [["Boots", build.boots] as const] : []), ...build.slots.map((s, i) => [`Item ${i + 1}`, s] as const)];
+  const notes = steps.flatMap(([label, s]) => [
+    ...(s.adapted ? [{ label, item: s.item, title: "For this comp", tone: "text-gold", text: s.adapted }] : []),
+    ...s.swaps.map((w) => ({ label, item: w.item, title: KIND[w.kind][0], tone: KIND[w.kind][2], text: w.text })),
+  ]);
   return (
-    <section className={`card overflow-hidden ${suggested && !solo ? "glow-gold" : ""}`}>
-      <header className="flex flex-wrap items-center gap-x-3 gap-y-1 px-4 pt-3.5">
-        <h3 className="text-lg font-extrabold tracking-tight">{solo ? "Main build" : STYLE_NAME[path.style]}</h3>
-        {!solo && <p className="text-xs text-mute">{STYLE_NOTE[path.style]}</p>}
-        {suggested && !solo && <p className="ml-auto rounded-full bg-gold px-3 py-0.5 text-[11px] font-bold text-night shadow-[0_0_20px_-4px_var(--color-gold)]">Suggested for this lane</p>}
+    <section className="card overflow-hidden">
+      <header className="flex flex-wrap items-baseline gap-x-3 gap-y-1 px-5 pt-4">
+        <h3 className="text-xl font-black tracking-tight">Recommended <span className="grad-text">build</span></h3>
+        <p className="text-xs text-mute">What high-elo players buy, in order, adjusted to this enemy comp</p>
       </header>
-      <ol className="flex flex-wrap items-start gap-x-3 gap-y-4 px-4 pb-4 pt-3">
-        {path.starter && (
-          <Step label="Start" wide name={stack(path.starter.items).map(([id, k]) => `${k > 1 ? `${k}× ` : ""}${itemName(id)}`).join(" + ")} sub={`${pct(path.starter.share, 0)} play`}>
-            {stack(path.starter.items).map(([id, k]) => (
+      <ol className="flex flex-wrap items-start gap-x-3 gap-y-5 px-5 pb-5 pt-4">
+        {build.starter && (
+          <Step label="Start" wide name={stack(build.starter.items).map(([id, k]) => `${k > 1 ? `${k}× ` : ""}${itemName(id)}`).join(" + ")} sub={`${pct(build.starter.share, 0)} play`}>
+            {stack(build.starter.items).map(([id, k]) => (
               <span key={id} className="relative inline-flex">
                 <ItemIcon id={id} size={30} />
                 {k > 1 && <span aria-hidden className="absolute -bottom-1 -right-1 rounded bg-deep px-1 text-[10px] font-bold leading-4 ring-1 ring-line">{k}</span>}
@@ -127,71 +147,29 @@ function PathStrip({ path, suggested, solo }: { path: BuildPath; suggested: bool
             ))}
           </Step>
         )}
-        {path.boots && (
-          <Step label="Boots" name={itemName(path.boots.item)} sub={`${pct(path.boots.share, 0)} play`}>
-            <ItemIcon id={path.boots.item} size={44} />
-          </Step>
-        )}
-        {path.items.map((it, i) => (
-          <Step key={it.item} label={i === 0 ? "First item" : `Item ${i + 1}`} name={itemName(it.item)}
-            sub={it.adapted ? "For this comp" : it.share !== undefined ? `${pct(it.share, 0)} play` : undefined}>
-            <ItemIcon id={it.item} size={i === 0 ? 48 : 44} className={it.adapted ? "ring-2 ring-gold shadow-[0_0_18px_-2px_var(--color-gold)]" : "ring-1 ring-white/10"} />
+        {steps.map(([label, s]) => (
+          <Step key={label} label={label} name={itemName(s.item)} sub={s.adapted ? "For this comp" : s.share !== undefined ? `${pct(s.share, 0)} play` : undefined} extra={<Swaps swaps={s.swaps} />}>
+            <ItemIcon id={s.item} size={label === "Item 1" ? 52 : 46} className={s.adapted ? "ring-2 ring-gold shadow-[0_0_18px_-2px_var(--color-gold)]" : "ring-1 ring-white/10"} />
           </Step>
         ))}
       </ol>
-      {adapted.length > 0 && (
-        <ul className="space-y-1 border-t border-line bg-gold/5 px-4 py-2.5 text-sm">
-          {adapted.map((it) => (
-            <li key={it.item}><span className="font-semibold text-gold-hi">{itemName(it.item)}</span> <span className="text-mute">{it.adapted}</span></li>
-          ))}
-        </ul>
+      {notes.length > 0 && (
+        <div className="border-t border-white/10 bg-black/20 px-5 py-3.5">
+          <h4 className="cap text-[10px] font-bold text-label">When to change it</h4>
+          <ul className="mt-2 space-y-2">
+            {notes.map((x, i) => (
+              <li key={i} className="flex items-center gap-2.5 text-sm">
+                <span className="w-12 shrink-0 text-xs font-semibold text-mute">{x.label}</span>
+                <ItemIcon id={x.item} size={28} />
+                <span className="leading-snug">
+                  <span className={`font-bold ${x.tone}`}>{x.title}</span> <span className="font-semibold">→ {itemName(x.item)}</span>
+                  <span className="block text-xs text-mute">{x.text}</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
       )}
-    </section>
-  );
-}
-
-const SIDE = {
-  ahead: ["Lane going well", "up on your lane opponent", "tint-ally", "text-ally"],
-  behind: ["Lane going badly", "down on your lane opponent", "tint-enemy", "text-enemy"],
-} as const;
-const SLOT = { secondItem: "2nd item", thirdItem: "3rd item" } as const;
-
-/** What high-elo players switch to when their lane is won or lost: a plan to read before the game. */
-function LaneSwing({ data }: { data: RealRole }) {
-  const swing = laneSwing(data.gameState?.shifts);
-  const sides = (["ahead", "behind"] as const).filter((k) => swing[k].length);
-  if (!sides.length) return null;
-  const lead = n(data.gameState!.lead);
-  return (
-    <section className="card p-4">
-      <h3 className="cap text-xs font-bold text-label">If your lane goes well, or badly</h3>
-      <div className="mt-3 grid gap-3 sm:grid-cols-2">
-        {sides.map((k) => {
-          const [title, sub, ring, tone] = SIDE[k];
-          return (
-            <div key={k} className={`rounded-2xl p-3.5 ${ring}`}>
-              <p className={`text-sm font-bold ${tone}`}>{title}</p>
-              <p className="text-xs text-mute">{lead}+ gold {sub} when you buy the item</p>
-              <ul className="mt-3 space-y-3">
-                {swing[k].map((x) => {
-                  const [mine, other] = k === "ahead" ? [x.aheadShare, x.behindShare] : [x.behindShare, x.aheadShare];
-                  return (
-                    <li key={x.item} className="flex items-center gap-2.5">
-                      <ItemIcon id={x.item} size={36} />
-                      <span className="text-sm leading-snug">
-                        <span className="font-semibold">{itemName(x.item)}</span> <span className="text-mute">as {SLOT[x.slot]}</span>
-                        <span className="block text-xs text-mute">
-                          <span className={`font-semibold ${tone}`}>{pct(mine, 0)}</span> of players, against {pct(other, 0)} when {k === "ahead" ? "behind" : "ahead"}
-                        </span>
-                      </span>
-                    </li>
-                  );
-                })}
-              </ul>
-            </div>
-          );
-        })}
-      </div>
     </section>
   );
 }
@@ -219,7 +197,7 @@ function maxOrder(order: string) {
 
 
 export function BuildView({
-  championId, championName, patch, role, data, roles, roleHref, paths, style,
+  championId, championName, patch, role, data, roles, roleHref, build, style,
 }: {
   /** Data Dragon id, e.g. "Kaisa": used for the ability icons. */
   championId: string;
@@ -229,7 +207,7 @@ export function BuildView({
   data: RealRole;
   roles: Role[];
   roleHref: (r: Role) => string;
-  paths: BuildPath[];
+  build: Build;
   style: Playstyle;
 }) {
   return (
@@ -263,9 +241,7 @@ export function BuildView({
 
       <div className="grid gap-x-8 gap-y-6 xl:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)]">
         <div className="min-w-0 space-y-4">
-          {paths.map((p) => <PathStrip key={p.style} path={p} solo={paths.length === 1} suggested={paths.length === 1 || p.style === style.lean} />)}
-
-          <LaneSwing data={data} />
+          <BuildCard build={build} />
 
           <Matchups style={style} />
         </div>

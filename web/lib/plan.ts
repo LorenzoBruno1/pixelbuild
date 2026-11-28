@@ -64,7 +64,7 @@ export type RealRole = RoleBuild & {
   group?: string;
   itemRates?: Record<string, number>;
   vs: Record<string, RoleBuild["vs"][string] & { byLaneState?: Foe["byLaneState"] }>;
-  gameState?: { lead: number; shifts: Shift[] };
+  gameState?: { lead: number; shifts: Shift[] } & Partial<Record<"ahead" | "even" | "behind", Record<"secondItem" | "thirdItem", { games: number; picks: { item: number; games: number; share: number }[] }>>>;
 };
 
 /* ---------- Lane going well / badly ---------- */
@@ -95,64 +95,82 @@ export function laneSwing(shifts: Shift[] | undefined, n = 2): Record<"ahead" | 
 }
 
 export type Style = "aggressive" | "safe";
-export type PathItem = { item: number; share?: number; winRate?: number; games?: number; adapted?: string };
-export type BuildPath = {
-  style: Style;
-  starter?: RoleBuild["starter"][number];
-  boots?: RoleBuild["boots"][number];
-  items: PathItem[];
-};
+
+/** A reason to buy another item in this slot. */
+export type Swap = { item: number; kind: "ahead" | "behind" | "comp" | "damage" | "safe" | "option"; text: string };
+export type BuildSlot = { item: number; share?: number; /** Why this comp pushes the item up. */ adapted?: string; swaps: Swap[] };
+export type Build = { starter?: RoleBuild["starter"][number]; boots?: BuildSlot; slots: BuildSlot[] };
 
 /** Lift (in play-rate points) from which an item counts as "for this comp". Same threshold as the data session. */
 export const MIN_LIFT = 0.03;
-const PATH_LENGTH = 4;
+const SLOTS = 5;
+/** A second choice is shown from this play rate. */
+const MIN_ALT = 0.2;
+const pct = (x: number) => `${Math.round(x * 100)}%`;
 
 /**
- * Splits what high-elo players build into an aggressive and a safe path.
- * `offense(item)` is 0..1: the share of the item's stats that are damage (from Data Dragon).
- * shortcut: style comes from item stats, not from how games were actually played;
- * upgrade when the data session clusters real build archetypes.
+ * The one build we recommend: what high-elo players buy, in buying order, adjusted to the enemy comp.
+ * Slots 2 and 3 come from real purchase order (gameState); a slot gets a swap only when the data shows a real change.
+ * `offense(item)` is 0..1, the share of the item's stats that are damage: it names an alternative "more damage" or "safer".
+ * `boots`: pass recommend()'s list (comp-matched boots first) to adapt the boots too.
  */
-export function twoBuilds(data: RealRole, lifts: Lift[], offense: (item: number) => number): BuildPath[] {
-  const pool = data.items?.length ? data.items : (data.core[0]?.items ?? []).map((item) => ({ item, share: data.core[0].share, games: data.core[0].games, winRate: data.core[0].winRate }));
+export function bestBuild(data: RealRole, lifts: Lift[], offense: (item: number) => number, boots: (RoleBuild["boots"][number] & { matched?: string })[] = data.boots): Build {
+  const pool = data.items?.length ? data.items : (data.core[0]?.items ?? []).map((item) => ({ item, share: data.core[0].share }));
   const firsts = data.firstItem?.length ? data.firstItem : pool.slice(0, 1);
   const bootIds = new Set(data.boots.map((b) => b.item));
-  const lifted = new Map(lifts.filter((l) => l.lift >= MIN_LIFT).map((l) => [l.item, l]));
-  // Half damage, half defence (Zhonya, Rylai) counts as safe.
-  const fits = (style: Style, item: number) => (style === "aggressive" ? offense(item) > 0.5 : offense(item) <= 0.5);
-  // Aggressive wants the most damage, safe the least; popularity breaks ties.
-  const best = <T extends { share: number }>(opts: T[], style: Style, score: (o: T) => number, minShare: number) => {
-    const real = opts.filter((o) => o.share >= minShare);
-    const sign = style === "aggressive" ? 1 : -1;
-    return [...(real.length ? real : opts)].sort((a, b) => sign * (score(b) - score(a)) || b.share - a.share)[0];
+  const lifted = new Map(lifts.filter((l) => l.lift >= MIN_LIFT && !bootIds.has(l.item)).map((l) => [l.item, l]));
+  const slots: BuildSlot[] = [];
+  const has = (id: number) => slots.some((c) => c.item === id) || bootIds.has(id);
+  const alt = (main: number, other: { item: number; share: number } | undefined, verb: string): Swap[] => {
+    if (!other || other.share < MIN_ALT) return [];
+    const d = offense(other.item) - offense(main);
+    return [{ item: other.item, kind: d > 0 ? "damage" : d < 0 ? "safe" : "option", text: `${pct(other.share)} of players ${verb} instead` }];
   };
-  const mean = (ids: number[]) => ids.reduce((s, i) => s + offense(i), 0) / Math.max(1, ids.length);
 
-  const paths = (["aggressive", "safe"] as Style[]).map((style): BuildPath => {
-    const first = best(firsts, style, (o) => offense(o.item), 0.1);
-    const chosen: PathItem[] = first ? [{ ...first }] : [];
-    const has = (id: number) => chosen.some((c) => c.item === id) || bootIds.has(id);
-    // What this comp pushes up, if it suits the style (at most two, strongest first).
-    const adapted = [...lifted.values()].filter((l) => !has(l.item) && fits(style, l.item)).slice(0, 2);
-    // Then the most played items of that style, then anything popular.
-    const rest = pool.filter((o) => !has(o.item) && !lifted.has(o.item));
-    const fill = [...rest.filter((o) => fits(style, o.item)), ...rest.filter((o) => !fits(style, o.item))];
-    for (const o of fill) if (chosen.length < PATH_LENGTH - adapted.length) chosen.push({ ...o });
-    for (const l of adapted) {
-      const stat = pool.find((o) => o.item === l.item);
-      const pct = (x: number) => `${Math.round(x * 100)}%`;
-      const who = l.champions.length ? `: ${l.champions.join(", ")}` : "";
-      chosen.push({ item: l.item, ...stat, adapted: `${pct(l.base)} → ${pct(l.p)} of players against this comp${l.because ? ` (${l.because}${who})` : ""}` });
+  if (firsts[0]) slots.push({ item: firsts[0].item, share: firsts[0].share, swaps: alt(firsts[0].item, firsts[1], "open with it") });
+  // 2nd and 3rd: the item bought most often in that position, all lane states together.
+  for (const pos of ["secondItem", "thirdItem"] as const) {
+    const count = new Map<number, number>();
+    let total = 0;
+    for (const st of ["ahead", "even", "behind"] as const) {
+      const g = data.gameState?.[st]?.[pos];
+      total += g?.games ?? 0;
+      for (const o of g?.picks ?? []) count.set(o.item, (count.get(o.item) ?? 0) + o.games);
     }
-    return {
-      style,
-      starter: best(data.starter, style, (o) => mean(o.items), 0.1),
-      boots: best(data.boots, style, (o) => offense(o.item), 0.05),
-      items: chosen,
-    };
-  });
-  const same = (a: BuildPath, b: BuildPath) => a.boots?.item === b.boots?.item && a.items.map((i) => i.item).join() === b.items.map((i) => i.item).join();
-  return same(paths[0], paths[1]) ? [paths[0]] : paths;
+    const best = [...count].filter(([id]) => !has(id)).sort((x, y) => y[1] - x[1])[0];
+    if (!best || slots.length !== (pos === "secondItem" ? 1 : 2)) break;
+    slots.push({ item: best[0], share: best[1] / total, swaps: [] });
+  }
+  // Then what this comp pushes up (at most two), after the most played items left.
+  const adapted = [...lifted.values()].filter((l) => !has(l.item)).slice(0, 2);
+  for (const o of pool) if (slots.length < SLOTS - adapted.length && !has(o.item) && !lifted.has(o.item)) slots.push({ item: o.item, share: o.share, swaps: [] });
+  for (const l of adapted) if (slots.length < SLOTS) slots.push({ item: l.item, share: pool.find((o) => o.item === l.item)?.share, swaps: [] });
+  for (const c of slots) {
+    const l = lifted.get(c.item);
+    const who = l?.champions.length ? `: ${l.champions.join(", ")}` : "";
+    if (l) c.adapted = `${pct(l.base)} → ${pct(l.p)} of players against this comp${l.because ? ` (${l.because}${who})` : ""}`;
+  }
+  // Lane state: an item clearly favoured when ahead or behind becomes a swap on its slot.
+  const swing = laneSwing(data.gameState?.shifts, 9);
+  const lead = (data.gameState?.lead ?? 1000).toLocaleString("en-US");
+  for (const k of ["ahead", "behind"] as const) {
+    for (const x of swing[k]) {
+      const slot = slots[x.slot === "secondItem" ? 1 : 2];
+      if (!slot || slot.item === x.item || bootIds.has(x.item) || slot.swaps.some((w) => w.kind === k)) continue;
+      const [mine, other] = k === "ahead" ? [x.aheadShare, x.behindShare] : [x.behindShare, x.aheadShare];
+      slot.swaps.push({ item: x.item, kind: k, text: `${pct(mine)} of players buy it here when ${lead}+ gold ${k}, ${pct(other)} when ${k === "ahead" ? "behind" : "ahead"}` });
+    }
+  }
+
+  // Boots: the most played pair stays the pick; a pair that fits this comp is a swap, not the default.
+  const b = [...boots].sort((x, y) => y.share - x.share)[0];
+  const fit = boots.find((o) => o.matched && o.item !== b?.item);
+  return {
+    starter: data.starter[0],
+    boots: b && { item: b.item, share: b.share, adapted: b.matched,
+      swaps: fit ? [{ item: fit.item, kind: "comp", text: fit.matched! }] : alt(b.item, boots.find((o) => !o.when && o.item !== b.item), "take these") },
+    slots,
+  };
 }
 
 /* ---------- Matchups ---------- */

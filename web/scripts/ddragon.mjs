@@ -117,5 +117,14 @@ const worker = async () => {
   }
 };
 await Promise.all(Array.from({ length: 12 }, worker));
+// Rank crests are not in Data Dragon: the client's mini crests (SVG) come from CommunityDragon.
+await fs.mkdir(path.join(outImg, "rank"), { recursive: true });
+for (const t of ["iron", "bronze", "silver", "gold", "platinum", "emerald", "diamond", "master", "grandmaster", "challenger", "unranked"]) {
+  try {
+    await fs.writeFile(path.join(outImg, "rank", `${t}.svg`), await get(`https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/${t}.svg`, "buf"));
+  } catch (e) {
+    console.warn(String(e.message ?? e));
+  }
+}
 await fs.writeFile(marker, version);
 console.log(`ddragon ${version}: ${Object.keys(champions).length} champions, ${Object.keys(items).length} items, ${n} icons`);

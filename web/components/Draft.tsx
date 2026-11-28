@@ -108,26 +108,30 @@ function Wrap({ s, className, children }: { s: Slot; className: string; children
 function Row({ s, side }: { s: Slot; side: "ally" | "enemy" }) {
   return (
     <li>
-      <Wrap s={s} className={`flex items-center gap-2.5 rounded-xl px-2.5 py-2 ${s.me ? "tint-gold" : `tint-${side}`}`}>
+      <Wrap s={s} className={`flex items-center gap-3 rounded-2xl px-2.5 py-2 transition-colors ${s.me ? "tint-gold" : `tint-${side}`}`}>
         {s.champ ? (
-          <Icon kind="champion" id={s.champ.id} alt="" size={40} className="rounded-xl ring-1 ring-white/15" />
+          <span className="relative shrink-0">
+            <Icon kind="champion" id={s.champ.id} alt="" size={44} className="rounded-[14px] ring-1 ring-white/20" />
+            {s.role && (
+              <span className="absolute -bottom-1 -right-1.5 grid size-5 place-items-center rounded-full bg-[#10111d] ring-1 ring-white/25">
+                <RoleIcon role={s.role} className={`size-3 ${s.me ? "text-gold" : "text-ink"}`} />
+              </span>
+            )}
+          </span>
         ) : (
-          <span className="size-10 shrink-0 rounded-lg border border-dashed border-mute/50" />
+          <span className="size-11 shrink-0 rounded-[14px] border border-dashed border-mute/50" />
         )}
-        <div className="min-w-0 flex-1">
-          <p className="flex items-baseline gap-1.5">
-            {s.role && <RoleIcon role={s.role} className="size-3.5 translate-y-0.5 text-mute" />}
-            <span className={`truncate text-sm font-bold ${s.champ ? (s.me ? "text-gold" : "text-ink") : "text-mute"}`}>{s.champ?.name ?? s.hrefLabel ?? "Empty"}</span>
+        <div className="min-w-0 flex-1 leading-tight">
+          <p className="flex items-center gap-1.5">
+            <span className={`truncate font-display text-[15px] font-bold ${s.champ ? (s.me ? "text-gold" : "text-ink") : "text-mute"}`}>{s.champ?.name ?? s.hrefLabel ?? "Empty"}</span>
           </p>
-          {s.riotId !== undefined && <p className="truncate text-xs text-mute">{s.riotId}</p>}
+          {s.riotId !== undefined && <p className="mt-0.5 truncate text-xs text-mute">{s.riotId}</p>}
         </div>
-        {(s.spells || s.keystone || s.rank) && (
-          <div className="flex shrink-0 items-center gap-2.5">
-            <div className="text-[11px] text-ink/90">{s.rank}</div>
-            <div className="grid grid-cols-2 gap-0.5">
-              {s.spells?.map((sp) => <Icon key={sp.id} kind="spell" id={sp.id} alt={sp.name} size={16} />)}
-              {s.keystone && <Icon kind="rune" id={s.keystone.id} alt={s.keystone.name} size={16} className="col-span-2 mx-auto rounded-full" />}
-            </div>
+        {s.rank && <div className="shrink-0 text-[11px]">{s.rank}</div>}
+        {(s.spells || s.keystone) && (
+          <div className="flex shrink-0 flex-col items-center gap-1 rounded-xl bg-black/30 p-1 ring-1 ring-white/10">
+            <span className="flex gap-0.5">{s.spells?.map((sp) => <Icon key={sp.id} kind="spell" id={sp.id} alt={sp.name} size={17} className="rounded-[5px]" />)}</span>
+            {s.keystone && <Icon kind="rune" id={s.keystone.id} alt={s.keystone.name} size={17} className="rounded-full" />}
           </div>
         )}
       </Wrap>
@@ -142,8 +146,9 @@ function Lists({ groups }: { groups: Group[] }) {
     <div className="card space-y-4 p-3">
       {groups.map(([team, label, text, , side]) => (
         <section key={label}>
-          <h2 className={`cap mb-2 flex items-center gap-2 text-xs font-bold ${text}`}>
+          <h2 className={`mb-2.5 flex items-center gap-2 font-display text-sm font-bold ${text}`}>
             <span aria-hidden className={`size-2 rounded-full ${side === "ally" ? "bg-ally shadow-[0_0_10px_var(--color-ally)]" : "bg-enemy shadow-[0_0_10px_var(--color-enemy)]"}`} />{label}
+            <span aria-hidden className={`h-px flex-1 bg-gradient-to-r to-transparent ${side === "ally" ? "from-ally/50" : "from-enemy/50"}`} />
           </h2>
           <ul className="space-y-1.5">{team.map((s, i) => <Row key={i} s={s} side={side} />)}</ul>
         </section>

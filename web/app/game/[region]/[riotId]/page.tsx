@@ -27,45 +27,32 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-const APEX: Record<string, string> = { CHALLENGER: "C", GRANDMASTER: "GM", MASTER: "M" };
-const DIVISION: Record<string, string> = { I: "1", II: "2", III: "3", IV: "4" };
-const TIER_COLOR: Record<string, string> = {
-  IRON: "#8a7f7a", BRONZE: "#b5794c", SILVER: "#a9b6c4", GOLD: "#e0ad3f", PLATINUM: "#45c1b2",
-  EMERALD: "#35c878", DIAMOND: "#7d97ff", MASTER: "#c06cf5", GRANDMASTER: "#f0555a", CHALLENGER: "#f5dc86",
-};
+const APEX = new Set(["MASTER", "GRANDMASTER", "CHALLENGER"]);
 
-/**
- * Our own rank mark (Riot's emblems are not in Data Dragon): the tier code inside a ring in the tier
- * colour, filled by LP toward the next division. Master and above have no 100 LP cap, so the ring is full.
- */
-function RankRing({ tier, code, lp }: { tier: string; code: string; lp: number }) {
-  const color = TIER_COLOR[tier] ?? "#8d9ab8";
-  const C = 2 * Math.PI * 10;
-  const fill = APEX[tier] ? 1 : Math.min(1, Math.max(0, lp / 100));
-  return (
-    <svg viewBox="0 0 24 24" aria-hidden className="size-7 shrink-0">
-      <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" strokeOpacity=".18" strokeWidth="2.5" />
-      <circle cx="12" cy="12" r="10" fill="none" stroke={color} strokeWidth="2.5" strokeDasharray={`${fill * C} ${C}`} transform="rotate(-90 12 12)" />
-      <text x="12" y="12" textAnchor="middle" dominantBaseline="central" fill={color} fontSize={code.length > 1 ? 8.5 : 10} fontWeight="700" style={{ fontFamily: "var(--font-display)" }}>{code}</text>
-    </svg>
-  );
-}
-
+/** Rank as the game shows it: the tier crest (public/dd/rank, from CommunityDragon), division and LP, then the win rate. */
 async function RankLine({ platform, puuid }: { platform: string; puuid: string }) {
   try {
     const r = await getSoloRank(platform, puuid);
-    if (!r) return <span className="text-mute">Unranked</span>;
+    if (!r) {
+      return (
+        <span className="inline-flex items-center gap-2 text-mute">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/dd/rank/unranked.svg" alt="" width={26} height={20} className="h-5 w-[26px] opacity-60" />Unranked
+        </span>
+      );
+    }
     const full = r.tier[0] + r.tier.slice(1).toLowerCase();
-    const code = APEX[r.tier] ?? `${r.tier[0]}${DIVISION[r.rank] ?? ""}`;
+    const apex = APEX.has(r.tier);
     const wr = Math.round((100 * r.wins) / Math.max(1, r.wins + r.losses));
-    const label = `${full}${APEX[r.tier] ? "" : ` ${r.rank}`}, ${r.leaguePoints} LP, ${wr}% win rate`;
+    const label = `${full}${apex ? "" : ` ${r.rank}`}, ${r.leaguePoints} LP, ${wr}% win rate`;
     return (
-      <span className="inline-flex items-center gap-1.5 whitespace-nowrap" title={label}>
+      <span className="inline-flex items-center gap-2 whitespace-nowrap" title={label}>
         <span className="sr-only">{label}</span>
-        <RankRing tier={r.tier} code={code} lp={r.leaguePoints} />
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={`/dd/rank/${r.tier.toLowerCase()}.svg`} alt="" width={30} height={23} className="h-[23px] w-[30px] drop-shadow-[0_0_8px_rgb(255_255_255/0.25)]" />
         <span aria-hidden className="text-left leading-tight">
-          <span className="block">{r.leaguePoints} LP</span>
-          <span className="block text-mute">{wr}% WR</span>
+          <span className="block font-display text-xs font-bold text-ink">{apex ? "" : `${r.rank} · `}{r.leaguePoints.toLocaleString("en-US")} LP</span>
+          <span className={`block text-[11px] font-semibold ${wr >= 55 ? "text-ally" : wr < 50 ? "text-enemy" : "text-mute"}`}>{wr}% WR</span>
         </span>
       </span>
     );

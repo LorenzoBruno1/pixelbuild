@@ -6,8 +6,8 @@ import { SearchForm } from "@/components/SearchForm";
 export default function Home() {
   return (
     <main>
-      <section className="flex min-h-[100svh] flex-col bg-deep">
-        <div aria-hidden className="flex h-[3px]"><span className="flex-1 bg-enemy" /><span className="flex-1 bg-ally" /></div>
+      <section className="flex min-h-[100svh] flex-col">
+        <div aria-hidden className="btn-grad h-[3px]" />
         <header className="flex items-center justify-between px-5 py-4 sm:px-8">
           <Logo />
           <Link href="/build" className="text-[15px] font-medium text-mute hover:text-ink">Builds</Link>
@@ -15,7 +15,7 @@ export default function Home() {
 
         <div className="mx-auto flex w-full max-w-2xl flex-1 flex-col justify-center px-4 pb-[16vh] sm:px-8">
           <h1 className="text-center text-4xl font-extrabold leading-tight tracking-tight text-balance sm:text-6xl">
-            What&apos;s your <span className="text-gold">Riot ID</span>?
+            What&apos;s your <span className="grad-text">Riot ID</span>?
           </h1>
           <div className="mt-8"><SearchForm variant="hero" /></div>
           <p className="mt-5 text-center text-[15px] text-mute text-pretty">

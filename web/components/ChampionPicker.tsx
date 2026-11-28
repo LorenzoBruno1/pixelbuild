@@ -28,7 +28,7 @@ export function ChampionPicker({
           onChange={(e) => setQ(e.target.value)}
           placeholder="Search a champion"
           autoComplete="off"
-          className="h-11 w-full rounded-lg bg-night px-3 text-ink ring-1 ring-line placeholder:text-mute/80 focus:outline-none focus:ring-label"
+          className="h-11 w-full rounded-full bg-white/5 px-4 text-ink ring-1 ring-white/10 placeholder:text-mute/80 focus:outline-none focus:ring-label"
         />
       </label>
       {shown.length === 0 ? (
@@ -45,7 +45,7 @@ export function ChampionPicker({
                     <Tile c={c} />
                   </span>
                 ) : (
-                  <Link href={hrefTemplate.replace("{id}", c.id)} scroll={false} className={`block rounded-lg hover:bg-panel ${on ? "ring-2 ring-gold" : ""}`}>
+                  <Link href={hrefTemplate.replace("{id}", c.id)} scroll={false} className={`block rounded-2xl transition hover:-translate-y-0.5 hover:bg-white/10 ${on ? "ring-2 ring-gold" : ""}`}>
                     <Tile c={c} />
                   </Link>
                 )}
@@ -62,7 +62,7 @@ function Tile({ c }: { c: Champ }) {
   return (
     <span className="flex flex-col items-center gap-1 p-1">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={`/dd/champion/${c.id}.webp`} alt="" width={56} height={56} loading="lazy" decoding="async" className="h-14 w-14 rounded-lg bg-panel" />
+      <img src={`/dd/champion/${c.id}.webp`} alt="" width={56} height={56} loading="lazy" decoding="async" className="h-14 w-14 rounded-2xl bg-panel ring-1 ring-white/10" />
       <span className="w-full truncate text-center text-[11px] leading-tight text-ink/90">{c.name}</span>
     </span>
   );

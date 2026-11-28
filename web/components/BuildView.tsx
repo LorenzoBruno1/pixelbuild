@@ -110,11 +110,11 @@ const STYLE_NOTE = { aggressive: "More damage: for lanes you can win", safe: "Mo
 function PathStrip({ path, suggested, solo }: { path: BuildPath; suggested: boolean; solo: boolean }) {
   const adapted = path.items.filter((i) => i.adapted);
   return (
-    <section className={`card overflow-hidden ${suggested && !solo ? "!border-gold/60" : ""}`}>
+    <section className={`card overflow-hidden ${suggested && !solo ? "glow-gold" : ""}`}>
       <header className="flex flex-wrap items-center gap-x-3 gap-y-1 px-4 pt-3.5">
-        <h3 className="text-base font-bold">{solo ? "Main build" : STYLE_NAME[path.style]}</h3>
+        <h3 className="text-lg font-extrabold tracking-tight">{solo ? "Main build" : STYLE_NAME[path.style]}</h3>
         {!solo && <p className="text-xs text-mute">{STYLE_NOTE[path.style]}</p>}
-        {suggested && !solo && <p className="ml-auto rounded-full bg-gold/15 px-2.5 py-0.5 text-[11px] font-bold text-gold">Suggested for this lane</p>}
+        {suggested && !solo && <p className="ml-auto rounded-full bg-gold px-3 py-0.5 text-[11px] font-bold text-night shadow-[0_0_20px_-4px_var(--color-gold)]">Suggested for this lane</p>}
       </header>
       <ol className="flex flex-wrap items-start gap-x-3 gap-y-4 px-4 pb-4 pt-3">
         {path.starter && (
@@ -135,7 +135,7 @@ function PathStrip({ path, suggested, solo }: { path: BuildPath; suggested: bool
         {path.items.map((it, i) => (
           <Step key={it.item} label={i === 0 ? "First item" : `Item ${i + 1}`} name={itemName(it.item)}
             sub={it.adapted ? "For this comp" : it.share !== undefined ? `${pct(it.share, 0)} play` : undefined}>
-            <ItemIcon id={it.item} size={i === 0 ? 48 : 44} className={it.adapted ? "ring-2 ring-gold" : ""} />
+            <ItemIcon id={it.item} size={i === 0 ? 48 : 44} className={it.adapted ? "ring-2 ring-gold shadow-[0_0_18px_-2px_var(--color-gold)]" : "ring-1 ring-white/10"} />
           </Step>
         ))}
       </ol>
@@ -169,7 +169,7 @@ function LaneSwing({ data }: { data: RealRole }) {
         {sides.map((k) => {
           const [title, sub, ring, tone] = SIDE[k];
           return (
-            <div key={k} className={`rounded-lg p-3 ${ring}`}>
+            <div key={k} className={`rounded-2xl p-3.5 ${ring}`}>
               <p className={`text-sm font-bold ${tone}`}>{title}</p>
               <p className="text-xs text-mute">{lead}+ gold {sub} when you buy the item</p>
               <ul className="mt-3 space-y-3">
@@ -205,7 +205,7 @@ function Stat({ label, value, tone = "text-ink" }: { label: string; value: strin
   return (
     <div>
       <dt className="cap text-[10px] font-bold text-label">{label}</dt>
-      <dd className={`mt-0.5 text-2xl font-extrabold tracking-tight ${tone}`}>{value}</dd>
+      <dd className={`glow-text mt-0.5 text-2xl font-black sm:text-3xl tracking-tight ${tone}`}>{value}</dd>
     </div>
   );
 }
@@ -234,27 +234,27 @@ export function BuildView({
 }) {
   return (
     <div className="space-y-4">
-      <div className="card flex flex-wrap items-center gap-x-6 gap-y-4 p-4">
+      <div className="card flex flex-wrap items-center gap-x-8 gap-y-4 p-5">
         <div className="flex items-center gap-4">
-          <Icon kind="champion" id={championId} alt="" size={64} className="rounded-xl" />
+          <span className="btn-grad rounded-[22px] p-[3px]"><Icon kind="champion" id={championId} alt="" size={72} className="block rounded-[19px]" /></span>
           <div>
-            <h2 className="text-2xl font-extrabold tracking-tight sm:text-3xl">{championName} <span className="font-semibold text-mute">{ROLE_NAME[role]}</span></h2>
+            <h2 className="text-3xl font-black tracking-tight sm:text-4xl">{championName} <span className="grad-text">{ROLE_NAME[role]}</span></h2>
             <p className="mt-1 flex flex-wrap gap-1.5 text-xs">
-              <span className="rounded-md bg-panel px-2 py-0.5 font-semibold text-ink">Patch {patchName(patch)}</span>
-              <span className="rounded-md bg-panel px-2 py-0.5 text-mute">High elo</span>
+              <span className="rounded-full bg-white/10 px-2.5 py-0.5 font-semibold text-ink">Patch {patchName(patch)}</span>
+              <span className="rounded-full bg-white/5 px-2.5 py-0.5 text-mute">High elo</span>
               <LowSample games={data.games} />
             </p>
           </div>
         </div>
-        <dl className="flex gap-6 sm:gap-8">
+        <dl className="flex flex-wrap gap-x-5 gap-y-2 sm:gap-x-8">
           <Stat label="Win rate" value={pct(data.winRate)} tone={data.winRate >= 0.5 ? "text-ally" : "text-enemy"} />
           <Stat label="Games" value={n(data.games)} />
           <Stat label="This lane" value={VERDICT_SHORT[style.verdict][0]} tone={VERDICT_SHORT[style.verdict][1]} />
         </dl>
-        <nav aria-label="Role" className="flex flex-wrap gap-1 rounded-lg bg-deep p-1 xl:ml-auto">
+        <nav aria-label="Role" className="flex flex-wrap gap-1 rounded-full bg-black/40 p-1 ring-1 ring-white/10 xl:ml-auto">
           {ROLES.filter((r) => roles.includes(r)).map((r) => (
             <Link key={r} href={roleHref(r)} scroll={false} aria-current={r === role ? "true" : undefined}
-              className={`rounded-md px-3 py-1.5 text-xs font-bold ${r === role ? "bg-panel text-ink shadow" : "text-mute hover:text-ink"}`}>
+              className={`rounded-full px-4 py-1.5 text-xs font-bold ${r === role ? "btn-grad" : "text-mute hover:text-ink"}`}>
               {ROLE_NAME[r]}
             </Link>
           ))}

@@ -20,7 +20,7 @@ function Bar({ label, value }: { label: string; value: number }) {
     <li className="flex items-center gap-3">
       <span className={`w-28 text-xs font-semibold ${value >= 5 ? "text-enemy" : "text-mute"}`}>{label}</span>
       <span aria-hidden className="flex flex-1 gap-0.5">
-        {[1, 2, 3, 4, 5].map((i) => <span key={i} className={`h-1.5 flex-1 rounded-full ${i <= value ? tone : "bg-line"}`} />)}
+        {[1, 2, 3, 4, 5].map((i) => <span key={i} className={`h-1.5 flex-1 rounded-full ${i <= value ? `${tone} shadow-[0_0_10px_-1px_currentColor]` : "bg-white/10"}`} />)}
       </span>
       <span className="w-14 text-right text-xs text-mute"><span className="font-semibold text-ink">{value}</span>/5{value >= 5 && <span className="sr-only"> danger</span>}</span>
     </li>
@@ -38,7 +38,7 @@ function Card({ foe }: { foe: Foe }) {
     <div className="card grid gap-4 p-4 sm:grid-cols-[minmax(0,1fr)_10.5rem]">
       <div className="min-w-0">
         <div className="flex items-center gap-3">
-          <Icon kind="champion" id={foe.champ.id} alt="" size={56} className="rounded-xl" />
+          <Icon kind="champion" id={foe.champ.id} alt="" size={56} className="rounded-2xl ring-1 ring-white/15" />
           <div>
             <h4 className={`text-xl font-extrabold tracking-tight ${text}`}>{foe.champ.name}</h4>
             {s && <p className="cap mt-0.5 text-[10px] font-bold text-label">{s.kind}</p>}
@@ -53,7 +53,7 @@ function Card({ foe }: { foe: Foe }) {
           <p className="mt-3 text-sm text-mute">No notes for {foe.champ.name} yet.</p>
         )}
         {states.map(([k, st]) => (
-          <p key={k} className={`mt-3 flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-sm ${k === "ahead" ? "tint-ally" : "tint-enemy"}`}>
+          <p key={k} className={`mt-3 flex items-center gap-2.5 rounded-xl px-3 py-2 text-sm ${k === "ahead" ? "tint-ally" : "tint-enemy"}`}>
             <ItemIcon id={st.secondItem} size={28} />
             <span>
               <span className={`text-xs font-bold ${k === "ahead" ? "text-ally" : "text-enemy"}`}>If you are {k}</span>
@@ -64,15 +64,15 @@ function Card({ foe }: { foe: Foe }) {
         {s && <ul className="mt-4 max-w-md space-y-2">{BARS.map(([k, l]) => <Bar key={k} label={l} value={s[k]} />)}</ul>}
       </div>
       <div className="grid grid-cols-2 gap-3 self-start sm:grid-cols-1">
-        <div className={`rounded-lg bg-deep p-3 ring-1 ${ring}`}>
+        <div className={`rounded-2xl bg-black/30 p-3.5 ring-1 ${ring}`}>
           <p className="cap text-[10px] font-bold text-label">Your win rate</p>
-          <p className={`mt-1 text-4xl font-extrabold tracking-tight ${text}`}>{foe.winRate !== undefined ? `${Math.round(foe.winRate * 100)}%` : "–"}</p>
+          <p className={`glow-text mt-1 text-4xl font-black tracking-tight ${text}`}>{foe.winRate !== undefined ? `${Math.round(foe.winRate * 100)}%` : "–"}</p>
           <p className="mt-1.5 text-xs text-mute">
             {foe.games ? `${foe.games} games` : "No games yet"} · <span className={text}>{foe.games && foe.games < MIN_MATCHUP_GAMES ? "too few" : label}</span>
           </p>
         </div>
         {s && (
-          <div className="tint-enemy rounded-lg p-3">
+          <div className="tint-enemy rounded-2xl p-3.5">
             <p className="cap text-[10px] font-bold text-enemy">Main danger</p>
             <p className="mt-1 text-base font-bold leading-tight">{s.danger}</p>
             <p className="mt-0.5 text-xs text-mute">{s.when}</p>
@@ -91,7 +91,7 @@ export function Matchups({ style }: { style: Playstyle }) {
     <section className="tabs">
       <div className="flex flex-wrap items-center gap-x-3">
         <h3 className="cap text-xs font-bold text-label">Matchups</h3>
-        {lane && <p className={`rounded-full bg-night px-2.5 py-0.5 text-xs font-bold ring-1 ring-line ${VERDICT[style.verdict][1]}`}>{LANE_VERDICT[style.verdict]}</p>}
+        {lane && <p className={`rounded-full bg-white/5 px-3 py-0.5 text-xs font-bold ring-1 ring-white/10 ${VERDICT[style.verdict][1]}`}>{LANE_VERDICT[style.verdict]}</p>}
       </div>
       {foes.length === 0 ? (
         <p className="pt-3 text-sm text-mute">Add the enemy champions to see how each matchup plays.</p>
@@ -101,7 +101,7 @@ export function Matchups({ style }: { style: Playstyle }) {
             {foes.map((f, i) => (
               <label key={f.champ.id} className="tab min-w-14 max-w-[4.5rem] flex-1 cursor-pointer">
                 <input type="radio" name="foe" defaultChecked={i === 0} className="peer sr-only" />
-                <span className={`flex flex-col items-center gap-1 rounded-lg bg-night px-1 pb-1.5 pt-1 text-mute ring-1 ring-line peer-checked:bg-panel peer-checked:text-ink peer-checked:ring-label peer-focus-visible:outline-2 peer-focus-visible:outline-gold-hi`}>
+                <span className={`flex flex-col items-center gap-1 rounded-2xl bg-white/5 px-1 pb-2 pt-1.5 text-mute ring-1 ring-white/10 transition peer-checked:bg-white/10 peer-checked:text-ink peer-checked:ring-2 peer-checked:ring-label peer-checked:shadow-[0_0_24px_-6px_var(--color-label)] peer-focus-visible:outline-2 peer-focus-visible:outline-gold-hi`}>
                   <span className="cap h-3 text-[9px] font-bold leading-3 text-label">{WHERE[f.where]}</span>
                   <Icon kind="champion" id={f.champ.id} alt="" size={36} className={`rounded-full ring-2 ${VERDICT[f.verdict][2]}`} />
                   <span className="w-full truncate text-center text-[11px] leading-tight">{f.champ.name}</span>

@@ -108,9 +108,9 @@ function Wrap({ s, className, children }: { s: Slot; className: string; children
 function Row({ s, side }: { s: Slot; side: "ally" | "enemy" }) {
   return (
     <li>
-      <Wrap s={s} className={`flex items-center gap-2.5 rounded-lg px-2 py-1.5 ${s.me ? "tint-gold ring-1 ring-gold/60" : `tint-${side}`}`}>
+      <Wrap s={s} className={`flex items-center gap-2.5 rounded-xl px-2.5 py-2 ${s.me ? "tint-gold" : `tint-${side}`}`}>
         {s.champ ? (
-          <Icon kind="champion" id={s.champ.id} alt="" size={40} className="rounded-lg" />
+          <Icon kind="champion" id={s.champ.id} alt="" size={40} className="rounded-xl ring-1 ring-white/15" />
         ) : (
           <span className="size-10 shrink-0 rounded-lg border border-dashed border-mute/50" />
         )}
@@ -143,9 +143,9 @@ function Lists({ groups }: { groups: Group[] }) {
       {groups.map(([team, label, text, , side]) => (
         <section key={label}>
           <h2 className={`cap mb-2 flex items-center gap-2 text-xs font-bold ${text}`}>
-            <span aria-hidden className={`size-2 rounded-full ${side === "ally" ? "bg-ally" : "bg-enemy"}`} />{label}
+            <span aria-hidden className={`size-2 rounded-full ${side === "ally" ? "bg-ally shadow-[0_0_10px_var(--color-ally)]" : "bg-enemy shadow-[0_0_10px_var(--color-enemy)]"}`} />{label}
           </h2>
-          <ul className="space-y-1">{team.map((s, i) => <Row key={i} s={s} side={side} />)}</ul>
+          <ul className="space-y-1.5">{team.map((s, i) => <Row key={i} s={s} side={side} />)}</ul>
         </section>
       ))}
     </div>

@@ -79,7 +79,7 @@ function StatLine({ s }: { s: { games: number; winRate: number; share?: number }
 function Panel({ title, n: num, children }: { title: string; n: string; children: ReactNode }) {
   return (
     <section className="card rise p-5" style={{ "--i": 1 } as React.CSSProperties}>
-      <h3 className="hud mb-4"><span className="hud-n">{num}</span>{title}</h3>
+      <h3 className="hud mb-3.5"><span className="hud-n">{num}</span>{title}</h3>
       {children}
     </section>
   );
@@ -121,7 +121,7 @@ function FinalBuild({ steps }: { steps: Step[] }) {
   return (
     <section className="card rise p-5" style={{ "--i": 1 } as React.CSSProperties}>
       <h3 className="hud"><span className="hud-n">01</span>Final build</h3>
-      <ol className="rail mt-4 grid grid-cols-3 gap-y-5 sm:grid-cols-6">
+      <ol className="rail mt-3.5 grid grid-cols-3 gap-y-5 sm:grid-cols-6">
         {steps.filter((x) => x.slot).map((x, i) => (
           <li key={x.item} className="lift flex flex-col items-center gap-1.5 px-1 text-center">
             <span className="font-display text-xs font-bold text-label">≈ {minute(x.at)}</span>
@@ -356,56 +356,62 @@ export function BuildView({
         <FinalBuild steps={steps} />
 
         <Panel title="Spells and skills" n="02">
-          <ul className="space-y-2">
-            {data.spells.slice(0, 2).map((o, i) => (
-              <li key={i} className={`flex items-center gap-2.5 ${i ? "opacity-70" : ""}`}>
-                <span className="flex gap-1">{o.spells.map((s) => <SpellIcon key={s} id={s} size={i ? 22 : 30} />)}</span>
-                <span className="min-w-0 leading-tight"><span className={`block truncate ${i ? "text-xs" : "text-sm font-semibold"}`}>{o.spells.map((s) => spell(s)?.name).join(" + ")}</span><span className="block text-[11px] text-mute">{pct(o.winRate)} win · {pct(o.share, 0)} play</span></span>
-              </li>
-            ))}
-          </ul>
-          {data.skillOrder.slice(0, 1).map((o, i) => (
-            <div key={i} className="mt-3 border-t border-white/10 pt-3">
-              <p className="cap mb-2 text-[10px] font-bold text-mute">Max order</p>
-              <span className="flex items-center gap-2">
-                {maxOrder(o.order).map((k, j) => (
-                  <span key={k} className="flex items-center gap-2">
-                    {j > 0 && <span aria-hidden className="text-label">›</span>}
-                    <AbilityIcon championId={championId} k={k} />
-                  </span>
+          <div className="grid grid-cols-2 gap-4">
+            {data.spells.slice(0, 1).map((o, i) => (
+              <div key={i} className="min-w-0">
+                <p className="cap mb-2 text-[10px] font-bold text-mute">Summoner spells</p>
+                <span className="flex gap-1.5">{o.spells.map((s) => <SpellIcon key={s} id={s} size={34} />)}</span>
+                <p className="mt-2 truncate text-sm font-semibold">{o.spells.map((s) => spell(s)?.name).join(" + ")}</p>
+                <p className="text-[11px] text-mute">{pct(o.winRate)} win · {pct(o.share, 0)} play</p>
+                {data.spells.slice(1, 2).map((alt, j) => (
+                  <p key={j} className="mt-1.5 truncate text-[11px] text-mute">or {alt.spells.map((s) => spell(s)?.name).join(" + ")} · {pct(alt.share, 0)}</p>
                 ))}
-              </span>
-              <p className="mt-1.5 text-[11px] text-mute">{pct(o.winRate)} win · {pct(o.share, 0)} play</p>
-            </div>
-          ))}
+              </div>
+            ))}
+            {data.skillOrder.slice(0, 1).map((o, i) => (
+              <div key={i} className="min-w-0 border-l border-white/10 pl-4">
+                <p className="cap mb-2 text-[10px] font-bold text-mute">Max order</p>
+                <span className="flex items-center gap-1.5">
+                  {maxOrder(o.order).map((k, j) => (
+                    <span key={k} className="flex items-center gap-1.5">
+                      {j > 0 && <span aria-hidden className="text-label">›</span>}
+                      <AbilityIcon championId={championId} k={k} />
+                    </span>
+                  ))}
+                </span>
+                <p className="mt-2 text-sm font-semibold">{maxOrder(o.order).join(" › ")}</p>
+                <p className="text-[11px] text-mute">{pct(o.winRate)} win · {pct(o.share, 0)} play</p>
+              </div>
+            ))}
+          </div>
         </Panel>
       </div>
 
-      {/* Runes: one thin strip across the full width */}
-      <section className="card rise flex flex-wrap items-center gap-x-5 gap-y-2 px-5 py-3" style={{ "--i": 1 } as React.CSSProperties}>
-        <h3 className="flex items-center gap-2.5 font-display text-[1.05rem] font-bold"><span className="hud-n">03</span>Runes</h3>
-        {data.runes.slice(0, 1).map((o, i) => (
-          <div key={i} className="flex flex-wrap items-center gap-x-4 gap-y-2">
-            <span className="flex items-center gap-1.5">
-              <RuneIcon id={o.keystone} size={40} />
-              {o.perks.map((p) => <RuneIcon key={p} id={p} size={28} />)}
-              <span aria-hidden className="mx-1 h-6 w-px bg-white/15" />
-              {o.perks2.map((p) => <RuneIcon key={p} id={p} size={26} />)}
-            </span>
-            <span className="leading-tight">
-              <span className="block text-sm font-semibold">{rune(o.keystone)?.name} <span className="font-normal text-mute">· {rune(o.secondary)?.name}</span></span>
-              <span className="block text-[11px] text-mute">{o.shards.map(shard).join(", ")}</span>
-            </span>
-            <span className="text-xs text-mute"><span className="font-semibold text-ink">{pct(o.winRate)}</span> win · {pct(o.share, 0)} play · {n(o.games)} games</span>
-          </div>
-        ))}
-        {data.runes.slice(1, 2).map((o, i) => (
-          <p key={i} className="flex items-center gap-2 text-xs text-mute xl:ml-auto">
-            <RuneIcon id={o.keystone} size={24} />
-            <span><span className="font-semibold text-ink">Or {rune(o.keystone)?.name} with {rune(o.secondary)?.name}</span> · {pct(o.winRate)} win · {pct(o.share, 0)} play</span>
-          </p>
-        ))}
-      </section>
+      {/* Runes: one strip across the full width, same header as every other card */}
+      <Panel title="Runes" n="03">
+        <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
+          {data.runes.slice(0, 1).map((o, i) => (
+            <div key={i} className="flex flex-wrap items-center gap-x-4 gap-y-2">
+              <span className="flex items-center gap-1.5">
+                <RuneIcon id={o.keystone} size={40} />
+                {o.perks.map((p) => <RuneIcon key={p} id={p} size={28} />)}
+                <span aria-hidden className="mx-1 h-6 w-px bg-white/15" />
+                {o.perks2.map((p) => <RuneIcon key={p} id={p} size={28} />)}
+              </span>
+              <span className="leading-tight">
+                <span className="block text-sm font-semibold">{rune(o.keystone)?.name} <span className="font-normal text-mute">· {rune(o.secondary)?.name}</span></span>
+                <span className="block text-[11px] text-mute">{pct(o.winRate)} win · {pct(o.share, 0)} play · {o.shards.map(shard).join(", ")}</span>
+              </span>
+            </div>
+          ))}
+          {data.runes.slice(1, 2).map((o, i) => (
+            <p key={i} className="flex items-center gap-2 text-[11px] text-mute">
+              <RuneIcon id={o.keystone} size={26} />
+              <span className="leading-tight"><span className="block text-xs font-semibold text-ink">or {rune(o.keystone)?.name} · {rune(o.secondary)?.name}</span>{pct(o.winRate)} win · {pct(o.share, 0)} play</span>
+            </p>
+          ))}
+        </div>
+      </Panel>
 
       {plan.length > 0 && (
         <section className="card rise p-5" style={{ "--i": 2 } as React.CSSProperties}>

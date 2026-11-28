@@ -22,40 +22,44 @@ For each second in combat with enemy champions, deal 2% bonus damage, up to 6%.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Lillia Jungle]] : acheté dans 97% des parties (224), 46% de victoires
-- [[Zyra Jungle]] : acheté dans 98% des parties (179), 55% de victoires
-- [[Rumble Top]] : acheté dans 87% des parties (173), 57% de victoires
-- [[Teemo Top]] : acheté dans 68% des parties (130), 61% de victoires
-- [[Malzahar Mid]] : acheté dans 66% des parties (126), 55% de victoires
-- [[Nunu & Willump Jungle]] : acheté dans 50% des parties (108), 51% de victoires
-- [[Singed Top]] : acheté dans 68% des parties (106), 55% de victoires
-- [[Shaco Jungle]] : acheté dans 41% des parties (102), 56% de victoires
-- [[Viktor Mid]] : acheté dans 21% des parties (97), 55% de victoires
-- [[Aurelion Sol ADC]] : acheté dans 63% des parties (57), 63% de victoires
-- [[Bard Support]] : acheté dans 12% des parties (57), 44% de victoires
-- [[Brand Mid]] : acheté dans 84% des parties (56), 57% de victoires
+- [[Malzahar Mid]] : acheté dans 73% des parties (1254), 52% de victoires
+- [[Teemo Top]] : acheté dans 72% des parties (1191), 52% de victoires
+- [[Lillia Jungle]] : acheté dans 95% des parties (1136), 51% de victoires
+- [[Morgana Support]] : acheté dans 49% des parties (928), 53% de victoires
+- [[Rumble Top]] : acheté dans 92% des parties (828), 51% de victoires
+- [[Singed Top]] : acheté dans 83% des parties (761), 55% de victoires
+- [[Brand Support]] : acheté dans 66% des parties (673), 54% de victoires
+- [[Amumu Jungle]] : acheté dans 78% des parties (629), 52% de victoires
+- [[Mordekaiser Top]] : acheté dans 35% des parties (625), 56% de victoires
+- [[Zyra Support]] : acheté dans 73% des parties (602), 55% de victoires
+- [[Zyra Jungle]] : acheté dans 93% des parties (508), 54% de victoires
+- [[Viktor Mid]] : acheté dans 21% des parties (490), 54% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Hwei Mid]] si ≥ 2 tanks (38 parties)
-- [[Hwei ADC]] si ≥ 2 tanks (21 parties)
-- [[Vel'Koz ADC]] si ≥ 2 tanks (9 parties)
-- [[Vel'Koz Support]] si ≥ 3 AD (10 parties)
-- [[Vladimir Top]] si ≥ 3 AD (9 parties)
-- [[Swain Mid]] si ≥ 3 AD (11 parties)
-- [[Swain Mid]] si ≥ 2 tanks (12 parties)
-- [[Diana Jungle]] si ≥ 2 tanks (15 parties)
-- [[Diana Jungle]] si ≥ 2 healers (10 parties)
-- [[Annie Top]] si ≥ 2 tanks (10 parties)
-- [[Annie Top]] si ≥ 3 AD (8 parties)
-- [[Anivia Top]] si ≥ 2 tanks (9 parties)
-- [[Mel ADC]] si ≥ 2 tanks (12 parties)
-- [[Mel ADC]] si ≥ 3 AD (10 parties)
-- [[Karthus ADC]] si ≥ 2 healers (23 parties)
-- [[Karthus ADC]] si ≥ 2 tanks (30 parties)
-- [[Aurora Top]] si ≥ 2 tanks (8 parties)
-- [[Viktor Mid]] si ≥ 2 tanks (60 parties)
-- [[Viktor ADC]] si ≥ 3 AP (14 parties)
-- [[Azir Mid]] si ≥ 2 tanks (14 parties)
-- [[Bard Support]] si ≥ 3 heavy CC (9 parties)
-- [[Bard Support]] si ≥ 2 healers (25 parties)
-- [[Fiddlesticks Jungle]] si ≥ 2 healers (18 parties)
+- [[Hwei ADC]] si ≥ 2 tanks (46 parties)
+- [[Hwei ADC]] si ≥ 3 heavy CC (9 parties)
+- [[Vel'Koz ADC]] si ≥ 2 tanks (22 parties)
+- [[Vladimir ADC]] si ≥ 2 tanks (19 parties)
+- [[Vladimir ADC]] si ≥ 2 healers (10 parties)
+- [[Swain ADC]] si ≥ 2 healers (40 parties)
+- [[Singed Support]] si ≥ 3 AD (9 parties)
+- [[Annie Support]] si ≥ 2 assassins (15 parties)
+- [[Annie Support]] si ≥ 3 AD (13 parties)
+- [[Annie Top]] si ≥ 2 tanks (13 parties)
+- [[Annie Top]] si ≥ 3 AD (13 parties)
+- [[Mel Mid]] si ≥ 3 heavy CC (11 parties)
+- [[Karthus ADC]] si ≥ 2 tanks (57 parties)
+- [[Karthus ADC]] si ≥ 3 heavy CC (9 parties)
+- [[Shaco Jungle]] si ≥ 3 heavy CC (26 parties)
+- [[Nautilus Jungle]] si ≥ 3 AP (8 parties)
+- [[Mordekaiser Mid]] si ≥ 2 tanks (12 parties)
+- [[Aurora Top]] si ≥ 2 tanks (18 parties)
+- [[Viktor ADC]] si ≥ 3 heavy CC (9 parties)
+- [[Viktor ADC]] si ≥ 2 tanks (45 parties)
+- [[Taliyah Jungle]] si ≥ 3 heavy CC (13 parties)
+- [[Taliyah Mid]] si ≥ 3 heavy CC (20 parties)
+- [[Malzahar Support]] si ≥ 2 healers (8 parties)
+- [[Malzahar Support]] si ≥ 3 AP (13 parties)
+- [[Ziggs ADC]] si ≥ 3 heavy CC (9 parties)
+- [[Fiddlesticks Mid]] si ≥ 2 tanks (9 parties)
+- [[Cassiopeia ADC]] si ≥ 3 heavy CC (8 parties)

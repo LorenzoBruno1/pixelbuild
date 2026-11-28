@@ -2,55 +2,61 @@
 type: build
 champion: "Nunu & Willump"
 role: Jungle
-games: 217
-winrate: 0.507
+games: 780
+winrate: 0.527
 patch: "16.23"
 ---
 # Nunu & Willump Jungle
 
 Champion : [[Nunu & Willump]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
-**217 parties Maître+ · 51% de victoires · 3% des parties**
+**780 parties Maître+ · 53% de victoires · 2% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Liandry's Torment]] | 104 | 48% | 52% |
-| 1er objet : [[Hextech Rocketbelt]] | 69 | 32% | 44% |
-| 1er objet : [[Sunfire Aegis]] | 21 | 10% | 76% |
-| Core : [[Hextech Rocketbelt]] → [[Banshee's Veil]] → [[Zhonya's Hourglass]] | 12 | 6% | 25% |
-| Core : [[Liandry's Torment]] → [[Zhonya's Hourglass]] → [[Bloodletter's Curse]] | 12 | 6% | 83% |
-| Core : [[Liandry's Torment]] → [[Hextech Rocketbelt]] → [[Dead Man's Plate]] | 8 | 4% | 38% |
-| Bottes : [[Plated Steelcaps]] | 72 | 33% | 51% |
-| Bottes : [[Mercury's Treads]] | 60 | 28% | 47% |
-| Bottes : [[Boots of Swiftness]] | 38 | 18% | 47% |
-| Départ : [[Gustwalker Hatchling]] | 97 | 45% | 48% |
-| Départ : [[Gustwalker Hatchling]] + [[Stealth Ward]] | 49 | 23% | 53% |
-| Sorts : [[Flash]] + [[Smite]] | 217 | 100% | 51% |
-| Compétences : Q>E>W (QWEQQRQEQEREEW) | 212 | 98% | 50% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEER) | 4 | 2% | 50% |
-| Runes : [[Stormraider's Surge]] · [[Axiom Arcanist]] · [[Transcendence]] · [[Waterwalking]] / [[Triumph]] · [[Legend Haste]] · Attack Speed, Adaptive Force, Health Scaling | 46 | 21% | 61% |
-| Runes : [[Stormraider's Surge]] · [[Nimbus Cloak]] · [[Celerity]] · [[Waterwalking]] / [[Triumph]] · [[Legend Haste]] · Attack Speed, Move Speed, Health | 34 | 16% | 47% |
+| 1er objet : [[Liandry's Torment]] | 296 | 38% | 55% |
+| 1er objet : [[Hextech Rocketbelt]] | 238 | 30% | 50% |
+| 1er objet : [[Stormsurge]] | 100 | 13% | 46% |
+| Core : [[Liandry's Torment]] → [[Spirit Visage]] → [[Dead Man's Plate]] | 20 | 3% | 65% |
+| Core : [[Liandry's Torment]] → [[Hextech Rocketbelt]] → [[Dead Man's Plate]] | 16 | 2% | 50% |
+| Core : [[Hextech Rocketbelt]] → [[Shadowflame]] → [[Stormsurge]] | 15 | 2% | 47% |
+| Bottes : [[Plated Steelcaps]] | 230 | 30% | 56% |
+| Bottes : [[Mercury's Treads]] | 226 | 29% | 52% |
+| Bottes : [[Sorcerer's Shoes]] | 188 | 24% | 47% |
+| Départ : [[Gustwalker Hatchling]] | 215 | 28% | 53% |
+| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 178 | 23% | 55% |
+| Sorts : [[Flash]] + [[Smite]] | 768 | 98% | 53% |
+| Sorts : [[Ghost]] + [[Smite]] | 9 | 1% | 33% |
+| Compétences : Q>E>W (QWEQQRQEQEREEWWR) | 646 | 83% | 53% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWEERE) | 116 | 15% | 54% |
+| Runes : [[Dark Harvest]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Celerity]] · [[Waterwalking]] · Adaptive Force, Adaptive Force, Health Scaling | 157 | 20% | 54% |
+| Runes : [[Stormraider's Surge]] · [[Nimbus Cloak]] · [[Celerity]] · [[Waterwalking]] / [[Legend Haste]] · [[Triumph]] · Attack Speed, Adaptive Force, Health Scaling | 99 | 13% | 55% |
 
-**Objets les plus achetés** : [[Liandry's Torment]] 50% (51% V) · [[Hextech Rocketbelt]] 49% (46% V) · [[Zhonya's Hourglass]] 26% (55% V) · [[Dead Man's Plate]] 18% (40% V) · [[Spirit Visage]] 12% (59% V) · [[Randuin's Omen]] 12% (44% V) · [[Banshee's Veil]] 10% (46% V) · [[Sunfire Aegis]] 10% (76% V) · [[Frozen Heart]] 9% (58% V) · [[Stormsurge]] 8% (44% V) · [[Bloodletter's Curse]] 8% (71% V) · [[Thornmail]] 6% (62% V)
+**Objets les plus achetés** : [[Liandry's Torment]] 42% (55% V) · [[Hextech Rocketbelt]] 42% (49% V) · [[Stormsurge]] 20% (49% V) · [[Dead Man's Plate]] 20% (53% V) · [[Spirit Visage]] 18% (60% V) · [[Zhonya's Hourglass]] 18% (54% V) · [[Thornmail]] 17% (61% V) · [[Shadowflame]] 15% (52% V) · [[Sunfire Aegis]] 13% (61% V) · [[Frozen Heart]] 13% (59% V) · [[Rabadon's Deathcap]] 10% (55% V) · [[Kaenic Rookern]] 9% (61% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Spirit Visage]] si ≥ 3 AP ennemis : vs magic damage, 15 parties, 67% V, ×2.1 plus souvent
-- [[Dead Man's Plate]] si ≥ 2 assassins ennemis : vs burst, 25 parties, 48% V, ×1.7 plus souvent
-- [[Randuin's Omen]] si ≥ 2 assassins ennemis : vs burst, 18 parties, 44% V, ×1.7 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 39 parties, 51% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 50 parties, 52% V
-- [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 46 parties, 59% V
+- [[Kaenic Rookern]] si ≥ 3 heavy CC ennemis : vs crowd control, 10 parties, 60% V, ×2.7 plus souvent
+- [[Frozen Heart]] si ≥ 3 AD ennemis : vs physical damage, 61 parties, 56% V, ×1.7 plus souvent
+- [[Thornmail]] si ≥ 3 AD ennemis : vs physical damage, 79 parties, 66% V, ×1.6 plus souvent
+- [[Shadowflame]] si ≥ 3 heavy CC ennemis : vs crowd control, 10 parties, 30% V, ×1.6 plus souvent
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 119 parties, 53% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 147 parties, 55% V
+- [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 139 parties, 61% V
+- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 20 parties, 60% V
 
-**Face à (même poste)** : [[Lee Sin]] 35% (17) · [[Qiyana]] 53% (15) · [[Taliyah]] 50% (12) · [[Jarvan IV]] 40% (10) · [[Cho'Gath]] 22% (9) · [[Naafiri]] 50% (8) · [[Jayce]] 43% (7) · [[Lillia]] 100% (6) · [[Master Yi]] 33% (6) · [[Shaco]] 83% (6)
+**Face à (même poste)** : [[Lee Sin]] 61% (61) · [[Kayn]] 72% (32) · [[Cho'Gath]] 41% (32) · [[Jarvan IV]] 50% (28) · [[Master Yi]] 44% (27) · [[Shaco]] 65% (26) · [[Kha'Zix]] 44% (25) · [[Qiyana]] 52% (23) · [[Viego]] 52% (21) · [[Hecarim]] 45% (20)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Qiyana]] : derrière → [[Zhonya's Hourglass]] (3/5)
+- vs [[Lee Sin]] : derrière → [[Dead Man's Plate]] (4/22)
+- vs [[Kayn]] : derrière → [[Dead Man's Plate]] (3/9)
+- vs [[Jarvan IV]] : derrière → [[Dead Man's Plate]] (4/10)
+- vs [[Master Yi]] : derrière → [[Dead Man's Plate]] (3/14)
+- vs [[Kha'Zix]] : derrière → [[Spirit Visage]] (3/13)
+- vs [[Qiyana]] : derrière → [[Zhonya's Hourglass]] (5/9)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 27 | [[Hextech Rocketbelt]] 26% · [[Bloodletter's Curse]] 15% | [[Zhonya's Hourglass]] 30% · [[Kaenic Rookern]] 13% |
-| À égalité | 86 | [[Hextech Rocketbelt]] 22% · [[Dead Man's Plate]] 17% | [[Zhonya's Hourglass]] 13% · [[Banshee's Veil]] 13% |
-| Derrière | 75 | [[Zhonya's Hourglass]] 17% · [[Randuin's Omen]] 16% | [[Zhonya's Hourglass]] 24% · [[Banshee's Veil]] 14% |
-- [[Hextech Rocketbelt]] en 2e objet : 26% quand devant, 13% quand derrière → plutôt **devant**
-- [[Bloodletter's Curse]] en 2e objet : 15% quand devant, 3% quand derrière → plutôt **devant**
+| Devant | 115 | [[Dead Man's Plate]] 14% · [[Hextech Rocketbelt]] 13% | [[Shadowflame]] 15% · [[Spirit Visage]] 12% |
+| À égalité | 319 | [[Dead Man's Plate]] 14% · [[Hextech Rocketbelt]] 13% | [[Zhonya's Hourglass]] 14% · [[Spirit Visage]] 13% |
+| Derrière | 258 | [[Dead Man's Plate]] 19% · [[Hextech Rocketbelt]] 9% | [[Zhonya's Hourglass]] 16% · [[Spirit Visage]] 16% |

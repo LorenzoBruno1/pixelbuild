@@ -21,18 +21,23 @@ Empower your next Cleave to deal bonus physical damage On-Hit and deal bonus phy
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Briar Jungle]] : acheté dans 69% des parties (186), 53% de victoires
-- [[Shen Top]] : acheté dans 88% des parties (169), 52% de victoires
-- [[Xin Zhao Jungle]] : acheté dans 83% des parties (158), 46% de victoires
-- [[Kled Top]] : acheté dans 71% des parties (99), 46% de victoires
-- [[Rek'Sai Jungle]] : acheté dans 50% des parties (92), 44% de victoires
-- [[Sion Top]] : acheté dans 17% des parties (40), 55% de victoires
-- [[Dr. Mundo Top]] : acheté dans 18% des parties (38), 58% de victoires
-- [[Warwick Top]] : acheté dans 15% des parties (24), 50% de victoires
-- [[Rek'Sai Top]] : acheté dans 92% des parties (24), 29% de victoires
-- [[Sion Mid]] : acheté dans 35% des parties (20), 50% de victoires
-- [[Yorick Top]] : acheté dans 6% des parties (13), 54% de victoires
-- [[Master Yi Top]] : acheté dans 48% des parties (10), 50% de victoires
+- [[Shen Top]] : acheté dans 79% des parties (666), 52% de victoires
+- [[Xin Zhao Jungle]] : acheté dans 62% des parties (657), 54% de victoires
+- [[Kled Top]] : acheté dans 57% des parties (527), 52% de victoires
+- [[Briar Jungle]] : acheté dans 42% des parties (518), 51% de victoires
+- [[Rek'Sai Jungle]] : acheté dans 41% des parties (360), 48% de victoires
+- [[Sion Top]] : acheté dans 24% des parties (222), 49% de victoires
+- [[Dr. Mundo Top]] : acheté dans 21% des parties (202), 62% de victoires
+- [[Rek'Sai Top]] : acheté dans 91% des parties (103), 43% de victoires
+- [[Skarner Support]] : acheté dans 65% des parties (99), 50% de victoires
+- [[Warwick Jungle]] : acheté dans 9% des parties (97), 60% de victoires
+- [[Skarner Jungle]] : acheté dans 14% des parties (87), 54% de victoires
+- [[Urgot Top]] : acheté dans 8% des parties (78), 53% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Sion Mid]] si ≥ 3 AP (11 parties)
+- [[Skarner Top]] si ≥ 2 assassins (38 parties)
+- [[Xin Zhao Top]] si ≥ 2 tanks (14 parties)
+- [[Master Yi Top]] si ≥ 3 AD (34 parties)
+- [[Kled Mid]] si ≥ 2 tanks (14 parties)
+- [[Kled Mid]] si ≥ 3 AD (15 parties)
+- [[Kled Support]] si ≥ 2 tanks (10 parties)

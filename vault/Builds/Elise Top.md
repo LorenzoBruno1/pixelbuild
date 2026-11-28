@@ -2,41 +2,46 @@
 type: build
 champion: "Elise"
 role: Top
-games: 14
-winrate: 0.571
+games: 52
+winrate: 0.481
 patch: "16.23"
 ---
 # Elise Top
 
 Champion : [[Elise]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**14 parties Maître+ · 57% de victoires · 0% des parties** ⚠️ petit échantillon
+**52 parties Maître+ · 48% de victoires · 0% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Lich Bane]] | 3 | 21% | 67% |
-| 1er objet : [[Stormsurge]] | 3 | 21% | 33% |
-| 1er objet : [[Dusk and Dawn]] | 2 | 14% | 50% |
-| Core : [[Lich Bane]] → [[Shadowflame]] → [[Liandry's Torment]] | 1 | 7% | 100% |
-| Core : [[Stormsurge]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 1 | 7% | 0% |
-| Core : [[Dusk and Dawn]] → [[Nashor's Tooth]] → [[Shadowflame]] | 1 | 7% | 0% |
-| Bottes : [[Sorcerer's Shoes]] | 9 | 64% | 78% |
-| Bottes : [[Ionian Boots of Lucidity]] | 3 | 21% | 33% |
-| Bottes : [[Plated Steelcaps]] | 1 | 7% | 0% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 7 | 50% | 43% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 3 | 21% | 67% |
-| Sorts : [[Flash]] + [[Ignite]] | 12 | 86% | 50% |
-| Sorts : [[Exhaust]] + [[Flash]] | 1 | 7% | 100% |
-| Compétences : Q>W>E (QEWQQRQWQWRWWEEREE) | 10 | 71% | 70% |
-| Compétences : Q>E>W (EQWQQEQEQEERRWW) | 3 | 21% | 0% |
-| Runes : [[Press the Attack]] · [[Presence of Mind]] · [[Legend Haste]] · [[Cut Down]] / [[Nimbus Cloak]] · [[Transcendence]] · Ability Haste, Move Speed, Health Scaling | 2 | 14% | 0% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Manaflow Band]] · [[Scorch]] · Attack Speed, Adaptive Force, Health | 2 | 14% | 0% |
+| 1er objet : [[Dusk and Dawn]] | 11 | 21% | 55% |
+| 1er objet : [[Lich Bane]] | 9 | 17% | 44% |
+| 1er objet : [[Stormsurge]] | 8 | 15% | 62% |
+| Core : [[Stormsurge]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 2 | 4% | 50% |
+| Core : [[Lich Bane]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 2 | 4% | 0% |
+| Core : [[Stormsurge]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 2 | 4% | 100% |
+| Bottes : [[Sorcerer's Shoes]] | 29 | 56% | 55% |
+| Bottes : [[Plated Steelcaps]] | 7 | 14% | 43% |
+| Bottes : [[Ionian Boots of Lucidity]] | 5 | 10% | 40% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 23 | 44% | 56% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 9 | 17% | 44% |
+| Sorts : [[Flash]] + [[Ignite]] | 45 | 86% | 42% |
+| Sorts : [[Flash]] + [[Teleport]] | 5 | 10% | 80% |
+| Compétences : Q>W>E (QEWQQRQWQWRWWEEREE) | 38 | 73% | 45% |
+| Compétences : Q>E>W (QEWQQRQEQWREEEWRWW) | 9 | 17% | 44% |
+| Runes : [[Press the Attack]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health Scaling | 3 | 6% | 67% |
+| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Nimbus Cloak]] · [[Waterwalking]] · Attack Speed, Adaptive Force, Health Scaling | 3 | 6% | 67% |
 
-**Objets les plus achetés** : [[Shadowflame]] 57% (62% V) · [[Stormsurge]] 29% (50% V) · [[Lich Bane]] 21% (67% V) · [[Rabadon's Deathcap]] 21% (67% V) · [[Liandry's Torment]] 14% (100% V) · [[Imperial Mandate]] 14% (50% V) · [[Cosmic Drive]] 14% (50% V) · [[Dusk and Dawn]] 14% (50% V) · [[Nashor's Tooth]] 14% (50% V) · [[Zhonya's Hourglass]] 14% (100% V) · [[Hextech Rocketbelt]] 7% (0% V) · [[Rylai's Crystal Scepter]] 7% (100% V)
+**Objets les plus achetés** : [[Shadowflame]] 46% (58% V) · [[Dusk and Dawn]] 33% (53% V) · [[Stormsurge]] 23% (67% V) · [[Lich Bane]] 21% (55% V) · [[Zhonya's Hourglass]] 21% (55% V) · [[Nashor's Tooth]] 17% (44% V) · [[Rabadon's Deathcap]] 15% (62% V) · [[Kraken Slayer]] 8% (25% V) · [[Rylai's Crystal Scepter]] 6% (33% V) · [[Bloodletter's Curse]] 6% (33% V) · [[Void Staff]] 6% (67% V) · [[Riftmaker]] 6% (33% V)
+
+**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
+- [[Stormsurge]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 78% V, ×2.0 plus souvent, **acheté en 1er**
+- [[Dusk and Dawn]] si ≥ 3 AD ennemis : vs physical damage, 13 parties, 62% V, ×1.7 plus souvent, **acheté en 1er**
+- [[Stormsurge]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 89% V, ×1.6 plus souvent, **acheté en 1er**
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 4 | [[Shadowflame]] 75% · [[Liandry's Torment]] 25% | [[Liandry's Torment]] 25% · [[Dead Man's Plate]] 25% |
-| À égalité | 5 | [[Shadowflame]] 40% · [[Imperial Mandate]] 20% | [[Rabadon's Deathcap]] 50% · [[Zhonya's Hourglass]] 50% |
-| Derrière | 3 | [[Shadowflame]] 67% · [[Cosmic Drive]] 33% | [[Shadowflame]] 100% |
+| Devant | 14 | [[Shadowflame]] 29% · [[Zhonya's Hourglass]] 14% | [[Zhonya's Hourglass]] 33% · [[Shadowflame]] 17% |
+| À égalité | 16 | [[Shadowflame]] 38% · [[Stormsurge]] 19% | [[Shadowflame]] 33% · [[Bloodletter's Curse]] 17% |
+| Derrière | 17 | [[Shadowflame]] 35% · [[Nashor's Tooth]] 18% | [[Zhonya's Hourglass]] 17% · [[Rabadon's Deathcap]] 17% |

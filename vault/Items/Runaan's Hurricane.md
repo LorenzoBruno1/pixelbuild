@@ -21,16 +21,18 @@ Each bolt deals physical damage and applies On-Hit effects.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Yunara ADC]] : acheté dans 84% des parties (743), 54% de victoires
-- [[Zeri ADC]] : acheté dans 82% des parties (436), 55% de victoires
-- [[Jinx ADC]] : acheté dans 65% des parties (271), 51% de victoires
-- [[Twitch ADC]] : acheté dans 35% des parties (75), 49% de victoires
-- [[Kai'Sa ADC]] : acheté dans 4% des parties (52), 56% de victoires
-- [[Aphelios ADC]] : acheté dans 12% des parties (49), 59% de victoires
-- [[Kog'Maw ADC]] : acheté dans 14% des parties (25), 72% de victoires
-- [[Ashe ADC]] : acheté dans 10% des parties (25), 36% de victoires
-- [[Kalista ADC]] : acheté dans 2% des parties (10), 60% de victoires
+- [[Jinx ADC]] : acheté dans 72% des parties (2661), 53% de victoires
+- [[Yunara ADC]] : acheté dans 80% des parties (2623), 53% de victoires
+- [[Zeri ADC]] : acheté dans 80% des parties (1094), 52% de victoires
+- [[Twitch ADC]] : acheté dans 41% des parties (620), 54% de victoires
+- [[Ashe ADC]] : acheté dans 20% des parties (448), 47% de victoires
+- [[Aphelios ADC]] : acheté dans 17% des parties (289), 53% de victoires
+- [[Kog'Maw ADC]] : acheté dans 29% des parties (231), 60% de victoires
+- [[Kalista ADC]] : acheté dans 4% des parties (76), 51% de victoires
+- [[Twitch Jungle]] : acheté dans 42% des parties (37), 57% de victoires
+- [[Twitch Support]] : acheté dans 14% des parties (20), 45% de victoires
+- [[Jinx Mid]] : acheté dans 76% des parties (13), 54% de victoires
+- [[Zeri Mid]] : acheté dans 67% des parties (12), 75% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Kog'Maw ADC]] si ≥ 2 tanks (15 parties)
-- [[Twitch ADC]] si ≥ 3 AD (45 parties)
+-

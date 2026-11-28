@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 185 apparitions : **95% de dégâts magiques**, soins 75/min, contrôle 0.8 s/min, encaisse 991/min.
+Mesuré sur 1504 apparitions : **96% de dégâts magiques**, soins 95/min, contrôle 0.9 s/min, encaisse 1174/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -119,12 +119,12 @@ Recast: Cancel this Ability.{{ spellmodifierdescriptionappend }}
 - Valeurs : `QUltBaseDamage` 80 / 100 / 120 · `QUltBaseDamageBeam` 100 / 140 / 180 · `WUltBaseDamage` 135 / 180 / 225 · `WUltExtraHitBaseDamage` 32 / 45 / 58 · `WUltTotalBaseDamage` 503 / 698 / 892 · `EUltBaseDamage` 100 / 200 / 300 · `WUltSecondaryAPRatio` 0.12 · `WUltPrimaryAPRatio` 0.45 · `WUltPrimaryBaseDamage` 135 / 180 / 225 · `WUltSecondaryBaseDamage` 28 / 39 / 49
 
 ## Builds observés (haut niveau)
-Source : 161 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1098 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Heimerdinger Top]] : 110 parties · 46% de victoires · 1er objet [[Blackfire Torch]]
-- [[Heimerdinger Mid]] : 22 parties · 64% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
-- [[Heimerdinger ADC]] : 19 parties · 58% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
-- [[Heimerdinger Support]] : 10 parties · 20% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
+- [[Heimerdinger Top]] : 728 parties · 50% de victoires · 1er objet [[Blackfire Torch]]
+- [[Heimerdinger Mid]] : 227 parties · 55% de victoires · 1er objet [[Blackfire Torch]]
+- [[Heimerdinger Support]] : 83 parties · 39% de victoires · 1er objet [[Blackfire Torch]]
+- [[Heimerdinger ADC]] : 60 parties · 65% de victoires · 1er objet [[Blackfire Torch]]
 
 ## Conseils
 **Avec :**

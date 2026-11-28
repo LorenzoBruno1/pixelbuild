@@ -16,7 +16,7 @@ difficulty: 10
 Classes : [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 412 apparitions : **91% de dégâts magiques**, soins 180/min, contrôle 1.7 s/min, encaisse 1512/min.
+Mesuré sur 1568 apparitions : **92% de dégâts magiques**, soins 175/min, contrôle 1.7 s/min, encaisse 1534/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -94,12 +94,12 @@ When the storm is fully formed, it Chills, Slows by {{ slowpercentempoweredtt }}
 - Valeurs : `DamagePerSecond` 30 / 45 / 60 · `BonusMultiplier` 300 · `ManaCostPerSecond` 35 / 45 / 55 · `TickRate` 0.5 · `SlowAmount` 20 / 30 / 40 · `ChillDuration` 1 · `GrowthTime` 1.5 · `AdditionalSlowPercentAtMax` 0.5 · `SlowDurationAtMaxMultiplier` 1.5 · `LeashWarning` 1000 · `LeashBreak` 1000 · `SlowPercentEmpoweredTT` 30 / 45 / 60 · `MinCooldown` 1
 
 ## Builds observés (haut niveau)
-Source : 335 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1160 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Anivia Mid]] : 168 parties · 48% de victoires · 1er objet [[Rod of Ages]]
-- [[Anivia Support]] : 69 parties · 55% de victoires · 1er objet [[Rod of Ages]]
-- [[Anivia Top]] : 65 parties · 49% de victoires · 1er objet [[Rod of Ages]]
-- [[Anivia ADC]] : 33 parties · 67% de victoires · 1er objet [[Rod of Ages]]
+- [[Anivia Mid]] : 647 parties · 48% de victoires · 1er objet [[Rod of Ages]]
+- [[Anivia Support]] : 230 parties · 49% de victoires · 1er objet [[Rod of Ages]]
+- [[Anivia Top]] : 226 parties · 49% de victoires · 1er objet [[Rod of Ages]]
+- [[Anivia ADC]] : 57 parties · 63% de victoires · 1er objet [[Rod of Ages]]
 
 ## Conseils
 **Avec :**

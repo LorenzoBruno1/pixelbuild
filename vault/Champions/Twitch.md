@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Marksman]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 348 apparitions : **9% de dégâts magiques**, soins 125/min, contrôle 0.3 s/min, encaisse 1126/min.
+Mesuré sur 2855 apparitions : **4% de dégâts magiques**, soins 138/min, contrôle 0.3 s/min, encaisse 1127/min.
 Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -97,11 +97,12 @@ Twitch unleashes the full power of his crossbow, shooting bolts over a great dis
 - Valeurs : `BonusRange` 300 · `FallOffDamage` 0.1 · `MinimumFallOffDamage` 0.6 · `BonusAD` 30 / 45 / 60 · `Duration` 6 · `OvershootMult` 0.3 · `OvershootMin` 250
 
 ## Builds observés (haut niveau)
-Source : 237 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1785 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Twitch ADC]] : 212 parties · 47% de victoires · 1er objet [[The Collector]]
-- [[Twitch Mid]] : 13 parties · 38% de victoires · 1er objet [[Nashor's Tooth]] ⚠️ petit échantillon
-- [[Twitch Support]] : 12 parties · 25% de victoires · 1er objet [[Nashor's Tooth]] ⚠️ petit échantillon
+- [[Twitch ADC]] : 1498 parties · 50% de victoires · 1er objet [[The Collector]]
+- [[Twitch Support]] : 146 parties · 43% de victoires · 1er objet [[The Collector]]
+- [[Twitch Jungle]] : 88 parties · 48% de victoires · 1er objet [[The Collector]]
+- [[Twitch Mid]] : 53 parties · 53% de victoires · 1er objet [[Nashor's Tooth]]
 
 ## Conseils
 **Avec :**

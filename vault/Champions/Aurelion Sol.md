@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 261 apparitions : **99% de dégâts magiques**, soins 100/min, contrôle 0.9 s/min, encaisse 1132/min.
+Mesuré sur 1610 apparitions : **99% de dégâts magiques**, soins 121/min, contrôle 0.8 s/min, encaisse 1226/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -121,11 +121,13 @@ The Skies Descend: Aurelion Sol drags a constellation's worth of fury down from 
 - Valeurs : `CalamityStacks` 75 · `StartingRadius` 275 · `SkiesDescendStartingRadius` 550 · `CalamitySizeBonus` 2 · `MassStolen` 5 · `BaseDamage` 150 / 250 / 350 · `APRatio` 0.75 · `StunDuration` 1 · `R2DamageRatio` 1.25 · `ShockwaveDamageRatio` 0.9 · `ShockwaveSlow` 0.5 · `AreaPerPassiveStack` 900 · `PI` 3.14 · `InversePI` 0.318
 
 ## Builds observés (haut niveau)
-Source : 196 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1129 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Aurelion Sol Mid]] : 95 parties · 44% de victoires · 1er objet [[Rylai's Crystal Scepter]]
-- [[Aurelion Sol ADC]] : 90 parties · 60% de victoires · 1er objet [[Rylai's Crystal Scepter]]
-- [[Aurelion Sol Top]] : 11 parties · 55% de victoires · 1er objet [[Rylai's Crystal Scepter]] ⚠️ petit échantillon
+- [[Aurelion Sol Mid]] : 653 parties · 52% de victoires · 1er objet [[Blackfire Torch]]
+- [[Aurelion Sol ADC]] : 295 parties · 60% de victoires · 1er objet [[Rylai's Crystal Scepter]]
+- [[Aurelion Sol Jungle]] : 99 parties · 50% de victoires · 1er objet [[Blackfire Torch]]
+- [[Aurelion Sol Top]] : 50 parties · 54% de victoires · 1er objet [[Rylai's Crystal Scepter]]
+- [[Aurelion Sol Support]] : 32 parties · 59% de victoires · 1er objet [[Rylai's Crystal Scepter]]
 
 ## Conseils
 **Avec :**

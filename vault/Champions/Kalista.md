@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Marksman]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 666 apparitions : **18% de dégâts magiques**, soins 196/min, contrôle 0.6 s/min, encaisse 1367/min.
+Mesuré sur 2867 apparitions : **18% de dégâts magiques**, soins 195/min, contrôle 0.5 s/min, encaisse 1439/min.
 Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -100,11 +100,11 @@ Kalista teleports the Oathsworn ally to herself. They gain the ability to dash t
 - Valeurs : `KnockupDuration` 1 / 1.5 / 2
 
 ## Builds observés (haut niveau)
-Source : 524 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1965 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Kalista ADC]] : 471 parties · 51% de victoires · 1er objet [[Statikk Shiv]]
-- [[Kalista Top]] : 35 parties · 54% de victoires · 1er objet [[Statikk Shiv]]
-- [[Kalista Mid]] : 18 parties · 61% de victoires · 1er objet [[Statikk Shiv]] ⚠️ petit échantillon
+- [[Kalista ADC]] : 1744 parties · 49% de victoires · 1er objet [[Statikk Shiv]]
+- [[Kalista Top]] : 168 parties · 53% de victoires · 1er objet [[Statikk Shiv]]
+- [[Kalista Mid]] : 53 parties · 62% de victoires · 1er objet [[Statikk Shiv]]
 
 ## Conseils
 **Avec :**

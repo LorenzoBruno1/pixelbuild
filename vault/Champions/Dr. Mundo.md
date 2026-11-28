@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Tank]] · [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 405 apparitions : **54% de dégâts magiques**, soins 743/min, contrôle 0.5 s/min, encaisse 3509/min.
+Mesuré sur 1805 apparitions : **54% de dégâts magiques**, soins 666/min, contrôle 0.6 s/min, encaisse 3564/min.
 Profils : [[Profil Healer]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -101,11 +101,12 @@ At Rank 3, both healing effects are increased by an additional {{ bonuspernearby
 - Valeurs : `Duration` 10 · `SpeedBoostAmount` 0.15 / 0.25 / 0.35 · `MissingHealthHeal` 0.15 / 0.2 / 0.25 · `MaxHealthHoT` 0.2 / 0.4 / 0.6 · `TakedownDurationExtension` 2 · `BonusPerNearbyChampion` 0.05
 
 ## Builds observés (haut niveau)
-Source : 292 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1206 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Dr. Mundo Top]] : 209 parties · 49% de victoires · 1er objet [[Heartsteel]]
-- [[Dr. Mundo Jungle]] : 73 parties · 51% de victoires · 1er objet [[Heartsteel]]
-- [[Dr. Mundo Mid]] : 10 parties · 50% de victoires · 1er objet [[Warmog's Armor]] ⚠️ petit échantillon
+- [[Dr. Mundo Top]] : 947 parties · 51% de victoires · 1er objet [[Heartsteel]]
+- [[Dr. Mundo Jungle]] : 211 parties · 50% de victoires · 1er objet [[Heartsteel]]
+- [[Dr. Mundo Mid]] : 31 parties · 58% de victoires · 1er objet [[Heartsteel]]
+- [[Dr. Mundo Support]] : 17 parties · 47% de victoires · 1er objet [[Heartsteel]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

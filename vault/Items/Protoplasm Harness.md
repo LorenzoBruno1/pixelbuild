@@ -19,24 +19,25 @@ Taking damage that would reduce your Health below 30% causes you to gain  maximu
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Nautilus Support]] : acheté dans 13% des parties (129), 53% de victoires
-- [[Leona Support]] : acheté dans 20% des parties (96), 59% de victoires
-- [[Rell Support]] : acheté dans 12% des parties (60), 63% de victoires
-- [[Alistar Support]] : acheté dans 6% des parties (54), 68% de victoires
-- [[Singed Top]] : acheté dans 33% des parties (52), 64% de victoires
-- [[Sejuani Jungle]] : acheté dans 29% des parties (32), 56% de victoires
-- [[Poppy Support]] : acheté dans 11% des parties (20), 70% de victoires
-- [[Shen Support]] : acheté dans 36% des parties (18), 50% de victoires
-- [[Rammus Jungle]] : acheté dans 15% des parties (16), 50% de victoires
-- [[Tahm Kench Support]] : acheté dans 8% des parties (14), 43% de victoires
-- [[Maokai Support]] : acheté dans 13% des parties (14), 71% de victoires
-- [[Skarner Jungle]] : acheté dans 13% des parties (13), 54% de victoires
+- [[Nautilus Support]] : acheté dans 8% des parties (305), 52% de victoires
+- [[Leona Support]] : acheté dans 12% des parties (283), 60% de victoires
+- [[Singed Top]] : acheté dans 23% des parties (208), 65% de victoires
+- [[Rammus Jungle]] : acheté dans 19% des parties (175), 62% de victoires
+- [[Alistar Support]] : acheté dans 5% des parties (126), 68% de victoires
+- [[Rell Support]] : acheté dans 8% des parties (121), 57% de victoires
+- [[Skarner Jungle]] : acheté dans 16% des parties (106), 59% de victoires
+- [[Sejuani Jungle]] : acheté dans 9% des parties (81), 53% de victoires
+- [[Shen Support]] : acheté dans 25% des parties (68), 56% de victoires
+- [[Poppy Support]] : acheté dans 10% des parties (63), 57% de victoires
+- [[Ornn Top]] : acheté dans 5% des parties (57), 67% de victoires
+- [[Maokai Support]] : acheté dans 7% des parties (52), 64% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Skarner Jungle]] si ≥ 3 AD (8 parties)
-- [[Leona Support]] si ≥ 3 heavy CC (14 parties)
-- [[Shen Support]] si ≥ 3 AD (11 parties)
-- [[Poppy Support]] si ≥ 2 healers (9 parties)
-- [[Sejuani Jungle]] si ≥ 3 AP (17 parties)
-- [[Rammus Jungle]] si ≥ 3 AD (13 parties)
-- [[Rammus Jungle]] si ≥ 2 assassins (10 parties)
+- [[Zac Support]] si ≥ 2 assassins (9 parties)
+- [[Zac Support]] si ≥ 3 AD (8 parties)
+- [[Skarner Jungle]] si ≥ 3 heavy CC (9 parties)
+- [[Skarner Support]] si ≥ 3 AP (10 parties)
+- [[Nasus Jungle]] si ≥ 3 AP (10 parties)
+- [[Nasus Jungle]] si ≥ 2 assassins (11 parties)
+- [[Singed Mid]] si ≥ 3 AP (11 parties)
+- [[Sejuani Top]] si ≥ 3 AD (13 parties)

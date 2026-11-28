@@ -4,7 +4,7 @@ id: Naafiri
 key: 950
 patch: "16.23.1"
 classes: [Assassin, Fighter]
-profile: [AD, Healer, Assassin]
+profile: [AD, Assassin]
 resource: Mana
 attack: 9
 defense: 5
@@ -16,8 +16,8 @@ difficulty: 2
 Classes : [[Classe Assassin]] · [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 566 apparitions : **2% de dégâts magiques**, soins 425/min, contrôle 0.3 s/min, encaisse 1652/min.
-Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Assassin]]
+Mesuré sur 2912 apparitions : **1% de dégâts magiques**, soins 389/min, contrôle 0.2 s/min, encaisse 1635/min.
+Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -118,11 +118,13 @@ If Naafiri scores a Takedown within {{ takedownwindow }} seconds she reveals nea
 - Valeurs : `BaseDamage` 125 / 200 / 275 · `DashSpeed` 1800 · `SlowDuration` 0.25 · `SlowPercent` -0.99 · `PackmateModifier` 0.1 · `FailCastCDRefund` 0.5 · `ShredDuration` 3 · `TakedownWindow` 7 · `RecastWindow` 12 · `ShieldDuration` 3 · `ShieldSize` 100 / 150 / 200 · `VisionDuration` 4 · `VisionPulseDuration` 1 · `VisionRadius` 2100 · `WRefreshOnCast` 1.75
 
 ## Builds observés (haut niveau)
-Source : 416 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1870 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Naafiri Jungle]] : 360 parties · 49% de victoires · 1er objet [[Voltaic Cyclosword]]
-- [[Naafiri Mid]] : 43 parties · 49% de victoires · 1er objet [[Voltaic Cyclosword]]
-- [[Naafiri Top]] : 13 parties · 31% de victoires · 1er objet [[Eclipse]] ⚠️ petit échantillon
+- [[Naafiri Jungle]] : 1456 parties · 51% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Naafiri Mid]] : 282 parties · 46% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Naafiri Top]] : 101 parties · 52% de victoires · 1er objet [[Eclipse]]
+- [[Naafiri Support]] : 18 parties · 28% de victoires · 1er objet [[Voltaic Cyclosword]] ⚠️ petit échantillon
+- [[Naafiri ADC]] : 13 parties · 54% de victoires · 1er objet [[Voltaic Cyclosword]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

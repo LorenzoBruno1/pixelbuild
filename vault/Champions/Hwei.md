@@ -16,7 +16,7 @@ difficulty: 9
 Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 413 apparitions : **96% de dégâts magiques**, soins 87/min, contrôle 1.0 s/min, encaisse 1002/min.
+Mesuré sur 1980 apparitions : **96% de dégâts magiques**, soins 91/min, contrôle 1.0 s/min, encaisse 1057/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -135,12 +135,12 @@ Upon completion, the vision shatters, dealing {{ damage }} magic damage.{{ spell
 - Valeurs : `RBaseDamage` 200 / 325 / 450 · `Duration` 3 · `BaseDamageOverTime` 10 / 20 / 30 · `SlowPercentPerStack` 10 · `SlowDuration` 0.35 · `MaxDamageHelper` 230 / 360 / 490
 
 ## Builds observés (haut niveau)
-Source : 304 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1377 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Hwei Mid]] : 178 parties · 50% de victoires · 1er objet [[Blackfire Torch]]
-- [[Hwei ADC]] : 92 parties · 54% de victoires · 1er objet [[Blackfire Torch]]
-- [[Hwei Support]] : 23 parties · 39% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
-- [[Hwei Top]] : 11 parties · 55% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
+- [[Hwei Mid]] : 901 parties · 53% de victoires · 1er objet [[Blackfire Torch]]
+- [[Hwei ADC]] : 268 parties · 55% de victoires · 1er objet [[Blackfire Torch]]
+- [[Hwei Support]] : 176 parties · 55% de victoires · 1er objet [[Blackfire Torch]]
+- [[Hwei Top]] : 32 parties · 41% de victoires · 1er objet [[Blackfire Torch]]
 
 ## Conseils
 **Avec :**

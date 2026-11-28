@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 429 apparitions : **0% de dégâts magiques**, soins 298/min, contrôle 1.0 s/min, encaisse 2032/min.
+Mesuré sur 2390 apparitions : **0% de dégâts magiques**, soins 279/min, contrôle 1.0 s/min, encaisse 2006/min.
 Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -94,9 +94,12 @@ Any other enemies Vi collides with are dealt damage, knocked aside, and Stunned 
 - Valeurs : `RBaseSpeed` 800 · `RStunDuration` 1.3 · `RBaseDamage` 150 / 250 / 350 · `SecondaryTargetDamageMultiplier` 1 · `SecondaryTargetKnockbackDistance` 350 · `SecondaryTargetStunDuration` 0.75 · `SecondaryTargetKnockbackDuration` 0.25 · `RBonusADRatio` 0.9
 
 ## Builds observés (haut niveau)
-Source : 303 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1624 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Vi Jungle]] : 303 parties · 52% de victoires · 1er objet [[Trinity Force]]
+- [[Vi Jungle]] : 1517 parties · 52% de victoires · 1er objet [[Trinity Force]]
+- [[Vi Support]] : 51 parties · 47% de victoires · 1er objet [[Umbral Glaive]]
+- [[Vi Mid]] : 38 parties · 47% de victoires · 1er objet [[The Collector]]
+- [[Vi Top]] : 18 parties · 39% de victoires · 1er objet [[Voltaic Cyclosword]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

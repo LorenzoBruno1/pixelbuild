@@ -16,7 +16,7 @@ difficulty: 3
 Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 259 apparitions : **20% de dégâts magiques**, soins 695/min, contrôle 1.0 s/min, encaisse 2168/min.
+Mesuré sur 1345 apparitions : **20% de dégâts magiques**, soins 697/min, contrôle 1.0 s/min, encaisse 2194/min.
 Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -94,10 +94,11 @@ Rek'Sai passively marks targets by damaging them. She can activate this ability 
 - Valeurs : `TravelDistancePercent` 0.4 · `ExtraDistance` 125 · `LeapMovementSpeed` 1400 · `VODistance` 4000 · `DamageCheckRadius` 1000 · `PreyMarkDuration` 5 · `RBaseDamage` 150 / 250 / 350 · `PercentHealthDamage` 15 / 20 / 25 · `CastBuffDuration` 1.1 · `ADRatio` 1
 
 ## Builds observés (haut niveau)
-Source : 212 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1009 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Rek'Sai Jungle]] : 186 parties · 50% de victoires · 1er objet [[Titanic Hydra]]
-- [[Rek'Sai Top]] : 26 parties · 27% de victoires · 1er objet [[Titanic Hydra]] ⚠️ petit échantillon
+- [[Rek'Sai Jungle]] : 885 parties · 49% de victoires · 1er objet [[Stridebreaker]]
+- [[Rek'Sai Top]] : 113 parties · 44% de victoires · 1er objet [[Titanic Hydra]]
+- [[Rek'Sai Support]] : 11 parties · 55% de victoires · 1er objet [[Titanic Hydra]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

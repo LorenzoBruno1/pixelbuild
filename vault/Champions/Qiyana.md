@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 1033 apparitions : **8% de dégâts magiques**, soins 260/min, contrôle 0.7 s/min, encaisse 1387/min.
+Mesuré sur 4161 apparitions : **8% de dégâts magiques**, soins 245/min, contrôle 0.7 s/min, encaisse 1430/min.
 Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -101,11 +101,13 @@ Any river or brush the shockwave passes through also explode after a delay for t
 - Valeurs : `BaseDamage` 100 / 200 / 300 · `Slow` 0.4 / 0.5 / 0.6 · `BonusDamageBase` 50 / 100 / 150 · `SlowDuration` 2 · `RecastWindow` 10 · `StunDuration` 1 · `MonsterCapBase` 500 / 750 / 1000 · `PercentHPDamageBaseRock` 0.1 · `RootDuration` 1.5 · `StunDurationMin` 0.5
 
 ## Builds observés (haut niveau)
-Source : 819 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2847 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Qiyana Jungle]] : 609 parties · 48% de victoires · 1er objet [[Voltaic Cyclosword]]
-- [[Qiyana Mid]] : 178 parties · 53% de victoires · 1er objet [[Profane Hydra]]
-- [[Qiyana Top]] : 32 parties · 56% de victoires · 1er objet [[Hubris]]
+- [[Qiyana Jungle]] : 1928 parties · 46% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Qiyana Mid]] : 774 parties · 48% de victoires · 1er objet [[Profane Hydra]]
+- [[Qiyana Top]] : 87 parties · 55% de victoires · 1er objet [[Profane Hydra]]
+- [[Qiyana Support]] : 39 parties · 51% de victoires · 1er objet [[Umbral Glaive]]
+- [[Qiyana ADC]] : 19 parties · 37% de victoires · 1er objet [[Hubris]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Assassin]] · [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 411 apparitions : **6% de dégâts magiques**, soins 533/min, contrôle 0.6 s/min, encaisse 1674/min.
+Mesuré sur 1996 apparitions : **6% de dégâts magiques**, soins 475/min, contrôle 0.6 s/min, encaisse 1655/min.
 Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -112,11 +112,12 @@ After {{ fadetime }} seconds, Rengar becomes Camouflaged and can leap without be
 - Valeurs : `StealthDuration` 12 / 16 / 20 · `EnemyDetectionRange` 1600 · `SelfVisionRange` 2500 / 3000 / 3500 · `SelfRevealRange` 750 · `StealthMS` 40 / 50 / 60 · `FadeTime` 2 · `ArmorShred` 15 / 20 / 25 · `ArmorShredDuration` 4 · `LeapRange` 725
 
 ## Builds observés (haut niveau)
-Source : 338 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1320 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Rengar Jungle]] : 309 parties · 50% de victoires · 1er objet [[Umbral Glaive]]
-- [[Rengar Top]] : 15 parties · 67% de victoires · 1er objet [[Ravenous Hydra]] ⚠️ petit échantillon
-- [[Rengar Support]] : 14 parties · 36% de victoires · 1er objet [[Umbral Glaive]] ⚠️ petit échantillon
+- [[Rengar Jungle]] : 1182 parties · 48% de victoires · 1er objet [[Umbral Glaive]]
+- [[Rengar Top]] : 81 parties · 54% de victoires · 1er objet [[Ravenous Hydra]]
+- [[Rengar Support]] : 42 parties · 40% de victoires · 1er objet [[Umbral Glaive]]
+- [[Rengar ADC]] : 15 parties · 67% de victoires · 1er objet [[Hubris]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

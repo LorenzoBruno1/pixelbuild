@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 358 apparitions : **99% de dégâts magiques**, soins 177/min, contrôle 0.7 s/min, encaisse 1296/min.
+Mesuré sur 1417 apparitions : **99% de dégâts magiques**, soins 203/min, contrôle 0.6 s/min, encaisse 1355/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -88,12 +88,13 @@ After channeling for 3 seconds, Karthus deals damage to all enemy champions.
 - Valeurs : `BaseDamage` 200 / 350 / 500 · `APRatio` 0.7
 
 ## Builds observés (haut niveau)
-Source : 283 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1074 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Karthus Jungle]] : 126 parties · 44% de victoires · 1er objet [[Blackfire Torch]]
-- [[Karthus ADC]] : 123 parties · 58% de victoires · 1er objet [[Blackfire Torch]]
-- [[Karthus Mid]] : 23 parties · 65% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
-- [[Karthus Top]] : 11 parties · 36% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
+- [[Karthus Jungle]] : 634 parties · 49% de victoires · 1er objet [[Blackfire Torch]]
+- [[Karthus ADC]] : 267 parties · 57% de victoires · 1er objet [[Blackfire Torch]]
+- [[Karthus Mid]] : 109 parties · 54% de victoires · 1er objet [[Blackfire Torch]]
+- [[Karthus Top]] : 35 parties · 49% de victoires · 1er objet [[Blackfire Torch]]
+- [[Karthus Support]] : 29 parties · 45% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

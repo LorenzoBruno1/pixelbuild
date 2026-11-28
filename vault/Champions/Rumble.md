@@ -16,7 +16,7 @@ difficulty: 10
 Classes : [[Classe Fighter]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 274 apparitions : **96% de dégâts magiques**, soins 123/min, contrôle 0.6 s/min, encaisse 1745/min.
+Mesuré sur 1266 apparitions : **96% de dégâts magiques**, soins 125/min, contrôle 0.6 s/min, encaisse 1787/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -101,11 +101,12 @@ Rumble can control the direction of the trail by clicking and dragging while cas
 - Valeurs : `NumMissiles` 6 · `TrailDuration` 4.5 · `TickRate` 0.25 · `SlowAmount` 35 · `BaseDamagePerSecond` 120 / 200 / 280 · `MaxBurnSeconds` 5 · `BurnLingerTime` 1
 
 ## Builds observés (haut niveau)
-Source : 223 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1041 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Rumble Top]] : 198 parties · 55% de victoires · 1er objet [[Liandry's Torment]]
-- [[Rumble Jungle]] : 13 parties · 69% de victoires · 1er objet [[Liandry's Torment]] ⚠️ petit échantillon
-- [[Rumble Mid]] : 12 parties · 42% de victoires · 1er objet [[Liandry's Torment]] ⚠️ petit échantillon
+- [[Rumble Top]] : 897 parties · 50% de victoires · 1er objet [[Liandry's Torment]]
+- [[Rumble Mid]] : 67 parties · 46% de victoires · 1er objet [[Liandry's Torment]]
+- [[Rumble Jungle]] : 52 parties · 48% de victoires · 1er objet [[Liandry's Torment]]
+- [[Rumble Support]] : 25 parties · 56% de victoires · 1er objet [[Liandry's Torment]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

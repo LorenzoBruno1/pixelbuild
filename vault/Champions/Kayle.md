@@ -4,7 +4,7 @@ id: Kayle
 key: 10
 patch: "16.23.1"
 classes: [Marksman, Mage]
-profile: [AP]
+profile: [AP, Healer]
 resource: Mana
 attack: 6
 defense: 6
@@ -16,8 +16,8 @@ difficulty: 7
 Classes : [[Classe Marksman]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 278 apparitions : **74% de dégâts magiques**, soins 387/min, contrôle 0.3 s/min, encaisse 1272/min.
-Profils : [[Profil AP]]
+Mesuré sur 1607 apparitions : **73% de dégâts magiques**, soins 399/min, contrôle 0.3 s/min, encaisse 1295/min.
+Profils : [[Profil AP]] · [[Profil Healer]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -96,10 +96,13 @@ Kayle makes an ally invulnerable and calls upon former Aspects of Justice to pur
 - Valeurs : `Damage` 200 / 300 / 400 · `InvulnDuration` 2.5 · `AoERadius` 675 / 675 / 775
 
 ## Builds observés (haut niveau)
-Source : 217 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1182 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Kayle Top]] : 134 parties · 55% de victoires · 1er objet [[Nashor's Tooth]]
-- [[Kayle Mid]] : 83 parties · 59% de victoires · 1er objet [[Nashor's Tooth]]
+- [[Kayle Top]] : 792 parties · 54% de victoires · 1er objet [[Nashor's Tooth]]
+- [[Kayle Mid]] : 257 parties · 56% de victoires · 1er objet [[Nashor's Tooth]]
+- [[Kayle Support]] : 109 parties · 52% de victoires · 1er objet [[Ardent Censer]]
+- [[Kayle Jungle]] : 14 parties · 64% de victoires · 1er objet [[Nashor's Tooth]] ⚠️ petit échantillon
+- [[Kayle ADC]] : 10 parties · 80% de victoires · 1er objet [[Nashor's Tooth]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

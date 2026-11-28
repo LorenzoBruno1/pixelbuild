@@ -2,50 +2,58 @@
 type: build
 champion: "Zoe"
 role: Mid
-games: 245
-winrate: 0.531
+games: 931
+winrate: 0.513
 patch: "16.23"
 ---
 # Zoe Mid
 
 Champion : [[Zoe]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**245 parties Maître+ · 53% de victoires · 4% des parties**
+**931 parties Maître+ · 51% de victoires · 3% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Luden's Echo]] | 186 | 76% | 56% |
-| 1er objet : [[Blackfire Torch]] | 33 | 14% | 36% |
-| 1er objet : [[Lich Bane]] | 17 | 7% | 65% |
-| Core : [[Luden's Echo]] → [[Lich Bane]] → [[Shadowflame]] | 29 | 12% | 55% |
-| Core : [[Luden's Echo]] → [[Lich Bane]] → [[Zhonya's Hourglass]] | 12 | 5% | 58% |
-| Core : [[Luden's Echo]] → [[Rabadon's Deathcap]] → [[Lich Bane]] | 7 | 3% | 86% |
-| Bottes : [[Sorcerer's Shoes]] | 153 | 62% | 54% |
-| Bottes : [[Ionian Boots of Lucidity]] | 68 | 28% | 48% |
-| Bottes : [[Mercury's Treads]] | 10 | 4% | 70% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 132 | 54% | 53% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 102 | 42% | 53% |
-| Sorts : [[Flash]] + [[Ignite]] | 234 | 96% | 53% |
-| Sorts : [[Flash]] + [[Barrier]] | 4 | 2% | 75% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 244 | 100% | 53% |
-| Compétences : E>Q>W (EQWQQREEEEQQRWWWR) | 1 | 0% | 0% |
-| Runes : [[Electrocute]] · [[Taste of Blood]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Nimbus Cloak]] · [[Scorch]] · Attack Speed, Adaptive Force, Health | 49 | 20% | 59% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Nimbus Cloak]] · [[Transcendence]] · Attack Speed, Adaptive Force, Health Scaling | 22 | 9% | 36% |
+| 1er objet : [[Luden's Echo]] | 769 | 83% | 52% |
+| 1er objet : [[Blackfire Torch]] | 85 | 9% | 48% |
+| 1er objet : [[Lich Bane]] | 38 | 4% | 68% |
+| Core : [[Luden's Echo]] → [[Lich Bane]] → [[Shadowflame]] | 108 | 12% | 54% |
+| Core : [[Luden's Echo]] → [[Shadowflame]] → [[Stormsurge]] | 55 | 6% | 60% |
+| Core : [[Luden's Echo]] → [[Lich Bane]] → [[Zhonya's Hourglass]] | 34 | 4% | 59% |
+| Bottes : [[Sorcerer's Shoes]] | 642 | 69% | 51% |
+| Bottes : [[Ionian Boots of Lucidity]] | 216 | 23% | 54% |
+| Bottes : [[Mercury's Treads]] | 33 | 4% | 52% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 494 | 53% | 51% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 398 | 43% | 52% |
+| Sorts : [[Flash]] + [[Ignite]] | 879 | 94% | 52% |
+| Sorts : [[Flash]] + [[Teleport]] | 16 | 2% | 31% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 913 | 98% | 52% |
+| Compétences : Q>W>E (QEWWWRQQQQRE) | 8 | 1% | 25% |
+| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Nimbus Cloak]] · [[Transcendence]] · Attack Speed, Adaptive Force, Health Scaling | 204 | 22% | 41% |
+| Runes : [[Electrocute]] · [[Taste of Blood]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Nimbus Cloak]] · [[Scorch]] · Attack Speed, Adaptive Force, Health | 99 | 11% | 59% |
 
-**Objets les plus achetés** : [[Luden's Echo]] 78% (56% V) · [[Lich Bane]] 51% (58% V) · [[Shadowflame]] 23% (54% V) · [[Zhonya's Hourglass]] 17% (54% V) · [[Horizon Focus]] 16% (46% V) · [[Blackfire Torch]] 14% (36% V) · [[Rabadon's Deathcap]] 9% (76% V) · [[Void Staff]] 6% (60% V) · [[Stormsurge]] 5% (46% V) · [[Cryptbloom]] 5% (54% V) · [[Hextech Rocketbelt]] 5% (42% V) · [[Imperial Mandate]] 4% (9% V)
+**Objets les plus achetés** : [[Luden's Echo]] 84% (52% V) · [[Lich Bane]] 43% (56% V) · [[Shadowflame]] 42% (52% V) · [[Zhonya's Hourglass]] 16% (51% V) · [[Stormsurge]] 16% (54% V) · [[Rabadon's Deathcap]] 14% (60% V) · [[Blackfire Torch]] 10% (48% V) · [[Horizon Focus]] 10% (48% V) · [[Void Staff]] 5% (52% V) · [[Imperial Mandate]] 5% (35% V) · [[Banshee's Veil]] 4% (49% V) · [[Hextech Rocketbelt]] 3% (62% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 26 parties, 62% V, ×1.9 plus souvent
-- [[Zhonya's Hourglass]] si ≥ 3 AD ennemis : vs physical damage, 25 parties, 52% V, ×1.5 plus souvent
+- [[Rabadon's Deathcap]] si ≥ 3 heavy CC ennemis : vs crowd control, 12 parties, 67% V, ×1.5 plus souvent
 
-**Face à (même poste)** : [[Yone]] 62% (16) · [[Orianna]] 57% (14) · [[Syndra]] 38% (13) · [[Twisted Fate]] 67% (12) · [[Zed]] 44% (9) · [[Locke]] 67% (9) · [[Ekko]] 75% (8) · [[Akali]] 25% (8) · [[LeBlanc]] 57% (7) · [[Katarina]] 43% (7)
+**Face à (même poste)** : [[Ahri]] 47% (49) · [[Zed]] 48% (46) · [[Yone]] 52% (42) · [[Syndra]] 49% (41) · [[Twisted Fate]] 46% (39) · [[Viktor]] 53% (36) · [[Sylas]] 55% (33) · [[Orianna]] 50% (32) · [[Katarina]] 42% (31) · [[Akali]] 50% (30)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Ahri]] : devant → [[Shadowflame]] (8/15) · derrière → [[Lich Bane]] (4/10)
+- vs [[Zed]] : devant → [[Lich Bane]] (6/14) · derrière → [[Zhonya's Hourglass]] (5/12)
+- vs [[Yone]] : devant → [[Lich Bane]] (10/14) · derrière → [[Lich Bane]] (6/13)
+- vs [[Syndra]] : devant → [[Lich Bane]] (5/11)
+- vs [[Twisted Fate]] : devant → [[Lich Bane]] (5/8) · derrière → [[Lich Bane]] (6/10)
+- vs [[Viktor]] : devant → [[Shadowflame]] (4/9) · derrière → [[Lich Bane]] (3/7)
+- vs [[Sylas]] : devant → [[Lich Bane]] (5/15)
+- vs [[Orianna]] : devant → [[Lich Bane]] (6/6) · derrière → [[Shadowflame]] (4/5)
+- vs [[Katarina]] : devant → [[Shadowflame]] (5/10) · derrière → [[Lich Bane]] (6/8)
+- vs [[Akali]] : devant → [[Lich Bane]] (3/9) · derrière → [[Shadowflame]] (4/11)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 62 | [[Lich Bane]] 56% · [[Horizon Focus]] 16% | [[Shadowflame]] 34% · [[Zhonya's Hourglass]] 18% |
-| À égalité | 91 | [[Lich Bane]] 54% · [[Horizon Focus]] 12% | [[Shadowflame]] 29% · [[Zhonya's Hourglass]] 27% |
-| Derrière | 50 | [[Lich Bane]] 44% · [[Horizon Focus]] 24% | [[Rabadon's Deathcap]] 23% · [[Zhonya's Hourglass]] 23% |
-- [[Shadowflame]] en 3e objet : 34% quand devant, 13% quand derrière → plutôt **devant**
-- [[Rabadon's Deathcap]] en 3e objet : 10% quand devant, 23% quand derrière → plutôt **derrière**
-- [[Lich Bane]] en 2e objet : 56% quand devant, 44% quand derrière → plutôt **devant**
+| Devant | 301 | [[Lich Bane]] 42% · [[Shadowflame]] 28% | [[Shadowflame]] 27% · [[Rabadon's Deathcap]] 16% |
+| À égalité | 303 | [[Lich Bane]] 41% · [[Shadowflame]] 28% | [[Shadowflame]] 26% · [[Zhonya's Hourglass]] 16% |
+| Derrière | 204 | [[Lich Bane]] 38% · [[Shadowflame]] 34% | [[Shadowflame]] 28% · [[Zhonya's Hourglass]] 15% |

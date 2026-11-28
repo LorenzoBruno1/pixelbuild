@@ -2,54 +2,58 @@
 type: build
 champion: "Rek'Sai"
 role: Jungle
-games: 186
-winrate: 0.5
+games: 885
+winrate: 0.493
 patch: "16.23"
 ---
 # Rek'Sai Jungle
 
 Champion : [[Rek'Sai]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
-**186 parties Maître+ · 50% de victoires · 3% des parties**
+**885 parties Maître+ · 49% de victoires · 3% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Titanic Hydra]] | 85 | 46% | 40% |
-| 1er objet : [[Stridebreaker]] | 81 | 44% | 60% |
-| 1er objet : [[Black Cleaver]] | 8 | 4% | 38% |
-| Core : [[Titanic Hydra]] → [[Spear of Shojin]] → [[Death's Dance]] | 18 | 10% | 44% |
-| Core : [[Stridebreaker]] → [[Sterak's Gage]] → [[Spear of Shojin]] | 12 | 6% | 50% |
-| Core : [[Stridebreaker]] → [[Spear of Shojin]] → [[Death's Dance]] | 8 | 4% | 50% |
-| Bottes : [[Mercury's Treads]] | 68 | 37% | 50% |
-| Bottes : [[Plated Steelcaps]] | 64 | 34% | 55% |
-| Bottes : [[Boots of Swiftness]] | 4 | 2% | 75% |
-| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 43 | 23% | 58% |
-| Départ : [[Scorchclaw Pup]] + [[Stealth Ward]] | 38 | 20% | 45% |
-| Sorts : [[Flash]] + [[Smite]] | 186 | 100% | 50% |
-| Compétences : Q>E>W (QWEQQRQEQEREEW) | 109 | 59% | 52% |
-| Compétences : E>Q>W (QWEEEREQEQRQQWW) | 75 | 40% | 48% |
-| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Legend Alacrity]] · [[Coup de Grace]] · Adaptive Force, Adaptive Force, Health | 35 | 19% | 29% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 32 | 17% | 53% |
+| 1er objet : [[Stridebreaker]] | 462 | 52% | 50% |
+| 1er objet : [[Titanic Hydra]] | 343 | 39% | 47% |
+| 1er objet : [[Black Cleaver]] | 15 | 2% | 40% |
+| Core : [[Titanic Hydra]] → [[Spear of Shojin]] → [[Death's Dance]] | 82 | 9% | 49% |
+| Core : [[Stridebreaker]] → [[Sterak's Gage]] → [[Spear of Shojin]] | 78 | 9% | 51% |
+| Core : [[Stridebreaker]] → [[Spear of Shojin]] → [[Death's Dance]] | 41 | 5% | 68% |
+| Bottes : [[Plated Steelcaps]] | 348 | 39% | 53% |
+| Bottes : [[Mercury's Treads]] | 305 | 34% | 48% |
+| Bottes : [[Boots of Swiftness]] | 16 | 2% | 56% |
+| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 279 | 32% | 55% |
+| Départ : [[Scorchclaw Pup]] | 149 | 17% | 48% |
+| Sorts : [[Flash]] + [[Smite]] | 882 | 100% | 49% |
+| Sorts : [[Smite]] + [[Teleport]] | 2 | 0% | 50% |
+| Compétences : Q>E>W (QWEQQRQEQEREEWWR) | 573 | 65% | 51% |
+| Compétences : E>Q>W (QWEEEREQEQRQQW) | 295 | 33% | 48% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 203 | 23% | 49% |
+| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Legend Alacrity]] · [[Coup de Grace]] · Adaptive Force, Adaptive Force, Health | 81 | 9% | 40% |
 
-**Objets les plus achetés** : [[Spear of Shojin]] 66% (48% V) · [[Titanic Hydra]] 50% (44% V) · [[Stridebreaker]] 44% (60% V) · [[Death's Dance]] 25% (57% V) · [[Sterak's Gage]] 19% (44% V) · [[Black Cleaver]] 17% (61% V) · [[Serpent's Fang]] 13% (58% V) · [[Guardian Angel]] 8% (47% V) · [[Spirit Visage]] 5% (67% V) · [[Mortal Reminder]] 5% (33% V) · [[Maw of Malmortius]] 4% (71% V) · [[Eclipse]] 3% (80% V)
+**Objets les plus achetés** : [[Spear of Shojin]] 62% (50% V) · [[Stridebreaker]] 53% (51% V) · [[Titanic Hydra]] 41% (48% V) · [[Death's Dance]] 27% (58% V) · [[Sterak's Gage]] 22% (52% V) · [[Black Cleaver]] 19% (51% V) · [[Guardian Angel]] 11% (59% V) · [[Serpent's Fang]] 7% (58% V) · [[Spirit Visage]] 4% (67% V) · [[The Collector]] 4% (53% V) · [[Mortal Reminder]] 4% (44% V) · [[Maw of Malmortius]] 3% (56% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Black Cleaver]] si ≥ 2 assassins ennemis : vs burst, 21 parties, 67% V, ×2.2 plus souvent
-- [[Sterak's Gage]] si ≥ 3 AP ennemis : vs magic damage, 24 parties, 50% V, ×2.1 plus souvent
-- [[Serpent's Fang]] si ≥ 2 assassins ennemis : vs burst, 15 parties, 60% V, ×1.8 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 42 parties, 45% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 37 parties, 60% V
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 184 parties, 48% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 198 parties, 56% V
 
-**Face à (même poste)** : [[Lee Sin]] 62% (24) · [[Sylas]] 22% (9) · [[Jarvan IV]] 44% (9) · [[Nidalee]] 50% (8) · [[Graves]] 29% (7) · [[Naafiri]] 43% (7) · [[Taliyah]] 57% (7) · [[Wukong]] 50% (6) · [[Bel'Veth]] 67% (6) · [[Kha'Zix]] 50% (6)
+**Face à (même poste)** : [[Lee Sin]] 67% (78) · [[Graves]] 41% (39) · [[Master Yi]] 54% (35) · [[Jarvan IV]] 50% (32) · [[Viego]] 46% (28) · [[Qiyana]] 52% (25) · [[Evelynn]] 58% (24) · [[Shaco]] 50% (24) · [[Vi]] 39% (23) · [[Kha'Zix]] 35% (23)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Lee Sin]] : devant → [[Spear of Shojin]] (5/6) · derrière → [[Serpent's Fang]] (3/5)
-- vs [[Wukong]] : devant → [[Spear of Shojin]] (4/5)
+- vs [[Lee Sin]] : devant → [[Spear of Shojin]] (16/23) · derrière → [[Spear of Shojin]] (8/13)
+- vs [[Graves]] : derrière → [[Spear of Shojin]] (7/12)
+- vs [[Master Yi]] : devant → [[Spear of Shojin]] (5/9) · derrière → [[Spear of Shojin]] (6/9)
+- vs [[Jarvan IV]] : devant → [[Spear of Shojin]] (6/8) · derrière → [[Spear of Shojin]] (10/11)
+- vs [[Viego]] : devant → [[Spear of Shojin]] (7/7) · derrière → [[Spear of Shojin]] (3/5)
+- vs [[Qiyana]] : derrière → [[Spear of Shojin]] (8/11)
+- vs [[Shaco]] : devant → [[Spear of Shojin]] (5/5) · derrière → [[Spear of Shojin]] (4/5)
+- vs [[Vi]] : devant → [[Spear of Shojin]] (4/6) · derrière → [[Spear of Shojin]] (6/7)
+- vs [[Kha'Zix]] : derrière → [[Spear of Shojin]] (5/7)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 47 | [[Spear of Shojin]] 81% · [[Serpent's Fang]] 6% | [[Death's Dance]] 40% · [[Sterak's Gage]] 23% |
-| À égalité | 78 | [[Spear of Shojin]] 55% · [[Black Cleaver]] 15% | [[Death's Dance]] 36% · [[Sterak's Gage]] 23% |
-| Derrière | 41 | [[Spear of Shojin]] 78% · [[Serpent's Fang]] 12% | [[Death's Dance]] 27% · [[Sterak's Gage]] 15% |
-- [[Death's Dance]] en 3e objet : 40% quand devant, 27% quand derrière → plutôt **devant**
+| Devant | 212 | [[Spear of Shojin]] 69% · [[Black Cleaver]] 12% | [[Death's Dance]] 32% · [[Sterak's Gage]] 28% |
+| À égalité | 370 | [[Spear of Shojin]] 62% · [[Black Cleaver]] 13% | [[Death's Dance]] 36% · [[Sterak's Gage]] 25% |
+| Derrière | 205 | [[Spear of Shojin]] 68% · [[Black Cleaver]] 13% | [[Death's Dance]] 32% · [[Sterak's Gage]] 18% |

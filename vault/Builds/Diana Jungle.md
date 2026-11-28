@@ -2,56 +2,60 @@
 type: build
 champion: "Diana"
 role: Jungle
-games: 164
-winrate: 0.537
+games: 944
+winrate: 0.518
 patch: "16.23"
 ---
 # Diana Jungle
 
 Champion : [[Diana]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
-**164 parties Maître+ · 54% de victoires · 2% des parties**
+**944 parties Maître+ · 52% de victoires · 3% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Dusk and Dawn]] | 102 | 62% | 51% |
-| 1er objet : [[Nashor's Tooth]] | 25 | 15% | 64% |
-| 1er objet : [[Hextech Rocketbelt]] | 24 | 15% | 50% |
-| Core : [[Dusk and Dawn]] → [[Zhonya's Hourglass]] → [[Riftmaker]] | 31 | 19% | 45% |
-| Core : [[Dusk and Dawn]] → [[Riftmaker]] → [[Liandry's Torment]] | 8 | 5% | 62% |
-| Core : [[Dusk and Dawn]] → [[Riftmaker]] → [[Bloodletter's Curse]] | 7 | 4% | 57% |
-| Bottes : [[Sorcerer's Shoes]] | 51 | 31% | 53% |
-| Bottes : [[Mercury's Treads]] | 48 | 29% | 56% |
-| Bottes : [[Plated Steelcaps]] | 38 | 23% | 53% |
-| Départ : [[Scorchclaw Pup]] + [[Stealth Ward]] | 30 | 18% | 50% |
-| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 28 | 17% | 57% |
-| Sorts : [[Flash]] + [[Smite]] | 164 | 100% | 54% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEE) | 145 | 88% | 55% |
-| Compétences : W>Q>E (QEWWWRWQWQQRQEEER) | 15 | 9% | 47% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 40 | 24% | 55% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Magical Footwear]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health Scaling | 16 | 10% | 44% |
+| 1er objet : [[Dusk and Dawn]] | 457 | 48% | 54% |
+| 1er objet : [[Nashor's Tooth]] | 283 | 30% | 50% |
+| 1er objet : [[Hextech Rocketbelt]] | 107 | 11% | 54% |
+| Core : [[Dusk and Dawn]] → [[Zhonya's Hourglass]] → [[Riftmaker]] | 147 | 16% | 55% |
+| Core : [[Nashor's Tooth]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 39 | 4% | 64% |
+| Core : [[Dusk and Dawn]] → [[Riftmaker]] → [[Liandry's Torment]] | 26 | 3% | 65% |
+| Bottes : [[Sorcerer's Shoes]] | 540 | 57% | 52% |
+| Bottes : [[Mercury's Treads]] | 158 | 17% | 49% |
+| Bottes : [[Plated Steelcaps]] | 152 | 16% | 53% |
+| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 206 | 22% | 50% |
+| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 144 | 15% | 48% |
+| Sorts : [[Flash]] + [[Smite]] | 940 | 100% | 52% |
+| Sorts : [[Smite]] + [[Ignite]] | 4 | 0% | 50% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWEEREE) | 838 | 89% | 52% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWWR) | 50 | 5% | 50% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 268 | 28% | 56% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Sudden Impact]] · [[Treasure Hunter]] · Attack Speed, Adaptive Force, Health Scaling | 168 | 18% | 46% |
 
-**Objets les plus achetés** : [[Dusk and Dawn]] 72% (52% V) · [[Riftmaker]] 58% (52% V) · [[Zhonya's Hourglass]] 48% (56% V) · [[Hextech Rocketbelt]] 18% (55% V) · [[Nashor's Tooth]] 17% (61% V) · [[Liandry's Torment]] 13% (57% V) · [[Shadowflame]] 9% (73% V) · [[Rabadon's Deathcap]] 8% (71% V) · [[Bloodletter's Curse]] 7% (73% V) · [[Lich Bane]] 6% (50% V) · [[Stormsurge]] 4% (67% V) · [[Banshee's Veil]] 2% (100% V)
+**Objets les plus achetés** : [[Dusk and Dawn]] 62% (54% V) · [[Zhonya's Hourglass]] 50% (54% V) · [[Riftmaker]] 44% (54% V) · [[Nashor's Tooth]] 34% (51% V) · [[Shadowflame]] 25% (52% V) · [[Rabadon's Deathcap]] 16% (58% V) · [[Hextech Rocketbelt]] 14% (56% V) · [[Liandry's Torment]] 12% (50% V) · [[Stormsurge]] 11% (45% V) · [[Lich Bane]] 7% (46% V) · [[Void Staff]] 6% (52% V) · [[Bloodletter's Curse]] 2% (64% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Liandry's Torment]] si ≥ 2 tanks ennemis : vs tanks, 15 parties, 40% V, ×2.2 plus souvent
-- [[Liandry's Torment]] si ≥ 2 healers ennemis : Anti-heal, 10 parties, 50% V, ×2.2 plus souvent
-- [[Nashor's Tooth]] si ≥ 3 AD ennemis : vs physical damage, 16 parties, 69% V, ×1.5 plus souvent, **acheté en 1er**
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 34 parties, 53% V
-- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 10 parties, 40% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 25 parties, 44% V
-- [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 22 parties, 59% V
+- [[Rabadon's Deathcap]] si ≥ 3 heavy CC ennemis : vs crowd control, 14 parties, 43% V, ×1.6 plus souvent
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 103 parties, 48% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 95 parties, 54% V
+- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 14 parties, 43% V
 
-**Face à (même poste)** : [[Lee Sin]] 53% (15) · [[Jarvan IV]] 50% (10) · [[Qiyana]] 14% (7) · [[Nidalee]] 57% (7) · [[Cho'Gath]] 43% (7) · [[Kha'Zix]] 50% (6) · [[Graves]] 67% (6) · [[Naafiri]] 80% (5) · [[Sylas]] 80% (5)
+**Face à (même poste)** : [[Lee Sin]] 52% (75) · [[Kayn]] 47% (38) · [[Jarvan IV]] 65% (37) · [[Qiyana]] 34% (32) · [[Graves]] 60% (30) · [[Kha'Zix]] 57% (28) · [[Cho'Gath]] 39% (28) · [[Ekko]] 52% (27) · [[Master Yi]] 35% (26) · [[Viego]] 35% (26)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Lee Sin]] : devant → [[Riftmaker]] (3/7)
-- vs [[Jarvan IV]] : derrière → [[Riftmaker]] (4/5)
+- vs [[Lee Sin]] : devant → [[Riftmaker]] (9/20) · derrière → [[Riftmaker]] (8/18)
+- vs [[Kayn]] : devant → [[Dusk and Dawn]] (3/12)
+- vs [[Jarvan IV]] : devant → [[Zhonya's Hourglass]] (3/13) · derrière → [[Riftmaker]] (7/9)
+- vs [[Qiyana]] : devant → [[Shadowflame]] (3/5) · derrière → [[Riftmaker]] (5/12)
+- vs [[Graves]] : devant → [[Dusk and Dawn]] (4/12)
+- vs [[Kha'Zix]] : derrière → [[Riftmaker]] (5/8)
+- vs [[Cho'Gath]] : devant → [[Riftmaker]] (3/8) · derrière → [[Riftmaker]] (3/5)
+- vs [[Ekko]] : devant → [[Riftmaker]] (5/5) · derrière → [[Riftmaker]] (4/8)
+- vs [[Master Yi]] : derrière → [[Riftmaker]] (4/8)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 39 | [[Riftmaker]] 51% · [[Dusk and Dawn]] 15% | [[Zhonya's Hourglass]] 56% · [[Bloodletter's Curse]] 11% |
-| À égalité | 70 | [[Riftmaker]] 61% · [[Stormsurge]] 7% | [[Zhonya's Hourglass]] 60% · [[Riftmaker]] 13% |
-| Derrière | 36 | [[Riftmaker]] 67% · [[Dusk and Dawn]] 11% | [[Zhonya's Hourglass]] 64% · [[Liandry's Torment]] 14% |
-- [[Riftmaker]] en 2e objet : 51% quand devant, 67% quand derrière → plutôt **derrière**
+| Devant | 264 | [[Riftmaker]] 37% · [[Shadowflame]] 20% | [[Zhonya's Hourglass]] 49% · [[Rabadon's Deathcap]] 12% |
+| À égalité | 403 | [[Riftmaker]] 41% · [[Shadowflame]] 13% | [[Zhonya's Hourglass]] 52% · [[Riftmaker]] 12% |
+| Derrière | 186 | [[Riftmaker]] 43% · [[Dusk and Dawn]] 14% | [[Zhonya's Hourglass]] 51% · [[Shadowflame]] 8% |

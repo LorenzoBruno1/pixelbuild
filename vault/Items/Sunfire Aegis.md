@@ -20,25 +20,32 @@ After taking or dealing damage, deal magic damage per second to nearby enemies f
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Malphite Top]] : acheté dans 40% des parties (142), 63% de victoires
-- [[Zac Jungle]] : acheté dans 79% des parties (141), 51% de victoires
-- [[Ornn Top]] : acheté dans 26% des parties (60), 58% de victoires
-- [[Sion Top]] : acheté dans 24% des parties (57), 58% de victoires
-- [[Amumu Jungle]] : acheté dans 65% des parties (30), 57% de victoires
-- [[Nunu & Willump Jungle]] : acheté dans 10% des parties (21), 76% de victoires
-- [[Sejuani Jungle]] : acheté dans 13% des parties (15), 33% de victoires
-- [[Zac Top]] : acheté dans 46% des parties (13), 69% de victoires
-- [[Shen Top]] : acheté dans 7% des parties (13), 62% de victoires
-- [[Poppy Top]] : acheté dans 27% des parties (11), 27% de victoires
-- [[Rammus Jungle]] : acheté dans 10% des parties (11), 36% de victoires
-- [[Maokai Top]] : acheté dans 25% des parties (9), 78% de victoires
+- [[Malphite Top]] : acheté dans 41% des parties (889), 54% de victoires
+- [[Zac Jungle]] : acheté dans 79% des parties (617), 50% de victoires
+- [[Amumu Jungle]] : acheté dans 54% des parties (436), 53% de victoires
+- [[Ornn Top]] : acheté dans 36% des parties (391), 55% de victoires
+- [[Rammus Jungle]] : acheté dans 35% des parties (322), 54% de victoires
+- [[Sejuani Jungle]] : acheté dans 28% des parties (248), 48% de victoires
+- [[Sion Top]] : acheté dans 20% des parties (182), 57% de victoires
+- [[Skarner Jungle]] : acheté dans 18% des parties (116), 51% de victoires
+- [[Nunu & Willump Jungle]] : acheté dans 13% des parties (102), 61% de victoires
+- [[Malphite Jungle]] : acheté dans 18% des parties (93), 42% de victoires
+- [[Cho'Gath Top]] : acheté dans 9% des parties (89), 54% de victoires
+- [[Poppy Top]] : acheté dans 27% des parties (88), 51% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Malphite Top]] si ≥ 3 AD (90 parties)
-- [[Amumu Jungle]] si ≥ 3 AD (17 parties)
-- [[Poppy Top]] si ≥ 2 assassins (8 parties)
-- [[Sion Top]] si ≥ 3 AD (34 parties)
-- [[Sejuani Jungle]] si ≥ 3 AD (11 parties)
-- [[Sejuani Jungle]] si ≥ 2 healers (8 parties)
-- [[Sejuani Jungle]] si ≥ 2 tanks (9 parties)
-- [[Ornn Top]] si ≥ 3 AD (38 parties)
+- [[Malphite Support]] si ≥ 3 AD (43 parties)
+- [[Malphite Support]] si ≥ 3 heavy CC (8 parties)
+- [[Malphite Mid]] si ≥ 3 AD (43 parties)
+- [[Zac Mid]] si ≥ 3 AD (9 parties)
+- [[Zac Support]] si ≥ 2 tanks (15 parties)
+- [[Skarner Jungle]] si ≥ 3 AD (68 parties)
+- [[Amumu Jungle]] si ≥ 3 AD (232 parties)
+- [[Tahm Kench Top]] si ≥ 2 assassins (42 parties)
+- [[Poppy Top]] si ≥ 2 tanks (50 parties)
+- [[Poppy Top]] si ≥ 3 AD (47 parties)
+- [[Sion Top]] si ≥ 3 AD (116 parties)
+- [[Sion Jungle]] si ≥ 2 assassins (11 parties)
+- [[Ornn Top]] si ≥ 3 AD (236 parties)
+- [[Maokai Jungle]] si ≥ 3 AD (46 parties)
+- [[Maokai Top]] si ≥ 2 healers (19 parties)

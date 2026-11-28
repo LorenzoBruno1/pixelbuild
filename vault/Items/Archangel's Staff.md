@@ -24,22 +24,20 @@ Transforms into Seraph's Embrace at 360 max Mana.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Kassadin Mid]] : acheté dans 81% des parties (187), 56% de victoires
-- [[Ryze Mid]] : acheté dans 89% des parties (146), 49% de victoires
-- [[Sona Support]] : acheté dans 25% des parties (75), 57% de victoires
-- [[Mel ADC]] : acheté dans 54% des parties (64), 58% de victoires
-- [[Cassiopeia Mid]] : acheté dans 30% des parties (58), 60% de victoires
-- [[Taliyah Mid]] : acheté dans 18% des parties (56), 55% de victoires
-- [[Veigar Mid]] : acheté dans 37% des parties (49), 49% de victoires
-- [[Gragas Top]] : acheté dans 20% des parties (40), 57% de victoires
-- [[Cassiopeia Top]] : acheté dans 64% des parties (36), 50% de victoires
-- [[Anivia Mid]] : acheté dans 18% des parties (30), 43% de victoires
-- [[Cassiopeia ADC]] : acheté dans 49% des parties (30), 57% de victoires
-- [[Ryze Top]] : acheté dans 84% des parties (26), 62% de victoires
+- [[Kassadin Mid]] : acheté dans 82% des parties (852), 53% de victoires
+- [[Ryze Mid]] : acheté dans 90% des parties (763), 47% de victoires
+- [[Veigar Mid]] : acheté dans 38% des parties (517), 54% de victoires
+- [[Cassiopeia Mid]] : acheté dans 56% des parties (375), 48% de victoires
+- [[Anivia Mid]] : acheté dans 36% des parties (235), 47% de victoires
+- [[Ryze Top]] : acheté dans 89% des parties (183), 52% de victoires
+- [[Sona Support]] : acheté dans 14% des parties (182), 57% de victoires
+- [[Gragas Top]] : acheté dans 20% des parties (181), 52% de victoires
+- [[Taliyah Mid]] : acheté dans 21% des parties (177), 56% de victoires
+- [[Cassiopeia Top]] : acheté dans 57% des parties (133), 44% de victoires
+- [[Malzahar Mid]] : acheté dans 7% des parties (121), 62% de victoires
+- [[Ziggs ADC]] : acheté dans 17% des parties (118), 52% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Anivia Top]] si ≥ 3 AP (12 parties)
-- [[Taliyah Mid]] si ≥ 2 assassins (39 parties)
-- [[Gragas Mid]] si ≥ 3 AD (8 parties)
-- [[Zilean Top]] si ≥ 2 assassins (13 parties)
-- [[Cassiopeia ADC]] si ≥ 3 AD (17 parties)
+- [[Aurelion Sol Mid]] si ≥ 3 heavy CC (8 parties)
+- [[Anivia ADC]] si ≥ 2 healers (10 parties)
+- [[Anivia ADC]] si ≥ 2 assassins (14 parties)

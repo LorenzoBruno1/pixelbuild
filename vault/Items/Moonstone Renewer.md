@@ -21,18 +21,18 @@ Healing or shielding an ally chains the effect to another ally (excluding yourse
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Karma Support]] : acheté dans 55% des parties (354), 51% de victoires
-- [[Janna Support]] : acheté dans 74% des parties (288), 47% de victoires
-- [[Lulu Support]] : acheté dans 29% des parties (270), 55% de victoires
-- [[Nami Support]] : acheté dans 37% des parties (224), 50% de victoires
-- [[Soraka Support]] : acheté dans 93% des parties (208), 52% de victoires
-- [[Milio Support]] : acheté dans 62% des parties (171), 57% de victoires
-- [[Yuumi Support]] : acheté dans 46% des parties (125), 46% de victoires
-- [[Sona Support]] : acheté dans 26% des parties (77), 49% de victoires
-- [[Ivern Jungle]] : acheté dans 40% des parties (70), 51% de victoires
-- [[Seraphine Support]] : acheté dans 22% des parties (68), 52% de victoires
-- [[Ivern Support]] : acheté dans 62% des parties (8), 38% de victoires
+- [[Lulu Support]] : acheté dans 44% des parties (1627), 55% de victoires
+- [[Karma Support]] : acheté dans 60% des parties (1573), 49% de victoires
+- [[Nami Support]] : acheté dans 52% des parties (1328), 52% de victoires
+- [[Soraka Support]] : acheté dans 91% des parties (1206), 50% de victoires
+- [[Milio Support]] : acheté dans 64% des parties (1105), 54% de victoires
+- [[Janna Support]] : acheté dans 72% des parties (908), 51% de victoires
+- [[Yuumi Support]] : acheté dans 55% des parties (816), 48% de victoires
+- [[Seraphine Support]] : acheté dans 24% des parties (567), 52% de victoires
+- [[Sona Support]] : acheté dans 41% des parties (544), 54% de victoires
+- [[Ivern Jungle]] : acheté dans 52% des parties (420), 57% de victoires
+- [[Ivern Support]] : acheté dans 62% des parties (53), 57% de victoires
+- [[Soraka Top]] : acheté dans 61% des parties (11), 55% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Sona Support]] si ≥ 3 AP (41 parties)
-- [[Ivern Support]] si ≥ 2 tanks (8 parties)
+-

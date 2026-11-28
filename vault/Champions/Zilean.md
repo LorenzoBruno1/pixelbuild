@@ -4,7 +4,7 @@ id: Zilean
 key: 26
 patch: "16.23.1"
 classes: [Support, Mage]
-profile: [AP]
+profile: [AP, Healer]
 resource: Mana
 attack: 2
 defense: 5
@@ -16,8 +16,8 @@ difficulty: 6
 Classes : [[Classe Support]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 426 apparitions : **84% de dégâts magiques**, soins 382/min, contrôle 1.0 s/min, encaisse 1104/min.
-Profils : [[Profil AP]]
+Mesuré sur 1450 apparitions : **86% de dégâts magiques**, soins 395/min, contrôle 0.9 s/min, encaisse 1106/min.
+Profils : [[Profil AP]] · [[Profil Healer]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -89,11 +89,11 @@ Zilean places a protective time rune on an allied champion, teleporting the cham
 - Valeurs : `RBaseHeal` 600 / 850 / 1100 · `RDuration` 5 · `APRatio` 2 · `ReviveStateDuration` 3
 
 ## Builds observés (haut niveau)
-Source : 300 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1094 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Zilean Support]] : 245 parties · 45% de victoires · 1er objet [[Shurelya's Battlesong]]
-- [[Zilean Mid]] : 31 parties · 45% de victoires · 1er objet [[Archangel's Staff]]
-- [[Zilean Top]] : 24 parties · 62% de victoires · 1er objet [[Archangel's Staff]] ⚠️ petit échantillon
+- [[Zilean Support]] : 944 parties · 50% de victoires · 1er objet [[Shurelya's Battlesong]]
+- [[Zilean Mid]] : 82 parties · 51% de victoires · 1er objet [[Archangel's Staff]]
+- [[Zilean Top]] : 68 parties · 54% de victoires · 1er objet [[Archangel's Staff]]
 
 ## Conseils
 **Avec :**

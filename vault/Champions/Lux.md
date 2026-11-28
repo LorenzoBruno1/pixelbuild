@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 625 apparitions : **93% de dégâts magiques**, soins 80/min, contrôle 1.5 s/min, encaisse 954/min.
+Mesuré sur 7662 apparitions : **94% de dégâts magiques**, soins 74/min, contrôle 1.6 s/min, encaisse 1001/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -89,11 +89,12 @@ After gathering energy, Lux fires a beam of light that deals damage to all targe
 - Valeurs : `Damage` 300 / 400 / 500 · `ResetPercent` 0.3 / 0.4 / 0.5 · `ResetAssistWindow` 1.75
 
 ## Builds observés (haut niveau)
-Source : 430 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 4664 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Lux Support]] : 180 parties · 44% de victoires · 1er objet [[Luden's Echo]]
-- [[Lux Mid]] : 178 parties · 56% de victoires · 1er objet [[Luden's Echo]]
-- [[Lux ADC]] : 72 parties · 53% de victoires · 1er objet [[Malignance]]
+- [[Lux Support]] : 2814 parties · 49% de victoires · 1er objet [[Luden's Echo]]
+- [[Lux Mid]] : 1545 parties · 53% de victoires · 1er objet [[Luden's Echo]]
+- [[Lux ADC]] : 271 parties · 52% de victoires · 1er objet [[Malignance]]
+- [[Lux Top]] : 34 parties · 29% de victoires · 1er objet [[Luden's Echo]]
 
 ## Conseils
 **Avec :**

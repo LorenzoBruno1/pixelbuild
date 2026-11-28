@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 285 apparitions : **24% de dégâts magiques**, soins 492/min, contrôle 0.7 s/min, encaisse 2800/min.
+Mesuré sur 2959 apparitions : **26% de dégâts magiques**, soins 502/min, contrôle 0.7 s/min, encaisse 2913/min.
 Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -89,10 +89,12 @@ While the storm rages, nearby enemies take {{ damagecalc }} of their maximum Hea
 - Valeurs : `BonusHealth` 300 / 450 / 600 · `AttackRangeIncrease` 50 · `AOEDamagePercent` 0.03 / 0.04 / 0.05 · `TickRate` 0.5 · `InitialResistGain` 40 / 55 / 70 · `MaxDamageCap` 240 · `Duration` 15 · `QCDR` 0.5 · `SizeIncreasePercent` 0.3 / 0.35 / 0.4 · `BaseAoERadius` 376 · `MinAoERadius` 400
 
 ## Builds observés (haut niveau)
-Source : 199 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1725 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Nasus Top]] : 136 parties · 52% de victoires · 1er objet [[Trinity Force]]
-- [[Nasus Mid]] : 63 parties · 59% de victoires · 1er objet [[Trinity Force]]
+- [[Nasus Top]] : 1330 parties · 52% de victoires · 1er objet [[Trinity Force]]
+- [[Nasus Mid]] : 281 parties · 56% de victoires · 1er objet [[Trinity Force]]
+- [[Nasus Jungle]] : 92 parties · 47% de victoires · 1er objet [[Trinity Force]]
+- [[Nasus Support]] : 22 parties · 32% de victoires · 1er objet [[Frozen Heart]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

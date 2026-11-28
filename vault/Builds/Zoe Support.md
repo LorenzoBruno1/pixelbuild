@@ -2,47 +2,56 @@
 type: build
 champion: "Zoe"
 role: Support
-games: 102
-winrate: 0.569
+games: 305
+winrate: 0.525
 patch: "16.23"
 ---
 # Zoe Support
 
 Champion : [[Zoe]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**102 parties Maître+ · 57% de victoires · 2% des parties**
+**305 parties Maître+ · 52% de victoires · 1% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Imperial Mandate]] | 54 | 53% | 59% |
-| 1er objet : [[Shurelya's Battlesong]] | 21 | 21% | 57% |
-| 1er objet : [[Luden's Echo]] | 16 | 16% | 44% |
-| Core : [[Imperial Mandate]] → [[Cryptbloom]] → [[Horizon Focus]] | 4 | 4% | 75% |
-| Core : [[Luden's Echo]] → [[Horizon Focus]] → [[Stormsurge]] | 2 | 2% | 100% |
-| Core : [[Imperial Mandate]] → [[Shurelya's Battlesong]] → [[Horizon Focus]] | 2 | 2% | 0% |
-| Bottes : [[Ionian Boots of Lucidity]] | 83 | 81% | 58% |
-| Bottes : [[Sorcerer's Shoes]] | 17 | 17% | 53% |
-| Bottes : [[Boots of Swiftness]] | 2 | 2% | 50% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 40 | 39% | 65% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Oracle Lens]] | 23 | 22% | 52% |
-| Sorts : [[Flash]] + [[Ignite]] | 73 | 72% | 56% |
-| Sorts : [[Flash]] + [[Heal]] | 25 | 24% | 64% |
-| Compétences : Q>E>W (QEWQQRQEQERE) | 57 | 56% | 56% |
-| Compétences : E>Q>W (EQWEEREQEQR) | 34 | 33% | 59% |
-| Runes : [[Summon Aery]] · [[Nimbus Cloak]] · [[Celerity]] · [[Scorch]] / [[Cash Back]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health | 14 | 14% | 57% |
-| Runes : [[Summon Aery]] · [[Nimbus Cloak]] · [[Transcendence]] · [[Scorch]] / [[Legend Haste]] · [[Presence of Mind]] · Ability Haste, Move Speed, Health | 7 | 7% | 71% |
+| 1er objet : [[Imperial Mandate]] | 134 | 44% | 57% |
+| 1er objet : [[Luden's Echo]] | 106 | 35% | 46% |
+| 1er objet : [[Shurelya's Battlesong]] | 28 | 9% | 57% |
+| Core : [[Luden's Echo]] → [[Shadowflame]] → [[Stormsurge]] | 9 | 3% | 67% |
+| Core : [[Imperial Mandate]] → [[Shurelya's Battlesong]] → [[Horizon Focus]] | 7 | 2% | 43% |
+| Core : [[Imperial Mandate]] → [[Horizon Focus]] → [[Stormsurge]] | 7 | 2% | 57% |
+| Bottes : [[Ionian Boots of Lucidity]] | 183 | 60% | 53% |
+| Bottes : [[Sorcerer's Shoes]] | 103 | 34% | 48% |
+| Bottes : [[Boots of Swiftness]] | 8 | 3% | 88% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 139 | 46% | 51% |
+| Départ : [[Health Potion]] + [[Health Potion]] | 82 | 27% | 55% |
+| Sorts : [[Flash]] + [[Ignite]] | 223 | 73% | 54% |
+| Sorts : [[Flash]] + [[Heal]] | 52 | 17% | 48% |
+| Compétences : Q>E>W (EQWQQRQEQERE) | 198 | 65% | 49% |
+| Compétences : E>Q>W (EQWEEREQEQRQQWW) | 75 | 25% | 63% |
+| Runes : [[Dark Harvest]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Absolute Focus]] · [[Gathering Storm]] · Adaptive Force, Adaptive Force, Health Scaling | 33 | 11% | 42% |
+| Runes : [[Electrocute]] · [[Taste of Blood]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Manaflow Band]] · [[Scorch]] · Adaptive Force, Adaptive Force, Health Scaling | 29 | 10% | 55% |
 
-**Objets les plus achetés** : [[Imperial Mandate]] 60% (62% V) · [[Horizon Focus]] 51% (62% V) · [[Shurelya's Battlesong]] 24% (52% V) · [[Luden's Echo]] 18% (44% V) · [[Stormsurge]] 11% (82% V) · [[Cryptbloom]] 6% (83% V) · [[Blackfire Torch]] 6% (83% V) · [[Shadowflame]] 5% (20% V) · [[Rabadon's Deathcap]] 4% (25% V) · [[Hextech Rocketbelt]] 3% (67% V) · [[Cosmic Drive]] 2% (50% V) · [[Locket of the Iron Solari]] 2% (50% V)
+**Objets les plus achetés** : [[Imperial Mandate]] 54% (57% V) · [[Horizon Focus]] 40% (55% V) · [[Luden's Echo]] 37% (44% V) · [[Stormsurge]] 17% (59% V) · [[Shurelya's Battlesong]] 15% (49% V) · [[Shadowflame]] 15% (47% V) · [[Zhonya's Hourglass]] 7% (55% V) · [[Blackfire Torch]] 5% (67% V) · [[Hextech Rocketbelt]] 5% (53% V) · [[Lich Bane]] 5% (43% V) · [[Rabadon's Deathcap]] 4% (50% V) · [[Cryptbloom]] 3% (80% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Luden's Echo]] si ≥ 2 assassins ennemis : vs burst, 13 parties, 62% V, ×2.1 plus souvent, **acheté en 1er**
-- [[Luden's Echo]] si ≥ 3 AP ennemis : vs magic damage, 11 parties, 36% V, ×1.8 plus souvent, **acheté en 1er**
+- [[Shurelya's Battlesong]] si ≥ 3 AP ennemis : vs magic damage, 24 parties, 50% V, ×1.7 plus souvent, **acheté en 1er**
+- [[Luden's Echo]] si ≥ 3 heavy CC ennemis : vs crowd control, 12 parties, 25% V, ×1.5 plus souvent, **acheté en 1er**
 
-**Face à (même poste)** : [[Rell]] 67% (9) · [[Lulu]] 50% (8) · [[Thresh]] 67% (6) · [[Nautilus]] 83% (6) · [[Nami]] 60% (5) · [[Karma]] 40% (5)
+**Face à (même poste)** : [[Thresh]] 58% (19) · [[Karma]] 56% (18) · [[Lulu]] 53% (15) · [[Seraphine]] 31% (13) · [[Lux]] 62% (13) · [[Nautilus]] 69% (13) · [[Nami]] 67% (12) · [[Rell]] 64% (11) · [[Milio]] 55% (11) · [[Braum]] 60% (10)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Thresh]] : devant → [[Horizon Focus]] (6/8)
+- vs [[Karma]] : devant → [[Horizon Focus]] (4/6)
+- vs [[Lulu]] : devant → [[Horizon Focus]] (4/5)
+- vs [[Lux]] : devant → [[Horizon Focus]] (3/5)
+- vs [[Nautilus]] : devant → [[Horizon Focus]] (3/8)
+- vs [[Nami]] : devant → [[Horizon Focus]] (3/5)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 32 | [[Horizon Focus]] 53% · [[Imperial Mandate]] 9% | [[Cryptbloom]] 19% · [[Stormsurge]] 19% |
-| À égalité | 35 | [[Horizon Focus]] 80% · [[Stormsurge]] 6% | [[Horizon Focus]] 22% · [[Cryptbloom]] 22% |
-| Derrière | 6 | [[Horizon Focus]] 50% · [[Shurelya's Battlesong]] 17% | - |
+| Devant | 102 | [[Horizon Focus]] 44% · [[Imperial Mandate]] 12% | [[Stormsurge]] 25% · [[Shadowflame]] 14% |
+| À égalité | 110 | [[Horizon Focus]] 47% · [[Shadowflame]] 13% | [[Shadowflame]] 18% · [[Horizon Focus]] 15% |
+| Derrière | 22 | [[Horizon Focus]] 46% · [[Shadowflame]] 14% | [[Stormsurge]] 38% · [[Zhonya's Hourglass]] 38% |
+- [[Imperial Mandate]] en 2e objet : 12% quand devant, 0% quand derrière → plutôt **devant**

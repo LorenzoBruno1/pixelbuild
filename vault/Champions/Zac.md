@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Tank]] · [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 352 apparitions : **93% de dégâts magiques**, soins 1768/min, contrôle 1.5 s/min, encaisse 2800/min.
+Mesuré sur 1401 apparitions : **92% de dégâts magiques**, soins 1628/min, contrôle 1.6 s/min, encaisse 2783/min.
 Profils : [[Profil AP]] · [[Profil Healer]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -100,12 +100,12 @@ Zac gains up to {{ endingms*100 }}% Move Speed over time and can cast Unstable M
 - Valeurs : `Bounces` 4 · `TimeBetweenBounces` 1 · `KnockupDuration` 1 · `BaseDamageBounce` 120 / 190 / 260 · `DamageReductionBounce` 0.5 · `KnockbackDistance` 250 · `KnockbackRange` 300 · `BeginningMS` 0.2 · `EndingMS` 0.5 · `SlowAmount` 0.2 · `SlowDuration` 1 · `BounceAPRatioTooltip` 0.4
 
 ## Builds observés (haut niveau)
-Source : 238 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1073 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Zac Jungle]] : 178 parties · 51% de victoires · 1er objet [[Sunfire Aegis]]
-- [[Zac Top]] : 28 parties · 61% de victoires · 1er objet [[Sunfire Aegis]] ⚠️ petit échantillon
-- [[Zac Support]] : 19 parties · 32% de victoires · 1er objet [[Zeke's Convergence]] ⚠️ petit échantillon
-- [[Zac Mid]] : 13 parties · 23% de victoires · 1er objet [[Hollow Radiance]] ⚠️ petit échantillon
+- [[Zac Jungle]] : 778 parties · 50% de victoires · 1er objet [[Sunfire Aegis]]
+- [[Zac Top]] : 153 parties · 52% de victoires · 1er objet [[Sunfire Aegis]]
+- [[Zac Support]] : 91 parties · 43% de victoires · 1er objet [[Sunfire Aegis]]
+- [[Zac Mid]] : 51 parties · 53% de victoires · 1er objet [[Sunfire Aegis]]
 
 ## Conseils
 **Avec :**

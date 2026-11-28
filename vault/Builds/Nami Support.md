@@ -2,49 +2,58 @@
 type: build
 champion: "Nami"
 role: Support
-games: 606
-winrate: 0.485
+games: 2570
+winrate: 0.5
 patch: "16.23"
 ---
 # Nami Support
 
 Champion : [[Nami]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**606 parties Maître+ · 48% de victoires · 9% des parties**
+**2570 parties Maître+ · 50% de victoires · 7% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Echoes of Helia]] | 334 | 55% | 50% |
-| 1er objet : [[Staff of Flowing Water]] | 76 | 12% | 54% |
-| 1er objet : [[Moonstone Renewer]] | 69 | 11% | 36% |
-| Core : [[Echoes of Helia]] → [[Staff of Flowing Water]] → [[Moonstone Renewer]] | 17 | 3% | 71% |
-| Core : [[Echoes of Helia]] → [[Ardent Censer]] → [[Moonstone Renewer]] | 16 | 3% | 62% |
-| Core : [[Echoes of Helia]] → [[Redemption]] → [[Moonstone Renewer]] | 7 | 1% | 57% |
-| Bottes : [[Ionian Boots of Lucidity]] | 505 | 83% | 50% |
-| Bottes : [[Boots of Swiftness]] | 37 | 6% | 60% |
-| Bottes : [[Mercury's Treads]] | 9 | 2% | 44% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 376 | 62% | 48% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 143 | 24% | 50% |
-| Sorts : [[Flash]] + [[Heal]] | 552 | 91% | 49% |
-| Sorts : [[Exhaust]] + [[Flash]] | 41 | 7% | 39% |
-| Compétences : W>E>Q (WEQWWRWEWEREEQ) | 514 | 85% | 50% |
-| Compétences : E>W>Q (WEQWWREEEERWW) | 54 | 9% | 54% |
-| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Bone Plating]] · [[Revitalize]] · Adaptive Force, Adaptive Force, Health Scaling | 165 | 27% | 45% |
-| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Adaptive Force, Adaptive Force, Health Scaling | 33 | 5% | 36% |
+| 1er objet : [[Echoes of Helia]] | 1290 | 50% | 52% |
+| 1er objet : [[Moonstone Renewer]] | 567 | 22% | 47% |
+| 1er objet : [[Ardent Censer]] | 186 | 7% | 51% |
+| Core : [[Echoes of Helia]] → [[Ardent Censer]] → [[Moonstone Renewer]] | 138 | 5% | 61% |
+| Core : [[Echoes of Helia]] → [[Staff of Flowing Water]] → [[Moonstone Renewer]] | 65 | 2% | 60% |
+| Core : [[Echoes of Helia]] → [[Redemption]] → [[Moonstone Renewer]] | 40 | 2% | 62% |
+| Bottes : [[Ionian Boots of Lucidity]] | 2203 | 86% | 51% |
+| Bottes : [[Boots of Swiftness]] | 185 | 7% | 54% |
+| Bottes : [[Mercury's Treads]] | 27 | 1% | 56% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 1379 | 54% | 50% |
+| Départ : [[Health Potion]] + [[Health Potion]] | 869 | 34% | 50% |
+| Sorts : [[Flash]] + [[Heal]] | 2107 | 82% | 51% |
+| Sorts : [[Exhaust]] + [[Flash]] | 325 | 13% | 46% |
+| Compétences : W>E>Q (WEQWWRWEWEREEQ) | 2166 | 84% | 51% |
+| Compétences : E>W>Q (WEQWWREEEERWW) | 137 | 5% | 49% |
+| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Bone Plating]] · [[Revitalize]] · Adaptive Force, Adaptive Force, Health Scaling | 1117 | 44% | 50% |
+| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Adaptive Force, Adaptive Force, Health Scaling | 242 | 9% | 48% |
 
-**Objets les plus achetés** : [[Echoes of Helia]] 66% (50% V) · [[Moonstone Renewer]] 37% (50% V) · [[Staff of Flowing Water]] 27% (58% V) · [[Mikael's Blessing]] 21% (52% V) · [[Ardent Censer]] 18% (54% V) · [[Shurelya's Battlesong]] 12% (63% V) · [[Redemption]] 11% (47% V) · [[Knight's Vow]] 7% (60% V) · [[Dawncore]] 6% (64% V) · [[Imperial Mandate]] 5% (41% V) · [[Locket of the Iron Solari]] 2% (60% V) · [[Luden's Echo]] 1% (43% V)
+**Objets les plus achetés** : [[Echoes of Helia]] 63% (52% V) · [[Moonstone Renewer]] 52% (52% V) · [[Ardent Censer]] 30% (54% V) · [[Staff of Flowing Water]] 20% (58% V) · [[Mikael's Blessing]] 18% (53% V) · [[Imperial Mandate]] 12% (49% V) · [[Redemption]] 10% (53% V) · [[Shurelya's Battlesong]] 9% (58% V) · [[Knight's Vow]] 4% (57% V) · [[Dawncore]] 3% (64% V) · [[Locket of the Iron Solari]] 2% (59% V) · [[Morellonomicon]] 2% (52% V)
 
-**Face à (même poste)** : [[Lulu]] 53% (57) · [[Karma]] 52% (48) · [[Nautilus]] 40% (40) · [[Thresh]] 47% (34) · [[Rell]] 39% (28) · [[Janna]] 59% (27) · [[Blitzcrank]] 42% (24) · [[Alistar]] 52% (23) · [[Rakan]] 35% (23) · [[Milio]] 50% (22)
+**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
+- [[Mikael's Blessing]] si ≥ 3 heavy CC ennemis : vs crowd control, 45 parties, 62% V, ×1.7 plus souvent
+
+**Face à (même poste)** : [[Lulu]] 49% (235) · [[Thresh]] 53% (154) · [[Karma]] 51% (151) · [[Nautilus]] 49% (134) · [[Milio]] 59% (116) · [[Seraphine]] 54% (99) · [[Sona]] 36% (89) · [[Janna]] 48% (86) · [[Soraka]] 49% (80) · [[Leona]] 56% (79)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Lulu]] : devant → [[Echoes of Helia]] (3/10)
-- vs [[Alistar]] : devant → [[Moonstone Renewer]] (3/8)
+- vs [[Lulu]] : devant → [[Moonstone Renewer]] (7/37) · derrière → [[Ardent Censer]] (7/22)
+- vs [[Thresh]] : devant → [[Moonstone Renewer]] (8/18) · derrière → [[Moonstone Renewer]] (9/21)
+- vs [[Karma]] : devant → [[Moonstone Renewer]] (5/17) · derrière → [[Moonstone Renewer]] (6/22)
+- vs [[Nautilus]] : devant → [[Moonstone Renewer]] (5/11) · derrière → [[Ardent Censer]] (4/15)
+- vs [[Milio]] : devant → [[Moonstone Renewer]] (5/18) · derrière → [[Moonstone Renewer]] (4/10)
+- vs [[Seraphine]] : devant → [[Ardent Censer]] (3/9) · derrière → [[Ardent Censer]] (3/12)
+- vs [[Sona]] : devant → [[Imperial Mandate]] (3/9) · derrière → [[Ardent Censer]] (3/9)
+- vs [[Janna]] : devant → [[Moonstone Renewer]] (4/8) · derrière → [[Echoes of Helia]] (5/16)
+- vs [[Soraka]] : devant → [[Echoes of Helia]] (5/13) · derrière → [[Imperial Mandate]] (3/11)
+- vs [[Leona]] : devant → [[Staff of Flowing Water]] (3/8) · derrière → [[Moonstone Renewer]] (4/10)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 74 | [[Ardent Censer]] 20% · [[Moonstone Renewer]] 19% | [[Moonstone Renewer]] 24% · [[Staff of Flowing Water]] 12% |
-| À égalité | 318 | [[Moonstone Renewer]] 23% · [[Staff of Flowing Water]] 13% | [[Moonstone Renewer]] 19% · [[Redemption]] 13% |
-| Derrière | 98 | [[Moonstone Renewer]] 26% · [[Staff of Flowing Water]] 15% | [[Redemption]] 21% · [[Mikael's Blessing]] 18% |
-- [[Redemption]] en 3e objet : 10% quand devant, 21% quand derrière → plutôt **derrière**
-- [[Ardent Censer]] en 2e objet : 20% quand devant, 10% quand derrière → plutôt **devant**
+| Devant | 304 | [[Moonstone Renewer]] 24% · [[Ardent Censer]] 22% | [[Moonstone Renewer]] 21% · [[Ardent Censer]] 17% |
+| À égalité | 1324 | [[Moonstone Renewer]] 27% · [[Ardent Censer]] 18% | [[Moonstone Renewer]] 17% · [[Ardent Censer]] 15% |
+| Derrière | 462 | [[Moonstone Renewer]] 31% · [[Ardent Censer]] 20% | [[Ardent Censer]] 17% · [[Moonstone Renewer]] 14% |

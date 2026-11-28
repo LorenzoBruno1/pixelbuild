@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 507 apparitions : **94% de dégâts magiques**, soins 147/min, contrôle 1.7 s/min, encaisse 1243/min.
+Mesuré sur 2832 apparitions : **95% de dégâts magiques**, soins 150/min, contrôle 1.8 s/min, encaisse 1306/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -91,10 +91,11 @@ In either case, dark ice eminates from the target, dealing {{ calculateddamage }
 - Valeurs : `APRatio` 0.75 · `BaseDamage` 150 / 250 / 350 · `SlowAmount` -0.45 / -0.6 / -0.75 · `SlowDuration` 3 · `EnemyCastDuration` 1.5 · `SelfCastDuration` 2.5 · `SelfCastFlatHeal` 100 / 150 / 200 · `SelfCastMissingHPRatio` 1 · `SelfCastMissingHPPerAbove` 1 · `StartingAoESize` 292 · `PercentMissingHPRatio` 0.55
 
 ## Builds observés (haut niveau)
-Source : 351 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1881 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Lissandra Mid]] : 310 parties · 51% de victoires · 1er objet [[Malignance]]
-- [[Lissandra Top]] : 41 parties · 42% de victoires · 1er objet [[Blackfire Torch]]
+- [[Lissandra Mid]] : 1663 parties · 50% de victoires · 1er objet [[Malignance]]
+- [[Lissandra Top]] : 160 parties · 44% de victoires · 1er objet [[Malignance]]
+- [[Lissandra Support]] : 58 parties · 52% de victoires · 1er objet [[Imperial Mandate]]
 
 ## Conseils
 **Avec :**

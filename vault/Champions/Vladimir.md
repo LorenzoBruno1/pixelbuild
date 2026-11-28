@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Mage]] · [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 431 apparitions : **96% de dégâts magiques**, soins 1007/min, contrôle 0.2 s/min, encaisse 1718/min.
+Mesuré sur 2346 apparitions : **96% de dégâts magiques**, soins 988/min, contrôle 0.2 s/min, encaisse 1739/min.
 Profils : [[Profil AP]] · [[Profil Healer]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -97,11 +97,11 @@ Vladimir infects an area with a virulent plague. Affected enemies take increased
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `DamageAmp` 10 · `VampPercentFirstChamp` 100 · `Duration` 4 · `VampPercentAdditionalChamp` 40
 
 ## Builds observés (haut niveau)
-Source : 311 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1642 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Vladimir Mid]] : 183 parties · 52% de victoires · 1er objet [[Stormsurge]]
-- [[Vladimir Top]] : 81 parties · 47% de victoires · 1er objet [[Stormsurge]]
-- [[Vladimir ADC]] : 47 parties · 55% de victoires · 1er objet [[Stormsurge]]
+- [[Vladimir Mid]] : 1168 parties · 53% de victoires · 1er objet [[Stormsurge]]
+- [[Vladimir Top]] : 348 parties · 51% de victoires · 1er objet [[Stormsurge]]
+- [[Vladimir ADC]] : 126 parties · 49% de victoires · 1er objet [[Stormsurge]]
 
 ## Conseils
 **Avec :**

@@ -2,50 +2,55 @@
 type: build
 champion: "Morgana"
 role: Support
-games: 141
-winrate: 0.582
+games: 1879
+winrate: 0.511
 patch: "16.23"
 ---
 # Morgana Support
 
 Champion : [[Morgana]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**141 parties Maître+ · 58% de victoires · 2% des parties**
+**1879 parties Maître+ · 51% de victoires · 5% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Imperial Mandate]] | 26 | 18% | 69% |
-| 1er objet : [[Blackfire Torch]] | 21 | 15% | 57% |
-| 1er objet : [[Rylai's Crystal Scepter]] | 20 | 14% | 50% |
-| Core : [[Liandry's Torment]] → [[Rylai's Crystal Scepter]] → [[Zhonya's Hourglass]] | 3 | 2% | 100% |
-| Core : [[Blackfire Torch]] → [[Rylai's Crystal Scepter]] → [[Liandry's Torment]] | 3 | 2% | 67% |
-| Core : [[Rylai's Crystal Scepter]] → [[Zhonya's Hourglass]] → [[Imperial Mandate]] | 2 | 1% | 50% |
-| Bottes : [[Ionian Boots of Lucidity]] | 104 | 74% | 60% |
-| Bottes : [[Boots of Swiftness]] | 17 | 12% | 53% |
-| Bottes : [[Sorcerer's Shoes]] | 10 | 7% | 40% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 76 | 54% | 58% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 24 | 17% | 62% |
-| Sorts : [[Flash]] + [[Heal]] | 78 | 55% | 64% |
-| Sorts : [[Flash]] + [[Ignite]] | 33 | 23% | 52% |
-| Compétences : Q>W>E (QWEQQRQWQWRW) | 50 | 36% | 50% |
-| Compétences : Q>E>W (QEWQQRQEQERE) | 48 | 34% | 67% |
-| Runes : [[Glacial Augment]] · [[Cash Back]] · [[Biscuit Delivery]] · [[Cosmic Insight]] / [[Manaflow Band]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 24 | 17% | 46% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 22 | 16% | 55% |
+| 1er objet : [[Liandry's Torment]] | 577 | 31% | 52% |
+| 1er objet : [[Blackfire Torch]] | 478 | 25% | 49% |
+| 1er objet : [[Zhonya's Hourglass]] | 285 | 15% | 56% |
+| Core : [[Liandry's Torment]] → [[Rylai's Crystal Scepter]] → [[Zhonya's Hourglass]] | 89 | 5% | 61% |
+| Core : [[Blackfire Torch]] → [[Rylai's Crystal Scepter]] → [[Zhonya's Hourglass]] | 42 | 2% | 43% |
+| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 42 | 2% | 57% |
+| Bottes : [[Ionian Boots of Lucidity]] | 1113 | 59% | 50% |
+| Bottes : [[Sorcerer's Shoes]] | 403 | 21% | 55% |
+| Bottes : [[Boots of Swiftness]] | 146 | 8% | 49% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 1032 | 55% | 53% |
+| Départ : [[Health Potion]] + [[Health Potion]] | 464 | 25% | 47% |
+| Sorts : [[Flash]] + [[Ignite]] | 1134 | 60% | 51% |
+| Sorts : [[Exhaust]] + [[Flash]] | 373 | 20% | 50% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWE) | 926 | 49% | 52% |
+| Compétences : W>Q>E (WQEWWRWQWQRQQE) | 446 | 24% | 51% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 687 | 37% | 50% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Biscuit Delivery]] · [[Cash Back]] · Adaptive Force, Adaptive Force, Health Scaling | 265 | 14% | 52% |
 
-**Objets les plus achetés** : [[Zhonya's Hourglass]] 40% (53% V) · [[Rylai's Crystal Scepter]] 37% (62% V) · [[Imperial Mandate]] 25% (69% V) · [[Liandry's Torment]] 24% (65% V) · [[Blackfire Torch]] 15% (57% V) · [[Knight's Vow]] 14% (68% V) · [[Shurelya's Battlesong]] 11% (69% V) · [[Locket of the Iron Solari]] 11% (62% V) · [[Redemption]] 9% (77% V) · [[Mikael's Blessing]] 4% (50% V) · [[Bandlepipes]] 4% (80% V) · [[Morellonomicon]] 3% (75% V)
+**Objets les plus achetés** : [[Zhonya's Hourglass]] 52% (53% V) · [[Liandry's Torment]] 49% (53% V) · [[Rylai's Crystal Scepter]] 36% (51% V) · [[Blackfire Torch]] 32% (50% V) · [[Morellonomicon]] 14% (48% V) · [[Imperial Mandate]] 14% (53% V) · [[Luden's Echo]] 3% (49% V) · [[Locket of the Iron Solari]] 3% (57% V) · [[Shurelya's Battlesong]] 2% (52% V) · [[Shadowflame]] 2% (44% V) · [[Redemption]] 2% (58% V) · [[Knight's Vow]] 2% (64% V)
 
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Rylai's Crystal Scepter]] si ≥ 2 tanks ennemis : vs tanks, 36 parties, 56% V, ×1.7 plus souvent
-- [[Rylai's Crystal Scepter]] si ≥ 3 heavy CC ennemis : vs crowd control, 8 parties, 50% V, ×1.5 plus souvent
-
-**Face à (même poste)** : [[Thresh]] 47% (15) · [[Nautilus]] 64% (14) · [[Blitzcrank]] 69% (13) · [[Karma]] 33% (12) · [[Leona]] 80% (10) · [[Rakan]] 67% (6) · [[Alistar]] 80% (5) · [[Milio]] 60% (5) · [[Braum]] 60% (5) · [[Taric]] 20% (5)
+**Face à (même poste)** : [[Lux]] 50% (123) · [[Thresh]] 49% (120) · [[Nautilus]] 46% (105) · [[Blitzcrank]] 50% (95) · [[Seraphine]] 55% (89) · [[Karma]] 45% (86) · [[Leona]] 49% (85) · [[Lulu]] 53% (68) · [[Nami]] 50% (62) · [[Xerath]] 54% (52)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Blitzcrank]] : devant → [[Knight's Vow]] (4/7)
+- vs [[Lux]] : devant → [[Liandry's Torment]] (6/16) · derrière → [[Zhonya's Hourglass]] (9/31)
+- vs [[Thresh]] : devant → [[Zhonya's Hourglass]] (16/41)
+- vs [[Nautilus]] : devant → [[Zhonya's Hourglass]] (12/35)
+- vs [[Blitzcrank]] : devant → [[Rylai's Crystal Scepter]] (11/39)
+- vs [[Seraphine]] : devant → [[Zhonya's Hourglass]] (8/22) · derrière → [[Zhonya's Hourglass]] (5/11)
+- vs [[Karma]] : devant → [[Zhonya's Hourglass]] (4/13) · derrière → [[Zhonya's Hourglass]] (5/15)
+- vs [[Leona]] : devant → [[Zhonya's Hourglass]] (18/32)
+- vs [[Lulu]] : devant → [[Zhonya's Hourglass]] (9/19)
+- vs [[Nami]] : devant → [[Zhonya's Hourglass]] (9/18)
+- vs [[Xerath]] : devant → [[Liandry's Torment]] (3/5) · derrière → [[Zhonya's Hourglass]] (8/24)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 31 | [[Zhonya's Hourglass]] 42% · [[Rylai's Crystal Scepter]] 26% | [[Rylai's Crystal Scepter]] 20% · [[Imperial Mandate]] 20% |
-| À égalité | 60 | [[Zhonya's Hourglass]] 32% · [[Rylai's Crystal Scepter]] 22% | [[Redemption]] 25% · [[Liandry's Torment]] 19% |
-| Derrière | 15 | [[Zhonya's Hourglass]] 47% · [[Rylai's Crystal Scepter]] 27% | [[Locket of the Iron Solari]] 40% · [[Rylai's Crystal Scepter]] 40% |
+| Devant | 469 | [[Zhonya's Hourglass]] 38% · [[Rylai's Crystal Scepter]] 21% | [[Rylai's Crystal Scepter]] 25% · [[Morellonomicon]] 20% |
+| À égalité | 746 | [[Zhonya's Hourglass]] 38% · [[Liandry's Torment]] 18% | [[Rylai's Crystal Scepter]] 28% · [[Morellonomicon]] 20% |
+| Derrière | 259 | [[Zhonya's Hourglass]] 35% · [[Rylai's Crystal Scepter]] 21% | [[Morellonomicon]] 22% · [[Rylai's Crystal Scepter]] 20% |

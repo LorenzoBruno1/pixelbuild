@@ -2,56 +2,62 @@
 type: build
 champion: "Illaoi"
 role: Top
-games: 148
-winrate: 0.473
+games: 1086
+winrate: 0.522
 patch: "16.23"
 ---
 # Illaoi Top
 
 Champion : [[Illaoi]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**148 parties Maître+ · 47% de victoires · 2% des parties**
+**1086 parties Maître+ · 52% de victoires · 3% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Black Cleaver]] | 80 | 54% | 44% |
-| 1er objet : [[Iceborn Gauntlet]] | 30 | 20% | 40% |
-| 1er objet : [[Sundered Sky]] | 14 | 10% | 64% |
-| Core : [[Black Cleaver]] → [[Sterak's Gage]] → [[Death's Dance]] | 14 | 10% | 50% |
-| Core : [[Black Cleaver]] → [[Sterak's Gage]] → [[Iceborn Gauntlet]] | 7 | 5% | 43% |
-| Core : [[Black Cleaver]] → [[Sterak's Gage]] → [[Spirit Visage]] | 5 | 3% | 60% |
-| Bottes : [[Plated Steelcaps]] | 71 | 48% | 46% |
-| Bottes : [[Mercury's Treads]] | 51 | 34% | 47% |
-| Bottes : [[Boots of Swiftness]] | 6 | 4% | 67% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 41 | 28% | 46% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 28 | 19% | 54% |
-| Sorts : [[Exhaust]] + [[Flash]] | 66 | 45% | 50% |
-| Sorts : [[Flash]] + [[Teleport]] | 60 | 40% | 42% |
-| Compétences : E>Q>W (WQEEEREQEQRQQWWRWW) | 92 | 62% | 48% |
-| Compétences : Q>E>W (QWEQQRQEQEREEWWRWW) | 44 | 30% | 55% |
-| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Bone Plating]] · [[Overgrowth]] / [[Last Stand]] · [[Presence of Mind]] · Adaptive Force, Adaptive Force, Health Scaling | 36 | 24% | 42% |
-| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Last Stand]] / [[Bone Plating]] · [[Demolish]] · Adaptive Force, Adaptive Force, Health Scaling | 17 | 12% | 41% |
+| 1er objet : [[Black Cleaver]] | 583 | 54% | 54% |
+| 1er objet : [[Iceborn Gauntlet]] | 297 | 27% | 50% |
+| 1er objet : [[Sundered Sky]] | 60 | 6% | 52% |
+| Core : [[Black Cleaver]] → [[Sterak's Gage]] → [[Iceborn Gauntlet]] | 79 | 7% | 65% |
+| Core : [[Black Cleaver]] → [[Spirit Visage]] → [[Iceborn Gauntlet]] | 65 | 6% | 52% |
+| Core : [[Iceborn Gauntlet]] → [[Spirit Visage]] → [[Black Cleaver]] | 45 | 4% | 58% |
+| Bottes : [[Plated Steelcaps]] | 623 | 57% | 54% |
+| Bottes : [[Mercury's Treads]] | 362 | 33% | 50% |
+| Bottes : [[Gluttonous Greaves]] | 18 | 2% | 67% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 249 | 23% | 51% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] | 239 | 22% | 53% |
+| Sorts : [[Flash]] + [[Teleport]] | 515 | 47% | 54% |
+| Sorts : [[Exhaust]] + [[Flash]] | 257 | 24% | 46% |
+| Compétences : E>Q>W (QWEEEREQEQRQQWWRWW) | 625 | 58% | 53% |
+| Compétences : Q>E>W (QWEQQRQEQEREEWWRWW) | 225 | 21% | 52% |
+| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Bone Plating]] · [[Overgrowth]] / [[Last Stand]] · [[Presence of Mind]] · Adaptive Force, Adaptive Force, Health Scaling | 367 | 34% | 53% |
+| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Last Stand]] / [[Bone Plating]] · [[Demolish]] · Adaptive Force, Adaptive Force, Health Scaling | 255 | 24% | 53% |
 
-**Objets les plus achetés** : [[Black Cleaver]] 74% (48% V) · [[Sterak's Gage]] 45% (52% V) · [[Iceborn Gauntlet]] 40% (48% V) · [[Death's Dance]] 30% (66% V) · [[Spirit Visage]] 18% (50% V) · [[Sundered Sky]] 13% (53% V) · [[Randuin's Omen]] 8% (42% V) · [[Spear of Shojin]] 6% (44% V) · [[Thornmail]] 5% (62% V) · [[Kaenic Rookern]] 5% (38% V) · [[Jak'Sho, The Protean]] 5% (86% V) · [[Hullbreaker]] 5% (43% V)
+**Objets les plus achetés** : [[Black Cleaver]] 78% (53% V) · [[Iceborn Gauntlet]] 60% (55% V) · [[Sterak's Gage]] 35% (58% V) · [[Spirit Visage]] 32% (56% V) · [[Death's Dance]] 21% (60% V) · [[Thornmail]] 16% (52% V) · [[Sundered Sky]] 14% (56% V) · [[Randuin's Omen]] 8% (50% V) · [[Kaenic Rookern]] 4% (44% V) · [[Frozen Heart]] 4% (49% V) · [[Hullbreaker]] 4% (50% V) · [[Jak'Sho, The Protean]] 4% (56% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Randuin's Omen]] si ≥ 2 assassins ennemis : vs burst, 10 parties, 40% V, ×6.6 plus souvent
-- [[Spirit Visage]] si ≥ 3 AP ennemis : vs magic damage, 15 parties, 47% V, ×2.2 plus souvent
-- [[Iceborn Gauntlet]] si ≥ 3 AD ennemis : vs physical damage, 40 parties, 50% V, ×1.9 plus souvent, **acheté en 1er**
-- [[Sundered Sky]] si ≥ 3 AP ennemis : vs magic damage, 10 parties, 20% V, ×1.8 plus souvent, **acheté en 1er**
-- [[Iceborn Gauntlet]] si ≥ 2 assassins ennemis : vs burst, 34 parties, 38% V, ×1.8 plus souvent, **acheté en 1er**
-- [[Sundered Sky]] si ≥ 2 tanks ennemis : vs tanks, 12 parties, 50% V, ×1.6 plus souvent, **acheté en 1er**
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 32 parties, 41% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 51 parties, 47% V
+- [[Thornmail]] si ≥ 3 AD ennemis : vs physical damage, 116 parties, 51% V, ×2.1 plus souvent
+- [[Spirit Visage]] si ≥ 3 AP ennemis : vs magic damage, 173 parties, 50% V, ×1.7 plus souvent
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 221 parties, 48% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 371 parties, 54% V
 
-**Face à (même poste)** : [[Aatrox]] 44% (9) · [[Darius]] 44% (9) · [[Renekton]] 57% (7) · [[K'Sante]] 33% (6) · [[Mordekaiser]] 33% (6) · [[Jayce]] 40% (5) · [[Sett]] 60% (5)
+**Face à (même poste)** : [[Mordekaiser]] 42% (50) · [[Yone]] 57% (49) · [[Darius]] 44% (45) · [[Aatrox]] 47% (45) · [[Sett]] 62% (42) · [[Jax]] 50% (38) · [[Garen]] 48% (33) · [[Yorick]] 40% (30) · [[Yasuo]] 43% (28) · [[Nasus]] 46% (28)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Mordekaiser]] : devant → [[Iceborn Gauntlet]] (5/16) · derrière → [[Black Cleaver]] (6/16)
+- vs [[Yone]] : devant → [[Iceborn Gauntlet]] (6/20) · derrière → [[Sterak's Gage]] (4/12)
+- vs [[Darius]] : devant → [[Iceborn Gauntlet]] (5/17) · derrière → [[Iceborn Gauntlet]] (4/11)
+- vs [[Aatrox]] : devant → [[Iceborn Gauntlet]] (5/17) · derrière → [[Black Cleaver]] (4/9)
+- vs [[Sett]] : devant → [[Iceborn Gauntlet]] (7/20) · derrière → [[Iceborn Gauntlet]] (5/8)
+- vs [[Jax]] : devant → [[Black Cleaver]] (10/26)
+- vs [[Garen]] : devant → [[Iceborn Gauntlet]] (7/15)
+- vs [[Yorick]] : devant → [[Iceborn Gauntlet]] (6/11) · derrière → [[Iceborn Gauntlet]] (8/9)
+- vs [[Yasuo]] : devant → [[Iceborn Gauntlet]] (7/13)
+- vs [[Nasus]] : devant → [[Black Cleaver]] (4/15)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 60 | [[Sterak's Gage]] 32% · [[Iceborn Gauntlet]] 18% | [[Death's Dance]] 33% · [[Sterak's Gage]] 26% |
-| À égalité | 41 | [[Sterak's Gage]] 39% · [[Black Cleaver]] 22% | [[Death's Dance]] 25% · [[Sterak's Gage]] 15% |
-| Derrière | 27 | [[Black Cleaver]] 30% · [[Sterak's Gage]] 26% | [[Sterak's Gage]] 57% · [[Spirit Visage]] 14% |
-- [[Sterak's Gage]] en 3e objet : 26% quand devant, 57% quand derrière → plutôt **derrière**
-- [[Death's Dance]] en 3e objet : 33% quand devant, 7% quand derrière → plutôt **devant**
-- [[Black Cleaver]] en 2e objet : 17% quand devant, 30% quand derrière → plutôt **derrière**
+| Devant | 503 | [[Iceborn Gauntlet]] 31% · [[Black Cleaver]] 21% | [[Sterak's Gage]] 28% · [[Spirit Visage]] 22% |
+| À égalité | 244 | [[Iceborn Gauntlet]] 29% · [[Black Cleaver]] 25% | [[Spirit Visage]] 24% · [[Sterak's Gage]] 19% |
+| Derrière | 206 | [[Iceborn Gauntlet]] 32% · [[Black Cleaver]] 27% | [[Sterak's Gage]] 32% · [[Thornmail]] 20% |
+- [[Thornmail]] en 3e objet : 7% quand devant, 20% quand derrière → plutôt **derrière**

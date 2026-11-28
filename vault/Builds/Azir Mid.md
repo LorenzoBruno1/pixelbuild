@@ -2,55 +2,58 @@
 type: build
 champion: "Azir"
 role: Mid
-games: 183
-winrate: 0.464
+games: 1046
+winrate: 0.453
 patch: "16.23"
 ---
 # Azir Mid
 
 Champion : [[Azir]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**183 parties Maître+ · 46% de victoires · 3% des parties**
+**1046 parties Maître+ · 45% de victoires · 3% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Nashor's Tooth]] | 155 | 85% | 48% |
-| 1er objet : [[Dusk and Dawn]] | 15 | 8% | 40% |
-| 1er objet : [[Shadowflame]] | 4 | 2% | 50% |
-| Core : [[Nashor's Tooth]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 16 | 9% | 62% |
-| Core : [[Nashor's Tooth]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 16 | 9% | 50% |
-| Core : [[Nashor's Tooth]] → [[Void Staff]] → [[Shadowflame]] | 8 | 4% | 50% |
-| Bottes : [[Sorcerer's Shoes]] | 143 | 78% | 47% |
-| Bottes : [[Mercury's Treads]] | 24 | 13% | 54% |
-| Bottes : [[Plated Steelcaps]] | 4 | 2% | 25% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 93 | 51% | 45% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 86 | 47% | 46% |
-| Sorts : [[Flash]] + [[Teleport]] | 154 | 84% | 47% |
-| Sorts : [[Flash]] + [[Ignite]] | 15 | 8% | 40% |
-| Compétences : W>Q>E (WQEWWRWQWQRQQEE) | 179 | 98% | 46% |
-| Compétences : Q>W>E (WQEQQRQWQWRWWE) | 2 | 1% | 0% |
-| Runes : [[Press the Attack]] · [[Presence of Mind]] · [[Legend Alacrity]] · [[Cut Down]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health Scaling | 20 | 11% | 70% |
-| Runes : [[Lethal Tempo]] · [[Presence of Mind]] · [[Legend Alacrity]] · [[Cut Down]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health Scaling | 12 | 7% | 42% |
+| 1er objet : [[Nashor's Tooth]] | 872 | 83% | 46% |
+| 1er objet : [[Dusk and Dawn]] | 66 | 6% | 48% |
+| 1er objet : [[Shadowflame]] | 57 | 5% | 46% |
+| Core : [[Nashor's Tooth]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 152 | 14% | 60% |
+| Core : [[Nashor's Tooth]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 142 | 14% | 49% |
+| Core : [[Nashor's Tooth]] → [[Dusk and Dawn]] → [[Shadowflame]] | 20 | 2% | 60% |
+| Bottes : [[Sorcerer's Shoes]] | 780 | 75% | 47% |
+| Bottes : [[Mercury's Treads]] | 152 | 14% | 46% |
+| Bottes : [[Plated Steelcaps]] | 35 | 3% | 40% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 605 | 58% | 47% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 419 | 40% | 43% |
+| Sorts : [[Flash]] + [[Teleport]] | 750 | 72% | 45% |
+| Sorts : [[Flash]] + [[Ignite]] | 212 | 20% | 46% |
+| Compétences : W>Q>E (WQEWWRWQWQRQQEEREE) | 1009 | 96% | 45% |
+| Compétences : Q>W>E (WQEQQRQWQWRWWE) | 27 | 3% | 44% |
+| Runes : [[Press the Attack]] · [[Presence of Mind]] · [[Legend Alacrity]] · [[Cut Down]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health Scaling | 209 | 20% | 46% |
+| Runes : [[Lethal Tempo]] · [[Presence of Mind]] · [[Legend Alacrity]] · [[Cut Down]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health Scaling | 84 | 8% | 44% |
 
-**Objets les plus achetés** : [[Nashor's Tooth]] 88% (48% V) · [[Shadowflame]] 43% (50% V) · [[Rabadon's Deathcap]] 28% (58% V) · [[Zhonya's Hourglass]] 28% (55% V) · [[Void Staff]] 17% (39% V) · [[Dusk and Dawn]] 15% (57% V) · [[Liandry's Torment]] 10% (32% V) · [[Riftmaker]] 5% (56% V) · [[Hextech Rocketbelt]] 5% (44% V) · [[Rylai's Crystal Scepter]] 4% (62% V) · [[Lich Bane]] 4% (43% V) · [[Banshee's Veil]] 3% (67% V)
+**Objets les plus achetés** : [[Nashor's Tooth]] 88% (46% V) · [[Shadowflame]] 66% (50% V) · [[Zhonya's Hourglass]] 30% (51% V) · [[Rabadon's Deathcap]] 30% (58% V) · [[Dusk and Dawn]] 13% (52% V) · [[Liandry's Torment]] 10% (46% V) · [[Void Staff]] 10% (56% V) · [[Rylai's Crystal Scepter]] 6% (52% V) · [[Lich Bane]] 5% (45% V) · [[Banshee's Veil]] 4% (51% V) · [[Stormsurge]] 2% (35% V) · [[Hextech Rocketbelt]] 2% (53% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Liandry's Torment]] si ≥ 2 tanks ennemis : vs tanks, 14 parties, 21% V, ×3.4 plus souvent
-- [[Dusk and Dawn]] si ≥ 2 assassins ennemis : vs burst, 18 parties, 61% V, ×1.6 plus souvent, **acheté en 1er**
-- [[Dusk and Dawn]] si ≥ 3 AP ennemis : vs magic damage, 14 parties, 64% V, ×1.5 plus souvent, **acheté en 1er**
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 12 parties, 67% V
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 75 parties, 51% V
 
-**Face à (même poste)** : [[Yasuo]] 42% (12) · [[Ahri]] 55% (11) · [[Ekko]] 60% (10) · [[Akali]] 50% (10) · [[Orianna]] 56% (9) · [[Yone]] 38% (8) · [[Viktor]] 38% (8) · [[Zed]] 14% (7) · [[Syndra]] 14% (7) · [[Katarina]] 67% (6)
+**Face à (même poste)** : [[Yasuo]] 57% (60) · [[Zed]] 26% (54) · [[Ahri]] 51% (49) · [[Yone]] 49% (49) · [[Akali]] 41% (44) · [[Syndra]] 30% (40) · [[Twisted Fate]] 44% (34) · [[Viktor]] 44% (32) · [[Orianna]] 56% (32) · [[Ekko]] 48% (31)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Ahri]] : devant → [[Shadowflame]] (4/5)
+- vs [[Yasuo]] : devant → [[Shadowflame]] (9/12) · derrière → [[Shadowflame]] (13/17)
+- vs [[Zed]] : devant → [[Shadowflame]] (5/8) · derrière → [[Zhonya's Hourglass]] (7/20)
+- vs [[Ahri]] : devant → [[Shadowflame]] (10/14) · derrière → [[Shadowflame]] (11/13)
+- vs [[Yone]] : devant → [[Shadowflame]] (8/8) · derrière → [[Shadowflame]] (14/15)
+- vs [[Akali]] : devant → [[Shadowflame]] (7/9) · derrière → [[Shadowflame]] (11/12)
+- vs [[Syndra]] : devant → [[Shadowflame]] (5/6) · derrière → [[Shadowflame]] (6/12)
+- vs [[Twisted Fate]] : devant → [[Shadowflame]] (5/7) · derrière → [[Shadowflame]] (6/8)
+- vs [[Viktor]] : derrière → [[Shadowflame]] (3/8)
+- vs [[Orianna]] : devant → [[Shadowflame]] (6/10) · derrière → [[Shadowflame]] (4/6)
+- vs [[Ekko]] : derrière → [[Shadowflame]] (7/10)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 48 | [[Shadowflame]] 48% · [[Riftmaker]] 12% | [[Rabadon's Deathcap]] 32% · [[Void Staff]] 28% |
-| À égalité | 64 | [[Shadowflame]] 42% · [[Liandry's Torment]] 12% | [[Zhonya's Hourglass]] 37% · [[Rabadon's Deathcap]] 33% |
-| Derrière | 40 | [[Shadowflame]] 48% · [[Zhonya's Hourglass]] 12% | [[Rabadon's Deathcap]] 31% · [[Zhonya's Hourglass]] 27% |
-- [[Shadowflame]] en 3e objet : 2% quand devant, 15% quand derrière → plutôt **derrière**
-- [[Void Staff]] en 3e objet : 28% quand devant, 15% quand derrière → plutôt **devant**
-- [[Riftmaker]] en 2e objet : 12% quand devant, 2% quand derrière → plutôt **devant**
+| Devant | 203 | [[Shadowflame]] 65% · [[Rabadon's Deathcap]] 6% | [[Zhonya's Hourglass]] 34% · [[Rabadon's Deathcap]] 33% |
+| À égalité | 393 | [[Shadowflame]] 63% · [[Liandry's Torment]] 8% | [[Zhonya's Hourglass]] 34% · [[Rabadon's Deathcap]] 31% |
+| Derrière | 294 | [[Shadowflame]] 64% · [[Liandry's Torment]] 8% | [[Zhonya's Hourglass]] 34% · [[Rabadon's Deathcap]] 32% |

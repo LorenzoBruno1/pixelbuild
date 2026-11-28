@@ -2,44 +2,55 @@
 type: build
 champion: "Yuumi"
 role: Support
-games: 271
-winrate: 0.421
+games: 1473
+winrate: 0.444
 patch: "16.23"
 ---
 # Yuumi Support
 
 Champion : [[Yuumi]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**271 parties Maître+ · 42% de victoires · 4% des parties**
+**1473 parties Maître+ · 44% de victoires · 4% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Ardent Censer]] | 109 | 40% | 41% |
-| 1er objet : [[Mikael's Blessing]] | 92 | 34% | 47% |
-| 1er objet : [[Moonstone Renewer]] | 40 | 15% | 32% |
-| Core : [[Ardent Censer]] → [[Mikael's Blessing]] → [[Moonstone Renewer]] | 18 | 7% | 56% |
-| Core : [[Ardent Censer]] → [[Knight's Vow]] → [[Mikael's Blessing]] | 17 | 6% | 59% |
-| Core : [[Mikael's Blessing]] → [[Ardent Censer]] → [[Moonstone Renewer]] | 14 | 5% | 86% |
-| Bottes : [[Ionian Boots of Lucidity]] | 5 | 2% | 0% |
-| Départ : [[Control Ward]] | 68 | 25% | 34% |
-| Départ : [[Control Ward]] + [[Stealth Ward]] | 50 | 18% | 56% |
-| Sorts : [[Exhaust]] + [[Heal]] | 235 | 87% | 43% |
-| Sorts : [[Exhaust]] + [[Ignite]] | 27 | 10% | 44% |
-| Compétences : E>Q>W (QEEQEREQEQRQQW) | 115 | 42% | 44% |
-| Compétences : Q>E>W (QEQEQRQEQER) | 108 | 40% | 46% |
-| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Font of Life]] · [[Revitalize]] · Ability Haste, Adaptive Force, Health Scaling | 84 | 31% | 50% |
-| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cut Down]] · [[Presence of Mind]] · Adaptive Force, Adaptive Force, Health Scaling | 28 | 10% | 39% |
+| 1er objet : [[Ardent Censer]] | 502 | 34% | 45% |
+| 1er objet : [[Mikael's Blessing]] | 490 | 33% | 46% |
+| 1er objet : [[Moonstone Renewer]] | 278 | 19% | 45% |
+| Core : [[Mikael's Blessing]] → [[Ardent Censer]] → [[Moonstone Renewer]] | 97 | 7% | 57% |
+| Core : [[Ardent Censer]] → [[Mikael's Blessing]] → [[Moonstone Renewer]] | 81 | 6% | 54% |
+| Core : [[Ardent Censer]] → [[Knight's Vow]] → [[Mikael's Blessing]] | 49 | 3% | 67% |
+| Bottes : [[Ionian Boots of Lucidity]] | 50 | 3% | 28% |
+| Bottes : [[Boots of Swiftness]] | 4 | 0% | 0% |
+| Bottes : [[Sorcerer's Shoes]] | 2 | 0% | 100% |
+| Départ : [[Control Ward]] | 345 | 23% | 42% |
+| Départ : [[Control Ward]] + [[Stealth Ward]] | 265 | 18% | 51% |
+| Sorts : [[Exhaust]] + [[Heal]] | 1194 | 81% | 44% |
+| Sorts : [[Exhaust]] + [[Ignite]] | 195 | 13% | 50% |
+| Compétences : Q>E>W (QEQEQRQEQERQEW) | 672 | 46% | 44% |
+| Compétences : E>Q>W (QEEQEREQEQRQQW) | 587 | 40% | 50% |
+| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Font of Life]] · [[Revitalize]] · Ability Haste, Adaptive Force, Health Scaling | 578 | 39% | 45% |
+| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cut Down]] · [[Presence of Mind]] · Adaptive Force, Adaptive Force, Health Scaling | 164 | 11% | 49% |
 
-**Objets les plus achetés** : [[Mikael's Blessing]] 63% (46% V) · [[Ardent Censer]] 58% (45% V) · [[Moonstone Renewer]] 46% (46% V) · [[Knight's Vow]] 25% (53% V) · [[Echoes of Helia]] 10% (50% V) · [[Dawncore]] 7% (35% V) · [[Staff of Flowing Water]] 4% (50% V) · [[Redemption]] 4% (10% V) · [[Shurelya's Battlesong]] 2% (0% V) · [[Luden's Echo]] 1% (100% V) · [[Shadowflame]] 0% (100% V)
+**Objets les plus achetés** : [[Mikael's Blessing]] 61% (48% V) · [[Ardent Censer]] 59% (47% V) · [[Moonstone Renewer]] 55% (48% V) · [[Knight's Vow]] 21% (54% V) · [[Echoes of Helia]] 9% (49% V) · [[Dawncore]] 8% (45% V) · [[Redemption]] 8% (48% V) · [[Staff of Flowing Water]] 6% (50% V) · [[Shurelya's Battlesong]] 6% (65% V) · [[Luden's Echo]] 4% (44% V) · [[Morellonomicon]] 1% (47% V) · [[Locket of the Iron Solari]] 1% (33% V)
 
-**Face à (même poste)** : [[Lulu]] 34% (32) · [[Karma]] 59% (17) · [[Nami]] 50% (16) · [[Alistar]] 56% (16) · [[Nautilus]] 53% (15) · [[Rell]] 18% (11) · [[Bard]] 46% (11) · [[Thresh]] 18% (11) · [[Leona]] 50% (10) · [[Soraka]] 25% (8)
+**Face à (même poste)** : [[Lulu]] 41% (97) · [[Nautilus]] 42% (91) · [[Thresh]] 45% (76) · [[Nami]] 48% (60) · [[Leona]] 30% (59) · [[Karma]] 48% (58) · [[Lux]] 41% (58) · [[Blitzcrank]] 43% (54) · [[Seraphine]] 60% (48) · [[Alistar]] 44% (45)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Lulu]] : devant → [[Mikael's Blessing]] (3/9) · derrière → [[Mikael's Blessing]] (5/21)
+- vs [[Nautilus]] : devant → [[Moonstone Renewer]] (3/8) · derrière → [[Mikael's Blessing]] (4/16)
+- vs [[Thresh]] : derrière → [[Moonstone Renewer]] (5/10)
+- vs [[Nami]] : derrière → [[Moonstone Renewer]] (5/12)
+- vs [[Leona]] : devant → [[Moonstone Renewer]] (3/6) · derrière → [[Ardent Censer]] (7/20)
+- vs [[Karma]] : devant → [[Knight's Vow]] (3/6) · derrière → [[Ardent Censer]] (5/12)
+- vs [[Lux]] : derrière → [[Ardent Censer]] (6/14)
+- vs [[Blitzcrank]] : derrière → [[Mikael's Blessing]] (4/7)
+- vs [[Seraphine]] : derrière → [[Moonstone Renewer]] (6/10)
+- vs [[Alistar]] : derrière → [[Knight's Vow]] (3/9)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 20 | [[Moonstone Renewer]] 25% · [[Echoes of Helia]] 20% | [[Moonstone Renewer]] 36% · [[Mikael's Blessing]] 27% |
-| À égalité | 128 | [[Mikael's Blessing]] 27% · [[Moonstone Renewer]] 24% | [[Mikael's Blessing]] 29% · [[Knight's Vow]] 29% |
-| Derrière | 67 | [[Moonstone Renewer]] 25% · [[Mikael's Blessing]] 22% | [[Moonstone Renewer]] 41% · [[Mikael's Blessing]] 22% |
-- [[Knight's Vow]] en 3e objet : 27% quand devant, 11% quand derrière → plutôt **devant**
-- [[Echoes of Helia]] en 2e objet : 20% quand devant, 4% quand derrière → plutôt **devant**
-- [[Ardent Censer]] en 3e objet : 4% quand devant, 15% quand derrière → plutôt **derrière**
+| Devant | 96 | [[Mikael's Blessing]] 25% · [[Moonstone Renewer]] 23% | [[Moonstone Renewer]] 32% · [[Knight's Vow]] 20% |
+| À égalité | 769 | [[Moonstone Renewer]] 29% · [[Mikael's Blessing]] 25% | [[Knight's Vow]] 23% · [[Moonstone Renewer]] 22% |
+| Derrière | 361 | [[Moonstone Renewer]] 26% · [[Ardent Censer]] 23% | [[Moonstone Renewer]] 28% · [[Knight's Vow]] 17% |

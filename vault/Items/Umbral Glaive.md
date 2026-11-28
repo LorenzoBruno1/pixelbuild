@@ -23,19 +23,19 @@ When you are near enemy Stealth Wards and traps, reveal them briefly. While reve
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Talon Jungle]] : acheté dans 81% des parties (356), 52% de victoires
-- [[Kha'Zix Jungle]] : acheté dans 86% des parties (338), 51% de victoires
-- [[Pyke Support]] : acheté dans 77% des parties (295), 56% de victoires
-- [[Rengar Jungle]] : acheté dans 87% des parties (269), 51% de victoires
-- [[Graves Jungle]] : acheté dans 25% des parties (133), 52% de victoires
-- [[Qiyana Jungle]] : acheté dans 13% des parties (78), 46% de victoires
-- [[Pantheon Support]] : acheté dans 37% des parties (71), 45% de victoires
-- [[Shaco Jungle]] : acheté dans 17% des parties (42), 57% de victoires
-- [[Talon Mid]] : acheté dans 39% des parties (42), 60% de victoires
-- [[Vayne Jungle]] : acheté dans 70% des parties (19), 63% de victoires
-- [[Camille Support]] : acheté dans 8% des parties (13), 69% de victoires
-- [[Senna Support]] : acheté dans 4% des parties (11), 46% de victoires
+- [[Pyke Support]] : acheté dans 78% des parties (1350), 51% de victoires
+- [[Kha'Zix Jungle]] : acheté dans 66% des parties (1269), 49% de victoires
+- [[Talon Jungle]] : acheté dans 73% des parties (1041), 52% de victoires
+- [[Rengar Jungle]] : acheté dans 75% des parties (882), 50% de victoires
+- [[Pantheon Support]] : acheté dans 45% des parties (515), 50% de victoires
+- [[Graves Jungle]] : acheté dans 10% des parties (285), 48% de victoires
+- [[Shaco Jungle]] : acheté dans 14% des parties (210), 50% de victoires
+- [[Talon Mid]] : acheté dans 30% des parties (160), 53% de victoires
+- [[Qiyana Jungle]] : acheté dans 8% des parties (155), 46% de victoires
+- [[Shaco Support]] : acheté dans 19% des parties (77), 49% de victoires
+- [[Camille Support]] : acheté dans 15% des parties (65), 58% de victoires
+- [[Jarvan IV Support]] : acheté dans 32% des parties (63), 46% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Camille Support]] si ≥ 2 healers (8 parties)
-- [[Shaco Support]] si ≥ 3 AP (8 parties)
+- [[Ezreal Support]] si ≥ 3 AD (18 parties)
+- [[Vi Support]] si ≥ 2 tanks (12 parties)

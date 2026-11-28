@@ -22,18 +22,23 @@ Taking damage that would reduce your Health below 30% grants a decaying Shield f
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Gnar Top]] : acheté dans 42% des parties (134), 55% de victoires
-- [[Urgot Top]] : acheté dans 75% des parties (131), 56% de victoires
-- [[Darius Top]] : acheté dans 30% des parties (101), 64% de victoires
-- [[Renekton Top]] : acheté dans 25% des parties (96), 52% de victoires
-- [[Illaoi Top]] : acheté dans 45% des parties (67), 52% de victoires
-- [[Sett Top]] : acheté dans 27% des parties (48), 48% de victoires
-- [[Camille Top]] : acheté dans 11% des parties (41), 61% de victoires
-- [[Rek'Sai Jungle]] : acheté dans 19% des parties (36), 44% de victoires
-- [[Aatrox Top]] : acheté dans 10% des parties (31), 74% de victoires
-- [[Yorick Top]] : acheté dans 12% des parties (27), 63% de victoires
-- [[Jax Top]] : acheté dans 6% des parties (24), 62% de victoires
-- [[Camille Support]] : acheté dans 14% des parties (22), 64% de victoires
+- [[Urgot Top]] : acheté dans 67% des parties (669), 55% de victoires
+- [[Darius Top]] : acheté dans 28% des parties (634), 57% de victoires
+- [[Gnar Top]] : acheté dans 34% des parties (429), 58% de victoires
+- [[Renekton Top]] : acheté dans 24% des parties (427), 56% de victoires
+- [[Sett Top]] : acheté dans 24% des parties (423), 59% de victoires
+- [[Illaoi Top]] : acheté dans 35% des parties (384), 58% de victoires
+- [[Rek'Sai Jungle]] : acheté dans 22% des parties (192), 52% de victoires
+- [[Jax Top]] : acheté dans 8% des parties (170), 62% de victoires
+- [[Aatrox Top]] : acheté dans 8% des parties (170), 61% de victoires
+- [[Camille Top]] : acheté dans 13% des parties (169), 54% de victoires
+- [[Garen Top]] : acheté dans 7% des parties (138), 54% de victoires
+- [[Kled Top]] : acheté dans 14% des parties (126), 58% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Rek'Sai Jungle]] si ≥ 3 AP (24 parties)
+- [[Urgot Mid]] si ≥ 2 assassins (12 parties)
+- [[Urgot Mid]] si ≥ 2 tanks (10 parties)
+- [[Camille Top]] si ≥ 3 heavy CC (15 parties)
+- [[Sett Support]] si ≥ 3 AP (8 parties)
+- [[Sett Mid]] si ≥ 2 tanks (8 parties)
+- [[Kled Top]] si ≥ 3 heavy CC (11 parties)

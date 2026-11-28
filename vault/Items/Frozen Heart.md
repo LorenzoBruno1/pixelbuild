@@ -20,26 +20,28 @@ Reduce the Attack Speed of nearby champions by 20%.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Malphite Top]] : acheté dans 39% des parties (141), 60% de victoires
-- [[Thresh Support]] : acheté dans 10% des parties (77), 56% de victoires
-- [[Blitzcrank Support]] : acheté dans 16% des parties (70), 47% de victoires
-- [[Nasus Top]] : acheté dans 49% des parties (67), 49% de victoires
-- [[Ezreal ADC]] : acheté dans 4% des parties (45), 56% de victoires
-- [[Pyke Support]] : acheté dans 10% des parties (37), 57% de victoires
-- [[Ornn Top]] : acheté dans 16% des parties (37), 62% de victoires
-- [[K'Sante Top]] : acheté dans 8% des parties (35), 51% de victoires
-- [[Neeko Support]] : acheté dans 20% des parties (33), 55% de victoires
-- [[Taric Support]] : acheté dans 15% des parties (29), 55% de victoires
-- [[Nasus Mid]] : acheté dans 41% des parties (26), 58% de victoires
-- [[Kassadin Mid]] : acheté dans 9% des parties (21), 62% de victoires
+- [[Thresh Support]] : acheté dans 20% des parties (822), 55% de victoires
+- [[Malphite Top]] : acheté dans 34% des parties (732), 53% de victoires
+- [[Nasus Top]] : acheté dans 54% des parties (716), 54% de victoires
+- [[Blitzcrank Support]] : acheté dans 29% des parties (641), 52% de victoires
+- [[Ezreal ADC]] : acheté dans 8% des parties (492), 50% de victoires
+- [[Taric Support]] : acheté dans 24% des parties (234), 54% de victoires
+- [[Nautilus Support]] : acheté dans 6% des parties (217), 49% de victoires
+- [[Ornn Top]] : acheté dans 16% des parties (171), 60% de victoires
+- [[Jarvan IV Jungle]] : acheté dans 6% des parties (164), 50% de victoires
+- [[Leona Support]] : acheté dans 7% des parties (159), 59% de victoires
+- [[Nasus Mid]] : acheté dans 46% des parties (129), 55% de victoires
+- [[Braum Support]] : acheté dans 10% des parties (123), 59% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Malphite Top]] si ≥ 3 AD (94 parties)
-- [[Blitzcrank Support]] si ≥ 3 AD (54 parties)
-- [[Blitzcrank Support]] si ≥ 2 assassins (44 parties)
-- [[Udyr Top]] si ≥ 2 assassins (9 parties)
-- [[Nasus Top]] si ≥ 3 heavy CC (8 parties)
-- [[Nasus Mid]] si ≥ 3 AD (19 parties)
-- [[Neeko Support]] si ≥ 3 AD (23 parties)
-- [[Neeko Support]] si ≥ 2 assassins (21 parties)
-- [[Ornn Top]] si ≥ 3 heavy CC (8 parties)
+- [[Malphite Top]] si ≥ 3 AD (430 parties)
+- [[Malphite Support]] si ≥ 3 AD (50 parties)
+- [[Malphite Support]] si ≥ 2 healers (22 parties)
+- [[Malphite Mid]] si ≥ 3 AD (28 parties)
+- [[Malphite Jungle]] si ≥ 3 AD (48 parties)
+- [[Trundle Jungle]] si ≥ 2 healers (17 parties)
+- [[Nasus Support]] si ≥ 2 assassins (10 parties)
+- [[Sejuani Jungle]] si ≥ 3 AD (66 parties)
+- [[Sejuani Top]] si ≥ 2 assassins (22 parties)
+- [[Nunu & Willump Jungle]] si ≥ 3 AD (61 parties)
+- [[Fiddlesticks Top]] si ≥ 2 assassins (19 parties)

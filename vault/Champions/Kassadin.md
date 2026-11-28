@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Assassin]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 308 apparitions : **92% de dégâts magiques**, soins 183/min, contrôle 0.2 s/min, encaisse 1722/min.
+Mesuré sur 1379 apparitions : **92% de dégâts magiques**, soins 193/min, contrôle 0.2 s/min, encaisse 1772/min.
 Profils : [[Profil AP]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -95,10 +95,10 @@ Each subsequent use of this Ability within the next {{ rstackduration }} seconds
 - Valeurs : `BaseCD` 5 / 3.5 / 2 · `RBaseCost` 40 · `RBaseDamage` 80 / 95 / 110 · `StackDamage` 35 / 45 / 55 · `APRatio` 0.5 · `APStackRatio` 0.07 · `RStackDuration` 15 · `MaxStacks` 4 · `RManaRatio` 2 · `RStackManaRatio` 1 · `RiftWalkBaseDamage` 70 / 90 / 110 · `CastRange` 500
 
 ## Builds observés (haut niveau)
-Source : 242 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1102 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Kassadin Mid]] : 230 parties · 54% de victoires · 1er objet [[Malignance]]
-- [[Kassadin Top]] : 12 parties · 50% de victoires · 1er objet [[Rod of Ages]] ⚠️ petit échantillon
+- [[Kassadin Mid]] : 1041 parties · 50% de victoires · 1er objet [[Rod of Ages]]
+- [[Kassadin Top]] : 61 parties · 46% de victoires · 1er objet [[Rod of Ages]]
 
 ## Conseils
 **Avec :**

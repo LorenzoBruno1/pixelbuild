@@ -16,7 +16,7 @@ difficulty: 2
 Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 561 apparitions : **0% de dégâts magiques**, soins 304/min, contrôle 0.8 s/min, encaisse 2149/min.
+Mesuré sur 4263 apparitions : **0% de dégâts magiques**, soins 311/min, contrôle 0.8 s/min, encaisse 2317/min.
 Profils : [[Profil AD]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -97,11 +97,13 @@ If this kills the target, Darius may Recast this Ability once within {{ rrecastd
 - Valeurs : `RBaseDamage` 125 / 250 / 375 · `RDamagePercentPerHemoStack` 0.2 · `RRecastDuration` 20
 
 ## Builds observés (haut niveau)
-Source : 390 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2636 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Darius Top]] : 332 parties · 49% de victoires · 1er objet [[Youmuu's Ghostblade]]
-- [[Darius Jungle]] : 48 parties · 50% de victoires · 1er objet [[Youmuu's Ghostblade]]
-- [[Darius ADC]] : 10 parties · 20% de victoires · 1er objet [[Youmuu's Ghostblade]] ⚠️ petit échantillon
+- [[Darius Top]] : 2273 parties · 48% de victoires · 1er objet [[Youmuu's Ghostblade]]
+- [[Darius Jungle]] : 285 parties · 55% de victoires · 1er objet [[Youmuu's Ghostblade]]
+- [[Darius Mid]] : 33 parties · 42% de victoires · 1er objet [[Youmuu's Ghostblade]]
+- [[Darius Support]] : 31 parties · 36% de victoires · 1er objet [[Youmuu's Ghostblade]]
+- [[Darius ADC]] : 14 parties · 29% de victoires · 1er objet [[Youmuu's Ghostblade]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

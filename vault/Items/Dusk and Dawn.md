@@ -21,21 +21,22 @@ After using an Ability, your next Attack deals  bonus magic damage and heals you
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Ekko Mid]] : acheté dans 88% des parties (330), 57% de victoires
-- [[Ekko Jungle]] : acheté dans 92% des parties (173), 49% de victoires
-- [[Diana Jungle]] : acheté dans 72% des parties (118), 52% de victoires
-- [[Gwen Top]] : acheté dans 73% des parties (118), 48% de victoires
-- [[Mordekaiser Top]] : acheté dans 48% des parties (107), 57% de victoires
-- [[Kayle Top]] : acheté dans 73% des parties (98), 55% de victoires
-- [[Volibear Top]] : acheté dans 35% des parties (85), 51% de victoires
-- [[Shen Top]] : acheté dans 43% des parties (82), 51% de victoires
-- [[Kog'Maw ADC]] : acheté dans 39% des parties (70), 49% de victoires
-- [[Kayle Mid]] : acheté dans 83% des parties (69), 61% de victoires
-- [[Tahm Kench Support]] : acheté dans 37% des parties (64), 53% de victoires
-- [[Shyvana Jungle]] : acheté dans 34% des parties (53), 38% de victoires
+- [[Ekko Mid]] : acheté dans 78% des parties (1124), 53% de victoires
+- [[Ekko Jungle]] : acheté dans 82% des parties (1052), 53% de victoires
+- [[Volibear Top]] : acheté dans 48% des parties (589), 53% de victoires
+- [[Diana Jungle]] : acheté dans 62% des parties (589), 54% de victoires
+- [[Gwen Top]] : acheté dans 71% des parties (580), 52% de victoires
+- [[Kayle Top]] : acheté dans 60% des parties (479), 59% de victoires
+- [[Jax Top]] : acheté dans 20% des parties (435), 53% de victoires
+- [[Mordekaiser Top]] : acheté dans 19% des parties (335), 56% de victoires
+- [[Shyvana Jungle]] : acheté dans 30% des parties (320), 46% de victoires
+- [[Shen Top]] : acheté dans 37% des parties (309), 52% de victoires
+- [[Tahm Kench Top]] : acheté dans 52% des parties (279), 46% de victoires
+- [[Kayle Mid]] : acheté dans 76% des parties (196), 60% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Malphite Jungle]] si ≥ 2 tanks (8 parties)
-- [[Volibear Jungle]] si ≥ 2 assassins (8 parties)
-- [[Azir Mid]] si ≥ 2 assassins (18 parties)
-- [[Azir Mid]] si ≥ 3 AP (14 parties)
+- [[Shyvana Top]] si ≥ 3 AP (8 parties)
+- [[Tahm Kench Mid]] si ≥ 3 AP (8 parties)
+- [[Elise Top]] si ≥ 3 AD (13 parties)
+- [[Varus Mid]] si ≥ 3 AD (20 parties)
+- [[Jax Jungle]] si ≥ 3 heavy CC (13 parties)

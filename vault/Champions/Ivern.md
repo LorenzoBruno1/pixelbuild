@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Support]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 304 apparitions : **70% de dégâts magiques**, soins 195/min, contrôle 1.8 s/min, encaisse 1042/min.
+Mesuré sur 1120 apparitions : **70% de dégâts magiques**, soins 243/min, contrôle 1.8 s/min, encaisse 996/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -107,11 +107,11 @@ Recast: Instruct Daisy to Attack or move.{{ spellmodifierdescriptionappend }}
 - Valeurs : `SpawnBuffDuration` 5 · `MSOnSpawn` 40 · `DROnSpawn` 25 · `DaisyAS` 30 / 45 / 60 · `DaisyAD` 70 / 100 / 130 · `DaisyAoeDR` 25 · `DaisyDuration` 45 · `ShockwaveBaseDamage` 90 / 140 / 190 · `ShockwaveCCDuration` 1 · `ShockwaveCD` 3
 
 ## Builds observés (haut niveau)
-Source : 248 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 997 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Ivern Jungle]] : 174 parties · 55% de victoires · 1er objet [[Malignance]]
-- [[Ivern Top]] : 61 parties · 46% de victoires · 1er objet [[Nashor's Tooth]]
-- [[Ivern Support]] : 13 parties · 54% de victoires · 1er objet [[Ardent Censer]] ⚠️ petit échantillon
+- [[Ivern Jungle]] : 809 parties · 55% de victoires · 1er objet [[Malignance]]
+- [[Ivern Top]] : 103 parties · 45% de victoires · 1er objet [[Malignance]]
+- [[Ivern Support]] : 85 parties · 53% de victoires · 1er objet [[Moonstone Renewer]]
 
 ## Conseils
 **Avec :**

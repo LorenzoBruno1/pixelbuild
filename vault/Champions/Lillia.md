@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Fighter]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 329 apparitions : **95% de dégâts magiques**, soins 653/min, contrôle 1.0 s/min, encaisse 1968/min.
+Mesuré sur 1731 apparitions : **95% de dégâts magiques**, soins 647/min, contrôle 1.0 s/min, encaisse 1993/min.
 Profils : [[Profil AP]] · [[Profil Healer]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -98,9 +98,10 @@ When awakened by damage, they take an additional {{ totaldamage }} magic damage.
 - Valeurs : `DrowsyDuration` 1.5 · `SleepDuration` 2.5 / 2.75 / 3 · `ImpactDamage` 25 · `BreakDamageBase` 100 / 150 / 200 · `InitialSlow` -0.1
 
 ## Builds observés (haut niveau)
-Source : 232 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1229 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Lillia Jungle]] : 232 parties · 46% de victoires · 1er objet [[Liandry's Torment]]
+- [[Lillia Jungle]] : 1200 parties · 51% de victoires · 1er objet [[Liandry's Torment]]
+- [[Lillia Top]] : 29 parties · 34% de victoires · 1er objet [[Liandry's Torment]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

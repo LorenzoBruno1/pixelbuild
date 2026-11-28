@@ -17,27 +17,29 @@ tags: [CriticalStrike, Damage]
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Jhin ADC]] : acheté dans 52% des parties (631), 52% de victoires
-- [[Yunara ADC]] : acheté dans 57% des parties (509), 56% de victoires
-- [[Caitlyn ADC]] : acheté dans 84% des parties (413), 52% de victoires
-- [[Zeri ADC]] : acheté dans 65% des parties (346), 61% de victoires
-- [[Tristana ADC]] : acheté dans 72% des parties (328), 57% de victoires
-- [[Xayah ADC]] : acheté dans 62% des parties (327), 62% de victoires
-- [[Yone Mid]] : acheté dans 59% des parties (323), 55% de victoires
-- [[Corki ADC]] : acheté dans 51% des parties (305), 57% de victoires
-- [[Aphelios ADC]] : acheté dans 73% des parties (295), 58% de victoires
-- [[Lucian ADC]] : acheté dans 61% des parties (294), 53% de victoires
-- [[Jinx ADC]] : acheté dans 62% des parties (257), 59% de victoires
-- [[Sivir ADC]] : acheté dans 71% des parties (188), 54% de victoires
+- [[Caitlyn ADC]] : acheté dans 84% des parties (4051), 52% de victoires
+- [[Jhin ADC]] : acheté dans 63% des parties (4009), 54% de victoires
+- [[Jinx ADC]] : acheté dans 63% des parties (2327), 58% de victoires
+- [[Miss Fortune ADC]] : acheté dans 64% des parties (2092), 57% de victoires
+- [[Yunara ADC]] : acheté dans 60% des parties (1973), 57% de victoires
+- [[Tristana ADC]] : acheté dans 72% des parties (1782), 56% de victoires
+- [[Lucian ADC]] : acheté dans 61% des parties (1673), 55% de victoires
+- [[Yone Mid]] : acheté dans 54% des parties (1510), 57% de victoires
+- [[Xayah ADC]] : acheté dans 64% des parties (1491), 60% de victoires
+- [[Yasuo Mid]] : acheté dans 46% des parties (1427), 55% de victoires
+- [[Aphelios ADC]] : acheté dans 76% des parties (1281), 53% de victoires
+- [[Ashe ADC]] : acheté dans 52% des parties (1143), 53% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Yone ADC]] si ≥ 3 AD (8 parties)
-- [[Kindred Jungle]] si ≥ 2 assassins (45 parties)
-- [[Vayne ADC]] si ≥ 3 AP (13 parties)
-- [[Vayne Jungle]] si ≥ 3 AP (9 parties)
-- [[Tristana Top]] si ≥ 2 assassins (10 parties)
-- [[Tristana Top]] si ≥ 3 AD (10 parties)
-- [[Corki Top]] si ≥ 2 assassins (8 parties)
-- [[Quinn Top]] si ≥ 3 AD (8 parties)
-- [[Quinn Jungle]] si ≥ 3 AP (10 parties)
-- [[Quinn Jungle]] si ≥ 2 assassins (8 parties)
+- [[Jhin Top]] si ≥ 2 assassins (13 parties)
+- [[Caitlyn Top]] si ≥ 3 AP (14 parties)
+- [[Yone Jungle]] si ≥ 3 AP (9 parties)
+- [[Twitch Support]] si ≥ 3 AD (26 parties)
+- [[Twitch Support]] si ≥ 2 tanks (20 parties)
+- [[Master Yi Jungle]] si ≥ 2 assassins (194 parties)
+- [[Graves Top]] si ≥ 3 AD (9 parties)
+- [[Vayne Jungle]] si ≥ 3 AP (13 parties)
+- [[Corki Top]] si ≥ 3 AP (22 parties)
+- [[Ashe Top]] si ≥ 3 AD (9 parties)
+- [[Smolder Top]] si ≥ 3 AD (23 parties)
+- [[Miss Fortune Mid]] si ≥ 3 AD (14 parties)

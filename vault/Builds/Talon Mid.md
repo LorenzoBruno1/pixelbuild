@@ -2,55 +2,60 @@
 type: build
 champion: "Talon"
 role: Mid
-games: 108
-winrate: 0.611
+games: 529
+winrate: 0.558
 patch: "16.23"
 ---
 # Talon Mid
 
 Champion : [[Talon]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**108 parties Maître+ · 61% de victoires · 2% des parties**
+**529 parties Maître+ · 56% de victoires · 2% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Umbral Glaive]] | 35 | 32% | 63% |
-| 1er objet : [[Profane Hydra]] | 20 | 18% | 65% |
-| 1er objet : [[Youmuu's Ghostblade]] | 20 | 18% | 65% |
-| Core : [[Profane Hydra]] → [[Youmuu's Ghostblade]] → [[Edge of Night]] | 3 | 3% | 67% |
-| Core : [[Profane Hydra]] → [[Black Cleaver]] → [[Serpent's Fang]] | 3 | 3% | 67% |
-| Core : [[Umbral Glaive]] → [[Edge of Night]] → [[Serpent's Fang]] | 3 | 3% | 33% |
-| Bottes : [[Ionian Boots of Lucidity]] | 54 | 50% | 59% |
-| Bottes : [[Boots of Swiftness]] | 19 | 18% | 63% |
-| Bottes : [[Mercury's Treads]] | 19 | 18% | 68% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 57 | 53% | 61% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 28 | 26% | 61% |
-| Sorts : [[Flash]] + [[Ignite]] | 103 | 95% | 62% |
-| Sorts : [[Cleanse]] + [[Flash]] | 4 | 4% | 50% |
-| Compétences : W>Q>E (WQEWWRWQWQRQQE) | 105 | 97% | 62% |
-| Compétences : Q>W>E (WQQEQRQWQWRWWEERE) | 3 | 3% | 33% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Sudden Impact]] · [[Treasure Hunter]] · Adaptive Force, Adaptive Force, Health | 19 | 18% | 74% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Last Stand]] / [[Sudden Impact]] · [[Treasure Hunter]] · Adaptive Force, Adaptive Force, Health | 6 | 6% | 67% |
+| 1er objet : [[Youmuu's Ghostblade]] | 146 | 28% | 56% |
+| 1er objet : [[Umbral Glaive]] | 116 | 22% | 50% |
+| 1er objet : [[Hubris]] | 84 | 16% | 63% |
+| Core : [[Youmuu's Ghostblade]] → [[Edge of Night]] → [[Voltaic Cyclosword]] | 16 | 3% | 62% |
+| Core : [[Hubris]] → [[Black Cleaver]] → [[Death's Dance]] | 14 | 3% | 79% |
+| Core : [[Eclipse]] → [[Black Cleaver]] → [[Death's Dance]] | 12 | 2% | 58% |
+| Bottes : [[Ionian Boots of Lucidity]] | 227 | 43% | 55% |
+| Bottes : [[Mercury's Treads]] | 135 | 26% | 56% |
+| Bottes : [[Boots of Swiftness]] | 93 | 18% | 57% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] | 235 | 44% | 55% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 146 | 28% | 56% |
+| Sorts : [[Flash]] + [[Ignite]] | 518 | 98% | 56% |
+| Sorts : [[Cleanse]] + [[Flash]] | 5 | 1% | 40% |
+| Compétences : W>Q>E (WQEWWRWQWQRQQEER) | 515 | 97% | 56% |
+| Compétences : Q>W>E (WQQEQRWQQWRWWEER) | 10 | 2% | 40% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Sudden Impact]] · [[Treasure Hunter]] · Adaptive Force, Adaptive Force, Health | 92 | 17% | 61% |
+| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Absolute Focus]] · [[Scorch]] · Adaptive Force, Adaptive Force, Health | 79 | 15% | 40% |
 
-**Objets les plus achetés** : [[Umbral Glaive]] 39% (60% V) · [[Youmuu's Ghostblade]] 37% (60% V) · [[Voltaic Cyclosword]] 36% (59% V) · [[Edge of Night]] 29% (61% V) · [[Serpent's Fang]] 25% (59% V) · [[Profane Hydra]] 24% (65% V) · [[Black Cleaver]] 20% (59% V) · [[Serylda's Grudge]] 17% (67% V) · [[Lord Dominik's Regards]] 12% (54% V) · [[Hubris]] 12% (69% V) · [[Eclipse]] 9% (50% V) · [[Bastionbreaker]] 8% (56% V)
+**Objets les plus achetés** : [[Youmuu's Ghostblade]] 45% (57% V) · [[Voltaic Cyclosword]] 43% (56% V) · [[Umbral Glaive]] 30% (53% V) · [[Edge of Night]] 25% (65% V) · [[Black Cleaver]] 24% (54% V) · [[Serpent's Fang]] 23% (56% V) · [[Profane Hydra]] 18% (58% V) · [[Hubris]] 18% (61% V) · [[Eclipse]] 16% (49% V) · [[Serylda's Grudge]] 15% (69% V) · [[Death's Dance]] 13% (64% V) · [[Bastionbreaker]] 12% (56% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Hubris]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 78% V, ×2.5 plus souvent, **acheté en 1er**
-- [[Serylda's Grudge]] si ≥ 2 assassins ennemis : vs burst, 13 parties, 69% V, ×2.1 plus souvent
-- [[Lord Dominik's Regards]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 50% V, ×1.9 plus souvent
-- [[Serylda's Grudge]] si ≥ 3 AD ennemis : vs physical damage, 11 parties, 73% V, ×1.8 plus souvent
-- [[Lord Dominik's Regards]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 62% V, ×1.8 plus souvent
-- [[Serpent's Fang]] si ≥ 3 AD ennemis : vs physical damage, 16 parties, 75% V, ×1.6 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 15 parties, 67% V
-- [[Boots of Swiftness]] si ≥ 2 healers ennemis : Anti-heal, 8 parties, 50% V
+- [[Death's Dance]] si ≥ 2 assassins ennemis : vs burst, 43 parties, 65% V, ×1.7 plus souvent
+- [[Black Cleaver]] si ≥ 3 heavy CC ennemis : vs crowd control, 14 parties, 57% V, ×1.7 plus souvent
+- [[Death's Dance]] si ≥ 3 AD ennemis : vs physical damage, 36 parties, 61% V, ×1.6 plus souvent
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 79 parties, 57% V
+- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 15 parties, 60% V
+- [[Boots of Swiftness]] si ≥ 2 healers ennemis : Anti-heal, 38 parties, 53% V
 
-**Face à (même poste)** : [[Locke]] 50% (8) · [[Akali]] 71% (7) · [[Ahri]] 33% (6) · [[Zed]] 60% (5) · [[Syndra]] 80% (5)
+**Face à (même poste)** : [[Ahri]] 60% (25) · [[Zed]] 58% (24) · [[Akali]] 65% (23) · [[Yasuo]] 55% (22) · [[Sylas]] 43% (21) · [[Katarina]] 55% (20) · [[Viktor]] 70% (20) · [[Locke]] 53% (19) · [[Yone]] 44% (18) · [[Syndra]] 72% (18)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Ahri]] : devant → [[Voltaic Cyclosword]] (5/10)
+- vs [[Akali]] : devant → [[Black Cleaver]] (6/12)
+- vs [[Yasuo]] : devant → [[Serpent's Fang]] (3/10)
+- vs [[Sylas]] : devant → [[Black Cleaver]] (3/10)
+- vs [[Viktor]] : devant → [[Bastionbreaker]] (3/9)
+- vs [[Yone]] : devant → [[Black Cleaver]] (3/7)
+- vs [[Syndra]] : devant → [[Voltaic Cyclosword]] (4/7)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 35 | [[Voltaic Cyclosword]] 26% · [[Black Cleaver]] 17% | [[Edge of Night]] 26% · [[Serpent's Fang]] 16% |
-| À égalité | 36 | [[Voltaic Cyclosword]] 25% · [[Youmuu's Ghostblade]] 19% | [[Edge of Night]] 30% · [[Serylda's Grudge]] 17% |
-| Derrière | 21 | [[Voltaic Cyclosword]] 29% · [[Serpent's Fang]] 19% | [[Edge of Night]] 27% · [[Serylda's Grudge]] 20% |
-- [[Serpent's Fang]] en 3e objet : 16% quand devant, 0% quand derrière → plutôt **devant**
-- [[Serpent's Fang]] en 2e objet : 9% quand devant, 19% quand derrière → plutôt **derrière**
+| Devant | 184 | [[Voltaic Cyclosword]] 29% · [[Black Cleaver]] 23% | [[Edge of Night]] 17% · [[Death's Dance]] 13% |
+| À égalité | 201 | [[Voltaic Cyclosword]] 30% · [[Black Cleaver]] 16% | [[Edge of Night]] 19% · [[Serpent's Fang]] 11% |
+| Derrière | 94 | [[Voltaic Cyclosword]] 29% · [[Black Cleaver]] 21% | [[Edge of Night]] 18% · [[Serpent's Fang]] 13% |

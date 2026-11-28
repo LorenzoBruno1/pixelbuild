@@ -21,25 +21,22 @@ Dealing magic or true damage to champions grants Move Speed for 4 seconds.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Syndra Mid]] : acheté dans 18% des parties (126), 49% de victoires
-- [[Mel ADC]] : acheté dans 53% des parties (63), 60% de victoires
-- [[Ahri Mid]] : acheté dans 8% des parties (43), 58% de victoires
-- [[Ivern Jungle]] : acheté dans 23% des parties (40), 65% de victoires
-- [[Syndra ADC]] : acheté dans 34% des parties (31), 39% de victoires
-- [[Taliyah Mid]] : acheté dans 10% des parties (30), 63% de victoires
-- [[Gragas Top]] : acheté dans 14% des parties (28), 61% de victoires
-- [[Vladimir Mid]] : acheté dans 13% des parties (23), 56% de victoires
-- [[Vladimir Top]] : acheté dans 21% des parties (17), 53% de victoires
-- [[Mel Mid]] : acheté dans 19% des parties (16), 50% de victoires
-- [[Viktor Mid]] : acheté dans 3% des parties (13), 69% de victoires
-- [[Veigar Mid]] : acheté dans 8% des parties (11), 55% de victoires
+- [[Syndra Mid]] : acheté dans 12% des parties (297), 50% de victoires
+- [[Vladimir Mid]] : acheté dans 20% des parties (229), 52% de victoires
+- [[Ahri Mid]] : acheté dans 6% des parties (169), 48% de victoires
+- [[Gragas Top]] : acheté dans 17% des parties (152), 49% de victoires
+- [[Mel ADC]] : acheté dans 31% des parties (105), 63% de victoires
+- [[Vladimir Top]] : acheté dans 29% des parties (100), 51% de victoires
+- [[Lillia Jungle]] : acheté dans 6% des parties (72), 51% de victoires
+- [[Taliyah Mid]] : acheté dans 8% des parties (68), 66% de victoires
+- [[Zilean Support]] : acheté dans 6% des parties (58), 62% de victoires
+- [[Sylas Mid]] : acheté dans 2% des parties (51), 49% de victoires
+- [[Syndra ADC]] : acheté dans 17% des parties (46), 46% de victoires
+- [[Mel Mid]] : acheté dans 6% des parties (44), 55% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Vladimir Mid]] si ≥ 3 AD (14 parties)
-- [[Vladimir Mid]] si ≥ 2 tanks (14 parties)
-- [[Vladimir Mid]] si ≥ 2 assassins (15 parties)
-- [[Mel Mid]] si ≥ 3 AD (11 parties)
-- [[Mel Mid]] si ≥ 2 healers (8 parties)
-- [[Ivern Jungle]] si ≥ 2 healers (16 parties)
-- [[Zoe Top]] si ≥ 2 assassins (8 parties)
-- [[Gragas Top]] si ≥ 2 healers (11 parties)
+- [[Syndra ADC]] si ≥ 2 assassins (31 parties)
+- [[Zoe Top]] si ≥ 3 AD (12 parties)
+- [[Zilean Mid]] si ≥ 3 AP (15 parties)
+- [[Zilean Top]] si ≥ 3 AP (10 parties)
+- [[Zilean Top]] si ≥ 2 tanks (10 parties)

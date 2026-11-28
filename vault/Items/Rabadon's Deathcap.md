@@ -18,36 +18,39 @@ Increases your total Ability Power by 30%.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Syndra Mid]] : acheté dans 24% des parties (174), 48% de victoires
-- [[Ekko Mid]] : acheté dans 43% des parties (162), 64% de victoires
-- [[Locke Mid]] : acheté dans 26% des parties (150), 58% de victoires
-- [[Evelynn Jungle]] : acheté dans 50% des parties (116), 53% de victoires
-- [[Ahri Mid]] : acheté dans 18% des parties (97), 53% de victoires
-- [[Vladimir Mid]] : acheté dans 51% des parties (94), 54% de victoires
-- [[Aurora Mid]] : acheté dans 35% des parties (91), 59% de victoires
-- [[Orianna Mid]] : acheté dans 23% des parties (91), 50% de victoires
-- [[Ekko Jungle]] : acheté dans 48% des parties (90), 60% de victoires
-- [[LeBlanc Mid]] : acheté dans 24% des parties (74), 50% de victoires
-- [[Akali Mid]] : acheté dans 14% des parties (71), 54% de victoires
-- [[Veigar Mid]] : acheté dans 50% des parties (66), 61% de victoires
+- [[Syndra Mid]] : acheté dans 28% des parties (701), 52% de victoires
+- [[Vladimir Mid]] : acheté dans 60% des parties (696), 58% de victoires
+- [[Ahri Mid]] : acheté dans 22% des parties (678), 57% de victoires
+- [[Veigar Mid]] : acheté dans 48% des parties (642), 58% de victoires
+- [[Evelynn Jungle]] : acheté dans 54% des parties (603), 54% de victoires
+- [[Ekko Mid]] : acheté dans 38% des parties (547), 60% de victoires
+- [[Ekko Jungle]] : acheté dans 40% des parties (513), 64% de victoires
+- [[Locke Mid]] : acheté dans 24% des parties (487), 58% de victoires
+- [[Fizz Mid]] : acheté dans 25% des parties (476), 56% de victoires
+- [[LeBlanc Mid]] : acheté dans 22% des parties (406), 53% de victoires
+- [[Akali Mid]] : acheté dans 16% des parties (379), 53% de victoires
+- [[Lux Mid]] : acheté dans 24% des parties (374), 60% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[LeBlanc Mid]] si ≥ 3 heavy CC (13 parties)
-- [[Lux ADC]] si ≥ 3 AP (14 parties)
-- [[Diana Mid]] si ≥ 3 AP (12 parties)
-- [[Kassadin Mid]] si ≥ 2 assassins (21 parties)
-- [[Twitch ADC]] si ≥ 3 AP (16 parties)
-- [[Mel Mid]] si ≥ 2 assassins (10 parties)
-- [[Akali Mid]] si ≥ 2 healers (33 parties)
-- [[Elise Jungle]] si ≥ 2 tanks (31 parties)
-- [[Sylas Jungle]] si ≥ 2 assassins (33 parties)
-- [[Sylas Jungle]] si ≥ 2 healers (25 parties)
-- [[Karthus ADC]] si ≥ 2 assassins (23 parties)
-- [[Karthus Jungle]] si ≥ 3 AP (20 parties)
-- [[Locke Jungle]] si ≥ 2 assassins (9 parties)
-- [[Xerath ADC]] si ≥ 3 AD (13 parties)
-- [[Xerath Mid]] si ≥ 3 AD (31 parties)
-- [[Gwen Top]] si ≥ 3 heavy CC (8 parties)
-- [[Orianna Mid]] si ≥ 3 heavy CC (10 parties)
-- [[Vex Mid]] si ≥ 2 tanks (12 parties)
-- [[Vex Mid]] si ≥ 3 AP (13 parties)
+- [[Aurelion Sol Mid]] si ≥ 3 heavy CC (8 parties)
+- [[Kog'Maw Top]] si ≥ 3 AP (11 parties)
+- [[Volibear Mid]] si ≥ 3 AD (9 parties)
+- [[Diana Jungle]] si ≥ 3 heavy CC (14 parties)
+- [[Diana Top]] si ≥ 3 AP (9 parties)
+- [[Kassadin Mid]] si ≥ 3 heavy CC (18 parties)
+- [[Twitch Mid]] si ≥ 2 healers (13 parties)
+- [[Twitch Support]] si ≥ 3 AP (8 parties)
+- [[Karthus Mid]] si ≥ 3 AP (14 parties)
+- [[Heimerdinger ADC]] si ≥ 2 healers (15 parties)
+- [[Rumble Mid]] si ≥ 2 tanks (8 parties)
+- [[Locke ADC]] si ≥ 3 AD (8 parties)
+- [[Xerath ADC]] si ≥ 3 heavy CC (9 parties)
+- [[Azir Top]] si ≥ 2 healers (12 parties)
+- [[Zoe Mid]] si ≥ 3 heavy CC (12 parties)
+- [[Taliyah ADC]] si ≥ 2 assassins (19 parties)
+- [[Malzahar ADC]] si ≥ 3 AD (8 parties)
+- [[Gragas Jungle]] si ≥ 3 heavy CC (8 parties)
+- [[Lissandra Top]] si ≥ 3 AP (10 parties)
+- [[Ziggs Mid]] si ≥ 3 AP (48 parties)
+- [[Gwen Top]] si ≥ 3 heavy CC (24 parties)
+- [[Gwen Mid]] si ≥ 3 AP (24 parties)

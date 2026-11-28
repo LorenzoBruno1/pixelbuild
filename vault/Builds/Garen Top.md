@@ -2,48 +2,61 @@
 type: build
 champion: "Garen"
 role: Top
-games: 238
-winrate: 0.542
+games: 2005
+winrate: 0.517
 patch: "16.23"
 ---
 # Garen Top
 
 Champion : [[Garen]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**238 parties Maître+ · 54% de victoires · 4% des parties**
+**2005 parties Maître+ · 52% de victoires · 6% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Stridebreaker]] | 224 | 94% | 55% |
-| 1er objet : [[Trinity Force]] | 4 | 2% | 50% |
-| 1er objet : [[Serpent's Fang]] | 2 | 1% | 100% |
-| Core : [[Stridebreaker]] → [[Mortal Reminder]] → [[Phantom Dancer]] | 29 | 12% | 66% |
-| Core : [[Stridebreaker]] → [[Phantom Dancer]] → [[Youmuu's Ghostblade]] | 15 | 6% | 60% |
-| Core : [[Stridebreaker]] → [[Mortal Reminder]] → [[Youmuu's Ghostblade]] | 9 | 4% | 78% |
-| Bottes : [[Berserker's Greaves]] | 152 | 64% | 53% |
-| Bottes : [[Boots of Swiftness]] | 60 | 25% | 62% |
-| Bottes : [[Plated Steelcaps]] | 15 | 6% | 47% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] | 51 | 21% | 49% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] + [[Stealth Ward]] | 47 | 20% | 49% |
-| Sorts : [[Flash]] + [[Ignite]] | 209 | 88% | 53% |
-| Sorts : [[Flash]] + [[Ghost]] | 14 | 6% | 71% |
-| Compétences : E>Q>W (EQWEEREQEQRQQWWRWW) | 222 | 93% | 55% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 12 | 5% | 58% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Last Stand]] / [[Axiom Arcanist]] · [[Celerity]] · Adaptive Force, Adaptive Force, Health Scaling | 45 | 19% | 47% |
-| Runes : [[Stormraider's Surge]] · [[Axiom Arcanist]] · [[Celerity]] · [[Gathering Storm]] / [[Overgrowth]] · [[Second Wind]] · Adaptive Force, Adaptive Force, Health Scaling | 28 | 12% | 54% |
+| 1er objet : [[Stridebreaker]] | 1821 | 91% | 52% |
+| 1er objet : [[Phantom Dancer]] | 29 | 1% | 34% |
+| 1er objet : [[Black Cleaver]] | 24 | 1% | 58% |
+| Core : [[Stridebreaker]] → [[Mortal Reminder]] → [[Phantom Dancer]] | 384 | 19% | 56% |
+| Core : [[Stridebreaker]] → [[Infinity Edge]] → [[Phantom Dancer]] | 106 | 5% | 68% |
+| Core : [[Stridebreaker]] → [[Phantom Dancer]] → [[Youmuu's Ghostblade]] | 102 | 5% | 67% |
+| Bottes : [[Berserker's Greaves]] | 1197 | 60% | 54% |
+| Bottes : [[Boots of Swiftness]] | 313 | 16% | 54% |
+| Bottes : [[Plated Steelcaps]] | 306 | 15% | 44% |
+| Départ : [[Doran's Shield]] + [[Health Potion]] | 494 | 25% | 49% |
+| Départ : [[Doran's Shield]] + [[Health Potion]] + [[Stealth Ward]] | 474 | 24% | 49% |
+| Sorts : [[Flash]] + [[Ignite]] | 1762 | 88% | 52% |
+| Sorts : [[Flash]] + [[Teleport]] | 94 | 5% | 48% |
+| Compétences : E>Q>W (EQWEEREQEQRQQWWRWW) | 1786 | 89% | 52% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 179 | 9% | 50% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Last Stand]] / [[Axiom Arcanist]] · [[Celerity]] · Adaptive Force, Adaptive Force, Health Scaling | 621 | 31% | 52% |
+| Runes : [[Stormraider's Surge]] · [[Axiom Arcanist]] · [[Celerity]] · [[Gathering Storm]] / [[Overgrowth]] · [[Second Wind]] · Adaptive Force, Adaptive Force, Health Scaling | 361 | 18% | 54% |
 
-**Objets les plus achetés** : [[Stridebreaker]] 96% (54% V) · [[Phantom Dancer]] 43% (55% V) · [[Mortal Reminder]] 28% (59% V) · [[Youmuu's Ghostblade]] 26% (53% V) · [[Dead Man's Plate]] 14% (62% V) · [[Serpent's Fang]] 11% (50% V) · [[Black Cleaver]] 11% (65% V) · [[Lord Dominik's Regards]] 8% (42% V) · [[Death's Dance]] 7% (35% V) · [[Infinity Edge]] 7% (56% V) · [[Force of Nature]] 4% (50% V) · [[Spear of Shojin]] 4% (40% V)
+**Objets les plus achetés** : [[Stridebreaker]] 94% (52% V) · [[Phantom Dancer]] 57% (56% V) · [[Mortal Reminder]] 36% (54% V) · [[Dead Man's Plate]] 25% (56% V) · [[Youmuu's Ghostblade]] 19% (55% V) · [[Infinity Edge]] 12% (62% V) · [[Force of Nature]] 12% (50% V) · [[Black Cleaver]] 9% (53% V) · [[Sterak's Gage]] 7% (54% V) · [[Serpent's Fang]] 5% (49% V) · [[Spear of Shojin]] 5% (52% V) · [[Lord Dominik's Regards]] 5% (50% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Youmuu's Ghostblade]] si ≥ 3 heavy CC ennemis : vs crowd control, 8 parties, 25% V, ×1.8 plus souvent
-- [[Youmuu's Ghostblade]] si ≥ 3 AP ennemis : vs magic damage, 34 parties, 47% V, ×1.7 plus souvent
+- [[Force of Nature]] si ≥ 3 AP ennemis : vs magic damage, 134 parties, 51% V, ×2.2 plus souvent
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 108 parties, 50% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 205 parties, 45% V
 
-**Face à (même poste)** : [[Camille]] 29% (14) · [[K'Sante]] 55% (11) · [[Gangplank]] 44% (9) · [[Darius]] 67% (9) · [[Warwick]] 78% (9) · [[Malphite]] 44% (9) · [[Jax]] 62% (8) · [[Kled]] 29% (7) · [[Ambessa]] 43% (7) · [[Yone]] 50% (6)
+**Face à (même poste)** : [[Jax]] 50% (104) · [[Darius]] 53% (98) · [[Nasus]] 62% (68) · [[Yone]] 52% (67) · [[Sett]] 46% (61) · [[Mordekaiser]] 53% (57) · [[K'Sante]] 54% (57) · [[Teemo]] 43% (53) · [[Yasuo]] 55% (53) · [[Renekton]] 50% (52)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Jax]] : devant → [[Phantom Dancer]] (34/56) · derrière → [[Phantom Dancer]] (11/20)
+- vs [[Darius]] : devant → [[Phantom Dancer]] (13/23) · derrière → [[Phantom Dancer]] (11/32)
+- vs [[Nasus]] : devant → [[Phantom Dancer]] (18/36) · derrière → [[Mortal Reminder]] (6/15)
+- vs [[Yone]] : devant → [[Phantom Dancer]] (19/29) · derrière → [[Phantom Dancer]] (6/17)
+- vs [[Sett]] : devant → [[Phantom Dancer]] (10/19) · derrière → [[Phantom Dancer]] (14/22)
+- vs [[Mordekaiser]] : devant → [[Phantom Dancer]] (7/18) · derrière → [[Phantom Dancer]] (5/20)
+- vs [[K'Sante]] : devant → [[Phantom Dancer]] (12/21) · derrière → [[Phantom Dancer]] (5/12)
+- vs [[Teemo]] : devant → [[Phantom Dancer]] (11/20) · derrière → [[Phantom Dancer]] (5/13)
+- vs [[Yasuo]] : devant → [[Phantom Dancer]] (12/22) · derrière → [[Phantom Dancer]] (3/11)
+- vs [[Renekton]] : devant → [[Phantom Dancer]] (7/14) · derrière → [[Phantom Dancer]] (7/12)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 77 | [[Youmuu's Ghostblade]] 32% · [[Phantom Dancer]] 30% | [[Phantom Dancer]] 24% · [[Mortal Reminder]] 20% |
-| À égalité | 70 | [[Phantom Dancer]] 34% · [[Youmuu's Ghostblade]] 20% | [[Mortal Reminder]] 28% · [[Dead Man's Plate]] 23% |
-| Derrière | 52 | [[Phantom Dancer]] 38% · [[Youmuu's Ghostblade]] 14% | [[Phantom Dancer]] 27% · [[Mortal Reminder]] 23% |
-- [[Youmuu's Ghostblade]] en 2e objet : 32% quand devant, 14% quand derrière → plutôt **devant**
+| Devant | 726 | [[Phantom Dancer]] 53% · [[Youmuu's Ghostblade]] 15% | [[Mortal Reminder]] 23% · [[Phantom Dancer]] 20% |
+| À égalité | 539 | [[Phantom Dancer]] 40% · [[Mortal Reminder]] 17% | [[Mortal Reminder]] 29% · [[Dead Man's Plate]] 17% |
+| Derrière | 503 | [[Phantom Dancer]] 41% · [[Mortal Reminder]] 17% | [[Mortal Reminder]] 29% · [[Dead Man's Plate]] 19% |
+- [[Phantom Dancer]] en 2e objet : 53% quand devant, 41% quand derrière → plutôt **devant**

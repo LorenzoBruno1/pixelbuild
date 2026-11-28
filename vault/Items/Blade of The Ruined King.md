@@ -23,33 +23,34 @@ Attacking a champion 3 times Slows them by 30% for 1 second.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Irelia Top]] : acheté dans 100% des parties (382), 50% de victoires
-- [[Yone Top]] : acheté dans 52% des parties (232), 54% de victoires
-- [[Irelia Mid]] : acheté dans 97% des parties (153), 51% de victoires
-- [[Yone Mid]] : acheté dans 25% des parties (135), 48% de victoires
-- [[Bel'Veth Jungle]] : acheté dans 55% des parties (113), 60% de victoires
-- [[Master Yi Jungle]] : acheté dans 20% des parties (61), 54% de victoires
-- [[Yasuo Top]] : acheté dans 30% des parties (57), 58% de victoires
-- [[Warwick Top]] : acheté dans 33% des parties (52), 44% de victoires
-- [[Yasuo Mid]] : acheté dans 13% des parties (51), 51% de victoires
-- [[Katarina Mid]] : acheté dans 14% des parties (44), 32% de victoires
-- [[Jax Top]] : acheté dans 8% des parties (32), 56% de victoires
-- [[Briar Jungle]] : acheté dans 11% des parties (30), 47% de victoires
+- [[Yone Top]] : acheté dans 71% des parties (1826), 50% de victoires
+- [[Irelia Top]] : acheté dans 99% des parties (1436), 53% de victoires
+- [[Yone Mid]] : acheté dans 48% des parties (1337), 49% de victoires
+- [[Master Yi Jungle]] : acheté dans 40% des parties (1079), 53% de victoires
+- [[Yasuo Mid]] : acheté dans 34% des parties (1037), 50% de victoires
+- [[Irelia Mid]] : acheté dans 98% des parties (887), 51% de victoires
+- [[Warwick Jungle]] : acheté dans 72% des parties (740), 50% de victoires
+- [[Yasuo Top]] : acheté dans 47% des parties (645), 49% de victoires
+- [[Bel'Veth Jungle]] : acheté dans 58% des parties (594), 58% de victoires
+- [[Vayne ADC]] : acheté dans 48% des parties (526), 48% de victoires
+- [[Jax Top]] : acheté dans 23% des parties (501), 49% de victoires
+- [[Warwick Top]] : acheté dans 58% des parties (297), 48% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Kog'Maw ADC]] si ≥ 2 healers (9 parties)
-- [[Trundle Top]] si ≥ 3 AD (13 parties)
-- [[Trundle Top]] si ≥ 2 tanks (12 parties)
-- [[Trundle Top]] si ≥ 2 healers (9 parties)
-- [[Briar Jungle]] si ≥ 2 tanks (22 parties)
-- [[Master Yi Jungle]] si ≥ 2 tanks (40 parties)
-- [[Yasuo ADC]] si ≥ 2 tanks (11 parties)
-- [[Yasuo Mid]] si ≥ 3 heavy CC (9 parties)
-- [[Yasuo Mid]] si ≥ 2 tanks (34 parties)
-- [[Warwick Top]] si ≥ 3 heavy CC (10 parties)
-- [[Vayne ADC]] si ≥ 2 tanks (17 parties)
-- [[Vayne ADC]] si ≥ 2 healers (14 parties)
-- [[Vayne Top]] si ≥ 2 tanks (17 parties)
-- [[Vayne Top]] si ≥ 3 AD (14 parties)
-- [[Katarina Mid]] si ≥ 2 tanks (25 parties)
-- [[Katarina Mid]] si ≥ 3 AD (27 parties)
+- [[Kog'Maw ADC]] si ≥ 3 heavy CC (23 parties)
+- [[Kalista ADC]] si ≥ 3 heavy CC (15 parties)
+- [[Kalista Top]] si ≥ 2 tanks (26 parties)
+- [[Kalista Top]] si ≥ 2 healers (14 parties)
+- [[Trundle Top]] si ≥ 3 heavy CC (21 parties)
+- [[Trundle Jungle]] si ≥ 2 tanks (66 parties)
+- [[Trundle Jungle]] si ≥ 3 heavy CC (11 parties)
+- [[Trundle Support]] si ≥ 2 assassins (8 parties)
+- [[Viego Top]] si ≥ 3 AP (11 parties)
+- [[Udyr Jungle]] si ≥ 3 heavy CC (8 parties)
+- [[Yone ADC]] si ≥ 2 tanks (15 parties)
+- [[Yone ADC]] si ≥ 2 assassins (12 parties)
+- [[Master Yi Support]] si ≥ 3 AP (27 parties)
+- [[Twisted Fate Top]] si ≥ 2 tanks (10 parties)
+- [[Varus ADC]] si ≥ 3 heavy CC (15 parties)
+- [[Tryndamere Mid]] si ≥ 2 tanks (13 parties)
+- [[Ashe Mid]] si ≥ 2 tanks (8 parties)

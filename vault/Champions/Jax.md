@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 622 apparitions : **46% de dégâts magiques**, soins 214/min, contrôle 0.6 s/min, encaisse 1935/min.
+Mesuré sur 4302 apparitions : **44% de dégâts magiques**, soins 257/min, contrôle 0.7 s/min, encaisse 2039/min.
 Profils : -
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -98,11 +98,12 @@ Active: Jax slams his lantern down, dealing {{ swingdamagetotal }} magic damage 
 - Valeurs : `Duration` 8 · `PassiveBaseDamage` 75 / 130 / 185 · `PassiveFallOffTime` 2.5 · `BaseResists` 45 / 60 / 75 · `ResistsPerExtraTarget` 20 / 25 / 30 · `MRMult` 0.6 · `SwingDamageBase` 100 / 175 / 250 · `AoESize` 375 · `StructureMod` 0.5
 
 ## Builds observés (haut niveau)
-Source : 450 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2740 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Jax Top]] : 406 parties · 54% de victoires · 1er objet [[Trinity Force]]
-- [[Jax Jungle]] : 31 parties · 32% de victoires · 1er objet [[Trinity Force]]
-- [[Jax Mid]] : 13 parties · 46% de victoires · 1er objet [[Trinity Force]] ⚠️ petit échantillon
+- [[Jax Top]] : 2188 parties · 51% de victoires · 1er objet [[Trinity Force]]
+- [[Jax Jungle]] : 458 parties · 52% de victoires · 1er objet [[Trinity Force]]
+- [[Jax Mid]] : 54 parties · 48% de victoires · 1er objet [[Trinity Force]]
+- [[Jax Support]] : 40 parties · 60% de victoires · 1er objet [[Trinity Force]]
 
 ## Conseils
 **Avec :**

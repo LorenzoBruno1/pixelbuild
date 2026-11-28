@@ -22,24 +22,20 @@ Deal physical damage around you.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Jarvan IV Jungle]] : acheté dans 50% des parties (286), 48% de victoires
-- [[Lee Sin Jungle]] : acheté dans 19% des parties (216), 45% de victoires
-- [[Rengar Jungle]] : acheté dans 58% des parties (180), 59% de victoires
-- [[Qiyana Mid]] : acheté dans 62% des parties (110), 53% de victoires
-- [[Ambessa Jungle]] : acheté dans 62% des parties (70), 50% de victoires
-- [[Qiyana Jungle]] : acheté dans 9% des parties (53), 57% de victoires
-- [[Nocturne Jungle]] : acheté dans 25% des parties (52), 48% de victoires
-- [[Ambessa Top]] : acheté dans 9% des parties (44), 43% de victoires
-- [[Quinn Top]] : acheté dans 60% des parties (41), 44% de victoires
-- [[Yorick Top]] : acheté dans 18% des parties (40), 48% de victoires
-- [[Quinn Jungle]] : acheté dans 58% des parties (31), 68% de victoires
-- [[Kha'Zix Jungle]] : acheté dans 7% des parties (28), 54% de victoires
+- [[Jarvan IV Jungle]] : acheté dans 51% des parties (1349), 50% de victoires
+- [[Lee Sin Jungle]] : acheté dans 22% des parties (1108), 47% de victoires
+- [[Rengar Jungle]] : acheté dans 61% des parties (719), 52% de victoires
+- [[Qiyana Mid]] : acheté dans 62% des parties (478), 50% de victoires
+- [[Nocturne Jungle]] : acheté dans 30% des parties (464), 50% de victoires
+- [[Quinn Jungle]] : acheté dans 62% des parties (357), 48% de victoires
+- [[Kled Top]] : acheté dans 28% des parties (263), 59% de victoires
+- [[Briar Jungle]] : acheté dans 19% des parties (237), 55% de victoires
+- [[Quinn Top]] : acheté dans 55% des parties (212), 49% de victoires
+- [[Qiyana Jungle]] : acheté dans 10% des parties (188), 45% de victoires
+- [[Ambessa Jungle]] : acheté dans 62% des parties (159), 48% de victoires
+- [[Tryndamere Top]] : acheté dans 10% des parties (103), 48% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Ambessa Mid]] si ≥ 3 AD (9 parties)
-- [[Ambessa Mid]] si ≥ 2 assassins (10 parties)
-- [[Yorick Top]] si ≥ 2 tanks (23 parties)
-- [[Yorick Top]] si ≥ 2 healers (17 parties)
-- [[Qiyana Jungle]] si ≥ 3 heavy CC (9 parties)
-- [[Qiyana Top]] si ≥ 2 tanks (11 parties)
-- [[Quinn Jungle]] si ≥ 3 AD (15 parties)
+- [[Rengar Top]] si ≥ 2 healers (9 parties)
+- [[Rengar Top]] si ≥ 2 assassins (10 parties)
+- [[Kled Mid]] si ≥ 3 AP (11 parties)

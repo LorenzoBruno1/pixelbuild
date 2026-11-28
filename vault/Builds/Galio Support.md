@@ -2,50 +2,48 @@
 type: build
 champion: "Galio"
 role: Support
-games: 81
-winrate: 0.432
+games: 374
+winrate: 0.497
 patch: "16.23"
 ---
 # Galio Support
 
 Champion : [[Galio]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**81 parties Maître+ · 43% de victoires · 1% des parties**
+**374 parties Maître+ · 50% de victoires · 1% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Locket of the Iron Solari]] | 54 | 67% | 43% |
-| 1er objet : [[Knight's Vow]] | 6 | 7% | 67% |
-| 1er objet : [[Zeke's Convergence]] | 5 | 6% | 0% |
-| Core : [[Locket of the Iron Solari]] → [[Knight's Vow]] → [[Imperial Mandate]] | 2 | 2% | 50% |
-| Core : [[Locket of the Iron Solari]] → [[Knight's Vow]] → [[Frozen Heart]] | 1 | 1% | 100% |
-| Core : [[Locket of the Iron Solari]] → [[Kaenic Rookern]] → [[Imperial Mandate]] | 1 | 1% | 0% |
-| Bottes : [[Plated Steelcaps]] | 34 | 42% | 41% |
-| Bottes : [[Mercury's Treads]] | 24 | 30% | 42% |
-| Bottes : [[Boots of Swiftness]] | 11 | 14% | 73% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Oracle Lens]] | 30 | 37% | 40% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 24 | 30% | 38% |
-| Sorts : [[Flash]] + [[Heal]] | 63 | 78% | 44% |
-| Sorts : [[Flash]] + [[Ignite]] | 14 | 17% | 36% |
-| Compétences : W>E>Q (WEQWWRWEWERE) | 58 | 72% | 43% |
-| Compétences : Q>W>E (QWEQQRQWQWR) | 7 | 9% | 43% |
-| Runes : [[Aftershock]] · [[Shield Bash]] · [[Bone Plating]] · [[Unflinching]] / [[Nimbus Cloak]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 20 | 25% | 30% |
-| Runes : [[Aftershock]] · [[Shield Bash]] · [[Bone Plating]] · [[Unflinching]] / [[Nimbus Cloak]] · [[Celerity]] · Adaptive Force, Move Speed, Health | 3 | 4% | 67% |
+| 1er objet : [[Locket of the Iron Solari]] | 217 | 58% | 50% |
+| 1er objet : [[Knight's Vow]] | 33 | 9% | 52% |
+| 1er objet : [[Imperial Mandate]] | 23 | 6% | 48% |
+| Core : [[Locket of the Iron Solari]] → [[Thornmail]] → [[Imperial Mandate]] | 7 | 2% | 57% |
+| Core : [[Locket of the Iron Solari]] → [[Knight's Vow]] → [[Imperial Mandate]] | 6 | 2% | 67% |
+| Core : [[Locket of the Iron Solari]] → [[Frozen Heart]] → [[Hollow Radiance]] | 5 | 1% | 60% |
+| Bottes : [[Plated Steelcaps]] | 160 | 43% | 49% |
+| Bottes : [[Mercury's Treads]] | 115 | 31% | 50% |
+| Bottes : [[Boots of Swiftness]] | 57 | 15% | 54% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 147 | 39% | 49% |
+| Départ : [[Health Potion]] + [[Health Potion]] | 87 | 23% | 55% |
+| Sorts : [[Flash]] + [[Ignite]] | 162 | 43% | 49% |
+| Sorts : [[Flash]] + [[Heal]] | 158 | 42% | 53% |
+| Compétences : W>E>Q (WEQWWRWEWEREE) | 245 | 66% | 50% |
+| Compétences : Q>W>E (QEWQQRQWQWRWWEE) | 50 | 13% | 48% |
+| Runes : [[Aftershock]] · [[Shield Bash]] · [[Bone Plating]] · [[Unflinching]] / [[Nimbus Cloak]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 120 | 32% | 52% |
+| Runes : [[Glacial Augment]] · [[Hextech Flashtraption]] · [[Biscuit Delivery]] · [[Cosmic Insight]] / [[Nimbus Cloak]] · [[Celerity]] · Ability Haste, Move Speed, Health Scaling | 25 | 7% | 52% |
 
-**Objets les plus achetés** : [[Locket of the Iron Solari]] 73% (42% V) · [[Imperial Mandate]] 27% (41% V) · [[Knight's Vow]] 26% (67% V) · [[Bandlepipes]] 10% (38% V) · [[Thornmail]] 9% (14% V) · [[Frozen Heart]] 7% (83% V) · [[Zeke's Convergence]] 7% (0% V) · [[Kaenic Rookern]] 5% (75% V) · [[Hextech Rocketbelt]] 5% (50% V) · [[Mikael's Blessing]] 4% (33% V) · [[Randuin's Omen]] 2% (0% V) · [[Shadowflame]] 2% (50% V)
+**Objets les plus achetés** : [[Locket of the Iron Solari]] 70% (52% V) · [[Imperial Mandate]] 25% (54% V) · [[Knight's Vow]] 23% (55% V) · [[Thornmail]] 19% (47% V) · [[Frozen Heart]] 13% (59% V) · [[Hollow Radiance]] 9% (47% V) · [[Randuin's Omen]] 8% (39% V) · [[Bandlepipes]] 7% (50% V) · [[Zeke's Convergence]] 7% (62% V) · [[Kaenic Rookern]] 5% (47% V) · [[Hextech Rocketbelt]] 5% (44% V) · [[Spirit Visage]] 4% (50% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Knight's Vow]] si ≥ 2 assassins ennemis : vs burst, 14 parties, 71% V, ×2.0 plus souvent
-- [[Knight's Vow]] si ≥ 2 tanks ennemis : vs tanks, 14 parties, 57% V, ×1.6 plus souvent
-- [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 11% V
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 19 parties, 47% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 27 parties, 41% V
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 69 parties, 52% V
+- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 8 parties, 38% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 99 parties, 52% V
 
-**Face à (même poste)** : [[Nautilus]] 25% (8) · [[Alistar]] 50% (8)
+**Face à (même poste)** : [[Nautilus]] 41% (27) · [[Alistar]] 67% (21) · [[Lulu]] 53% (19) · [[Thresh]] 33% (18) · [[Lux]] 39% (18) · [[Seraphine]] 56% (18) · [[Rakan]] 44% (16) · [[Yuumi]] 42% (12) · [[Leona]] 67% (12) · [[Karma]] 33% (12)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 9 | [[Knight's Vow]] 33% · [[Imperial Mandate]] 22% | [[Knight's Vow]] 33% · [[Mikael's Blessing]] 33% |
-| À égalité | 31 | [[Imperial Mandate]] 36% · [[Knight's Vow]] 19% | [[Knight's Vow]] 29% · [[Frozen Heart]] 29% |
-| Derrière | 12 | [[Imperial Mandate]] 33% · [[Knight's Vow]] 25% | [[Frozen Heart]] 25% · [[Zhonya's Hourglass]] 25% |
+| Devant | 55 | [[Imperial Mandate]] 20% · [[Locket of the Iron Solari]] 14% | [[Frozen Heart]] 20% · [[Thornmail]] 11% |
+| À égalité | 175 | [[Imperial Mandate]] 22% · [[Thornmail]] 14% | [[Thornmail]] 23% · [[Frozen Heart]] 14% |
+| Derrière | 54 | [[Knight's Vow]] 20% · [[Imperial Mandate]] 18% | [[Frozen Heart]] 23% · [[Thornmail]] 15% |

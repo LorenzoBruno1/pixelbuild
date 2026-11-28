@@ -2,41 +2,48 @@
 type: build
 champion: "Vel'Koz"
 role: Top
-games: 13
-winrate: 0.077
+games: 51
+winrate: 0.431
 patch: "16.23"
 ---
 # Vel'Koz Top
 
 Champion : [[Vel'Koz]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**13 parties Maître+ · 8% de victoires · 0% des parties** ⚠️ petit échantillon
+**51 parties Maître+ · 43% de victoires · 0% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 6 | 46% | 0% |
-| 1er objet : [[Luden's Echo]] | 6 | 46% | 17% |
-| 1er objet : [[Horizon Focus]] | 1 | 8% | 0% |
-| Core : [[Luden's Echo]] → [[Shadowflame]] → [[Stormsurge]] | 1 | 8% | 0% |
-| Core : [[Luden's Echo]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 1 | 8% | 0% |
-| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 1 | 8% | 0% |
-| Bottes : [[Sorcerer's Shoes]] | 5 | 38% | 0% |
-| Bottes : [[Boots of Swiftness]] | 4 | 31% | 25% |
-| Bottes : [[Ionian Boots of Lucidity]] | 3 | 23% | 0% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 8 | 62% | 12% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 4 | 31% | 0% |
-| Sorts : [[Flash]] + [[Teleport]] | 9 | 69% | 0% |
-| Sorts : [[Flash]] + [[Barrier]] | 2 | 15% | 50% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEERE) | 12 | 92% | 8% |
-| Compétences : W>Q>E (QEWWWRWQWQRQQEEREE) | 1 | 8% | 0% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Gathering Storm]] / [[Legend Haste]] · [[Cut Down]] · Adaptive Force, Adaptive Force, Health Scaling | 3 | 23% | 0% |
-| Runes : [[Arcane Comet]] · [[Axiom Arcanist]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Ability Haste, Adaptive Force, Tenacity & Slow Resist | 3 | 23% | 33% |
+| 1er objet : [[Luden's Echo]] | 21 | 41% | 48% |
+| 1er objet : [[Blackfire Torch]] | 20 | 39% | 45% |
+| 1er objet : [[Rod of Ages]] | 3 | 6% | 33% |
+| Core : [[Luden's Echo]] → [[Shadowflame]] → [[Stormsurge]] | 3 | 6% | 33% |
+| Core : [[Blackfire Torch]] → [[Shadowflame]] → [[Liandry's Torment]] | 2 | 4% | 50% |
+| Core : [[Luden's Echo]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 2 | 4% | 50% |
+| Bottes : [[Sorcerer's Shoes]] | 19 | 37% | 53% |
+| Bottes : [[Boots of Swiftness]] | 17 | 33% | 24% |
+| Bottes : [[Ionian Boots of Lucidity]] | 9 | 18% | 56% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 26 | 51% | 42% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 20 | 39% | 55% |
+| Sorts : [[Flash]] + [[Teleport]] | 22 | 43% | 41% |
+| Sorts : [[Flash]] + [[Barrier]] | 10 | 20% | 40% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWEERE) | 40 | 78% | 38% |
+| Compétences : W>Q>E (QWEWERQWWWRQQQEREE) | 8 | 16% | 50% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 7 | 14% | 57% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Adaptive Force, Adaptive Force, Health Scaling | 4 | 8% | 50% |
 
-**Objets les plus achetés** : [[Blackfire Torch]] 46% (0% V) · [[Shadowflame]] 46% (0% V) · [[Luden's Echo]] 46% (17% V) · [[Horizon Focus]] 31% (0% V) · [[Liandry's Torment]] 31% (25% V) · [[Zhonya's Hourglass]] 23% (0% V) · [[Rabadon's Deathcap]] 15% (0% V) · [[Stormsurge]] 8% (0% V) · [[Dead Man's Plate]] 8% (0% V) · [[Rylai's Crystal Scepter]] 8% (0% V) · [[Morellonomicon]] 8% (0% V)
+**Objets les plus achetés** : [[Luden's Echo]] 41% (48% V) · [[Blackfire Torch]] 41% (43% V) · [[Shadowflame]] 33% (29% V) · [[Zhonya's Hourglass]] 29% (47% V) · [[Liandry's Torment]] 26% (62% V) · [[Horizon Focus]] 22% (18% V) · [[Rabadon's Deathcap]] 14% (0% V) · [[Rylai's Crystal Scepter]] 12% (33% V) · [[Stormsurge]] 10% (40% V) · [[Rod of Ages]] 6% (33% V) · [[Morellonomicon]] 6% (67% V) · [[Malignance]] 4% (50% V)
+
+**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
+- [[Luden's Echo]] si ≥ 2 healers ennemis : Anti-heal, 9 parties, 22% V, ×2.7 plus souvent, **acheté en 1er**
+- [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 11 parties, 36% V, ×2.4 plus souvent
+- [[Shadowflame]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 33% V, ×1.9 plus souvent
+- [[Shadowflame]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 33% V, ×1.7 plus souvent
+- [[Blackfire Torch]] si ≥ 2 tanks ennemis : vs tanks, 10 parties, 70% V, ×1.5 plus souvent, **acheté en 1er**
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 3 | [[Shadowflame]] 67% · [[Liandry's Torment]] 33% | [[Zhonya's Hourglass]] 50% · [[Stormsurge]] 25% |
-| À égalité | 6 | [[Liandry's Torment]] 50% · [[Shadowflame]] 33% | [[Zhonya's Hourglass]] 50% · [[Rabadon's Deathcap]] 50% |
-| Derrière | 4 | [[Horizon Focus]] 50% · [[Dead Man's Plate]] 25% | [[Rylai's Crystal Scepter]] 100% |
+| Devant | 16 | [[Shadowflame]] 38% · [[Liandry's Torment]] 25% | [[Zhonya's Hourglass]] 27% · [[Shadowflame]] 20% |
+| À égalité | 18 | [[Shadowflame]] 22% · [[Zhonya's Hourglass]] 22% | [[Liandry's Torment]] 43% · [[Zhonya's Hourglass]] 43% |
+| Derrière | 8 | [[Horizon Focus]] 50% · [[Zhonya's Hourglass]] 25% | [[Shadowflame]] 40% · [[Cosmic Drive]] 20% |

@@ -2,41 +2,52 @@
 type: build
 champion: "Swain"
 role: Top
-games: 30
-winrate: 0.433
+games: 201
+winrate: 0.512
 patch: "16.23"
 ---
 # Swain Top
 
 Champion : [[Swain]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**30 parties Maître+ · 43% de victoires · 0% des parties**
+**201 parties Maître+ · 51% de victoires · 1% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Rylai's Crystal Scepter]] | 13 | 43% | 31% |
-| 1er objet : [[Blackfire Torch]] | 6 | 20% | 67% |
-| 1er objet : [[Frozen Heart]] | 5 | 17% | 20% |
-| Core : [[Rylai's Crystal Scepter]] → [[Frozen Heart]] → [[Liandry's Torment]] | 2 | 7% | 50% |
-| Core : [[Rylai's Crystal Scepter]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 2 | 7% | 50% |
-| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Rylai's Crystal Scepter]] | 1 | 3% | 100% |
-| Bottes : [[Plated Steelcaps]] | 16 | 53% | 50% |
-| Bottes : [[Boots of Swiftness]] | 6 | 20% | 33% |
-| Bottes : [[Mercury's Treads]] | 5 | 17% | 40% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 17 | 57% | 47% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 10 | 33% | 50% |
-| Sorts : [[Flash]] + [[Ghost]] | 16 | 53% | 50% |
-| Sorts : [[Flash]] + [[Teleport]] | 11 | 37% | 46% |
-| Compétences : Q>W>E (QEWQQRQWQWRWWEEREE) | 27 | 90% | 41% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 3 | 10% | 67% |
-| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Last Stand]] / [[Conditioning]] · [[Overgrowth]] · Adaptive Force, Adaptive Force, Health Scaling | 7 | 23% | 29% |
-| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Presence of Mind]] · [[Legend Haste]] · Ability Haste, Health Scaling, Health Scaling | 2 | 7% | 50% |
+| 1er objet : [[Rylai's Crystal Scepter]] | 94 | 47% | 46% |
+| 1er objet : [[Rod of Ages]] | 36 | 18% | 61% |
+| 1er objet : [[Blackfire Torch]] | 29 | 14% | 55% |
+| Core : [[Rylai's Crystal Scepter]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 8 | 4% | 50% |
+| Core : [[Blackfire Torch]] → [[Rylai's Crystal Scepter]] → [[Zhonya's Hourglass]] | 6 | 3% | 50% |
+| Core : [[Rylai's Crystal Scepter]] → [[Frozen Heart]] → [[Liandry's Torment]] | 5 | 2% | 60% |
+| Bottes : [[Plated Steelcaps]] | 91 | 45% | 55% |
+| Bottes : [[Mercury's Treads]] | 54 | 27% | 52% |
+| Bottes : [[Boots of Swiftness]] | 27 | 13% | 48% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 105 | 52% | 45% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 68 | 34% | 60% |
+| Sorts : [[Flash]] + [[Ignite]] | 65 | 32% | 52% |
+| Sorts : [[Flash]] + [[Teleport]] | 60 | 30% | 53% |
+| Compétences : Q>W>E (QEWQQRQWQWRWWEEREE) | 152 | 76% | 51% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 46 | 23% | 52% |
+| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Last Stand]] / [[Conditioning]] · [[Overgrowth]] · Adaptive Force, Adaptive Force, Health Scaling | 46 | 23% | 54% |
+| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Coup de Grace]] · [[Presence of Mind]] · Adaptive Force, Adaptive Force, Health Scaling | 13 | 6% | 69% |
 
-**Objets les plus achetés** : [[Rylai's Crystal Scepter]] 80% (42% V) · [[Liandry's Torment]] 30% (56% V) · [[Frozen Heart]] 30% (33% V) · [[Zhonya's Hourglass]] 23% (43% V) · [[Blackfire Torch]] 20% (67% V) · [[Abyssal Mask]] 13% (0% V) · [[Randuin's Omen]] 13% (0% V) · [[Kaenic Rookern]] 10% (33% V) · [[Rod of Ages]] 10% (33% V) · [[Force of Nature]] 10% (100% V) · [[Bloodletter's Curse]] 7% (50% V) · [[Rabadon's Deathcap]] 3% (100% V)
+**Objets les plus achetés** : [[Rylai's Crystal Scepter]] 79% (51% V) · [[Liandry's Torment]] 31% (61% V) · [[Zhonya's Hourglass]] 25% (54% V) · [[Frozen Heart]] 22% (57% V) · [[Rod of Ages]] 19% (62% V) · [[Blackfire Torch]] 18% (53% V) · [[Spirit Visage]] 11% (55% V) · [[Winter's Approach]] 10% (70% V) · [[Riftmaker]] 6% (62% V) · [[Malignance]] 6% (75% V) · [[Heartsteel]] 6% (42% V) · [[Force of Nature]] 6% (64% V)
+
+**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
+- [[Blackfire Torch]] si ≥ 2 healers ennemis : Anti-heal, 12 parties, 42% V, ×1.6 plus souvent, **acheté en 1er**
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 38 parties, 55% V
+- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 9 parties, 56% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 52 parties, 62% V
+- [[Boots of Swiftness]] si ≥ 2 healers ennemis : Anti-heal, 10 parties, 40% V
+- [[Boots of Swiftness]] si ≥ 2 assassins ennemis : vs burst, 15 parties, 53% V
+
+**Face à (même poste)** : [[Teemo]] 44% (9) · [[Cho'Gath]] 67% (9) · [[Malphite]] 44% (9) · [[Yone]] 43% (7) · [[Darius]] 33% (6) · [[Aatrox]] 67% (6) · [[Jayce]] 83% (6) · [[Gnar]] 60% (5) · [[Ornn]] 20% (5) · [[Camille]] 40% (5)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 7 | [[Rylai's Crystal Scepter]] 29% · [[Randuin's Omen]] 29% | [[Zhonya's Hourglass]] 50% · [[Rabadon's Deathcap]] 17% |
-| À égalité | 10 | [[Liandry's Torment]] 40% · [[Rylai's Crystal Scepter]] 30% | [[Liandry's Torment]] 50% · [[Abyssal Mask]] 25% |
-| Derrière | 11 | [[Rylai's Crystal Scepter]] 46% · [[Abyssal Mask]] 27% | [[Frozen Heart]] 33% · [[Zhonya's Hourglass]] 33% |
+| Devant | 62 | [[Rylai's Crystal Scepter]] 31% · [[Liandry's Torment]] 18% | [[Zhonya's Hourglass]] 26% · [[Liandry's Torment]] 12% |
+| À égalité | 64 | [[Rylai's Crystal Scepter]] 31% · [[Liandry's Torment]] 20% | [[Zhonya's Hourglass]] 17% · [[Winter's Approach]] 17% |
+| Derrière | 51 | [[Rylai's Crystal Scepter]] 29% · [[Liandry's Torment]] 20% | [[Zhonya's Hourglass]] 18% · [[Liandry's Torment]] 18% |
+- [[Winter's Approach]] en 2e objet : 2% quand devant, 12% quand derrière → plutôt **derrière**

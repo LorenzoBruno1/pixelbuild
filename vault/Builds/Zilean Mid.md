@@ -2,41 +2,47 @@
 type: build
 champion: "Zilean"
 role: Mid
-games: 31
-winrate: 0.452
+games: 82
+winrate: 0.512
 patch: "16.23"
 ---
 # Zilean Mid
 
 Champion : [[Zilean]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**31 parties Maître+ · 45% de victoires · 0% des parties**
+**82 parties Maître+ · 51% de victoires · 0% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Archangel's Staff]] | 24 | 77% | 46% |
-| 1er objet : [[Luden's Echo]] | 3 | 10% | 67% |
-| 1er objet : [[Kaenic Rookern]] | 1 | 3% | 0% |
-| Core : [[Archangel's Staff]] → [[Horizon Focus]] → [[Cosmic Drive]] | 1 | 3% | 100% |
-| Core : [[Archangel's Staff]] → [[Imperial Mandate]] → [[Horizon Focus]] | 1 | 3% | 0% |
-| Core : [[Archangel's Staff]] → [[Bandlepipes]] → [[Morellonomicon]] | 1 | 3% | 100% |
-| Bottes : [[Ionian Boots of Lucidity]] | 28 | 90% | 43% |
-| Bottes : [[Sorcerer's Shoes]] | 2 | 6% | 50% |
-| Bottes : [[Boots of Swiftness]] | 1 | 3% | 100% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 19 | 61% | 32% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 12 | 39% | 67% |
-| Sorts : [[Flash]] + [[Teleport]] | 22 | 71% | 55% |
-| Sorts : [[Exhaust]] + [[Flash]] | 4 | 13% | 25% |
-| Compétences : Q>E>W (QWEQQRQEQEREEW) | 19 | 61% | 47% |
-| Compétences : Q>W>E (QWEQQRQWQWWRWE) | 12 | 39% | 42% |
-| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Font of Life]] · [[Unflinching]] · Attack Speed, Adaptive Force, Health Scaling | 1 | 3% | 0% |
-| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Bone Plating]] · [[Revitalize]] · Attack Speed, Adaptive Force, Health | 1 | 3% | 100% |
+| 1er objet : [[Archangel's Staff]] | 44 | 54% | 50% |
+| 1er objet : [[Luden's Echo]] | 16 | 20% | 62% |
+| 1er objet : [[Rod of Ages]] | 12 | 15% | 50% |
+| Core : [[Luden's Echo]] → [[Imperial Mandate]] → [[Cosmic Drive]] | 3 | 4% | 67% |
+| Core : [[Rod of Ages]] → [[Archangel's Staff]] → [[Cosmic Drive]] | 3 | 4% | 100% |
+| Core : [[Archangel's Staff]] → [[Cosmic Drive]] → [[Luden's Echo]] | 2 | 2% | 50% |
+| Bottes : [[Ionian Boots of Lucidity]] | 61 | 74% | 54% |
+| Bottes : [[Sorcerer's Shoes]] | 10 | 12% | 50% |
+| Bottes : [[Mercury's Treads]] | 4 | 5% | 50% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 50 | 61% | 50% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 21 | 26% | 52% |
+| Sorts : [[Flash]] + [[Teleport]] | 65 | 79% | 51% |
+| Sorts : [[Flash]] + [[Ignite]] | 5 | 6% | 80% |
+| Compétences : Q>E>W (QWEQQRQEQEREEWWRWW) | 54 | 66% | 46% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWEEREE) | 26 | 32% | 65% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Adaptive Force, Adaptive Force, Health Scaling | 12 | 15% | 67% |
+| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Triple Tonic]] · [[Cosmic Insight]] · Ability Haste, Adaptive Force, Health Scaling | 3 | 4% | 67% |
 
-**Objets les plus achetés** : [[Archangel's Staff]] 77% (46% V) · [[Cosmic Drive]] 19% (83% V) · [[Luden's Echo]] 16% (80% V) · [[Locket of the Iron Solari]] 13% (50% V) · [[Shurelya's Battlesong]] 13% (75% V) · [[Horizon Focus]] 10% (33% V) · [[Mikael's Blessing]] 6% (50% V) · [[Bandlepipes]] 6% (50% V) · [[Staff of Flowing Water]] 3% (0% V) · [[Hextech Rocketbelt]] 3% (100% V) · [[Kaenic Rookern]] 3% (0% V) · [[Imperial Mandate]] 3% (0% V)
+**Objets les plus achetés** : [[Archangel's Staff]] 73% (52% V) · [[Luden's Echo]] 32% (62% V) · [[Cosmic Drive]] 29% (62% V) · [[Rod of Ages]] 17% (57% V) · [[Shurelya's Battlesong]] 16% (54% V) · [[Imperial Mandate]] 13% (64% V) · [[Blackfire Torch]] 6% (60% V) · [[Shadowflame]] 5% (50% V) · [[Horizon Focus]] 5% (25% V) · [[Zhonya's Hourglass]] 5% (75% V) · [[Locket of the Iron Solari]] 5% (50% V) · [[Morellonomicon]] 4% (100% V)
+
+**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
+- [[Cosmic Drive]] si ≥ 3 AP ennemis : vs magic damage, 15 parties, 60% V, ×1.6 plus souvent
+- [[Shurelya's Battlesong]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 50% V, ×1.5 plus souvent
+
+**Face à (même poste)** : [[Syndra]] 17% (6) · [[Yone]] 17% (6) · [[Ahri]] 40% (5)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 3 | [[Hextech Rocketbelt]] 33% · [[Cosmic Drive]] 33% | [[Knight's Vow]] 100% |
-| À égalité | 5 | [[Cosmic Drive]] 40% · [[Locket of the Iron Solari]] 40% | [[Horizon Focus]] 25% · [[Shurelya's Battlesong]] 25% |
-| Derrière | 13 | [[Cosmic Drive]] 23% · [[Mikael's Blessing]] 15% | [[Imperial Mandate]] 25% · [[Bandlepipes]] 25% |
+| Devant | 6 | [[Cosmic Drive]] 33% · [[Hextech Rocketbelt]] 17% | [[Cosmic Drive]] 17% · [[Banshee's Veil]] 17% |
+| À égalité | 25 | [[Cosmic Drive]] 28% · [[Archangel's Staff]] 20% | [[Cosmic Drive]] 14% · [[Shurelya's Battlesong]] 14% |
+| Derrière | 35 | [[Archangel's Staff]] 20% · [[Cosmic Drive]] 20% | [[Cosmic Drive]] 29% · [[Imperial Mandate]] 18% |

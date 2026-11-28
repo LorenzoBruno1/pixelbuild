@@ -2,54 +2,53 @@
 type: build
 champion: "Vladimir"
 role: Top
-games: 81
-winrate: 0.469
+games: 348
+winrate: 0.506
 patch: "16.23"
 ---
 # Vladimir Top
 
 Champion : [[Vladimir]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**81 parties Maître+ · 47% de victoires · 1% des parties**
+**348 parties Maître+ · 51% de victoires · 1% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Stormsurge]] | 47 | 58% | 36% |
-| 1er objet : [[Hextech Rocketbelt]] | 12 | 15% | 67% |
-| 1er objet : [[Cosmic Drive]] | 12 | 15% | 50% |
-| Core : [[Stormsurge]] → [[Rabadon's Deathcap]] → [[Liandry's Torment]] | 3 | 4% | 33% |
-| Core : [[Stormsurge]] → [[Void Staff]] → [[Riftmaker]] | 3 | 4% | 33% |
-| Core : [[Stormsurge]] → [[Rabadon's Deathcap]] → [[Void Staff]] | 3 | 4% | 0% |
-| Bottes : [[Ionian Boots of Lucidity]] | 33 | 41% | 42% |
-| Bottes : [[Sorcerer's Shoes]] | 31 | 38% | 42% |
-| Bottes : [[Boots of Swiftness]] | 14 | 17% | 57% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 39 | 48% | 49% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 35 | 43% | 46% |
-| Sorts : [[Flash]] + [[Ghost]] | 49 | 60% | 47% |
-| Sorts : [[Flash]] + [[Ignite]] | 30 | 37% | 47% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 80 | 99% | 46% |
-| Compétences : E>Q>W (QWEQQRQEEEEQWWWWRR) | 1 | 1% | 100% |
-| Runes : [[Stormraider's Surge]] · [[Nimbus Cloak]] · [[Transcendence]] · [[Gathering Storm]] / [[Last Stand]] · [[Legend Haste]] · Ability Haste, Adaptive Force, Health Scaling | 17 | 21% | 35% |
-| Runes : [[Stormraider's Surge]] · [[Nimbus Cloak]] · [[Transcendence]] · [[Scorch]] / [[Legend Haste]] · [[Cut Down]] · Ability Haste, Adaptive Force, Health | 7 | 9% | 43% |
+| 1er objet : [[Stormsurge]] | 209 | 60% | 49% |
+| 1er objet : [[Cosmic Drive]] | 66 | 19% | 50% |
+| 1er objet : [[Hextech Rocketbelt]] | 32 | 9% | 56% |
+| Core : [[Stormsurge]] → [[Rabadon's Deathcap]] → [[Riftmaker]] | 16 | 5% | 50% |
+| Core : [[Stormsurge]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 16 | 5% | 50% |
+| Core : [[Stormsurge]] → [[Rabadon's Deathcap]] → [[Void Staff]] | 14 | 4% | 50% |
+| Bottes : [[Sorcerer's Shoes]] | 150 | 43% | 47% |
+| Bottes : [[Ionian Boots of Lucidity]] | 141 | 40% | 55% |
+| Bottes : [[Boots of Swiftness]] | 47 | 14% | 49% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 179 | 51% | 49% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 119 | 34% | 53% |
+| Sorts : [[Flash]] + [[Ghost]] | 219 | 63% | 51% |
+| Sorts : [[Flash]] + [[Ignite]] | 117 | 34% | 50% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 341 | 98% | 50% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWEERE) | 4 | 1% | 50% |
+| Runes : [[Stormraider's Surge]] · [[Nimbus Cloak]] · [[Transcendence]] · [[Gathering Storm]] / [[Last Stand]] · [[Legend Haste]] · Ability Haste, Adaptive Force, Health Scaling | 106 | 30% | 44% |
+| Runes : [[Deathfire Touch]] · [[Nimbus Cloak]] · [[Transcendence]] · [[Scorch]] / [[Cut Down]] · [[Legend Haste]] · Ability Haste, Adaptive Force, Health | 38 | 11% | 50% |
 
-**Objets les plus achetés** : [[Stormsurge]] 62% (36% V) · [[Rabadon's Deathcap]] 48% (51% V) · [[Riftmaker]] 37% (60% V) · [[Void Staff]] 22% (44% V) · [[Cosmic Drive]] 21% (53% V) · [[Hextech Rocketbelt]] 17% (64% V) · [[Liandry's Torment]] 16% (46% V) · [[Zhonya's Hourglass]] 15% (33% V) · [[Shadowflame]] 5% (50% V) · [[Cryptbloom]] 5% (50% V) · [[Dead Man's Plate]] 1% (0% V) · [[Bloodletter's Curse]] 1% (0% V)
+**Objets les plus achetés** : [[Stormsurge]] 65% (47% V) · [[Rabadon's Deathcap]] 53% (56% V) · [[Riftmaker]] 30% (56% V) · [[Cosmic Drive]] 29% (51% V) · [[Void Staff]] 17% (57% V) · [[Zhonya's Hourglass]] 16% (52% V) · [[Liandry's Torment]] 14% (53% V) · [[Shadowflame]] 14% (66% V) · [[Hextech Rocketbelt]] 12% (56% V) · [[Cryptbloom]] 3% (60% V) · [[Spirit Visage]] 1% (75% V) · [[Bloodletter's Curse]] 1% (25% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Liandry's Torment]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 33% V, ×2.4 plus souvent
-- [[Void Staff]] si ≥ 2 tanks ennemis : vs tanks, 11 parties, 46% V, ×2.1 plus souvent
-- [[Hextech Rocketbelt]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 62% V, ×1.8 plus souvent, **acheté en 1er**
-- [[Riftmaker]] si ≥ 2 tanks ennemis : vs tanks, 16 parties, 69% V, ×1.5 plus souvent
-- [[Riftmaker]] si ≥ 2 healers ennemis : Anti-heal, 9 parties, 56% V, ×1.5 plus souvent
-- [[Sorcerer's Shoes]] si ≥ 3 AD ennemis : vs physical damage, 21 parties, 38% V
-- [[Boots of Swiftness]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 38% V
+- [[Shadowflame]] si ≥ 3 AD ennemis : vs physical damage, 23 parties, 61% V, ×1.6 plus souvent
 
-**Face à (même poste)** : [[Garen]] 33% (6) · [[Jayce]] 20% (5)
+**Face à (même poste)** : [[Yone]] 43% (21) · [[Jax]] 43% (14) · [[Garen]] 21% (14) · [[Nasus]] 43% (14) · [[Malphite]] 54% (13) · [[Yasuo]] 73% (11) · [[Jayce]] 36% (11) · [[Shen]] 44% (9) · [[Teemo]] 89% (9) · [[Renekton]] 67% (9)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Yone]] : devant → [[Riftmaker]] (3/8)
+- vs [[Jax]] : devant → [[Rabadon's Deathcap]] (4/7)
+- vs [[Garen]] : derrière → [[Riftmaker]] (4/6)
+- vs [[Nasus]] : derrière → [[Riftmaker]] (3/7)
+- vs [[Teemo]] : devant → [[Rabadon's Deathcap]] (3/5)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 20 | [[Riftmaker]] 40% · [[Rabadon's Deathcap]] 40% | [[Void Staff]] 39% · [[Riftmaker]] 22% |
-| À égalité | 28 | [[Rabadon's Deathcap]] 32% · [[Riftmaker]] 29% | [[Rabadon's Deathcap]] 33% · [[Void Staff]] 27% |
-| Derrière | 18 | [[Riftmaker]] 39% · [[Liandry's Torment]] 28% | [[Rabadon's Deathcap]] 43% · [[Void Staff]] 43% |
-- [[Rabadon's Deathcap]] en 2e objet : 40% quand devant, 22% quand derrière → plutôt **devant**
-- [[Liandry's Torment]] en 2e objet : 15% quand devant, 28% quand derrière → plutôt **derrière**
+| Devant | 116 | [[Rabadon's Deathcap]] 40% · [[Riftmaker]] 25% | [[Rabadon's Deathcap]] 34% · [[Void Staff]] 23% |
+| À égalité | 91 | [[Rabadon's Deathcap]] 32% · [[Riftmaker]] 22% | [[Rabadon's Deathcap]] 33% · [[Zhonya's Hourglass]] 18% |
+| Derrière | 84 | [[Rabadon's Deathcap]] 34% · [[Riftmaker]] 21% | [[Rabadon's Deathcap]] 31% · [[Zhonya's Hourglass]] 14% |

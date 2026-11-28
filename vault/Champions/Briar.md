@@ -16,7 +16,7 @@ difficulty: 3
 Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 400 apparitions : **11% de dégâts magiques**, soins 1047/min, contrôle 1.1 s/min, encaisse 2263/min.
+Mesuré sur 2044 apparitions : **10% de dégâts magiques**, soins 947/min, contrôle 1.0 s/min, encaisse 2186/min.
 Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -99,10 +99,12 @@ Briar kicks her pillory's hemolith gemstone, marking the first champion it hits 
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `HuntDuration` 25000 · `FearDuration` 1.5 · `FleeSlowPercent` 0.35 · `AoERadius` 575 · `MinDashSpeed` 2500 · `MaxDashSpeed` 5000 · `IdealDashTime` 0.5 · `LifestealPercent` 0.1 / 0.15 / 0.2 · `ResistADRatio` 0.2 · `ExtraMoveSpeedPercent` 0.1 / 0.2 / 0.3
 
 ## Builds observés (haut niveau)
-Source : 279 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1383 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Briar Jungle]] : 268 parties · 52% de victoires · 1er objet [[The Collector]]
-- [[Briar Top]] : 11 parties · 18% de victoires · 1er objet [[Titanic Hydra]] ⚠️ petit échantillon
+- [[Briar Jungle]] : 1226 parties · 52% de victoires · 1er objet [[The Collector]]
+- [[Briar Top]] : 79 parties · 37% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Briar Mid]] : 54 parties · 50% de victoires · 1er objet [[The Collector]]
+- [[Briar Support]] : 24 parties · 42% de victoires · 1er objet [[The Collector]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

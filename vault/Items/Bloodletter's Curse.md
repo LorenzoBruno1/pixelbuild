@@ -20,23 +20,26 @@ Dealing magic damage with abilities or passives to champions reduces their Magic
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Rumble Top]] : acheté dans 39% des parties (77), 61% de victoires
-- [[Sylas Jungle]] : acheté dans 15% des parties (50), 62% de victoires
-- [[Locke Mid]] : acheté dans 8% des parties (47), 51% de victoires
-- [[Sylas Mid]] : acheté dans 9% des parties (42), 45% de victoires
-- [[Aurelion Sol ADC]] : acheté dans 34% des parties (31), 74% de victoires
-- [[Lillia Jungle]] : acheté dans 10% des parties (22), 59% de victoires
-- [[Cassiopeia Mid]] : acheté dans 10% des parties (19), 47% de victoires
-- [[Nunu & Willump Jungle]] : acheté dans 8% des parties (17), 71% de victoires
-- [[Kennen Top]] : acheté dans 7% des parties (16), 75% de victoires
-- [[Annie Top]] : acheté dans 38% des parties (15), 60% de victoires
-- [[Singed Top]] : acheté dans 9% des parties (14), 43% de victoires
-- [[Sylas Top]] : acheté dans 17% des parties (14), 50% de victoires
+- [[Rumble Top]] : acheté dans 35% des parties (315), 57% de victoires
+- [[Sylas Jungle]] : acheté dans 8% des parties (134), 61% de victoires
+- [[Sylas Mid]] : acheté dans 6% des parties (125), 48% de victoires
+- [[Aurelion Sol ADC]] : acheté dans 34% des parties (101), 71% de victoires
+- [[Lillia Jungle]] : acheté dans 8% des parties (98), 62% de victoires
+- [[Singed Top]] : acheté dans 10% des parties (96), 56% de victoires
+- [[Locke Mid]] : acheté dans 4% des parties (84), 50% de victoires
+- [[Malzahar Mid]] : acheté dans 4% des parties (71), 45% de victoires
+- [[Aurelion Sol Mid]] : acheté dans 8% des parties (53), 60% de victoires
+- [[Mordekaiser Top]] : acheté dans 3% des parties (47), 47% de victoires
+- [[Maokai Jungle]] : acheté dans 18% des parties (42), 55% de victoires
+- [[Cassiopeia Mid]] : acheté dans 6% des parties (42), 48% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Aurelion Sol ADC]] si ≥ 2 tanks (18 parties)
-- [[Annie Top]] si ≥ 3 AD (10 parties)
-- [[Sylas Mid]] si ≥ 3 heavy CC (10 parties)
-- [[Sylas Top]] si ≥ 3 AP (9 parties)
-- [[Maokai Jungle]] si ≥ 2 tanks (8 parties)
-- [[Cassiopeia ADC]] si ≥ 2 tanks (9 parties)
+- [[Aurelion Sol ADC]] si ≥ 3 heavy CC (13 parties)
+- [[Brand Jungle]] si ≥ 2 tanks (11 parties)
+- [[Brand Jungle]] si ≥ 3 AP (8 parties)
+- [[Annie Top]] si ≥ 3 AD (11 parties)
+- [[Rumble Jungle]] si ≥ 2 tanks (10 parties)
+- [[Rumble Mid]] si ≥ 2 assassins (11 parties)
+- [[Maokai Jungle]] si ≥ 3 AP (19 parties)
+- [[Cassiopeia ADC]] si ≥ 2 tanks (13 parties)
+- [[Cassiopeia ADC]] si ≥ 3 AD (11 parties)

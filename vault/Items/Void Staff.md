@@ -16,31 +16,28 @@ tags: [MagicPenetration, SpellDamage]
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Syndra Mid]] : acheté dans 8% des parties (61), 41% de victoires
-- [[Ekko Mid]] : acheté dans 14% des parties (53), 55% de victoires
-- [[Vladimir Mid]] : acheté dans 29% des parties (53), 60% de victoires
-- [[Evelynn Jungle]] : acheté dans 22% des parties (51), 43% de victoires
-- [[Akali Mid]] : acheté dans 10% des parties (49), 61% de victoires
-- [[Elise Jungle]] : acheté dans 24% des parties (48), 56% de victoires
-- [[Locke Mid]] : acheté dans 7% des parties (42), 48% de victoires
-- [[Taliyah Jungle]] : acheté dans 13% des parties (42), 64% de victoires
-- [[Karthus Jungle]] : acheté dans 28% des parties (35), 54% de victoires
-- [[Viktor Mid]] : acheté dans 8% des parties (35), 54% de victoires
-- [[Nidalee Jungle]] : acheté dans 9% des parties (34), 59% de victoires
-- [[Kennen Top]] : acheté dans 15% des parties (33), 36% de victoires
+- [[Evelynn Jungle]] : acheté dans 24% des parties (268), 47% de victoires
+- [[Vladimir Mid]] : acheté dans 19% des parties (222), 57% de victoires
+- [[Syndra Mid]] : acheté dans 9% des parties (217), 48% de victoires
+- [[Ekko Jungle]] : acheté dans 15% des parties (192), 53% de victoires
+- [[Xerath Mid]] : acheté dans 14% des parties (177), 51% de victoires
+- [[Fizz Mid]] : acheté dans 9% des parties (176), 49% de victoires
+- [[Akali Mid]] : acheté dans 7% des parties (167), 52% de victoires
+- [[Veigar Mid]] : acheté dans 12% des parties (167), 57% de victoires
+- [[Viktor Mid]] : acheté dans 7% des parties (167), 58% de victoires
+- [[Locke Mid]] : acheté dans 8% des parties (163), 53% de victoires
+- [[Ahri Mid]] : acheté dans 5% des parties (158), 51% de victoires
+- [[Ekko Mid]] : acheté dans 11% des parties (157), 52% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Ekko Mid]] si ≥ 2 tanks (36 parties)
-- [[Ekko Mid]] si ≥ 2 assassins (32 parties)
-- [[Ekko Jungle]] si ≥ 2 tanks (19 parties)
-- [[Vladimir Top]] si ≥ 2 tanks (11 parties)
-- [[Akali Mid]] si ≥ 3 heavy CC (8 parties)
-- [[Elise Jungle]] si ≥ 2 tanks (29 parties)
-- [[Karthus ADC]] si ≥ 3 AD (22 parties)
-- [[Karthus ADC]] si ≥ 2 assassins (19 parties)
-- [[Aurora Mid]] si ≥ 2 healers (12 parties)
-- [[Veigar ADC]] si ≥ 2 tanks (8 parties)
-- [[Xerath ADC]] si ≥ 2 tanks (15 parties)
-- [[Xerath ADC]] si ≥ 3 AD (11 parties)
-- [[Xerath Mid]] si ≥ 3 AD (22 parties)
-- [[Fiddlesticks Jungle]] si ≥ 2 assassins (15 parties)
+- [[Ekko Mid]] si ≥ 3 heavy CC (16 parties)
+- [[Mel Mid]] si ≥ 3 heavy CC (8 parties)
+- [[Elise Jungle]] si ≥ 2 healers (48 parties)
+- [[Karthus Top]] si ≥ 2 tanks (8 parties)
+- [[Varus Mid]] si ≥ 2 tanks (8 parties)
+- [[Aurora Mid]] si ≥ 3 heavy CC (8 parties)
+- [[Aurora Top]] si ≥ 3 AP (16 parties)
+- [[Veigar Mid]] si ≥ 3 heavy CC (19 parties)
+- [[Veigar ADC]] si ≥ 2 tanks (31 parties)
+- [[Xerath ADC]] si ≥ 2 tanks (30 parties)
+- [[Azir Top]] si ≥ 2 assassins (15 parties)

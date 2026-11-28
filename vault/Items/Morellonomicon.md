@@ -20,13 +20,18 @@ Dealing magic damage to champions applies 40% Wounds for 3 seconds.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Karma Support]] : acheté dans 2% des parties (12), 50% de victoires
-- [[Malzahar Mid]] : acheté dans 5% des parties (10), 30% de victoires
-- [[Brand Support]] : acheté dans 14% des parties (7), 71% de victoires
-- [[Neeko Support]] : acheté dans 4% des parties (7), 57% de victoires
-- [[Seraphine Support]] : acheté dans 2% des parties (6), 33% de victoires
-- [[Mordekaiser Top]] : acheté dans 2% des parties (5), 80% de victoires
-- [[Ziggs ADC]] : acheté dans 3% des parties (5), 40% de victoires
+- [[Morgana Support]] : acheté dans 14% des parties (256), 48% de victoires
+- [[Brand Support]] : acheté dans 20% des parties (199), 56% de victoires
+- [[Seraphine Support]] : acheté dans 7% des parties (178), 42% de victoires
+- [[Zyra Support]] : acheté dans 20% des parties (163), 51% de victoires
+- [[Lux Support]] : acheté dans 6% des parties (162), 43% de victoires
+- [[Teemo Top]] : acheté dans 8% des parties (127), 45% de victoires
+- [[Malzahar Mid]] : acheté dans 6% des parties (106), 53% de victoires
+- [[Karma Support]] : acheté dans 4% des parties (92), 49% de victoires
+- [[Heimerdinger Top]] : acheté dans 8% des parties (62), 47% de victoires
+- [[Xerath Support]] : acheté dans 5% des parties (52), 40% de victoires
+- [[Vel'Koz Support]] : acheté dans 6% des parties (51), 55% de victoires
+- [[Neeko Support]] : acheté dans 6% des parties (50), 50% de victoires
 
 ## Acheté en réaction à la compo adverse
 -

@@ -23,24 +23,33 @@ After 2 seconds, deal magic damage. If the target dies before Squall triggers, i
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Locke Mid]] : acheté dans 40% des parties (235), 48% de victoires
-- [[Aurora Mid]] : acheté dans 70% des parties (181), 53% de victoires
-- [[Vladimir Mid]] : acheté dans 84% des parties (154), 55% de victoires
-- [[Ekko Mid]] : acheté dans 41% des parties (153), 58% de victoires
-- [[Syndra Mid]] : acheté dans 15% des parties (108), 55% de victoires
-- [[LeBlanc Mid]] : acheté dans 34% des parties (107), 53% de victoires
-- [[Lux Mid]] : acheté dans 56% des parties (100), 61% de victoires
-- [[Elise Support]] : acheté dans 63% des parties (85), 53% de victoires
-- [[Akali Mid]] : acheté dans 15% des parties (76), 51% de victoires
-- [[Lux Support]] : acheté dans 38% des parties (68), 38% de victoires
-- [[Elise Jungle]] : acheté dans 30% des parties (60), 50% de victoires
-- [[Diana Mid]] : acheté dans 53% des parties (56), 45% de victoires
+- [[Lux Support]] : acheté dans 47% des parties (1322), 50% de victoires
+- [[Vladimir Mid]] : acheté dans 86% des parties (1001), 54% de victoires
+- [[Lux Mid]] : acheté dans 60% des parties (934), 56% de victoires
+- [[Locke Mid]] : acheté dans 39% des parties (811), 52% de victoires
+- [[LeBlanc Mid]] : acheté dans 43% des parties (772), 56% de victoires
+- [[Diana Mid]] : acheté dans 66% des parties (766), 52% de victoires
+- [[Ekko Mid]] : acheté dans 52% des parties (751), 52% de victoires
+- [[Akali Mid]] : acheté dans 25% des parties (595), 47% de victoires
+- [[Aurora Mid]] : acheté dans 66% des parties (580), 55% de victoires
+- [[Veigar Mid]] : acheté dans 37% des parties (495), 50% de victoires
+- [[Syndra Mid]] : acheté dans 20% des parties (492), 54% de victoires
+- [[Fizz Mid]] : acheté dans 19% des parties (359), 50% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Syndra ADC]] si ≥ 3 AD (14 parties)
-- [[Akali Top]] si ≥ 2 healers (14 parties)
-- [[Sylas Support]] si ≥ 2 assassins (11 parties)
-- [[Kennen Top]] si ≥ 3 AP (15 parties)
-- [[Veigar Mid]] si ≥ 3 AP (20 parties)
-- [[Veigar ADC]] si ≥ 2 assassins (12 parties)
-- [[Fiddlesticks Jungle]] si ≥ 2 assassins (15 parties)
+- [[LeBlanc Top]] si ≥ 2 assassins (10 parties)
+- [[LeBlanc Top]] si ≥ 3 AD (9 parties)
+- [[Lux Top]] si ≥ 2 assassins (12 parties)
+- [[Diana Top]] si ≥ 3 AP (21 parties)
+- [[Annie Support]] si ≥ 2 assassins (22 parties)
+- [[Elise Top]] si ≥ 2 assassins (9 parties)
+- [[Elise Top]] si ≥ 3 AD (9 parties)
+- [[Veigar Top]] si ≥ 3 AD (9 parties)
+- [[Locke Top]] si ≥ 2 tanks (11 parties)
+- [[Locke Jungle]] si ≥ 3 heavy CC (10 parties)
+- [[Locke ADC]] si ≥ 3 AD (10 parties)
+- [[Gragas Mid]] si ≥ 3 AP (28 parties)
+- [[Fizz Support]] si ≥ 2 assassins (12 parties)
+- [[Fizz Support]] si ≥ 3 AD (11 parties)
+- [[Ashe Mid]] si ≥ 2 assassins (11 parties)
+- [[Nidalee Support]] si ≥ 2 assassins (20 parties)

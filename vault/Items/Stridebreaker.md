@@ -23,22 +23,23 @@ Gain 35% decaying Move Speed per champion hit for 3 seconds.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Garen Top]] : acheté dans 96% des parties (229), 54% de victoires
-- [[Olaf Top]] : acheté dans 62% des parties (215), 47% de victoires
-- [[Sett Top]] : acheté dans 94% des parties (168), 42% de victoires
-- [[Zaahen Top]] : acheté dans 65% des parties (149), 64% de victoires
-- [[Nocturne Jungle]] : acheté dans 49% des parties (102), 42% de victoires
-- [[Darius Top]] : acheté dans 30% des parties (100), 49% de victoires
-- [[Rek'Sai Jungle]] : acheté dans 44% des parties (81), 60% de victoires
-- [[Renekton Top]] : acheté dans 21% des parties (79), 44% de victoires
-- [[Jax Top]] : acheté dans 10% des parties (42), 50% de victoires
-- [[Garen Mid]] : acheté dans 98% des parties (40), 50% de victoires
-- [[Warwick Top]] : acheté dans 20% des parties (32), 53% de victoires
-- [[Warwick Jungle]] : acheté dans 52% des parties (24), 29% de victoires
+- [[Garen Top]] : acheté dans 94% des parties (1890), 52% de victoires
+- [[Sett Top]] : acheté dans 86% des parties (1487), 54% de victoires
+- [[Darius Top]] : acheté dans 39% des parties (886), 47% de victoires
+- [[Olaf Top]] : acheté dans 69% des parties (812), 50% de victoires
+- [[Nocturne Jungle]] : acheté dans 39% des parties (603), 51% de victoires
+- [[Warwick Jungle]] : acheté dans 52% des parties (537), 50% de victoires
+- [[Zaahen Top]] : acheté dans 56% des parties (500), 57% de victoires
+- [[Rek'Sai Jungle]] : acheté dans 53% des parties (469), 51% de victoires
+- [[Renekton Top]] : acheté dans 15% des parties (269), 51% de victoires
+- [[Warwick Top]] : acheté dans 42% des parties (216), 51% de victoires
+- [[Garen Mid]] : acheté dans 93% des parties (163), 54% de victoires
+- [[Jax Top]] : acheté dans 6% des parties (126), 51% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Nocturne Jungle]] si ≥ 2 tanks (60 parties)
-- [[Zaahen Jungle]] si ≥ 3 AP (10 parties)
-- [[Warwick Jungle]] si ≥ 2 assassins (16 parties)
-- [[Katarina ADC]] si ≥ 3 AP (9 parties)
-- [[Renekton Top]] si ≥ 3 AP (35 parties)
+- [[Darius Support]] si ≥ 3 AP (8 parties)
+- [[Renekton Mid]] si ≥ 2 healers (10 parties)
+- [[Renekton Mid]] si ≥ 3 AD (16 parties)
+- [[Renekton Mid]] si ≥ 2 assassins (18 parties)
+- [[Olaf ADC]] si ≥ 2 tanks (12 parties)
+- [[Olaf ADC]] si ≥ 3 AP (13 parties)

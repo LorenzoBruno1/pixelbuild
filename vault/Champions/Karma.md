@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 863 apparitions : **89% de dégâts magiques**, soins 303/min, contrôle 1.1 s/min, encaisse 1172/min.
+Mesuré sur 3842 apparitions : **91% de dégâts magiques**, soins 285/min, contrôle 1.1 s/min, encaisse 1184/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -100,10 +100,11 @@ Inner Flame: Deals an additional {{ rqimpactdamage }} magic damage and leaves be
 - Valeurs : `QBonusDamage` 40 / 100 / 160 · `QBonusAPRatio` 0.3 · `QDetonationDamage` 40 / 130 / 220 · `QDetonationAPRatio` 0.5 · `RQSlow` -0.5 · `RQSlowDuration` 1.5 · `RWBonusRoot` 0.5 / 0.75 / 1 · `RWBaseHeal` 17 · `RWHealRatio` 0.01 · `EBonusShield` 45 / 85 / 125 · `EBonusShieldRatio` 0.45 · `REMoveSpeed` 0.15 · `RESharedRatio` 1
 
 ## Builds observés (haut niveau)
-Source : 652 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2725 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Karma Support]] : 641 parties · 45% de victoires · 1er objet [[Echoes of Helia]]
-- [[Karma Top]] : 11 parties · 73% de victoires · 1er objet [[Malignance]] ⚠️ petit échantillon
+- [[Karma Support]] : 2634 parties · 48% de victoires · 1er objet [[Echoes of Helia]]
+- [[Karma Mid]] : 52 parties · 44% de victoires · 1er objet [[Malignance]]
+- [[Karma Top]] : 39 parties · 62% de victoires · 1er objet [[Malignance]]
 
 ## Conseils
 **Avec :**

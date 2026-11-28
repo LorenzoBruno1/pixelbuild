@@ -2,41 +2,51 @@
 type: build
 champion: "Smolder"
 role: Mid
-games: 17
-winrate: 0.412
+games: 277
+winrate: 0.458
 patch: "16.23"
 ---
 # Smolder Mid
 
 Champion : [[Smolder]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**17 parties Maître+ · 41% de victoires · 0% des parties** ⚠️ petit échantillon
+**277 parties Maître+ · 46% de victoires · 1% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Essence Reaver]] | 12 | 71% | 50% |
-| 1er objet : [[Hexoptics C44]] | 1 | 6% | 0% |
-| 1er objet : [[Black Cleaver]] | 1 | 6% | 0% |
-| Core : [[Essence Reaver]] → [[Black Cleaver]] → [[Spear of Shojin]] | 2 | 12% | 50% |
-| Core : [[Essence Reaver]] → [[Lord Dominik's Regards]] → [[Spear of Shojin]] | 1 | 6% | 100% |
-| Core : [[Hexoptics C44]] → [[Infinity Edge]] → [[Rapid Firecannon]] | 1 | 6% | 0% |
-| Bottes : [[Ionian Boots of Lucidity]] | 6 | 35% | 17% |
-| Bottes : [[Gluttonous Greaves]] | 4 | 24% | 25% |
-| Bottes : [[Mercury's Treads]] | 3 | 18% | 67% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 4 | 24% | 50% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 4 | 24% | 0% |
-| Sorts : [[Flash]] + [[Teleport]] | 13 | 76% | 31% |
-| Sorts : [[Flash]] + [[Barrier]] | 2 | 12% | 50% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEERE) | 14 | 82% | 43% |
-| Compétences : Q>E>W (QWEQQRQWQWWREEEERW) | 3 | 18% | 33% |
-| Runes : [[Deathfire Touch]] · [[Nimbus Cloak]] · [[Celerity]] · [[Gathering Storm]] / [[Jack Of All Trades]] · [[Magical Footwear]] · Adaptive Force, Move Speed, Health Scaling | 5 | 29% | 40% |
-| Runes : [[Deathfire Touch]] · [[Nimbus Cloak]] · [[Celerity]] · [[Gathering Storm]] / [[Cosmic Insight]] · [[Magical Footwear]] · Adaptive Force, Move Speed, Health Scaling | 2 | 12% | 100% |
+| 1er objet : [[Essence Reaver]] | 249 | 90% | 47% |
+| 1er objet : [[Hubris]] | 11 | 4% | 36% |
+| 1er objet : [[Trinity Force]] | 4 | 1% | 50% |
+| Core : [[Essence Reaver]] → [[Black Cleaver]] → [[Spear of Shojin]] | 31 | 11% | 58% |
+| Core : [[Essence Reaver]] → [[Rapid Firecannon]] → [[Spear of Shojin]] | 28 | 10% | 68% |
+| Core : [[Essence Reaver]] → [[Infinity Edge]] → [[Rapid Firecannon]] | 24 | 9% | 38% |
+| Bottes : [[Ionian Boots of Lucidity]] | 130 | 47% | 46% |
+| Bottes : [[Mercury's Treads]] | 60 | 22% | 42% |
+| Bottes : [[Gluttonous Greaves]] | 38 | 14% | 40% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 75 | 27% | 40% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] | 72 | 26% | 46% |
+| Sorts : [[Flash]] + [[Teleport]] | 165 | 60% | 47% |
+| Sorts : [[Flash]] + [[Barrier]] | 67 | 24% | 46% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWEEREE) | 226 | 82% | 45% |
+| Compétences : Q>E>W (QWEQQRQEQEREEWWRW) | 49 | 18% | 49% |
+| Runes : [[Deathfire Touch]] · [[Nimbus Cloak]] · [[Celerity]] · [[Gathering Storm]] / [[Jack Of All Trades]] · [[Magical Footwear]] · Adaptive Force, Move Speed, Health Scaling | 105 | 38% | 47% |
+| Runes : [[Deathfire Touch]] · [[Nimbus Cloak]] · [[Celerity]] · [[Gathering Storm]] / [[Cosmic Insight]] · [[Magical Footwear]] · Adaptive Force, Move Speed, Health Scaling | 44 | 16% | 41% |
 
-**Objets les plus achetés** : [[Essence Reaver]] 82% (43% V) · [[Spear of Shojin]] 53% (56% V) · [[Infinity Edge]] 29% (0% V) · [[Rapid Firecannon]] 29% (20% V) · [[Black Cleaver]] 29% (40% V) · [[Lord Dominik's Regards]] 12% (50% V) · [[Maw of Malmortius]] 12% (50% V) · [[Mortal Reminder]] 12% (0% V) · [[Endless Hunger]] 6% (100% V) · [[Hexoptics C44]] 6% (0% V) · [[Guardian Angel]] 6% (0% V) · [[Zhonya's Hourglass]] 6% (0% V)
+**Objets les plus achetés** : [[Essence Reaver]] 93% (46% V) · [[Rapid Firecannon]] 54% (52% V) · [[Spear of Shojin]] 42% (53% V) · [[Black Cleaver]] 35% (50% V) · [[Infinity Edge]] 27% (49% V) · [[Mortal Reminder]] 11% (37% V) · [[Guardian Angel]] 9% (48% V) · [[Lord Dominik's Regards]] 8% (46% V) · [[Hubris]] 6% (56% V) · [[Maw of Malmortius]] 5% (46% V) · [[Endless Hunger]] 5% (62% V) · [[Mercurial Scimitar]] 4% (73% V)
+
+**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 25 parties, 48% V
+
+**Face à (même poste)** : [[Malzahar]] 44% (43) · [[Galio]] 44% (16) · [[Fizz]] 23% (13) · [[Zed]] 50% (12) · [[Yasuo]] 50% (12) · [[Twisted Fate]] 55% (11) · [[Yone]] 30% (10) · [[Sylas]] 60% (10) · [[Veigar]] 44% (9) · [[Lux]] 62% (8)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Malzahar]] : devant → [[Rapid Firecannon]] (5/13) · derrière → [[Black Cleaver]] (5/14)
+- vs [[Galio]] : devant → [[Rapid Firecannon]] (5/6)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 5 | [[Spear of Shojin]] 60% · [[Lord Dominik's Regards]] 20% | [[Spear of Shojin]] 20% · [[Rapid Firecannon]] 20% |
-| À égalité | 7 | [[Black Cleaver]] 43% · [[Spear of Shojin]] 43% | [[Rapid Firecannon]] 40% · [[Maw of Malmortius]] 20% |
-| Derrière | 3 | [[Infinity Edge]] 33% · [[Spear of Shojin]] 33% | - |
+| Devant | 58 | [[Rapid Firecannon]] 38% · [[Spear of Shojin]] 24% | [[Rapid Firecannon]] 28% · [[Spear of Shojin]] 17% |
+| À égalité | 93 | [[Black Cleaver]] 29% · [[Rapid Firecannon]] 27% | [[Rapid Firecannon]] 30% · [[Spear of Shojin]] 17% |
+| Derrière | 98 | [[Rapid Firecannon]] 30% · [[Spear of Shojin]] 29% | [[Rapid Firecannon]] 29% · [[Infinity Edge]] 20% |
+- [[Black Cleaver]] en 2e objet : 14% quand devant, 26% quand derrière → plutôt **derrière**

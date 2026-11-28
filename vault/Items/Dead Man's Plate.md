@@ -23,21 +23,24 @@ Reduce the effectiveness of Slows by 15%.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Bard Support]] : acheté dans 44% des parties (211), 54% de victoires
-- [[Cho'Gath Jungle]] : acheté dans 67% des parties (194), 52% de victoires
-- [[Darius Top]] : acheté dans 45% des parties (149), 52% de victoires
-- [[Poppy Support]] : acheté dans 38% des parties (66), 50% de victoires
-- [[Dr. Mundo Jungle]] : acheté dans 85% des parties (62), 50% de victoires
-- [[Nunu & Willump Jungle]] : acheté dans 18% des parties (38), 40% de victoires
-- [[Dr. Mundo Top]] : acheté dans 17% des parties (36), 58% de victoires
-- [[Garen Top]] : acheté dans 14% des parties (34), 62% de victoires
-- [[Cho'Gath Top]] : acheté dans 23% des parties (33), 46% de victoires
-- [[Rammus Jungle]] : acheté dans 31% des parties (33), 48% de victoires
-- [[Darius Jungle]] : acheté dans 62% des parties (30), 50% de victoires
-- [[Trundle Jungle]] : acheté dans 54% des parties (26), 62% de victoires
+- [[Darius Top]] : acheté dans 46% des parties (1035), 55% de victoires
+- [[Cho'Gath Jungle]] : acheté dans 61% des parties (1029), 56% de victoires
+- [[Bard Support]] : acheté dans 50% des parties (713), 52% de victoires
+- [[Garen Top]] : acheté dans 25% des parties (506), 56% de victoires
+- [[Poppy Support]] : acheté dans 54% des parties (339), 56% de victoires
+- [[Singed Top]] : acheté dans 26% des parties (236), 62% de victoires
+- [[Rammus Jungle]] : acheté dans 22% des parties (205), 56% de victoires
+- [[Darius Jungle]] : acheté dans 66% des parties (189), 56% de victoires
+- [[Cho'Gath Top]] : acheté dans 19% des parties (184), 53% de victoires
+- [[Trundle Jungle]] : acheté dans 40% des parties (172), 59% de victoires
+- [[Udyr Jungle]] : acheté dans 18% des parties (154), 50% de victoires
+- [[Nunu & Willump Jungle]] : acheté dans 20% des parties (152), 53% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Urgot Top]] si ≥ 3 AD (16 parties)
-- [[Trundle Jungle]] si ≥ 3 AD (17 parties)
-- [[Singed Top]] si ≥ 3 AD (14 parties)
-- [[Nunu & Willump Jungle]] si ≥ 2 assassins (25 parties)
+- [[Darius Mid]] si ≥ 2 tanks (11 parties)
+- [[Cho'Gath Support]] si ≥ 3 AD (12 parties)
+- [[Volibear Jungle]] si ≥ 3 AD (23 parties)
+- [[Nasus Jungle]] si ≥ 2 tanks (8 parties)
+- [[Singed Mid]] si ≥ 2 tanks (11 parties)
+- [[Twisted Fate Support]] si ≥ 3 AD (16 parties)
+- [[Rammus Jungle]] si ≥ 3 AD (114 parties)

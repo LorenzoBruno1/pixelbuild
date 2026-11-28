@@ -24,16 +24,22 @@ Transforms into Muramana at 360 max Mana.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Ezreal ADC]] : acheté dans 89% des parties (1041), 47% de victoires
-- [[Jayce Top]] : acheté dans 67% des parties (401), 51% de victoires
-- [[Corki ADC]] : acheté dans 34% des parties (205), 53% de victoires
-- [[Varus ADC]] : acheté dans 23% des parties (47), 55% de victoires
-- [[Jayce Mid]] : acheté dans 46% des parties (39), 54% de victoires
-- [[Corki Mid]] : acheté dans 42% des parties (34), 56% de victoires
-- [[Kassadin Mid]] : acheté dans 10% des parties (24), 67% de victoires
-- [[Corki Top]] : acheté dans 43% des parties (21), 48% de victoires
-- [[Ezreal Mid]] : acheté dans 32% des parties (20), 55% de victoires
-- [[Senna ADC]] : acheté dans 35% des parties (8), 62% de victoires
+- [[Ezreal ADC]] : acheté dans 90% des parties (5373), 49% de victoires
+- [[Jayce Top]] : acheté dans 65% des parties (1511), 48% de victoires
+- [[Corki ADC]] : acheté dans 38% des parties (565), 51% de victoires
+- [[Varus ADC]] : acheté dans 19% des parties (218), 56% de victoires
+- [[Jayce Mid]] : acheté dans 56% des parties (156), 49% de victoires
+- [[Ezreal Mid]] : acheté dans 46% des parties (147), 45% de victoires
+- [[Kassadin Mid]] : acheté dans 9% des parties (95), 53% de victoires
+- [[Corki Mid]] : acheté dans 42% des parties (80), 54% de victoires
+- [[Ezreal Top]] : acheté dans 72% des parties (37), 43% de victoires
+- [[Corki Top]] : acheté dans 24% des parties (36), 44% de victoires
+- [[Kai'Sa Mid]] : acheté dans 34% des parties (26), 38% de victoires
+- [[Senna ADC]] : acheté dans 20% des parties (21), 48% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Corki Mid]] si ≥ 2 assassins (25 parties)
+- [[Kassadin Mid]] si ≥ 3 heavy CC (11 parties)
+- [[Senna ADC]] si ≥ 3 AP (14 parties)
+- [[Corki Top]] si ≥ 2 assassins (21 parties)
+- [[Ashe Mid]] si ≥ 3 AD (13 parties)
+- [[Kai'Sa Top]] si ≥ 3 AP (8 parties)

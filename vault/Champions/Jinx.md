@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Marksman]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 591 apparitions : **3% de dégâts magiques**, soins 167/min, contrôle 0.6 s/min, encaisse 1086/min.
+Mesuré sur 5704 apparitions : **3% de dégâts magiques**, soins 169/min, contrôle 0.7 s/min, encaisse 1117/min.
 Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -93,9 +93,10 @@ Missing Health damage cannot exceed {{ monsterexecutemax }} against Monsters.{{ 
 - Valeurs : `BaseDamage` 20 / 35 / 50 · `MaxDamage` 200 / 350 / 500 · `PercentDamage` 25 / 30 / 35 · `AoEDamageMult` 0.8 · `MonsterExecuteMax` 1200 · `AoERadius` 400
 
 ## Builds observés (haut niveau)
-Source : 416 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 3688 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Jinx ADC]] : 416 parties · 52% de victoires · 1er objet [[Hexoptics C44]]
+- [[Jinx ADC]] : 3671 parties · 51% de victoires · 1er objet [[Hexoptics C44]]
+- [[Jinx Mid]] : 17 parties · 47% de victoires · 1er objet [[Hexoptics C44]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

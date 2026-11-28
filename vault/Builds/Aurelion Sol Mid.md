@@ -2,50 +2,61 @@
 type: build
 champion: "Aurelion Sol"
 role: Mid
-games: 95
-winrate: 0.442
+games: 653
+winrate: 0.521
 patch: "16.23"
 ---
 # Aurelion Sol Mid
 
 Champion : [[Aurelion Sol]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**95 parties Maître+ · 44% de victoires · 1% des parties**
+**653 parties Maître+ · 52% de victoires · 2% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Rylai's Crystal Scepter]] | 68 | 72% | 50% |
-| 1er objet : [[Blackfire Torch]] | 23 | 24% | 35% |
-| 1er objet : [[Malignance]] | 1 | 1% | 0% |
-| Core : [[Blackfire Torch]] → [[Rylai's Crystal Scepter]] → [[Liandry's Torment]] | 10 | 10% | 60% |
-| Core : [[Rylai's Crystal Scepter]] → [[Blackfire Torch]] → [[Liandry's Torment]] | 8 | 8% | 75% |
-| Core : [[Rylai's Crystal Scepter]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 6 | 6% | 50% |
-| Bottes : [[Sorcerer's Shoes]] | 54 | 57% | 50% |
-| Bottes : [[Mercury's Treads]] | 26 | 27% | 38% |
-| Bottes : [[Plated Steelcaps]] | 8 | 8% | 25% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 47 | 50% | 47% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 44 | 46% | 46% |
-| Sorts : [[Flash]] + [[Teleport]] | 81 | 85% | 47% |
-| Sorts : [[Exhaust]] + [[Flash]] | 7 | 7% | 14% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEER) | 55 | 58% | 49% |
-| Compétences : Q>E>W (EQWQQRQEQEREEW) | 40 | 42% | 38% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Scorch]] / [[Bone Plating]] · [[Overgrowth]] · Adaptive Force, Adaptive Force, Health Scaling | 22 | 23% | 55% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Scorch]] / [[Cut Down]] · [[Presence of Mind]] · Adaptive Force, Adaptive Force, Health Scaling | 9 | 10% | 22% |
+| 1er objet : [[Blackfire Torch]] | 277 | 42% | 55% |
+| 1er objet : [[Rylai's Crystal Scepter]] | 272 | 42% | 52% |
+| 1er objet : [[Rod of Ages]] | 75 | 12% | 49% |
+| Core : [[Blackfire Torch]] → [[Rylai's Crystal Scepter]] → [[Liandry's Torment]] | 132 | 20% | 58% |
+| Core : [[Rylai's Crystal Scepter]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 37 | 6% | 54% |
+| Core : [[Rylai's Crystal Scepter]] → [[Blackfire Torch]] → [[Liandry's Torment]] | 30 | 5% | 53% |
+| Bottes : [[Sorcerer's Shoes]] | 382 | 58% | 56% |
+| Bottes : [[Mercury's Treads]] | 164 | 25% | 52% |
+| Bottes : [[Plated Steelcaps]] | 44 | 7% | 48% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 330 | 50% | 51% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 226 | 35% | 54% |
+| Sorts : [[Flash]] + [[Teleport]] | 550 | 84% | 52% |
+| Sorts : [[Flash]] + [[Barrier]] | 46 | 7% | 50% |
+| Compétences : Q>E>W (EQWQQRQEQEREEWWRWW) | 406 | 62% | 52% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWEER) | 237 | 36% | 52% |
+| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Scorch]] / [[Bone Plating]] · [[Overgrowth]] · Adaptive Force, Adaptive Force, Health Scaling | 238 | 36% | 50% |
+| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Scorch]] / [[Cut Down]] · [[Presence of Mind]] · Adaptive Force, Adaptive Force, Health Scaling | 111 | 17% | 59% |
 
-**Objets les plus achetés** : [[Rylai's Crystal Scepter]] 95% (47% V) · [[Liandry's Torment]] 58% (58% V) · [[Blackfire Torch]] 45% (44% V) · [[Zhonya's Hourglass]] 24% (48% V) · [[Banshee's Veil]] 8% (62% V) · [[Rabadon's Deathcap]] 7% (43% V) · [[Void Staff]] 7% (43% V) · [[Bloodletter's Curse]] 6% (17% V) · [[Cryptbloom]] 4% (50% V) · [[Shadowflame]] 4% (50% V) · [[Stormsurge]] 2% (0% V) · [[Kaenic Rookern]] 2% (0% V)
+**Objets les plus achetés** : [[Rylai's Crystal Scepter]] 89% (53% V) · [[Liandry's Torment]] 62% (56% V) · [[Blackfire Torch]] 54% (54% V) · [[Zhonya's Hourglass]] 24% (54% V) · [[Archangel's Staff]] 13% (57% V) · [[Rabadon's Deathcap]] 13% (59% V) · [[Rod of Ages]] 12% (50% V) · [[Shadowflame]] 9% (66% V) · [[Bloodletter's Curse]] 8% (60% V) · [[Banshee's Veil]] 6% (62% V) · [[Void Staff]] 6% (56% V) · [[Morellonomicon]] 3% (67% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Blackfire Torch]] si ≥ 2 healers ennemis : Anti-heal, 21 parties, 57% V, ×1.6 plus souvent, **acheté en 1er**
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 19 parties, 42% V
-- [[Mercury's Treads]] si ≥ 2 assassins ennemis : vs burst, 15 parties, 20% V
+- [[Rabadon's Deathcap]] si ≥ 3 heavy CC ennemis : vs crowd control, 8 parties, 75% V, ×1.6 plus souvent
+- [[Archangel's Staff]] si ≥ 3 heavy CC ennemis : vs crowd control, 8 parties, 88% V, ×1.6 plus souvent
+- [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 95 parties, 54% V, ×1.5 plus souvent
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 79 parties, 46% V
+- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 17 parties, 59% V
 
-**Face à (même poste)** : [[Syndra]] 43% (7) · [[Galio]] 40% (5) · [[Twisted Fate]] 40% (5) · [[Anivia]] 60% (5)
+**Face à (même poste)** : [[Yasuo]] 50% (38) · [[Syndra]] 62% (32) · [[Viktor]] 57% (30) · [[Yone]] 44% (27) · [[Fizz]] 38% (24) · [[Sylas]] 56% (23) · [[Twisted Fate]] 65% (23) · [[Veigar]] 55% (22) · [[Zed]] 46% (22) · [[Akali]] 62% (21)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Yasuo]] : devant → [[Liandry's Torment]] (5/9) · derrière → [[Liandry's Torment]] (6/14)
+- vs [[Syndra]] : derrière → [[Rylai's Crystal Scepter]] (6/11)
+- vs [[Viktor]] : devant → [[Rylai's Crystal Scepter]] (4/6)
+- vs [[Yone]] : derrière → [[Rylai's Crystal Scepter]] (7/15)
+- vs [[Fizz]] : derrière → [[Liandry's Torment]] (5/11)
+- vs [[Sylas]] : derrière → [[Rylai's Crystal Scepter]] (5/8)
+- vs [[Veigar]] : devant → [[Rylai's Crystal Scepter]] (9/11)
+- vs [[Zed]] : derrière → [[Rylai's Crystal Scepter]] (4/10)
+- vs [[Akali]] : derrière → [[Liandry's Torment]] (6/10)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 11 | [[Liandry's Torment]] 64% · [[Rylai's Crystal Scepter]] 18% | [[Liandry's Torment]] 33% · [[Cryptbloom]] 22% |
-| À égalité | 31 | [[Rylai's Crystal Scepter]] 45% · [[Liandry's Torment]] 26% | [[Liandry's Torment]] 48% · [[Zhonya's Hourglass]] 19% |
-| Derrière | 39 | [[Liandry's Torment]] 46% · [[Blackfire Torch]] 28% | [[Zhonya's Hourglass]] 35% · [[Liandry's Torment]] 30% |
-- [[Blackfire Torch]] en 2e objet : 9% quand devant, 28% quand derrière → plutôt **derrière**
-- [[Liandry's Torment]] en 2e objet : 64% quand devant, 46% quand derrière → plutôt **devant**
+| Devant | 121 | [[Rylai's Crystal Scepter]] 46% · [[Liandry's Torment]] 40% | [[Liandry's Torment]] 35% · [[Zhonya's Hourglass]] 13% |
+| À égalité | 240 | [[Rylai's Crystal Scepter]] 44% · [[Liandry's Torment]] 34% | [[Liandry's Torment]] 43% · [[Zhonya's Hourglass]] 13% |
+| Derrière | 228 | [[Rylai's Crystal Scepter]] 43% · [[Liandry's Torment]] 35% | [[Liandry's Torment]] 39% · [[Zhonya's Hourglass]] 20% |

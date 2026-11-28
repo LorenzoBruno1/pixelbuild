@@ -2,58 +2,55 @@
 type: build
 champion: "Caitlyn"
 role: ADC
-games: 491
-winrate: 0.485
+games: 4837
+winrate: 0.495
 patch: "16.23"
 ---
 # Caitlyn ADC
 
 Champion : [[Caitlyn]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 
-**491 parties Maître+ · 48% de victoires · 7% des parties**
+**4837 parties Maître+ · 50% de victoires · 14% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Hexoptics C44]] | 235 | 48% | 50% |
-| 1er objet : [[The Collector]] | 157 | 32% | 45% |
-| 1er objet : [[Stormrazor]] | 45 | 9% | 51% |
-| Core : [[Hexoptics C44]] → [[Infinity Edge]] → [[Lord Dominik's Regards]] | 69 | 14% | 55% |
-| Core : [[Hexoptics C44]] → [[Infinity Edge]] → [[Rapid Firecannon]] | 60 | 12% | 52% |
-| Core : [[The Collector]] → [[Infinity Edge]] → [[Lord Dominik's Regards]] | 48 | 10% | 44% |
-| Bottes : [[Berserker's Greaves]] | 387 | 79% | 47% |
-| Bottes : [[Gluttonous Greaves]] | 37 | 8% | 70% |
-| Bottes : [[Boots of Swiftness]] | 21 | 4% | 43% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 211 | 43% | 49% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 176 | 36% | 45% |
-| Sorts : [[Flash]] + [[Barrier]] | 346 | 70% | 48% |
-| Sorts : [[Flash]] + [[Ghost]] | 83 | 17% | 45% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEE) | 465 | 95% | 49% |
-| Compétences : Q>E>W (QEWQQRQEQER) | 18 | 4% | 44% |
-| Runes : [[Lethal Tempo]] · [[Presence of Mind]] · [[Legend Bloodline]] · [[Coup de Grace]] / [[Absolute Focus]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health Scaling | 136 | 28% | 50% |
-| Runes : [[Lethal Tempo]] · [[Presence of Mind]] · [[Legend Bloodline]] · [[Cut Down]] / [[Absolute Focus]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health | 54 | 11% | 39% |
+| 1er objet : [[The Collector]] | 2189 | 45% | 49% |
+| 1er objet : [[Hexoptics C44]] | 2047 | 42% | 50% |
+| 1er objet : [[Stormrazor]] | 209 | 4% | 52% |
+| Core : [[The Collector]] → [[Infinity Edge]] → [[Lord Dominik's Regards]] | 714 | 15% | 53% |
+| Core : [[Hexoptics C44]] → [[Infinity Edge]] → [[Rapid Firecannon]] | 583 | 12% | 56% |
+| Core : [[Hexoptics C44]] → [[Infinity Edge]] → [[Lord Dominik's Regards]] | 554 | 12% | 56% |
+| Bottes : [[Berserker's Greaves]] | 4112 | 85% | 50% |
+| Bottes : [[Boots of Swiftness]] | 333 | 7% | 44% |
+| Bottes : [[Gluttonous Greaves]] | 137 | 3% | 56% |
+| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 1822 | 38% | 50% |
+| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 1793 | 37% | 48% |
+| Sorts : [[Flash]] + [[Barrier]] | 4058 | 84% | 50% |
+| Sorts : [[Exhaust]] + [[Flash]] | 237 | 5% | 49% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWEE) | 3804 | 79% | 50% |
+| Compétences : Q>E>W (QEWQQRQEQEREEW) | 906 | 19% | 48% |
+| Runes : [[Lethal Tempo]] · [[Presence of Mind]] · [[Legend Bloodline]] · [[Coup de Grace]] / [[Absolute Focus]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health Scaling | 2507 | 52% | 50% |
+| Runes : [[Fleet Footwork]] · [[Presence of Mind]] · [[Legend Bloodline]] · [[Coup de Grace]] / [[Absolute Focus]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health Scaling | 420 | 9% | 46% |
 
-**Objets les plus achetés** : [[Infinity Edge]] 84% (52% V) · [[Hexoptics C44]] 54% (51% V) · [[Lord Dominik's Regards]] 41% (57% V) · [[Rapid Firecannon]] 35% (54% V) · [[The Collector]] 35% (46% V) · [[Stormrazor]] 11% (58% V) · [[Mortal Reminder]] 10% (61% V) · [[Guardian Angel]] 8% (71% V) · [[Yun Tal Wildarrows]] 8% (51% V) · [[Phantom Dancer]] 6% (52% V) · [[Bloodthirster]] 4% (50% V) · [[Immortal Shieldbow]] 3% (69% V)
+**Objets les plus achetés** : [[Infinity Edge]] 84% (52% V) · [[Hexoptics C44]] 51% (50% V) · [[The Collector]] 51% (49% V) · [[Lord Dominik's Regards]] 44% (54% V) · [[Rapid Firecannon]] 41% (54% V) · [[Guardian Angel]] 11% (59% V) · [[Bloodthirster]] 9% (53% V) · [[Mortal Reminder]] 9% (53% V) · [[Stormrazor]] 7% (55% V) · [[Yun Tal Wildarrows]] 6% (50% V) · [[Phantom Dancer]] 3% (53% V) · [[Immortal Shieldbow]] 2% (57% V)
 
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Rapid Firecannon]] si ≥ 3 AD ennemis : vs physical damage, 100 parties, 51% V, ×1.5 plus souvent
-
-**Face à (même poste)** : [[Jhin]] 47% (64) · [[Ezreal]] 56% (50) · [[Yunara]] 48% (42) · [[Kai'Sa]] 62% (34) · [[Xayah]] 46% (22) · [[Zeri]] 33% (21) · [[Lucian]] 33% (18) · [[Varus]] 50% (18) · [[Corki]] 61% (18) · [[Aphelios]] 39% (18)
+**Face à (même poste)** : [[Jhin]] 47% (591) · [[Ezreal]] 53% (563) · [[Kai'Sa]] 52% (465) · [[Jinx]] 50% (368) · [[Miss Fortune]] 48% (307) · [[Yunara]] 54% (221) · [[Tristana]] 43% (199) · [[Ashe]] 59% (197) · [[Lucian]] 50% (192) · [[Smolder]] 48% (134)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Jhin]] : devant → [[Infinity Edge]] (17/21) · derrière → [[Infinity Edge]] (9/11)
-- vs [[Ezreal]] : devant → [[Infinity Edge]] (13/15) · derrière → [[Infinity Edge]] (10/13)
-- vs [[Yunara]] : devant → [[Infinity Edge]] (14/15) · derrière → [[Infinity Edge]] (12/14)
-- vs [[Kai'Sa]] : devant → [[Infinity Edge]] (7/10)
-- vs [[Xayah]] : devant → [[Infinity Edge]] (7/9) · derrière → [[Infinity Edge]] (5/5)
-- vs [[Zeri]] : devant → [[Infinity Edge]] (4/5) · derrière → [[Infinity Edge]] (3/5)
-- vs [[Lucian]] : devant → [[Infinity Edge]] (5/6)
-- vs [[Varus]] : derrière → [[Infinity Edge]] (5/7)
-- vs [[Corki]] : devant → [[Infinity Edge]] (7/9)
-- vs [[Aphelios]] : devant → [[Infinity Edge]] (7/7) · derrière → [[Infinity Edge]] (5/6)
+- vs [[Jhin]] : devant → [[Infinity Edge]] (119/151) · derrière → [[Infinity Edge]] (133/178)
+- vs [[Ezreal]] : devant → [[Infinity Edge]] (138/167) · derrière → [[Infinity Edge]] (107/145)
+- vs [[Kai'Sa]] : devant → [[Infinity Edge]] (121/152) · derrière → [[Infinity Edge]] (97/128)
+- vs [[Jinx]] : devant → [[Infinity Edge]] (123/152) · derrière → [[Infinity Edge]] (54/67)
+- vs [[Miss Fortune]] : devant → [[Infinity Edge]] (70/94) · derrière → [[Infinity Edge]] (59/88)
+- vs [[Yunara]] : devant → [[Infinity Edge]] (71/86) · derrière → [[Infinity Edge]] (45/57)
+- vs [[Tristana]] : devant → [[Infinity Edge]] (46/64) · derrière → [[Infinity Edge]] (45/63)
+- vs [[Ashe]] : devant → [[Infinity Edge]] (57/85) · derrière → [[Infinity Edge]] (26/34)
+- vs [[Lucian]] : devant → [[Infinity Edge]] (53/66) · derrière → [[Infinity Edge]] (33/46)
+- vs [[Smolder]] : devant → [[Infinity Edge]] (51/61) · derrière → [[Infinity Edge]] (16/27)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 156 | [[Infinity Edge]] 83% · [[The Collector]] 4% | [[Lord Dominik's Regards]] 42% · [[Rapid Firecannon]] 32% |
-| À égalité | 163 | [[Infinity Edge]] 85% · [[Hexoptics C44]] 3% | [[Lord Dominik's Regards]] 43% · [[Rapid Firecannon]] 29% |
-| Derrière | 120 | [[Infinity Edge]] 81% · [[Hexoptics C44]] 5% | [[Lord Dominik's Regards]] 41% · [[Rapid Firecannon]] 30% |
+| Devant | 1598 | [[Infinity Edge]] 79% · [[Rapid Firecannon]] 5% | [[Lord Dominik's Regards]] 41% · [[Rapid Firecannon]] 29% |
+| À égalité | 1516 | [[Infinity Edge]] 76% · [[Rapid Firecannon]] 7% | [[Lord Dominik's Regards]] 43% · [[Rapid Firecannon]] 27% |
+| Derrière | 1281 | [[Infinity Edge]] 75% · [[Rapid Firecannon]] 8% | [[Lord Dominik's Regards]] 42% · [[Rapid Firecannon]] 28% |

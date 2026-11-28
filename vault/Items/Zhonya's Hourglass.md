@@ -19,66 +19,61 @@ Enter Stasis for 2.5 seconds.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Kai'Sa ADC]] : acheté dans 25% des parties (335), 51% de victoires
-- [[Locke Mid]] : acheté dans 33% des parties (191), 58% de victoires
-- [[Sylas Jungle]] : acheté dans 50% des parties (169), 60% de victoires
-- [[Nidalee Jungle]] : acheté dans 44% des parties (164), 54% de victoires
-- [[Akali Mid]] : acheté dans 32% des parties (159), 55% de victoires
-- [[Fizz Mid]] : acheté dans 66% des parties (157), 45% de victoires
-- [[Sylas Mid]] : acheté dans 32% des parties (144), 55% de victoires
-- [[Taliyah Jungle]] : acheté dans 44% des parties (144), 59% de victoires
-- [[Galio Mid]] : acheté dans 29% des parties (128), 56% de victoires
-- [[Ahri Mid]] : acheté dans 24% des parties (127), 56% de victoires
-- [[Viktor Mid]] : acheté dans 28% des parties (127), 55% de victoires
-- [[Syndra Mid]] : acheté dans 17% des parties (120), 48% de victoires
+- [[Kai'Sa ADC]] : acheté dans 31% des parties (2291), 54% de victoires
+- [[Fizz Mid]] : acheté dans 61% des parties (1153), 52% de victoires
+- [[Morgana Support]] : acheté dans 52% des parties (987), 53% de victoires
+- [[Ahri Mid]] : acheté dans 32% des parties (966), 53% de victoires
+- [[Lissandra Mid]] : acheté dans 54% des parties (898), 52% de victoires
+- [[Akali Mid]] : acheté dans 37% des parties (858), 50% de victoires
+- [[Sylas Mid]] : acheté dans 38% des parties (856), 54% de victoires
+- [[Sylas Jungle]] : acheté dans 52% des parties (851), 55% de victoires
+- [[Viktor Mid]] : acheté dans 34% des parties (787), 55% de victoires
+- [[Locke Mid]] : acheté dans 36% des parties (741), 53% de victoires
+- [[Syndra Mid]] : acheté dans 27% des parties (689), 53% de victoires
+- [[Lillia Jungle]] : acheté dans 51% des parties (613), 56% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Aurelion Sol ADC]] si ≥ 3 AD (14 parties)
-- [[Aurelion Sol ADC]] si ≥ 2 healers (10 parties)
-- [[Kog'Maw ADC]] si ≥ 3 AD (14 parties)
-- [[Vel'Koz ADC]] si ≥ 2 assassins (20 parties)
-- [[Vel'Koz ADC]] si ≥ 3 AP (19 parties)
-- [[Vel'Koz Support]] si ≥ 3 AD (12 parties)
-- [[Vel'Koz Mid]] si ≥ 2 assassins (11 parties)
-- [[Ekko Jungle]] si ≥ 3 AD (25 parties)
-- [[Vladimir ADC]] si ≥ 2 assassins (8 parties)
-- [[Swain Mid]] si ≥ 2 assassins (11 parties)
-- [[Diana Mid]] si ≥ 3 AD (29 parties)
-- [[Singed Top]] si ≥ 2 healers (8 parties)
-- [[Annie Mid]] si ≥ 2 healers (12 parties)
-- [[Syndra ADC]] si ≥ 3 AP (15 parties)
-- [[Syndra ADC]] si ≥ 2 assassins (20 parties)
-- [[Syndra Mid]] si ≥ 2 assassins (73 parties)
-- [[Twitch ADC]] si ≥ 2 assassins (16 parties)
-- [[Anivia Top]] si ≥ 2 healers (8 parties)
-- [[Anivia Support]] si ≥ 3 AD (20 parties)
-- [[Mel Mid]] si ≥ 2 assassins (8 parties)
-- [[Mel ADC]] si ≥ 3 AP (11 parties)
-- [[Akali Top]] si ≥ 3 AD (43 parties)
-- [[Akali Top]] si ≥ 3 heavy CC (13 parties)
-- [[Elise Support]] si ≥ 2 healers (8 parties)
-- [[Sylas Support]] si ≥ 3 AD (26 parties)
-- [[Kennen Top]] si ≥ 2 healers (18 parties)
-- [[Kennen Top]] si ≥ 3 AD (23 parties)
-- [[Varus ADC]] si ≥ 2 assassins (17 parties)
-- [[Varus Top]] si ≥ 2 assassins (8 parties)
-- [[Mordekaiser Top]] si ≥ 2 healers (13 parties)
-- [[Aurora Mid]] si ≥ 3 AP (17 parties)
-- [[Ivern Jungle]] si ≥ 2 healers (9 parties)
-- [[Ryze Mid]] si ≥ 3 AD (14 parties)
-- [[Azir Top]] si ≥ 2 assassins (8 parties)
-- [[Zoe Mid]] si ≥ 2 assassins (26 parties)
-- [[Zoe Mid]] si ≥ 3 AD (25 parties)
-- [[Jax Top]] si ≥ 3 AD (51 parties)
-- [[Taliyah ADC]] si ≥ 3 AP (13 parties)
-- [[Gragas Top]] si ≥ 2 healers (10 parties)
-- [[Ziggs ADC]] si ≥ 2 assassins (20 parties)
-- [[Ziggs ADC]] si ≥ 3 AD (16 parties)
-- [[Zyra Jungle]] si ≥ 3 AD (43 parties)
-- [[Orianna Mid]] si ≥ 3 heavy CC (8 parties)
-- [[Orianna Mid]] si ≥ 2 assassins (43 parties)
-- [[Vex Mid]] si ≥ 3 AD (25 parties)
-- [[Cassiopeia Top]] si ≥ 3 AD (10 parties)
-- [[Cassiopeia Top]] si ≥ 2 assassins (10 parties)
-- [[Cassiopeia Top]] si ≥ 2 healers (8 parties)
-- [[Cassiopeia ADC]] si ≥ 3 AP (8 parties)
+- [[Aurelion Sol Mid]] si ≥ 2 assassins (95 parties)
+- [[Aurelion Sol ADC]] si ≥ 3 AD (41 parties)
+- [[Hwei Support]] si ≥ 2 assassins (14 parties)
+- [[Vel'Koz ADC]] si ≥ 2 assassins (55 parties)
+- [[Vel'Koz Top]] si ≥ 2 assassins (11 parties)
+- [[Ekko Top]] si ≥ 3 AD (9 parties)
+- [[Vladimir ADC]] si ≥ 3 AD (13 parties)
+- [[Vladimir ADC]] si ≥ 2 assassins (13 parties)
+- [[Brand ADC]] si ≥ 2 assassins (17 parties)
+- [[Brand Top]] si ≥ 3 AD (27 parties)
+- [[Brand Jungle]] si ≥ 3 AD (16 parties)
+- [[Ahri Top]] si ≥ 2 assassins (9 parties)
+- [[Lux ADC]] si ≥ 2 assassins (25 parties)
+- [[Kassadin Top]] si ≥ 2 assassins (9 parties)
+- [[Annie Mid]] si ≥ 2 assassins (87 parties)
+- [[Annie Top]] si ≥ 2 assassins (8 parties)
+- [[Syndra Support]] si ≥ 3 AP (8 parties)
+- [[Twitch Mid]] si ≥ 2 tanks (9 parties)
+- [[Mel Support]] si ≥ 2 assassins (34 parties)
+- [[Mel Top]] si ≥ 2 assassins (8 parties)
+- [[Heimerdinger Support]] si ≥ 2 tanks (18 parties)
+- [[Heimerdinger ADC]] si ≥ 3 AD (14 parties)
+- [[Twisted Fate Support]] si ≥ 3 AD (9 parties)
+- [[Twisted Fate Support]] si ≥ 2 assassins (8 parties)
+- [[Kennen Support]] si ≥ 2 tanks (9 parties)
+- [[Kennen Support]] si ≥ 2 assassins (11 parties)
+- [[Rumble Mid]] si ≥ 2 assassins (21 parties)
+- [[Aurora Top]] si ≥ 3 AD (20 parties)
+- [[Veigar ADC]] si ≥ 3 AD (48 parties)
+- [[Locke ADC]] si ≥ 3 AD (8 parties)
+- [[Locke ADC]] si ≥ 2 assassins (12 parties)
+- [[Xerath Mid]] si ≥ 2 assassins (105 parties)
+- [[Taliyah ADC]] si ≥ 3 AP (22 parties)
+- [[Gragas Mid]] si ≥ 2 healers (11 parties)
+- [[Lissandra Top]] si ≥ 3 heavy CC (8 parties)
+- [[Morgana Jungle]] si ≥ 2 assassins (37 parties)
+- [[Morgana Top]] si ≥ 2 tanks (9 parties)
+- [[Ziggs Support]] si ≥ 3 AD (14 parties)
+- [[Fiddlesticks Mid]] si ≥ 2 healers (8 parties)
+- [[Vex Support]] si ≥ 3 AD (9 parties)
+- [[Vex Top]] si ≥ 2 tanks (12 parties)
+- [[Kai'Sa Mid]] si ≥ 2 tanks (8 parties)
+- [[Cassiopeia Top]] si ≥ 3 AD (16 parties)
+- [[Cassiopeia Mid]] si ≥ 2 assassins (65 parties)

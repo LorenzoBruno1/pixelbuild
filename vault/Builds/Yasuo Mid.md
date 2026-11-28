@@ -2,60 +2,56 @@
 type: build
 champion: "Yasuo"
 role: Mid
-games: 394
-winrate: 0.536
+games: 3092
+winrate: 0.51
 patch: "16.23"
 ---
 # Yasuo Mid
 
 Champion : [[Yasuo]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**394 parties Maître+ · 54% de victoires · 6% des parties**
+**3092 parties Maître+ · 51% de victoires · 9% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Immortal Shieldbow]] | 235 | 60% | 55% |
-| 1er objet : [[Stormrazor]] | 54 | 14% | 44% |
-| 1er objet : [[Blade of The Ruined King]] | 42 | 11% | 50% |
-| Core : [[Immortal Shieldbow]] → [[Infinity Edge]] → [[Death's Dance]] | 58 | 15% | 66% |
-| Core : [[Immortal Shieldbow]] → [[Lord Dominik's Regards]] → [[Death's Dance]] | 16 | 4% | 69% |
-| Core : [[Blade of The Ruined King]] → [[Lord Dominik's Regards]] → [[Immortal Shieldbow]] | 9 | 2% | 33% |
-| Bottes : [[Berserker's Greaves]] | 364 | 92% | 54% |
-| Bottes : [[Plated Steelcaps]] | 11 | 3% | 64% |
-| Bottes : [[Boots of Swiftness]] | 9 | 2% | 33% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 162 | 41% | 56% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 146 | 37% | 51% |
-| Sorts : [[Exhaust]] + [[Flash]] | 249 | 63% | 53% |
-| Sorts : [[Flash]] + [[Ignite]] | 109 | 28% | 54% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 386 | 98% | 53% |
-| Compétences : E>Q>W (QEWEEREQEQRQQWWR) | 6 | 2% | 83% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Shield Bash]] · [[Bone Plating]] · Attack Speed, Adaptive Force, Health | 43 | 11% | 56% |
-| Runes : [[Lethal Tempo]] · [[Absorb Life]] · [[Legend Alacrity]] · [[Last Stand]] / [[Overgrowth]] · [[Second Wind]] · Attack Speed, Adaptive Force, Health Scaling | 35 | 9% | 54% |
+| 1er objet : [[Immortal Shieldbow]] | 1248 | 40% | 54% |
+| 1er objet : [[Blade of The Ruined King]] | 696 | 22% | 49% |
+| 1er objet : [[Kraken Slayer]] | 536 | 17% | 52% |
+| Core : [[Immortal Shieldbow]] → [[Infinity Edge]] → [[Death's Dance]] | 248 | 8% | 58% |
+| Core : [[Kraken Slayer]] → [[Infinity Edge]] → [[Immortal Shieldbow]] | 158 | 5% | 56% |
+| Core : [[Blade of The Ruined King]] → [[Infinity Edge]] → [[Immortal Shieldbow]] | 151 | 5% | 54% |
+| Bottes : [[Berserker's Greaves]] | 2734 | 88% | 52% |
+| Bottes : [[Mercury's Treads]] | 185 | 6% | 46% |
+| Bottes : [[Plated Steelcaps]] | 82 | 3% | 54% |
+| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 1312 | 42% | 51% |
+| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 955 | 31% | 53% |
+| Sorts : [[Flash]] + [[Ignite]] | 1889 | 61% | 51% |
+| Sorts : [[Exhaust]] + [[Flash]] | 992 | 32% | 51% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 2881 | 93% | 51% |
+| Compétences : E>Q>W (QEWEEREQEQRQQWWR) | 154 | 5% | 56% |
+| Runes : [[Lethal Tempo]] · [[Absorb Life]] · [[Legend Alacrity]] · [[Last Stand]] / [[Overgrowth]] · [[Second Wind]] · Attack Speed, Adaptive Force, Health Scaling | 1044 | 34% | 50% |
+| Runes : [[Fleet Footwork]] · [[Absorb Life]] · [[Legend Alacrity]] · [[Last Stand]] / [[Overgrowth]] · [[Second Wind]] · Attack Speed, Adaptive Force, Health Scaling | 204 | 7% | 50% |
 
-**Objets les plus achetés** : [[Immortal Shieldbow]] 83% (55% V) · [[Infinity Edge]] 47% (60% V) · [[Death's Dance]] 30% (61% V) · [[Lord Dominik's Regards]] 21% (58% V) · [[Stormrazor]] 16% (44% V) · [[Blade of The Ruined King]] 13% (51% V) · [[Kraken Slayer]] 9% (65% V) · [[Mortal Reminder]] 9% (47% V) · [[Guardian Angel]] 8% (66% V) · [[Phantom Dancer]] 4% (53% V) · [[Wit's End]] 2% (44% V) · [[Randuin's Omen]] 2% (50% V)
+**Objets les plus achetés** : [[Immortal Shieldbow]] 77% (54% V) · [[Infinity Edge]] 46% (55% V) · [[Blade of The Ruined King]] 34% (50% V) · [[Death's Dance]] 25% (57% V) · [[Kraken Slayer]] 21% (53% V) · [[Lord Dominik's Regards]] 19% (56% V) · [[Stormrazor]] 16% (51% V) · [[Mortal Reminder]] 12% (51% V) · [[Guardian Angel]] 7% (62% V) · [[Wit's End]] 5% (53% V) · [[Phantom Dancer]] 4% (48% V) · [[Bloodthirster]] 3% (62% V)
 
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Mortal Reminder]] si ≥ 2 healers ennemis : Anti-heal, 23 parties, 48% V, ×4.0 plus souvent
-- [[Blade of The Ruined King]] si ≥ 3 heavy CC ennemis : vs crowd control, 9 parties, 44% V, ×2.0 plus souvent, **acheté en 1er**
-- [[Blade of The Ruined King]] si ≥ 2 tanks ennemis : vs tanks, 34 parties, 59% V, ×1.7 plus souvent, **acheté en 1er**
-- [[Lord Dominik's Regards]] si ≥ 2 tanks ennemis : vs tanks, 54 parties, 59% V, ×1.5 plus souvent
-- [[Death's Dance]] si ≥ 2 assassins ennemis : vs burst, 69 parties, 59% V, ×1.5 plus souvent
-
-**Face à (même poste)** : [[Syndra]] 40% (25) · [[Akali]] 57% (21) · [[Locke]] 33% (21) · [[Zed]] 56% (16) · [[Viktor]] 44% (16) · [[Yone]] 50% (16) · [[Galio]] 64% (14) · [[Orianna]] 62% (13) · [[Sylas]] 54% (13) · [[Ahri]] 54% (13)
+**Face à (même poste)** : [[Yone]] 48% (199) · [[Zed]] 52% (153) · [[Akali]] 55% (139) · [[Ahri]] 55% (120) · [[Malzahar]] 51% (94) · [[Syndra]] 53% (91) · [[Vex]] 51% (90) · [[Locke]] 49% (90) · [[Fizz]] 55% (88) · [[Viktor]] 40% (84)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Syndra]] : devant → [[Infinity Edge]] (7/12) · derrière → [[Infinity Edge]] (4/6)
-- vs [[Akali]] : devant → [[Infinity Edge]] (4/6)
-- vs [[Zed]] : devant → [[Infinity Edge]] (4/6)
-- vs [[Viktor]] : devant → [[Infinity Edge]] (4/7)
-- vs [[Galio]] : devant → [[Lord Dominik's Regards]] (3/7)
-- vs [[Sylas]] : devant → [[Infinity Edge]] (3/5)
+- vs [[Yone]] : devant → [[Immortal Shieldbow]] (29/69) · derrière → [[Immortal Shieldbow]] (30/52)
+- vs [[Zed]] : devant → [[Infinity Edge]] (18/43) · derrière → [[Immortal Shieldbow]] (12/37)
+- vs [[Akali]] : devant → [[Infinity Edge]] (15/39) · derrière → [[Immortal Shieldbow]] (14/37)
+- vs [[Ahri]] : devant → [[Infinity Edge]] (17/43) · derrière → [[Infinity Edge]] (9/23)
+- vs [[Malzahar]] : devant → [[Immortal Shieldbow]] (12/34) · derrière → [[Immortal Shieldbow]] (6/14)
+- vs [[Syndra]] : devant → [[Infinity Edge]] (17/32) · derrière → [[Infinity Edge]] (8/16)
+- vs [[Vex]] : devant → [[Immortal Shieldbow]] (8/19) · derrière → [[Immortal Shieldbow]] (13/23)
+- vs [[Locke]] : devant → [[Immortal Shieldbow]] (8/28) · derrière → [[Infinity Edge]] (9/21)
+- vs [[Fizz]] : devant → [[Infinity Edge]] (16/29) · derrière → [[Immortal Shieldbow]] (15/26)
+- vs [[Viktor]] : devant → [[Infinity Edge]] (15/29) · derrière → [[Immortal Shieldbow]] (6/16)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 134 | [[Infinity Edge]] 50% · [[Immortal Shieldbow]] 22% | [[Death's Dance]] 54% · [[Infinity Edge]] 10% |
-| À égalité | 120 | [[Infinity Edge]] 46% · [[Immortal Shieldbow]] 30% | [[Death's Dance]] 43% · [[Lord Dominik's Regards]] 18% |
-| Derrière | 73 | [[Infinity Edge]] 44% · [[Immortal Shieldbow]] 33% | [[Death's Dance]] 33% · [[Infinity Edge]] 18% |
-- [[Death's Dance]] en 3e objet : 54% quand devant, 33% quand derrière → plutôt **devant**
-- [[Immortal Shieldbow]] en 2e objet : 22% quand devant, 33% quand derrière → plutôt **derrière**
+| Devant | 1063 | [[Infinity Edge]] 36% · [[Immortal Shieldbow]] 35% | [[Death's Dance]] 30% · [[Infinity Edge]] 22% |
+| À égalité | 956 | [[Immortal Shieldbow]] 37% · [[Infinity Edge]] 34% | [[Death's Dance]] 26% · [[Infinity Edge]] 23% |
+| Derrière | 687 | [[Immortal Shieldbow]] 42% · [[Infinity Edge]] 28% | [[Infinity Edge]] 27% · [[Death's Dance]] 19% |
+- [[Death's Dance]] en 3e objet : 30% quand devant, 19% quand derrière → plutôt **devant**

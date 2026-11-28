@@ -2,58 +2,57 @@
 type: build
 champion: "Shaco"
 role: Jungle
-games: 248
-winrate: 0.516
+games: 1526
+winrate: 0.486
 patch: "16.23"
 ---
 # Shaco Jungle
 
 Champion : [[Shaco]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
-**248 parties Maître+ · 52% de victoires · 4% des parties**
+**1526 parties Maître+ · 49% de victoires · 4% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 94 | 38% | 52% |
-| 1er objet : [[Liandry's Torment]] | 53 | 21% | 57% |
-| 1er objet : [[Umbral Glaive]] | 34 | 14% | 62% |
-| Core : [[Blackfire Torch]] → [[Imperial Mandate]] → [[Liandry's Torment]] | 32 | 13% | 53% |
-| Core : [[Liandry's Torment]] → [[Malignance]] → [[Imperial Mandate]] | 20 | 8% | 65% |
-| Core : [[Liandry's Torment]] → [[Cryptbloom]] → [[Imperial Mandate]] | 20 | 8% | 45% |
-| Bottes : [[Ionian Boots of Lucidity]] | 144 | 58% | 54% |
-| Bottes : [[Berserker's Greaves]] | 37 | 15% | 38% |
-| Bottes : [[Boots of Swiftness]] | 19 | 8% | 53% |
-| Départ : [[Scorchclaw Pup]] | 82 | 33% | 51% |
-| Départ : [[Gustwalker Hatchling]] | 52 | 21% | 56% |
-| Sorts : [[Smite]] + [[Ignite]] | 232 | 94% | 50% |
-| Sorts : [[Flash]] + [[Smite]] | 13 | 5% | 69% |
-| Compétences : W>E>Q (WQWEWRWEWEREEQQRQ) | 158 | 64% | 53% |
-| Compétences : E>Q>W (WQEWWREEEERQQQQRW) | 61 | 25% | 43% |
-| Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Jack Of All Trades]] / [[Sudden Impact]] · [[Ultimate Hunter]] · Ability Haste, Adaptive Force, Health Scaling | 40 | 16% | 55% |
-| Runes : [[Arcane Comet]] · [[Axiom Arcanist]] · [[Transcendence]] · [[Gathering Storm]] / [[Legend Haste]] · [[Cut Down]] · Ability Haste, Adaptive Force, Health Scaling | 37 | 15% | 38% |
+| 1er objet : [[Blackfire Torch]] | 368 | 24% | 53% |
+| 1er objet : [[Youmuu's Ghostblade]] | 352 | 23% | 45% |
+| 1er objet : [[Voltaic Cyclosword]] | 341 | 22% | 45% |
+| Core : [[Blackfire Torch]] → [[Imperial Mandate]] → [[Liandry's Torment]] | 118 | 8% | 56% |
+| Core : [[Voltaic Cyclosword]] → [[Infinity Edge]] → [[The Collector]] | 86 | 6% | 45% |
+| Core : [[Voltaic Cyclosword]] → [[Lord Dominik's Regards]] → [[The Collector]] | 65 | 4% | 43% |
+| Bottes : [[Berserker's Greaves]] | 537 | 35% | 45% |
+| Bottes : [[Ionian Boots of Lucidity]] | 430 | 28% | 54% |
+| Bottes : [[Boots of Swiftness]] | 319 | 21% | 46% |
+| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 277 | 18% | 46% |
+| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 228 | 15% | 50% |
+| Sorts : [[Smite]] + [[Ignite]] | 1415 | 93% | 49% |
+| Sorts : [[Flash]] + [[Smite]] | 96 | 6% | 43% |
+| Compétences : E>Q>W (WQEEEREQEQRQQWWRWW) | 680 | 45% | 46% |
+| Compétences : W>E>Q (WQWEWRWEWEREEQQRQQ) | 463 | 30% | 54% |
+| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Coup de Grace]] · [[Legend Alacrity]] · Attack Speed, Adaptive Force, Health Scaling | 423 | 28% | 46% |
+| Runes : [[Dark Harvest]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Coup de Grace]] · [[Legend Alacrity]] · Attack Speed, Adaptive Force, Health Scaling | 132 | 9% | 38% |
 
-**Objets les plus achetés** : [[Imperial Mandate]] 52% (54% V) · [[Liandry's Torment]] 41% (56% V) · [[Blackfire Torch]] 38% (53% V) · [[Voltaic Cyclosword]] 23% (49% V) · [[Umbral Glaive]] 17% (57% V) · [[Cryptbloom]] 16% (55% V) · [[Youmuu's Ghostblade]] 15% (46% V) · [[Lord Dominik's Regards]] 15% (43% V) · [[Malignance]] 14% (57% V) · [[The Collector]] 14% (38% V) · [[Serpent's Fang]] 12% (52% V) · [[Infinity Edge]] 8% (53% V)
+**Objets les plus achetés** : [[Voltaic Cyclosword]] 45% (49% V) · [[The Collector]] 43% (44% V) · [[Youmuu's Ghostblade]] 30% (46% V) · [[Lord Dominik's Regards]] 28% (51% V) · [[Infinity Edge]] 26% (50% V) · [[Blackfire Torch]] 25% (53% V) · [[Liandry's Torment]] 23% (57% V) · [[Imperial Mandate]] 19% (56% V) · [[Umbral Glaive]] 14% (50% V) · [[Serpent's Fang]] 7% (51% V) · [[Hubris]] 7% (55% V) · [[Cryptbloom]] 6% (56% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Malignance]] si ≥ 3 AD ennemis : vs physical damage, 25 parties, 60% V, ×2.7 plus souvent
-- [[The Collector]] si ≥ 3 AP ennemis : vs magic damage, 22 parties, 50% V, ×2.3 plus souvent
-- [[Cryptbloom]] si ≥ 3 AD ennemis : vs physical damage, 27 parties, 59% V, ×2.2 plus souvent
-- [[Malignance]] si ≥ 2 assassins ennemis : vs burst, 21 parties, 62% V, ×1.8 plus souvent
-- [[Blackfire Torch]] si ≥ 3 heavy CC ennemis : vs crowd control, 11 parties, 36% V, ×1.7 plus souvent, **acheté en 1er**
-- [[Youmuu's Ghostblade]] si ≥ 3 AP ennemis : vs magic damage, 21 parties, 57% V, ×1.6 plus souvent, **acheté en 1er**
-- [[Berserker's Greaves]] si ≥ 3 AP ennemis : vs magic damage, 21 parties, 48% V
+- [[Liandry's Torment]] si ≥ 3 heavy CC ennemis : vs crowd control, 26 parties, 46% V, ×1.5 plus souvent
 
-**Face à (même poste)** : [[Lee Sin]] 56% (27) · [[Hecarim]] 32% (19) · [[Graves]] 44% (18) · [[Talon]] 50% (10) · [[Kayn]] 30% (10) · [[Jarvan IV]] 62% (8) · [[Taliyah]] 71% (7) · [[Bel'Veth]] 57% (7) · [[Qiyana]] 57% (7) · [[Kindred]] 67% (6)
+**Face à (même poste)** : [[Lee Sin]] 63% (106) · [[Kayn]] 50% (74) · [[Master Yi]] 58% (71) · [[Graves]] 43% (63) · [[Jarvan IV]] 55% (60) · [[Hecarim]] 37% (46) · [[Cho'Gath]] 50% (40) · [[Ekko]] 45% (40) · [[Qiyana]] 51% (37) · [[Wukong]] 40% (35)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Lee Sin]] : devant → [[Imperial Mandate]] (3/5) · derrière → [[Imperial Mandate]] (3/6)
+- vs [[Lee Sin]] : devant → [[The Collector]] (13/30) · derrière → [[Imperial Mandate]] (6/21)
+- vs [[Kayn]] : devant → [[The Collector]] (4/19) · derrière → [[The Collector]] (4/16)
+- vs [[Master Yi]] : devant → [[The Collector]] (5/15) · derrière → [[The Collector]] (11/22)
+- vs [[Graves]] : devant → [[The Collector]] (5/15) · derrière → [[The Collector]] (9/20)
+- vs [[Jarvan IV]] : devant → [[The Collector]] (4/9) · derrière → [[Liandry's Torment]] (3/11)
+- vs [[Hecarim]] : devant → [[The Collector]] (4/11) · derrière → [[Imperial Mandate]] (3/18)
+- vs [[Ekko]] : devant → [[The Collector]] (5/11) · derrière → [[The Collector]] (4/10)
+- vs [[Qiyana]] : devant → [[The Collector]] (5/10)
+- vs [[Wukong]] : devant → [[Imperial Mandate]] (3/7) · derrière → [[Voltaic Cyclosword]] (4/10)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 58 | [[Imperial Mandate]] 40% · [[Liandry's Torment]] 17% | [[Malignance]] 14% · [[Cryptbloom]] 10% |
-| À égalité | 120 | [[Imperial Mandate]] 50% · [[Voltaic Cyclosword]] 18% | [[Cryptbloom]] 19% · [[Malignance]] 12% |
-| Derrière | 57 | [[Imperial Mandate]] 54% · [[The Collector]] 18% | [[Liandry's Torment]] 23% · [[Lord Dominik's Regards]] 19% |
-- [[Liandry's Torment]] en 3e objet : 5% quand devant, 23% quand derrière → plutôt **derrière**
-- [[Imperial Mandate]] en 2e objet : 40% quand devant, 54% quand derrière → plutôt **derrière**
-- [[Liandry's Torment]] en 2e objet : 17% quand devant, 7% quand derrière → plutôt **devant**
+| Devant | 396 | [[The Collector]] 34% · [[Voltaic Cyclosword]] 14% | [[Lord Dominik's Regards]] 22% · [[Infinity Edge]] 18% |
+| À égalité | 683 | [[The Collector]] 32% · [[Voltaic Cyclosword]] 16% | [[Lord Dominik's Regards]] 23% · [[Infinity Edge]] 16% |
+| Derrière | 339 | [[The Collector]] 32% · [[Imperial Mandate]] 16% | [[Lord Dominik's Regards]] 21% · [[Infinity Edge]] 16% |

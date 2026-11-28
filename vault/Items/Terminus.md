@@ -22,21 +22,24 @@ Alternate between Light and Dark Attacks against champions: Light Attacks grant 
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Kai'Sa ADC]] : acheté dans 43% des parties (581), 55% de victoires
-- [[Kalista ADC]] : acheté dans 65% des parties (306), 56% de victoires
-- [[Varus ADC]] : acheté dans 40% des parties (80), 56% de victoires
-- [[Katarina Mid]] : acheté dans 24% des parties (79), 48% de victoires
-- [[Warwick Top]] : acheté dans 48% des parties (75), 55% de victoires
-- [[Kog'Maw ADC]] : acheté dans 32% des parties (58), 53% de victoires
-- [[Katarina ADC]] : acheté dans 60% des parties (44), 48% de victoires
-- [[Bel'Veth Jungle]] : acheté dans 19% des parties (40), 60% de victoires
-- [[Vayne ADC]] : acheté dans 25% des parties (26), 62% de victoires
-- [[Kalista Top]] : acheté dans 60% des parties (21), 57% de victoires
-- [[Master Yi Jungle]] : acheté dans 7% des parties (20), 80% de victoires
-- [[Irelia Top]] : acheté dans 5% des parties (20), 45% de victoires
+- [[Kai'Sa ADC]] : acheté dans 46% des parties (3364), 54% de victoires
+- [[Kalista ADC]] : acheté dans 61% des parties (1068), 54% de victoires
+- [[Varus ADC]] : acheté dans 44% des parties (506), 54% de victoires
+- [[Kog'Maw ADC]] : acheté dans 44% des parties (356), 55% de victoires
+- [[Vayne ADC]] : acheté dans 30% des parties (329), 53% de victoires
+- [[Katarina Mid]] : acheté dans 19% des parties (321), 54% de victoires
+- [[Bel'Veth Jungle]] : acheté dans 22% des parties (229), 66% de victoires
+- [[Katarina ADC]] : acheté dans 59% des parties (126), 44% de victoires
+- [[Vayne Top]] : acheté dans 18% des parties (100), 54% de victoires
+- [[Kalista Top]] : acheté dans 58% des parties (97), 55% de victoires
+- [[Warwick Top]] : acheté dans 17% des parties (88), 57% de victoires
+- [[Irelia Top]] : acheté dans 6% des parties (82), 60% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Kalista Top]] si ≥ 3 AP (13 parties)
-- [[Kalista Top]] si ≥ 2 assassins (15 parties)
-- [[Warwick Top]] si ≥ 2 tanks (49 parties)
-- [[Bel'Veth Jungle]] si ≥ 2 tanks (26 parties)
+- [[Kalista Mid]] si ≥ 2 healers (12 parties)
+- [[Master Yi Top]] si ≥ 2 tanks (13 parties)
+- [[Master Yi Top]] si ≥ 2 assassins (14 parties)
+- [[Warwick Top]] si ≥ 2 tanks (52 parties)
+- [[Katarina Top]] si ≥ 2 healers (11 parties)
+- [[Katarina Top]] si ≥ 2 tanks (10 parties)
+- [[Kai'Sa Jungle]] si ≥ 3 AD (8 parties)

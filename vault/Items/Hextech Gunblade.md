@@ -21,17 +21,21 @@ Shocks the target enemy champion, dealing  magic damage and slowing them by 25% 
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Akali Mid]] : acheté dans 89% des parties (447), 50% de victoires
-- [[Akali Top]] : acheté dans 82% des parties (176), 48% de victoires
-- [[Ezreal Mid]] : acheté dans 81% des parties (50), 46% de victoires
-- [[Kennen Top]] : acheté dans 21% des parties (45), 40% de victoires
-- [[Jax Top]] : acheté dans 6% des parties (26), 69% de victoires
-- [[Volibear Top]] : acheté dans 9% des parties (23), 35% de victoires
-- [[Katarina Mid]] : acheté dans 7% des parties (23), 65% de victoires
-- [[Ezreal ADC]] : acheté dans 2% des parties (20), 40% de victoires
-- [[Sylas Mid]] : acheté dans 4% des parties (18), 56% de victoires
-- [[LeBlanc Mid]] : acheté dans 5% des parties (17), 41% de victoires
-- [[Ekko Mid]] : acheté dans 4% des parties (16), 62% de victoires
+- [[Akali Mid]] : acheté dans 82% des parties (1929), 50% de victoires
+- [[Akali Top]] : acheté dans 80% des parties (848), 47% de victoires
+- [[Katarina Mid]] : acheté dans 16% des parties (258), 48% de victoires
+- [[Kennen Top]] : acheté dans 24% des parties (208), 49% de victoires
+- [[Jax Top]] : acheté dans 9% des parties (189), 60% de victoires
+- [[Ezreal Mid]] : acheté dans 55% des parties (177), 44% de victoires
+- [[Volibear Top]] : acheté dans 14% des parties (166), 57% de victoires
+- [[Jax Jungle]] : acheté dans 10% des parties (47), 66% de victoires
+- [[LeBlanc Mid]] : acheté dans 2% des parties (42), 45% de victoires
+- [[Sylas Mid]] : acheté dans 2% des parties (40), 50% de victoires
+- [[Volibear Mid]] : acheté dans 47% des parties (24), 42% de victoires
+- [[Ekko Mid]] : acheté dans 2% des parties (23), 61% de victoires
 
 ## Acheté en réaction à la compo adverse
--
+- [[Volibear Mid]] si ≥ 3 AD (16 parties)
+- [[Kennen Mid]] si ≥ 3 AD (8 parties)
+- [[Kennen Mid]] si ≥ 2 assassins (8 parties)
+- [[Jax Jungle]] si ≥ 3 heavy CC (9 parties)

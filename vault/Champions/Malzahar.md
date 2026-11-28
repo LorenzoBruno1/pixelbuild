@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 289 apparitions : **97% de dégâts magiques**, soins 64/min, contrôle 2.1 s/min, encaisse 1179/min.
+Mesuré sur 3227 apparitions : **97% de dégâts magiques**, soins 70/min, contrôle 1.9 s/min, encaisse 1188/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -100,11 +100,12 @@ Malzahar channels the essence of the Void to suppress an enemy champion over a z
 - Valeurs : `BeamDamage` 125 / 200 / 275 · `BeamAPRatio` 0.8 · `BeamDamageTicks` 10 · `SuppressDuration` 2.5 · `NeutralMonsterDamageCap` 120 · `ZoneDuration` 5 · `MaxHealthDamage` 2 / 3 / 4 · `MaxHealthRatio` 0.005 · `BeamTetherRange` 1250 · `PoolDuration` 5 · `CCDuration` 2.5
 
 ## Builds observés (haut niveau)
-Source : 226 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2044 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Malzahar Mid]] : 191 parties · 48% de victoires · 1er objet [[Blackfire Torch]]
-- [[Malzahar Top]] : 25 parties · 28% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
-- [[Malzahar ADC]] : 10 parties · 30% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
+- [[Malzahar Mid]] : 1717 parties · 51% de victoires · 1er objet [[Blackfire Torch]]
+- [[Malzahar Top]] : 193 parties · 49% de victoires · 1er objet [[Blackfire Torch]]
+- [[Malzahar ADC]] : 70 parties · 49% de victoires · 1er objet [[Blackfire Torch]]
+- [[Malzahar Support]] : 64 parties · 50% de victoires · 1er objet [[Blackfire Torch]]
 
 ## Conseils
 **Avec :**

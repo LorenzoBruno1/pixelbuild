@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Mage]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 442 apparitions : **93% de dégâts magiques**, soins 164/min, contrôle 0.3 s/min, encaisse 1127/min.
+Mesuré sur 1502 apparitions : **94% de dégâts magiques**, soins 166/min, contrôle 0.3 s/min, encaisse 1162/min.
 Profils : [[Profil AP]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -110,11 +110,12 @@ Aurora can Recast this Ability to end the effect early.{{ spellmodifierdescripti
 - Valeurs : `BaseDamage` 175 / 275 / 375 · `SlowPercent` -0.3 · `ExitBaseDamage` 50 / 100 / 150 · `ExitSlowPercent` -0.5 · `AreaDuration` 3 / 3.5 / 4 · `AoESize` 700 · `StunDuration` 1.5 / 1.75 / 2 · `MSMultiplier` 2 · `JumpMaxDistance` 250 · `JumpMinDistance` 25
 
 ## Builds observés (haut niveau)
-Source : 353 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1126 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Aurora Mid]] : 260 parties · 50% de victoires · 1er objet [[Stormsurge]]
-- [[Aurora Top]] : 70 parties · 40% de victoires · 1er objet [[Stormsurge]]
-- [[Aurora ADC]] : 23 parties · 61% de victoires · 1er objet [[Stormsurge]] ⚠️ petit échantillon
+- [[Aurora Mid]] : 874 parties · 52% de victoires · 1er objet [[Stormsurge]]
+- [[Aurora Top]] : 201 parties · 50% de victoires · 1er objet [[Stormsurge]]
+- [[Aurora ADC]] : 41 parties · 54% de victoires · 1er objet [[Stormsurge]]
+- [[Aurora Support]] : 10 parties · 50% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

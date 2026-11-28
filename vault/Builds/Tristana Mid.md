@@ -2,49 +2,55 @@
 type: build
 champion: "Tristana"
 role: Mid
-games: 82
-winrate: 0.439
+games: 309
+winrate: 0.466
 patch: "16.23"
 ---
 # Tristana Mid
 
 Champion : [[Tristana]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**82 parties Maître+ · 44% de victoires · 1% des parties**
+**309 parties Maître+ · 47% de victoires · 1% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Yun Tal Wildarrows]] | 52 | 63% | 42% |
-| 1er objet : [[Kraken Slayer]] | 14 | 17% | 21% |
-| 1er objet : [[The Collector]] | 9 | 11% | 56% |
-| Core : [[Yun Tal Wildarrows]] → [[Infinity Edge]] → [[Navori Flickerblade]] | 11 | 13% | 46% |
-| Core : [[Yun Tal Wildarrows]] → [[Infinity Edge]] → [[Lord Dominik's Regards]] | 11 | 13% | 46% |
-| Core : [[The Collector]] → [[Infinity Edge]] → [[Navori Flickerblade]] | 3 | 4% | 33% |
-| Bottes : [[Berserker's Greaves]] | 54 | 66% | 41% |
-| Bottes : [[Mercury's Treads]] | 11 | 13% | 64% |
-| Bottes : [[Plated Steelcaps]] | 9 | 11% | 56% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 36 | 44% | 53% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 33 | 40% | 36% |
-| Sorts : [[Flash]] + [[Teleport]] | 30 | 37% | 47% |
-| Sorts : [[Exhaust]] + [[Flash]] | 25 | 30% | 28% |
-| Compétences : E>Q>W (EWQEEREQEQRQQ) | 82 | 100% | 44% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Cut Down]] / [[Biscuit Delivery]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health | 6 | 7% | 67% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Taste of Blood]] · [[Treasure Hunter]] · Attack Speed, Adaptive Force, Health Scaling | 4 | 5% | 50% |
+| 1er objet : [[Yun Tal Wildarrows]] | 137 | 44% | 50% |
+| 1er objet : [[The Collector]] | 93 | 30% | 43% |
+| 1er objet : [[Kraken Slayer]] | 48 | 16% | 48% |
+| Core : [[Yun Tal Wildarrows]] → [[Infinity Edge]] → [[Navori Flickerblade]] | 45 | 15% | 58% |
+| Core : [[The Collector]] → [[Infinity Edge]] → [[Navori Flickerblade]] | 30 | 10% | 43% |
+| Core : [[Yun Tal Wildarrows]] → [[Infinity Edge]] → [[Lord Dominik's Regards]] | 21 | 7% | 43% |
+| Bottes : [[Berserker's Greaves]] | 219 | 71% | 44% |
+| Bottes : [[Mercury's Treads]] | 41 | 13% | 51% |
+| Bottes : [[Plated Steelcaps]] | 22 | 7% | 59% |
+| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 118 | 38% | 46% |
+| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 115 | 37% | 47% |
+| Sorts : [[Flash]] + [[Teleport]] | 85 | 28% | 51% |
+| Sorts : [[Flash]] + [[Ignite]] | 77 | 25% | 40% |
+| Compétences : E>Q>W (EWQEEREQEQRQQWW) | 295 | 96% | 47% |
+| Compétences : Q>E>W (EQWQQRQEQEREEWW) | 8 | 3% | 38% |
+| Runes : [[Press the Attack]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Taste of Blood]] · [[Treasure Hunter]] · Attack Speed, Adaptive Force, Health Scaling | 46 | 15% | 52% |
+| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Taste of Blood]] · [[Treasure Hunter]] · Attack Speed, Adaptive Force, Health Scaling | 44 | 14% | 34% |
 
-**Objets les plus achetés** : [[Yun Tal Wildarrows]] 63% (42% V) · [[Infinity Edge]] 57% (57% V) · [[Navori Flickerblade]] 50% (44% V) · [[Lord Dominik's Regards]] 27% (64% V) · [[Kraken Slayer]] 17% (21% V) · [[Hexoptics C44]] 13% (82% V) · [[The Collector]] 11% (56% V) · [[Mortal Reminder]] 10% (0% V) · [[Guardian Angel]] 5% (75% V) · [[Bloodthirster]] 4% (100% V) · [[Maw of Malmortius]] 2% (100% V) · [[Blade of The Ruined King]] 1% (0% V)
+**Objets les plus achetés** : [[Navori Flickerblade]] 59% (48% V) · [[Infinity Edge]] 59% (58% V) · [[Yun Tal Wildarrows]] 48% (49% V) · [[The Collector]] 35% (42% V) · [[Lord Dominik's Regards]] 31% (53% V) · [[Kraken Slayer]] 18% (46% V) · [[Hexoptics C44]] 9% (50% V) · [[Bloodthirster]] 8% (62% V) · [[Mortal Reminder]] 8% (50% V) · [[Guardian Angel]] 6% (44% V) · [[Maw of Malmortius]] 5% (56% V) · [[Blade of The Ruined King]] 3% (30% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Hexoptics C44]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 75% V, ×2.5 plus souvent, **acheté en 1er**
-- [[Kraken Slayer]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 11% V, ×1.6 plus souvent, **acheté en 1er**
-- [[Lord Dominik's Regards]] si ≥ 2 tanks ennemis : vs tanks, 14 parties, 71% V, ×1.5 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 8 parties, 75% V
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 23 parties, 52% V
 
-**Face à (même poste)** : [[Syndra]] 71% (7) · [[Galio]] 33% (6) · [[Kassadin]] 67% (6) · [[Locke]] 50% (6) · [[Ahri]] 80% (5)
+**Face à (même poste)** : [[Yone]] 50% (20) · [[Kassadin]] 61% (18) · [[Galio]] 40% (15) · [[Syndra]] 60% (15) · [[Ahri]] 57% (14) · [[Locke]] 46% (13) · [[Sylas]] 42% (12) · [[Viktor]] 46% (11) · [[Veigar]] 50% (10) · [[Zed]] 44% (9)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Yone]] : devant → [[Infinity Edge]] (4/8) · derrière → [[Infinity Edge]] (4/7)
+- vs [[Kassadin]] : devant → [[Infinity Edge]] (6/9)
+- vs [[Viktor]] : devant → [[Navori Flickerblade]] (3/5)
+- vs [[Veigar]] : devant → [[Infinity Edge]] (3/6)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 25 | [[Infinity Edge]] 64% · [[Navori Flickerblade]] 32% | [[Lord Dominik's Regards]] 32% · [[Infinity Edge]] 24% |
-| À égalité | 28 | [[Infinity Edge]] 50% · [[Navori Flickerblade]] 43% | [[Navori Flickerblade]] 50% · [[Lord Dominik's Regards]] 33% |
-| Derrière | 15 | [[Infinity Edge]] 47% · [[Navori Flickerblade]] 40% | [[Lord Dominik's Regards]] 43% · [[Navori Flickerblade]] 29% |
-- [[Infinity Edge]] en 2e objet : 64% quand devant, 47% quand derrière → plutôt **devant**
+| Devant | 103 | [[Infinity Edge]] 46% · [[Navori Flickerblade]] 40% | [[Infinity Edge]] 35% · [[Lord Dominik's Regards]] 23% |
+| À égalité | 103 | [[Navori Flickerblade]] 48% · [[Infinity Edge]] 34% | [[Lord Dominik's Regards]] 28% · [[Navori Flickerblade]] 26% |
+| Derrière | 65 | [[Navori Flickerblade]] 38% · [[Infinity Edge]] 34% | [[Lord Dominik's Regards]] 33% · [[Navori Flickerblade]] 27% |
+- [[Infinity Edge]] en 2e objet : 46% quand devant, 34% quand derrière → plutôt **devant**
+- [[Infinity Edge]] en 3e objet : 35% quand devant, 24% quand derrière → plutôt **devant**
+- [[Lord Dominik's Regards]] en 3e objet : 23% quand devant, 33% quand derrière → plutôt **derrière**

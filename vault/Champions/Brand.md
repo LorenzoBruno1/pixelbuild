@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 242 apparitions : **95% de dégâts magiques**, soins 119/min, contrôle 1.3 s/min, encaisse 1208/min.
+Mesuré sur 3131 apparitions : **96% de dégâts magiques**, soins 103/min, contrôle 1.3 s/min, encaisse 1236/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -100,12 +100,13 @@ If the target is Ablaze, they are briefly Slowed by {{ slowamount }}%.{{ spellmo
 - Valeurs : `BaseDamage` 100 / 175 / 250 · `SlowAmount` 30 / 45 / 60 · `SlowDuration` 0.25 · `APRatio` 0.3
 
 ## Builds observés (haut niveau)
-Source : 157 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1794 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Brand Mid]] : 67 parties · 54% de victoires · 1er objet [[Rylai's Crystal Scepter]]
-- [[Brand Support]] : 51 parties · 55% de victoires · 1er objet [[Rylai's Crystal Scepter]]
-- [[Brand ADC]] : 21 parties · 62% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
-- [[Brand Jungle]] : 18 parties · 44% de victoires · 1er objet [[Liandry's Torment]] ⚠️ petit échantillon
+- [[Brand Support]] : 1021 parties · 52% de victoires · 1er objet [[Rylai's Crystal Scepter]]
+- [[Brand Mid]] : 375 parties · 56% de victoires · 1er objet [[Blackfire Torch]]
+- [[Brand Top]] : 178 parties · 52% de victoires · 1er objet [[Rylai's Crystal Scepter]]
+- [[Brand ADC]] : 125 parties · 54% de victoires · 1er objet [[Blackfire Torch]]
+- [[Brand Jungle]] : 95 parties · 47% de victoires · 1er objet [[Liandry's Torment]]
 
 ## Conseils
 **Avec :**

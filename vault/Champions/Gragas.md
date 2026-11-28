@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Fighter]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 410 apparitions : **92% de dégâts magiques**, soins 375/min, contrôle 1.5 s/min, encaisse 1794/min.
+Mesuré sur 2202 apparitions : **92% de dégâts magiques**, soins 389/min, contrôle 1.5 s/min, encaisse 1895/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -95,12 +95,12 @@ Gragas hurls his cask to a location, dealing damage and knocking back enemies ca
 - Valeurs : `BaseDamage` 200 / 300 / 400 · `APRatio` 0.8 · `KnockbackDistance` 900
 
 ## Builds observés (haut niveau)
-Source : 311 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1514 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Gragas Top]] : 195 parties · 52% de victoires · 1er objet [[Lich Bane]]
-- [[Gragas Jungle]] : 60 parties · 63% de victoires · 1er objet [[Lich Bane]]
-- [[Gragas Mid]] : 38 parties · 58% de victoires · 1er objet [[Luden's Echo]]
-- [[Gragas Support]] : 18 parties · 44% de victoires · 1er objet [[Imperial Mandate]] ⚠️ petit échantillon
+- [[Gragas Top]] : 889 parties · 50% de victoires · 1er objet [[Rod of Ages]]
+- [[Gragas Jungle]] : 339 parties · 53% de victoires · 1er objet [[Lich Bane]]
+- [[Gragas Mid]] : 183 parties · 51% de victoires · 1er objet [[Luden's Echo]]
+- [[Gragas Support]] : 103 parties · 48% de victoires · 1er objet [[Imperial Mandate]]
 
 ## Conseils
 **Avec :**

@@ -2,58 +2,55 @@
 type: build
 champion: "Zeri"
 role: ADC
-games: 533
-winrate: 0.538
+games: 1376
+winrate: 0.509
 patch: "16.23"
 ---
 # Zeri ADC
 
 Champion : [[Zeri]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 
-**533 parties Maître+ · 54% de victoires · 8% des parties**
+**1376 parties Maître+ · 51% de victoires · 4% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Yun Tal Wildarrows]] | 307 | 58% | 53% |
-| 1er objet : [[Stormrazor]] | 202 | 38% | 55% |
-| 1er objet : [[Hexoptics C44]] | 22 | 4% | 55% |
-| Core : [[Yun Tal Wildarrows]] → [[Infinity Edge]] → [[Runaan's Hurricane]] | 150 | 28% | 64% |
-| Core : [[Stormrazor]] → [[Infinity Edge]] → [[Runaan's Hurricane]] | 89 | 17% | 60% |
-| Core : [[Yun Tal Wildarrows]] → [[Lord Dominik's Regards]] → [[Runaan's Hurricane]] | 42 | 8% | 31% |
-| Bottes : [[Gluttonous Greaves]] | 315 | 59% | 59% |
-| Bottes : [[Berserker's Greaves]] | 150 | 28% | 49% |
-| Bottes : [[Plated Steelcaps]] | 30 | 6% | 60% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 218 | 41% | 55% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 214 | 40% | 55% |
-| Sorts : [[Flash]] + [[Barrier]] | 316 | 59% | 56% |
-| Sorts : [[Exhaust]] + [[Flash]] | 105 | 20% | 56% |
-| Compétences : E>Q>W (EWQQRQEQEEREWW) | 312 | 58% | 55% |
-| Compétences : E>W>Q (EWQQRQEQEEREWWW) | 157 | 30% | 61% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Bloodline]] · [[Cut Down]] / [[Cash Back]] · [[Triple Tonic]] · Attack Speed, Adaptive Force, Health | 125 | 24% | 60% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Bloodline]] · [[Cut Down]] / [[Cash Back]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health | 42 | 8% | 57% |
+| 1er objet : [[Yun Tal Wildarrows]] | 774 | 56% | 50% |
+| 1er objet : [[Stormrazor]] | 511 | 37% | 53% |
+| 1er objet : [[Hexoptics C44]] | 64 | 5% | 41% |
+| Core : [[Yun Tal Wildarrows]] → [[Infinity Edge]] → [[Runaan's Hurricane]] | 384 | 28% | 58% |
+| Core : [[Stormrazor]] → [[Infinity Edge]] → [[Runaan's Hurricane]] | 223 | 16% | 57% |
+| Core : [[Yun Tal Wildarrows]] → [[Lord Dominik's Regards]] → [[Runaan's Hurricane]] | 105 | 8% | 41% |
+| Bottes : [[Gluttonous Greaves]] | 700 | 51% | 55% |
+| Bottes : [[Berserker's Greaves]] | 542 | 39% | 49% |
+| Bottes : [[Plated Steelcaps]] | 49 | 4% | 57% |
+| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 637 | 46% | 54% |
+| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 468 | 34% | 50% |
+| Sorts : [[Flash]] + [[Barrier]] | 911 | 66% | 52% |
+| Sorts : [[Exhaust]] + [[Flash]] | 198 | 14% | 52% |
+| Compétences : E>Q>W (EWQQRQEQEREEWW) | 754 | 55% | 47% |
+| Compétences : E>W>Q (EWQQRQEQEEREWWWRW) | 434 | 32% | 65% |
+| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Bloodline]] · [[Cut Down]] / [[Cash Back]] · [[Triple Tonic]] · Attack Speed, Adaptive Force, Health | 399 | 29% | 53% |
+| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Conditioning]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health Scaling | 180 | 13% | 47% |
 
-**Objets les plus achetés** : [[Runaan's Hurricane]] 82% (55% V) · [[Infinity Edge]] 65% (61% V) · [[Yun Tal Wildarrows]] 58% (53% V) · [[Stormrazor]] 38% (56% V) · [[Lord Dominik's Regards]] 31% (55% V) · [[Mortal Reminder]] 15% (52% V) · [[Guardian Angel]] 11% (63% V) · [[Fiendhunter Bolts]] 9% (71% V) · [[Mercurial Scimitar]] 6% (76% V) · [[Hexoptics C44]] 5% (59% V) · [[Immortal Shieldbow]] 5% (59% V) · [[Bloodthirster]] 5% (63% V)
+**Objets les plus achetés** : [[Runaan's Hurricane]] 80% (52% V) · [[Infinity Edge]] 65% (59% V) · [[Yun Tal Wildarrows]] 57% (50% V) · [[Stormrazor]] 38% (53% V) · [[Lord Dominik's Regards]] 34% (56% V) · [[Mortal Reminder]] 12% (54% V) · [[Guardian Angel]] 12% (68% V) · [[Fiendhunter Bolts]] 12% (60% V) · [[Hexoptics C44]] 6% (52% V) · [[Bloodthirster]] 6% (68% V) · [[Mercurial Scimitar]] 6% (67% V) · [[Immortal Shieldbow]] 6% (64% V)
 
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Mortal Reminder]] si ≥ 2 healers ennemis : Anti-heal, 36 parties, 58% V, ×1.6 plus souvent
-
-**Face à (même poste)** : [[Kai'Sa]] 47% (70) · [[Yunara]] 48% (56) · [[Ezreal]] 64% (45) · [[Jhin]] 71% (38) · [[Corki]] 47% (30) · [[Tristana]] 50% (24) · [[Caitlyn]] 67% (21) · [[Jinx]] 60% (20) · [[Xayah]] 44% (18) · [[Kalista]] 59% (17)
+**Face à (même poste)** : [[Kai'Sa]] 48% (188) · [[Ezreal]] 56% (123) · [[Yunara]] 41% (111) · [[Jhin]] 58% (101) · [[Caitlyn]] 52% (71) · [[Jinx]] 57% (67) · [[Miss Fortune]] 44% (55) · [[Lucian]] 48% (52) · [[Xayah]] 47% (51) · [[Tristana]] 47% (45)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Kai'Sa]] : devant → [[Runaan's Hurricane]] (25/34) · derrière → [[Runaan's Hurricane]] (13/16)
-- vs [[Yunara]] : devant → [[Runaan's Hurricane]] (16/18) · derrière → [[Runaan's Hurricane]] (13/16)
-- vs [[Ezreal]] : devant → [[Runaan's Hurricane]] (22/25) · derrière → [[Runaan's Hurricane]] (8/9)
-- vs [[Jhin]] : devant → [[Runaan's Hurricane]] (12/14)
-- vs [[Corki]] : devant → [[Runaan's Hurricane]] (8/11) · derrière → [[Runaan's Hurricane]] (8/8)
-- vs [[Tristana]] : devant → [[Runaan's Hurricane]] (4/6) · derrière → [[Runaan's Hurricane]] (9/11)
-- vs [[Caitlyn]] : devant → [[Runaan's Hurricane]] (7/7)
-- vs [[Jinx]] : devant → [[Runaan's Hurricane]] (7/8) · derrière → [[Runaan's Hurricane]] (4/5)
-- vs [[Xayah]] : devant → [[Runaan's Hurricane]] (6/6)
-- vs [[Kalista]] : devant → [[Runaan's Hurricane]] (9/10)
+- vs [[Kai'Sa]] : devant → [[Runaan's Hurricane]] (50/67) · derrière → [[Runaan's Hurricane]] (44/51)
+- vs [[Ezreal]] : devant → [[Runaan's Hurricane]] (40/51) · derrière → [[Runaan's Hurricane]] (32/37)
+- vs [[Yunara]] : devant → [[Runaan's Hurricane]] (28/31) · derrière → [[Runaan's Hurricane]] (32/37)
+- vs [[Jhin]] : devant → [[Runaan's Hurricane]] (28/35) · derrière → [[Runaan's Hurricane]] (11/13)
+- vs [[Caitlyn]] : devant → [[Runaan's Hurricane]] (17/20) · derrière → [[Runaan's Hurricane]] (14/16)
+- vs [[Jinx]] : devant → [[Runaan's Hurricane]] (23/28) · derrière → [[Runaan's Hurricane]] (14/17)
+- vs [[Miss Fortune]] : devant → [[Runaan's Hurricane]] (11/14) · derrière → [[Runaan's Hurricane]] (15/19)
+- vs [[Lucian]] : devant → [[Runaan's Hurricane]] (12/16) · derrière → [[Runaan's Hurricane]] (17/21)
+- vs [[Xayah]] : devant → [[Runaan's Hurricane]] (17/18) · derrière → [[Runaan's Hurricane]] (11/14)
+- vs [[Tristana]] : devant → [[Runaan's Hurricane]] (6/9) · derrière → [[Runaan's Hurricane]] (16/19)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 212 | [[Runaan's Hurricane]] 84% · [[Fiendhunter Bolts]] 11% | [[Infinity Edge]] 74% · [[Lord Dominik's Regards]] 13% |
-| À égalité | 155 | [[Runaan's Hurricane]] 87% · [[Fiendhunter Bolts]] 8% | [[Infinity Edge]] 63% · [[Lord Dominik's Regards]] 20% |
-| Derrière | 130 | [[Runaan's Hurricane]] 87% · [[Fiendhunter Bolts]] 7% | [[Infinity Edge]] 68% · [[Lord Dominik's Regards]] 18% |
+| Devant | 467 | [[Runaan's Hurricane]] 81% · [[Fiendhunter Bolts]] 12% | [[Infinity Edge]] 71% · [[Lord Dominik's Regards]] 16% |
+| À égalité | 431 | [[Runaan's Hurricane]] 82% · [[Fiendhunter Bolts]] 10% | [[Infinity Edge]] 67% · [[Lord Dominik's Regards]] 18% |
+| Derrière | 381 | [[Runaan's Hurricane]] 85% · [[Fiendhunter Bolts]] 11% | [[Infinity Edge]] 63% · [[Lord Dominik's Regards]] 25% |

@@ -20,18 +20,18 @@ Nearby enemy champions take 12% more magic damage.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Alistar Support]] : acheté dans 4% des parties (36), 64% de victoires
-- [[Nautilus Support]] : acheté dans 4% des parties (35), 69% de victoires
-- [[Rell Support]] : acheté dans 6% des parties (32), 56% de victoires
-- [[Leona Support]] : acheté dans 5% des parties (22), 73% de victoires
-- [[Galio Mid]] : acheté dans 4% des parties (19), 53% de victoires
-- [[Amumu Jungle]] : acheté dans 37% des parties (17), 71% de victoires
-- [[Blitzcrank Support]] : acheté dans 3% des parties (14), 71% de victoires
-- [[Malphite Top]] : acheté dans 4% des parties (13), 46% de victoires
-- [[Thresh Support]] : acheté dans 2% des parties (11), 91% de victoires
-- [[Neeko Support]] : acheté dans 6% des parties (10), 50% de victoires
-- [[Ornn Top]] : acheté dans 4% des parties (10), 40% de victoires
-- [[Zac Jungle]] : acheté dans 5% des parties (9), 89% de victoires
+- [[Amumu Jungle]] : acheté dans 25% des parties (200), 60% de victoires
+- [[Nautilus Support]] : acheté dans 2% des parties (73), 55% de victoires
+- [[Alistar Support]] : acheté dans 2% des parties (52), 58% de victoires
+- [[Rell Support]] : acheté dans 3% des parties (47), 55% de victoires
+- [[Leona Support]] : acheté dans 2% des parties (39), 64% de victoires
+- [[Thresh Support]] : acheté dans 1% des parties (33), 67% de victoires
+- [[Zac Jungle]] : acheté dans 4% des parties (30), 60% de victoires
+- [[Amumu Support]] : acheté dans 11% des parties (30), 63% de victoires
+- [[Bard Support]] : acheté dans 2% des parties (24), 75% de victoires
+- [[Rakan Support]] : acheté dans 2% des parties (22), 55% de victoires
+- [[Neeko Support]] : acheté dans 2% des parties (18), 50% de victoires
+- [[Taric Support]] : acheté dans 1% des parties (13), 54% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Amumu Jungle]] si ≥ 2 tanks (11 parties)
+- [[Amumu Support]] si ≥ 3 AP (21 parties)

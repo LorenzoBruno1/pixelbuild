@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Fighter]] · [[Classe Marksman]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 1308 apparitions : **17% de dégâts magiques**, soins 179/min, contrôle 0.5 s/min, encaisse 1395/min.
+Mesuré sur 5545 apparitions : **19% de dégâts magiques**, soins 175/min, contrôle 0.6 s/min, encaisse 1468/min.
 Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -98,11 +98,13 @@ Cannon Stance: Transforms the Mercury Cannon into the Mercury Hammer gaining new
 - Valeurs : `RangedFormRangeIncrease` 375 · `ShredDuration` 5 · `ADRatio` 0.3
 
 ## Builds observés (haut niveau)
-Source : 986 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 3733 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Jayce Top]] : 596 parties · 49% de victoires · 1er objet [[Youmuu's Ghostblade]]
-- [[Jayce Jungle]] : 305 parties · 45% de victoires · 1er objet [[Voltaic Cyclosword]]
-- [[Jayce Mid]] : 85 parties · 54% de victoires · 1er objet [[Youmuu's Ghostblade]]
+- [[Jayce Top]] : 2322 parties · 48% de victoires · 1er objet [[Youmuu's Ghostblade]]
+- [[Jayce Jungle]] : 1098 parties · 46% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Jayce Mid]] : 280 parties · 49% de victoires · 1er objet [[Youmuu's Ghostblade]]
+- [[Jayce Support]] : 21 parties · 48% de victoires · 1er objet [[Youmuu's Ghostblade]] ⚠️ petit échantillon
+- [[Jayce ADC]] : 12 parties · 67% de victoires · 1er objet [[Youmuu's Ghostblade]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Marksman]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 349 apparitions : **0% de dégâts magiques**, soins 230/min, contrôle 0.4 s/min, encaisse 1316/min.
+Mesuré sur 1751 apparitions : **0% de dégâts magiques**, soins 220/min, contrôle 0.4 s/min, encaisse 1361/min.
 Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -95,9 +95,11 @@ If Whirling Death would leave an enemy champion with less health than {{ rpassiv
 - Valeurs : `RBaseDamage` 200 / 300 / 400 · `RMinDamagePercent` 50 · `RDamageReductionPerHit` 0.05 · `RCoefficient` 1.1 / 1.3 / 1.5 · `RPassiveStacksCoefficient` 1
 
 ## Builds observés (haut niveau)
-Source : 237 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1226 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Draven ADC]] : 237 parties · 44% de victoires · 1er objet [[Bloodthirster]]
+- [[Draven ADC]] : 1175 parties · 52% de victoires · 1er objet [[Bloodthirster]]
+- [[Draven Top]] : 35 parties · 60% de victoires · 1er objet [[Bloodthirster]]
+- [[Draven Mid]] : 16 parties · 50% de victoires · 1er objet [[Bloodthirster]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

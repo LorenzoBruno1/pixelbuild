@@ -2,56 +2,61 @@
 type: build
 champion: "Zaahen"
 role: Top
-games: 228
-winrate: 0.561
+games: 899
+winrate: 0.525
 patch: "16.23"
 ---
 # Zaahen Top
 
 Champion : [[Zaahen]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**228 parties Maître+ · 56% de victoires · 3% des parties**
+**899 parties Maître+ · 52% de victoires · 3% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Trinity Force]] | 154 | 68% | 56% |
-| 1er objet : [[Stridebreaker]] | 54 | 24% | 65% |
-| 1er objet : [[Black Cleaver]] | 5 | 2% | 60% |
-| Core : [[Trinity Force]] → [[Death's Dance]] → [[Stridebreaker]] | 38 | 17% | 63% |
-| Core : [[Trinity Force]] → [[Maw of Malmortius]] → [[Stridebreaker]] | 9 | 4% | 78% |
-| Core : [[Stridebreaker]] → [[Trinity Force]] → [[Death's Dance]] | 8 | 4% | 88% |
-| Bottes : [[Plated Steelcaps]] | 133 | 58% | 54% |
-| Bottes : [[Mercury's Treads]] | 63 | 28% | 62% |
-| Bottes : [[Boots of Swiftness]] | 3 | 1% | 100% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 69 | 30% | 61% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 55 | 24% | 55% |
-| Sorts : [[Flash]] + [[Ignite]] | 116 | 51% | 60% |
-| Sorts : [[Flash]] + [[Teleport]] | 72 | 32% | 50% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 226 | 99% | 56% |
-| Compétences : Q>W>E (QWEQQRQEQWRWWEW) | 1 | 0% | 100% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Coup de Grace]] / [[Bone Plating]] · [[Revitalize]] · Attack Speed, Adaptive Force, Health | 29 | 13% | 79% |
-| Runes : [[Hail of Blades]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Nimbus Cloak]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 26 | 11% | 58% |
+| 1er objet : [[Trinity Force]] | 579 | 64% | 53% |
+| 1er objet : [[Stridebreaker]] | 198 | 22% | 57% |
+| 1er objet : [[Black Cleaver]] | 27 | 3% | 56% |
+| Core : [[Trinity Force]] → [[Death's Dance]] → [[Stridebreaker]] | 107 | 12% | 67% |
+| Core : [[Trinity Force]] → [[Maw of Malmortius]] → [[Stridebreaker]] | 24 | 3% | 54% |
+| Core : [[Stridebreaker]] → [[Trinity Force]] → [[Death's Dance]] | 21 | 2% | 76% |
+| Bottes : [[Plated Steelcaps]] | 539 | 60% | 51% |
+| Bottes : [[Mercury's Treads]] | 254 | 28% | 57% |
+| Bottes : [[Gluttonous Greaves]] | 17 | 2% | 59% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] | 279 | 31% | 55% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 230 | 26% | 56% |
+| Sorts : [[Flash]] + [[Ignite]] | 570 | 63% | 55% |
+| Sorts : [[Flash]] + [[Teleport]] | 216 | 24% | 48% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 875 | 97% | 53% |
+| Compétences : Q>W>E (QEWQERQQWWRQ) | 13 | 1% | 62% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Coup de Grace]] / [[Bone Plating]] · [[Revitalize]] · Attack Speed, Adaptive Force, Health | 226 | 25% | 57% |
+| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Second Wind]] · [[Revitalize]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health | 115 | 13% | 44% |
 
-**Objets les plus achetés** : [[Trinity Force]] 78% (59% V) · [[Stridebreaker]] 65% (64% V) · [[Death's Dance]] 41% (58% V) · [[Maw of Malmortius]] 14% (70% V) · [[Black Cleaver]] 10% (61% V) · [[Endless Hunger]] 9% (67% V) · [[Sundered Sky]] 4% (38% V) · [[Sterak's Gage]] 3% (29% V) · [[Blade of The Ruined King]] 2% (0% V) · [[Guardian Angel]] 1% (33% V) · [[Randuin's Omen]] 1% (100% V) · [[Titanic Hydra]] 1% (50% V)
+**Objets les plus achetés** : [[Trinity Force]] 74% (54% V) · [[Stridebreaker]] 56% (57% V) · [[Death's Dance]] 37% (60% V) · [[Black Cleaver]] 14% (59% V) · [[Maw of Malmortius]] 12% (60% V) · [[Endless Hunger]] 10% (61% V) · [[Sundered Sky]] 8% (52% V) · [[Sterak's Gage]] 4% (67% V) · [[Ravenous Hydra]] 4% (65% V) · [[Guardian Angel]] 2% (47% V) · [[Spear of Shojin]] 2% (72% V) · [[Blade of The Ruined King]] 2% (44% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Maw of Malmortius]] si ≥ 3 AP ennemis : vs magic damage, 23 parties, 61% V, ×3.3 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 39 parties, 62% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 80 parties, 55% V
-- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 9 parties, 56% V
+- [[Maw of Malmortius]] si ≥ 3 AP ennemis : vs magic damage, 69 parties, 61% V, ×2.8 plus souvent
+- [[Black Cleaver]] si ≥ 3 heavy CC ennemis : vs crowd control, 16 parties, 62% V, ×1.9 plus souvent
+- [[Maw of Malmortius]] si ≥ 3 heavy CC ennemis : vs crowd control, 12 parties, 58% V, ×1.6 plus souvent
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 161 parties, 57% V
+- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 29 parties, 45% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 302 parties, 56% V
 
-**Face à (même poste)** : [[Yone]] 46% (11) · [[Renekton]] 20% (10) · [[Ambessa]] 67% (9) · [[Irelia]] 56% (9) · [[Sett]] 78% (9) · [[K'Sante]] 56% (9) · [[Olaf]] 25% (8) · [[Camille]] 38% (8) · [[Darius]] 29% (7) · [[Kennen]] 86% (7)
+**Face à (même poste)** : [[Yone]] 52% (40) · [[Renekton]] 41% (39) · [[Jax]] 47% (32) · [[Mordekaiser]] 48% (31) · [[Camille]] 54% (28) · [[Darius]] 39% (28) · [[Sett]] 68% (28) · [[Ambessa]] 59% (27) · [[Jayce]] 62% (26) · [[Aatrox]] 52% (25)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Renekton]] : derrière → [[Stridebreaker]] (3/5)
-- vs [[Ambessa]] : devant → [[Stridebreaker]] (3/7)
+- vs [[Yone]] : devant → [[Stridebreaker]] (5/10) · derrière → [[Death's Dance]] (5/9)
+- vs [[Renekton]] : devant → [[Stridebreaker]] (3/9) · derrière → [[Stridebreaker]] (4/13)
+- vs [[Jax]] : devant → [[Stridebreaker]] (3/7) · derrière → [[Black Cleaver]] (4/13)
+- vs [[Mordekaiser]] : derrière → [[Stridebreaker]] (4/12)
+- vs [[Camille]] : devant → [[Stridebreaker]] (4/6)
+- vs [[Darius]] : derrière → [[Stridebreaker]] (3/9)
+- vs [[Sett]] : devant → [[Stridebreaker]] (4/11) · derrière → [[Stridebreaker]] (3/6)
+- vs [[Ambessa]] : devant → [[Trinity Force]] (3/11)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 62 | [[Stridebreaker]] 55% · [[Trinity Force]] 14% | [[Death's Dance]] 67% · [[Maw of Malmortius]] 14% |
-| À égalité | 59 | [[Stridebreaker]] 54% · [[Death's Dance]] 12% | [[Death's Dance]] 41% · [[Maw of Malmortius]] 26% |
-| Derrière | 63 | [[Stridebreaker]] 40% · [[Death's Dance]] 30% | [[Death's Dance]] 48% · [[Maw of Malmortius]] 17% |
-- [[Death's Dance]] en 2e objet : 10% quand devant, 30% quand derrière → plutôt **derrière**
-- [[Death's Dance]] en 3e objet : 67% quand devant, 48% quand derrière → plutôt **devant**
-- [[Stridebreaker]] en 2e objet : 55% quand devant, 40% quand derrière → plutôt **devant**
+| Devant | 256 | [[Stridebreaker]] 42% · [[Death's Dance]] 13% | [[Death's Dance]] 54% · [[Maw of Malmortius]] 11% |
+| À égalité | 199 | [[Stridebreaker]] 45% · [[Death's Dance]] 12% | [[Death's Dance]] 47% · [[Maw of Malmortius]] 18% |
+| Derrière | 255 | [[Stridebreaker]] 34% · [[Death's Dance]] 20% | [[Death's Dance]] 44% · [[Endless Hunger]] 12% |

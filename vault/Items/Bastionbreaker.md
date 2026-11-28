@@ -23,22 +23,23 @@ Taking down a champion within 3 seconds of damaging them grants Sabotage for 250
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Qiyana Jungle]] : acheté dans 73% des parties (447), 50% de victoires
-- [[Jayce Jungle]] : acheté dans 79% des parties (242), 46% de victoires
-- [[Zed Mid]] : acheté dans 44% des parties (193), 53% de victoires
-- [[Talon Jungle]] : acheté dans 34% des parties (147), 58% de victoires
-- [[Kha'Zix Jungle]] : acheté dans 30% des parties (119), 57% de victoires
-- [[Pantheon Top]] : acheté dans 32% des parties (78), 47% de victoires
-- [[Jarvan IV Jungle]] : acheté dans 13% des parties (74), 60% de victoires
-- [[Lee Sin Jungle]] : acheté dans 6% des parties (68), 50% de victoires
-- [[Jayce Top]] : acheté dans 11% des parties (66), 58% de victoires
-- [[Zed Jungle]] : acheté dans 49% des parties (60), 45% de victoires
-- [[Kayn Jungle]] : acheté dans 20% des parties (48), 67% de victoires
-- [[Zed Top]] : acheté dans 48% des parties (31), 58% de victoires
+- [[Qiyana Jungle]] : acheté dans 71% des parties (1361), 49% de victoires
+- [[Zed Mid]] : acheté dans 42% des parties (1186), 54% de victoires
+- [[Jayce Jungle]] : acheté dans 74% des parties (816), 47% de victoires
+- [[Kha'Zix Jungle]] : acheté dans 33% des parties (632), 50% de victoires
+- [[Talon Jungle]] : acheté dans 33% des parties (477), 55% de victoires
+- [[Pantheon Top]] : acheté dans 35% des parties (367), 51% de victoires
+- [[Jarvan IV Jungle]] : acheté dans 13% des parties (357), 57% de victoires
+- [[Zed Jungle]] : acheté dans 41% des parties (346), 43% de victoires
+- [[Lee Sin Jungle]] : acheté dans 6% des parties (301), 49% de victoires
+- [[Kayn Jungle]] : acheté dans 12% des parties (289), 56% de victoires
+- [[Jayce Top]] : acheté dans 11% des parties (253), 58% de victoires
+- [[Qiyana Mid]] : acheté dans 22% des parties (169), 48% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Jarvan IV Jungle]] si ≥ 3 AD (46 parties)
-- [[Zed Top]] si ≥ 2 assassins (19 parties)
-- [[Kha'Zix Jungle]] si ≥ 3 AP (67 parties)
-- [[Yorick Top]] si ≥ 2 healers (12 parties)
-- [[Yorick Top]] si ≥ 2 tanks (16 parties)
+- [[Zed Support]] si ≥ 2 tanks (8 parties)
+- [[Zed ADC]] si ≥ 3 AD (17 parties)
+- [[Ezreal Support]] si ≥ 3 AP (8 parties)
+- [[Qiyana Top]] si ≥ 3 AD (11 parties)
+- [[Pantheon Jungle]] si ≥ 3 AD (25 parties)
+- [[Pantheon ADC]] si ≥ 3 AD (8 parties)

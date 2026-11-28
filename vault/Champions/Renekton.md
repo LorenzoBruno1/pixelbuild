@@ -16,7 +16,7 @@ difficulty: 3
 Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 527 apparitions : **18% de dégâts magiques**, soins 349/min, contrôle 0.8 s/min, encaisse 2470/min.
+Mesuré sur 3000 apparitions : **19% de dégâts magiques**, soins 356/min, contrôle 0.9 s/min, encaisse 2615/min.
 Profils : [[Profil AD]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -95,10 +95,10 @@ Renekton transforms into the Tyrant form, gaining bonus Health and dealing damag
 - Valeurs : `HealthGain` 300 / 500 / 700 · `AuraDamagePerSecond` 60 / 150 / 240 · `FuryPerSecond` 5 · `FuryOnCast` 20 · `BuffDuration` 15 · `TickRate` 0.5
 
 ## Builds observés (haut niveau)
-Source : 400 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1918 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Renekton Top]] : 379 parties · 45% de victoires · 1er objet [[Eclipse]]
-- [[Renekton Mid]] : 21 parties · 48% de victoires · 1er objet [[Eclipse]] ⚠️ petit échantillon
+- [[Renekton Top]] : 1809 parties · 48% de victoires · 1er objet [[Eclipse]]
+- [[Renekton Mid]] : 109 parties · 51% de victoires · 1er objet [[Eclipse]]
 
 ## Conseils
 **Avec :**

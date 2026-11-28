@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Marksman]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 707 apparitions : **1% de dégâts magiques**, soins 200/min, contrôle 0.7 s/min, encaisse 1118/min.
+Mesuré sur 3256 apparitions : **1% de dégâts magiques**, soins 195/min, contrôle 0.7 s/min, encaisse 1175/min.
 Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -91,9 +91,9 @@ Xayah leaps into the air becoming untargetable and throwing out a fan of daggers
 - Valeurs : `RBaseDamage` 200 / 300 / 400 · `RAttackDelay` 1 · `RUntargetable` 1.25
 
 ## Builds observés (haut niveau)
-Source : 523 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2320 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Xayah ADC]] : 523 parties · 54% de victoires · 1er objet [[Yun Tal Wildarrows]]
+- [[Xayah ADC]] : 2320 parties · 53% de victoires · 1er objet [[Yun Tal Wildarrows]]
 
 ## Conseils
 **Avec :**

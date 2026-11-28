@@ -16,7 +16,7 @@ difficulty: 3
 Classes : [[Classe Tank]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 397 apparitions : **80% de dégâts magiques**, soins 209/min, contrôle 1.5 s/min, encaisse 1841/min.
+Mesuré sur 1847 apparitions : **80% de dégâts magiques**, soins 185/min, contrôle 1.5 s/min, encaisse 1903/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -102,9 +102,9 @@ The fissure also creates a zone for {{ slowzoneduration }} seconds, that Slows b
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `KnockupDuration` 0.6 · `FirstKnockupDuration` 1 / 1.5 / 2 · `MoveSpeedMod` 40 / 50 / 60 · `SlowZoneDuration` 4 · `SlowDebuffDuration` 0.25 · `MinKnockup` 0.6 · `MaxKnockup` 1 / 1.5 / 2 · `MaxKnockupRatio` 0.9
 
 ## Builds observés (haut niveau)
-Source : 287 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1285 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Braum Support]] : 287 parties · 50% de victoires · 1er objet [[Locket of the Iron Solari]]
+- [[Braum Support]] : 1285 parties · 49% de victoires · 1er objet [[Locket of the Iron Solari]]
 
 ## Conseils
 **Avec :**

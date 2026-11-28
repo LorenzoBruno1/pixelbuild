@@ -16,7 +16,7 @@ difficulty: 0
 Classes : [[Classe Marksman]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 308 apparitions : **8% de dégâts magiques**, soins 139/min, contrôle 0.1 s/min, encaisse 1286/min.
+Mesuré sur 1276 apparitions : **10% de dégâts magiques**, soins 150/min, contrôle 0.1 s/min, encaisse 1318/min.
 Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -110,11 +110,12 @@ Recast: Akshan unleashes the stored bullets, each dealing at least {{ damageperb
 - Valeurs : `BonusDamage` 25 / 35 / 45 · `ADRatio` 0.15 · `CritDamageMod` 0.3 · `MaxIncrease` 3 · `ChannelDuration` 2.5 · `GraceCooldown` 5 · `CastTimePerBullet` 0.15 · `MinimumChannelDuration` 0.5 · `NumberOfBullets` 5 / 6 / 7
 
 ## Builds observés (haut niveau)
-Source : 249 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1046 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Akshan Mid]] : 211 parties · 48% de victoires · 1er objet [[The Collector]]
-- [[Akshan Top]] : 22 parties · 50% de victoires · 1er objet [[The Collector]] ⚠️ petit échantillon
-- [[Akshan ADC]] : 16 parties · 38% de victoires · 1er objet [[The Collector]] ⚠️ petit échantillon
+- [[Akshan Mid]] : 863 parties · 52% de victoires · 1er objet [[The Collector]]
+- [[Akshan Top]] : 65 parties · 51% de victoires · 1er objet [[The Collector]]
+- [[Akshan Support]] : 63 parties · 49% de victoires · 1er objet [[Hubris]]
+- [[Akshan ADC]] : 55 parties · 47% de victoires · 1er objet [[The Collector]]
 
 ## Conseils
 **Avec :**

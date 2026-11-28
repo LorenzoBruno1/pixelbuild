@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Fighter]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 358 apparitions : **87% de dégâts magiques**, soins 325/min, contrôle 0.3 s/min, encaisse 2269/min.
+Mesuré sur 3241 apparitions : **88% de dégâts magiques**, soins 360/min, contrôle 0.5 s/min, encaisse 2563/min.
 Profils : [[Profil AP]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -98,11 +98,12 @@ If Mordekaiser kills that enemy in the Death Realm he consumes their soul, keepi
 - Valeurs : `SpiritRealmDuration` 7 · `StatStealPercentScalar` 0.1 · `ZoneRadius` 1200 · `GhostAPRatio` 0.6
 
 ## Builds observés (haut niveau)
-Source : 248 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1957 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Mordekaiser Top]] : 224 parties · 52% de victoires · 1er objet [[Dusk and Dawn]]
-- [[Mordekaiser Mid]] : 14 parties · 50% de victoires · 1er objet [[Dusk and Dawn]] ⚠️ petit échantillon
-- [[Mordekaiser Jungle]] : 10 parties · 50% de victoires · 1er objet [[Dusk and Dawn]] ⚠️ petit échantillon
+- [[Mordekaiser Top]] : 1776 parties · 53% de victoires · 1er objet [[Rylai's Crystal Scepter]]
+- [[Mordekaiser Jungle]] : 100 parties · 50% de victoires · 1er objet [[Rylai's Crystal Scepter]]
+- [[Mordekaiser Mid]] : 69 parties · 48% de victoires · 1er objet [[Rylai's Crystal Scepter]]
+- [[Mordekaiser Support]] : 12 parties · 17% de victoires · 1er objet [[Rylai's Crystal Scepter]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -2,52 +2,62 @@
 type: build
 champion: "Jayce"
 role: Mid
-games: 85
-winrate: 0.541
+games: 280
+winrate: 0.489
 patch: "16.23"
 ---
 # Jayce Mid
 
 Champion : [[Jayce]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**85 parties Maître+ · 54% de victoires · 1% des parties**
+**280 parties Maître+ · 49% de victoires · 1% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Youmuu's Ghostblade]] | 48 | 56% | 52% |
-| 1er objet : [[Voltaic Cyclosword]] | 19 | 22% | 74% |
-| 1er objet : [[Eclipse]] | 7 | 8% | 14% |
-| Core : [[Youmuu's Ghostblade]] → [[Bastionbreaker]] → [[Voltaic Cyclosword]] | 5 | 6% | 40% |
-| Core : [[Youmuu's Ghostblade]] → [[Edge of Night]] → [[Voltaic Cyclosword]] | 4 | 5% | 75% |
-| Core : [[Youmuu's Ghostblade]] → [[Manamune]] → [[Voltaic Cyclosword]] | 3 | 4% | 100% |
-| Bottes : [[Ionian Boots of Lucidity]] | 25 | 29% | 56% |
-| Bottes : [[Mercury's Treads]] | 22 | 26% | 55% |
-| Bottes : [[Boots of Swiftness]] | 21 | 25% | 57% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 42 | 49% | 62% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 32 | 38% | 41% |
-| Sorts : [[Flash]] + [[Teleport]] | 43 | 51% | 56% |
-| Sorts : [[Flash]] + [[Ignite]] | 42 | 49% | 52% |
-| Compétences : Q>W>E (QWEQQWQWQWWQWEE) | 78 | 92% | 55% |
-| Compétences : Q>E>W (QWEQQEQEQEQEEW) | 6 | 7% | 50% |
-| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Gathering Storm]] / [[Biscuit Delivery]] · [[Magical Footwear]] · Adaptive Force, Adaptive Force, Health Scaling | 4 | 5% | 25% |
-| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Scorch]] / [[Legend Haste]] · [[Cut Down]] · Adaptive Force, Adaptive Force, Health | 4 | 5% | 50% |
+| 1er objet : [[Youmuu's Ghostblade]] | 139 | 50% | 50% |
+| 1er objet : [[Voltaic Cyclosword]] | 61 | 22% | 59% |
+| 1er objet : [[Eclipse]] | 42 | 15% | 31% |
+| Core : [[Youmuu's Ghostblade]] → [[Manamune]] → [[Voltaic Cyclosword]] | 23 | 8% | 44% |
+| Core : [[Youmuu's Ghostblade]] → [[Bastionbreaker]] → [[Voltaic Cyclosword]] | 15 | 5% | 60% |
+| Core : [[Youmuu's Ghostblade]] → [[Manamune]] → [[Serylda's Grudge]] | 13 | 5% | 46% |
+| Bottes : [[Mercury's Treads]] | 91 | 32% | 48% |
+| Bottes : [[Ionian Boots of Lucidity]] | 90 | 32% | 51% |
+| Bottes : [[Boots of Swiftness]] | 45 | 16% | 53% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] | 129 | 46% | 50% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 98 | 35% | 53% |
+| Sorts : [[Flash]] + [[Ignite]] | 156 | 56% | 47% |
+| Sorts : [[Flash]] + [[Teleport]] | 112 | 40% | 51% |
+| Compétences : Q>W>E (QEWQQWQWQWQWWEEEEE) | 245 | 88% | 49% |
+| Compétences : Q>E>W (QEWQQEQEQEEQEWW) | 34 | 12% | 47% |
+| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Gathering Storm]] / [[Biscuit Delivery]] · [[Magical Footwear]] · Adaptive Force, Adaptive Force, Health Scaling | 39 | 14% | 46% |
+| Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Cosmic Insight]] / [[Sudden Impact]] · [[Treasure Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 18 | 6% | 61% |
 
-**Objets les plus achetés** : [[Youmuu's Ghostblade]] 61% (54% V) · [[Voltaic Cyclosword]] 58% (57% V) · [[Manamune]] 46% (54% V) · [[Bastionbreaker]] 24% (75% V) · [[Edge of Night]] 20% (65% V) · [[Serpent's Fang]] 20% (59% V) · [[Serylda's Grudge]] 16% (57% V) · [[Lord Dominik's Regards]] 13% (64% V) · [[Eclipse]] 11% (22% V) · [[Maw of Malmortius]] 7% (33% V) · [[Umbral Glaive]] 4% (67% V) · [[Hubris]] 2% (50% V)
+**Objets les plus achetés** : [[Youmuu's Ghostblade]] 59% (49% V) · [[Voltaic Cyclosword]] 56% (52% V) · [[Manamune]] 56% (49% V) · [[Serylda's Grudge]] 28% (49% V) · [[Bastionbreaker]] 24% (65% V) · [[Eclipse]] 22% (36% V) · [[Edge of Night]] 17% (55% V) · [[Serpent's Fang]] 15% (54% V) · [[Maw of Malmortius]] 8% (48% V) · [[Lord Dominik's Regards]] 8% (55% V) · [[Hubris]] 6% (50% V) · [[Mortal Reminder]] 3% (38% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Serpent's Fang]] si ≥ 3 AD ennemis : vs physical damage, 11 parties, 64% V, ×2.2 plus souvent
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 67% V
-- [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 62% V
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 14 parties, 50% V
-- [[Ionian Boots of Lucidity]] si ≥ 3 AD ennemis : vs physical damage, 15 parties, 67% V
-- [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 15 parties, 40% V
+- [[Serpent's Fang]] si ≥ 3 AD ennemis : vs physical damage, 26 parties, 54% V, ×1.7 plus souvent
+- [[Eclipse]] si ≥ 3 AD ennemis : vs physical damage, 36 parties, 31% V, ×1.6 plus souvent, **acheté en 1er**
+- [[Serylda's Grudge]] si ≥ 3 AD ennemis : vs physical damage, 45 parties, 42% V, ×1.6 plus souvent
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 29 parties, 48% V
+- [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 27 parties, 52% V
+- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 10 parties, 60% V
+- [[Boots of Swiftness]] si ≥ 3 AP ennemis : vs magic damage, 24 parties, 50% V
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 48 parties, 50% V
+- [[Ionian Boots of Lucidity]] si ≥ 3 AD ennemis : vs physical damage, 53 parties, 55% V
+- [[Boots of Swiftness]] si ≥ 2 healers ennemis : Anti-heal, 17 parties, 53% V
 
-**Face à (même poste)** : [[Yone]] 75% (8) · [[Syndra]] 71% (7)
+**Face à (même poste)** : [[Yone]] 53% (17) · [[Yasuo]] 50% (16) · [[Ahri]] 54% (13) · [[Twisted Fate]] 69% (13) · [[Syndra]] 55% (11) · [[Sylas]] 27% (11) · [[Lissandra]] 50% (10) · [[Malzahar]] 80% (10) · [[Akali]] 40% (10) · [[Zed]] 60% (10)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Ahri]] : devant → [[Manamune]] (5/5)
+- vs [[Lissandra]] : devant → [[Manamune]] (3/5)
+- vs [[Malzahar]] : devant → [[Voltaic Cyclosword]] (3/5)
+- vs [[Akali]] : devant → [[Manamune]] (3/5)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 33 | [[Voltaic Cyclosword]] 33% · [[Manamune]] 27% | [[Bastionbreaker]] 21% · [[Edge of Night]] 21% |
-| À égalité | 29 | [[Manamune]] 59% · [[Voltaic Cyclosword]] 17% | [[Serpent's Fang]] 30% · [[Bastionbreaker]] 20% |
-| Derrière | 13 | [[Manamune]] 62% · [[Voltaic Cyclosword]] 31% | [[Voltaic Cyclosword]] 20% · [[Serpent's Fang]] 20% |
-- [[Manamune]] en 2e objet : 27% quand devant, 62% quand derrière → plutôt **derrière**
+| Devant | 107 | [[Manamune]] 46% · [[Voltaic Cyclosword]] 26% | [[Bastionbreaker]] 23% · [[Voltaic Cyclosword]] 17% |
+| À égalité | 101 | [[Manamune]] 57% · [[Voltaic Cyclosword]] 18% | [[Manamune]] 17% · [[Bastionbreaker]] 15% |
+| Derrière | 44 | [[Manamune]] 50% · [[Voltaic Cyclosword]] 23% | [[Serylda's Grudge]] 25% · [[Edge of Night]] 16% |
+- [[Bastionbreaker]] en 3e objet : 23% quand devant, 3% quand derrière → plutôt **devant**

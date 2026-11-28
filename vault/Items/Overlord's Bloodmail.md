@@ -22,16 +22,21 @@ Gain up to 10% increased Attack Damage based on your percent missing Health.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Sett Top]] : acheté dans 49% des parties (87), 48% de victoires
-- [[Urgot Top]] : acheté dans 14% des parties (24), 58% de victoires
-- [[Kled Top]] : acheté dans 14% des parties (20), 60% de victoires
-- [[Dr. Mundo Top]] : acheté dans 5% des parties (10), 60% de victoires
-- [[Sion Jungle]] : acheté dans 30% des parties (8), 38% de victoires
-- [[Sion Mid]] : acheté dans 9% des parties (5), 60% de victoires
-- [[Olaf Top]] : acheté dans 1% des parties (5), 60% de victoires
+- [[Sett Top]] : acheté dans 54% des parties (928), 57% de victoires
+- [[Kled Top]] : acheté dans 12% des parties (109), 56% de victoires
+- [[Urgot Top]] : acheté dans 9% des parties (87), 55% de victoires
+- [[Dr. Mundo Top]] : acheté dans 8% des parties (71), 68% de victoires
+- [[Sion Top]] : acheté dans 8% des parties (69), 46% de victoires
+- [[Olaf Top]] : acheté dans 3% des parties (36), 58% de victoires
+- [[Sett Support]] : acheté dans 33% des parties (31), 36% de victoires
+- [[Sion Jungle]] : acheté dans 22% des parties (28), 57% de victoires
+- [[Sett Mid]] : acheté dans 47% des parties (25), 40% de victoires
+- [[Sion Mid]] : acheté dans 14% des parties (24), 50% de victoires
+- [[Skarner Top]] : acheté dans 9% des parties (18), 56% de victoires
+- [[Sett Jungle]] : acheté dans 44% des parties (18), 33% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Urgot Top]] si ≥ 2 tanks (14 parties)
-- [[Kled Top]] si ≥ 3 AD (15 parties)
-- [[Kled Top]] si ≥ 2 tanks (12 parties)
-- [[Kled Top]] si ≥ 2 assassins (12 parties)
+- [[Sion Jungle]] si ≥ 2 assassins (17 parties)
+- [[Sion Mid]] si ≥ 3 AD (15 parties)
+- [[Sion Mid]] si ≥ 2 assassins (15 parties)
+- [[Sett Mid]] si ≥ 2 tanks (13 parties)

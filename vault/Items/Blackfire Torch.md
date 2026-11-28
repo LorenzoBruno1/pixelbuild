@@ -23,30 +23,36 @@ For each enemy champion, epic and large monster affected by your Baleful Blaze, 
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Syndra Mid]] : acheté dans 65% des parties (463), 48% de victoires
-- [[Viktor Mid]] : acheté dans 83% des parties (381), 51% de victoires
-- [[Taliyah Jungle]] : acheté dans 89% des parties (294), 53% de victoires
-- [[Taliyah Mid]] : acheté dans 68% des parties (211), 47% de victoires
-- [[Orianna Mid]] : acheté dans 50% des parties (199), 55% de victoires
-- [[Ahri Mid]] : acheté dans 35% des parties (187), 42% de victoires
-- [[Malzahar Mid]] : acheté dans 84% des parties (161), 50% de victoires
-- [[Hwei Mid]] : acheté dans 89% des parties (159), 49% de victoires
-- [[Karthus ADC]] : acheté dans 99% des parties (122), 59% de victoires
-- [[Karthus Jungle]] : acheté dans 95% des parties (120), 44% de victoires
-- [[Viktor ADC]] : acheté dans 88% des parties (113), 47% de victoires
-- [[Shaco Jungle]] : acheté dans 38% des parties (95), 53% de victoires
+- [[Viktor Mid]] : acheté dans 78% des parties (1828), 50% de victoires
+- [[Malzahar Mid]] : acheté dans 74% des parties (1270), 51% de victoires
+- [[Syndra Mid]] : acheté dans 46% des parties (1155), 47% de victoires
+- [[Ahri Mid]] : acheté dans 28% des parties (837), 49% de victoires
+- [[Hwei Mid]] : acheté dans 84% des parties (754), 53% de victoires
+- [[Taliyah Jungle]] : acheté dans 85% des parties (697), 49% de victoires
+- [[Orianna Mid]] : acheté dans 44% des parties (639), 48% de victoires
+- [[Taliyah Mid]] : acheté dans 73% des parties (621), 52% de victoires
+- [[Morgana Support]] : acheté dans 32% des parties (602), 50% de victoires
+- [[Karthus Jungle]] : acheté dans 84% des parties (530), 52% de victoires
+- [[Heimerdinger Top]] : acheté dans 65% des parties (475), 53% de victoires
+- [[Shaco Jungle]] : acheté dans 25% des parties (385), 53% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Aurelion Sol Mid]] si ≥ 2 healers (21 parties)
-- [[Vel'Koz Support]] si ≥ 3 heavy CC (8 parties)
-- [[Vel'Koz Support]] si ≥ 3 AP (19 parties)
-- [[Vel'Koz Support]] si ≥ 2 healers (12 parties)
-- [[Vel'Koz Support]] si ≥ 2 tanks (20 parties)
-- [[Vel'Koz Mid]] si ≥ 2 tanks (18 parties)
-- [[Brand Mid]] si ≥ 3 AP (8 parties)
-- [[Ahri Top]] si ≥ 2 assassins (8 parties)
-- [[Shaco Jungle]] si ≥ 3 heavy CC (11 parties)
-- [[Viktor Top]] si ≥ 3 AP (8 parties)
-- [[Zoe Top]] si ≥ 2 assassins (15 parties)
-- [[Vex Mid]] si ≥ 2 healers (12 parties)
-- [[Vex Mid]] si ≥ 2 tanks (17 parties)
+- [[Aurelion Sol Top]] si ≥ 3 AP (10 parties)
+- [[Aurelion Sol Support]] si ≥ 2 tanks (9 parties)
+- [[Vel'Koz Support]] si ≥ 3 heavy CC (19 parties)
+- [[Vel'Koz Top]] si ≥ 2 tanks (10 parties)
+- [[Brand Jungle]] si ≥ 3 AD (25 parties)
+- [[Swain Top]] si ≥ 2 healers (12 parties)
+- [[Annie Top]] si ≥ 2 tanks (11 parties)
+- [[Seraphine ADC]] si ≥ 2 healers (28 parties)
+- [[Seraphine ADC]] si ≥ 3 AD (38 parties)
+- [[Seraphine Mid]] si ≥ 3 AD (18 parties)
+- [[Seraphine Mid]] si ≥ 2 tanks (16 parties)
+- [[Seraphine Mid]] si ≥ 2 healers (10 parties)
+- [[Heimerdinger Support]] si ≥ 3 AD (19 parties)
+- [[Xerath Mid]] si ≥ 3 heavy CC (16 parties)
+- [[Zoe Top]] si ≥ 2 tanks (23 parties)
+- [[Taliyah Support]] si ≥ 2 assassins (11 parties)
+- [[Taliyah Support]] si ≥ 2 tanks (9 parties)
+- [[Ziggs Mid]] si ≥ 2 healers (31 parties)
+- [[Miss Fortune Support]] si ≥ 2 healers (31 parties)

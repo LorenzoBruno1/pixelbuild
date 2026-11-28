@@ -2,40 +2,44 @@
 type: build
 champion: "Morgana"
 role: Mid
-games: 17
-winrate: 0.588
+games: 189
+winrate: 0.492
 patch: "16.23"
 ---
 # Morgana Mid
 
 Champion : [[Morgana]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**17 parties Maître+ · 59% de victoires · 0% des parties** ⚠️ petit échantillon
+**189 parties Maître+ · 49% de victoires · 0% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 14 | 82% | 64% |
-| 1er objet : [[Luden's Echo]] | 3 | 18% | 33% |
-| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Bloodletter's Curse]] | 1 | 6% | 100% |
-| Core : [[Blackfire Torch]] → [[Rylai's Crystal Scepter]] → [[Horizon Focus]] | 1 | 6% | 100% |
-| Core : [[Blackfire Torch]] → [[Moonstone Renewer]] → [[Echoes of Helia]] | 1 | 6% | 100% |
-| Bottes : [[Sorcerer's Shoes]] | 8 | 47% | 50% |
-| Bottes : [[Ionian Boots of Lucidity]] | 7 | 41% | 57% |
-| Bottes : [[Gluttonous Greaves]] | 1 | 6% | 100% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 11 | 65% | 64% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 6 | 35% | 50% |
-| Sorts : [[Flash]] + [[Teleport]] | 13 | 76% | 54% |
-| Sorts : [[Exhaust]] + [[Flash]] | 2 | 12% | 50% |
-| Compétences : W>Q>E (WQEWWRWQWQRQQEEREE) | 14 | 82% | 57% |
-| Compétences : W>E>Q (WQEWWRWQWERQEEERQQ) | 2 | 12% | 100% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 6 | 35% | 33% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Legend Haste]] · [[Coup de Grace]] · Adaptive Force, Adaptive Force, Health | 1 | 6% | 100% |
+| 1er objet : [[Blackfire Torch]] | 109 | 58% | 52% |
+| 1er objet : [[Luden's Echo]] | 40 | 21% | 50% |
+| 1er objet : [[Liandry's Torment]] | 25 | 13% | 40% |
+| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 22 | 12% | 55% |
+| Core : [[Luden's Echo]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 11 | 6% | 55% |
+| Core : [[Blackfire Torch]] → [[Rylai's Crystal Scepter]] → [[Liandry's Torment]] | 9 | 5% | 33% |
+| Bottes : [[Sorcerer's Shoes]] | 121 | 64% | 50% |
+| Bottes : [[Ionian Boots of Lucidity]] | 41 | 22% | 49% |
+| Bottes : [[Mercury's Treads]] | 14 | 7% | 50% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 81 | 43% | 48% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 81 | 43% | 53% |
+| Sorts : [[Flash]] + [[Ignite]] | 115 | 61% | 55% |
+| Sorts : [[Flash]] + [[Teleport]] | 57 | 30% | 42% |
+| Compétences : W>Q>E (WQEWWRWQWQRQQEEREE) | 151 | 80% | 44% |
+| Compétences : Q>W>E (QWWEWRQQQQRWWEER) | 25 | 13% | 64% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 80 | 42% | 46% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Biscuit Delivery]] · [[Cash Back]] · Adaptive Force, Adaptive Force, Health Scaling | 15 | 8% | 33% |
 
-**Objets les plus achetés** : [[Blackfire Torch]] 82% (64% V) · [[Zhonya's Hourglass]] 29% (60% V) · [[Liandry's Torment]] 29% (60% V) · [[Rylai's Crystal Scepter]] 18% (67% V) · [[Luden's Echo]] 18% (33% V) · [[Bloodletter's Curse]] 6% (100% V) · [[Horizon Focus]] 6% (100% V) · [[Imperial Mandate]] 6% (0% V) · [[Echoes of Helia]] 6% (100% V) · [[Moonstone Renewer]] 6% (100% V) · [[Void Staff]] 6% (100% V) · [[Shadowflame]] 6% (100% V)
+**Objets les plus achetés** : [[Blackfire Torch]] 67% (52% V) · [[Liandry's Torment]] 54% (50% V) · [[Zhonya's Hourglass]] 53% (53% V) · [[Luden's Echo]] 28% (47% V) · [[Rylai's Crystal Scepter]] 28% (46% V) · [[Morellonomicon]] 10% (67% V) · [[Shadowflame]] 10% (50% V) · [[Imperial Mandate]] 9% (53% V) · [[Rabadon's Deathcap]] 6% (55% V) · [[Void Staff]] 3% (40% V) · [[Stormsurge]] 3% (80% V) · [[Archangel's Staff]] 2% (25% V)
+
+**Face à (même poste)** : [[Malzahar]] 58% (12) · [[Ahri]] 27% (11) · [[LeBlanc]] 80% (10) · [[Akali]] 22% (9) · [[Sylas]] 75% (8) · [[Yasuo]] 50% (8) · [[Viktor]] 25% (8) · [[Yone]] 57% (7) · [[Twisted Fate]] 57% (7) · [[Vladimir]] 33% (6)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 3 | [[Liandry's Torment]] 67% · [[Zhonya's Hourglass]] 33% | [[Cryptbloom]] 100% |
-| À égalité | 6 | [[Rylai's Crystal Scepter]] 33% · [[Zhonya's Hourglass]] 33% | [[Horizon Focus]] 33% · [[Liandry's Torment]] 33% |
-| Derrière | 3 | [[Liandry's Torment]] 67% · [[Zhonya's Hourglass]] 33% | [[Bloodletter's Curse]] 33% · [[Moonstone Renewer]] 33% |
+| Devant | 52 | [[Liandry's Torment]] 38% · [[Zhonya's Hourglass]] 17% | [[Zhonya's Hourglass]] 36% · [[Liandry's Torment]] 20% |
+| À égalité | 59 | [[Zhonya's Hourglass]] 39% · [[Rylai's Crystal Scepter]] 19% | [[Zhonya's Hourglass]] 34% · [[Liandry's Torment]] 17% |
+| Derrière | 53 | [[Liandry's Torment]] 42% · [[Zhonya's Hourglass]] 26% | [[Zhonya's Hourglass]] 28% · [[Liandry's Torment]] 25% |
+- [[Imperial Mandate]] en 2e objet : 14% quand devant, 2% quand derrière → plutôt **devant**

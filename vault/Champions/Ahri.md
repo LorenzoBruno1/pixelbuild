@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Mage]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 820 apparitions : **90% de dégâts magiques**, soins 217/min, contrôle 0.7 s/min, encaisse 1132/min.
+Mesuré sur 4611 apparitions : **91% de dégâts magiques**, soins 217/min, contrôle 0.7 s/min, encaisse 1174/min.
 Profils : [[Profil AP]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -93,10 +93,12 @@ Consuming a champion's Essence with Essence Theft during this period extends the
 - Valeurs : `RBaseDamage` 75 / 125 / 175 · `RMaxTargetsPerCast` 3 · `RMaxCasts` 3 · `RDashDistance` 500 · `RBaseDashSpeed` 1200 · `RRecastWindow` 15 · `RAcquisitionRange` 600 · `RDashCooldown` 1 · `RAPCoefficient` 0.35 · `RResetCasts` 1 · `PDurationExtension` 10
 
 ## Builds observés (haut niveau)
-Source : 566 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 3171 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Ahri Mid]] : 538 parties · 49% de victoires · 1er objet [[Malignance]]
-- [[Ahri Top]] : 28 parties · 54% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
+- [[Ahri Mid]] : 3031 parties · 50% de victoires · 1er objet [[Malignance]]
+- [[Ahri Top]] : 86 parties · 58% de victoires · 1er objet [[Malignance]]
+- [[Ahri ADC]] : 27 parties · 41% de victoires · 1er objet [[Malignance]] ⚠️ petit échantillon
+- [[Ahri Support]] : 27 parties · 67% de victoires · 1er objet [[Malignance]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

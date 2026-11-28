@@ -21,18 +21,16 @@ Removes all crowd control debuffs (excluding Airborne) and grants Move Speed.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Zeri ADC]] : acheté dans 6% des parties (34), 76% de victoires
-- [[Yunara ADC]] : acheté dans 4% des parties (31), 74% de victoires
-- [[Kalista ADC]] : acheté dans 4% des parties (19), 47% de victoires
-- [[Yone Mid]] : acheté dans 4% des parties (19), 53% de victoires
-- [[Xayah ADC]] : acheté dans 3% des parties (18), 44% de victoires
-- [[Tristana ADC]] : acheté dans 4% des parties (17), 94% de victoires
-- [[Aphelios ADC]] : acheté dans 4% des parties (15), 67% de victoires
-- [[Yone Top]] : acheté dans 3% des parties (12), 58% de victoires
-- [[Jinx ADC]] : acheté dans 3% des parties (11), 73% de victoires
-- [[Samira ADC]] : acheté dans 4% des parties (8), 38% de victoires
-- [[Kindred Jungle]] : acheté dans 2% des parties (6), 83% de victoires
-- [[Ashe ADC]] : acheté dans 2% des parties (6), 67% de victoires
+- [[Yunara ADC]] : acheté dans 3% des parties (97), 65% de victoires
+- [[Tristana ADC]] : acheté dans 4% des parties (95), 65% de victoires
+- [[Zeri ADC]] : acheté dans 6% des parties (87), 67% de victoires
+- [[Xayah ADC]] : acheté dans 3% des parties (78), 59% de victoires
+- [[Kalista ADC]] : acheté dans 4% des parties (71), 56% de victoires
+- [[Aphelios ADC]] : acheté dans 4% des parties (62), 53% de victoires
+- [[Yone Mid]] : acheté dans 2% des parties (58), 55% de victoires
+- [[Samira ADC]] : acheté dans 4% des parties (52), 52% de victoires
+- [[Kalista Top]] : acheté dans 8% des parties (13), 38% de victoires
+- [[Smolder Mid]] : acheté dans 4% des parties (11), 73% de victoires
 
 ## Acheté en réaction à la compo adverse
 -

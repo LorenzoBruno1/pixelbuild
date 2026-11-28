@@ -16,7 +16,7 @@ difficulty: 3
 Classes : [[Classe Support]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 209 apparitions : **64% de dégâts magiques**, soins 782/min, contrôle 1.4 s/min, encaisse 1840/min.
+Mesuré sur 1115 apparitions : **64% de dégâts magiques**, soins 746/min, contrôle 1.4 s/min, encaisse 1926/min.
 Profils : [[Profil AP]] · [[Profil Healer]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -95,9 +95,11 @@ Pulses cosmic energy onto nearby allied champions after a delay, making them inv
 - Valeurs : `InitialDelay` 2.5 · `InvulnDuration` 2.5
 
 ## Builds observés (haut niveau)
-Source : 188 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1010 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Taric Support]] : 188 parties · 49% de victoires · 1er objet [[Locket of the Iron Solari]]
+- [[Taric Support]] : 967 parties · 50% de victoires · 1er objet [[Locket of the Iron Solari]]
+- [[Taric Jungle]] : 28 parties · 50% de victoires · 1er objet [[Rod of Ages]] ⚠️ petit échantillon
+- [[Taric Top]] : 15 parties · 40% de victoires · 1er objet [[Iceborn Gauntlet]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

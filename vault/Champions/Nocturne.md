@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 289 apparitions : **6% de dégâts magiques**, soins 468/min, contrôle 5.7 s/min, encaisse 1903/min.
+Mesuré sur 2590 apparitions : **6% de dégâts magiques**, soins 449/min, contrôle 5.7 s/min, encaisse 1876/min.
 Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil HeavyCC]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -98,9 +98,12 @@ Nocturne reduces the sight radius of all enemy champions and removes their ally 
 - Valeurs : `ParanoiaDuration` 6 · `TrackDistance` 3500 / 4250 / 5000 · `BaseDamage` 150 / 275 / 400 · `DashSpeed` 1800
 
 ## Builds observés (haut niveau)
-Source : 207 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1613 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Nocturne Jungle]] : 207 parties · 42% de victoires · 1er objet [[Experimental Hexplate]]
+- [[Nocturne Jungle]] : 1561 parties · 49% de victoires · 1er objet [[Experimental Hexplate]]
+- [[Nocturne Top]] : 28 parties · 57% de victoires · 1er objet [[Stridebreaker]] ⚠️ petit échantillon
+- [[Nocturne Mid]] : 12 parties · 42% de victoires · 1er objet [[Profane Hydra]] ⚠️ petit échantillon
+- [[Nocturne Support]] : 12 parties · 25% de victoires · 1er objet [[Axiom Arc]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

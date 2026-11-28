@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Support]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 503 apparitions : **0% de dégâts magiques**, soins 181/min, contrôle 1.0 s/min, encaisse 1205/min.
+Mesuré sur 2637 apparitions : **0% de dégâts magiques**, soins 180/min, contrôle 1.0 s/min, encaisse 1259/min.
 Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -102,9 +102,9 @@ When an enemy champion dies inside the X, Pyke can Recast this Ability for free 
 - Valeurs : `RRecastDuration` 20 · `ReducedDamage` 0.5 · `DamageCap` 0.5
 
 ## Builds observés (haut niveau)
-Source : 384 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1741 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Pyke Support]] : 384 parties · 54% de victoires · 1er objet [[Umbral Glaive]]
+- [[Pyke Support]] : 1741 parties · 50% de victoires · 1er objet [[Umbral Glaive]]
 
 ## Conseils
 **Avec :**

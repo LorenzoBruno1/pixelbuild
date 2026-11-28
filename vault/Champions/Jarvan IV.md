@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 850 apparitions : **8% de dégâts magiques**, soins 289/min, contrôle 0.8 s/min, encaisse 2035/min.
+Mesuré sur 4446 apparitions : **8% de dégâts magiques**, soins 285/min, contrôle 0.8 s/min, encaisse 2090/min.
 Profils : [[Profil AD]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -95,10 +95,12 @@ Jarvan can Recast to collapse the terrain.{{ spellmodifierdescriptionappend }}
 - Valeurs : `BaseDamage` 200 / 325 / 450 · `WallDuration` 3.5
 
 ## Builds observés (haut niveau)
-Source : 597 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2929 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Jarvan IV Jungle]] : 576 parties · 49% de victoires · 1er objet [[Profane Hydra]]
-- [[Jarvan IV Support]] : 21 parties · 57% de victoires · 1er objet [[Zeke's Convergence]] ⚠️ petit échantillon
+- [[Jarvan IV Jungle]] : 2659 parties · 50% de victoires · 1er objet [[Profane Hydra]]
+- [[Jarvan IV Support]] : 197 parties · 47% de victoires · 1er objet [[Umbral Glaive]]
+- [[Jarvan IV Top]] : 38 parties · 45% de victoires · 1er objet [[Profane Hydra]]
+- [[Jarvan IV Mid]] : 35 parties · 54% de victoires · 1er objet [[Profane Hydra]]
 
 ## Conseils
 **Avec :**

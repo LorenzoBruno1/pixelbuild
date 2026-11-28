@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Marksman]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 329 apparitions : **22% de dégâts magiques**, soins 183/min, contrôle 0.4 s/min, encaisse 1214/min.
+Mesuré sur 3288 apparitions : **22% de dégâts magiques**, soins 181/min, contrôle 0.4 s/min, encaisse 1259/min.
 Profils : [[Profil AD]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -107,11 +107,11 @@ Smolder's mom heals her son for {{ momhealcalc }} Health if she hits him.{{ spel
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `ADRatio` 1 · `MomDistBehindOffset` 600 · `SlowDuration` 2 · `SlowAmount` 0.4 · `MomSpawnDelay` 1 · `SweetspotPercentageIncrease` 1.5 · `MomHeal` 100 / 175 / 250 · `SoundDistanceBehindSmolder` 100 · `SoundDistanceBehindSmolderSelfOnly` 1000 · `LingeringSimmerSoundAmount` 3 · `LingeringSimmerSoundOffset` 1500 · `MissileLandingSound` 500 · `VFXNorthAngleReplacement` 90 · `LingeringSimmerSoundDelay` 1 · `MinionMod` 0.5
 
 ## Builds observés (haut niveau)
-Source : 232 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2077 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Smolder ADC]] : 201 parties · 52% de victoires · 1er objet [[Essence Reaver]]
-- [[Smolder Mid]] : 17 parties · 41% de victoires · 1er objet [[Essence Reaver]] ⚠️ petit échantillon
-- [[Smolder Top]] : 14 parties · 21% de victoires · 1er objet [[Essence Reaver]] ⚠️ petit échantillon
+- [[Smolder ADC]] : 1654 parties · 52% de victoires · 1er objet [[Essence Reaver]]
+- [[Smolder Mid]] : 277 parties · 46% de victoires · 1er objet [[Essence Reaver]]
+- [[Smolder Top]] : 146 parties · 45% de victoires · 1er objet [[Essence Reaver]]
 
 ## Conseils
 **Avec :**

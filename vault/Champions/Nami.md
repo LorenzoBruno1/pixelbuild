@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Support]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 818 apparitions : **86% de dégâts magiques**, soins 1032/min, contrôle 1.1 s/min, encaisse 897/min.
+Mesuré sur 3601 apparitions : **87% de dégâts magiques**, soins 1009/min, contrôle 1.1 s/min, encaisse 938/min.
 Profils : [[Profil AP]] · [[Profil Healer]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -94,9 +94,9 @@ Allies hit by the wave gain double the effect of Surging Tides.{{ spellmodifierd
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `PassiveUpdateAreaLength` 200 · `KnockupDuration` 0.5 · `MinSlowDuration` 2 · `MaxSlowDuration` 4 · `DistToSlowRatio` 0.002 · `SlowAmount` 70
 
 ## Builds observés (haut niveau)
-Source : 606 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2570 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Nami Support]] : 606 parties · 48% de victoires · 1er objet [[Echoes of Helia]]
+- [[Nami Support]] : 2570 parties · 50% de victoires · 1er objet [[Echoes of Helia]]
 
 ## Conseils
 **Avec :**

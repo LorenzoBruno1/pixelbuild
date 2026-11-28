@@ -2,41 +2,49 @@
 type: build
 champion: "Heimerdinger"
 role: Mid
-games: 22
-winrate: 0.636
+games: 227
+winrate: 0.546
 patch: "16.23"
 ---
 # Heimerdinger Mid
 
 Champion : [[Heimerdinger]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**22 parties Maître+ · 64% de victoires · 0% des parties** ⚠️ petit échantillon
+**227 parties Maître+ · 55% de victoires · 1% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 18 | 82% | 61% |
-| 1er objet : [[Liandry's Torment]] | 2 | 9% | 50% |
-| 1er objet : [[Rylai's Crystal Scepter]] | 1 | 4% | 100% |
-| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Liandry's Torment]] | 4 | 18% | 75% |
-| Core : [[Rylai's Crystal Scepter]] → [[Blackfire Torch]] → [[Zhonya's Hourglass]] | 1 | 4% | 100% |
-| Core : [[Blackfire Torch]] → [[Void Staff]] → [[Shadowflame]] | 1 | 4% | 100% |
-| Bottes : [[Sorcerer's Shoes]] | 14 | 64% | 57% |
-| Bottes : [[Mercury's Treads]] | 2 | 9% | 0% |
-| Bottes : [[Boots of Swiftness]] | 1 | 4% | 100% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 16 | 73% | 69% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 5 | 23% | 40% |
-| Sorts : [[Exhaust]] + [[Flash]] | 10 | 46% | 60% |
-| Sorts : [[Flash]] + [[Teleport]] | 10 | 46% | 60% |
-| Compétences : Q>W>E (QEWQQRQWQWRWWEER) | 11 | 50% | 55% |
-| Compétences : W>Q>E (QEWWWRWQWQRQQEEREE) | 10 | 46% | 70% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Presence of Mind]] · [[Coup de Grace]] · Adaptive Force, Adaptive Force, Health | 4 | 18% | 75% |
-| Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Cosmic Insight]] / [[Manaflow Band]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 3 | 14% | 67% |
+| 1er objet : [[Blackfire Torch]] | 143 | 63% | 59% |
+| 1er objet : [[Luden's Echo]] | 42 | 18% | 33% |
+| 1er objet : [[Liandry's Torment]] | 20 | 9% | 50% |
+| Core : [[Blackfire Torch]] → [[Rylai's Crystal Scepter]] → [[Liandry's Torment]] | 14 | 6% | 43% |
+| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 13 | 6% | 62% |
+| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 12 | 5% | 67% |
+| Bottes : [[Sorcerer's Shoes]] | 175 | 77% | 57% |
+| Bottes : [[Mercury's Treads]] | 18 | 8% | 50% |
+| Bottes : [[Ionian Boots of Lucidity]] | 9 | 4% | 44% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 125 | 55% | 58% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 84 | 37% | 50% |
+| Sorts : [[Flash]] + [[Ignite]] | 90 | 40% | 57% |
+| Sorts : [[Flash]] + [[Teleport]] | 88 | 39% | 53% |
+| Compétences : Q>W>E (QEWQQRQWQWRWWEEREE) | 158 | 70% | 52% |
+| Compétences : W>Q>E (QEWWWRWQWQRQQEER) | 44 | 19% | 59% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Scorch]] / [[Taste of Blood]] · [[Treasure Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 48 | 21% | 54% |
+| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Cut Down]] / [[Absolute Focus]] · [[Gathering Storm]] · Adaptive Force, Adaptive Force, Health Scaling | 38 | 17% | 55% |
 
-**Objets les plus achetés** : [[Blackfire Torch]] 86% (63% V) · [[Rabadon's Deathcap]] 41% (67% V) · [[Zhonya's Hourglass]] 32% (57% V) · [[Liandry's Torment]] 32% (57% V) · [[Shadowflame]] 32% (71% V) · [[Rylai's Crystal Scepter]] 14% (100% V) · [[Bloodletter's Curse]] 9% (0% V) · [[Riftmaker]] 4% (100% V) · [[Void Staff]] 4% (100% V) · [[Luden's Echo]] 4% (100% V)
+**Objets les plus achetés** : [[Blackfire Torch]] 66% (60% V) · [[Liandry's Torment]] 56% (59% V) · [[Zhonya's Hourglass]] 38% (55% V) · [[Rylai's Crystal Scepter]] 29% (46% V) · [[Rabadon's Deathcap]] 26% (57% V) · [[Luden's Echo]] 25% (42% V) · [[Shadowflame]] 18% (50% V) · [[Malignance]] 7% (40% V) · [[Void Staff]] 6% (85% V) · [[Morellonomicon]] 5% (36% V) · [[Stormsurge]] 4% (11% V) · [[Banshee's Veil]] 1% (100% V)
+
+**Face à (même poste)** : [[Akali]] 50% (18) · [[Fizz]] 54% (13) · [[Yasuo]] 58% (12) · [[Veigar]] 50% (12) · [[Locke]] 75% (12) · [[Zed]] 36% (11) · [[Ekko]] 44% (9) · [[Sylas]] 44% (9) · [[Syndra]] 50% (8) · [[LeBlanc]] 43% (7)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Akali]] : devant → [[Liandry's Torment]] (4/10)
+- vs [[Yasuo]] : devant → [[Zhonya's Hourglass]] (4/6)
+- vs [[Sylas]] : devant → [[Liandry's Torment]] (3/7)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 4 | [[Riftmaker]] 25% · [[Shadowflame]] 25% | [[Void Staff]] 20% · [[Rabadon's Deathcap]] 20% |
-| À égalité | 9 | [[Liandry's Torment]] 33% · [[Zhonya's Hourglass]] 22% | [[Shadowflame]] 33% · [[Rabadon's Deathcap]] 33% |
-| Derrière | 6 | [[Rabadon's Deathcap]] 50% · [[Zhonya's Hourglass]] 17% | [[Liandry's Torment]] 40% · [[Blackfire Torch]] 20% |
+| Devant | 82 | [[Liandry's Torment]] 35% · [[Zhonya's Hourglass]] 21% | [[Zhonya's Hourglass]] 24% · [[Rylai's Crystal Scepter]] 22% |
+| À égalité | 69 | [[Liandry's Torment]] 35% · [[Rabadon's Deathcap]] 17% | [[Zhonya's Hourglass]] 24% · [[Rylai's Crystal Scepter]] 20% |
+| Derrière | 53 | [[Liandry's Torment]] 40% · [[Rabadon's Deathcap]] 21% | [[Liandry's Torment]] 22% · [[Zhonya's Hourglass]] 19% |
+- [[Shadowflame]] en 3e objet : 6% quand devant, 19% quand derrière → plutôt **derrière**

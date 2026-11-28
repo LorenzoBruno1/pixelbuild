@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Assassin]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 501 apparitions : **91% de dégâts magiques**, soins 851/min, contrôle 0.3 s/min, encaisse 1584/min.
+Mesuré sur 1666 apparitions : **92% de dégâts magiques**, soins 756/min, contrôle 0.3 s/min, encaisse 1598/min.
 Profils : [[Profil AP]] · [[Profil Healer]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -97,10 +97,12 @@ Cougar Form: Nidalee transforms into Human Form, gaining ranged Attacks and repl
 - Valeurs : `PassivePercentMS` 10 · `TakedownBaseDamage` 5 / 30 / 55 · `TakedownADRatio` 0.75 · `TakedownAPRatio` 0.4 · `TakedownDamageAmp` 1 / 1.25 / 1.5 · `PounceCooldown` 3 / 2.5 / 2 · `PounceDamage` 50 / 90 / 130 · `PounceADRatio` 0.5 · `PounceAPRatio` 0.3 · `SwipeDamage` 70 / 130 / 190 · `SwipeADRatio` 0.7 · `SwipeAPRatio` 0.55
 
 ## Builds observés (haut niveau)
-Source : 385 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1186 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Nidalee Jungle]] : 373 parties · 53% de victoires · 1er objet [[Lich Bane]]
-- [[Nidalee Support]] : 12 parties · 75% de victoires · 1er objet [[Echoes of Helia]] ⚠️ petit échantillon
+- [[Nidalee Jungle]] : 1044 parties · 50% de victoires · 1er objet [[Lich Bane]]
+- [[Nidalee Support]] : 96 parties · 45% de victoires · 1er objet [[Luden's Echo]]
+- [[Nidalee Top]] : 25 parties · 48% de victoires · 1er objet [[Trinity Force]] ⚠️ petit échantillon
+- [[Nidalee Mid]] : 21 parties · 57% de victoires · 1er objet [[Lich Bane]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

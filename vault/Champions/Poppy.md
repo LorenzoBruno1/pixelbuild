@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Tank]] · [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 314 apparitions : **16% de dégâts magiques**, soins 170/min, contrôle 1.4 s/min, encaisse 2030/min.
+Mesuré sur 1472 apparitions : **17% de dégâts magiques**, soins 176/min, contrôle 1.4 s/min, encaisse 2315/min.
 Profils : [[Profil AD]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -99,11 +99,12 @@ An uncharged swing deals {{ halfdamage }} physical damage and Knocks Up for {{ k
 - Valeurs : `BaseDamage` 200 / 300 / 400 · `ChannelDistanceUpdateTick` 0.25 · `ChannelMaxDuration` 4 · `MaxKnockbackDistance` 3400 · `KnockupDurationCharged` 2 · `KnockupDurationSnap` 1 · `DurationUntilFullyCharged` 1 · `SelfSlow` 15 · `CancelCDRefund` 30 · `SnapCastDamageRatio` 0.5
 
 ## Builds observés (haut niveau)
-Source : 229 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1070 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Poppy Support]] : 175 parties · 51% de victoires · 1er objet [[Locket of the Iron Solari]]
-- [[Poppy Top]] : 41 parties · 39% de victoires · 1er objet [[Sunfire Aegis]]
-- [[Poppy Jungle]] : 13 parties · 46% de victoires · 1er objet [[Sundered Sky]] ⚠️ petit échantillon
+- [[Poppy Support]] : 623 parties · 52% de victoires · 1er objet [[Dead Man's Plate]]
+- [[Poppy Top]] : 326 parties · 51% de victoires · 1er objet [[Sundered Sky]]
+- [[Poppy Jungle]] : 106 parties · 51% de victoires · 1er objet [[Sundered Sky]]
+- [[Poppy Mid]] : 15 parties · 53% de victoires · 1er objet [[Sundered Sky]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

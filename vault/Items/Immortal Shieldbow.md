@@ -19,19 +19,20 @@ Taking damage that would reduce your Health below 30% grants a Shield for 3 seco
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Yone Mid]] : acheté dans 88% des parties (484), 49% de victoires
-- [[Yone Top]] : acheté dans 80% des parties (357), 52% de victoires
-- [[Yasuo Mid]] : acheté dans 83% des parties (328), 55% de victoires
-- [[Graves Jungle]] : acheté dans 37% des parties (197), 62% de victoires
-- [[Viego Jungle]] : acheté dans 48% des parties (183), 59% de victoires
-- [[Yasuo Top]] : acheté dans 75% des parties (141), 55% de victoires
-- [[Yasuo ADC]] : acheté dans 79% des parties (104), 52% de victoires
-- [[Gangplank Top]] : acheté dans 28% des parties (88), 67% de victoires
-- [[Samira ADC]] : acheté dans 38% des parties (68), 62% de victoires
-- [[Warwick Top]] : acheté dans 32% des parties (51), 59% de victoires
-- [[Yunara ADC]] : acheté dans 5% des parties (45), 71% de victoires
-- [[Nilah ADC]] : acheté dans 26% des parties (43), 58% de victoires
+- [[Yasuo Mid]] : acheté dans 77% des parties (2381), 54% de victoires
+- [[Yone Mid]] : acheté dans 83% des parties (2293), 52% de victoires
+- [[Yone Top]] : acheté dans 73% des parties (1883), 53% de victoires
+- [[Viego Jungle]] : acheté dans 51% des parties (1053), 58% de victoires
+- [[Graves Jungle]] : acheté dans 37% des parties (999), 58% de victoires
+- [[Yasuo Top]] : acheté dans 63% des parties (873), 54% de victoires
+- [[Samira ADC]] : acheté dans 45% des parties (548), 61% de victoires
+- [[Yasuo ADC]] : acheté dans 73% des parties (466), 52% de victoires
+- [[Nilah ADC]] : acheté dans 41% des parties (399), 60% de victoires
+- [[Gangplank Top]] : acheté dans 27% des parties (396), 57% de victoires
+- [[Yunara ADC]] : acheté dans 7% des parties (238), 63% de victoires
+- [[Master Yi Jungle]] : acheté dans 7% des parties (184), 68% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Viego Mid]] si ≥ 3 AD (12 parties)
-- [[Yone ADC]] si ≥ 3 AP (15 parties)
+- [[Yone Jungle]] si ≥ 3 AP (11 parties)
+- [[Corki Top]] si ≥ 3 AP (11 parties)
+- [[Quinn Jungle]] si ≥ 3 AD (37 parties)

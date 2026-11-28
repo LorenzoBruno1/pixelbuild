@@ -2,40 +2,55 @@
 type: build
 champion: "Ryze"
 role: Top
-games: 31
-winrate: 0.548
+games: 206
+winrate: 0.505
 patch: "16.23"
 ---
 # Ryze Top
 
 Champion : [[Ryze]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**31 parties Maître+ · 55% de victoires · 0% des parties**
+**206 parties Maître+ · 50% de victoires · 1% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Rod of Ages]] | 29 | 94% | 55% |
-| 1er objet : [[Blackfire Torch]] | 1 | 3% | 0% |
-| 1er objet : [[Archangel's Staff]] | 1 | 3% | 100% |
-| Core : [[Rod of Ages]] → [[Actualizer]] → [[Archangel's Staff]] | 16 | 52% | 69% |
-| Core : [[Rod of Ages]] → [[Archangel's Staff]] → [[Banshee's Veil]] | 1 | 3% | 0% |
-| Core : [[Blackfire Torch]] → [[Actualizer]] → [[Archangel's Staff]] | 1 | 3% | 0% |
-| Bottes : [[Ionian Boots of Lucidity]] | 8 | 26% | 75% |
-| Bottes : [[Mercury's Treads]] | 8 | 26% | 50% |
-| Bottes : [[Boots of Swiftness]] | 6 | 19% | 83% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 20 | 64% | 60% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 6 | 19% | 50% |
-| Sorts : [[Flash]] + [[Teleport]] | 20 | 64% | 50% |
-| Sorts : [[Flash]] + [[Ghost]] | 9 | 29% | 78% |
-| Compétences : Q>E>W (WEQQQRQEQEREEWWRWW) | 31 | 100% | 55% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health | 3 | 10% | 67% |
-| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Scorch]] / [[Triple Tonic]] · [[Cosmic Insight]] · Attack Speed, Move Speed, Health | 2 | 6% | 50% |
+| 1er objet : [[Rod of Ages]] | 177 | 86% | 50% |
+| 1er objet : [[Archangel's Staff]] | 25 | 12% | 56% |
+| 1er objet : [[Blackfire Torch]] | 2 | 1% | 50% |
+| Core : [[Rod of Ages]] → [[Actualizer]] → [[Archangel's Staff]] | 97 | 47% | 59% |
+| Core : [[Archangel's Staff]] → [[Actualizer]] → [[Rod of Ages]] | 9 | 4% | 44% |
+| Core : [[Rod of Ages]] → [[Archangel's Staff]] → [[Zhonya's Hourglass]] | 7 | 3% | 43% |
+| Bottes : [[Sorcerer's Shoes]] | 70 | 34% | 53% |
+| Bottes : [[Ionian Boots of Lucidity]] | 37 | 18% | 54% |
+| Bottes : [[Boots of Swiftness]] | 32 | 16% | 59% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 77 | 37% | 51% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 74 | 36% | 50% |
+| Sorts : [[Flash]] + [[Teleport]] | 100 | 48% | 47% |
+| Sorts : [[Flash]] + [[Ghost]] | 87 | 42% | 57% |
+| Compétences : Q>E>W (EQWQQRQEQEREEWWRWW) | 201 | 98% | 51% |
+| Compétences : E>Q>W (EWQEWREQEEWRQQQ) | 3 | 2% | 0% |
+| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Transcendence]] · [[Gathering Storm]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health Scaling | 29 | 14% | 45% |
+| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Scorch]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Move Speed, Health Scaling | 16 | 8% | 69% |
 
-**Objets les plus achetés** : [[Rod of Ages]] 94% (55% V) · [[Archangel's Staff]] 84% (62% V) · [[Actualizer]] 61% (63% V) · [[Zhonya's Hourglass]] 13% (50% V) · [[Rabadon's Deathcap]] 13% (75% V) · [[Banshee's Veil]] 3% (0% V) · [[Void Staff]] 3% (0% V) · [[Stormsurge]] 3% (100% V) · [[Blackfire Torch]] 3% (0% V) · [[Randuin's Omen]] 3% (0% V) · [[Abyssal Mask]] 3% (0% V) · [[Frozen Heart]] 3% (0% V)
+**Objets les plus achetés** : [[Rod of Ages]] 92% (49% V) · [[Archangel's Staff]] 89% (52% V) · [[Actualizer]] 59% (57% V) · [[Rabadon's Deathcap]] 20% (68% V) · [[Zhonya's Hourglass]] 16% (61% V) · [[Frozen Heart]] 6% (46% V) · [[Void Staff]] 4% (25% V) · [[Winter's Approach]] 4% (50% V) · [[Shadowflame]] 3% (50% V) · [[Morellonomicon]] 2% (75% V) · [[Blackfire Torch]] 2% (33% V) · [[Banshee's Veil]] 2% (33% V)
+
+**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 27 parties, 56% V
+- [[Ionian Boots of Lucidity]] si ≥ 2 assassins ennemis : vs burst, 24 parties, 58% V
+- [[Boots of Swiftness]] si ≥ 3 AD ennemis : vs physical damage, 15 parties, 60% V
+- [[Ionian Boots of Lucidity]] si ≥ 3 AP ennemis : vs magic damage, 21 parties, 38% V
+
+**Face à (même poste)** : [[Teemo]] 67% (15) · [[Darius]] 73% (11) · [[Gangplank]] 18% (11) · [[Irelia]] 12% (8) · [[Heimerdinger]] 29% (7) · [[Sett]] 0% (7) · [[Jayce]] 17% (6) · [[Yorick]] 0% (6) · [[Ambessa]] 60% (5) · [[Gwen]] 80% (5)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Darius]] : devant → [[Archangel's Staff]] (5/6)
+- vs [[Gangplank]] : derrière → [[Archangel's Staff]] (5/6)
+- vs [[Irelia]] : derrière → [[Archangel's Staff]] (3/5)
+- vs [[Heimerdinger]] : derrière → [[Archangel's Staff]] (4/5)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 10 | [[Archangel's Staff]] 90% · [[Actualizer]] 10% | [[Actualizer]] 100% |
-| À égalité | 13 | [[Archangel's Staff]] 100% | [[Actualizer]] 67% · [[Banshee's Veil]] 17% |
-| Derrière | 3 | [[Archangel's Staff]] 100% | [[Actualizer]] 100% |
+| Devant | 54 | [[Archangel's Staff]] 85% · [[Actualizer]] 7% | [[Actualizer]] 79% · [[Rabadon's Deathcap]] 8% |
+| À égalité | 64 | [[Archangel's Staff]] 88% · [[Rod of Ages]] 5% | [[Actualizer]] 72% · [[Zhonya's Hourglass]] 11% |
+| Derrière | 66 | [[Archangel's Staff]] 83% · [[Rod of Ages]] 8% | [[Actualizer]] 76% · [[Zhonya's Hourglass]] 10% |

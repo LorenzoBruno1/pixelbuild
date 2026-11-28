@@ -23,18 +23,19 @@ Your Energized Attack applies  bonus magic damage and grants 45% Movement Speed 
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Jhin ADC]] : acheté dans 32% des parties (391), 54% de victoires
-- [[Zeri ADC]] : acheté dans 38% des parties (204), 56% de victoires
-- [[Aphelios ADC]] : acheté dans 35% des parties (139), 58% de victoires
-- [[Yasuo Mid]] : acheté dans 16% des parties (64), 44% de victoires
-- [[Yone Mid]] : acheté dans 12% des parties (63), 52% de victoires
-- [[Caitlyn ADC]] : acheté dans 11% des parties (55), 58% de victoires
-- [[Yasuo ADC]] : acheté dans 30% des parties (40), 52% de victoires
-- [[Vayne ADC]] : acheté dans 32% des parties (33), 61% de victoires
-- [[Vayne Top]] : acheté dans 28% des parties (31), 71% de victoires
-- [[Xayah ADC]] : acheté dans 4% des parties (23), 52% de victoires
-- [[Yone Top]] : acheté dans 4% des parties (19), 53% de victoires
-- [[Yasuo Top]] : acheté dans 10% des parties (19), 63% de victoires
+- [[Jhin ADC]] : acheté dans 22% des parties (1376), 52% de victoires
+- [[Zeri ADC]] : acheté dans 38% des parties (527), 53% de victoires
+- [[Aphelios ADC]] : acheté dans 31% des parties (524), 52% de victoires
+- [[Yasuo Mid]] : acheté dans 16% des parties (482), 51% de victoires
+- [[Caitlyn ADC]] : acheté dans 7% des parties (357), 55% de victoires
+- [[Yone Mid]] : acheté dans 10% des parties (280), 52% de victoires
+- [[Vayne ADC]] : acheté dans 22% des parties (242), 53% de victoires
+- [[Yasuo ADC]] : acheté dans 26% des parties (167), 57% de victoires
+- [[Yasuo Top]] : acheté dans 12% des parties (161), 54% de victoires
+- [[Vayne Top]] : acheté dans 19% des parties (107), 59% de victoires
+- [[Yone Top]] : acheté dans 3% des parties (86), 60% de victoires
+- [[Xayah ADC]] : acheté dans 3% des parties (68), 59% de victoires
 
 ## Acheté en réaction à la compo adverse
--
+- [[Vayne Mid]] si ≥ 3 AD (8 parties)
+- [[Vayne Mid]] si ≥ 2 assassins (10 parties)

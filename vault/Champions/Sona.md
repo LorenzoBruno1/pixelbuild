@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Support]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 398 apparitions : **77% de dégâts magiques**, soins 986/min, contrôle 0.6 s/min, encaisse 1158/min.
+Mesuré sur 1843 apparitions : **79% de dégâts magiques**, soins 1005/min, contrôle 0.6 s/min, encaisse 1169/min.
 Profils : [[Profil AP]] · [[Profil Healer]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -110,9 +110,9 @@ Sona plays her ultimate chord, stunning enemy champions and forcing them to danc
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `StunDuration` 1.5
 
 ## Builds observés (haut niveau)
-Source : 299 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1318 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Sona Support]] : 299 parties · 52% de victoires · 1er objet [[Echoes of Helia]]
+- [[Sona Support]] : 1318 parties · 53% de victoires · 1er objet [[Echoes of Helia]]
 
 ## Conseils
 **Avec :**

@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 1367 apparitions : **18% de dégâts magiques**, soins 255/min, contrôle 0.8 s/min, encaisse 1947/min.
+Mesuré sur 8528 apparitions : **18% de dégâts magiques**, soins 278/min, contrôle 0.8 s/min, encaisse 2047/min.
 Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -101,11 +101,13 @@ Yone blinks behind the last champion in a line with a slash so powerful it pulls
 - Valeurs : `BaseDamage` 200 / 400 / 600 · `ADRatio` 0.8 · `BlinkDistanceBehindTarget` 200 · `Width` 225 · `RKnockupHeight` 0.5 · `RKnockupDuration` 0.75 · `RKnockTowardsSpeed` 3000 · `RKnockTowardsDampener` 0.8
 
 ## Builds observés (haut niveau)
-Source : 1029 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 5475 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Yone Mid]] : 549 parties · 48% de victoires · 1er objet [[Immortal Shieldbow]]
-- [[Yone Top]] : 445 parties · 49% de victoires · 1er objet [[Blade of The Ruined King]]
-- [[Yone ADC]] : 35 parties · 60% de victoires · 1er objet [[Immortal Shieldbow]]
+- [[Yone Mid]] : 2776 parties · 49% de victoires · 1er objet [[Immortal Shieldbow]]
+- [[Yone Top]] : 2580 parties · 49% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Yone ADC]] : 70 parties · 61% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Yone Jungle]] : 30 parties · 43% de victoires · 1er objet [[Yun Tal Wildarrows]]
+- [[Yone Support]] : 19 parties · 47% de victoires · 1er objet [[Blade of The Ruined King]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

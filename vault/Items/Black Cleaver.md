@@ -23,28 +23,33 @@ Dealing physical damage grants  Move Speed for 2 seconds.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Lee Sin Jungle]] : acheté dans 60% des parties (689), 55% de victoires
-- [[Naafiri Jungle]] : acheté dans 67% des parties (240), 54% de victoires
-- [[Jarvan IV Jungle]] : acheté dans 39% des parties (224), 53% de victoires
-- [[Renekton Top]] : acheté dans 59% des parties (222), 50% de victoires
-- [[Senna Support]] : acheté dans 75% des parties (210), 57% de victoires
-- [[Vi Jungle]] : acheté dans 66% des parties (199), 54% de victoires
-- [[Wukong Jungle]] : acheté dans 73% des parties (194), 47% de victoires
-- [[Hecarim Jungle]] : acheté dans 38% des parties (170), 51% de victoires
-- [[Urgot Top]] : acheté dans 94% des parties (164), 54% de victoires
-- [[Gnar Top]] : acheté dans 44% des parties (140), 51% de victoires
-- [[Xin Zhao Jungle]] : acheté dans 67% des parties (128), 52% de victoires
-- [[Ambessa Top]] : acheté dans 24% des parties (116), 60% de victoires
+- [[Lee Sin Jungle]] : acheté dans 55% des parties (2791), 50% de victoires
+- [[Wukong Jungle]] : acheté dans 70% des parties (1161), 55% de victoires
+- [[Senna Support]] : acheté dans 70% des parties (1134), 52% de victoires
+- [[Renekton Top]] : acheté dans 62% des parties (1122), 50% de victoires
+- [[Jarvan IV Jungle]] : acheté dans 40% des parties (1069), 52% de victoires
+- [[Urgot Top]] : acheté dans 94% des parties (944), 52% de victoires
+- [[Illaoi Top]] : acheté dans 78% des parties (848), 53% de victoires
+- [[Naafiri Jungle]] : acheté dans 55% des parties (807), 52% de victoires
+- [[Vi Jungle]] : acheté dans 51% des parties (777), 55% de victoires
+- [[Smolder ADC]] : acheté dans 43% des parties (718), 52% de victoires
+- [[Gnar Top]] : acheté dans 54% des parties (687), 55% de victoires
+- [[Kayn Jungle]] : acheté dans 27% des parties (666), 53% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Riven Top]] si ≥ 2 tanks (12 parties)
-- [[Nocturne Jungle]] si ≥ 3 AP (21 parties)
-- [[Nocturne Jungle]] si ≥ 2 tanks (23 parties)
-- [[Ambessa Top]] si ≥ 2 tanks (70 parties)
-- [[Kayn Jungle]] si ≥ 2 tanks (30 parties)
-- [[Rek'Sai Jungle]] si ≥ 2 assassins (21 parties)
-- [[Jayce Top]] si ≥ 3 heavy CC (8 parties)
-- [[Yorick Top]] si ≥ 2 tanks (30 parties)
-- [[Aatrox Top]] si ≥ 3 heavy CC (11 parties)
-- [[Aatrox Top]] si ≥ 2 tanks (46 parties)
-- [[Pantheon Mid]] si ≥ 2 assassins (8 parties)
+- [[Jarvan IV Support]] si ≥ 3 AP (12 parties)
+- [[Nocturne Jungle]] si ≥ 2 tanks (172 parties)
+- [[Zaahen Top]] si ≥ 3 heavy CC (16 parties)
+- [[Skarner Top]] si ≥ 2 tanks (22 parties)
+- [[Briar Mid]] si ≥ 2 tanks (8 parties)
+- [[Wukong Mid]] si ≥ 2 tanks (9 parties)
+- [[Wukong Mid]] si ≥ 2 assassins (10 parties)
+- [[Naafiri Mid]] si ≥ 2 healers (13 parties)
+- [[Ambessa Top]] si ≥ 2 tanks (214 parties)
+- [[Kayn Jungle]] si ≥ 2 tanks (404 parties)
+- [[Lee Sin Top]] si ≥ 2 tanks (9 parties)
+- [[Talon Mid]] si ≥ 3 heavy CC (14 parties)
+- [[Aatrox Jungle]] si ≥ 2 tanks (20 parties)
+- [[Kled Mid]] si ≥ 2 tanks (11 parties)
+- [[Kled Support]] si ≥ 2 assassins (9 parties)
+- [[Pantheon ADC]] si ≥ 2 tanks (9 parties)

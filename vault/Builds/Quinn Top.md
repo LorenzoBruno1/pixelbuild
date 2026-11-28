@@ -2,49 +2,57 @@
 type: build
 champion: "Quinn"
 role: Top
-games: 68
-winrate: 0.456
+games: 388
+winrate: 0.474
 patch: "16.23"
 ---
 # Quinn Top
 
 Champion : [[Quinn]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**68 parties Maître+ · 46% de victoires · 1% des parties**
+**388 parties Maître+ · 47% de victoires · 1% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Profane Hydra]] | 41 | 60% | 44% |
-| 1er objet : [[Stormrazor]] | 9 | 13% | 44% |
-| 1er objet : [[Kraken Slayer]] | 5 | 7% | 60% |
-| Core : [[Profane Hydra]] → [[Lord Dominik's Regards]] → [[Edge of Night]] | 9 | 13% | 67% |
-| Core : [[Profane Hydra]] → [[Edge of Night]] → [[The Collector]] | 5 | 7% | 40% |
-| Core : [[Stormrazor]] → [[Infinity Edge]] → [[Lord Dominik's Regards]] | 3 | 4% | 33% |
-| Bottes : [[Boots of Swiftness]] | 25 | 37% | 36% |
-| Bottes : [[Berserker's Greaves]] | 15 | 22% | 40% |
-| Bottes : [[Plated Steelcaps]] | 8 | 12% | 50% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 28 | 41% | 50% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 17 | 25% | 35% |
-| Sorts : [[Flash]] + [[Ignite]] | 62 | 91% | 45% |
-| Sorts : [[Exhaust]] + [[Flash]] | 4 | 6% | 25% |
-| Compétences : W>Q>E (EQWWWRWQWQRQQEER) | 53 | 78% | 40% |
-| Compétences : W>E>Q (EWQWWRWEWEREEQQRQQ) | 7 | 10% | 86% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Absolute Focus]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health Scaling | 19 | 28% | 42% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Absolute Focus]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health | 5 | 7% | 80% |
+| 1er objet : [[Profane Hydra]] | 183 | 47% | 48% |
+| 1er objet : [[Kraken Slayer]] | 83 | 21% | 45% |
+| 1er objet : [[The Collector]] | 42 | 11% | 43% |
+| Core : [[Profane Hydra]] → [[Edge of Night]] → [[The Collector]] | 33 | 8% | 64% |
+| Core : [[Profane Hydra]] → [[Lord Dominik's Regards]] → [[Edge of Night]] | 28 | 7% | 61% |
+| Core : [[Profane Hydra]] → [[Lord Dominik's Regards]] → [[The Collector]] | 24 | 6% | 54% |
+| Bottes : [[Boots of Swiftness]] | 148 | 38% | 50% |
+| Bottes : [[Berserker's Greaves]] | 124 | 32% | 44% |
+| Bottes : [[Plated Steelcaps]] | 31 | 8% | 48% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] | 129 | 33% | 43% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 114 | 29% | 52% |
+| Sorts : [[Flash]] + [[Ignite]] | 360 | 93% | 48% |
+| Sorts : [[Exhaust]] + [[Flash]] | 12 | 3% | 50% |
+| Compétences : W>Q>E (EQWWWRWQWQRQQEEREE) | 245 | 63% | 47% |
+| Compétences : E>Q>W (EQWEEREQEQRQQWWRWW) | 47 | 12% | 40% |
+| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Absolute Focus]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health Scaling | 171 | 44% | 46% |
+| Runes : [[Press the Attack]] · [[Triumph]] · [[Legend Bloodline]] · [[Cut Down]] / [[Taste of Blood]] · [[Treasure Hunter]] · Attack Speed, Adaptive Force, Health Scaling | 26 | 7% | 35% |
 
-**Objets les plus achetés** : [[Profane Hydra]] 60% (44% V) · [[Edge of Night]] 43% (59% V) · [[Lord Dominik's Regards]] 41% (50% V) · [[The Collector]] 34% (48% V) · [[Infinity Edge]] 16% (55% V) · [[Stormrazor]] 13% (44% V) · [[Mortal Reminder]] 9% (33% V) · [[Blade of The Ruined King]] 9% (33% V) · [[Serpent's Fang]] 7% (40% V) · [[Kraken Slayer]] 7% (60% V) · [[Immortal Shieldbow]] 4% (33% V) · [[Guardian Angel]] 3% (100% V)
+**Objets les plus achetés** : [[The Collector]] 56% (48% V) · [[Profane Hydra]] 55% (49% V) · [[Lord Dominik's Regards]] 37% (52% V) · [[Edge of Night]] 36% (55% V) · [[Kraken Slayer]] 24% (44% V) · [[Infinity Edge]] 21% (50% V) · [[Blade of The Ruined King]] 13% (45% V) · [[Mortal Reminder]] 9% (42% V) · [[Stormrazor]] 8% (39% V) · [[Serpent's Fang]] 5% (57% V) · [[Guardian Angel]] 4% (71% V) · [[Statikk Shiv]] 3% (46% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Infinity Edge]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 38% V, ×2.8 plus souvent
+- [[Mortal Reminder]] si ≥ 2 healers ennemis : Anti-heal, 18 parties, 39% V, ×2.9 plus souvent
+- [[Gluttonous Greaves]] si ≥ 2 healers ennemis : Anti-heal, 15 parties, 53% V
 
-**Face à (même poste)** : [[Jax]] 60% (5)
+**Face à (même poste)** : [[Darius]] 30% (20) · [[Malphite]] 25% (20) · [[Jayce]] 35% (20) · [[Renekton]] 56% (16) · [[Yone]] 53% (15) · [[Jax]] 50% (14) · [[Gangplank]] 57% (14) · [[Mordekaiser]] 40% (10) · [[Kennen]] 70% (10) · [[Sett]] 50% (10)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Darius]] : devant → [[The Collector]] (3/8) · derrière → [[The Collector]] (3/5)
+- vs [[Malphite]] : derrière → [[The Collector]] (3/7)
+- vs [[Jayce]] : devant → [[The Collector]] (5/8) · derrière → [[The Collector]] (3/6)
+- vs [[Renekton]] : devant → [[The Collector]] (5/7)
+- vs [[Jax]] : devant → [[The Collector]] (4/7)
+- vs [[Gangplank]] : derrière → [[The Collector]] (3/6)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 15 | [[Edge of Night]] 73% · [[The Collector]] 13% | [[Lord Dominik's Regards]] 33% · [[Infinity Edge]] 27% |
-| À égalité | 26 | [[Edge of Night]] 38% · [[Lord Dominik's Regards]] 38% | [[Lord Dominik's Regards]] 54% · [[The Collector]] 15% |
-| Derrière | 17 | [[Edge of Night]] 29% · [[Infinity Edge]] 24% | [[The Collector]] 40% · [[Immortal Shieldbow]] 20% |
-- [[Edge of Night]] en 2e objet : 73% quand devant, 29% quand derrière → plutôt **devant**
-- [[Infinity Edge]] en 2e objet : 7% quand devant, 24% quand derrière → plutôt **derrière**
-- [[The Collector]] en 2e objet : 13% quand devant, 24% quand derrière → plutôt **derrière**
+| Devant | 106 | [[The Collector]] 42% · [[Edge of Night]] 28% | [[Lord Dominik's Regards]] 44% · [[The Collector]] 15% |
+| À égalité | 120 | [[The Collector]] 33% · [[Edge of Night]] 22% | [[Lord Dominik's Regards]] 33% · [[The Collector]] 19% |
+| Derrière | 118 | [[The Collector]] 34% · [[Edge of Night]] 23% | [[The Collector]] 25% · [[Lord Dominik's Regards]] 22% |
+- [[Lord Dominik's Regards]] en 3e objet : 44% quand devant, 22% quand derrière → plutôt **devant**
+- [[The Collector]] en 3e objet : 15% quand devant, 25% quand derrière → plutôt **derrière**

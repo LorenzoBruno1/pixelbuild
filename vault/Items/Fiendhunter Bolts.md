@@ -23,14 +23,20 @@ After casting your Ultimate, your next 3 basic attacks gain 50% Attack Speed and
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Twitch ADC]] : acheté dans 38% des parties (80), 50% de victoires
-- [[Yunara ADC]] : acheté dans 8% des parties (72), 49% de victoires
-- [[Zeri ADC]] : acheté dans 9% des parties (49), 71% de victoires
-- [[Olaf Top]] : acheté dans 8% des parties (27), 63% de victoires
-- [[Vayne ADC]] : acheté dans 23% des parties (24), 54% de victoires
-- [[Vayne Jungle]] : acheté dans 74% des parties (20), 65% de victoires
-- [[Vayne Top]] : acheté dans 13% des parties (14), 50% de victoires
-- [[Vayne Mid]] : acheté dans 38% des parties (6), 83% de victoires
+- [[Twitch ADC]] : acheté dans 55% des parties (825), 53% de victoires
+- [[Yunara ADC]] : acheté dans 12% des parties (387), 49% de victoires
+- [[Vayne ADC]] : acheté dans 21% des parties (225), 48% de victoires
+- [[Zeri ADC]] : acheté dans 12% des parties (162), 60% de victoires
+- [[Olaf Top]] : acheté dans 8% des parties (98), 62% de victoires
+- [[Vayne Top]] : acheté dans 12% des parties (68), 56% de victoires
+- [[Twitch Support]] : acheté dans 42% des parties (61), 44% de victoires
+- [[Nasus Top]] : acheté dans 4% des parties (48), 69% de victoires
+- [[Twitch Jungle]] : acheté dans 46% des parties (40), 50% de victoires
+- [[Nilah ADC]] : acheté dans 3% des parties (31), 74% de victoires
+- [[Vayne Jungle]] : acheté dans 58% des parties (25), 64% de victoires
+- [[Nasus Mid]] : acheté dans 5% des parties (13), 69% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Vayne Top]] si ≥ 2 assassins (8 parties)
+- [[Twitch Support]] si ≥ 3 AD (37 parties)
+- [[Vayne Top]] si ≥ 3 heavy CC (8 parties)
+- [[Vayne Mid]] si ≥ 3 AD (8 parties)

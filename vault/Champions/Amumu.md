@@ -16,7 +16,7 @@ difficulty: 3
 Classes : [[Classe Tank]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 185 apparitions : **87% de dégâts magiques**, soins 176/min, contrôle 1.6 s/min, encaisse 1749/min.
+Mesuré sur 1426 apparitions : **89% de dégâts magiques**, soins 256/min, contrôle 1.4 s/min, encaisse 2007/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -94,10 +94,10 @@ Amumu entangles surrounding enemy units in bandages, applying his Curse, damagin
 - Valeurs : `RDamage` 200 / 300 / 400 · `RDuration` 1.5 · `RCoefficient` 0.8
 
 ## Builds observés (haut niveau)
-Source : 153 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1093 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Amumu Support]] : 107 parties · 57% de victoires · 1er objet [[Zeke's Convergence]]
-- [[Amumu Jungle]] : 46 parties · 52% de victoires · 1er objet [[Liandry's Torment]]
+- [[Amumu Jungle]] : 809 parties · 50% de victoires · 1er objet [[Liandry's Torment]]
+- [[Amumu Support]] : 284 parties · 52% de victoires · 1er objet [[Zeke's Convergence]]
 
 ## Conseils
 **Avec :**

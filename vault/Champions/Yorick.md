@@ -16,7 +16,7 @@ difficulty: 6
 Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 269 apparitions : **28% de dégâts magiques**, soins 346/min, contrôle 0.3 s/min, encaisse 1979/min.
+Mesuré sur 2065 apparitions : **32% de dégâts magiques**, soins 347/min, contrôle 0.3 s/min, encaisse 2020/min.
 Profils : [[Profil AD]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -103,9 +103,12 @@ After 10 seconds, Yorick can Recast this Ability to free the Maiden, sending her
 - Valeurs : `RGhoulNumbers` 2 / 3 / 4 · `RBigGhoulBonusAD` 50 / 75 / 100 · `RMarkDamagePercent` 2 / 2.5 / 3 · `RMarkMaxDamage` 30 · `RRadius` 700 · `RSummonDelay` 1 · `RControlTime` 25000 · `MinionDamageTakenModifier` 0.3 · `MaidenHealthRatio` 0.6 · `MaidenADRatio` 0.3
 
 ## Builds observés (haut niveau)
-Source : 218 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1372 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Yorick Top]] : 218 parties · 46% de victoires · 1er objet [[Trinity Force]]
+- [[Yorick Top]] : 1268 parties · 51% de victoires · 1er objet [[Trinity Force]]
+- [[Yorick Mid]] : 52 parties · 46% de victoires · 1er objet [[Trinity Force]]
+- [[Yorick Jungle]] : 40 parties · 62% de victoires · 1er objet [[Trinity Force]]
+- [[Yorick Support]] : 12 parties · 33% de victoires · 1er objet [[Rylai's Crystal Scepter]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

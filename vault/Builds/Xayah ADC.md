@@ -2,58 +2,59 @@
 type: build
 champion: "Xayah"
 role: ADC
-games: 523
-winrate: 0.535
+games: 2320
+winrate: 0.527
 patch: "16.23"
 ---
 # Xayah ADC
 
 Champion : [[Xayah]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 
-**523 parties Maître+ · 54% de victoires · 8% des parties**
+**2320 parties Maître+ · 53% de victoires · 7% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Yun Tal Wildarrows]] | 324 | 62% | 54% |
-| 1er objet : [[Essence Reaver]] | 103 | 20% | 50% |
-| 1er objet : [[The Collector]] | 63 | 12% | 62% |
-| Core : [[Yun Tal Wildarrows]] → [[Infinity Edge]] → [[Navori Flickerblade]] | 152 | 29% | 59% |
-| Core : [[Essence Reaver]] → [[Infinity Edge]] → [[Navori Flickerblade]] | 50 | 10% | 58% |
-| Core : [[Yun Tal Wildarrows]] → [[Lord Dominik's Regards]] → [[Navori Flickerblade]] | 46 | 9% | 50% |
-| Bottes : [[Berserker's Greaves]] | 304 | 58% | 50% |
-| Bottes : [[Gluttonous Greaves]] | 154 | 29% | 64% |
-| Bottes : [[Plated Steelcaps]] | 23 | 4% | 48% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 230 | 44% | 55% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 215 | 41% | 49% |
-| Sorts : [[Flash]] + [[Barrier]] | 229 | 44% | 53% |
-| Sorts : [[Exhaust]] + [[Flash]] | 198 | 38% | 59% |
-| Compétences : E>W>Q (QEWEEREWEWRWWQ) | 494 | 94% | 55% |
-| Compétences : E>Q>W (QEWEEREQEQRQQ) | 13 | 2% | 46% |
-| Runes : [[Lethal Tempo]] · [[Presence of Mind]] · [[Legend Bloodline]] · [[Coup de Grace]] / [[Biscuit Delivery]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 72 | 14% | 50% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Bloodline]] · [[Cut Down]] / [[Cash Back]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health | 41 | 8% | 54% |
+| 1er objet : [[Yun Tal Wildarrows]] | 1594 | 69% | 54% |
+| 1er objet : [[Essence Reaver]] | 457 | 20% | 49% |
+| 1er objet : [[The Collector]] | 136 | 6% | 59% |
+| Core : [[Yun Tal Wildarrows]] → [[Infinity Edge]] → [[Navori Flickerblade]] | 800 | 34% | 60% |
+| Core : [[Yun Tal Wildarrows]] → [[Lord Dominik's Regards]] → [[Navori Flickerblade]] | 225 | 10% | 53% |
+| Core : [[Essence Reaver]] → [[Infinity Edge]] → [[Navori Flickerblade]] | 217 | 9% | 58% |
+| Bottes : [[Berserker's Greaves]] | 1630 | 70% | 52% |
+| Bottes : [[Gluttonous Greaves]] | 512 | 22% | 58% |
+| Bottes : [[Plated Steelcaps]] | 53 | 2% | 51% |
+| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 1034 | 45% | 53% |
+| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 883 | 38% | 53% |
+| Sorts : [[Flash]] + [[Barrier]] | 1416 | 61% | 52% |
+| Sorts : [[Exhaust]] + [[Flash]] | 590 | 25% | 56% |
+| Compétences : E>W>Q (QEWEEREWEWRWWQQ) | 2098 | 90% | 54% |
+| Compétences : E>Q>W (QEWEEREQEQRQQW) | 85 | 4% | 45% |
+| Runes : [[Lethal Tempo]] · [[Presence of Mind]] · [[Legend Bloodline]] · [[Coup de Grace]] / [[Biscuit Delivery]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 647 | 28% | 52% |
+| Runes : [[Lethal Tempo]] · [[Presence of Mind]] · [[Legend Bloodline]] · [[Coup de Grace]] / [[Magical Footwear]] · [[Biscuit Delivery]] · Attack Speed, Adaptive Force, Health Scaling | 148 | 6% | 55% |
 
-**Objets les plus achetés** : [[Navori Flickerblade]] 82% (57% V) · [[Infinity Edge]] 62% (62% V) · [[Yun Tal Wildarrows]] 62% (54% V) · [[Lord Dominik's Regards]] 34% (55% V) · [[Essence Reaver]] 20% (50% V) · [[The Collector]] 12% (63% V) · [[Mortal Reminder]] 11% (49% V) · [[Guardian Angel]] 8% (59% V) · [[Stormrazor]] 4% (52% V) · [[Bloodthirster]] 4% (65% V) · [[Mercurial Scimitar]] 3% (44% V) · [[Hexoptics C44]] 3% (71% V)
+**Objets les plus achetés** : [[Navori Flickerblade]] 84% (56% V) · [[Yun Tal Wildarrows]] 69% (54% V) · [[Infinity Edge]] 64% (60% V) · [[Lord Dominik's Regards]] 36% (58% V) · [[Essence Reaver]] 20% (49% V) · [[Mortal Reminder]] 11% (52% V) · [[Guardian Angel]] 10% (61% V) · [[Bloodthirster]] 8% (59% V) · [[The Collector]] 7% (58% V) · [[Mercurial Scimitar]] 3% (59% V) · [[Stormrazor]] 3% (59% V) · [[Hexoptics C44]] 2% (64% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Lord Dominik's Regards]] si ≥ 3 heavy CC ennemis : vs crowd control, 22 parties, 59% V, ×1.6 plus souvent
+- [[Mortal Reminder]] si ≥ 2 healers ennemis : Anti-heal, 102 parties, 55% V, ×1.8 plus souvent
 
-**Face à (même poste)** : [[Kai'Sa]] 54% (95) · [[Ezreal]] 64% (45) · [[Yunara]] 48% (40) · [[Jhin]] 57% (37) · [[Tristana]] 41% (29) · [[Corki]] 58% (24) · [[Caitlyn]] 55% (22) · [[Kalista]] 58% (19) · [[Zeri]] 56% (18) · [[Jinx]] 67% (18)
+**Face à (même poste)** : [[Kai'Sa]] 53% (435) · [[Ezreal]] 64% (200) · [[Jhin]] 51% (177) · [[Caitlyn]] 53% (128) · [[Yunara]] 54% (120) · [[Jinx]] 52% (111) · [[Miss Fortune]] 53% (108) · [[Tristana]] 41% (96) · [[Lucian]] 50% (76) · [[Aphelios]] 57% (75)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Kai'Sa]] : devant → [[Navori Flickerblade]] (27/36) · derrière → [[Navori Flickerblade]] (19/24)
-- vs [[Ezreal]] : devant → [[Navori Flickerblade]] (14/16) · derrière → [[Navori Flickerblade]] (6/8)
-- vs [[Yunara]] : devant → [[Navori Flickerblade]] (15/17) · derrière → [[Navori Flickerblade]] (9/11)
-- vs [[Jhin]] : devant → [[Navori Flickerblade]] (12/14) · derrière → [[Navori Flickerblade]] (7/8)
-- vs [[Tristana]] : devant → [[Navori Flickerblade]] (5/7) · derrière → [[Navori Flickerblade]] (7/9)
-- vs [[Corki]] : devant → [[Navori Flickerblade]] (6/6) · derrière → [[Navori Flickerblade]] (5/9)
-- vs [[Caitlyn]] : devant → [[Navori Flickerblade]] (3/5) · derrière → [[Navori Flickerblade]] (4/7)
-- vs [[Kalista]] : derrière → [[Navori Flickerblade]] (6/8)
-- vs [[Zeri]] : derrière → [[Navori Flickerblade]] (4/5)
-- vs [[Jinx]] : devant → [[Navori Flickerblade]] (6/9)
+- vs [[Kai'Sa]] : devant → [[Navori Flickerblade]] (118/151) · derrière → [[Navori Flickerblade]] (96/114)
+- vs [[Ezreal]] : devant → [[Navori Flickerblade]] (46/67) · derrière → [[Navori Flickerblade]] (43/48)
+- vs [[Jhin]] : devant → [[Navori Flickerblade]] (54/57) · derrière → [[Navori Flickerblade]] (38/48)
+- vs [[Caitlyn]] : devant → [[Navori Flickerblade]] (23/27) · derrière → [[Navori Flickerblade]] (28/39)
+- vs [[Yunara]] : devant → [[Navori Flickerblade]] (33/41) · derrière → [[Navori Flickerblade]] (33/40)
+- vs [[Jinx]] : devant → [[Navori Flickerblade]] (38/50) · derrière → [[Navori Flickerblade]] (16/20)
+- vs [[Miss Fortune]] : devant → [[Navori Flickerblade]] (26/28) · derrière → [[Navori Flickerblade]] (31/36)
+- vs [[Tristana]] : devant → [[Navori Flickerblade]] (17/23) · derrière → [[Navori Flickerblade]] (21/30)
+- vs [[Lucian]] : devant → [[Navori Flickerblade]] (17/19) · derrière → [[Navori Flickerblade]] (26/28)
+- vs [[Aphelios]] : devant → [[Navori Flickerblade]] (18/21) · derrière → [[Navori Flickerblade]] (17/18)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 171 | [[Navori Flickerblade]] 78% · [[Infinity Edge]] 21% | [[Infinity Edge]] 50% · [[Lord Dominik's Regards]] 25% |
-| À égalité | 165 | [[Navori Flickerblade]] 75% · [[Infinity Edge]] 23% | [[Infinity Edge]] 57% · [[Lord Dominik's Regards]] 20% |
-| Derrière | 137 | [[Navori Flickerblade]] 73% · [[Infinity Edge]] 25% | [[Infinity Edge]] 41% · [[Lord Dominik's Regards]] 33% |
+| Devant | 728 | [[Navori Flickerblade]] 81% · [[Infinity Edge]] 17% | [[Infinity Edge]] 60% · [[Lord Dominik's Regards]] 20% |
+| À égalité | 779 | [[Navori Flickerblade]] 80% · [[Infinity Edge]] 16% | [[Infinity Edge]] 56% · [[Lord Dominik's Regards]] 21% |
+| Derrière | 629 | [[Navori Flickerblade]] 81% · [[Infinity Edge]] 17% | [[Infinity Edge]] 50% · [[Lord Dominik's Regards]] 28% |
+- [[Infinity Edge]] en 3e objet : 60% quand devant, 50% quand derrière → plutôt **devant**

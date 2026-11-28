@@ -22,20 +22,21 @@ Dealing damage with Abilities increases your Champion's Ability and Passive dama
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Ezreal ADC]] : acheté dans 40% des parties (470), 53% de victoires
-- [[Hecarim Jungle]] : acheté dans 75% des parties (334), 53% de victoires
-- [[Ambessa Top]] : acheté dans 31% des parties (150), 46% de victoires
-- [[Aatrox Top]] : acheté dans 42% des parties (136), 51% de victoires
-- [[Rek'Sai Jungle]] : acheté dans 66% des parties (122), 48% de victoires
-- [[Udyr Jungle]] : acheté dans 63% des parties (109), 42% de victoires
-- [[Smolder ADC]] : acheté dans 43% des parties (87), 59% de victoires
-- [[Shyvana Jungle]] : acheté dans 49% des parties (78), 47% de victoires
-- [[Renekton Top]] : acheté dans 16% des parties (61), 39% de victoires
-- [[Naafiri Jungle]] : acheté dans 16% des parties (56), 55% de victoires
-- [[Yorick Top]] : acheté dans 23% des parties (50), 48% de victoires
-- [[Darius Top]] : acheté dans 12% des parties (41), 54% de victoires
+- [[Ezreal ADC]] : acheté dans 46% des parties (2778), 52% de victoires
+- [[Hecarim Jungle]] : acheté dans 74% des parties (1276), 54% de victoires
+- [[Aatrox Top]] : acheté dans 39% des parties (823), 52% de victoires
+- [[Smolder ADC]] : acheté dans 44% des parties (727), 56% de victoires
+- [[Rek'Sai Jungle]] : acheté dans 62% des parties (552), 50% de victoires
+- [[Shyvana Jungle]] : acheté dans 52% des parties (550), 54% de victoires
+- [[Ambessa Top]] : acheté dans 33% des parties (476), 54% de victoires
+- [[Udyr Jungle]] : acheté dans 50% des parties (440), 50% de victoires
+- [[Darius Top]] : acheté dans 18% des parties (401), 55% de victoires
+- [[Yorick Top]] : acheté dans 32% des parties (400), 55% de victoires
+- [[Renekton Top]] : acheté dans 22% des parties (400), 56% de victoires
+- [[Kayn Jungle]] : acheté dans 12% des parties (285), 59% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Darius Top]] si ≥ 2 tanks (30 parties)
-- [[Naafiri Jungle]] si ≥ 2 healers (24 parties)
-- [[Renekton Top]] si ≥ 3 AD (43 parties)
+- [[Ambessa Mid]] si ≥ 3 AD (8 parties)
+- [[Rek'Sai Top]] si ≥ 2 tanks (12 parties)
+- [[Yorick Mid]] si ≥ 2 assassins (8 parties)
+- [[Yorick Jungle]] si ≥ 2 assassins (12 parties)

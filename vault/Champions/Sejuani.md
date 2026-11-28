@@ -4,7 +4,7 @@ id: Sejuani
 key: 113
 patch: "16.23.1"
 classes: [Tank]
-profile: [AD, HeavyCC, Tank]
+profile: [Tank]
 resource: Mana
 attack: 5
 defense: 7
@@ -16,8 +16,8 @@ difficulty: 4
 Classes : [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 184 apparitions : **38% de dégâts magiques**, soins 366/min, contrôle 1.2 s/min, encaisse 2758/min.
-Profils : [[Profil AD]] · [[Profil HeavyCC]] · [[Profil Tank]]
+Mesuré sur 1490 apparitions : **41% de dégâts magiques**, soins 347/min, contrôle 1.2 s/min, encaisse 2927/min.
+Profils : [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -98,10 +98,12 @@ If the bola travels at least 25% of its range, it Stuns and reveals for {{ empow
 - Valeurs : `BaseDamage` 125 / 150 / 175 · `BaseStunDuration` 1 · `ZoneDuration` 2 · `ExplosionSlowAmount` 80 · `ExplosionSlowDuration` 1 · `EmpoweredStunDuration` 1.5 · `EmpoweredBaseDamage` 200 / 300 / 400 · `ZoneSlowAmount` 30
 
 ## Builds observés (haut niveau)
-Source : 138 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1101 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Sejuani Jungle]] : 112 parties · 59% de victoires · 1er objet [[Heartsteel]]
-- [[Sejuani Top]] : 26 parties · 58% de victoires · 1er objet [[Heartsteel]] ⚠️ petit échantillon
+- [[Sejuani Jungle]] : 869 parties · 51% de victoires · 1er objet [[Heartsteel]]
+- [[Sejuani Top]] : 146 parties · 47% de victoires · 1er objet [[Heartsteel]]
+- [[Sejuani Support]] : 46 parties · 41% de victoires · 1er objet [[Heartsteel]]
+- [[Sejuani Mid]] : 40 parties · 57% de victoires · 1er objet [[Hollow Radiance]]
 
 ## Conseils
 **Avec :**

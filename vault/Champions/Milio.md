@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Support]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 376 apparitions : **78% de dégâts magiques**, soins 618/min, contrôle 0.7 s/min, encaisse 892/min.
+Mesuré sur 2483 apparitions : **82% de dégâts magiques**, soins 647/min, contrôle 0.7 s/min, encaisse 926/min.
 Profils : [[Profil AP]] · [[Profil Healer]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -96,9 +96,9 @@ Milio unleashes a wave of soothing flames that heal and remove crowd control eff
 - Valeurs : `HealBase` 150 / 250 / 350 · `TenacityDuration` 3 · `TenacityAmount` 0.65 · `HealFXDelay` 0.1
 
 ## Builds observés (haut niveau)
-Source : 278 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1741 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Milio Support]] : 278 parties · 51% de victoires · 1er objet [[Echoes of Helia]]
+- [[Milio Support]] : 1741 parties · 49% de victoires · 1er objet [[Echoes of Helia]]
 
 ## Conseils
 **Avec :**

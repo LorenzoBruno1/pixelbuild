@@ -20,7 +20,10 @@ Dealing physical damage applies 40% Wounds to enemy champions for 3 seconds.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Senna Support]] : acheté dans 6% des parties (17), 88% de victoires
+- [[Senna Support]] : acheté dans 8% des parties (125), 58% de victoires
+- [[Wukong Jungle]] : acheté dans 1% des parties (22), 64% de victoires
+- [[Ashe Support]] : acheté dans 3% des parties (13), 46% de victoires
+- [[Camille Top]] : acheté dans 1% des parties (12), 58% de victoires
 
 ## Acheté en réaction à la compo adverse
 -

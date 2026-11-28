@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 297 apparitions : **97% de dégâts magiques**, soins 128/min, contrôle 0.7 s/min, encaisse 1150/min.
+Mesuré sur 3280 apparitions : **97% de dégâts magiques**, soins 110/min, contrôle 0.7 s/min, encaisse 1164/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -91,11 +91,12 @@ Blasts target enemy champion, dealing a large amount of magic damage, increasing
 - Valeurs : `APRatio` 0.65 / 0.7 / 0.75 · `BaseDamage` 175 / 250 / 325 · `MaxExecuteMult` 2
 
 ## Builds observés (haut niveau)
-Source : 216 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1950 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Veigar Mid]] : 131 parties · 54% de victoires · 1er objet [[Rod of Ages]]
-- [[Veigar ADC]] : 65 parties · 63% de victoires · 1er objet [[Luden's Echo]]
-- [[Veigar Support]] : 20 parties · 45% de victoires · 1er objet [[Stormsurge]] ⚠️ petit échantillon
+- [[Veigar Mid]] : 1345 parties · 51% de victoires · 1er objet [[Luden's Echo]]
+- [[Veigar ADC]] : 311 parties · 54% de victoires · 1er objet [[Luden's Echo]]
+- [[Veigar Support]] : 227 parties · 48% de victoires · 1er objet [[Luden's Echo]]
+- [[Veigar Top]] : 67 parties · 49% de victoires · 1er objet [[Rod of Ages]]
 
 ## Conseils
 **Avec :**

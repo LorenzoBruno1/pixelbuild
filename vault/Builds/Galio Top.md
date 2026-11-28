@@ -2,52 +2,52 @@
 type: build
 champion: "Galio"
 role: Top
-games: 56
-winrate: 0.429
+games: 137
+winrate: 0.489
 patch: "16.23"
 ---
 # Galio Top
 
 Champion : [[Galio]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**56 parties Maître+ · 43% de victoires · 1% des parties**
+**137 parties Maître+ · 49% de victoires · 0% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Hextech Rocketbelt]] | 16 | 29% | 31% |
-| 1er objet : [[Hollow Radiance]] | 12 | 21% | 58% |
-| 1er objet : [[Kaenic Rookern]] | 11 | 20% | 36% |
-| Core : [[Hollow Radiance]] → [[Zhonya's Hourglass]] → [[Imperial Mandate]] | 3 | 5% | 67% |
-| Core : [[Stormsurge]] → [[Lich Bane]] → [[Shadowflame]] | 1 | 2% | 0% |
-| Core : [[Hollow Radiance]] → [[Kaenic Rookern]] → [[Riftmaker]] | 1 | 2% | 100% |
-| Bottes : [[Plated Steelcaps]] | 21 | 38% | 48% |
-| Bottes : [[Mercury's Treads]] | 19 | 34% | 53% |
-| Bottes : [[Sorcerer's Shoes]] | 9 | 16% | 22% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 26 | 46% | 46% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 22 | 39% | 27% |
-| Sorts : [[Flash]] + [[Teleport]] | 43 | 77% | 46% |
-| Sorts : [[Flash]] + [[Ignite]] | 9 | 16% | 33% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEER) | 48 | 86% | 46% |
-| Compétences : Q>E>W (QWEQQRQEQWREEEWRWW) | 7 | 12% | 14% |
-| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Second Wind]] · [[Unflinching]] · Adaptive Force, Adaptive Force, Health | 12 | 21% | 33% |
-| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Second Wind]] · [[Overgrowth]] · Adaptive Force, Adaptive Force, Health | 6 | 11% | 33% |
+| 1er objet : [[Hollow Radiance]] | 44 | 32% | 55% |
+| 1er objet : [[Hextech Rocketbelt]] | 39 | 28% | 36% |
+| 1er objet : [[Kaenic Rookern]] | 19 | 14% | 42% |
+| Core : [[Hollow Radiance]] → [[Zhonya's Hourglass]] → [[Imperial Mandate]] | 6 | 4% | 50% |
+| Core : [[Hextech Rocketbelt]] → [[Zhonya's Hourglass]] → [[Imperial Mandate]] | 4 | 3% | 25% |
+| Core : [[Hollow Radiance]] → [[Kaenic Rookern]] → [[Imperial Mandate]] | 3 | 2% | 67% |
+| Bottes : [[Plated Steelcaps]] | 55 | 40% | 49% |
+| Bottes : [[Mercury's Treads]] | 53 | 39% | 60% |
+| Bottes : [[Sorcerer's Shoes]] | 14 | 10% | 36% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 51 | 37% | 43% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 51 | 37% | 49% |
+| Sorts : [[Flash]] + [[Teleport]] | 108 | 79% | 47% |
+| Sorts : [[Flash]] + [[Ignite]] | 24 | 18% | 62% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWEER) | 112 | 82% | 50% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 21 | 15% | 43% |
+| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Second Wind]] · [[Unflinching]] · Adaptive Force, Adaptive Force, Health | 37 | 27% | 51% |
+| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Second Wind]] · [[Overgrowth]] · Adaptive Force, Adaptive Force, Health | 10 | 7% | 30% |
 
-**Objets les plus achetés** : [[Imperial Mandate]] 43% (46% V) · [[Hextech Rocketbelt]] 29% (31% V) · [[Hollow Radiance]] 21% (58% V) · [[Kaenic Rookern]] 21% (42% V) · [[Randuin's Omen]] 12% (57% V) · [[Riftmaker]] 12% (86% V) · [[Zhonya's Hourglass]] 11% (50% V) · [[Stormsurge]] 11% (33% V) · [[Abyssal Mask]] 7% (50% V) · [[Lich Bane]] 5% (33% V) · [[Shadowflame]] 5% (33% V) · [[Sunfire Aegis]] 5% (67% V)
+**Objets les plus achetés** : [[Imperial Mandate]] 39% (47% V) · [[Hollow Radiance]] 38% (54% V) · [[Hextech Rocketbelt]] 32% (41% V) · [[Kaenic Rookern]] 24% (61% V) · [[Riftmaker]] 15% (75% V) · [[Zhonya's Hourglass]] 13% (50% V) · [[Abyssal Mask]] 7% (70% V) · [[Randuin's Omen]] 7% (60% V) · [[Frozen Heart]] 7% (80% V) · [[Stormsurge]] 7% (56% V) · [[Thornmail]] 5% (57% V) · [[Sunfire Aegis]] 4% (60% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Hollow Radiance]] si ≥ 3 AP ennemis : vs magic damage, 9 parties, 56% V, ×1.9 plus souvent, **acheté en 1er**
-- [[Kaenic Rookern]] si ≥ 3 AP ennemis : vs magic damage, 9 parties, 33% V, ×1.9 plus souvent, **acheté en 1er**
-- [[Hollow Radiance]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 67% V, ×1.9 plus souvent, **acheté en 1er**
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 17 parties, 47% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 14 parties, 43% V
-- [[Plated Steelcaps]] si ≥ 2 healers ennemis : Anti-heal, 10 parties, 30% V
-- [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 15 parties, 47% V
+- [[Kaenic Rookern]] si ≥ 3 AP ennemis : vs magic damage, 27 parties, 63% V, ×2.7 plus souvent, **acheté en 1er**
+- [[Hollow Radiance]] si ≥ 3 AP ennemis : vs magic damage, 41 parties, 58% V, ×2.2 plus souvent, **acheté en 1er**
+- [[Hextech Rocketbelt]] si ≥ 3 AD ennemis : vs physical damage, 17 parties, 24% V, ×1.7 plus souvent, **acheté en 1er**
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 45 parties, 60% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 27 parties, 33% V
+- [[Plated Steelcaps]] si ≥ 2 healers ennemis : Anti-heal, 17 parties, 41% V
 
-**Face à (même poste)** : [[Akali]] 80% (5) · [[Rumble]] 40% (5)
+**Face à (même poste)** : [[Rumble]] 33% (9) · [[Yone]] 29% (7) · [[Akali]] 71% (7) · [[Mordekaiser]] 83% (6) · [[Jax]] 80% (5) · [[Gragas]] 60% (5)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 2 | [[Stormsurge]] 50% · [[Imperial Mandate]] 50% | [[Zhonya's Hourglass]] 100% |
-| À égalité | 17 | [[Imperial Mandate]] 59% · [[Riftmaker]] 24% | [[Shadowflame]] 40% · [[Zhonya's Hourglass]] 40% |
-| Derrière | 24 | [[Imperial Mandate]] 42% · [[Randuin's Omen]] 12% | [[Randuin's Omen]] 40% · [[Zhonya's Hourglass]] 20% |
+| Devant | 17 | [[Hextech Rocketbelt]] 24% · [[Imperial Mandate]] 18% | [[Zhonya's Hourglass]] 36% · [[Kaenic Rookern]] 18% |
+| À égalité | 44 | [[Imperial Mandate]] 50% · [[Riftmaker]] 16% | [[Zhonya's Hourglass]] 28% · [[Kaenic Rookern]] 17% |
+| Derrière | 45 | [[Imperial Mandate]] 40% · [[Riftmaker]] 9% | [[Zhonya's Hourglass]] 35% · [[Imperial Mandate]] 18% |
+- [[Imperial Mandate]] en 2e objet : 18% quand devant, 40% quand derrière → plutôt **derrière**

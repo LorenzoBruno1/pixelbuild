@@ -24,17 +24,20 @@ Transforms into Fimbulwinter at 360 max Mana.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Taric Support]] : acheté dans 50% des parties (93), 48% de victoires
-- [[Sona Support]] : acheté dans 9% des parties (28), 68% de victoires
-- [[Gragas Top]] : acheté dans 13% des parties (25), 64% de victoires
-- [[Maokai Top]] : acheté dans 56% des parties (20), 55% de victoires
-- [[Skarner Top]] : acheté dans 56% des parties (18), 61% de victoires
-- [[Udyr Top]] : acheté dans 32% des parties (16), 50% de victoires
-- [[Volibear Top]] : acheté dans 6% des parties (16), 56% de victoires
-- [[Poppy Top]] : acheté dans 37% des parties (15), 40% de victoires
-- [[Zoe Top]] : acheté dans 24% des parties (10), 50% de victoires
-- [[Kassadin Mid]] : acheté dans 2% des parties (5), 80% de victoires
+- [[Taric Support]] : acheté dans 43% des parties (416), 56% de victoires
+- [[Poppy Top]] : acheté dans 57% des parties (186), 54% de victoires
+- [[Gragas Top]] : acheté dans 14% des parties (128), 59% de victoires
+- [[Sona Support]] : acheté dans 6% des parties (80), 57% de victoires
+- [[Maokai Top]] : acheté dans 48% des parties (72), 56% de victoires
+- [[Skarner Top]] : acheté dans 31% des parties (65), 46% de victoires
+- [[Zilean Support]] : acheté dans 4% des parties (41), 58% de victoires
+- [[Udyr Top]] : acheté dans 24% des parties (38), 42% de victoires
+- [[Swain Top]] : acheté dans 10% des parties (20), 70% de victoires
+- [[Sejuani Top]] : acheté dans 12% des parties (17), 47% de victoires
+- [[Kassadin Mid]] : acheté dans 1% des parties (15), 67% de victoires
+- [[Swain Mid]] : acheté dans 6% des parties (12), 67% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Gragas Top]] si ≥ 2 assassins (19 parties)
-- [[Gragas Top]] si ≥ 3 AP (15 parties)
+- [[Udyr Top]] si ≥ 3 AD (24 parties)
+- [[Sejuani Top]] si ≥ 2 tanks (11 parties)
+- [[Sejuani Top]] si ≥ 2 assassins (11 parties)

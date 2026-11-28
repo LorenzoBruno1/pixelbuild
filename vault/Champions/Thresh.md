@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Support]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 1070 apparitions : **84% de dégâts magiques**, soins 147/min, contrôle 1.4 s/min, encaisse 1596/min.
+Mesuré sur 6001 apparitions : **84% de dégâts magiques**, soins 130/min, contrôle 1.5 s/min, encaisse 1766/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -98,9 +98,9 @@ A prison of walls that slow and deal damage if broken.
 - Valeurs : `ThreshRCageRadius` 400 · `ThreshRWallThickness` 30 · `ThreshRWallLength` 470 · `APRatio` 1 · `Damage` 200 / 350 / 500 · `SlowDuration` 2 · `SlowAmount` 99 · `WallDuration` 4
 
 ## Builds observés (haut niveau)
-Source : 740 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 4000 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Thresh Support]] : 740 parties · 53% de victoires · 1er objet [[Locket of the Iron Solari]]
+- [[Thresh Support]] : 4000 parties · 50% de victoires · 1er objet [[Locket of the Iron Solari]]
 
 ## Conseils
 **Avec :**

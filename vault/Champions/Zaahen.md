@@ -16,7 +16,7 @@ difficulty: 2
 Classes : [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 409 apparitions : **5% de dégâts magiques**, soins 471/min, contrôle 1.0 s/min, encaisse 2527/min.
+Mesuré sur 1586 apparitions : **5% de dégâts magiques**, soins 474/min, contrôle 1.0 s/min, encaisse 2552/min.
 Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -99,10 +99,12 @@ Zaahen then stabs downward, dealing {{ damageendcalc }} physical damage and rest
 - Valeurs : `DashMaxDistance` 600 · `DashMinDistance` 10 · `EndDamage` 250 / 400 / 550 · `DashSpeed` 2800 · `HealPercent` 0.33 · `AoESize` 550 · `DamageReduction` 0.5 · `ArmorPen` 0.1 / 0.2 / 0.3 · `BonusADDamageRatio` 2
 
 ## Builds observés (haut niveau)
-Source : 276 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1126 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Zaahen Top]] : 228 parties · 56% de victoires · 1er objet [[Trinity Force]]
-- [[Zaahen Jungle]] : 48 parties · 48% de victoires · 1er objet [[Trinity Force]]
+- [[Zaahen Top]] : 899 parties · 52% de victoires · 1er objet [[Trinity Force]]
+- [[Zaahen Jungle]] : 194 parties · 52% de victoires · 1er objet [[Trinity Force]]
+- [[Zaahen Mid]] : 23 parties · 35% de victoires · 1er objet [[Stridebreaker]] ⚠️ petit échantillon
+- [[Zaahen Support]] : 10 parties · 60% de victoires · 1er objet [[Stridebreaker]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

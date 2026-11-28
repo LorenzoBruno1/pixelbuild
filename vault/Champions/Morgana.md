@@ -16,7 +16,7 @@ difficulty: 1
 Classes : [[Classe Support]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 249 apparitions : **93% de dégâts magiques**, soins 250/min, contrôle 2.1 s/min, encaisse 1254/min.
+Mesuré sur 3567 apparitions : **94% de dégâts magiques**, soins 191/min, contrôle 2.0 s/min, encaisse 1276/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -91,11 +91,13 @@ While casting this Ability, Morgana gains {{ hastepercent }}% Move Speed.{{ spel
 - Valeurs : `Damage` 200 / 275 / 350 · `ChainDuration` 3 · `StunDuration` 1.5 / 1.75 / 2 · `SlowPercent` 20 · `HastePercent` 20 / 40 / 60
 
 ## Builds observés (haut niveau)
-Source : 182 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2261 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Morgana Support]] : 141 parties · 58% de victoires · 1er objet [[Imperial Mandate]]
-- [[Morgana Jungle]] : 24 parties · 33% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
-- [[Morgana Mid]] : 17 parties · 59% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
+- [[Morgana Support]] : 1879 parties · 51% de victoires · 1er objet [[Liandry's Torment]]
+- [[Morgana Mid]] : 189 parties · 49% de victoires · 1er objet [[Blackfire Torch]]
+- [[Morgana Jungle]] : 131 parties · 44% de victoires · 1er objet [[Blackfire Torch]]
+- [[Morgana Top]] : 48 parties · 56% de victoires · 1er objet [[Blackfire Torch]]
+- [[Morgana ADC]] : 14 parties · 50% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

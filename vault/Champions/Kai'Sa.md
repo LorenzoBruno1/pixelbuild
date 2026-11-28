@@ -4,7 +4,7 @@ id: Kaisa
 key: 145
 patch: "16.23.1"
 classes: [Marksman, Mage]
-profile: [AD]
+profile: []
 resource: Mana
 attack: 8
 defense: 5
@@ -16,8 +16,8 @@ difficulty: 6
 Classes : [[Classe Marksman]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 1893 apparitions : **40% de dégâts magiques**, soins 176/min, contrôle 0.1 s/min, encaisse 1207/min.
-Profils : [[Profil AD]]
+Mesuré sur 11061 apparitions : **42% de dégâts magiques**, soins 171/min, contrôle 0.1 s/min, encaisse 1273/min.
+Profils : -
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -108,10 +108,13 @@ Kai'Sa dashes near an enemy champion.
 - Valeurs : `RBaseValue` 100 / 150 / 200 · `RRange` 2000 / 2500 / 3000 · `RShieldDuration` 2 · `RTotalADRatio` 0.9 / 1.35 / 1.8 · `RAPRatio` 1.2
 
 ## Builds observés (haut niveau)
-Source : 1355 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 7503 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Kai'Sa ADC]] : 1344 parties · 50% de victoires · 1er objet [[Kraken Slayer]]
-- [[Kai'Sa Mid]] : 11 parties · 46% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
+- [[Kai'Sa ADC]] : 7309 parties · 50% de victoires · 1er objet [[Kraken Slayer]]
+- [[Kai'Sa Mid]] : 77 parties · 40% de victoires · 1er objet [[Statikk Shiv]]
+- [[Kai'Sa Top]] : 47 parties · 40% de victoires · 1er objet [[Kraken Slayer]]
+- [[Kai'Sa Jungle]] : 36 parties · 42% de victoires · 1er objet [[Kraken Slayer]]
+- [[Kai'Sa Support]] : 34 parties · 47% de victoires · 1er objet [[Luden's Echo]]
 
 ## Conseils
 **Avec :**

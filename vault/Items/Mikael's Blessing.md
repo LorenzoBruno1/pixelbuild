@@ -21,20 +21,23 @@ Remove all crowd control debuffs (excluding Airborne and Suppression) from an al
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Lulu Support]] : acheté dans 38% des parties (350), 57% de victoires
-- [[Yuumi Support]] : acheté dans 63% des parties (171), 46% de victoires
-- [[Karma Support]] : acheté dans 23% des parties (149), 52% de victoires
-- [[Nami Support]] : acheté dans 21% des parties (125), 52% de victoires
-- [[Thresh Support]] : acheté dans 17% des parties (125), 61% de victoires
-- [[Bard Support]] : acheté dans 24% des parties (116), 56% de victoires
-- [[Janna Support]] : acheté dans 22% des parties (85), 61% de victoires
-- [[Renata Glasc Support]] : acheté dans 32% des parties (69), 55% de victoires
-- [[Rakan Support]] : acheté dans 14% des parties (64), 61% de victoires
-- [[Nautilus Support]] : acheté dans 5% des parties (44), 52% de victoires
-- [[Seraphine Support]] : acheté dans 12% des parties (37), 60% de victoires
-- [[Zilean Support]] : acheté dans 15% des parties (37), 43% de victoires
+- [[Lulu Support]] : acheté dans 37% des parties (1367), 55% de victoires
+- [[Yuumi Support]] : acheté dans 61% des parties (897), 48% de victoires
+- [[Karma Support]] : acheté dans 22% des parties (586), 53% de victoires
+- [[Nami Support]] : acheté dans 18% des parties (460), 53% de victoires
+- [[Thresh Support]] : acheté dans 11% des parties (437), 61% de victoires
+- [[Bard Support]] : acheté dans 23% des parties (329), 52% de victoires
+- [[Janna Support]] : acheté dans 20% des parties (247), 59% de victoires
+- [[Renata Glasc Support]] : acheté dans 24% des parties (247), 57% de victoires
+- [[Milio Support]] : acheté dans 11% des parties (195), 59% de victoires
+- [[Soraka Support]] : acheté dans 13% des parties (166), 52% de victoires
+- [[Rakan Support]] : acheté dans 10% des parties (147), 52% de victoires
+- [[Seraphine Support]] : acheté dans 6% des parties (141), 52% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Janna Support]] si ≥ 3 heavy CC (19 parties)
-- [[Zilean Support]] si ≥ 3 AP (20 parties)
-- [[Rakan Support]] si ≥ 2 tanks (39 parties)
+- [[Janna Support]] si ≥ 3 heavy CC (31 parties)
+- [[Soraka Support]] si ≥ 3 heavy CC (15 parties)
+- [[Nami Support]] si ≥ 3 heavy CC (45 parties)
+- [[Bard Support]] si ≥ 3 heavy CC (28 parties)
+- [[Zilean Support]] si ≥ 3 heavy CC (15 parties)
+- [[Rakan Support]] si ≥ 3 heavy CC (16 parties)

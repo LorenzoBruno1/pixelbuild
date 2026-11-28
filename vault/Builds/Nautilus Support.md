@@ -2,57 +2,59 @@
 type: build
 champion: "Nautilus"
 role: Support
-games: 962
-winrate: 0.481
+games: 3908
+winrate: 0.497
 patch: "16.23"
 ---
 # Nautilus Support
 
 Champion : [[Nautilus]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**962 parties Maître+ · 48% de victoires · 14% des parties**
+**3908 parties Maître+ · 50% de victoires · 11% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Locket of the Iron Solari]] | 660 | 69% | 49% |
-| 1er objet : [[Knight's Vow]] | 144 | 15% | 49% |
-| 1er objet : [[Protoplasm Harness]] | 51 | 5% | 41% |
-| Core : [[Locket of the Iron Solari]] → [[Protoplasm Harness]] → [[Knight's Vow]] | 27 | 3% | 59% |
-| Core : [[Locket of the Iron Solari]] → [[Bandlepipes]] → [[Knight's Vow]] | 23 | 2% | 65% |
-| Core : [[Locket of the Iron Solari]] → [[Thornmail]] → [[Knight's Vow]] | 21 | 2% | 67% |
-| Bottes : [[Plated Steelcaps]] | 397 | 41% | 51% |
-| Bottes : [[Mercury's Treads]] | 331 | 34% | 47% |
-| Bottes : [[Boots of Swiftness]] | 119 | 12% | 57% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 343 | 36% | 50% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Oracle Lens]] | 299 | 31% | 45% |
-| Sorts : [[Flash]] + [[Heal]] | 526 | 55% | 47% |
-| Sorts : [[Flash]] + [[Ignite]] | 376 | 39% | 50% |
-| Compétences : Q>W>E (QWEQQRQWQWR) | 746 | 78% | 48% |
-| Compétences : W>Q>E (QWEWWRWQWQRQQ) | 48 | 5% | 60% |
-| Runes : [[Aftershock]] · [[Shield Bash]] · [[Bone Plating]] · [[Unflinching]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Ability Haste, Health Scaling, Health Scaling | 114 | 12% | 52% |
-| Runes : [[Aftershock]] · [[Shield Bash]] · [[Conditioning]] · [[Revitalize]] / [[Legend Haste]] · [[Triumph]] · Attack Speed, Health Scaling, Health Scaling | 74 | 8% | 50% |
+| 1er objet : [[Locket of the Iron Solari]] | 2820 | 72% | 51% |
+| 1er objet : [[Knight's Vow]] | 353 | 9% | 52% |
+| 1er objet : [[Thornmail]] | 139 | 4% | 45% |
+| Core : [[Locket of the Iron Solari]] → [[Thornmail]] → [[Knight's Vow]] | 152 | 4% | 68% |
+| Core : [[Locket of the Iron Solari]] → [[Bandlepipes]] → [[Knight's Vow]] | 152 | 4% | 63% |
+| Core : [[Locket of the Iron Solari]] → [[Kaenic Rookern]] → [[Thornmail]] | 137 | 4% | 64% |
+| Bottes : [[Plated Steelcaps]] | 2007 | 51% | 51% |
+| Bottes : [[Mercury's Treads]] | 1215 | 31% | 50% |
+| Bottes : [[Boots of Swiftness]] | 346 | 9% | 55% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 1664 | 43% | 50% |
+| Départ : [[Health Potion]] + [[Health Potion]] | 781 | 20% | 50% |
+| Sorts : [[Flash]] + [[Ignite]] | 2220 | 57% | 51% |
+| Sorts : [[Flash]] + [[Heal]] | 1103 | 28% | 49% |
+| Compétences : Q>W>E (QWEQQRQWQWRWW) | 2775 | 71% | 50% |
+| Compétences : W>Q>E (QWEWWRWQWQRQQ) | 357 | 9% | 52% |
+| Runes : [[Aftershock]] · [[Shield Bash]] · [[Bone Plating]] · [[Unflinching]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Ability Haste, Health Scaling, Health Scaling | 1045 | 27% | 51% |
+| Runes : [[Aftershock]] · [[Shield Bash]] · [[Conditioning]] · [[Revitalize]] / [[Legend Haste]] · [[Triumph]] · Attack Speed, Health Scaling, Health Scaling | 696 | 18% | 52% |
 
-**Objets les plus achetés** : [[Locket of the Iron Solari]] 80% (49% V) · [[Knight's Vow]] 56% (54% V) · [[Protoplasm Harness]] 13% (53% V) · [[Bandlepipes]] 12% (54% V) · [[Zeke's Convergence]] 6% (44% V) · [[Thornmail]] 6% (60% V) · [[Mikael's Blessing]] 5% (52% V) · [[Abyssal Mask]] 4% (69% V) · [[Kaenic Rookern]] 2% (59% V) · [[Frozen Heart]] 2% (60% V) · [[Randuin's Omen]] 2% (57% V) · [[Redemption]] 0% (50% V)
+**Objets les plus achetés** : [[Locket of the Iron Solari]] 81% (51% V) · [[Knight's Vow]] 44% (56% V) · [[Thornmail]] 25% (54% V) · [[Bandlepipes]] 15% (57% V) · [[Kaenic Rookern]] 9% (58% V) · [[Protoplasm Harness]] 8% (52% V) · [[Frozen Heart]] 6% (49% V) · [[Zeke's Convergence]] 4% (45% V) · [[Mikael's Blessing]] 3% (53% V) · [[Heartsteel]] 3% (50% V) · [[Randuin's Omen]] 2% (55% V) · [[Abyssal Mask]] 2% (55% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 205 parties, 49% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 272 parties, 52% V
-- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 54 parties, 39% V
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 643 parties, 50% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 1186 parties, 53% V
 
-**Face à (même poste)** : [[Alistar]] 40% (84) · [[Lulu]] 51% (72) · [[Thresh]] 53% (58) · [[Karma]] 64% (52) · [[Bard]] 47% (51) · [[Braum]] 45% (47) · [[Leona]] 38% (45) · [[Rell]] 33% (45) · [[Nami]] 60% (40) · [[Janna]] 43% (30)
+**Face à (même poste)** : [[Thresh]] 47% (252) · [[Lulu]] 50% (221) · [[Alistar]] 47% (204) · [[Leona]] 44% (186) · [[Lux]] 57% (162) · [[Karma]] 57% (148) · [[Braum]] 44% (142) · [[Nami]] 51% (134) · [[Blitzcrank]] 54% (124) · [[Seraphine]] 52% (115)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Alistar]] : devant → [[Knight's Vow]] (7/14)
-- vs [[Lulu]] : devant → [[Knight's Vow]] (10/12)
-- vs [[Thresh]] : devant → [[Knight's Vow]] (4/9) · derrière → [[Knight's Vow]] (8/9)
-- vs [[Karma]] : devant → [[Knight's Vow]] (4/6) · derrière → [[Knight's Vow]] (6/8)
-- vs [[Bard]] : devant → [[Knight's Vow]] (4/5) · derrière → [[Knight's Vow]] (4/14)
-- vs [[Leona]] : derrière → [[Knight's Vow]] (4/5)
-- vs [[Rell]] : derrière → [[Knight's Vow]] (3/7)
+- vs [[Thresh]] : devant → [[Thornmail]] (13/36) · derrière → [[Knight's Vow]] (20/38)
+- vs [[Lulu]] : devant → [[Knight's Vow]] (17/30) · derrière → [[Knight's Vow]] (8/20)
+- vs [[Alistar]] : devant → [[Knight's Vow]] (17/36) · derrière → [[Knight's Vow]] (5/21)
+- vs [[Leona]] : devant → [[Knight's Vow]] (12/24) · derrière → [[Knight's Vow]] (11/23)
+- vs [[Lux]] : devant → [[Knight's Vow]] (4/8) · derrière → [[Thornmail]] (18/49)
+- vs [[Karma]] : devant → [[Knight's Vow]] (12/18) · derrière → [[Knight's Vow]] (10/15)
+- vs [[Braum]] : devant → [[Knight's Vow]] (9/17) · derrière → [[Knight's Vow]] (3/11)
+- vs [[Nami]] : devant → [[Knight's Vow]] (8/22) · derrière → [[Knight's Vow]] (4/8)
+- vs [[Blitzcrank]] : devant → [[Knight's Vow]] (10/20) · derrière → [[Knight's Vow]] (3/6)
+- vs [[Seraphine]] : devant → [[Locket of the Iron Solari]] (4/14) · derrière → [[Knight's Vow]] (6/18)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 92 | [[Knight's Vow]] 60% · [[Bandlepipes]] 13% | [[Knight's Vow]] 18% · [[Thornmail]] 18% |
-| À égalité | 407 | [[Knight's Vow]] 56% · [[Locket of the Iron Solari]] 15% | [[Protoplasm Harness]] 23% · [[Knight's Vow]] 17% |
-| Derrière | 159 | [[Knight's Vow]] 50% · [[Locket of the Iron Solari]] 16% | [[Thornmail]] 17% · [[Bandlepipes]] 15% |
+| Devant | 447 | [[Knight's Vow]] 42% · [[Thornmail]] 20% | [[Kaenic Rookern]] 20% · [[Thornmail]] 16% |
+| À égalité | 1733 | [[Knight's Vow]] 41% · [[Thornmail]] 20% | [[Kaenic Rookern]] 19% · [[Thornmail]] 16% |
+| Derrière | 734 | [[Knight's Vow]] 36% · [[Thornmail]] 25% | [[Kaenic Rookern]] 26% · [[Knight's Vow]] 19% |

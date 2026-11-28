@@ -20,22 +20,24 @@ When a champion that you damaged within 3 seconds dies, gain  Attack Damage plus
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Jhin ADC]] : acheté dans 41% des parties (494), 47% de victoires
-- [[Talon Jungle]] : acheté dans 28% des parties (123), 55% de victoires
-- [[Graves Jungle]] : acheté dans 21% des parties (112), 54% de victoires
-- [[Kayn Jungle]] : acheté dans 46% des parties (112), 50% de victoires
-- [[Zed Mid]] : acheté dans 16% des parties (68), 37% de victoires
-- [[Hecarim Jungle]] : acheté dans 15% des parties (66), 52% de victoires
-- [[Briar Jungle]] : acheté dans 24% des parties (65), 54% de victoires
-- [[Qiyana Mid]] : acheté dans 32% des parties (56), 61% de victoires
-- [[Qiyana Jungle]] : acheté dans 8% des parties (52), 40% de victoires
-- [[Kha'Zix Jungle]] : acheté dans 12% des parties (47), 57% de victoires
-- [[Naafiri Jungle]] : acheté dans 12% des parties (44), 48% de victoires
-- [[Miss Fortune ADC]] : acheté dans 13% des parties (39), 59% de victoires
+- [[Jhin ADC]] : acheté dans 46% des parties (2927), 50% de victoires
+- [[Kayn Jungle]] : acheté dans 46% des parties (1132), 51% de victoires
+- [[Graves Jungle]] : acheté dans 39% des parties (1065), 50% de victoires
+- [[Miss Fortune ADC]] : acheté dans 24% des parties (797), 53% de victoires
+- [[Zed Mid]] : acheté dans 24% des parties (676), 51% de victoires
+- [[Kha'Zix Jungle]] : acheté dans 30% des parties (573), 51% de victoires
+- [[Talon Jungle]] : acheté dans 25% des parties (357), 55% de victoires
+- [[Hecarim Jungle]] : acheté dans 20% des parties (356), 57% de victoires
+- [[Naafiri Jungle]] : acheté dans 22% des parties (316), 57% de victoires
+- [[Zed Jungle]] : acheté dans 36% des parties (305), 47% de victoires
+- [[Qiyana Jungle]] : acheté dans 14% des parties (262), 47% de victoires
+- [[Draven ADC]] : acheté dans 22% des parties (256), 51% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Hecarim Jungle]] si ≥ 3 heavy CC (8 parties)
-- [[Briar Jungle]] si ≥ 2 healers (29 parties)
-- [[Draven ADC]] si ≥ 3 AD (18 parties)
-- [[Zed Jungle]] si ≥ 3 AP (19 parties)
-- [[Talon Mid]] si ≥ 3 AD (9 parties)
+- [[Jhin Support]] si ≥ 2 assassins (8 parties)
+- [[Caitlyn Mid]] si ≥ 2 assassins (9 parties)
+- [[Naafiri Mid]] si ≥ 3 AD (48 parties)
+- [[Kayn Top]] si ≥ 2 assassins (14 parties)
+- [[Kayn Top]] si ≥ 3 AD (11 parties)
+- [[Quinn Mid]] si ≥ 2 assassins (19 parties)
+- [[Miss Fortune Mid]] si ≥ 2 assassins (8 parties)

@@ -4,7 +4,7 @@ id: Annie
 key: 1
 patch: "16.23.1"
 classes: [Mage, Support]
-profile: [AP, HeavyCC]
+profile: [AP]
 resource: Mana
 attack: 2
 defense: 3
@@ -16,8 +16,8 @@ difficulty: 6
 Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 321 apparitions : **95% de dégâts magiques**, soins 82/min, contrôle 1.2 s/min, encaisse 1140/min.
-Profils : [[Profil AP]] · [[Profil HeavyCC]]
+Mesuré sur 1449 apparitions : **96% de dégâts magiques**, soins 79/min, contrôle 1.1 s/min, encaisse 1133/min.
+Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -102,11 +102,12 @@ Recast: Manually issue orders to Tibbers.{{ spellmodifierdescriptionappend }}
 - Valeurs : `InitialDamage` 150 / 275 / 400 · `AuraDamage` 10 / 15 / 20 · `TibbersAttackDamage` 30 / 50 / 70 · `TibbersAttackSpeedDecay` -0.1 · `TibbersAttackAPRatio` 0.1 · `MovespeedBurst` 1 · `EnrageDuration` 3 · `AvengerEnrageDuration` 10 · `TibbersLifetime` 45 · `TibbersBonusMS` 0 / 25 / 50 · `TibbersModeSpecificHPMod` 1 · `RPercentPenBuff` 0.1 / 0.15 / 0.2
 
 ## Builds observés (haut niveau)
-Source : 251 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1096 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Annie Mid]] : 171 parties · 54% de victoires · 1er objet [[Malignance]]
-- [[Annie Support]] : 40 parties · 57% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Annie Top]] : 40 parties · 52% de victoires · 1er objet [[Malignance]]
+- [[Annie Mid]] : 845 parties · 54% de victoires · 1er objet [[Malignance]]
+- [[Annie Support]] : 166 parties · 51% de victoires · 1er objet [[Malignance]]
+- [[Annie Top]] : 67 parties · 51% de victoires · 1er objet [[Malignance]]
+- [[Annie ADC]] : 18 parties · 78% de victoires · 1er objet [[Malignance]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -2,48 +2,53 @@
 type: build
 champion: "Riven"
 role: Mid
-games: 79
-winrate: 0.608
+games: 178
+winrate: 0.517
 patch: "16.23"
 ---
 # Riven Mid
 
 Champion : [[Riven]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**79 parties Maître+ · 61% de victoires · 1% des parties**
+**178 parties Maître+ · 52% de victoires · 0% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Axiom Arc]] | 47 | 60% | 68% |
-| 1er objet : [[Maw of Malmortius]] | 11 | 14% | 36% |
-| 1er objet : [[Death's Dance]] | 7 | 9% | 43% |
-| Core : [[Axiom Arc]] → [[Endless Hunger]] → [[Death's Dance]] | 22 | 28% | 68% |
-| Core : [[Axiom Arc]] → [[Endless Hunger]] → [[Maw of Malmortius]] | 7 | 9% | 86% |
-| Core : [[Maw of Malmortius]] → [[Endless Hunger]] → [[Death's Dance]] | 6 | 8% | 50% |
-| Bottes : [[Ionian Boots of Lucidity]] | 67 | 85% | 61% |
-| Bottes : [[Gluttonous Greaves]] | 6 | 8% | 33% |
-| Bottes : [[Mercury's Treads]] | 5 | 6% | 80% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 48 | 61% | 71% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 23 | 29% | 39% |
-| Sorts : [[Flash]] + [[Ignite]] | 76 | 96% | 60% |
-| Sorts : [[Flash]] + [[Teleport]] | 3 | 4% | 67% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWR) | 77 | 98% | 61% |
-| Compétences : Q>W>E (QWEQQRQWQE) | 2 | 2% | 50% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Last Stand]] / [[Cash Back]] · [[Jack Of All Trades]] · Ability Haste, Adaptive Force, Health Scaling | 42 | 53% | 74% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Last Stand]] / [[Cash Back]] · [[Jack Of All Trades]] · Ability Haste, Adaptive Force, Health | 13 | 16% | 31% |
+| 1er objet : [[Axiom Arc]] | 93 | 52% | 62% |
+| 1er objet : [[Maw of Malmortius]] | 22 | 12% | 32% |
+| 1er objet : [[Eclipse]] | 17 | 10% | 29% |
+| Core : [[Axiom Arc]] → [[Endless Hunger]] → [[Death's Dance]] | 43 | 24% | 72% |
+| Core : [[Maw of Malmortius]] → [[Endless Hunger]] → [[Death's Dance]] | 10 | 6% | 40% |
+| Core : [[Umbral Glaive]] → [[Endless Hunger]] → [[Death's Dance]] | 8 | 4% | 75% |
+| Bottes : [[Ionian Boots of Lucidity]] | 122 | 68% | 56% |
+| Bottes : [[Gluttonous Greaves]] | 29 | 16% | 38% |
+| Bottes : [[Mercury's Treads]] | 11 | 6% | 46% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 79 | 44% | 60% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] | 72 | 40% | 43% |
+| Sorts : [[Flash]] + [[Ignite]] | 170 | 96% | 50% |
+| Sorts : [[Exhaust]] + [[Flash]] | 4 | 2% | 100% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWWR) | 172 | 97% | 52% |
+| Compétences : Q>W>E (QEWQQRQWQWRWWEER) | 6 | 3% | 33% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Last Stand]] / [[Cash Back]] · [[Jack Of All Trades]] · Ability Haste, Adaptive Force, Health Scaling | 87 | 49% | 60% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Last Stand]] / [[Cash Back]] · [[Jack Of All Trades]] · Ability Haste, Adaptive Force, Health | 23 | 13% | 44% |
 
-**Objets les plus achetés** : [[Death's Dance]] 75% (61% V) · [[Endless Hunger]] 71% (62% V) · [[Axiom Arc]] 63% (66% V) · [[Maw of Malmortius]] 43% (56% V) · [[Lord Dominik's Regards]] 15% (58% V) · [[Umbral Glaive]] 8% (100% V) · [[Eclipse]] 4% (0% V) · [[Serylda's Grudge]] 4% (67% V) · [[Black Cleaver]] 2% (50% V) · [[Mercurial Scimitar]] 2% (50% V) · [[Spirit Visage]] 2% (100% V) · [[Guardian Angel]] 2% (0% V)
+**Objets les plus achetés** : [[Endless Hunger]] 63% (58% V) · [[Death's Dance]] 62% (62% V) · [[Axiom Arc]] 57% (59% V) · [[Maw of Malmortius]] 38% (51% V) · [[Lord Dominik's Regards]] 12% (55% V) · [[Eclipse]] 11% (30% V) · [[Umbral Glaive]] 11% (63% V) · [[Black Cleaver]] 5% (67% V) · [[Serylda's Grudge]] 4% (71% V) · [[Hubris]] 3% (33% V) · [[Guardian Angel]] 2% (50% V) · [[Serpent's Fang]] 2% (75% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Lord Dominik's Regards]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 67% V, ×4.6 plus souvent
-- [[Lord Dominik's Regards]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 50% V, ×2.1 plus souvent
+- [[Lord Dominik's Regards]] si ≥ 2 tanks ennemis : vs tanks, 15 parties, 60% V, ×3.1 plus souvent
+- [[Maw of Malmortius]] si ≥ 3 AP ennemis : vs magic damage, 36 parties, 56% V, ×1.9 plus souvent
+- [[Lord Dominik's Regards]] si ≥ 3 AD ennemis : vs physical damage, 13 parties, 54% V, ×1.8 plus souvent
+- [[Lord Dominik's Regards]] si ≥ 2 healers ennemis : Anti-heal, 8 parties, 75% V, ×1.6 plus souvent
 
-**Face à (même poste)** : [[Syndra]] 40% (5) · [[Locke]] 60% (5) · [[Zed]] 60% (5)
+**Face à (même poste)** : [[Yasuo]] 58% (12) · [[Syndra]] 30% (10) · [[Zed]] 38% (8) · [[Katarina]] 43% (7) · [[Yone]] 71% (7) · [[Akali]] 83% (6) · [[Viktor]] 50% (6) · [[Ahri]] 67% (6) · [[Locke]] 50% (6) · [[Kassadin]] 60% (5)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Yasuo]] : devant → [[Death's Dance]] (4/7)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 26 | [[Endless Hunger]] 50% · [[Death's Dance]] 35% | [[Death's Dance]] 42% · [[Endless Hunger]] 42% |
-| À égalité | 26 | [[Endless Hunger]] 38% · [[Death's Dance]] 35% | [[Endless Hunger]] 50% · [[Death's Dance]] 30% |
-| Derrière | 18 | [[Death's Dance]] 44% · [[Endless Hunger]] 39% | [[Endless Hunger]] 42% · [[Death's Dance]] 33% |
-- [[Endless Hunger]] en 2e objet : 50% quand devant, 39% quand derrière → plutôt **devant**
+| Devant | 56 | [[Endless Hunger]] 48% · [[Death's Dance]] 34% | [[Death's Dance]] 42% · [[Endless Hunger]] 39% |
+| À égalité | 57 | [[Endless Hunger]] 39% · [[Death's Dance]] 35% | [[Death's Dance]] 37% · [[Endless Hunger]] 33% |
+| Derrière | 41 | [[Endless Hunger]] 44% · [[Death's Dance]] 24% | [[Death's Dance]] 36% · [[Endless Hunger]] 32% |
+- [[Lord Dominik's Regards]] en 3e objet : 4% quand devant, 14% quand derrière → plutôt **derrière**

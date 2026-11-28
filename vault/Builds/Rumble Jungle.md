@@ -2,37 +2,47 @@
 type: build
 champion: "Rumble"
 role: Jungle
-games: 13
-winrate: 0.692
+games: 52
+winrate: 0.481
 patch: "16.23"
 ---
 # Rumble Jungle
 
 Champion : [[Rumble]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
-**13 parties Maître+ · 69% de victoires · 0% des parties** ⚠️ petit échantillon
+**52 parties Maître+ · 48% de victoires · 0% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Liandry's Torment]] | 11 | 85% | 64% |
-| 1er objet : [[Stormsurge]] | 2 | 15% | 100% |
-| Core : [[Liandry's Torment]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 3 | 23% | 100% |
-| Core : [[Liandry's Torment]] → [[Zhonya's Hourglass]] → [[Bloodletter's Curse]] | 3 | 23% | 33% |
-| Core : [[Liandry's Torment]] → [[Riftmaker]] → [[Bloodletter's Curse]] | 2 | 15% | 100% |
-| Bottes : [[Sorcerer's Shoes]] | 10 | 77% | 70% |
-| Bottes : [[Plated Steelcaps]] | 1 | 8% | 100% |
-| Départ : [[Scorchclaw Pup]] + [[Stealth Ward]] | 5 | 38% | 80% |
-| Départ : [[Scorchclaw Pup]] | 5 | 38% | 60% |
-| Sorts : [[Flash]] + [[Smite]] | 13 | 100% | 69% |
-| Compétences : Q>E>W (QEWQQRQEQEEREWWWRW) | 13 | 100% | 69% |
-| Runes : [[Dark Harvest]] · [[Cheap Shot]] · [[Sixth Sense]] · [[Ultimate Hunter]] / [[Magical Footwear]] · [[Cosmic Insight]] · Adaptive Force, Adaptive Force, Health | 2 | 15% | 50% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Cut Down]] / [[Cosmic Insight]] · [[Hextech Flashtraption]] · Ability Haste, Adaptive Force, Tenacity & Slow Resist | 2 | 15% | 0% |
+| 1er objet : [[Liandry's Torment]] | 40 | 77% | 42% |
+| 1er objet : [[Stormsurge]] | 7 | 14% | 86% |
+| 1er objet : [[Hextech Rocketbelt]] | 3 | 6% | 33% |
+| Core : [[Liandry's Torment]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 9 | 17% | 44% |
+| Core : [[Liandry's Torment]] → [[Zhonya's Hourglass]] → [[Bloodletter's Curse]] | 7 | 14% | 29% |
+| Core : [[Liandry's Torment]] → [[Riftmaker]] → [[Bloodletter's Curse]] | 3 | 6% | 100% |
+| Bottes : [[Sorcerer's Shoes]] | 38 | 73% | 47% |
+| Bottes : [[Plated Steelcaps]] | 3 | 6% | 33% |
+| Bottes : [[Mercury's Treads]] | 3 | 6% | 33% |
+| Départ : [[Scorchclaw Pup]] + [[Stealth Ward]] | 14 | 27% | 57% |
+| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 12 | 23% | 33% |
+| Sorts : [[Flash]] + [[Smite]] | 50 | 96% | 48% |
+| Sorts : [[Smite]] + [[Teleport]] | 1 | 2% | 0% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWWR) | 47 | 90% | 47% |
+| Compétences : Q>W>E (QEWQQRQWQWRWW) | 4 | 8% | 75% |
+| Runes : [[Deathfire Touch]] · [[Nimbus Cloak]] · [[Absolute Focus]] · [[Scorch]] / [[Bone Plating]] · [[Unflinching]] · Adaptive Force, Adaptive Force, Health Scaling | 6 | 12% | 17% |
+| Runes : [[Dark Harvest]] · [[Cheap Shot]] · [[Sixth Sense]] · [[Ultimate Hunter]] / [[Transcendence]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health Scaling | 5 | 10% | 60% |
 
-**Objets les plus achetés** : [[Liandry's Torment]] 85% (64% V) · [[Shadowflame]] 62% (88% V) · [[Zhonya's Hourglass]] 62% (75% V) · [[Bloodletter's Curse]] 38% (60% V) · [[Rabadon's Deathcap]] 23% (100% V) · [[Riftmaker]] 15% (100% V) · [[Stormsurge]] 15% (100% V)
+**Objets les plus achetés** : [[Liandry's Torment]] 81% (43% V) · [[Shadowflame]] 52% (48% V) · [[Zhonya's Hourglass]] 52% (48% V) · [[Bloodletter's Curse]] 27% (43% V) · [[Stormsurge]] 14% (86% V) · [[Rabadon's Deathcap]] 14% (43% V) · [[Void Staff]] 10% (20% V) · [[Rylai's Crystal Scepter]] 10% (20% V) · [[Hextech Rocketbelt]] 8% (50% V) · [[Riftmaker]] 6% (100% V) · [[Morellonomicon]] 6% (33% V) · [[Randuin's Omen]] 4% (50% V)
+
+**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
+- [[Bloodletter's Curse]] si ≥ 2 tanks ennemis : vs tanks, 10 parties, 50% V, ×2.7 plus souvent
+- [[Shadowflame]] si ≥ 3 AP ennemis : vs magic damage, 17 parties, 59% V, ×2.1 plus souvent
+- [[Shadowflame]] si ≥ 2 assassins ennemis : vs burst, 16 parties, 56% V, ×1.6 plus souvent
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 4 | [[Shadowflame]] 75% · [[Bloodletter's Curse]] 25% | [[Zhonya's Hourglass]] 40% · [[Bloodletter's Curse]] 20% |
-| À égalité | 7 | [[Shadowflame]] 43% · [[Bloodletter's Curse]] 29% | [[Zhonya's Hourglass]] 100% |
-| Derrière | 1 | [[Bloodletter's Curse]] 100% | [[Zhonya's Hourglass]] 50% · [[Shadowflame]] 25% |
+| Devant | 9 | [[Shadowflame]] 67% · [[Bloodletter's Curse]] 22% | [[Bloodletter's Curse]] 27% · [[Zhonya's Hourglass]] 27% |
+| À égalité | 26 | [[Shadowflame]] 42% · [[Zhonya's Hourglass]] 31% | [[Zhonya's Hourglass]] 40% · [[Rabadon's Deathcap]] 20% |
+| Derrière | 10 | [[Shadowflame]] 30% · [[Zhonya's Hourglass]] 30% | [[Zhonya's Hourglass]] 36% · [[Shadowflame]] 14% |
+- [[Bloodletter's Curse]] en 3e objet : 27% quand devant, 14% quand derrière → plutôt **devant**

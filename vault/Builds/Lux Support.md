@@ -2,50 +2,55 @@
 type: build
 champion: "Lux"
 role: Support
-games: 180
-winrate: 0.439
+games: 2814
+winrate: 0.487
 patch: "16.23"
 ---
 # Lux Support
 
 Champion : [[Lux]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**180 parties Maître+ · 44% de victoires · 3% des parties**
+**2814 parties Maître+ · 49% de victoires · 8% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Luden's Echo]] | 90 | 50% | 42% |
-| 1er objet : [[Shurelya's Battlesong]] | 32 | 18% | 47% |
-| 1er objet : [[Malignance]] | 25 | 14% | 56% |
-| Core : [[Luden's Echo]] → [[Shadowflame]] → [[Stormsurge]] | 5 | 3% | 0% |
-| Core : [[Luden's Echo]] → [[Rabadon's Deathcap]] → [[Stormsurge]] | 4 | 2% | 0% |
-| Core : [[Luden's Echo]] → [[Zhonya's Hourglass]] → [[Stormsurge]] | 4 | 2% | 0% |
-| Bottes : [[Sorcerer's Shoes]] | 83 | 46% | 46% |
-| Bottes : [[Ionian Boots of Lucidity]] | 59 | 33% | 44% |
-| Bottes : [[Boots of Swiftness]] | 10 | 6% | 70% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 98 | 54% | 47% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 27 | 15% | 44% |
-| Sorts : [[Flash]] + [[Heal]] | 132 | 73% | 42% |
-| Sorts : [[Flash]] + [[Ignite]] | 29 | 16% | 41% |
-| Compétences : E>Q>W (EQWEEREQEQRQQW) | 134 | 74% | 47% |
-| Compétences : E>W>Q (EQWEEREWEWRWWQQR) | 20 | 11% | 50% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 49 | 27% | 39% |
-| Runes : [[Dark Harvest]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 21 | 12% | 52% |
+| 1er objet : [[Luden's Echo]] | 1851 | 66% | 49% |
+| 1er objet : [[Malignance]] | 639 | 23% | 50% |
+| 1er objet : [[Stormsurge]] | 80 | 3% | 54% |
+| Core : [[Luden's Echo]] → [[Shadowflame]] → [[Stormsurge]] | 165 | 6% | 44% |
+| Core : [[Luden's Echo]] → [[Zhonya's Hourglass]] → [[Stormsurge]] | 125 | 4% | 49% |
+| Core : [[Luden's Echo]] → [[Malignance]] → [[Stormsurge]] | 108 | 4% | 52% |
+| Bottes : [[Sorcerer's Shoes]] | 2062 | 73% | 49% |
+| Bottes : [[Ionian Boots of Lucidity]] | 442 | 16% | 49% |
+| Bottes : [[Boots of Swiftness]] | 56 | 2% | 59% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 1576 | 56% | 50% |
+| Départ : [[Health Potion]] + [[Health Potion]] | 748 | 27% | 49% |
+| Sorts : [[Flash]] + [[Ignite]] | 1250 | 44% | 48% |
+| Sorts : [[Flash]] + [[Heal]] | 1025 | 36% | 48% |
+| Compétences : E>Q>W (EQWEEREQEQRQQW) | 2247 | 80% | 49% |
+| Compétences : Q>E>W (QEWQQRQEQERE) | 216 | 8% | 47% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 1024 | 36% | 48% |
+| Runes : [[Dark Harvest]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 510 | 18% | 52% |
 
-**Objets les plus achetés** : [[Luden's Echo]] 52% (44% V) · [[Stormsurge]] 38% (38% V) · [[Malignance]] 20% (56% V) · [[Shurelya's Battlesong]] 19% (51% V) · [[Shadowflame]] 15% (56% V) · [[Zhonya's Hourglass]] 9% (41% V) · [[Rabadon's Deathcap]] 8% (43% V) · [[Imperial Mandate]] 7% (38% V) · [[Mikael's Blessing]] 7% (54% V) · [[Horizon Focus]] 4% (50% V) · [[Banshee's Veil]] 3% (40% V) · [[Staff of Flowing Water]] 2% (75% V)
+**Objets les plus achetés** : [[Luden's Echo]] 70% (48% V) · [[Stormsurge]] 47% (50% V) · [[Malignance]] 35% (51% V) · [[Shadowflame]] 26% (49% V) · [[Zhonya's Hourglass]] 17% (50% V) · [[Rabadon's Deathcap]] 7% (53% V) · [[Morellonomicon]] 6% (43% V) · [[Imperial Mandate]] 3% (47% V) · [[Shurelya's Battlesong]] 3% (50% V) · [[Void Staff]] 3% (47% V) · [[Horizon Focus]] 2% (47% V) · [[Banshee's Veil]] 2% (55% V)
 
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Shadowflame]] si ≥ 3 AD ennemis : vs physical damage, 17 parties, 53% V, ×1.5 plus souvent
-
-**Face à (même poste)** : [[Lulu]] 40% (15) · [[Thresh]] 38% (13) · [[Karma]] 33% (12) · [[Nautilus]] 50% (10) · [[Blitzcrank]] 33% (9) · [[Alistar]] 38% (8) · [[Pyke]] 75% (8) · [[Janna]] 57% (7) · [[Taric]] 14% (7) · [[Yuumi]] 67% (6)
+**Face à (même poste)** : [[Thresh]] 54% (176) · [[Nautilus]] 43% (162) · [[Seraphine]] 44% (137) · [[Lulu]] 46% (129) · [[Morgana]] 50% (123) · [[Karma]] 46% (108) · [[Blitzcrank]] 40% (108) · [[Pyke]] 52% (99) · [[Senna]] 45% (84) · [[Leona]] 53% (83)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Karma]] : devant → [[Stormsurge]] (4/6)
-- vs [[Blitzcrank]] : devant → [[Stormsurge]] (3/7)
+- vs [[Thresh]] : devant → [[Stormsurge]] (30/70) · derrière → [[Stormsurge]] (4/11)
+- vs [[Nautilus]] : devant → [[Stormsurge]] (24/54) · derrière → [[Stormsurge]] (4/9)
+- vs [[Seraphine]] : devant → [[Stormsurge]] (20/42) · derrière → [[Stormsurge]] (5/15)
+- vs [[Lulu]] : devant → [[Stormsurge]] (25/50) · derrière → [[Shadowflame]] (3/7)
+- vs [[Morgana]] : devant → [[Stormsurge]] (16/26) · derrière → [[Stormsurge]] (8/17)
+- vs [[Karma]] : devant → [[Stormsurge]] (21/40) · derrière → [[Stormsurge]] (3/8)
+- vs [[Blitzcrank]] : devant → [[Stormsurge]] (21/48)
+- vs [[Pyke]] : devant → [[Stormsurge]] (16/23) · derrière → [[Stormsurge]] (5/14)
+- vs [[Senna]] : devant → [[Stormsurge]] (9/23) · derrière → [[Shadowflame]] (4/16)
+- vs [[Leona]] : devant → [[Stormsurge]] (16/43)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 50 | [[Stormsurge]] 48% · [[Shadowflame]] 18% | [[Rabadon's Deathcap]] 25% · [[Shadowflame]] 21% |
-| À égalité | 68 | [[Stormsurge]] 35% · [[Shadowflame]] 12% | [[Zhonya's Hourglass]] 21% · [[Shadowflame]] 21% |
-| Derrière | 9 | [[Stormsurge]] 33% · [[Malignance]] 22% | [[Zhonya's Hourglass]] 50% · [[Ardent Censer]] 50% |
+| Devant | 883 | [[Stormsurge]] 48% · [[Shadowflame]] 19% | [[Shadowflame]] 27% · [[Zhonya's Hourglass]] 25% |
+| À égalité | 1030 | [[Stormsurge]] 49% · [[Shadowflame]] 16% | [[Shadowflame]] 28% · [[Zhonya's Hourglass]] 23% |
+| Derrière | 324 | [[Stormsurge]] 42% · [[Shadowflame]] 18% | [[Zhonya's Hourglass]] 22% · [[Shadowflame]] 19% |

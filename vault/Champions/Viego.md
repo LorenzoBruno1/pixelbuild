@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 544 apparitions : **9% de dégâts magiques**, soins 457/min, contrôle 0.6 s/min, encaisse 1689/min.
+Mesuré sur 3204 apparitions : **10% de dégâts magiques**, soins 465/min, contrôle 0.6 s/min, encaisse 1767/min.
 Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -94,10 +94,12 @@ Viego teleports to a nearby location and executes an enemy champion on arrival, 
 - Valeurs : `MaxHealthDamage` 12 / 16 / 20 · `SlowDuration` 0.25 · `SlowPercent` 0.99 · `LockoutTime` 1.5 · `KnockbackBonusRange` 100 · `KnockbackSpeed` 1000 · `KnockbackGravity` 15 · `ADRatio` 1.2 · `CritMod` 0.7
 
 ## Builds observés (haut niveau)
-Source : 398 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2157 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Viego Jungle]] : 379 parties · 49% de victoires · 1er objet [[Kraken Slayer]]
-- [[Viego Mid]] : 19 parties · 63% de victoires · 1er objet [[The Collector]] ⚠️ petit échantillon
+- [[Viego Jungle]] : 2054 parties · 51% de victoires · 1er objet [[Kraken Slayer]]
+- [[Viego Mid]] : 57 parties · 49% de victoires · 1er objet [[Kraken Slayer]]
+- [[Viego Top]] : 36 parties · 50% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Viego ADC]] : 10 parties · 30% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

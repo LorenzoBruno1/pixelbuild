@@ -2,52 +2,57 @@
 type: build
 champion: "Elise"
 role: Support
-games: 135
-winrate: 0.489
+games: 304
+winrate: 0.503
 patch: "16.23"
 ---
 # Elise Support
 
 Champion : [[Elise]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**135 parties Maître+ · 49% de victoires · 2% des parties**
+**304 parties Maître+ · 50% de victoires · 1% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Stormsurge]] | 83 | 62% | 52% |
-| 1er objet : [[Hextech Rocketbelt]] | 24 | 18% | 46% |
-| 1er objet : [[Locket of the Iron Solari]] | 8 | 6% | 38% |
-| Core : [[Stormsurge]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 6 | 4% | 83% |
-| Core : [[Stormsurge]] → [[Void Staff]] → [[Shadowflame]] | 4 | 3% | 0% |
-| Core : [[Hextech Rocketbelt]] → [[Locket of the Iron Solari]] → [[Stormsurge]] | 1 | 1% | 100% |
-| Bottes : [[Sorcerer's Shoes]] | 91 | 67% | 52% |
-| Bottes : [[Ionian Boots of Lucidity]] | 30 | 22% | 47% |
-| Bottes : [[Boots of Swiftness]] | 8 | 6% | 50% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Oracle Lens]] | 58 | 43% | 53% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 34 | 25% | 44% |
-| Sorts : [[Flash]] + [[Ignite]] | 116 | 86% | 49% |
-| Sorts : [[Flash]] + [[Heal]] | 17 | 13% | 47% |
-| Compétences : Q>W>E (EQWQQRQWQWR) | 65 | 48% | 48% |
-| Compétences : Q>E>W (EQWQQRQEQEREE) | 27 | 20% | 59% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Deep Ward]] · [[Relentless Hunter]] / [[Coup de Grace]] · [[Triumph]] · Adaptive Force, Adaptive Force, Health | 24 | 18% | 50% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Deep Ward]] · [[Relentless Hunter]] / [[Triumph]] · [[Coup de Grace]] · Adaptive Force, Adaptive Force, Health | 11 | 8% | 55% |
+| 1er objet : [[Stormsurge]] | 211 | 69% | 51% |
+| 1er objet : [[Hextech Rocketbelt]] | 41 | 14% | 49% |
+| 1er objet : [[Locket of the Iron Solari]] | 13 | 4% | 54% |
+| Core : [[Stormsurge]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 19 | 6% | 53% |
+| Core : [[Stormsurge]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 9 | 3% | 67% |
+| Core : [[Stormsurge]] → [[Void Staff]] → [[Shadowflame]] | 7 | 2% | 29% |
+| Bottes : [[Sorcerer's Shoes]] | 226 | 74% | 53% |
+| Bottes : [[Ionian Boots of Lucidity]] | 45 | 15% | 51% |
+| Bottes : [[Boots of Swiftness]] | 14 | 5% | 36% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Oracle Lens]] | 98 | 32% | 54% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 80 | 26% | 52% |
+| Sorts : [[Flash]] + [[Ignite]] | 272 | 90% | 52% |
+| Sorts : [[Flash]] + [[Heal]] | 21 | 7% | 48% |
+| Compétences : Q>W>E (EQWQQRQWQWR) | 193 | 64% | 51% |
+| Compétences : Q>E>W (EQWQQRQEQEREEW) | 40 | 13% | 52% |
+| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Deep Ward]] · [[Relentless Hunter]] / [[Coup de Grace]] · [[Triumph]] · Adaptive Force, Adaptive Force, Health | 61 | 20% | 56% |
+| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Nimbus Cloak]] · [[Waterwalking]] · Attack Speed, Adaptive Force, Health Scaling | 25 | 8% | 56% |
 
-**Objets les plus achetés** : [[Stormsurge]] 63% (53% V) · [[Shadowflame]] 38% (56% V) · [[Hextech Rocketbelt]] 21% (46% V) · [[Zhonya's Hourglass]] 14% (58% V) · [[Locket of the Iron Solari]] 11% (40% V) · [[Imperial Mandate]] 5% (43% V) · [[Knight's Vow]] 5% (57% V) · [[Bandlepipes]] 4% (50% V) · [[Protoplasm Harness]] 4% (60% V) · [[Void Staff]] 3% (0% V) · [[Mikael's Blessing]] 2% (33% V) · [[Cryptbloom]] 2% (50% V)
+**Objets les plus achetés** : [[Stormsurge]] 72% (52% V) · [[Shadowflame]] 43% (50% V) · [[Zhonya's Hourglass]] 19% (59% V) · [[Hextech Rocketbelt]] 18% (48% V) · [[Locket of the Iron Solari]] 7% (50% V) · [[Imperial Mandate]] 6% (53% V) · [[Rabadon's Deathcap]] 5% (57% V) · [[Knight's Vow]] 4% (46% V) · [[Bandlepipes]] 3% (60% V) · [[Protoplasm Harness]] 3% (56% V) · [[Void Staff]] 3% (38% V) · [[Morellonomicon]] 2% (43% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Locket of the Iron Solari]] si ≥ 2 assassins ennemis : vs burst, 13 parties, 38% V, ×6.8 plus souvent, **acheté en 1er**
-- [[Zhonya's Hourglass]] si ≥ 2 healers ennemis : Anti-heal, 8 parties, 75% V, ×1.7 plus souvent
-- [[Ionian Boots of Lucidity]] si ≥ 3 AD ennemis : vs physical damage, 20 parties, 45% V
-- [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 17 parties, 41% V
+- [[Ionian Boots of Lucidity]] si ≥ 3 AD ennemis : vs physical damage, 27 parties, 48% V
 
-**Face à (même poste)** : [[Alistar]] 46% (13) · [[Bard]] 82% (11) · [[Karma]] 64% (11) · [[Lulu]] 36% (11) · [[Pyke]] 29% (7) · [[Nami]] 43% (7) · [[Nautilus]] 43% (7) · [[Janna]] 50% (6) · [[Braum]] 20% (5) · [[Rell]] 40% (5)
+**Face à (même poste)** : [[Thresh]] 31% (26) · [[Alistar]] 53% (19) · [[Lulu]] 42% (19) · [[Nautilus]] 47% (17) · [[Karma]] 59% (17) · [[Bard]] 79% (14) · [[Blitzcrank]] 43% (14) · [[Nami]] 62% (13) · [[Pyke]] 58% (12) · [[Janna]] 33% (9)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Alistar]] : devant → [[Shadowflame]] (4/6)
+- vs [[Thresh]] : devant → [[Shadowflame]] (10/11)
+- vs [[Alistar]] : devant → [[Shadowflame]] (5/7)
+- vs [[Lulu]] : devant → [[Shadowflame]] (4/8)
+- vs [[Karma]] : devant → [[Shadowflame]] (3/6)
+- vs [[Bard]] : devant → [[Shadowflame]] (4/5)
+- vs [[Blitzcrank]] : devant → [[Shadowflame]] (5/7)
+- vs [[Nami]] : devant → [[Shadowflame]] (3/5)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 45 | [[Shadowflame]] 73% · [[Zhonya's Hourglass]] 9% | [[Zhonya's Hourglass]] 36% · [[Void Staff]] 21% |
-| À égalité | 38 | [[Shadowflame]] 37% · [[Zhonya's Hourglass]] 18% | [[Locket of the Iron Solari]] 25% · [[Void Staff]] 12% |
-| Derrière | 5 | [[Locket of the Iron Solari]] 40% · [[Shadowflame]] 40% | [[Knight's Vow]] 100% |
+| Devant | 119 | [[Shadowflame]] 64% · [[Zhonya's Hourglass]] 13% | [[Zhonya's Hourglass]] 39% · [[Rabadon's Deathcap]] 15% |
+| À égalité | 86 | [[Shadowflame]] 48% · [[Zhonya's Hourglass]] 14% | [[Zhonya's Hourglass]] 19% · [[Rabadon's Deathcap]] 14% |
+| Derrière | 12 | [[Shadowflame]] 42% · [[Zhonya's Hourglass]] 25% | [[Shadowflame]] 17% · [[Liandry's Torment]] 17% |
+- [[Shadowflame]] en 2e objet : 64% quand devant, 42% quand derrière → plutôt **devant**
+- [[Zhonya's Hourglass]] en 2e objet : 13% quand devant, 25% quand derrière → plutôt **derrière**

@@ -22,20 +22,21 @@ For each 1000 max Health, gain 3% increased size, up to 30%.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Cho'Gath Jungle]] : acheté dans 67% des parties (195), 46% de victoires
-- [[Dr. Mundo Top]] : acheté dans 90% des parties (189), 53% de victoires
-- [[Tahm Kench Support]] : acheté dans 79% des parties (138), 47% de victoires
-- [[Skarner Jungle]] : acheté dans 87% des parties (85), 51% de victoires
-- [[Dr. Mundo Jungle]] : acheté dans 100% des parties (73), 51% de victoires
-- [[Sejuani Jungle]] : acheté dans 64% des parties (72), 61% de victoires
-- [[Cho'Gath Top]] : acheté dans 43% des parties (63), 51% de victoires
-- [[Sion Top]] : acheté dans 19% des parties (44), 36% de victoires
-- [[Tahm Kench Top]] : acheté dans 87% des parties (39), 51% de victoires
-- [[Sion Mid]] : acheté dans 37% des parties (21), 48% de victoires
-- [[Tahm Kench ADC]] : acheté dans 100% des parties (17), 65% de victoires
-- [[Sion Jungle]] : acheté dans 52% des parties (14), 43% de victoires
+- [[Cho'Gath Jungle]] : acheté dans 78% des parties (1324), 52% de victoires
+- [[Dr. Mundo Top]] : acheté dans 91% des parties (861), 53% de victoires
+- [[Tahm Kench Support]] : acheté dans 80% des parties (685), 50% de victoires
+- [[Cho'Gath Top]] : acheté dans 62% des parties (602), 49% de victoires
+- [[Sejuani Jungle]] : acheté dans 67% des parties (586), 52% de victoires
+- [[Skarner Jungle]] : acheté dans 83% des parties (534), 52% de victoires
+- [[Tahm Kench Top]] : acheté dans 85% des parties (450), 45% de victoires
+- [[Sion Top]] : acheté dans 35% des parties (315), 45% de victoires
+- [[Dr. Mundo Jungle]] : acheté dans 97% des parties (205), 51% de victoires
+- [[Shen Top]] : acheté dans 16% des parties (132), 48% de victoires
+- [[Nautilus Support]] : acheté dans 3% des parties (109), 50% de victoires
+- [[Shen Support]] : acheté dans 34% des parties (94), 56% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Sion Top]] si ≥ 2 tanks (24 parties)
-- [[Sion Top]] si ≥ 2 healers (20 parties)
-- [[Sion Mid]] si ≥ 2 healers (9 parties)
+- [[Tahm Kench Mid]] si ≥ 2 tanks (8 parties)
+- [[Sion Top]] si ≥ 3 heavy CC (30 parties)
+- [[Sion Support]] si ≥ 2 tanks (21 parties)
+- [[Sejuani Support]] si ≥ 2 assassins (9 parties)

@@ -19,18 +19,18 @@ Convert excess healing from your Lifesteal to a Shield.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Miss Fortune ADC]] : acheté dans 67% des parties (201), 49% de victoires
-- [[Draven ADC]] : acheté dans 59% des parties (140), 44% de victoires
-- [[Kai'Sa ADC]] : acheté dans 3% des parties (46), 72% de victoires
-- [[Zeri ADC]] : acheté dans 5% des parties (27), 63% de victoires
-- [[Yunara ADC]] : acheté dans 3% des parties (27), 56% de victoires
-- [[Tristana ADC]] : acheté dans 6% des parties (25), 48% de victoires
-- [[Samira ADC]] : acheté dans 13% des parties (23), 65% de victoires
-- [[Caitlyn ADC]] : acheté dans 4% des parties (22), 50% de victoires
-- [[Aphelios ADC]] : acheté dans 6% des parties (22), 77% de victoires
-- [[Xayah ADC]] : acheté dans 4% des parties (20), 65% de victoires
-- [[Lucian ADC]] : acheté dans 4% des parties (18), 39% de victoires
-- [[Corki ADC]] : acheté dans 3% des parties (17), 47% de victoires
+- [[Miss Fortune ADC]] : acheté dans 55% des parties (1790), 54% de victoires
+- [[Draven ADC]] : acheté dans 65% des parties (765), 54% de victoires
+- [[Caitlyn ADC]] : acheté dans 9% des parties (452), 53% de victoires
+- [[Tristana ADC]] : acheté dans 12% des parties (294), 59% de victoires
+- [[Jinx ADC]] : acheté dans 7% des parties (253), 59% de victoires
+- [[Samira ADC]] : acheté dans 19% des parties (229), 65% de victoires
+- [[Jhin ADC]] : acheté dans 3% des parties (192), 52% de victoires
+- [[Yunara ADC]] : acheté dans 5% des parties (179), 66% de victoires
+- [[Xayah ADC]] : acheté dans 8% des parties (174), 59% de victoires
+- [[Lucian ADC]] : acheté dans 6% des parties (170), 54% de victoires
+- [[Sivir ADC]] : acheté dans 11% des parties (170), 58% de victoires
+- [[Graves Jungle]] : acheté dans 6% des parties (168), 57% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Samira ADC]] si ≥ 3 AD (16 parties)
+-

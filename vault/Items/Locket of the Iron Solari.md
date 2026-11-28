@@ -21,21 +21,21 @@ Grant nearby allies a 290 - 360 Shield that decays over 2.5 seconds.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Nautilus Support]] : acheté dans 80% des parties (769), 49% de victoires
-- [[Thresh Support]] : acheté dans 80% des parties (592), 53% de victoires
-- [[Leona Support]] : acheté dans 76% des parties (360), 49% de victoires
-- [[Alistar Support]] : acheté dans 41% des parties (347), 57% de victoires
-- [[Bard Support]] : acheté dans 64% des parties (308), 56% de victoires
-- [[Blitzcrank Support]] : acheté dans 66% des parties (284), 51% de victoires
-- [[Rell Support]] : acheté dans 51% des parties (263), 56% de victoires
-- [[Braum Support]] : acheté dans 78% des parties (223), 52% de victoires
-- [[Rakan Support]] : acheté dans 43% des parties (190), 52% de victoires
-- [[Renata Glasc Support]] : acheté dans 57% des parties (123), 45% de victoires
-- [[Taric Support]] : acheté dans 56% des parties (106), 47% de victoires
-- [[Poppy Support]] : acheté dans 55% des parties (96), 55% de victoires
+- [[Thresh Support]] : acheté dans 85% des parties (3395), 51% de victoires
+- [[Nautilus Support]] : acheté dans 81% des parties (3160), 51% de victoires
+- [[Leona Support]] : acheté dans 79% des parties (1877), 54% de victoires
+- [[Blitzcrank Support]] : acheté dans 70% des parties (1562), 52% de victoires
+- [[Alistar Support]] : acheté dans 54% des parties (1311), 54% de victoires
+- [[Braum Support]] : acheté dans 78% des parties (1006), 50% de victoires
+- [[Bard Support]] : acheté dans 62% des parties (887), 51% de victoires
+- [[Rell Support]] : acheté dans 55% des parties (799), 55% de victoires
+- [[Rakan Support]] : acheté dans 52% des parties (782), 52% de victoires
+- [[Taric Support]] : acheté dans 69% des parties (669), 52% de victoires
+- [[Renata Glasc Support]] : acheté dans 63% des parties (640), 52% de victoires
+- [[Maokai Support]] : acheté dans 63% des parties (438), 53% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Shen Support]] si ≥ 3 AP (15 parties)
-- [[Tahm Kench Support]] si ≥ 3 AP (9 parties)
-- [[Elise Support]] si ≥ 2 assassins (13 parties)
-- [[Taric Support]] si ≥ 3 heavy CC (12 parties)
+- [[Zac Support]] si ≥ 3 AP (11 parties)
+- [[Shen Support]] si ≥ 3 heavy CC (10 parties)
+- [[Sejuani Support]] si ≥ 3 AP (12 parties)
+- [[Gragas Support]] si ≥ 2 tanks (15 parties)

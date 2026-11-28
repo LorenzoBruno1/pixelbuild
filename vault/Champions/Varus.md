@@ -4,7 +4,7 @@ id: Varus
 key: 110
 patch: "16.23.1"
 classes: [Marksman, Mage]
-profile: [AD]
+profile: []
 resource: Mana
 attack: 7
 defense: 3
@@ -16,8 +16,8 @@ difficulty: 2
 Classes : [[Classe Marksman]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 342 apparitions : **39% de dégâts magiques**, soins 144/min, contrôle 0.9 s/min, encaisse 1153/min.
-Profils : [[Profil AD]]
+Mesuré sur 2115 apparitions : **41% de dégâts magiques**, soins 144/min, contrôle 0.9 s/min, encaisse 1200/min.
+Profils : -
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -103,10 +103,12 @@ The corruption spreads from its target to uninfected enemy champions. If it reac
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `RootDuration` 2 · `VarusRTargetAcquisitionRange` 650 · `PassiveStacksAdded` 3 · `TimeBetweenStackAddition` 0.5 · `VarusRTargetLeashRange` 600 · `VarusRLeashTimer` 1.75 · `VarusWDebuffDuration` 6 · `VarusWMaxStacks` 3 · `PassiveStacks` 3
 
 ## Builds observés (haut niveau)
-Source : 244 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1430 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Varus ADC]] : 202 parties · 53% de victoires · 1er objet [[Statikk Shiv]]
-- [[Varus Top]] : 42 parties · 60% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Varus ADC]] : 1142 parties · 51% de victoires · 1er objet [[Statikk Shiv]]
+- [[Varus Top]] : 193 parties · 48% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Varus Mid]] : 73 parties · 42% de victoires · 1er objet [[Statikk Shiv]]
+- [[Varus Support]] : 22 parties · 55% de victoires · 1er objet [[Malignance]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

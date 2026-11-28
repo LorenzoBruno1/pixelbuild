@@ -2,51 +2,52 @@
 type: build
 champion: "Fiddlesticks"
 role: Jungle
-games: 132
-winrate: 0.545
+games: 630
+winrate: 0.492
 patch: "16.23"
 ---
 # Fiddlesticks Jungle
 
 Champion : [[Fiddlesticks]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
-**132 parties Maître+ · 55% de victoires · 2% des parties**
+**630 parties Maître+ · 49% de victoires · 2% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Hextech Rocketbelt]] | 63 | 48% | 54% |
-| 1er objet : [[Malignance]] | 23 | 17% | 48% |
-| 1er objet : [[Stormsurge]] | 21 | 16% | 48% |
-| Core : [[Hextech Rocketbelt]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 11 | 8% | 73% |
-| Core : [[Stormsurge]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 7 | 5% | 57% |
-| Core : [[Hextech Rocketbelt]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 7 | 5% | 43% |
-| Bottes : [[Sorcerer's Shoes]] | 125 | 95% | 54% |
-| Bottes : [[Ionian Boots of Lucidity]] | 4 | 3% | 50% |
-| Départ : [[Gustwalker Hatchling]] | 93 | 70% | 57% |
-| Départ : [[Scorchclaw Pup]] | 26 | 20% | 58% |
-| Sorts : [[Flash]] + [[Smite]] | 132 | 100% | 55% |
-| Compétences : W>Q>E (WEWQWRWQWQRQQEEREE) | 127 | 96% | 54% |
-| Compétences : W>E>Q (WEWQWRWEWEREEQQR) | 4 | 3% | 75% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Axiom Arcanist]] · [[Absolute Focus]] · Adaptive Force, Adaptive Force, Health | 26 | 20% | 62% |
-| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Axiom Arcanist]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 22 | 17% | 50% |
+| 1er objet : [[Malignance]] | 283 | 45% | 46% |
+| 1er objet : [[Hextech Rocketbelt]] | 217 | 34% | 47% |
+| 1er objet : [[Liandry's Torment]] | 65 | 10% | 63% |
+| Core : [[Malignance]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 48 | 8% | 46% |
+| Core : [[Malignance]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 42 | 7% | 45% |
+| Core : [[Hextech Rocketbelt]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 26 | 4% | 62% |
+| Bottes : [[Sorcerer's Shoes]] | 559 | 89% | 50% |
+| Bottes : [[Ionian Boots of Lucidity]] | 36 | 6% | 44% |
+| Bottes : [[Mercury's Treads]] | 7 | 1% | 14% |
+| Départ : [[Gustwalker Hatchling]] | 317 | 50% | 50% |
+| Départ : [[Scorchclaw Pup]] | 115 | 18% | 56% |
+| Sorts : [[Flash]] + [[Smite]] | 621 | 99% | 49% |
+| Sorts : [[Smite]] + [[Ignite]] | 6 | 1% | 33% |
+| Compétences : W>Q>E (WEWQWRWQWQRQQEEREE) | 550 | 87% | 50% |
+| Compétences : W>E>Q (WEQWWRWEWEREEQQ) | 69 | 11% | 45% |
+| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Axiom Arcanist]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 151 | 24% | 50% |
+| Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Cosmic Insight]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 66 | 10% | 52% |
 
-**Objets les plus achetés** : [[Zhonya's Hourglass]] 54% (59% V) · [[Hextech Rocketbelt]] 53% (57% V) · [[Shadowflame]] 43% (61% V) · [[Malignance]] 24% (41% V) · [[Liandry's Torment]] 20% (59% V) · [[Stormsurge]] 18% (50% V) · [[Void Staff]] 17% (68% V) · [[Banshee's Veil]] 9% (67% V) · [[Rabadon's Deathcap]] 6% (75% V) · [[Cryptbloom]] 4% (83% V) · [[Abyssal Mask]] 3% (75% V) · [[Frozen Heart]] 2% (67% V)
+**Objets les plus achetés** : [[Zhonya's Hourglass]] 54% (49% V) · [[Malignance]] 53% (46% V) · [[Hextech Rocketbelt]] 42% (49% V) · [[Shadowflame]] 39% (56% V) · [[Liandry's Torment]] 32% (50% V) · [[Rabadon's Deathcap]] 12% (62% V) · [[Void Staff]] 11% (55% V) · [[Stormsurge]] 8% (51% V) · [[Banshee's Veil]] 7% (65% V) · [[Bloodletter's Curse]] 5% (60% V) · [[Blackfire Torch]] 3% (60% V) · [[Rylai's Crystal Scepter]] 3% (42% V)
 
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Liandry's Torment]] si ≥ 2 healers ennemis : Anti-heal, 18 parties, 78% V, ×3.5 plus souvent, **acheté en 1er**
-- [[Void Staff]] si ≥ 2 assassins ennemis : vs burst, 15 parties, 73% V, ×2.3 plus souvent
-- [[Malignance]] si ≥ 3 AP ennemis : vs magic damage, 18 parties, 39% V, ×1.9 plus souvent, **acheté en 1er**
-- [[Stormsurge]] si ≥ 2 assassins ennemis : vs burst, 15 parties, 53% V, ×1.8 plus souvent, **acheté en 1er**
+**Face à (même poste)** : [[Lee Sin]] 44% (43) · [[Kayn]] 59% (34) · [[Jarvan IV]] 72% (25) · [[Master Yi]] 42% (24) · [[Cho'Gath]] 32% (22) · [[Shaco]] 62% (21) · [[Graves]] 45% (20) · [[Qiyana]] 32% (19) · [[Viego]] 47% (19) · [[Nocturne]] 33% (18)
 
-**Face à (même poste)** : [[Graves]] 38% (8) · [[Jarvan IV]] 75% (8) · [[Lee Sin]] 75% (8) · [[Viego]] 43% (7) · [[Kayn]] 83% (6) · [[Zyra]] 50% (6) · [[Kha'Zix]] 50% (6) · [[Qiyana]] 40% (5) · [[Zac]] 40% (5) · [[Hecarim]] 80% (5)
+**2e objet selon la lane, par matchup** :
+- vs [[Lee Sin]] : derrière → [[Zhonya's Hourglass]] (6/18)
+- vs [[Kayn]] : devant → [[Shadowflame]] (4/11)
+- vs [[Jarvan IV]] : derrière → [[Zhonya's Hourglass]] (4/7)
+- vs [[Master Yi]] : derrière → [[Zhonya's Hourglass]] (3/11)
+- vs [[Qiyana]] : derrière → [[Zhonya's Hourglass]] (4/9)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 18 | [[Zhonya's Hourglass]] 33% · [[Shadowflame]] 17% | [[Shadowflame]] 36% · [[Liandry's Torment]] 21% |
-| À égalité | 63 | [[Zhonya's Hourglass]] 41% · [[Shadowflame]] 30% | [[Shadowflame]] 35% · [[Zhonya's Hourglass]] 32% |
-| Derrière | 33 | [[Zhonya's Hourglass]] 52% · [[Shadowflame]] 21% | [[Zhonya's Hourglass]] 35% · [[Shadowflame]] 20% |
-- [[Zhonya's Hourglass]] en 2e objet : 33% quand devant, 52% quand derrière → plutôt **derrière**
-- [[Shadowflame]] en 3e objet : 36% quand devant, 20% quand derrière → plutôt **devant**
-- [[Zhonya's Hourglass]] en 3e objet : 21% quand devant, 35% quand derrière → plutôt **derrière**
-- [[Liandry's Torment]] en 3e objet : 21% quand devant, 10% quand derrière → plutôt **devant**
+| Devant | 101 | [[Zhonya's Hourglass]] 31% · [[Shadowflame]] 20% | [[Shadowflame]] 30% · [[Zhonya's Hourglass]] 29% |
+| À égalité | 281 | [[Zhonya's Hourglass]] 30% · [[Shadowflame]] 21% | [[Zhonya's Hourglass]] 30% · [[Shadowflame]] 30% |
+| Derrière | 166 | [[Zhonya's Hourglass]] 38% · [[Shadowflame]] 20% | [[Zhonya's Hourglass]] 39% · [[Shadowflame]] 18% |
+- [[Shadowflame]] en 3e objet : 30% quand devant, 18% quand derrière → plutôt **devant**
+- [[Zhonya's Hourglass]] en 3e objet : 29% quand devant, 39% quand derrière → plutôt **derrière**

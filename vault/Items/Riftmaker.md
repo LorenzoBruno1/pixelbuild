@@ -23,23 +23,22 @@ Gain 2% of your bonus Health as Ability Power.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Sylas Jungle]] : acheté dans 65% des parties (221), 57% de victoires
-- [[Sylas Mid]] : acheté dans 45% des parties (202), 48% de victoires
-- [[Mordekaiser Top]] : acheté dans 67% des parties (151), 55% de victoires
-- [[Lillia Jungle]] : acheté dans 65% des parties (151), 46% de victoires
-- [[Diana Jungle]] : acheté dans 58% des parties (96), 52% de victoires
-- [[Gwen Top]] : acheté dans 38% des parties (61), 48% de victoires
-- [[Jax Top]] : acheté dans 13% des parties (54), 65% de victoires
-- [[Sylas Top]] : acheté dans 61% des parties (50), 48% de victoires
-- [[Cho'Gath Jungle]] : acheté dans 16% des parties (46), 56% de victoires
-- [[Cho'Gath Top]] : acheté dans 28% des parties (41), 42% de victoires
-- [[Vladimir Top]] : acheté dans 37% des parties (30), 60% de victoires
-- [[Kennen Top]] : acheté dans 13% des parties (29), 59% de victoires
+- [[Mordekaiser Top]] : acheté dans 68% des parties (1206), 55% de victoires
+- [[Sylas Mid]] : acheté dans 45% des parties (1006), 49% de victoires
+- [[Sylas Jungle]] : acheté dans 60% des parties (977), 54% de victoires
+- [[Lillia Jungle]] : acheté dans 65% des parties (782), 53% de victoires
+- [[Diana Jungle]] : acheté dans 44% des parties (413), 54% de victoires
+- [[Gwen Top]] : acheté dans 49% des parties (400), 50% de victoires
+- [[Vladimir Mid]] : acheté dans 21% des parties (249), 53% de victoires
+- [[Jax Top]] : acheté dans 10% des parties (221), 58% de victoires
+- [[Sylas Top]] : acheté dans 56% des parties (216), 46% de victoires
+- [[Cho'Gath Jungle]] : acheté dans 12% des parties (208), 62% de victoires
+- [[Cho'Gath Top]] : acheté dans 19% des parties (183), 49% de victoires
+- [[Singed Top]] : acheté dans 16% des parties (145), 59% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Vladimir Top]] si ≥ 2 tanks (16 parties)
-- [[Vladimir Top]] si ≥ 2 healers (9 parties)
-- [[Cho'Gath Top]] si ≥ 3 AP (25 parties)
-- [[Kennen Top]] si ≥ 2 tanks (22 parties)
-- [[Kennen Top]] si ≥ 3 AP (18 parties)
-- [[Jax Top]] si ≥ 2 tanks (35 parties)
+- [[Zac Top]] si ≥ 3 AD (11 parties)
+- [[Singed Mid]] si ≥ 2 assassins (8 parties)
+- [[Singed Mid]] si ≥ 3 AD (8 parties)
+- [[Varus Top]] si ≥ 3 AP (18 parties)
+- [[Gwen Jungle]] si ≥ 3 heavy CC (9 parties)

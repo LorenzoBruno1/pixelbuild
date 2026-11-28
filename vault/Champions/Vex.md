@@ -16,7 +16,7 @@ difficulty: 0
 Classes : [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 207 apparitions : **93% de dégâts magiques**, soins 91/min, contrôle 1.1 s/min, encaisse 1175/min.
+Mesuré sur 1634 apparitions : **94% de dégâts magiques**, soins 97/min, contrôle 1.1 s/min, encaisse 1227/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -108,11 +108,12 @@ If the marked champion dies within {{ spell.vexr:takedownwindow }} seconds of ta
 - Valeurs : `BaseDamage` 75 / 125 / 175 · `RecastDamage` 150 / 250 / 350 · `R2Duration` 4 · `TakedownWindow` 8 · `ResetWindow` 12
 
 ## Builds observés (haut niveau)
-Source : 161 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1175 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Vex Mid]] : 138 parties · 44% de victoires · 1er objet [[Luden's Echo]]
-- [[Vex Top]] : 13 parties · 54% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
-- [[Vex Support]] : 10 parties · 40% de victoires · 1er objet [[Stormsurge]] ⚠️ petit échantillon
+- [[Vex Mid]] : 1041 parties · 52% de victoires · 1er objet [[Luden's Echo]]
+- [[Vex Top]] : 62 parties · 52% de victoires · 1er objet [[Luden's Echo]]
+- [[Vex Support]] : 59 parties · 52% de victoires · 1er objet [[Luden's Echo]]
+- [[Vex ADC]] : 13 parties · 77% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

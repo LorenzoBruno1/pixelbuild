@@ -2,56 +2,54 @@
 type: build
 champion: "Ivern"
 role: Jungle
-games: 174
-winrate: 0.546
+games: 809
+winrate: 0.549
 patch: "16.23"
 ---
 # Ivern Jungle
 
 Champion : [[Ivern]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
-**174 parties Maître+ · 55% de victoires · 3% des parties**
+**809 parties Maître+ · 55% de victoires · 2% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Malignance]] | 43 | 25% | 51% |
-| 1er objet : [[Redemption]] | 38 | 22% | 58% |
-| 1er objet : [[Moonstone Renewer]] | 35 | 20% | 43% |
-| Core : [[Redemption]] → [[Ardent Censer]] → [[Moonstone Renewer]] | 8 | 5% | 75% |
-| Core : [[Redemption]] → [[Staff of Flowing Water]] → [[Moonstone Renewer]] | 4 | 2% | 50% |
-| Core : [[Redemption]] → [[Moonstone Renewer]] → [[Dawncore]] | 4 | 2% | 50% |
-| Bottes : [[Ionian Boots of Lucidity]] | 168 | 97% | 55% |
-| Bottes : [[Boots of Swiftness]] | 2 | 1% | 100% |
-| Bottes : [[Mercury's Treads]] | 2 | 1% | 0% |
-| Départ : [[Gustwalker Hatchling]] | 50 | 29% | 50% |
-| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 33 | 19% | 48% |
-| Sorts : [[Flash]] + [[Smite]] | 170 | 98% | 55% |
-| Sorts : [[Ghost]] + [[Smite]] | 2 | 1% | 50% |
-| Compétences : E>Q>W (QEWEEREQEQRQQW) | 165 | 95% | 54% |
-| Compétences : E>W>Q (QEWEEREWEWRWWQ) | 7 | 4% | 86% |
-| Runes : [[Summon Aery]] · [[Nimbus Cloak]] · [[Transcendence]] · [[Waterwalking]] / [[Cash Back]] · [[Cosmic Insight]] · Ability Haste, Move Speed, Health Scaling | 55 | 32% | 51% |
-| Runes : [[Summon Aery]] · [[Nimbus Cloak]] · [[Transcendence]] · [[Waterwalking]] / [[Cosmic Insight]] · [[Cash Back]] · Ability Haste, Move Speed, Health Scaling | 41 | 24% | 68% |
+| 1er objet : [[Malignance]] | 285 | 35% | 53% |
+| 1er objet : [[Redemption]] | 202 | 25% | 55% |
+| 1er objet : [[Moonstone Renewer]] | 185 | 23% | 58% |
+| Core : [[Moonstone Renewer]] → [[Echoes of Helia]] → [[Dawncore]] | 57 | 7% | 61% |
+| Core : [[Redemption]] → [[Ardent Censer]] → [[Moonstone Renewer]] | 54 | 7% | 67% |
+| Core : [[Malignance]] → [[Shurelya's Battlesong]] → [[Echoes of Helia]] | 31 | 4% | 61% |
+| Bottes : [[Ionian Boots of Lucidity]] | 759 | 94% | 55% |
+| Bottes : [[Boots of Swiftness]] | 21 | 3% | 62% |
+| Bottes : [[Sorcerer's Shoes]] | 15 | 2% | 60% |
+| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 261 | 32% | 56% |
+| Départ : [[Gustwalker Hatchling]] | 224 | 28% | 54% |
+| Sorts : [[Flash]] + [[Smite]] | 799 | 99% | 55% |
+| Sorts : [[Ghost]] + [[Smite]] | 4 | 0% | 50% |
+| Compétences : E>Q>W (QEWEEREQEQRQQW) | 768 | 95% | 55% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWWRW) | 19 | 2% | 53% |
+| Runes : [[Summon Aery]] · [[Nimbus Cloak]] · [[Transcendence]] · [[Waterwalking]] / [[Cash Back]] · [[Cosmic Insight]] · Ability Haste, Move Speed, Health Scaling | 298 | 37% | 55% |
+| Runes : [[Glacial Augment]] · [[Cash Back]] · [[Triple Tonic]] · [[Cosmic Insight]] / [[Font of Life]] · [[Revitalize]] · Ability Haste, Move Speed, Health Scaling | 104 | 13% | 54% |
 
-**Objets les plus achetés** : [[Moonstone Renewer]] 40% (51% V) · [[Malignance]] 32% (49% V) · [[Redemption]] 30% (56% V) · [[Cosmic Drive]] 23% (65% V) · [[Rylai's Crystal Scepter]] 21% (61% V) · [[Liandry's Torment]] 14% (48% V) · [[Staff of Flowing Water]] 13% (44% V) · [[Ardent Censer]] 13% (41% V) · [[Zhonya's Hourglass]] 11% (58% V) · [[Echoes of Helia]] 10% (61% V) · [[Mikael's Blessing]] 10% (50% V) · [[Dawncore]] 9% (67% V)
+**Objets les plus achetés** : [[Moonstone Renewer]] 52% (57% V) · [[Malignance]] 39% (52% V) · [[Redemption]] 34% (55% V) · [[Echoes of Helia]] 30% (59% V) · [[Ardent Censer]] 23% (60% V) · [[Dawncore]] 20% (64% V) · [[Rylai's Crystal Scepter]] 16% (54% V) · [[Staff of Flowing Water]] 16% (55% V) · [[Shurelya's Battlesong]] 14% (59% V) · [[Liandry's Torment]] 9% (55% V) · [[Zhonya's Hourglass]] 7% (55% V) · [[Mikael's Blessing]] 6% (50% V)
 
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Zhonya's Hourglass]] si ≥ 2 healers ennemis : Anti-heal, 9 parties, 67% V, ×2.2 plus souvent
-- [[Cosmic Drive]] si ≥ 2 healers ennemis : Anti-heal, 16 parties, 56% V, ×1.7 plus souvent, **acheté en 1er**
-- [[Rylai's Crystal Scepter]] si ≥ 3 AD ennemis : vs physical damage, 25 parties, 60% V, ×1.6 plus souvent
-
-**Face à (même poste)** : [[Lee Sin]] 75% (24) · [[Jarvan IV]] 67% (15) · [[Talon]] 40% (10) · [[Qiyana]] 30% (10) · [[Hecarim]] 75% (8) · [[Taliyah]] 38% (8) · [[Kha'Zix]] 43% (7) · [[Viego]] 33% (6) · [[Nidalee]] 67% (6) · [[Master Yi]] 80% (5)
+**Face à (même poste)** : [[Lee Sin]] 58% (71) · [[Jarvan IV]] 57% (42) · [[Hecarim]] 58% (33) · [[Kayn]] 64% (33) · [[Qiyana]] 48% (29) · [[Talon]] 52% (29) · [[Viego]] 52% (27) · [[Kha'Zix]] 62% (24) · [[Ekko]] 60% (20) · [[Sylas]] 45% (20)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Lee Sin]] : derrière → [[Rylai's Crystal Scepter]] (4/8)
+- vs [[Lee Sin]] : devant → [[Echoes of Helia]] (6/10) · derrière → [[Rylai's Crystal Scepter]] (7/20)
+- vs [[Jarvan IV]] : derrière → [[Echoes of Helia]] (5/14)
+- vs [[Hecarim]] : derrière → [[Moonstone Renewer]] (6/13)
+- vs [[Kayn]] : derrière → [[Rylai's Crystal Scepter]] (3/10)
+- vs [[Qiyana]] : derrière → [[Echoes of Helia]] (6/15)
+- vs [[Talon]] : derrière → [[Echoes of Helia]] (5/15)
+- vs [[Viego]] : derrière → [[Echoes of Helia]] (3/10)
+- vs [[Kha'Zix]] : derrière → [[Moonstone Renewer]] (3/9)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 13 | [[Liandry's Torment]] 15% · [[Echoes of Helia]] 15% | [[Staff of Flowing Water]] 25% · [[Liandry's Torment]] 25% |
-| À égalité | 78 | [[Moonstone Renewer]] 23% · [[Malignance]] 9% | [[Staff of Flowing Water]] 17% · [[Moonstone Renewer]] 14% |
-| Derrière | 68 | [[Rylai's Crystal Scepter]] 15% · [[Moonstone Renewer]] 12% | [[Shurelya's Battlesong]] 14% · [[Bloodletter's Curse]] 10% |
-- [[Liandry's Torment]] en 3e objet : 25% quand devant, 5% quand derrière → plutôt **devant**
-- [[Staff of Flowing Water]] en 3e objet : 25% quand devant, 7% quand derrière → plutôt **devant**
-- [[Moonstone Renewer]] en 2e objet : 0% quand devant, 12% quand derrière → plutôt **derrière**
-- [[Echoes of Helia]] en 2e objet : 15% quand devant, 4% quand derrière → plutôt **devant**
-- [[Bloodletter's Curse]] en 3e objet : 0% quand devant, 10% quand derrière → plutôt **derrière**
+| Devant | 77 | [[Echoes of Helia]] 34% · [[Moonstone Renewer]] 17% | [[Dawncore]] 17% · [[Ardent Censer]] 16% |
+| À égalité | 379 | [[Moonstone Renewer]] 27% · [[Echoes of Helia]] 27% | [[Dawncore]] 20% · [[Staff of Flowing Water]] 14% |
+| Derrière | 270 | [[Moonstone Renewer]] 22% · [[Echoes of Helia]] 18% | [[Dawncore]] 18% · [[Staff of Flowing Water]] 14% |
+- [[Echoes of Helia]] en 2e objet : 34% quand devant, 18% quand derrière → plutôt **devant**

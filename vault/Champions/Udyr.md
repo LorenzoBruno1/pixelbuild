@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Fighter]] · [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 292 apparitions : **40% de dégâts magiques**, soins 414/min, contrôle 1.1 s/min, encaisse 2519/min.
+Mesuré sur 1322 apparitions : **40% de dégâts magiques**, soins 415/min, contrôle 1.1 s/min, encaisse 2501/min.
 Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -130,10 +130,11 @@ Awaken: Unleash the storm, causing it to follow Udyr's last Attacked enemy, deal
 - Valeurs : `BuffDuration` 4 · `SlowPotency` 0.15 / 0.18 / 0.21 · `SlowDuration` 2 · `StormBaseDamage` 20 / 36 / 52 · `StormAPRatio` 0.00035
 
 ## Builds observés (haut niveau)
-Source : 222 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1060 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Udyr Jungle]] : 172 parties · 45% de victoires · 1er objet [[Spear of Shojin]]
-- [[Udyr Top]] : 50 parties · 54% de victoires · 1er objet [[Frozen Heart]]
+- [[Udyr Jungle]] : 878 parties · 50% de victoires · 1er objet [[Spear of Shojin]]
+- [[Udyr Top]] : 161 parties · 48% de victoires · 1er objet [[Liandry's Torment]]
+- [[Udyr Mid]] : 21 parties · 43% de victoires · 1er objet [[Malignance]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

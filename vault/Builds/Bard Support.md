@@ -2,57 +2,57 @@
 type: build
 champion: "Bard"
 role: Support
-games: 483
-winrate: 0.518
+games: 1426
+winrate: 0.502
 patch: "16.23"
 ---
 # Bard Support
 
 Champion : [[Bard]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**483 parties Maître+ · 52% de victoires · 7% des parties**
+**1426 parties Maître+ · 50% de victoires · 4% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Locket of the Iron Solari]] | 206 | 43% | 59% |
-| 1er objet : [[Dead Man's Plate]] | 168 | 35% | 49% |
-| 1er objet : [[Mikael's Blessing]] | 39 | 8% | 38% |
-| Core : [[Locket of the Iron Solari]] → [[Knight's Vow]] → [[Mikael's Blessing]] | 11 | 2% | 82% |
-| Core : [[Dead Man's Plate]] → [[Locket of the Iron Solari]] → [[Mikael's Blessing]] | 8 | 2% | 88% |
-| Core : [[Locket of the Iron Solari]] → [[Bandlepipes]] → [[Knight's Vow]] | 7 | 1% | 71% |
-| Bottes : [[Boots of Swiftness]] | 262 | 54% | 53% |
-| Bottes : [[Mercury's Treads]] | 65 | 14% | 54% |
-| Bottes : [[Ionian Boots of Lucidity]] | 56 | 12% | 52% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 221 | 46% | 53% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Oracle Lens]] | 121 | 25% | 60% |
-| Sorts : [[Flash]] + [[Heal]] | 286 | 59% | 52% |
-| Sorts : [[Flash]] + [[Ignite]] | 175 | 36% | 51% |
-| Compétences : Q>W>E (QWEQQRQWQWRW) | 419 | 87% | 52% |
-| Compétences : Q>E>W (QWEQQRQEQE) | 19 | 4% | 74% |
-| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Deep Ward]] · [[Relentless Hunter]] / [[Magical Footwear]] · [[Cosmic Insight]] · Attack Speed, Move Speed, Health | 67 | 14% | 45% |
-| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Deep Ward]] · [[Relentless Hunter]] / [[Celerity]] · [[Scorch]] · Attack Speed, Adaptive Force, Health | 48 | 10% | 50% |
+| 1er objet : [[Locket of the Iron Solari]] | 572 | 40% | 52% |
+| 1er objet : [[Dead Man's Plate]] | 531 | 37% | 51% |
+| 1er objet : [[Mikael's Blessing]] | 91 | 6% | 41% |
+| Core : [[Dead Man's Plate]] → [[Locket of the Iron Solari]] → [[Mikael's Blessing]] | 29 | 2% | 66% |
+| Core : [[Dead Man's Plate]] → [[Bandlepipes]] → [[Locket of the Iron Solari]] | 28 | 2% | 39% |
+| Core : [[Locket of the Iron Solari]] → [[Mikael's Blessing]] → [[Dead Man's Plate]] | 26 | 2% | 50% |
+| Bottes : [[Boots of Swiftness]] | 947 | 66% | 52% |
+| Bottes : [[Mercury's Treads]] | 136 | 10% | 54% |
+| Bottes : [[Ionian Boots of Lucidity]] | 134 | 9% | 47% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 635 | 44% | 50% |
+| Départ : [[Health Potion]] + [[Health Potion]] | 316 | 22% | 47% |
+| Sorts : [[Flash]] + [[Ignite]] | 658 | 46% | 48% |
+| Sorts : [[Flash]] + [[Heal]] | 647 | 45% | 51% |
+| Compétences : Q>W>E (QWEQQRQWQWRWW) | 1218 | 85% | 51% |
+| Compétences : Q>E>W (QWEQQRQEQEREE) | 76 | 5% | 50% |
+| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Deep Ward]] · [[Relentless Hunter]] / [[Celerity]] · [[Scorch]] · Attack Speed, Adaptive Force, Health | 216 | 15% | 49% |
+| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Deep Ward]] · [[Relentless Hunter]] / [[Magical Footwear]] · [[Cosmic Insight]] · Attack Speed, Move Speed, Health | 110 | 8% | 44% |
 
-**Objets les plus achetés** : [[Locket of the Iron Solari]] 64% (56% V) · [[Dead Man's Plate]] 44% (54% V) · [[Mikael's Blessing]] 24% (56% V) · [[Knight's Vow]] 18% (53% V) · [[Bandlepipes]] 14% (50% V) · [[Liandry's Torment]] 12% (44% V) · [[Redemption]] 4% (71% V) · [[Imperial Mandate]] 4% (70% V) · [[Protoplasm Harness]] 2% (50% V) · [[Shurelya's Battlesong]] 2% (60% V) · [[Hextech Rocketbelt]] 2% (56% V) · [[Abyssal Mask]] 2% (75% V)
+**Objets les plus achetés** : [[Locket of the Iron Solari]] 62% (51% V) · [[Dead Man's Plate]] 50% (52% V) · [[Mikael's Blessing]] 23% (52% V) · [[Bandlepipes]] 20% (52% V) · [[Liandry's Torment]] 12% (49% V) · [[Knight's Vow]] 12% (53% V) · [[Redemption]] 7% (59% V) · [[Shurelya's Battlesong]] 5% (45% V) · [[Imperial Mandate]] 4% (59% V) · [[Morellonomicon]] 2% (56% V) · [[Frozen Heart]] 2% (46% V) · [[Abyssal Mask]] 2% (75% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Liandry's Torment]] si ≥ 3 heavy CC ennemis : vs crowd control, 9 parties, 56% V, ×2.2 plus souvent
-- [[Liandry's Torment]] si ≥ 2 healers ennemis : Anti-heal, 25 parties, 32% V, ×1.7 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 39 parties, 51% V
-- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 10 parties, 50% V
+- [[Mikael's Blessing]] si ≥ 3 heavy CC ennemis : vs crowd control, 28 parties, 64% V, ×1.7 plus souvent
+- [[Knight's Vow]] si ≥ 3 AD ennemis : vs physical damage, 95 parties, 52% V, ×1.6 plus souvent
 
-**Face à (même poste)** : [[Nautilus]] 53% (51) · [[Alistar]] 54% (37) · [[Lulu]] 50% (36) · [[Karma]] 52% (29) · [[Thresh]] 55% (22) · [[Rakan]] 42% (19) · [[Pyke]] 37% (19) · [[Nami]] 53% (17) · [[Janna]] 56% (16) · [[Zilean]] 60% (15)
+**Face à (même poste)** : [[Lulu]] 51% (110) · [[Nautilus]] 56% (98) · [[Karma]] 47% (78) · [[Thresh]] 45% (74) · [[Alistar]] 49% (63) · [[Nami]] 44% (62) · [[Pyke]] 48% (52) · [[Lux]] 49% (41) · [[Leona]] 41% (39) · [[Milio]] 57% (37)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Nautilus]] : devant → [[Locket of the Iron Solari]] (4/12)
-- vs [[Janna]] : devant → [[Locket of the Iron Solari]] (4/5)
+- vs [[Lulu]] : devant → [[Liandry's Torment]] (5/24)
+- vs [[Nautilus]] : devant → [[Locket of the Iron Solari]] (7/22) · derrière → [[Locket of the Iron Solari]] (3/7)
+- vs [[Karma]] : devant → [[Bandlepipes]] (4/11)
+- vs [[Thresh]] : devant → [[Mikael's Blessing]] (4/12)
+- vs [[Nami]] : devant → [[Locket of the Iron Solari]] (5/17)
+- vs [[Pyke]] : devant → [[Locket of the Iron Solari]] (5/12) · derrière → [[Locket of the Iron Solari]] (5/12)
+- vs [[Lux]] : devant → [[Locket of the Iron Solari]] (3/8) · derrière → [[Bandlepipes]] (5/18)
+- vs [[Leona]] : derrière → [[Bandlepipes]] (3/5)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 93 | [[Locket of the Iron Solari]] 27% · [[Liandry's Torment]] 16% | [[Knight's Vow]] 18% · [[Locket of the Iron Solari]] 14% |
-| À égalité | 227 | [[Locket of the Iron Solari]] 22% · [[Mikael's Blessing]] 18% | [[Knight's Vow]] 24% · [[Mikael's Blessing]] 20% |
-| Derrière | 40 | [[Locket of the Iron Solari]] 35% · [[Bandlepipes]] 18% | [[Mikael's Blessing]] 41% · [[Knight's Vow]] 18% |
-- [[Mikael's Blessing]] en 3e objet : 14% quand devant, 41% quand derrière → plutôt **derrière**
-- [[Locket of the Iron Solari]] en 3e objet : 14% quand devant, 0% quand derrière → plutôt **devant**
-- [[Bandlepipes]] en 2e objet : 5% quand devant, 18% quand derrière → plutôt **derrière**
-- [[Dead Man's Plate]] en 2e objet : 16% quand devant, 5% quand derrière → plutôt **devant**
+| Devant | 272 | [[Locket of the Iron Solari]] 22% · [[Dead Man's Plate]] 15% | [[Bandlepipes]] 14% · [[Mikael's Blessing]] 14% |
+| À égalité | 683 | [[Locket of the Iron Solari]] 23% · [[Bandlepipes]] 14% | [[Mikael's Blessing]] 21% · [[Bandlepipes]] 14% |
+| Derrière | 161 | [[Locket of the Iron Solari]] 27% · [[Bandlepipes]] 17% | [[Mikael's Blessing]] 22% · [[Bandlepipes]] 18% |

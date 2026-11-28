@@ -16,7 +16,7 @@ difficulty: 8
 Classes : [[Classe Assassin]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 545 apparitions : **74% de dégâts magiques**, soins 184/min, contrôle 0.1 s/min, encaisse 1506/min.
+Mesuré sur 2742 apparitions : **78% de dégâts magiques**, soins 187/min, contrôle 0.1 s/min, encaisse 1550/min.
 Profils : [[Profil AP]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -92,11 +92,12 @@ Total over {{ duration }} seconds to each enemy: {{ totaldamagecalc }} magic dam
 - Valeurs : `DamagePerTick` 25 / 37.5 / 50 · `TicksPerSecond` 6 · `Duration` 2.5 · `GrievousDuration` 3 · `GrievousAmount` 0.4 · `OnHitRatio` 0.25 / 0.3 / 0.35 · `RAPRatio` 0.19
 
 ## Builds observés (haut niveau)
-Source : 413 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1970 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Katarina Mid]] : 326 parties · 48% de victoires · 1er objet [[Lich Bane]]
-- [[Katarina ADC]] : 73 parties · 52% de victoires · 1er objet [[Kraken Slayer]]
-- [[Katarina Top]] : 14 parties · 50% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
+- [[Katarina Mid]] : 1668 parties · 49% de victoires · 1er objet [[Lich Bane]]
+- [[Katarina ADC]] : 214 parties · 43% de victoires · 1er objet [[Kraken Slayer]]
+- [[Katarina Top]] : 59 parties · 56% de victoires · 1er objet [[Kraken Slayer]]
+- [[Katarina Support]] : 29 parties · 38% de victoires · 1er objet [[Lich Bane]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

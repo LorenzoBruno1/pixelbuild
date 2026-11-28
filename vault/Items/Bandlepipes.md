@@ -21,18 +21,20 @@ Slowing or Immobilizing an enemy champion grants Fanfare for  seconds. Fanfare g
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Nautilus Support]] : acheté dans 12% des parties (114), 54% de victoires
-- [[Zilean Support]] : acheté dans 40% des parties (97), 50% de victoires
-- [[Bard Support]] : acheté dans 14% des parties (66), 50% de victoires
-- [[Thresh Support]] : acheté dans 9% des parties (64), 56% de victoires
-- [[Braum Support]] : acheté dans 21% des parties (60), 43% de victoires
-- [[Blitzcrank Support]] : acheté dans 12% des parties (51), 43% de victoires
-- [[Alistar Support]] : acheté dans 5% des parties (46), 59% de victoires
-- [[Leona Support]] : acheté dans 10% des parties (45), 47% de victoires
-- [[Maokai Support]] : acheté dans 33% des parties (37), 65% de victoires
-- [[Rell Support]] : acheté dans 6% des parties (29), 62% de victoires
-- [[Renata Glasc Support]] : acheté dans 9% des parties (20), 40% de victoires
-- [[Rakan Support]] : acheté dans 4% des parties (18), 61% de victoires
+- [[Nautilus Support]] : acheté dans 15% des parties (590), 57% de victoires
+- [[Leona Support]] : acheté dans 17% des parties (411), 60% de victoires
+- [[Zilean Support]] : acheté dans 39% des parties (368), 53% de victoires
+- [[Braum Support]] : acheté dans 26% des parties (336), 51% de victoires
+- [[Thresh Support]] : acheté dans 8% des parties (307), 54% de victoires
+- [[Blitzcrank Support]] : acheté dans 14% des parties (302), 57% de victoires
+- [[Bard Support]] : acheté dans 20% des parties (283), 52% de victoires
+- [[Maokai Support]] : acheté dans 33% des parties (232), 54% de victoires
+- [[Alistar Support]] : acheté dans 8% des parties (193), 58% de victoires
+- [[Renata Glasc Support]] : acheté dans 13% des parties (136), 51% de victoires
+- [[Rell Support]] : acheté dans 9% des parties (127), 63% de victoires
+- [[Rakan Support]] : acheté dans 8% des parties (116), 54% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Maokai Support]] si ≥ 3 AD (22 parties)
+- [[Ashe Top]] si ≥ 3 AP (9 parties)
+- [[Taric Jungle]] si ≥ 3 AD (9 parties)
+- [[Taric Jungle]] si ≥ 2 tanks (8 parties)

@@ -16,7 +16,7 @@ difficulty: 7
 Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 536 apparitions : **94% de dégâts magiques**, soins 100/min, contrôle 0.9 s/min, encaisse 1159/min.
+Mesuré sur 2141 apparitions : **95% de dégâts magiques**, soins 96/min, contrôle 0.8 s/min, encaisse 1183/min.
 Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -95,9 +95,12 @@ Orianna commands her Ball to unleash a shockwave, dealing magic damage and launc
 - Valeurs : `Damage` 225 / 350 / 475 · `AoERadius` 415 · `StunDuration` 0.75
 
 ## Builds observés (haut niveau)
-Source : 397 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1510 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Orianna Mid]] : 397 parties · 49% de victoires · 1er objet [[Blackfire Torch]]
+- [[Orianna Mid]] : 1465 parties · 46% de victoires · 1er objet [[Luden's Echo]]
+- [[Orianna Top]] : 20 parties · 60% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
+- [[Orianna Support]] : 14 parties · 50% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
+- [[Orianna ADC]] : 11 parties · 55% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -4,7 +4,7 @@ id: Camille
 key: 164
 patch: "16.23.1"
 classes: [Fighter, Assassin]
-profile: [AD, Tank, Assassin]
+profile: [AD, Assassin]
 resource: Mana
 attack: 8
 defense: 6
@@ -16,8 +16,8 @@ difficulty: 4
 Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 716 apparitions : **8% de dégâts magiques**, soins 246/min, contrôle 0.8 s/min, encaisse 2039/min.
-Profils : [[Profil AD]] · [[Profil Tank]] · [[Profil Assassin]]
+Mesuré sur 2595 apparitions : **8% de dégâts magiques**, soins 258/min, contrôle 0.8 s/min, encaisse 2136/min.
+Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -99,12 +99,12 @@ Camille dashes to target champion, anchoring them to the area. She also deals bo
 - Valeurs : `RPercentCurrentHPDamage` 4 / 6 / 8 · `RDuration` 2.5 / 3.25 / 4 · `RCircleRadius` 425
 
 ## Builds observés (haut niveau)
-Source : 561 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1783 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Camille Top]] : 376 parties · 53% de victoires · 1er objet [[Trinity Force]]
-- [[Camille Support]] : 156 parties · 50% de victoires · 1er objet [[Experimental Hexplate]]
-- [[Camille Mid]] : 17 parties · 47% de victoires · 1er objet [[Trinity Force]] ⚠️ petit échantillon
-- [[Camille Jungle]] : 12 parties · 67% de victoires · 1er objet [[Trinity Force]] ⚠️ petit échantillon
+- [[Camille Top]] : 1285 parties · 50% de victoires · 1er objet [[Trinity Force]]
+- [[Camille Support]] : 424 parties · 50% de victoires · 1er objet [[Experimental Hexplate]]
+- [[Camille Jungle]] : 43 parties · 58% de victoires · 1er objet [[Trinity Force]]
+- [[Camille Mid]] : 31 parties · 45% de victoires · 1er objet [[Trinity Force]]
 
 ## Conseils
 **Avec :**

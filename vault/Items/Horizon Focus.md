@@ -22,20 +22,20 @@ When Hypershot is triggered, Reveal all other enemy champions within 1400 range 
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Zoe Support]] : acheté dans 51% des parties (52), 62% de victoires
-- [[Xerath Mid]] : acheté dans 23% des parties (44), 59% de victoires
-- [[Xerath ADC]] : acheté dans 52% des parties (40), 55% de victoires
-- [[Zoe Mid]] : acheté dans 16% des parties (39), 46% de victoires
-- [[Vel'Koz ADC]] : acheté dans 34% des parties (38), 60% de victoires
-- [[Mel ADC]] : acheté dans 26% des parties (31), 48% de victoires
-- [[Vel'Koz Support]] : acheté dans 25% des parties (29), 41% de victoires
-- [[Ziggs ADC]] : acheté dans 18% des parties (27), 37% de victoires
-- [[Aurora Mid]] : acheté dans 9% des parties (23), 61% de victoires
-- [[Xerath Support]] : acheté dans 36% des parties (23), 39% de victoires
-- [[Lux Mid]] : acheté dans 8% des parties (14), 21% de victoires
-- [[Hwei Mid]] : acheté dans 7% des parties (12), 58% de victoires
+- [[Xerath Support]] : acheté dans 34% des parties (371), 53% de victoires
+- [[Xerath Mid]] : acheté dans 28% des parties (362), 55% de victoires
+- [[Ziggs ADC]] : acheté dans 19% des parties (132), 46% de victoires
+- [[Zoe Support]] : acheté dans 40% des parties (122), 55% de victoires
+- [[Vel'Koz Support]] : acheté dans 14% des parties (115), 57% de victoires
+- [[Zoe Mid]] : acheté dans 10% des parties (89), 48% de victoires
+- [[Xerath ADC]] : acheté dans 45% des parties (88), 50% de victoires
+- [[Vel'Koz ADC]] : acheté dans 26% des parties (68), 60% de victoires
+- [[Lux Support]] : acheté dans 2% des parties (68), 47% de victoires
+- [[Lux Mid]] : acheté dans 4% des parties (63), 46% de victoires
+- [[Hwei Mid]] : acheté dans 5% des parties (46), 52% de victoires
+- [[Mel ADC]] : acheté dans 14% des parties (46), 56% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Xerath ADC]] si ≥ 3 AD (24 parties)
-- [[Xerath Mid]] si ≥ 3 AP (24 parties)
-- [[Xerath Mid]] si ≥ 2 assassins (26 parties)
+- [[Hwei ADC]] si ≥ 2 healers (12 parties)
+- [[Karma Mid]] si ≥ 3 AP (9 parties)
+- [[Zoe Top]] si ≥ 3 AP (11 parties)

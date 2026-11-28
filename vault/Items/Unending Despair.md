@@ -20,22 +20,21 @@ Every 4 seconds while in combat with champions, deal magic damage to nearby enem
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Sion Top]] : acheté dans 58% des parties (138), 52% de victoires
-- [[Ornn Top]] : acheté dans 43% des parties (100), 58% de victoires
-- [[K'Sante Top]] : acheté dans 14% des parties (61), 52% de victoires
-- [[Skarner Jungle]] : acheté dans 59% des parties (58), 50% de victoires
-- [[Sejuani Jungle]] : acheté dans 42% des parties (47), 62% de victoires
-- [[Cho'Gath Jungle]] : acheté dans 10% des parties (30), 57% de victoires
-- [[Sion Mid]] : acheté dans 39% des parties (22), 46% de victoires
-- [[Malphite Top]] : acheté dans 6% des parties (20), 70% de victoires
-- [[Cho'Gath Top]] : acheté dans 12% des parties (17), 53% de victoires
-- [[Volibear Top]] : acheté dans 6% des parties (16), 62% de victoires
-- [[Maokai Top]] : acheté dans 42% des parties (15), 47% de victoires
-- [[Zac Jungle]] : acheté dans 7% des parties (13), 69% de victoires
+- [[Sion Top]] : acheté dans 48% des parties (438), 51% de victoires
+- [[Ornn Top]] : acheté dans 38% des parties (412), 57% de victoires
+- [[K'Sante Top]] : acheté dans 21% des parties (303), 48% de victoires
+- [[Sejuani Jungle]] : acheté dans 32% des parties (277), 58% de victoires
+- [[Skarner Jungle]] : acheté dans 43% des parties (276), 52% de victoires
+- [[Cho'Gath Jungle]] : acheté dans 15% des parties (247), 61% de victoires
+- [[Cho'Gath Top]] : acheté dans 17% des parties (165), 49% de victoires
+- [[Volibear Top]] : acheté dans 10% des parties (118), 57% de victoires
+- [[Zac Jungle]] : acheté dans 12% des parties (90), 58% de victoires
+- [[Tahm Kench Support]] : acheté dans 10% des parties (88), 50% de victoires
+- [[Malphite Top]] : acheté dans 4% des parties (76), 60% de victoires
+- [[Sion Mid]] : acheté dans 43% des parties (76), 58% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Cho'Gath Jungle]] si ≥ 2 tanks (22 parties)
-- [[Cho'Gath Top]] si ≥ 2 assassins (13 parties)
-- [[Sion Mid]] si ≥ 3 AD (15 parties)
-- [[Sion Mid]] si ≥ 2 tanks (13 parties)
-- [[Maokai Top]] si ≥ 2 assassins (9 parties)
+- [[Zac Jungle]] si ≥ 2 healers (36 parties)
+- [[Shen Jungle]] si ≥ 2 assassins (9 parties)
+- [[Sejuani Mid]] si ≥ 2 tanks (9 parties)
+- [[Sejuani Mid]] si ≥ 3 AD (9 parties)

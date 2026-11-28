@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Tank]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 347 apparitions : **64% de dégâts magiques**, soins 187/min, contrôle 1.4 s/min, encaisse 2778/min.
+Mesuré sur 1637 apparitions : **65% de dégâts magiques**, soins 191/min, contrôle 1.5 s/min, encaisse 2951/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -100,9 +100,11 @@ Ornn can Recast to dash with a headbutt. If he dashes into the elemental, he red
 - Valeurs : `RCastRange` 2500 · `RBaseDamage` 125 / 175 / 225 · `RMissileMaxSpeed` 1200 · `RMissileAccelerationBase` 100 · `RSlowPercentBasePreMath` 40 / 50 / 60 · `RSlowDuration` 2 · `RRatio` 0.2 · `BrittleDurationTOOLTIPONLY` 3 · `RStunDuration` 1 · `RStunReduction` 0.5
 
 ## Builds observés (haut niveau)
-Source : 231 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1148 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Ornn Top]] : 231 parties · 52% de victoires · 1er objet [[Sunfire Aegis]]
+- [[Ornn Top]] : 1100 parties · 51% de victoires · 1er objet [[Sunfire Aegis]]
+- [[Ornn Support]] : 25 parties · 40% de victoires · 1er objet [[Knight's Vow]] ⚠️ petit échantillon
+- [[Ornn Mid]] : 23 parties · 35% de victoires · 1er objet [[Hollow Radiance]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

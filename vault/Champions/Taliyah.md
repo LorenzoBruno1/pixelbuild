@@ -4,7 +4,7 @@ id: Taliyah
 key: 163
 patch: "16.23.1"
 classes: [Mage, Support]
-profile: [AP, HeavyCC]
+profile: [AP]
 resource: Mana
 attack: 1
 defense: 7
@@ -16,8 +16,8 @@ difficulty: 5
 Classes : [[Classe Mage]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 920 apparitions : **96% de dégâts magiques**, soins 146/min, contrôle 1.2 s/min, encaisse 1055/min.
-Profils : [[Profil AP]] · [[Profil HeavyCC]]
+Mesuré sur 2654 apparitions : **96% de dégâts magiques**, soins 146/min, contrôle 1.2 s/min, encaisse 1101/min.
+Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -92,12 +92,13 @@ This ability cannot be cast if Taliyah has taken damage from Champions or struct
 - Valeurs : `DamageLockoutTime` 3 · `MaxJumpRange` 700 · `MinJumpRange` 150 · `MaxJumpRangeOverWalls` 1000 · `WallDuration` 4 · `WallLength` 2500 / 4500 / 6500 · `DCapPassive` 0.1 · `MissileSpeed` 2000 · `ManaCost` 100
 
 ## Builds observés (haut niveau)
-Source : 737 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1907 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Taliyah Jungle]] : 329 parties · 53% de victoires · 1er objet [[Blackfire Torch]]
-- [[Taliyah Mid]] : 308 parties · 49% de victoires · 1er objet [[Blackfire Torch]]
-- [[Taliyah ADC]] : 80 parties · 55% de victoires · 1er objet [[Blackfire Torch]]
-- [[Taliyah Support]] : 20 parties · 35% de victoires · 1er objet [[Rylai's Crystal Scepter]] ⚠️ petit échantillon
+- [[Taliyah Mid]] : 849 parties · 52% de victoires · 1er objet [[Blackfire Torch]]
+- [[Taliyah Jungle]] : 818 parties · 50% de victoires · 1er objet [[Blackfire Torch]]
+- [[Taliyah ADC]] : 154 parties · 52% de victoires · 1er objet [[Blackfire Torch]]
+- [[Taliyah Support]] : 64 parties · 44% de victoires · 1er objet [[Luden's Echo]]
+- [[Taliyah Top]] : 22 parties · 41% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

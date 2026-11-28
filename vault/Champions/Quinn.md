@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Marksman]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 201 apparitions : **1% de dégâts magiques**, soins 188/min, contrôle 1.0 s/min, encaisse 1273/min.
+Mesuré sur 1642 apparitions : **1% de dégâts magiques**, soins 223/min, contrôle 1.0 s/min, encaisse 1359/min.
 Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -92,12 +92,13 @@ Recast: Quinn and Valor perform an aerial maneuver, dealing {{ damage }} physica
 - Valeurs : `MovementSpeedMod` 0.7 / 1 / 1.3 · `SlowDuration` 3 · `HarrierCooldown` 7 · `RHarrierMarkDuration` 4.5 · `ADRatio` 0.35 · `BaseDamage` 60 / 90 / 120
 
 ## Builds observés (haut niveau)
-Source : 162 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1175 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Quinn Top]] : 68 parties · 46% de victoires · 1er objet [[Profane Hydra]]
-- [[Quinn Jungle]] : 53 parties · 60% de victoires · 1er objet [[Profane Hydra]]
-- [[Quinn Mid]] : 29 parties · 62% de victoires · 1er objet [[Profane Hydra]] ⚠️ petit échantillon
-- [[Quinn ADC]] : 12 parties · 33% de victoires · 1er objet [[Profane Hydra]] ⚠️ petit échantillon
+- [[Quinn Jungle]] : 580 parties · 48% de victoires · 1er objet [[Profane Hydra]]
+- [[Quinn Top]] : 388 parties · 47% de victoires · 1er objet [[Profane Hydra]]
+- [[Quinn Mid]] : 147 parties · 52% de victoires · 1er objet [[Profane Hydra]]
+- [[Quinn Support]] : 33 parties · 58% de victoires · 1er objet [[Youmuu's Ghostblade]]
+- [[Quinn ADC]] : 27 parties · 37% de victoires · 1er objet [[The Collector]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

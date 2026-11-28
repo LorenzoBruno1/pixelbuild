@@ -2,56 +2,58 @@
 type: build
 champion: "Miss Fortune"
 role: ADC
-games: 299
-winrate: 0.488
+games: 3257
+winrate: 0.519
 patch: "16.23"
 ---
 # Miss Fortune ADC
 
 Champion : [[Miss Fortune]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 
-**299 parties Maître+ · 49% de victoires · 4% des parties**
+**3257 parties Maître+ · 52% de victoires · 9% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Bloodthirster]] | 177 | 59% | 48% |
-| 1er objet : [[The Collector]] | 57 | 19% | 47% |
-| 1er objet : [[Hubris]] | 32 | 11% | 59% |
-| Core : [[Bloodthirster]] → [[Infinity Edge]] → [[The Collector]] | 64 | 21% | 61% |
-| Core : [[Hubris]] → [[Infinity Edge]] → [[The Collector]] | 13 | 4% | 54% |
-| Core : [[Bloodthirster]] → [[Lord Dominik's Regards]] → [[The Collector]] | 12 | 4% | 42% |
-| Bottes : [[Boots of Swiftness]] | 114 | 38% | 51% |
-| Bottes : [[Berserker's Greaves]] | 44 | 15% | 43% |
-| Bottes : [[Plated Steelcaps]] | 26 | 9% | 58% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 90 | 30% | 53% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 66 | 22% | 48% |
-| Sorts : [[Flash]] + [[Barrier]] | 216 | 72% | 49% |
-| Sorts : [[Exhaust]] + [[Flash]] | 51 | 17% | 53% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEE) | 281 | 94% | 49% |
-| Compétences : Q>E>W (QWEEERQQQQEREWWWRW) | 8 | 3% | 62% |
-| Runes : [[Press the Attack]] · [[Presence of Mind]] · [[Legend Bloodline]] · [[Coup de Grace]] / [[Biscuit Delivery]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 42 | 14% | 50% |
-| Runes : [[First Strike]] · [[Cash Back]] · [[Biscuit Delivery]] · [[Jack Of All Trades]] / [[Gathering Storm]] · [[Manaflow Band]] · Adaptive Force, Adaptive Force, Health | 13 | 4% | 54% |
+| 1er objet : [[Bloodthirster]] | 1182 | 36% | 53% |
+| 1er objet : [[The Collector]] | 1141 | 35% | 50% |
+| 1er objet : [[Hubris]] | 604 | 18% | 52% |
+| Core : [[Bloodthirster]] → [[Infinity Edge]] → [[The Collector]] | 547 | 17% | 61% |
+| Core : [[The Collector]] → [[Infinity Edge]] → [[Lord Dominik's Regards]] | 295 | 9% | 58% |
+| Core : [[Hubris]] → [[Infinity Edge]] → [[The Collector]] | 253 | 8% | 58% |
+| Bottes : [[Boots of Swiftness]] | 1411 | 43% | 53% |
+| Bottes : [[Berserker's Greaves]] | 1178 | 36% | 52% |
+| Bottes : [[Plated Steelcaps]] | 138 | 4% | 56% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 1048 | 32% | 53% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] | 910 | 28% | 52% |
+| Sorts : [[Flash]] + [[Barrier]] | 2700 | 83% | 52% |
+| Sorts : [[Exhaust]] + [[Flash]] | 218 | 7% | 53% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWE) | 2695 | 83% | 53% |
+| Compétences : Q>E>W (QEWQQRQEQEREEW) | 400 | 12% | 48% |
+| Runes : [[Press the Attack]] · [[Presence of Mind]] · [[Legend Bloodline]] · [[Coup de Grace]] / [[Biscuit Delivery]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 688 | 21% | 49% |
+| Runes : [[First Strike]] · [[Cash Back]] · [[Biscuit Delivery]] · [[Jack Of All Trades]] / [[Gathering Storm]] · [[Manaflow Band]] · Adaptive Force, Adaptive Force, Health | 336 | 10% | 57% |
 
-**Objets les plus achetés** : [[The Collector]] 74% (51% V) · [[Bloodthirster]] 67% (49% V) · [[Infinity Edge]] 55% (57% V) · [[Lord Dominik's Regards]] 36% (54% V) · [[Hubris]] 13% (59% V) · [[Mortal Reminder]] 11% (66% V) · [[Rapid Firecannon]] 6% (78% V) · [[Essence Reaver]] 6% (28% V) · [[Guardian Angel]] 6% (72% V) · [[Youmuu's Ghostblade]] 5% (62% V) · [[Hexoptics C44]] 5% (69% V) · [[Edge of Night]] 5% (69% V)
+**Objets les plus achetés** : [[The Collector]] 86% (53% V) · [[Infinity Edge]] 64% (57% V) · [[Bloodthirster]] 55% (54% V) · [[Lord Dominik's Regards]] 38% (58% V) · [[Hubris]] 24% (53% V) · [[Guardian Angel]] 13% (66% V) · [[Rapid Firecannon]] 12% (62% V) · [[Mortal Reminder]] 12% (53% V) · [[Edge of Night]] 8% (62% V) · [[Essence Reaver]] 6% (54% V) · [[Youmuu's Ghostblade]] 5% (56% V) · [[Kraken Slayer]] 4% (56% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Mortal Reminder]] si ≥ 2 healers ennemis : Anti-heal, 16 parties, 75% V, ×2.0 plus souvent
+- [[Mortal Reminder]] si ≥ 2 healers ennemis : Anti-heal, 147 parties, 55% V, ×1.7 plus souvent
 
-**Face à (même poste)** : [[Ezreal]] 38% (34) · [[Jhin]] 64% (25) · [[Kai'Sa]] 52% (25) · [[Yunara]] 71% (17) · [[Zeri]] 47% (17) · [[Corki]] 50% (14) · [[Jinx]] 17% (12) · [[Lucian]] 33% (12) · [[Caitlyn]] 42% (12) · [[Sivir]] 64% (11)
+**Face à (même poste)** : [[Jhin]] 51% (382) · [[Kai'Sa]] 56% (344) · [[Caitlyn]] 52% (307) · [[Ezreal]] 52% (279) · [[Jinx]] 46% (219) · [[Yunara]] 55% (143) · [[Ashe]] 53% (141) · [[Lucian]] 52% (122) · [[Tristana]] 53% (122) · [[Xayah]] 47% (108)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Ezreal]] : devant → [[The Collector]] (9/13)
-- vs [[Jhin]] : devant → [[The Collector]] (8/10)
-- vs [[Kai'Sa]] : devant → [[The Collector]] (5/8) · derrière → [[The Collector]] (5/9)
-- vs [[Yunara]] : devant → [[Infinity Edge]] (3/5)
-- vs [[Zeri]] : devant → [[The Collector]] (3/7)
-- vs [[Corki]] : derrière → [[The Collector]] (3/7)
+- vs [[Jhin]] : devant → [[The Collector]] (76/126) · derrière → [[The Collector]] (46/88)
+- vs [[Kai'Sa]] : devant → [[The Collector]] (61/121) · derrière → [[The Collector]] (61/101)
+- vs [[Caitlyn]] : devant → [[The Collector]] (50/104) · derrière → [[The Collector]] (42/81)
+- vs [[Ezreal]] : devant → [[The Collector]] (48/96) · derrière → [[The Collector]] (24/65)
+- vs [[Jinx]] : devant → [[The Collector]] (52/84) · derrière → [[The Collector]] (19/43)
+- vs [[Yunara]] : devant → [[The Collector]] (26/52) · derrière → [[The Collector]] (21/39)
+- vs [[Ashe]] : devant → [[The Collector]] (34/59) · derrière → [[The Collector]] (12/28)
+- vs [[Lucian]] : devant → [[The Collector]] (12/25) · derrière → [[The Collector]] (24/47)
+- vs [[Tristana]] : devant → [[The Collector]] (24/49) · derrière → [[The Collector]] (17/34)
+- vs [[Xayah]] : devant → [[The Collector]] (25/39) · derrière → [[The Collector]] (15/25)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 91 | [[The Collector]] 66% · [[Infinity Edge]] 13% | [[Infinity Edge]] 60% · [[Lord Dominik's Regards]] 26% |
-| À égalité | 95 | [[The Collector]] 60% · [[Infinity Edge]] 10% | [[Infinity Edge]] 45% · [[Lord Dominik's Regards]] 33% |
-| Derrière | 77 | [[The Collector]] 52% · [[Infinity Edge]] 18% | [[Infinity Edge]] 44% · [[Lord Dominik's Regards]] 27% |
-- [[Infinity Edge]] en 3e objet : 60% quand devant, 44% quand derrière → plutôt **devant**
-- [[The Collector]] en 2e objet : 66% quand devant, 52% quand derrière → plutôt **devant**
+| Devant | 1135 | [[The Collector]] 52% · [[Infinity Edge]] 22% | [[Infinity Edge]] 52% · [[Lord Dominik's Regards]] 25% |
+| À égalité | 1046 | [[The Collector]] 54% · [[Infinity Edge]] 21% | [[Infinity Edge]] 46% · [[Lord Dominik's Regards]] 25% |
+| Derrière | 816 | [[The Collector]] 50% · [[Infinity Edge]] 22% | [[Infinity Edge]] 44% · [[Lord Dominik's Regards]] 28% |

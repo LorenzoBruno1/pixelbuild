@@ -4,7 +4,7 @@ id: Nunu
 key: 20
 patch: "16.23.1"
 classes: [Tank, Mage]
-profile: [AP, Healer, HeavyCC, Tank]
+profile: [AP, Healer, Tank]
 resource: Mana
 attack: 4
 defense: 6
@@ -16,8 +16,8 @@ difficulty: 4
 Classes : [[Classe Tank]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 325 apparitions : **94% de dégâts magiques**, soins 590/min, contrôle 1.3 s/min, encaisse 2080/min.
-Profils : [[Profil AP]] · [[Profil Healer]] · [[Profil HeavyCC]] · [[Profil Tank]]
+Mesuré sur 1167 apparitions : **94% de dégâts magiques**, soins 558/min, contrôle 1.2 s/min, encaisse 2137/min.
+Profils : [[Profil AP]] · [[Profil Healer]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -105,10 +105,12 @@ When the blizzard ends, it detonates, dealing up to {{ maximumdamage }} magic da
 - Valeurs : `BaseDamage` 750 / 1100 / 1450 · `SlowStartAmount` -0.5 · `MaxSlowAmount` -0.95 · `ChannelDuration` 3 · `SlowDuration` 3 · `MaxShieldDuration` 6 · `ShieldDecayDuration` 3 · `BaseShieldAmount` 65 / 75 / 85 · `ShieldBonusHealthPercent` 0.3 / 0.4 / 0.5
 
 ## Builds observés (haut niveau)
-Source : 255 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1016 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Nunu & Willump Jungle]] : 217 parties · 51% de victoires · 1er objet [[Liandry's Torment]]
-- [[Nunu & Willump Mid]] : 38 parties · 50% de victoires · 1er objet [[Stormsurge]]
+- [[Nunu & Willump Jungle]] : 780 parties · 53% de victoires · 1er objet [[Liandry's Torment]]
+- [[Nunu & Willump Mid]] : 136 parties · 57% de victoires · 1er objet [[Stormsurge]]
+- [[Nunu & Willump Support]] : 87 parties · 54% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Nunu & Willump Top]] : 13 parties · 46% de victoires · 1er objet [[Stormsurge]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

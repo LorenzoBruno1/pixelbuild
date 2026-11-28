@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Tank]] · [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 466 apparitions : **37% de dégâts magiques**, soins 331/min, contrôle 1.4 s/min, encaisse 3969/min.
+Mesuré sur 1836 apparitions : **34% de dégâts magiques**, soins 334/min, contrôle 1.5 s/min, encaisse 3920/min.
 Profils : [[Profil AD]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -96,11 +96,13 @@ At the end of the charge, Sion deals between {{ mindamagetotal }} and {{ maxdama
 - Valeurs : `MinDamage` 150 / 300 / 450 · `MaxDamage` 450 / 900 / 1350 · `SlowAmount` 40 / 45 / 50 · `MinionDamagePercent` 500 · `MinStunDuration` 0.75 · `MaxStunDuration` 1.75 · `MoveSpeedCap` 950
 
 ## Builds observés (haut niveau)
-Source : 321 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1295 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Sion Top]] : 237 parties · 51% de victoires · 1er objet [[Hollow Radiance]]
-- [[Sion Mid]] : 57 parties · 51% de victoires · 1er objet [[Hollow Radiance]]
-- [[Sion Jungle]] : 27 parties · 37% de victoires · 1er objet [[Heartsteel]] ⚠️ petit échantillon
+- [[Sion Top]] : 911 parties · 48% de victoires · 1er objet [[Heartsteel]]
+- [[Sion Mid]] : 176 parties · 53% de victoires · 1er objet [[Hollow Radiance]]
+- [[Sion Jungle]] : 125 parties · 48% de victoires · 1er objet [[Heartsteel]]
+- [[Sion Support]] : 69 parties · 56% de victoires · 1er objet [[Heartsteel]]
+- [[Sion ADC]] : 14 parties · 43% de victoires · 1er objet [[Heartsteel]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

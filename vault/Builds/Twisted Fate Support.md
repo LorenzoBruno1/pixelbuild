@@ -2,40 +2,53 @@
 type: build
 champion: "Twisted Fate"
 role: Support
-games: 16
-winrate: 0.5
+games: 99
+winrate: 0.515
 patch: "16.23"
 ---
 # Twisted Fate Support
 
 Champion : [[Twisted Fate]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**16 parties Maître+ · 50% de victoires · 0% des parties** ⚠️ petit échantillon
+**99 parties Maître+ · 52% de victoires · 0% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Imperial Mandate]] | 4 | 25% | 50% |
-| 1er objet : [[Shurelya's Battlesong]] | 4 | 25% | 50% |
-| 1er objet : [[Rapid Firecannon]] | 3 | 19% | 67% |
-| Core : [[Shurelya's Battlesong]] → [[Rapid Firecannon]] → [[Lich Bane]] | 1 | 6% | 0% |
-| Core : [[Dead Man's Plate]] → [[Shurelya's Battlesong]] → [[Imperial Mandate]] | 1 | 6% | 0% |
-| Core : [[Dead Man's Plate]] → [[Shurelya's Battlesong]] → [[Rapid Firecannon]] | 1 | 6% | 0% |
-| Bottes : [[Boots of Swiftness]] | 14 | 88% | 50% |
-| Bottes : [[Ionian Boots of Lucidity]] | 1 | 6% | 100% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 8 | 50% | 38% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] + [[Oracle Lens]] | 4 | 25% | 100% |
-| Sorts : [[Flash]] + [[Heal]] | 11 | 69% | 64% |
-| Sorts : [[Flash]] + [[Ignite]] | 2 | 12% | 0% |
-| Compétences : W>Q>E (WQEWWRWQWQRQQE) | 8 | 50% | 50% |
-| Compétences : W>E>Q (WQEWWRWEWEERE) | 4 | 25% | 25% |
-| Runes : [[Unsealed Spellbook]] · [[Cash Back]] · [[Biscuit Delivery]] · [[Jack Of All Trades]] / [[Nimbus Cloak]] · [[Celerity]] · Attack Speed, Move Speed, Health | 1 | 6% | 0% |
-| Runes : [[Glacial Augment]] · [[Magical Footwear]] · [[Triple Tonic]] · [[Cosmic Insight]] / [[Nimbus Cloak]] · [[Celerity]] · Ability Haste, Move Speed, Health | 1 | 6% | 100% |
+| 1er objet : [[Rapid Firecannon]] | 25 | 25% | 56% |
+| 1er objet : [[Imperial Mandate]] | 21 | 21% | 48% |
+| 1er objet : [[Shurelya's Battlesong]] | 17 | 17% | 47% |
+| Core : [[Imperial Mandate]] → [[Shurelya's Battlesong]] → [[Rapid Firecannon]] | 6 | 6% | 33% |
+| Core : [[Luden's Echo]] → [[Rapid Firecannon]] → [[Lich Bane]] | 4 | 4% | 50% |
+| Core : [[Rapid Firecannon]] → [[Shurelya's Battlesong]] → [[Imperial Mandate]] | 3 | 3% | 67% |
+| Bottes : [[Boots of Swiftness]] | 68 | 69% | 52% |
+| Bottes : [[Ionian Boots of Lucidity]] | 13 | 13% | 69% |
+| Bottes : [[Berserker's Greaves]] | 7 | 7% | 43% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 54 | 55% | 54% |
+| Départ : [[Health Potion]] + [[Health Potion]] | 22 | 22% | 50% |
+| Sorts : [[Flash]] + [[Heal]] | 39 | 39% | 59% |
+| Sorts : [[Flash]] + [[Ignite]] | 25 | 25% | 36% |
+| Compétences : Q>W>E (WQEQQRQWQWRWWEE) | 34 | 34% | 35% |
+| Compétences : W>Q>E (WQEWWRWQWQRQQE) | 31 | 31% | 58% |
+| Runes : [[Unsealed Spellbook]] · [[Cash Back]] · [[Biscuit Delivery]] · [[Jack Of All Trades]] / [[Bone Plating]] · [[Unflinching]] · Attack Speed, Move Speed, Health | 16 | 16% | 44% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Celerity]] · [[Scorch]] / [[Bone Plating]] · [[Unflinching]] · Attack Speed, Move Speed, Health | 7 | 7% | 29% |
 
-**Objets les plus achetés** : [[Rapid Firecannon]] 56% (44% V) · [[Shurelya's Battlesong]] 56% (44% V) · [[Imperial Mandate]] 44% (43% V) · [[Dead Man's Plate]] 38% (67% V) · [[Lich Bane]] 12% (0% V) · [[Zhonya's Hourglass]] 12% (50% V) · [[Hextech Rocketbelt]] 6% (100% V) · [[Rod of Ages]] 6% (0% V)
+**Objets les plus achetés** : [[Rapid Firecannon]] 70% (52% V) · [[Shurelya's Battlesong]] 36% (47% V) · [[Imperial Mandate]] 33% (55% V) · [[Dead Man's Plate]] 26% (42% V) · [[Lich Bane]] 19% (42% V) · [[Zhonya's Hourglass]] 12% (50% V) · [[Hextech Rocketbelt]] 9% (78% V) · [[Luden's Echo]] 8% (50% V) · [[Bandlepipes]] 6% (67% V) · [[Rod of Ages]] 6% (33% V) · [[Kraken Slayer]] 4% (75% V) · [[Immortal Shieldbow]] 3% (33% V)
+
+**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
+- [[Zhonya's Hourglass]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 56% V, ×3.1 plus souvent
+- [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 62% V, ×1.8 plus souvent
+- [[Dead Man's Plate]] si ≥ 3 AD ennemis : vs physical damage, 16 parties, 38% V, ×1.6 plus souvent
+- [[Lich Bane]] si ≥ 2 tanks ennemis : vs tanks, 12 parties, 42% V, ×1.5 plus souvent
+
+**Face à (même poste)** : [[Thresh]] 100% (10) · [[Lulu]] 57% (7) · [[Nautilus]] 43% (7) · [[Pantheon]] 40% (5) · [[Alistar]] 80% (5) · [[Blitzcrank]] 0% (5)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Thresh]] : devant → [[Rapid Firecannon]] (3/5)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 3 | [[Rapid Firecannon]] 67% · [[Imperial Mandate]] 33% | [[Lich Bane]] 100% |
-| À égalité | 8 | [[Rapid Firecannon]] 38% · [[Dead Man's Plate]] 25% | [[Dead Man's Plate]] 33% · [[Zhonya's Hourglass]] 33% |
-| Derrière | 3 | [[Shurelya's Battlesong]] 67% · [[Rapid Firecannon]] 33% | [[Imperial Mandate]] 50% · [[Shurelya's Battlesong]] 50% |
+| Devant | 30 | [[Rapid Firecannon]] 47% · [[Imperial Mandate]] 13% | [[Lich Bane]] 21% · [[Shurelya's Battlesong]] 17% |
+| À égalité | 41 | [[Rapid Firecannon]] 51% · [[Lich Bane]] 12% | [[Dead Man's Plate]] 23% · [[Shurelya's Battlesong]] 18% |
+| Derrière | 13 | [[Dead Man's Plate]] 23% · [[Shurelya's Battlesong]] 15% | [[Shurelya's Battlesong]] 43% · [[Lich Bane]] 14% |
+- [[Rapid Firecannon]] en 2e objet : 47% quand devant, 15% quand derrière → plutôt **devant**

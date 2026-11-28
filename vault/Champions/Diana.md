@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 395 apparitions : **89% de dégâts magiques**, soins 202/min, contrôle 0.4 s/min, encaisse 1928/min.
+Mesuré sur 3462 apparitions : **89% de dégâts magiques**, soins 168/min, contrôle 0.3 s/min, encaisse 1893/min.
 Profils : [[Profil AP]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -103,11 +103,12 @@ If Diana hits at least one enemy champion, she calls to the moon, dealing {{ rex
 - Valeurs : `Damage` 200 / 300 / 400 · `Delay` 1 · `SlowPotency` -0.4 / -0.5 / -0.6 · `SlowDuration` 2 · `SlowTooltip` 40 / 50 / 60 · `MultihitAmp` 35 / 60 / 85
 
 ## Builds observés (haut niveau)
-Source : 280 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2212 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Diana Jungle]] : 164 parties · 54% de victoires · 1er objet [[Dusk and Dawn]]
-- [[Diana Mid]] : 106 parties · 48% de victoires · 1er objet [[Lich Bane]]
-- [[Diana Top]] : 10 parties · 50% de victoires · 1er objet [[Dusk and Dawn]] ⚠️ petit échantillon
+- [[Diana Mid]] : 1167 parties · 50% de victoires · 1er objet [[Stormsurge]]
+- [[Diana Jungle]] : 944 parties · 52% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Diana Top]] : 83 parties · 54% de victoires · 1er objet [[Stormsurge]]
+- [[Diana Support]] : 18 parties · 39% de victoires · 1er objet [[Stormsurge]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

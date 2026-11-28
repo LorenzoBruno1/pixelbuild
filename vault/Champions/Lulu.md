@@ -4,7 +4,7 @@ id: Lulu
 key: 117
 patch: "16.23.1"
 classes: [Support, Mage]
-profile: [AP, HeavyCC]
+profile: [AP]
 resource: Mana
 attack: 4
 defense: 5
@@ -16,8 +16,8 @@ difficulty: 5
 Classes : [[Classe Support]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 1242 apparitions : **83% de dégâts magiques**, soins 179/min, contrôle 1.2 s/min, encaisse 919/min.
-Profils : [[Profil AP]] · [[Profil HeavyCC]]
+Mesuré sur 5273 apparitions : **84% de dégâts magiques**, soins 170/min, contrôle 1.2 s/min, encaisse 950/min.
+Profils : [[Profil AP]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -96,9 +96,11 @@ Lulu enlarges an ally, knocking nearby enemies into the air and granting the all
 - Valeurs : `BonusHealth` 275 / 425 / 575 · `SlowPercent` 30 / 45 / 60 · `BuffDuration` 7 · `AoERadius` 400 · `KnockbackDuration` 1 · `KnockbackDistance` 275
 
 ## Builds observés (haut niveau)
-Source : 932 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 3764 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Lulu Support]] : 932 parties · 52% de victoires · 1er objet [[Ardent Censer]]
+- [[Lulu Support]] : 3731 parties · 51% de victoires · 1er objet [[Ardent Censer]]
+- [[Lulu Top]] : 23 parties · 30% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
+- [[Lulu Mid]] : 10 parties · 30% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

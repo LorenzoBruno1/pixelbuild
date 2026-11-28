@@ -2,52 +2,55 @@
 type: build
 champion: "Karma"
 role: Support
-games: 641
-winrate: 0.449
+games: 2634
+winrate: 0.476
 patch: "16.23"
 ---
 # Karma Support
 
 Champion : [[Karma]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**641 parties Maître+ · 45% de victoires · 10% des parties**
+**2634 parties Maître+ · 48% de victoires · 8% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Echoes of Helia]] | 295 | 46% | 45% |
-| 1er objet : [[Moonstone Renewer]] | 164 | 26% | 50% |
-| 1er objet : [[Shurelya's Battlesong]] | 64 | 10% | 36% |
-| Core : [[Echoes of Helia]] → [[Redemption]] → [[Moonstone Renewer]] | 21 | 3% | 48% |
-| Core : [[Echoes of Helia]] → [[Mikael's Blessing]] → [[Moonstone Renewer]] | 17 | 3% | 76% |
-| Core : [[Moonstone Renewer]] → [[Redemption]] → [[Echoes of Helia]] | 11 | 2% | 55% |
-| Bottes : [[Ionian Boots of Lucidity]] | 574 | 90% | 46% |
-| Bottes : [[Boots of Swiftness]] | 12 | 2% | 42% |
-| Bottes : [[Plated Steelcaps]] | 8 | 1% | 62% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 313 | 49% | 44% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Oracle Lens]] | 131 | 20% | 48% |
-| Sorts : [[Flash]] + [[Heal]] | 571 | 89% | 45% |
-| Sorts : [[Exhaust]] + [[Flash]] | 47 | 7% | 40% |
-| Compétences : E>Q>W (QEWQQREEEERQ) | 331 | 52% | 47% |
-| Compétences : Q>E>W (QEWQQRQEQERE) | 223 | 35% | 45% |
-| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Gathering Storm]] / [[Font of Life]] · [[Revitalize]] · Ability Haste, Adaptive Force, Health | 118 | 18% | 39% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Scorch]] / [[Sixth Sense]] · [[Ultimate Hunter]] · Ability Haste, Adaptive Force, Health | 39 | 6% | 46% |
+| 1er objet : [[Echoes of Helia]] | 1070 | 41% | 48% |
+| 1er objet : [[Moonstone Renewer]] | 806 | 31% | 49% |
+| 1er objet : [[Malignance]] | 222 | 8% | 50% |
+| Core : [[Echoes of Helia]] → [[Redemption]] → [[Moonstone Renewer]] | 95 | 4% | 41% |
+| Core : [[Echoes of Helia]] → [[Mikael's Blessing]] → [[Moonstone Renewer]] | 90 | 3% | 63% |
+| Core : [[Moonstone Renewer]] → [[Redemption]] → [[Echoes of Helia]] | 46 | 2% | 52% |
+| Bottes : [[Ionian Boots of Lucidity]] | 2308 | 88% | 48% |
+| Bottes : [[Sorcerer's Shoes]] | 60 | 2% | 43% |
+| Bottes : [[Mercury's Treads]] | 52 | 2% | 46% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 1312 | 50% | 47% |
+| Départ : [[Health Potion]] + [[Health Potion]] | 668 | 25% | 47% |
+| Sorts : [[Flash]] + [[Heal]] | 2060 | 78% | 48% |
+| Sorts : [[Exhaust]] + [[Flash]] | 376 | 14% | 44% |
+| Compétences : Q>E>W (QEWQQRQEQEREE) | 1279 | 49% | 48% |
+| Compétences : E>Q>W (QEWQQREEEERQ) | 992 | 38% | 50% |
+| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Gathering Storm]] / [[Font of Life]] · [[Revitalize]] · Ability Haste, Adaptive Force, Health | 792 | 30% | 46% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Scorch]] / [[Sixth Sense]] · [[Ultimate Hunter]] · Ability Haste, Adaptive Force, Health | 280 | 11% | 45% |
 
-**Objets les plus achetés** : [[Echoes of Helia]] 61% (46% V) · [[Moonstone Renewer]] 55% (51% V) · [[Mikael's Blessing]] 23% (52% V) · [[Shurelya's Battlesong]] 19% (38% V) · [[Redemption]] 16% (49% V) · [[Ardent Censer]] 7% (51% V) · [[Knight's Vow]] 6% (52% V) · [[Dawncore]] 6% (44% V) · [[Malignance]] 6% (56% V) · [[Staff of Flowing Water]] 5% (53% V) · [[Morellonomicon]] 2% (50% V) · [[Locket of the Iron Solari]] 2% (55% V)
+**Objets les plus achetés** : [[Moonstone Renewer]] 60% (49% V) · [[Echoes of Helia]] 56% (49% V) · [[Mikael's Blessing]] 22% (53% V) · [[Redemption]] 18% (52% V) · [[Shurelya's Battlesong]] 16% (49% V) · [[Malignance]] 14% (51% V) · [[Ardent Censer]] 12% (52% V) · [[Dawncore]] 5% (43% V) · [[Morellonomicon]] 4% (49% V) · [[Knight's Vow]] 3% (61% V) · [[Staff of Flowing Water]] 3% (49% V) · [[Locket of the Iron Solari]] 2% (47% V)
 
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Redemption]] si ≥ 2 assassins ennemis : vs burst, 64 parties, 48% V, ×1.5 plus souvent
-
-**Face à (même poste)** : [[Nautilus]] 36% (52) · [[Lulu]] 37% (49) · [[Nami]] 48% (48) · [[Thresh]] 51% (39) · [[Bard]] 48% (29) · [[Leona]] 50% (24) · [[Alistar]] 50% (24) · [[Seraphine]] 41% (22) · [[Milio]] 50% (22) · [[Rakan]] 45% (20)
+**Face à (même poste)** : [[Lulu]] 44% (205) · [[Thresh]] 47% (179) · [[Nami]] 49% (151) · [[Nautilus]] 43% (148) · [[Lux]] 54% (108) · [[Seraphine]] 42% (91) · [[Milio]] 60% (90) · [[Blitzcrank]] 43% (86) · [[Morgana]] 55% (86) · [[Leona]] 49% (82)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Nautilus]] : devant → [[Moonstone Renewer]] (3/8)
-- vs [[Lulu]] : devant → [[Shurelya's Battlesong]] (3/7)
-- vs [[Nami]] : devant → [[Moonstone Renewer]] (3/8)
+- vs [[Lulu]] : devant → [[Moonstone Renewer]] (12/40) · derrière → [[Moonstone Renewer]] (6/14)
+- vs [[Thresh]] : devant → [[Moonstone Renewer]] (8/32) · derrière → [[Moonstone Renewer]] (8/23)
+- vs [[Nami]] : devant → [[Moonstone Renewer]] (12/32) · derrière → [[Moonstone Renewer]] (4/21)
+- vs [[Nautilus]] : devant → [[Moonstone Renewer]] (6/21) · derrière → [[Moonstone Renewer]] (7/14)
+- vs [[Lux]] : derrière → [[Moonstone Renewer]] (11/33)
+- vs [[Seraphine]] : devant → [[Echoes of Helia]] (3/11)
+- vs [[Milio]] : devant → [[Redemption]] (5/18)
+- vs [[Blitzcrank]] : devant → [[Echoes of Helia]] (5/18) · derrière → [[Moonstone Renewer]] (3/6)
+- vs [[Morgana]] : devant → [[Echoes of Helia]] (4/17)
+- vs [[Leona]] : devant → [[Mikael's Blessing]] (5/13)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 82 | [[Moonstone Renewer]] 30% · [[Echoes of Helia]] 16% | [[Redemption]] 18% · [[Dawncore]] 15% |
-| À égalité | 326 | [[Moonstone Renewer]] 31% · [[Echoes of Helia]] 18% | [[Redemption]] 22% · [[Mikael's Blessing]] 19% |
-| Derrière | 85 | [[Moonstone Renewer]] 41% · [[Mikael's Blessing]] 13% | [[Redemption]] 23% · [[Mikael's Blessing]] 16% |
-- [[Moonstone Renewer]] en 2e objet : 30% quand devant, 41% quand derrière → plutôt **derrière**
+| Devant | 378 | [[Moonstone Renewer]] 27% · [[Echoes of Helia]] 16% | [[Redemption]] 17% · [[Mikael's Blessing]] 14% |
+| À égalité | 1331 | [[Moonstone Renewer]] 30% · [[Echoes of Helia]] 15% | [[Redemption]] 24% · [[Mikael's Blessing]] 15% |
+| Derrière | 397 | [[Moonstone Renewer]] 33% · [[Echoes of Helia]] 15% | [[Redemption]] 23% · [[Mikael's Blessing]] 18% |

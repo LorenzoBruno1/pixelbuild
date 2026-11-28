@@ -4,7 +4,7 @@ id: Belveth
 key: 200
 patch: "16.23.1"
 classes: [Fighter]
-profile: [AD, Healer, Tank]
+profile: [AD, Healer]
 resource: None
 attack: 4
 defense: 2
@@ -16,8 +16,8 @@ difficulty: 10
 Classes : [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 298 apparitions : **10% de dégâts magiques**, soins 529/min, contrôle 0.6 s/min, encaisse 2041/min.
-Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]]
+Mesuré sur 1257 apparitions : **12% de dégâts magiques**, soins 528/min, contrôle 0.7 s/min, encaisse 2054/min.
+Profils : [[Profil AD]] · [[Profil Healer]]
 
 ## Stats de base (niv. 1 → +par niveau)
 | Stat | Base | /niv |
@@ -104,9 +104,10 @@ True form lasts {{ steroidduration }} seconds, increased to {{ steroiddurationup
 - Valeurs : `PassiveStacksOnDevour` 1 · `OnHitDamage` 2 / 4 / 6 · `CorpseDuration` 15 · `BaseDamage` 150 / 200 / 250 · `MissingHealthDamage` 0.2 · `AoERange` 500 · `MaxExecuteVsMonsters` 1500 · `SteroidDuration` 45 · `SteroidDurationUpgrade` 90 · `StackThresholdForUpgrade` 40 · `StackThresholdForPermanent` 80 · `VoidDuration` 180 · `MinionRadius` 1000 · `BonusAARange` 25 / 75 / 125 · `RPassiveStackDuration` 5 · `BaseMaxHealth` 100 / 250 / 400 · `TotalASMod` 0.06 / 0.13 / 0.2 · `MaxEpicMonsterStacks` 8 · `VoidlingHPScale` 0.2 / 0.45 / 0.7 · `VoidlingADScale` 1.1 · `MeleeVoidlingSkinScaleMod` 0.15 · `VoidlingMovementSpeedMod` 100 · `SizeIncreasePercent` 0.05 / 0.13 / 0.21
 
 ## Builds observés (haut niveau)
-Source : 207 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1032 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Bel'Veth Jungle]] : 207 parties · 49% de victoires · 1er objet [[Kraken Slayer]]
+- [[Bel'Veth Jungle]] : 1019 parties · 52% de victoires · 1er objet [[Kraken Slayer]]
+- [[Bel'Veth Top]] : 13 parties · 15% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

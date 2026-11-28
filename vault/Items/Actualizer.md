@@ -20,8 +20,9 @@ For 8 seconds, your mana is Empowered. While Empowered, your spells cost 100% mo
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Ryze Mid]] : acheté dans 51% des parties (84), 57% de victoires
-- [[Ryze Top]] : acheté dans 61% des parties (19), 63% de victoires
+- [[Ryze Mid]] : acheté dans 51% des parties (429), 52% de victoires
+- [[Ryze Top]] : acheté dans 59% des parties (122), 57% de victoires
+- [[Ryze ADC]] : acheté dans 60% des parties (6), 50% de victoires
 
 ## Acheté en réaction à la compo adverse
 -

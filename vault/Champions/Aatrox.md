@@ -16,7 +16,7 @@ difficulty: 4
 Classes : [[Classe Fighter]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 606 apparitions : **8% de dégâts magiques**, soins 502/min, contrôle 0.8 s/min, encaisse 2274/min.
+Mesuré sur 3825 apparitions : **8% de dégâts magiques**, soins 515/min, contrôle 0.8 s/min, encaisse 2394/min.
 Profils : [[Profil AD]] · [[Profil Healer]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -87,11 +87,13 @@ Champion takedowns extend the duration of this effect by {{ rextension }} second
 - Valeurs : `RDuration` 10 · `RERechargeBonus` 0.5 · `RMovementSpeed` 0.15 / 0.2 / 0.25 · `RMovementSpeedBonus` 0.6 / 0.8 / 1 · `RTotalADAmp` 0.2 / 0.3 / 0.4 · `RBonusADRange` 75 · `RSpeedMinDuration` 3 · `RFXExtraDuration` 0.6 · `RPercentBloodWellToBoostToMax` 0.8 · `RHealingAmp` 0.5 / 0.75 / 1 · `RExtension` 5 · `RFearRadius` 600 · `RMinionFearDuration` 3 · `RChampionFearDuration` 1
 
 ## Builds observés (haut niveau)
-Source : 409 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2467 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Aatrox Top]] : 327 parties · 53% de victoires · 1er objet [[Eclipse]]
-- [[Aatrox Jungle]] : 71 parties · 56% de victoires · 1er objet [[Hubris]]
-- [[Aatrox Mid]] : 11 parties · 36% de victoires · 1er objet [[Eclipse]] ⚠️ petit échantillon
+- [[Aatrox Top]] : 2130 parties · 50% de victoires · 1er objet [[Eclipse]]
+- [[Aatrox Jungle]] : 260 parties · 54% de victoires · 1er objet [[Hubris]]
+- [[Aatrox Mid]] : 44 parties · 39% de victoires · 1er objet [[Eclipse]]
+- [[Aatrox Support]] : 22 parties · 68% de victoires · 1er objet [[Voltaic Cyclosword]] ⚠️ petit échantillon
+- [[Aatrox ADC]] : 11 parties · 55% de victoires · 1er objet [[Eclipse]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

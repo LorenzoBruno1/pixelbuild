@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 566 apparitions : **75% de dégâts magiques**, soins 388/min, contrôle 1.2 s/min, encaisse 1621/min.
+Mesuré sur 2133 apparitions : **77% de dégâts magiques**, soins 371/min, contrôle 1.3 s/min, encaisse 1702/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -96,9 +96,9 @@ Gains Move Speed, charming and dealing magic damage to enemies touched.
 - Valeurs : `BaseDamage` 100 / 200 / 300 · `Duration` 4 · `CharmDuration` 1 / 1.25 / 1.5 · `BuffExtensionDuration` 0.25 · `InitialCastSpeed` 75 · `TouchSpeed` 150 · `TouchRadius` 150
 
 ## Builds observés (haut niveau)
-Source : 444 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1492 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Rakan Support]] : 444 parties · 50% de victoires · 1er objet [[Zeke's Convergence]]
+- [[Rakan Support]] : 1492 parties · 50% de victoires · 1er objet [[Zeke's Convergence]]
 
 ## Conseils
 **Avec :**

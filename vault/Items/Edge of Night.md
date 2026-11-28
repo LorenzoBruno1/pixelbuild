@@ -20,22 +20,22 @@ Grants a Spell Shield that blocks the next enemy Ability.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Qiyana Jungle]] : acheté dans 48% des parties (290), 55% de victoires
-- [[Pyke Support]] : acheté dans 42% des parties (163), 63% de victoires
-- [[Kha'Zix Jungle]] : acheté dans 39% des parties (155), 64% de victoires
-- [[Talon Jungle]] : acheté dans 35% des parties (152), 60% de victoires
-- [[Rengar Jungle]] : acheté dans 43% des parties (134), 57% de victoires
-- [[Jayce Jungle]] : acheté dans 37% des parties (113), 51% de victoires
-- [[Lee Sin Jungle]] : acheté dans 7% des parties (81), 53% de victoires
-- [[Zed Mid]] : acheté dans 18% des parties (80), 62% de victoires
-- [[Jayce Top]] : acheté dans 12% des parties (70), 56% de victoires
-- [[Kayn Jungle]] : acheté dans 23% des parties (56), 64% de victoires
-- [[Qiyana Mid]] : acheté dans 20% des parties (35), 63% de victoires
-- [[Zed Jungle]] : acheté dans 27% des parties (33), 55% de victoires
+- [[Qiyana Jungle]] : acheté dans 45% des parties (870), 54% de victoires
+- [[Kha'Zix Jungle]] : acheté dans 45% des parties (860), 57% de victoires
+- [[Pyke Support]] : acheté dans 46% des parties (798), 55% de victoires
+- [[Kayn Jungle]] : acheté dans 22% des parties (530), 53% de victoires
+- [[Talon Jungle]] : acheté dans 36% des parties (522), 57% de victoires
+- [[Jayce Jungle]] : acheté dans 43% des parties (472), 50% de victoires
+- [[Zed Mid]] : acheté dans 16% des parties (460), 59% de victoires
+- [[Rengar Jungle]] : acheté dans 38% des parties (444), 58% de victoires
+- [[Lee Sin Jungle]] : acheté dans 7% des parties (363), 53% de victoires
+- [[Quinn Jungle]] : acheté dans 53% des parties (306), 56% de victoires
+- [[Jayce Top]] : acheté dans 11% des parties (251), 58% de victoires
+- [[Miss Fortune ADC]] : acheté dans 8% des parties (244), 62% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Kayn Jungle]] si ≥ 3 AP (30 parties)
-- [[Varus ADC]] si ≥ 2 assassins (22 parties)
-- [[Varus ADC]] si ≥ 3 AD (20 parties)
-- [[Talon Jungle]] si ≥ 3 heavy CC (17 parties)
-- [[Rengar Jungle]] si ≥ 3 heavy CC (19 parties)
+- [[Naafiri Top]] si ≥ 3 AD (13 parties)
+- [[Naafiri Top]] si ≥ 2 assassins (14 parties)
+- [[Varus ADC]] si ≥ 3 AD (90 parties)
+- [[Qiyana Mid]] si ≥ 3 heavy CC (14 parties)
+- [[Qiyana Top]] si ≥ 2 assassins (8 parties)

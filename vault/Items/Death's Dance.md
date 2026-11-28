@@ -23,35 +23,33 @@ When a champion that you damaged within 3 seconds dies, cleanse Ignore Pain's re
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Lee Sin Jungle]] : acheté dans 44% des parties (502), 57% de victoires
-- [[Hecarim Jungle]] : acheté dans 70% des parties (312), 52% de victoires
-- [[Jarvan IV Jungle]] : acheté dans 42% des parties (243), 57% de victoires
-- [[Ambessa Top]] : acheté dans 43% des parties (205), 57% de victoires
-- [[Yone Mid]] : acheté dans 32% des parties (177), 56% de victoires
-- [[Olaf Top]] : acheté dans 47% des parties (162), 55% de victoires
-- [[Naafiri Jungle]] : acheté dans 42% des parties (152), 59% de victoires
-- [[Fiora Top]] : acheté dans 38% des parties (141), 58% de victoires
-- [[Renekton Top]] : acheté dans 33% des parties (125), 50% de victoires
-- [[Irelia Top]] : acheté dans 32% des parties (121), 57% de victoires
-- [[Yasuo Mid]] : acheté dans 30% des parties (120), 61% de victoires
-- [[Darius Top]] : acheté dans 34% des parties (114), 57% de victoires
+- [[Lee Sin Jungle]] : acheté dans 42% des parties (2119), 54% de victoires
+- [[Hecarim Jungle]] : acheté dans 70% des parties (1214), 56% de victoires
+- [[Jarvan IV Jungle]] : acheté dans 37% des parties (982), 55% de victoires
+- [[Yasuo Mid]] : acheté dans 25% des parties (786), 57% de victoires
+- [[Yone Mid]] : acheté dans 28% des parties (784), 57% de victoires
+- [[Aatrox Top]] : acheté dans 36% des parties (768), 57% de victoires
+- [[Darius Top]] : acheté dans 32% des parties (722), 54% de victoires
+- [[Renekton Top]] : acheté dans 39% des parties (705), 56% de victoires
+- [[Wukong Jungle]] : acheté dans 41% des parties (675), 57% de victoires
+- [[Master Yi Jungle]] : acheté dans 23% des parties (621), 60% de victoires
+- [[Kayn Jungle]] : acheté dans 25% des parties (610), 57% de victoires
+- [[Irelia Top]] : acheté dans 40% des parties (576), 58% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Nocturne Jungle]] si ≥ 2 assassins (24 parties)
-- [[Zaahen Jungle]] si ≥ 2 assassins (21 parties)
-- [[Trundle Top]] si ≥ 2 tanks (8 parties)
-- [[Wukong Top]] si ≥ 3 AD (10 parties)
-- [[Yone Top]] si ≥ 2 assassins (60 parties)
-- [[Yasuo Top]] si ≥ 2 assassins (28 parties)
-- [[Yasuo Mid]] si ≥ 2 assassins (69 parties)
-- [[Kayn Jungle]] si ≥ 3 AD (22 parties)
-- [[Kayn Jungle]] si ≥ 2 assassins (21 parties)
-- [[Kayn Jungle]] si ≥ 2 tanks (21 parties)
-- [[Warwick Jungle]] si ≥ 3 AD (10 parties)
-- [[Irelia Mid]] si ≥ 3 AD (42 parties)
-- [[Renekton Mid]] si ≥ 3 AD (8 parties)
-- [[Pantheon Top]] si ≥ 2 assassins (23 parties)
-- [[Pantheon Top]] si ≥ 2 healers (18 parties)
-- [[Pantheon Top]] si ≥ 3 AD (22 parties)
-- [[Pantheon Top]] si ≥ 2 tanks (22 parties)
-- [[Olaf Jungle]] si ≥ 2 tanks (11 parties)
+- [[Shyvana Top]] si ≥ 3 AD (17 parties)
+- [[Shyvana Top]] si ≥ 2 tanks (14 parties)
+- [[Camille Jungle]] si ≥ 3 AD (11 parties)
+- [[Briar Mid]] si ≥ 2 tanks (8 parties)
+- [[Yone ADC]] si ≥ 3 AP (12 parties)
+- [[Xin Zhao Top]] si ≥ 3 AD (9 parties)
+- [[Naafiri Top]] si ≥ 3 AD (16 parties)
+- [[Naafiri Top]] si ≥ 2 assassins (16 parties)
+- [[Naafiri Top]] si ≥ 2 healers (10 parties)
+- [[Kayn Jungle]] si ≥ 2 tanks (339 parties)
+- [[Kayn Top]] si ≥ 2 assassins (23 parties)
+- [[Kayn Top]] si ≥ 3 AD (18 parties)
+- [[Talon Mid]] si ≥ 2 assassins (43 parties)
+- [[Talon Mid]] si ≥ 3 AD (36 parties)
+- [[Katarina ADC]] si ≥ 2 assassins (43 parties)
+- [[Illaoi Mid]] si ≥ 3 AD (8 parties)

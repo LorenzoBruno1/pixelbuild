@@ -16,7 +16,7 @@ difficulty: 9
 Classes : [[Classe Mage]] · [[Classe Marksman]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 766 apparitions : **85% de dégâts magiques**, soins 163/min, contrôle 1.4 s/min, encaisse 1272/min.
+Mesuré sur 3492 apparitions : **86% de dégâts magiques**, soins 162/min, contrôle 1.3 s/min, encaisse 1310/min.
 Profils : [[Profil AP]] · [[Profil HeavyCC]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -90,12 +90,12 @@ Recast: Twisted Fate teleports up to {{ e4 }} units away.{{ spellmodifierdescrip
 - Valeurs : `RecastDuration` 6 / 8 / 10
 
 ## Builds observés (haut niveau)
-Source : 541 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2378 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Twisted Fate Mid]] : 464 parties · 52% de victoires · 1er objet [[Rod of Ages]]
-- [[Twisted Fate Top]] : 35 parties · 54% de victoires · 1er objet [[Kraken Slayer]]
-- [[Twisted Fate ADC]] : 26 parties · 54% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
-- [[Twisted Fate Support]] : 16 parties · 50% de victoires · 1er objet [[Imperial Mandate]] ⚠️ petit échantillon
+- [[Twisted Fate Mid]] : 2078 parties · 51% de victoires · 1er objet [[Rod of Ages]]
+- [[Twisted Fate Top]] : 109 parties · 50% de victoires · 1er objet [[Kraken Slayer]]
+- [[Twisted Fate Support]] : 99 parties · 52% de victoires · 1er objet [[Rapid Firecannon]]
+- [[Twisted Fate ADC]] : 92 parties · 51% de victoires · 1er objet [[Kraken Slayer]]
 
 ## Conseils
 **Avec :**

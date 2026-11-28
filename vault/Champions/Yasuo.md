@@ -16,7 +16,7 @@ difficulty: 10
 Classes : [[Classe Fighter]] · [[Classe Assassin]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 996 apparitions : **9% de dégâts magiques**, soins 199/min, contrôle 0.9 s/min, encaisse 1877/min.
+Mesuré sur 8355 apparitions : **9% de dégâts magiques**, soins 236/min, contrôle 0.8 s/min, encaisse 2024/min.
 Profils : [[Profil AD]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -102,11 +102,13 @@ Afterwards, Yasuo's critical strikes ignore {{ rpercentarmorpen }}% bonus Armor 
 - Valeurs : `RBaseDamage` 200 / 350 / 500 · `RPercentArmorPen` 60 · `RBuffDuration` 15 · `RKnockupDuration` 1 · `RRadius` 400 · `RCastSearchRadius` 1100
 
 ## Builds observés (haut niveau)
-Source : 714 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 5181 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Yasuo Mid]] : 394 parties · 54% de victoires · 1er objet [[Immortal Shieldbow]]
-- [[Yasuo Top]] : 189 parties · 51% de victoires · 1er objet [[Immortal Shieldbow]]
-- [[Yasuo ADC]] : 131 parties · 49% de victoires · 1er objet [[Immortal Shieldbow]]
+- [[Yasuo Mid]] : 3092 parties · 51% de victoires · 1er objet [[Immortal Shieldbow]]
+- [[Yasuo Top]] : 1376 parties · 50% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Yasuo ADC]] : 637 parties · 53% de victoires · 1er objet [[Immortal Shieldbow]]
+- [[Yasuo Support]] : 48 parties · 48% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Yasuo Jungle]] : 28 parties · 29% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

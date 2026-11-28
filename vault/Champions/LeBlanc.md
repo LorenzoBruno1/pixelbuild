@@ -16,7 +16,7 @@ difficulty: 9
 Classes : [[Classe Assassin]] · [[Classe Mage]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 533 apparitions : **93% de dégâts magiques**, soins 133/min, contrôle 0.6 s/min, encaisse 1136/min.
+Mesuré sur 3163 apparitions : **94% de dégâts magiques**, soins 134/min, contrôle 0.6 s/min, encaisse 1162/min.
 Profils : [[Profil AP]] · [[Profil Assassin]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -107,10 +107,12 @@ Mimicked Ethereal Chains deals {{ re1damage }} magic damage when shackled and {{
 - Valeurs : `RQ1Base` 70 / 150 / 230 · `RQ2Base` 140 / 300 / 460 · `RWBase` 150 / 315 / 480 · `RE1Base` 70 / 150 / 230 · `RE2Base` 140 / 300 / 460 · `RQMarkDuration` 3.5 · `RQ1RE1BaseAPRatio` 0.4
 
 ## Builds observés (haut niveau)
-Source : 353 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2119 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[LeBlanc Mid]] : 312 parties · 45% de victoires · 1er objet [[Luden's Echo]]
-- [[LeBlanc Support]] : 41 parties · 37% de victoires · 1er objet [[Luden's Echo]]
+- [[LeBlanc Mid]] : 1813 parties · 51% de victoires · 1er objet [[Luden's Echo]]
+- [[LeBlanc Support]] : 250 parties · 46% de victoires · 1er objet [[Luden's Echo]]
+- [[LeBlanc Top]] : 43 parties · 60% de victoires · 1er objet [[Luden's Echo]]
+- [[LeBlanc ADC]] : 13 parties · 46% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

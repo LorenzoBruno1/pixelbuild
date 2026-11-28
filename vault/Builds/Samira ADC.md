@@ -2,56 +2,60 @@
 type: build
 champion: "Samira"
 role: ADC
-games: 177
-winrate: 0.531
+games: 1216
+winrate: 0.521
 patch: "16.23"
 ---
 # Samira ADC
 
 Champion : [[Samira]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 
-**177 parties Maître+ · 53% de victoires · 3% des parties**
+**1216 parties Maître+ · 52% de victoires · 4% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[The Collector]] | 156 | 88% | 51% |
-| 1er objet : [[Infinity Edge]] | 15 | 8% | 73% |
-| 1er objet : [[Hubris]] | 4 | 2% | 75% |
-| Core : [[The Collector]] → [[Infinity Edge]] → [[Lord Dominik's Regards]] | 82 | 46% | 57% |
-| Core : [[The Collector]] → [[Infinity Edge]] → [[Immortal Shieldbow]] | 19 | 11% | 68% |
-| Core : [[Infinity Edge]] → [[Lord Dominik's Regards]] → [[The Collector]] | 9 | 5% | 67% |
-| Bottes : [[Gluttonous Greaves]] | 71 | 40% | 58% |
-| Bottes : [[Plated Steelcaps]] | 45 | 25% | 51% |
-| Bottes : [[Mercury's Treads]] | 32 | 18% | 53% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 93 | 52% | 58% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 54 | 30% | 52% |
-| Sorts : [[Flash]] + [[Barrier]] | 103 | 58% | 59% |
-| Sorts : [[Exhaust]] + [[Flash]] | 53 | 30% | 49% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 174 | 98% | 53% |
-| Compétences : Q>W>E (QEWQQRQWQWRWWE) | 1 | 1% | 100% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Bloodline]] · [[Last Stand]] / [[Taste of Blood]] · [[Treasure Hunter]] · Attack Speed, Adaptive Force, Health Scaling | 51 | 29% | 51% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Bloodline]] · [[Coup de Grace]] / [[Sudden Impact]] · [[Treasure Hunter]] · Attack Speed, Adaptive Force, Tenacity & Slow Resist | 18 | 10% | 72% |
+| 1er objet : [[The Collector]] | 1101 | 90% | 52% |
+| 1er objet : [[Hubris]] | 59 | 5% | 52% |
+| 1er objet : [[Infinity Edge]] | 20 | 2% | 70% |
+| Core : [[The Collector]] → [[Infinity Edge]] → [[Lord Dominik's Regards]] | 388 | 32% | 58% |
+| Core : [[The Collector]] → [[Infinity Edge]] → [[Immortal Shieldbow]] | 226 | 19% | 61% |
+| Core : [[The Collector]] → [[Infinity Edge]] → [[Mortal Reminder]] | 57 | 5% | 49% |
+| Bottes : [[Gluttonous Greaves]] | 441 | 36% | 57% |
+| Bottes : [[Plated Steelcaps]] | 429 | 35% | 53% |
+| Bottes : [[Mercury's Treads]] | 188 | 16% | 50% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] | 668 | 55% | 54% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 414 | 34% | 52% |
+| Sorts : [[Flash]] + [[Barrier]] | 860 | 71% | 54% |
+| Sorts : [[Exhaust]] + [[Flash]] | 220 | 18% | 50% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 1158 | 95% | 53% |
+| Compétences : Q>W>E (QEWQQRQWQWRWWE) | 38 | 3% | 42% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Bloodline]] · [[Last Stand]] / [[Taste of Blood]] · [[Treasure Hunter]] · Attack Speed, Adaptive Force, Health Scaling | 485 | 40% | 52% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Bloodline]] · [[Last Stand]] / [[Bone Plating]] · [[Revitalize]] · Attack Speed, Adaptive Force, Health Scaling | 215 | 18% | 48% |
 
-**Objets les plus achetés** : [[The Collector]] 99% (53% V) · [[Infinity Edge]] 90% (56% V) · [[Lord Dominik's Regards]] 62% (61% V) · [[Immortal Shieldbow]] 38% (62% V) · [[Bloodthirster]] 13% (65% V) · [[Guardian Angel]] 7% (58% V) · [[Mortal Reminder]] 6% (50% V) · [[Mercurial Scimitar]] 4% (38% V) · [[Endless Hunger]] 3% (50% V) · [[Hubris]] 2% (75% V) · [[Death's Dance]] 2% (67% V) · [[Serpent's Fang]] 1% (0% V)
+**Objets les plus achetés** : [[The Collector]] 98% (53% V) · [[Infinity Edge]] 86% (56% V) · [[Lord Dominik's Regards]] 48% (60% V) · [[Immortal Shieldbow]] 45% (61% V) · [[Bloodthirster]] 19% (65% V) · [[Mortal Reminder]] 10% (56% V) · [[Guardian Angel]] 10% (65% V) · [[Hubris]] 6% (51% V) · [[Mercurial Scimitar]] 4% (52% V) · [[Endless Hunger]] 4% (66% V) · [[Maw of Malmortius]] 1% (53% V) · [[Kaenic Rookern]] 1% (67% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Bloodthirster]] si ≥ 3 AD ennemis : vs physical damage, 16 parties, 75% V, ×1.8 plus souvent
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 33 parties, 48% V
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 17 parties, 47% V
-- [[Plated Steelcaps]] si ≥ 3 heavy CC ennemis : vs crowd control, 8 parties, 25% V
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 106 parties, 48% V
+- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 26 parties, 58% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 269 parties, 54% V
 
-**Face à (même poste)** : [[Jhin]] 64% (22) · [[Ezreal]] 69% (16) · [[Kai'Sa]] 23% (13) · [[Xayah]] 60% (10) · [[Tristana]] 50% (10) · [[Lucian]] 44% (9) · [[Nilah]] 50% (8) · [[Jinx]] 62% (8) · [[Yunara]] 57% (7) · [[Corki]] 57% (7)
+**Face à (même poste)** : [[Kai'Sa]] 50% (129) · [[Jhin]] 60% (105) · [[Ezreal]] 50% (93) · [[Caitlyn]] 57% (76) · [[Jinx]] 41% (75) · [[Miss Fortune]] 56% (66) · [[Yunara]] 62% (58) · [[Lucian]] 60% (57) · [[Ashe]] 46% (54) · [[Xayah]] 50% (46)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Jhin]] : devant → [[Infinity Edge]] (7/9)
-- vs [[Ezreal]] : devant → [[Infinity Edge]] (5/8)
-- vs [[Kai'Sa]] : devant → [[Infinity Edge]] (6/7) · derrière → [[Infinity Edge]] (6/6)
-- vs [[Tristana]] : devant → [[Infinity Edge]] (7/7)
-- vs [[Lucian]] : devant → [[Infinity Edge]] (4/5)
+- vs [[Kai'Sa]] : devant → [[Infinity Edge]] (43/59) · derrière → [[Infinity Edge]] (31/37)
+- vs [[Jhin]] : devant → [[Infinity Edge]] (39/47) · derrière → [[Infinity Edge]] (18/23)
+- vs [[Ezreal]] : devant → [[Infinity Edge]] (25/34) · derrière → [[Infinity Edge]] (21/27)
+- vs [[Caitlyn]] : devant → [[Infinity Edge]] (24/34) · derrière → [[Infinity Edge]] (9/17)
+- vs [[Jinx]] : devant → [[Infinity Edge]] (27/33) · derrière → [[Infinity Edge]] (13/16)
+- vs [[Miss Fortune]] : devant → [[Infinity Edge]] (16/26) · derrière → [[Infinity Edge]] (10/17)
+- vs [[Yunara]] : devant → [[Infinity Edge]] (21/25) · derrière → [[Infinity Edge]] (8/11)
+- vs [[Lucian]] : devant → [[Infinity Edge]] (21/26) · derrière → [[Infinity Edge]] (12/16)
+- vs [[Ashe]] : devant → [[Infinity Edge]] (20/23) · derrière → [[Infinity Edge]] (4/8)
+- vs [[Xayah]] : devant → [[Infinity Edge]] (14/18) · derrière → [[Infinity Edge]] (8/12)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 73 | [[Infinity Edge]] 88% · [[The Collector]] 10% | [[Lord Dominik's Regards]] 74% · [[Immortal Shieldbow]] 16% |
-| À égalité | 49 | [[Infinity Edge]] 80% · [[The Collector]] 16% | [[Lord Dominik's Regards]] 73% · [[Infinity Edge]] 9% |
-| Derrière | 42 | [[Infinity Edge]] 83% · [[The Collector]] 10% | [[Lord Dominik's Regards]] 70% · [[Immortal Shieldbow]] 20% |
+| Devant | 496 | [[Infinity Edge]] 77% · [[The Collector]] 7% | [[Lord Dominik's Regards]] 49% · [[Immortal Shieldbow]] 24% |
+| À égalité | 346 | [[Infinity Edge]] 78% · [[The Collector]] 9% | [[Lord Dominik's Regards]] 50% · [[Immortal Shieldbow]] 22% |
+| Derrière | 290 | [[Infinity Edge]] 76% · [[Immortal Shieldbow]] 9% | [[Lord Dominik's Regards]] 49% · [[Immortal Shieldbow]] 26% |

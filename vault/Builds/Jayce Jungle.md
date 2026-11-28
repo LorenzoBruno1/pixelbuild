@@ -2,57 +2,54 @@
 type: build
 champion: "Jayce"
 role: Jungle
-games: 305
-winrate: 0.452
+games: 1098
+winrate: 0.456
 patch: "16.23"
 ---
 # Jayce Jungle
 
 Champion : [[Jayce]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
-**305 parties Maître+ · 45% de victoires · 4% des parties**
+**1098 parties Maître+ · 46% de victoires · 3% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Voltaic Cyclosword]] | 175 | 57% | 43% |
-| 1er objet : [[Youmuu's Ghostblade]] | 65 | 21% | 38% |
-| 1er objet : [[Bastionbreaker]] | 38 | 12% | 60% |
-| Core : [[Voltaic Cyclosword]] → [[Bastionbreaker]] → [[Edge of Night]] | 45 | 15% | 44% |
-| Core : [[Voltaic Cyclosword]] → [[Bastionbreaker]] → [[Serpent's Fang]] | 37 | 12% | 51% |
-| Core : [[Voltaic Cyclosword]] → [[Bastionbreaker]] → [[Lord Dominik's Regards]] | 24 | 8% | 46% |
-| Bottes : [[Ionian Boots of Lucidity]] | 174 | 57% | 48% |
-| Bottes : [[Mercury's Treads]] | 17 | 6% | 47% |
-| Bottes : [[Plated Steelcaps]] | 16 | 5% | 56% |
-| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 130 | 43% | 46% |
-| Départ : [[Scorchclaw Pup]] + [[Stealth Ward]] | 76 | 25% | 49% |
-| Sorts : [[Flash]] + [[Smite]] | 305 | 100% | 45% |
-| Compétences : Q>W>E (QWEQQWQWQWWQWEEEEE) | 284 | 93% | 46% |
-| Compétences : Q>E>W (WQEQQEQEQEEQEWWWWW) | 20 | 7% | 40% |
-| Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Cosmic Insight]] / [[Cut Down]] · [[Legend Haste]] · Adaptive Force, Adaptive Force, Health Scaling | 87 | 28% | 46% |
-| Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Cosmic Insight]] / [[Legend Haste]] · [[Cut Down]] · Adaptive Force, Adaptive Force, Health | 50 | 16% | 36% |
+| 1er objet : [[Voltaic Cyclosword]] | 664 | 60% | 46% |
+| 1er objet : [[Youmuu's Ghostblade]] | 209 | 19% | 40% |
+| 1er objet : [[Hubris]] | 121 | 11% | 50% |
+| Core : [[Voltaic Cyclosword]] → [[Bastionbreaker]] → [[Edge of Night]] | 199 | 18% | 46% |
+| Core : [[Voltaic Cyclosword]] → [[Bastionbreaker]] → [[Serpent's Fang]] | 128 | 12% | 59% |
+| Core : [[Youmuu's Ghostblade]] → [[Bastionbreaker]] → [[Voltaic Cyclosword]] | 72 | 7% | 44% |
+| Bottes : [[Ionian Boots of Lucidity]] | 701 | 64% | 47% |
+| Bottes : [[Plated Steelcaps]] | 88 | 8% | 42% |
+| Bottes : [[Mercury's Treads]] | 68 | 6% | 41% |
+| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 472 | 43% | 46% |
+| Départ : [[Scorchclaw Pup]] + [[Health Potion]] | 191 | 17% | 38% |
+| Sorts : [[Flash]] + [[Smite]] | 1097 | 100% | 46% |
+| Sorts : [[Smite]] + [[Ignite]] | 1 | 0% | 100% |
+| Compétences : Q>W>E (QWEQQWQWQWWQWEEEEE) | 966 | 88% | 46% |
+| Compétences : Q>E>W (QWEQQEQEQEEQEWWWWW) | 123 | 11% | 41% |
+| Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Cosmic Insight]] / [[Cut Down]] · [[Legend Haste]] · Adaptive Force, Adaptive Force, Health Scaling | 394 | 36% | 45% |
+| Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Cosmic Insight]] / [[Sudden Impact]] · [[Treasure Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 266 | 24% | 50% |
 
-**Objets les plus achetés** : [[Voltaic Cyclosword]] 96% (46% V) · [[Bastionbreaker]] 79% (46% V) · [[Edge of Night]] 37% (51% V) · [[Serpent's Fang]] 31% (50% V) · [[Youmuu's Ghostblade]] 30% (38% V) · [[Lord Dominik's Regards]] 29% (55% V) · [[Serylda's Grudge]] 12% (61% V) · [[Guardian Angel]] 8% (56% V) · [[Hubris]] 6% (50% V) · [[Mortal Reminder]] 3% (33% V) · [[Maw of Malmortius]] 3% (38% V) · [[Umbral Glaive]] 2% (14% V)
+**Objets les plus achetés** : [[Voltaic Cyclosword]] 94% (46% V) · [[Bastionbreaker]] 74% (47% V) · [[Edge of Night]] 43% (50% V) · [[Serpent's Fang]] 30% (50% V) · [[Youmuu's Ghostblade]] 29% (43% V) · [[Lord Dominik's Regards]] 24% (55% V) · [[Serylda's Grudge]] 23% (50% V) · [[Hubris]] 12% (53% V) · [[Guardian Angel]] 12% (47% V) · [[Maw of Malmortius]] 4% (42% V) · [[Mortal Reminder]] 4% (51% V) · [[The Collector]] 2% (59% V)
 
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Lord Dominik's Regards]] si ≥ 2 tanks ennemis : vs tanks, 55 parties, 56% V, ×1.6 plus souvent
-
-**Face à (même poste)** : [[Lee Sin]] 48% (31) · [[Jarvan IV]] 56% (16) · [[Graves]] 40% (15) · [[Qiyana]] 46% (13) · [[Taliyah]] 15% (13) · [[Viego]] 42% (12) · [[Sylas]] 33% (12) · [[Nidalee]] 58% (12) · [[Kindred]] 36% (11) · [[Cho'Gath]] 56% (9)
+**Face à (même poste)** : [[Lee Sin]] 51% (120) · [[Graves]] 44% (62) · [[Jarvan IV]] 42% (55) · [[Master Yi]] 38% (39) · [[Hecarim]] 42% (36) · [[Sylas]] 39% (33) · [[Qiyana]] 53% (32) · [[Kha'Zix]] 47% (30) · [[Viego]] 38% (29) · [[Talon]] 34% (29)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Lee Sin]] : devant → [[Bastionbreaker]] (4/8) · derrière → [[Bastionbreaker]] (4/5)
-- vs [[Jarvan IV]] : devant → [[Voltaic Cyclosword]] (3/6)
-- vs [[Qiyana]] : devant → [[Voltaic Cyclosword]] (3/6)
-- vs [[Taliyah]] : derrière → [[Voltaic Cyclosword]] (3/6)
-- vs [[Viego]] : derrière → [[Bastionbreaker]] (5/5)
-- vs [[Sylas]] : derrière → [[Bastionbreaker]] (3/5)
-- vs [[Nidalee]] : derrière → [[Voltaic Cyclosword]] (4/5)
-- vs [[Cho'Gath]] : devant → [[Bastionbreaker]] (4/7)
+- vs [[Lee Sin]] : devant → [[Bastionbreaker]] (24/42) · derrière → [[Bastionbreaker]] (11/15)
+- vs [[Graves]] : devant → [[Bastionbreaker]] (8/15) · derrière → [[Bastionbreaker]] (11/17)
+- vs [[Jarvan IV]] : devant → [[Bastionbreaker]] (14/21) · derrière → [[Bastionbreaker]] (7/9)
+- vs [[Master Yi]] : devant → [[Bastionbreaker]] (5/10) · derrière → [[Voltaic Cyclosword]] (5/10)
+- vs [[Hecarim]] : devant → [[Bastionbreaker]] (6/8) · derrière → [[Bastionbreaker]] (4/8)
+- vs [[Sylas]] : devant → [[Bastionbreaker]] (8/8) · derrière → [[Bastionbreaker]] (6/10)
+- vs [[Qiyana]] : devant → [[Voltaic Cyclosword]] (5/10) · derrière → [[Bastionbreaker]] (4/5)
+- vs [[Viego]] : devant → [[Bastionbreaker]] (5/9) · derrière → [[Bastionbreaker]] (9/11)
+- vs [[Talon]] : devant → [[Bastionbreaker]] (3/5) · derrière → [[Voltaic Cyclosword]] (4/8)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 85 | [[Bastionbreaker]] 51% · [[Voltaic Cyclosword]] 28% | [[Edge of Night]] 30% · [[Bastionbreaker]] 19% |
-| À égalité | 132 | [[Bastionbreaker]] 48% · [[Voltaic Cyclosword]] 36% | [[Edge of Night]] 26% · [[Serpent's Fang]] 22% |
-| Derrière | 73 | [[Bastionbreaker]] 56% · [[Voltaic Cyclosword]] 40% | [[Edge of Night]] 32% · [[Lord Dominik's Regards]] 22% |
-- [[Serpent's Fang]] en 2e objet : 16% quand devant, 1% quand derrière → plutôt **devant**
-- [[Voltaic Cyclosword]] en 2e objet : 28% quand devant, 40% quand derrière → plutôt **derrière**
+| Devant | 343 | [[Bastionbreaker]] 58% · [[Voltaic Cyclosword]] 29% | [[Edge of Night]] 28% · [[Serpent's Fang]] 20% |
+| À égalité | 486 | [[Bastionbreaker]] 53% · [[Voltaic Cyclosword]] 32% | [[Edge of Night]] 36% · [[Serpent's Fang]] 16% |
+| Derrière | 201 | [[Bastionbreaker]] 52% · [[Voltaic Cyclosword]] 36% | [[Edge of Night]] 36% · [[Bastionbreaker]] 17% |

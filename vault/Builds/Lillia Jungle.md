@@ -2,56 +2,58 @@
 type: build
 champion: "Lillia"
 role: Jungle
-games: 232
-winrate: 0.461
+games: 1200
+winrate: 0.511
 patch: "16.23"
 ---
 # Lillia Jungle
 
 Champion : [[Lillia]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
-**232 parties Maître+ · 46% de victoires · 3% des parties**
+**1200 parties Maître+ · 51% de victoires · 4% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Liandry's Torment]] | 211 | 91% | 47% |
-| 1er objet : [[Blackfire Torch]] | 18 | 8% | 39% |
-| 1er objet : [[Riftmaker]] | 2 | 1% | 0% |
-| Core : [[Liandry's Torment]] → [[Zhonya's Hourglass]] → [[Riftmaker]] | 67 | 29% | 63% |
-| Core : [[Liandry's Torment]] → [[Rylai's Crystal Scepter]] → [[Riftmaker]] | 14 | 6% | 50% |
-| Core : [[Liandry's Torment]] → [[Rylai's Crystal Scepter]] → [[Zhonya's Hourglass]] | 12 | 5% | 33% |
-| Bottes : [[Mercury's Treads]] | 70 | 30% | 46% |
-| Bottes : [[Sorcerer's Shoes]] | 47 | 20% | 49% |
-| Bottes : [[Ionian Boots of Lucidity]] | 42 | 18% | 55% |
-| Départ : [[Mosstomper Seedling]] + [[Stealth Ward]] | 32 | 14% | 62% |
-| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 32 | 14% | 44% |
-| Sorts : [[Flash]] + [[Smite]] | 229 | 99% | 47% |
-| Sorts : [[Ghost]] + [[Smite]] | 2 | 1% | 0% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEEREE) | 217 | 94% | 46% |
-| Compétences : Q>E>W (QWEQQRQEQEREEWWRWW) | 15 | 6% | 40% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Adaptive Force, Adaptive Force, Health Scaling | 54 | 23% | 43% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Coup de Grace]] / [[Celerity]] · [[Waterwalking]] · Attack Speed, Adaptive Force, Health Scaling | 20 | 9% | 55% |
+| 1er objet : [[Liandry's Torment]] | 991 | 83% | 51% |
+| 1er objet : [[Blackfire Torch]] | 193 | 16% | 52% |
+| 1er objet : [[Rylai's Crystal Scepter]] | 8 | 1% | 62% |
+| Core : [[Liandry's Torment]] → [[Zhonya's Hourglass]] → [[Riftmaker]] | 315 | 26% | 57% |
+| Core : [[Liandry's Torment]] → [[Rylai's Crystal Scepter]] → [[Riftmaker]] | 118 | 10% | 53% |
+| Core : [[Liandry's Torment]] → [[Rylai's Crystal Scepter]] → [[Zhonya's Hourglass]] | 52 | 4% | 46% |
+| Bottes : [[Sorcerer's Shoes]] | 552 | 46% | 53% |
+| Bottes : [[Mercury's Treads]] | 212 | 18% | 53% |
+| Bottes : [[Ionian Boots of Lucidity]] | 157 | 13% | 48% |
+| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 316 | 26% | 54% |
+| Départ : [[Gustwalker Hatchling]] | 159 | 13% | 44% |
+| Sorts : [[Flash]] + [[Smite]] | 1190 | 99% | 51% |
+| Sorts : [[Ghost]] + [[Smite]] | 7 | 1% | 57% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWEEREE) | 1116 | 93% | 52% |
+| Compétences : Q>E>W (QWEQQRQEQEREEWWRWW) | 79 | 7% | 39% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Adaptive Force, Adaptive Force, Health Scaling | 342 | 28% | 48% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Coup de Grace]] / [[Celerity]] · [[Waterwalking]] · Attack Speed, Adaptive Force, Health Scaling | 219 | 18% | 55% |
 
-**Objets les plus achetés** : [[Liandry's Torment]] 97% (46% V) · [[Riftmaker]] 65% (46% V) · [[Zhonya's Hourglass]] 49% (58% V) · [[Rylai's Crystal Scepter]] 20% (51% V) · [[Rabadon's Deathcap]] 11% (58% V) · [[Bloodletter's Curse]] 10% (59% V) · [[Blackfire Torch]] 8% (42% V) · [[Cosmic Drive]] 3% (83% V) · [[Banshee's Veil]] 3% (83% V) · [[Jak'Sho, The Protean]] 2% (25% V) · [[Morellonomicon]] 2% (100% V) · [[Stormsurge]] 1% (33% V)
+**Objets les plus achetés** : [[Liandry's Torment]] 95% (51% V) · [[Riftmaker]] 65% (53% V) · [[Zhonya's Hourglass]] 51% (56% V) · [[Rylai's Crystal Scepter]] 32% (52% V) · [[Blackfire Torch]] 19% (54% V) · [[Rabadon's Deathcap]] 13% (64% V) · [[Bloodletter's Curse]] 8% (62% V) · [[Cosmic Drive]] 6% (51% V) · [[Morellonomicon]] 3% (53% V) · [[Banshee's Veil]] 2% (70% V) · [[Jak'Sho, The Protean]] 2% (45% V) · [[Randuin's Omen]] 1% (56% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 26 parties, 31% V
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 46 parties, 54% V
-- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 16 parties, 31% V
-- [[Plated Steelcaps]] si ≥ 2 healers ennemis : Anti-heal, 17 parties, 41% V
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 124 parties, 58% V
 
-**Face à (même poste)** : [[Lee Sin]] 58% (19) · [[Cho'Gath]] 56% (9) · [[Jarvan IV]] 44% (9) · [[Nidalee]] 44% (9) · [[Hecarim]] 25% (8) · [[Taliyah]] 25% (8) · [[Naafiri]] 50% (8) · [[Udyr]] 14% (7) · [[Zac]] 71% (7) · [[Wukong]] 57% (7)
+**Face à (même poste)** : [[Lee Sin]] 60% (87) · [[Jarvan IV]] 40% (47) · [[Wukong]] 52% (42) · [[Master Yi]] 55% (40) · [[Viego]] 46% (39) · [[Cho'Gath]] 51% (37) · [[Rammus]] 46% (37) · [[Sylas]] 51% (35) · [[Nocturne]] 52% (33) · [[Kayn]] 45% (31)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Lee Sin]] : devant → [[Riftmaker]] (5/5)
-- vs [[Hecarim]] : devant → [[Riftmaker]] (4/5)
+- vs [[Lee Sin]] : devant → [[Riftmaker]] (22/27) · derrière → [[Riftmaker]] (9/18)
+- vs [[Jarvan IV]] : devant → [[Riftmaker]] (7/12) · derrière → [[Riftmaker]] (5/7)
+- vs [[Wukong]] : devant → [[Riftmaker]] (11/18) · derrière → [[Riftmaker]] (3/5)
+- vs [[Master Yi]] : derrière → [[Riftmaker]] (8/12)
+- vs [[Viego]] : devant → [[Riftmaker]] (9/13) · derrière → [[Riftmaker]] (6/13)
+- vs [[Cho'Gath]] : devant → [[Riftmaker]] (9/12) · derrière → [[Rylai's Crystal Scepter]] (3/7)
+- vs [[Rammus]] : devant → [[Riftmaker]] (14/23)
+- vs [[Sylas]] : devant → [[Riftmaker]] (10/14)
+- vs [[Nocturne]] : devant → [[Riftmaker]] (7/13) · derrière → [[Riftmaker]] (5/8)
+- vs [[Kayn]] : devant → [[Riftmaker]] (3/6) · derrière → [[Riftmaker]] (7/11)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 61 | [[Riftmaker]] 69% · [[Rylai's Crystal Scepter]] 12% | [[Zhonya's Hourglass]] 54% · [[Riftmaker]] 16% |
-| À égalité | 93 | [[Riftmaker]] 64% · [[Zhonya's Hourglass]] 14% | [[Zhonya's Hourglass]] 70% · [[Bloodletter's Curse]] 9% |
-| Derrière | 50 | [[Riftmaker]] 62% · [[Zhonya's Hourglass]] 14% | [[Zhonya's Hourglass]] 76% · [[Rylai's Crystal Scepter]] 17% |
-- [[Zhonya's Hourglass]] en 3e objet : 54% quand devant, 76% quand derrière → plutôt **derrière**
-- [[Bloodletter's Curse]] en 3e objet : 14% quand devant, 0% quand derrière → plutôt **devant**
-- [[Riftmaker]] en 3e objet : 16% quand devant, 3% quand derrière → plutôt **devant**
+| Devant | 349 | [[Riftmaker]] 64% · [[Liandry's Torment]] 11% | [[Zhonya's Hourglass]] 50% · [[Rylai's Crystal Scepter]] 16% |
+| À égalité | 487 | [[Riftmaker]] 56% · [[Rylai's Crystal Scepter]] 16% | [[Zhonya's Hourglass]] 49% · [[Rylai's Crystal Scepter]] 15% |
+| Derrière | 254 | [[Riftmaker]] 55% · [[Rylai's Crystal Scepter]] 17% | [[Zhonya's Hourglass]] 54% · [[Rylai's Crystal Scepter]] 18% |

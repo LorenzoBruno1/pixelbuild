@@ -16,7 +16,7 @@ difficulty: 5
 Classes : [[Classe Tank]] · [[Classe Support]] · Patch : [[Patch 26.23]]
 
 ## Profil mesuré en partie
-Mesuré sur 279 apparitions : **77% de dégâts magiques**, soins 411/min, contrôle 1.4 s/min, encaisse 2662/min.
+Mesuré sur 2276 apparitions : **78% de dégâts magiques**, soins 458/min, contrôle 1.3 s/min, encaisse 3037/min.
 Profils : [[Profil AP]] · [[Profil Healer]] · [[Profil HeavyCC]] · [[Profil Tank]]
 
 ## Stats de base (niv. 1 → +par niveau)
@@ -105,11 +105,12 @@ Ally Champions: Are devoured for up to {{ allyduration }} seconds and are grante
 - Valeurs : `EnemyDuration` 3 · `BaseDamage` 100 / 250 / 400 · `AllyDuration` 3 · `BaseShield` 650 / 800 / 950 · `SlowAmount` 0.4 · `BasePercentHPDamage` 0.15 · `DataCooldown` 120 / 100 / 80 · `DataManaCost` 100 · `SpitOutRangeAlly` 300 · `SpitOutRangeEnemy` 300 · `CastTime` 0.25 · `MinimumAllyDuration` 1 · `AllySpeedAmount` 0.6 · `ShieldDecayPerSecond` 200
 
 ## Builds observés (haut niveau)
-Source : 236 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1464 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
 
-- [[Tahm Kench Support]] : 174 parties · 45% de victoires · 1er objet [[Heartsteel]]
-- [[Tahm Kench Top]] : 45 parties · 47% de victoires · 1er objet [[Heartsteel]]
-- [[Tahm Kench ADC]] : 17 parties · 65% de victoires · 1er objet [[Heartsteel]] ⚠️ petit échantillon
+- [[Tahm Kench Support]] : 858 parties · 49% de victoires · 1er objet [[Heartsteel]]
+- [[Tahm Kench Top]] : 531 parties · 44% de victoires · 1er objet [[Heartsteel]]
+- [[Tahm Kench ADC]] : 53 parties · 49% de victoires · 1er objet [[Heartsteel]]
+- [[Tahm Kench Mid]] : 22 parties · 46% de victoires · 1er objet [[Heartsteel]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

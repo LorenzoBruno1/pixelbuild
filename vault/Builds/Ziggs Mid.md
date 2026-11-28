@@ -2,39 +2,55 @@
 type: build
 champion: "Ziggs"
 role: Mid
-games: 31
-winrate: 0.484
+games: 388
+winrate: 0.503
 patch: "16.23"
 ---
 # Ziggs Mid
 
 Champion : [[Ziggs]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**31 parties Maître+ · 48% de victoires · 0% des parties**
+**388 parties Maître+ · 50% de victoires · 1% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Luden's Echo]] | 17 | 55% | 47% |
-| 1er objet : [[Blackfire Torch]] | 13 | 42% | 46% |
-| 1er objet : [[Archangel's Staff]] | 1 | 3% | 100% |
-| Core : [[Luden's Echo]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 6 | 19% | 67% |
-| Core : [[Luden's Echo]] → [[Shadowflame]] → [[Liandry's Torment]] | 2 | 6% | 100% |
-| Core : [[Blackfire Torch]] → [[Archangel's Staff]] → [[Rabadon's Deathcap]] | 2 | 6% | 100% |
-| Bottes : [[Sorcerer's Shoes]] | 27 | 87% | 52% |
-| Bottes : [[Ionian Boots of Lucidity]] | 3 | 10% | 0% |
-| Bottes : [[Plated Steelcaps]] | 1 | 3% | 100% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 15 | 48% | 47% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 13 | 42% | 54% |
-| Sorts : [[Flash]] + [[Teleport]] | 31 | 100% | 48% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 31 | 100% | 48% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Coup de Grace]] · [[Presence of Mind]] · Adaptive Force, Adaptive Force, Health Scaling | 8 | 26% | 75% |
-| Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Cosmic Insight]] / [[Manaflow Band]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health Scaling | 3 | 10% | 100% |
+| 1er objet : [[Luden's Echo]] | 295 | 76% | 50% |
+| 1er objet : [[Blackfire Torch]] | 61 | 16% | 52% |
+| 1er objet : [[Archangel's Staff]] | 16 | 4% | 62% |
+| Core : [[Luden's Echo]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 34 | 9% | 53% |
+| Core : [[Luden's Echo]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 31 | 8% | 55% |
+| Core : [[Luden's Echo]] → [[Shadowflame]] → [[Liandry's Torment]] | 29 | 8% | 55% |
+| Bottes : [[Sorcerer's Shoes]] | 292 | 75% | 52% |
+| Bottes : [[Ionian Boots of Lucidity]] | 42 | 11% | 43% |
+| Bottes : [[Boots of Swiftness]] | 28 | 7% | 54% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 176 | 45% | 51% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 165 | 42% | 50% |
+| Sorts : [[Flash]] + [[Teleport]] | 306 | 79% | 50% |
+| Sorts : [[Flash]] + [[Ignite]] | 35 | 9% | 51% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 358 | 92% | 51% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWEERE) | 27 | 7% | 44% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Coup de Grace]] · [[Presence of Mind]] · Adaptive Force, Adaptive Force, Health Scaling | 104 | 27% | 57% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Biscuit Delivery]] · [[Magical Footwear]] · Adaptive Force, Adaptive Force, Health Scaling | 62 | 16% | 39% |
 
-**Objets les plus achetés** : [[Shadowflame]] 58% (50% V) · [[Luden's Echo]] 55% (47% V) · [[Blackfire Torch]] 45% (50% V) · [[Zhonya's Hourglass]] 32% (60% V) · [[Archangel's Staff]] 23% (71% V) · [[Liandry's Torment]] 23% (43% V) · [[Rabadon's Deathcap]] 16% (60% V) · [[Horizon Focus]] 6% (50% V) · [[Morellonomicon]] 3% (100% V) · [[Stormsurge]] 3% (0% V) · [[Void Staff]] 3% (0% V)
+**Objets les plus achetés** : [[Luden's Echo]] 80% (50% V) · [[Shadowflame]] 57% (53% V) · [[Zhonya's Hourglass]] 32% (51% V) · [[Liandry's Torment]] 30% (46% V) · [[Rabadon's Deathcap]] 24% (58% V) · [[Blackfire Torch]] 21% (51% V) · [[Stormsurge]] 17% (55% V) · [[Archangel's Staff]] 14% (59% V) · [[Void Staff]] 9% (50% V) · [[Horizon Focus]] 6% (46% V) · [[Morellonomicon]] 4% (50% V) · [[Banshee's Veil]] 3% (46% V)
+
+**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
+- [[Rabadon's Deathcap]] si ≥ 3 AP ennemis : vs magic damage, 48 parties, 60% V, ×1.8 plus souvent
+- [[Blackfire Torch]] si ≥ 2 healers ennemis : Anti-heal, 31 parties, 52% V, ×1.6 plus souvent, **acheté en 1er**
+
+**Face à (même poste)** : [[Viktor]] 78% (18) · [[Lissandra]] 72% (18) · [[Zed]] 53% (17) · [[Locke]] 31% (16) · [[Ahri]] 47% (15) · [[Syndra]] 50% (14) · [[Fizz]] 54% (13) · [[Lux]] 38% (13) · [[Akali]] 25% (12) · [[Yasuo]] 36% (11)
+
+**2e objet selon la lane, par matchup** :
+- vs [[Lissandra]] : devant → [[Shadowflame]] (5/12)
+- vs [[Zed]] : derrière → [[Zhonya's Hourglass]] (5/9)
+- vs [[Ahri]] : derrière → [[Shadowflame]] (3/5)
+- vs [[Syndra]] : devant → [[Shadowflame]] (4/7)
+- vs [[Lux]] : derrière → [[Shadowflame]] (3/6)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 9 | [[Shadowflame]] 44% · [[Archangel's Staff]] 22% | [[Zhonya's Hourglass]] 33% · [[Shadowflame]] 33% |
-| À égalité | 9 | [[Shadowflame]] 44% · [[Archangel's Staff]] 22% | [[Rabadon's Deathcap]] 33% · [[Zhonya's Hourglass]] 17% |
-| Derrière | 7 | [[Shadowflame]] 43% · [[Liandry's Torment]] 29% | [[Shadowflame]] 67% · [[Zhonya's Hourglass]] 33% |
+| Devant | 112 | [[Shadowflame]] 38% · [[Stormsurge]] 21% | [[Shadowflame]] 26% · [[Zhonya's Hourglass]] 23% |
+| À égalité | 129 | [[Shadowflame]] 43% · [[Liandry's Torment]] 14% | [[Zhonya's Hourglass]] 24% · [[Rabadon's Deathcap]] 22% |
+| Derrière | 105 | [[Shadowflame]] 41% · [[Zhonya's Hourglass]] 12% | [[Liandry's Torment]] 22% · [[Shadowflame]] 20% |
+- [[Stormsurge]] en 2e objet : 21% quand devant, 10% quand derrière → plutôt **devant**

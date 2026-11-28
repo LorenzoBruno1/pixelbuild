@@ -22,19 +22,20 @@ When a champion that you damaged within 3 seconds dies, gain 100 additional atta
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Jinx ADC]] : acheté dans 64% des parties (267), 54% de victoires
-- [[Caitlyn ADC]] : acheté dans 54% des parties (266), 51% de victoires
-- [[Yunara ADC]] : acheté dans 26% des parties (232), 61% de victoires
-- [[Ashe ADC]] : acheté dans 69% des parties (165), 56% de victoires
-- [[Draven ADC]] : acheté dans 62% des parties (147), 47% de victoires
-- [[Corki ADC]] : acheté dans 23% des parties (139), 58% de victoires
-- [[Aphelios ADC]] : acheté dans 30% des parties (120), 52% de victoires
-- [[Akshan Mid]] : acheté dans 30% des parties (64), 52% de victoires
-- [[Tristana ADC]] : acheté dans 14% des parties (64), 50% de victoires
-- [[Kindred Jungle]] : acheté dans 21% des parties (62), 61% de victoires
-- [[Jhin ADC]] : acheté dans 3% des parties (42), 48% de victoires
-- [[Zeri ADC]] : acheté dans 5% des parties (29), 59% de victoires
+- [[Caitlyn ADC]] : acheté dans 51% des parties (2473), 50% de victoires
+- [[Jinx ADC]] : acheté dans 62% des parties (2273), 52% de victoires
+- [[Ashe ADC]] : acheté dans 58% des parties (1274), 50% de victoires
+- [[Yunara ADC]] : acheté dans 21% des parties (701), 56% de victoires
+- [[Aphelios ADC]] : acheté dans 27% des parties (459), 51% de victoires
+- [[Draven ADC]] : acheté dans 33% des parties (392), 56% de victoires
+- [[Tristana ADC]] : acheté dans 11% des parties (268), 54% de victoires
+- [[Corki ADC]] : acheté dans 15% des parties (228), 57% de victoires
+- [[Akshan Mid]] : acheté dans 23% des parties (200), 56% de victoires
+- [[Kindred Jungle]] : acheté dans 18% des parties (198), 57% de victoires
+- [[Jhin ADC]] : acheté dans 3% des parties (172), 55% de victoires
+- [[Senna Support]] : acheté dans 9% des parties (152), 56% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Tristana Mid]] si ≥ 2 assassins (8 parties)
-- [[Corki ADC]] si ≥ 3 heavy CC (14 parties)
+- [[Caitlyn Top]] si ≥ 2 tanks (11 parties)
+- [[Caitlyn Mid]] si ≥ 3 AD (12 parties)
+- [[Akshan Top]] si ≥ 2 tanks (8 parties)

@@ -64,7 +64,35 @@ export type RealRole = RoleBuild & {
   group?: string;
   itemRates?: Record<string, number>;
   vs: Record<string, RoleBuild["vs"][string] & { byLaneState?: Foe["byLaneState"] }>;
+  gameState?: { lead: number; shifts: Shift[] };
 };
+
+/* ---------- Lane going well / badly ---------- */
+
+/** An item whose share as 2nd or 3rd buy differs by 10+ points between ahead and behind (data: analyze.py game_state). */
+export type Shift = {
+  item: number; slot: "secondItem" | "thirdItem"; aheadShare: number; behindShare: number;
+  favoredWhen: "ahead" | "behind"; aheadGames: number; behindGames: number;
+};
+/** Below this many purchases on the favoured side, a shift is noise. */
+export const MIN_SHIFT_BUYS = 10;
+
+/** The strongest switches when ahead and when behind, at most `n` each, one entry per item. */
+export function laneSwing(shifts: Shift[] | undefined, n = 2): Record<"ahead" | "behind", Shift[]> {
+  const out = { ahead: [] as Shift[], behind: [] as Shift[] };
+  const seen = new Set<number>();
+  for (const s of shifts ?? []) {
+    const buys = s.favoredWhen === "ahead" ? s.aheadShare * s.aheadGames : s.behindShare * s.behindGames;
+    // two-proportion z-test: the gap must be 2+ standard errors, as for the comp model's slopes
+    const pool = (s.aheadShare * s.aheadGames + s.behindShare * s.behindGames) / (s.aheadGames + s.behindGames);
+    const se = Math.sqrt(pool * (1 - pool) * (1 / s.aheadGames + 1 / s.behindGames));
+    const z = se ? Math.abs(s.aheadShare - s.behindShare) / se : 0;
+    if (buys < MIN_SHIFT_BUYS || z < 2 || seen.has(s.item) || out[s.favoredWhen].length >= n) continue;
+    seen.add(s.item);
+    out[s.favoredWhen].push(s);
+  }
+  return out;
+}
 
 export type Style = "aggressive" | "safe";
 export type PathItem = { item: number; share?: number; winRate?: number; games?: number; adapted?: string };

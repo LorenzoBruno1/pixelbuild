@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { LOW_SAMPLE, ROLES, type Role } from "@/lib/recommend";
-import type { BuildPath, Playstyle, RealRole } from "@/lib/plan";
+import { laneSwing, type BuildPath, type Playstyle, type RealRole } from "@/lib/plan";
 import { abilities, item, rune, shard, spell } from "@/lib/dd";
 import { Icon } from "./Icon";
 import { Tip } from "./Tip";
@@ -140,6 +140,52 @@ function PathStrip({ path, suggested, solo }: { path: BuildPath; suggested: bool
   );
 }
 
+const SIDE = {
+  ahead: ["Lane going well", "up on your lane opponent", "ring-ally/50", "text-ally"],
+  behind: ["Lane going badly", "down on your lane opponent", "ring-enemy/50", "text-enemy"],
+} as const;
+const SLOT = { secondItem: "2nd item", thirdItem: "3rd item" } as const;
+
+/** What high-elo players switch to when their lane is won or lost: a plan to read before the game. */
+function LaneSwing({ data }: { data: RealRole }) {
+  const swing = laneSwing(data.gameState?.shifts);
+  const sides = (["ahead", "behind"] as const).filter((k) => swing[k].length);
+  if (!sides.length) return null;
+  const lead = n(data.gameState!.lead);
+  return (
+    <section className="bg-night ring-1 ring-line">
+      <h3 className="cap border-b border-line px-3 py-1.5 text-base font-bold">If your lane goes well, or badly</h3>
+      <div className="grid gap-3 p-3 sm:grid-cols-2 sm:p-4">
+        {sides.map((k) => {
+          const [title, sub, ring, tone] = SIDE[k];
+          return (
+            <div key={k} className={`p-3 ring-1 ${ring}`}>
+              <p className={`cap text-sm font-bold ${tone}`}>{title}</p>
+              <p className="text-xs text-mute">{lead}+ gold {sub} when you buy the item</p>
+              <ul className="mt-3 space-y-3">
+                {swing[k].map((x) => {
+                  const [mine, other] = k === "ahead" ? [x.aheadShare, x.behindShare] : [x.behindShare, x.aheadShare];
+                  return (
+                    <li key={x.item} className="flex items-center gap-2.5">
+                      <ItemIcon id={x.item} size={36} />
+                      <span className="text-sm leading-snug">
+                        <span className="font-semibold">{itemName(x.item)}</span> <span className="text-mute">as {SLOT[x.slot]}</span>
+                        <span className="block text-xs text-mute">
+                          <span className={`font-semibold ${tone}`}>{pct(mine, 0)}</span> of players, against {pct(other, 0)} when {k === "ahead" ? "behind" : "ahead"}
+                        </span>
+                      </span>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          );
+        })}
+      </div>
+    </section>
+  );
+}
+
 function maxOrder(order: string) {
   const at: Record<string, number> = {};
   const count: Record<string, number> = { Q: 0, W: 0, E: 0 };
@@ -184,6 +230,8 @@ export function BuildView({
       <div className="grid gap-x-8 gap-y-6 xl:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)]">
         <div className="min-w-0 space-y-4">
           {paths.map((p) => <PathStrip key={p.style} path={p} solo={paths.length === 1} suggested={paths.length === 1 || p.style === style.lean} />)}
+
+          <LaneSwing data={data} />
 
           <Matchups style={style} />
         </div>

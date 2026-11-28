@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { compLifts, playstyle, twoBuilds, type CompModel, type Profiles, type RealRole } from "./plan.ts";
+import { compLifts, laneSwing, playstyle, twoBuilds, type CompModel, type Profiles, type RealRole } from "./plan.ts";
 import type { ChampInfo } from "./recommend.ts";
 import dd from "../data/ddragon.json" with { type: "json" };
 import model from "../data/builds/_comp_model.json" with { type: "json" };
@@ -92,4 +92,17 @@ test("sheets: every champion has matchup notes in the expected shape", async () 
     assert.ok(s && s.kind && s.danger && s.when && s.notes.length === 2, c.id);
     for (const k of ["early", "kill", "scaling"]) assert.ok(s[k] >= 1 && s[k] <= 5, `${c.id} ${k}`);
   }
+});
+
+test("lane swing: real data, one entry per item, favoured side only, enough buys", () => {
+  const sh = (item: number, favoredWhen: "ahead" | "behind", share: number, games = 100) =>
+    ({ item, slot: "thirdItem" as const, favoredWhen, aheadShare: favoredWhen === "ahead" ? share : 0, behindShare: favoredWhen === "behind" ? share : 0, aheadGames: games, behindGames: games });
+  const s = laneSwing([sh(1, "behind", 0.3), sh(1, "ahead", 0.3), sh(2, "ahead", 0.05), sh(3, "ahead", 0.2), sh(4, "behind", 0.2), sh(5, "behind", 0.2)]);
+  assert.deepEqual(s.behind.map((x) => x.item), [1, 4]);
+  assert.deepEqual(s.ahead.map((x) => x.item), [3]); // item 1 already used, item 2 has 5 buys
+  assert.equal(laneSwing(undefined).ahead.length, 0);
+  assert.equal(laneSwing([sh(9, "ahead", 0.6, 20)]).ahead.length, 1); // 60% vs 0% over 20 games: real
+  assert.equal(laneSwing([{ ...sh(9, "ahead", 0.6, 20), behindShare: 0.45 }]).ahead.length, 0); // 60% vs 45% over 20 games: noise
+  const real = laneSwing((kaisa.roles.BOTTOM as unknown as RealRole).gameState?.shifts);
+  for (const x of [...real.ahead, ...real.behind]) assert.ok(Math.abs(x.aheadShare - x.behindShare) >= 0.1);
 });

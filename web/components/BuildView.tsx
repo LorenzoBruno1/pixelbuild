@@ -31,10 +31,9 @@ export function ItemIcon({ id, size = 32, className = "" }: { id: number; size?:
 }
 
 function RuneIcon({ id, size, className = "rounded-full" }: { id: number; size: number; className?: string }) {
-  // Runes live in the right-hand column on wide screens: open the card leftward.
   const r = rune(id);
   return (
-    <Tip end title={r?.name ?? `Rune ${id}`} card={r?.desc && <span className="mt-2 block">{r.desc}</span>}>
+    <Tip title={r?.name ?? `Rune ${id}`} card={r?.desc && <span className="mt-2 block">{r.desc}</span>}>
       <Icon kind="rune" id={id} alt={r?.name ?? ""} size={size} className={className} tip />
     </Tip>
   );
@@ -122,15 +121,16 @@ function FinalBuild({ steps }: { steps: Step[] }) {
   return (
     <section className="card rise p-5" style={{ "--i": 1 } as React.CSSProperties}>
       <h3 className="hud"><span className="hud-n">01</span>Final build</h3>
-      <ol className="rail mt-5 grid grid-cols-3 gap-y-5 sm:grid-cols-6">
+      <ol className="rail mt-4 grid grid-cols-3 gap-y-5 sm:grid-cols-6">
         {steps.filter((x) => x.slot).map((x, i) => (
           <li key={x.item} className="lift flex flex-col items-center gap-1.5 px-1 text-center">
+            <span className="font-display text-xs font-bold text-label">≈ {minute(x.at)}</span>
             <span className="relative">
               <span className={`slot ${x.slot!.adapted ? "!bg-gold shadow-[0_0_26px_-4px_var(--color-gold)]" : ""}`}><ItemIcon id={x.item} size={54} /></span>
               <span aria-hidden className="btn-grad absolute -left-2 -top-2 grid size-[22px] place-items-center rounded-full font-display text-[11px] font-bold">{i + 1}</span>
             </span>
             <span className="text-xs font-semibold leading-tight">{itemName(x.item)}</span>
-            <span className="font-display text-[11px] text-mute">{x.slot!.adapted ? <span className="text-gold">for this comp</span> : `≈ ${minute(x.at)}`}</span>
+            {x.slot!.adapted && <span className="text-[11px] font-semibold text-gold">for this comp</span>}
           </li>
         ))}
       </ol>
@@ -248,10 +248,10 @@ const Chip = ({ c, pre }: { c: Face; pre: string }) => (
 /** One headline number of the banner's stat strip. */
 function Stat({ label, value, tone = "text-ink", bar }: { label: string; value: string; tone?: string; bar?: number }) {
   return (
-    <div className="px-4 py-3 sm:px-6">
+    <div className="px-4 py-2 sm:px-6">
       <dt className="cap text-[10px] font-bold text-mute">{label}</dt>
-      <dd className={`glow-text font-display text-2xl font-bold tracking-tight sm:text-3xl ${tone}`}>{value}</dd>
-      {bar !== undefined && <span aria-hidden className="mt-1.5 block h-1 max-w-28 overflow-hidden rounded-full bg-white/10"><span className="btn-grad block h-full rounded-full" style={{ width: `${Math.round(100 * Math.min(1, Math.max(0.04, bar)))}%` }} /></span>}
+      <dd className={`glow-text font-display text-xl font-bold leading-tight tracking-tight sm:text-2xl ${tone}`}>{value}</dd>
+      {bar !== undefined && <span aria-hidden className="mt-1 block h-1 max-w-28 overflow-hidden rounded-full bg-white/10"><span className="btn-grad block h-full rounded-full" style={{ width: `${Math.round(100 * Math.min(1, Math.max(0.04, bar)))}%` }} /></span>}
     </div>
   );
 }
@@ -260,7 +260,7 @@ function Stat({ label, value, tone = "text-ink", bar }: { label: string; value: 
 function Hero({ me, mate, foe, foe2, role, patch, data, style, roles, roleHref }: {
   me: Face; mate?: Face; foe?: Face; foe2?: Face; role: Role; patch: string; data: RealRole; style: Playstyle; roles: Role[]; roleHref: (r: Role) => string;
 }) {
-  const name = "font-display text-[clamp(1.6rem,5.2vw,4rem)] font-bold leading-[0.95] tracking-tight [text-shadow:0_4px_30px_rgb(0_0_0/0.8)]";
+  const name = "font-display text-[clamp(1.6rem,4.4vw,3.25rem)] font-bold leading-[0.95] tracking-tight [text-shadow:0_4px_30px_rgb(0_0_0/0.8)]";
   return (
     <section className="card rise relative isolate overflow-hidden">
       <div aria-hidden className="absolute inset-0 -z-10">
@@ -290,7 +290,7 @@ function Hero({ me, mate, foe, foe2, role, patch, data, style, roles, roleHref }
         </nav>
       </div>
 
-      <div className={`grid items-end gap-3 px-4 pb-5 pt-8 sm:px-6 sm:pt-14 ${foe ? "grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)]" : ""}`}>
+      <div className={`grid items-end gap-3 px-4 pb-4 pt-2 sm:px-6 sm:pt-3 ${foe ? "grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)]" : ""}`}>
         <div className="min-w-0">
           <p className="cap text-[10px] font-bold text-label">You · {ROLE_NAME[role]}</p>
           <h2 className={name}>{me.name}</h2>
@@ -352,32 +352,10 @@ export function BuildView({
         role={role} patch={patch} data={data} style={style} roles={roles} roleHref={roleHref} />
 
       {/* One wide column in horizontal bands: no side column scrolling at its own pace. */}
-      <div className="grid gap-5 xl:grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)_minmax(0,0.95fr)]">
+      <div className="grid gap-5 xl:grid-cols-[minmax(0,1.9fr)_minmax(0,1fr)]">
         <FinalBuild steps={steps} />
 
-        <Panel title="Runes" n="02">
-          {data.runes.slice(0, 1).map((o, i) => (
-            <div key={i} className="space-y-2">
-              <div className="flex flex-wrap items-center gap-1.5">
-                <RuneIcon id={o.keystone} size={44} />
-                {o.perks.map((p) => <RuneIcon key={p} id={p} size={28} />)}
-                <span aria-hidden className="mx-1 h-6 w-px bg-white/15" />
-                {o.perks2.map((p) => <RuneIcon key={p} id={p} size={26} />)}
-              </div>
-              <p className="text-sm font-semibold">{rune(o.keystone)?.name} <span className="font-normal text-mute">· {rune(o.secondary)?.name}</span></p>
-              <p className="text-[11px] leading-snug text-mute">Shards: {o.shards.map(shard).join(", ")}</p>
-              <StatLine s={o} />
-            </div>
-          ))}
-          {data.runes.slice(1, 2).map((o, i) => (
-            <p key={i} className="mt-3 flex items-center gap-2 border-t border-white/10 pt-3 text-xs text-mute">
-              <RuneIcon id={o.keystone} size={24} />
-              <span><span className="font-semibold text-ink">Or {rune(o.keystone)?.name} with {rune(o.secondary)?.name}</span> · {pct(o.winRate)} win · {pct(o.share, 0)} play</span>
-            </p>
-          ))}
-        </Panel>
-
-        <Panel title="Spells and skills" n="03">
+        <Panel title="Spells and skills" n="02">
           <ul className="space-y-2">
             {data.spells.slice(0, 2).map((o, i) => (
               <li key={i} className={`flex items-center gap-2.5 ${i ? "opacity-70" : ""}`}>
@@ -402,6 +380,32 @@ export function BuildView({
           ))}
         </Panel>
       </div>
+
+      {/* Runes: one thin strip across the full width */}
+      <section className="card rise flex flex-wrap items-center gap-x-5 gap-y-2 px-5 py-3" style={{ "--i": 1 } as React.CSSProperties}>
+        <h3 className="flex items-center gap-2.5 font-display text-[1.05rem] font-bold"><span className="hud-n">03</span>Runes</h3>
+        {data.runes.slice(0, 1).map((o, i) => (
+          <div key={i} className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <span className="flex items-center gap-1.5">
+              <RuneIcon id={o.keystone} size={40} />
+              {o.perks.map((p) => <RuneIcon key={p} id={p} size={28} />)}
+              <span aria-hidden className="mx-1 h-6 w-px bg-white/15" />
+              {o.perks2.map((p) => <RuneIcon key={p} id={p} size={26} />)}
+            </span>
+            <span className="leading-tight">
+              <span className="block text-sm font-semibold">{rune(o.keystone)?.name} <span className="font-normal text-mute">· {rune(o.secondary)?.name}</span></span>
+              <span className="block text-[11px] text-mute">{o.shards.map(shard).join(", ")}</span>
+            </span>
+            <span className="text-xs text-mute"><span className="font-semibold text-ink">{pct(o.winRate)}</span> win · {pct(o.share, 0)} play · {n(o.games)} games</span>
+          </div>
+        ))}
+        {data.runes.slice(1, 2).map((o, i) => (
+          <p key={i} className="flex items-center gap-2 text-xs text-mute xl:ml-auto">
+            <RuneIcon id={o.keystone} size={24} />
+            <span><span className="font-semibold text-ink">Or {rune(o.keystone)?.name} with {rune(o.secondary)?.name}</span> · {pct(o.winRate)} win · {pct(o.share, 0)} play</span>
+          </p>
+        ))}
+      </section>
 
       {plan.length > 0 && (
         <section className="card rise p-5" style={{ "--i": 2 } as React.CSSProperties}>

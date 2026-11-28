@@ -46,7 +46,7 @@ function RankRing({ tier, code, lp }: { tier: string; code: string; lp: number }
     <svg viewBox="0 0 24 24" aria-hidden className="size-7 shrink-0">
       <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" strokeOpacity=".18" strokeWidth="2.5" />
       <circle cx="12" cy="12" r="10" fill="none" stroke={color} strokeWidth="2.5" strokeDasharray={`${fill * C} ${C}`} transform="rotate(-90 12 12)" />
-      <text x="12" y="12" textAnchor="middle" dominantBaseline="central" fill={color} fontSize={code.length > 1 ? 8.5 : 10} fontWeight="700" style={{ fontFamily: "var(--font-saira)" }}>{code}</text>
+      <text x="12" y="12" textAnchor="middle" dominantBaseline="central" fill={color} fontSize={code.length > 1 ? 8.5 : 10} fontWeight="700" style={{ fontFamily: "var(--font-display)" }}>{code}</text>
     </svg>
   );
 }
@@ -202,7 +202,7 @@ export default async function GamePage({ params, searchParams }: Props) {
   const enemySlots = enemies.map((p) => slotOf(p, roleMap.get(p), reg.platform, false));
 
   return shell(
-    <main className="mx-auto grid max-w-[1600px] gap-x-8 gap-y-4 px-3 pb-12 pt-4 sm:px-6 lg:grid-cols-[300px_minmax(0,1fr)]">
+    <main className="mx-auto grid max-w-[1600px] gap-x-8 gap-y-4 px-3 pb-12 pt-4 sm:px-6 lg:grid-cols-[340px_minmax(0,1fr)]">
       <h1 className="sr-only">{account.gameName}#{account.tagLine} live game</h1>
       {/* The face-off plays once on arrival, not again when the role is corrected. */}
       {!roleParam && <Intro allies={allySlots} enemies={enemySlots} />}

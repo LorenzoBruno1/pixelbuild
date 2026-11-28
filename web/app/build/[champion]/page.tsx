@@ -61,7 +61,7 @@ export default async function BuildPage({ params, searchParams }: Props) {
   return (
     <>
       <Header />
-      <main className="mx-auto grid max-w-[1600px] gap-x-8 gap-y-4 px-3 pb-12 pt-4 sm:px-6 lg:grid-cols-[300px_minmax(0,1fr)]">
+      <main className="mx-auto grid max-w-[1600px] gap-x-8 gap-y-4 px-3 pb-12 pt-4 sm:px-6 lg:grid-cols-[340px_minmax(0,1fr)]">
         <aside className="space-y-4 lg:sticky lg:top-[4.5rem] lg:self-start">
           <Teams allies={allies} enemies={enemySlots} allyLabel="You"
             enemyLabel={enemies.length ? `Opponents · ${enemies.length}/5 · click to remove` : "Opponents · 0/5"} />
@@ -74,7 +74,7 @@ export default async function BuildPage({ params, searchParams }: Props) {
 
         <div className="min-w-0 space-y-4">
           <div>
-            <h1 className="cap text-2xl font-bold sm:text-3xl">{me.name} vs your enemy comp</h1>
+            <h1 className="text-2xl font-extrabold tracking-tight sm:text-3xl">{me.name} vs your enemy comp</h1>
             <p className="mt-1 max-w-2xl text-sm text-mute">Add the champions you&apos;re facing: the build updates for that comp.</p>
           </div>
           {rec && build ? (

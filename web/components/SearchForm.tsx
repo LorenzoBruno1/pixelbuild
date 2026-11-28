@@ -29,9 +29,9 @@ export function SearchForm({ variant = "hero", defaultValue = "", defaultRegion 
 
   const hero = variant === "hero";
   return (
-    <form onSubmit={submit} noValidate className={hero ? "w-full" : "w-full max-w-md"} role="search">
+    <form onSubmit={submit} noValidate className="w-full" role="search">
       <ViewTransition name="riot-id" share="morph" default="none">
-      <div className={`flex items-stretch bg-night/90 ring-1 ring-line focus-within:ring-gold ${hero ? "h-16 sm:h-[72px]" : "h-10"}`}>
+      <div className={`flex items-stretch overflow-hidden rounded-xl bg-night ring-1 ring-line focus-within:ring-label ${hero ? "h-16 sm:h-[72px]" : "h-11 p-1"}`}>
         <label className="sr-only" htmlFor={`riot-${variant}`}>Riot ID</label>
         <input
           id={`riot-${variant}`}
@@ -51,7 +51,7 @@ export function SearchForm({ variant = "hero", defaultValue = "", defaultRegion 
           id={`region-${variant}`}
           value={region}
           onChange={(e) => setRegion(e.target.value)}
-          className={`cap cursor-pointer border-l border-line bg-transparent text-mute hover:text-ink focus:outline-none ${hero ? "px-3 text-base sm:px-4" : "px-2 text-xs"}`}
+          className={`cursor-pointer border-l border-line bg-transparent font-semibold text-mute hover:text-ink focus:outline-none ${hero ? "px-3 text-base sm:px-4" : "px-2 text-xs"}`}
         >
           {REGIONS.map(([slug, , , label]) => (
             <option key={slug} value={slug} className="bg-night text-ink">{label}</option>
@@ -60,7 +60,7 @@ export function SearchForm({ variant = "hero", defaultValue = "", defaultRegion 
         <button
           type="submit"
           disabled={busy}
-          className={`cap shrink-0 bg-gold font-bold text-night transition-colors hover:bg-gold-hi disabled:opacity-70 ${hero ? "px-5 text-lg sm:px-8 sm:text-xl" : "px-3 text-xs"}`}
+          className={`shrink-0 bg-gold font-bold text-night transition-colors hover:bg-gold-hi disabled:opacity-70 ${hero ? "px-5 text-lg sm:px-8 sm:text-xl" : "rounded-lg px-4 text-sm"}`}
         >
           {busy ? "Loading" : hero ? "Lock in" : "Go"}
         </button>

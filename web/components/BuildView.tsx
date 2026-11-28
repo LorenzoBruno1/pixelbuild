@@ -65,7 +65,7 @@ function AbilityIcon({ championId, k, size = 34 }: { championId: string; k: stri
 }
 
 function LowSample({ games }: { games: number }) {
-  return games < LOW_SAMPLE ? <span className="cap ml-1.5 bg-enemy/15 px-1 text-[10px] text-enemy">Low sample</span> : null;
+  return games < LOW_SAMPLE ? <span className="ml-1.5 rounded-full bg-enemy/15 px-1.5 py-0.5 text-[10px] font-bold text-enemy">Low sample</span> : null;
 }
 
 /** Win rate, play rate and games on one quiet line. */
@@ -80,23 +80,28 @@ function StatLine({ s }: { s: { games: number; winRate: number; share?: number }
 
 function Panel({ title, children, accent }: { title: string; children: ReactNode; accent?: boolean }) {
   return (
-    <section>
-      <h3 className={`cap inline-block px-3 py-1.5 text-sm font-bold ${accent ? "bg-gold text-night" : "bg-panel text-ink"}`}>{title}</h3>
-      <div className="border-t border-gold/40 pt-3">{children}</div>
+    <section className="card p-4">
+      <h3 className={`cap mb-3 text-xs font-bold ${accent ? "text-gold" : "text-label"}`}>{title}</h3>
+      {children}
     </section>
   );
 }
 
 function Step({ label, children, name, sub, wide }: { label: string; children: ReactNode; name: string; sub?: string; wide?: boolean }) {
   return (
-    <li className={`flex flex-col gap-1.5 ${wide ? "w-28" : "w-[4.75rem]"}`}>
-      <span className="cap text-[11px] font-bold text-mute">{label}</span>
+    <li className={`flex flex-col gap-1.5 ${wide ? "w-32" : "w-[4.75rem]"}`}>
+      <span className="cap text-[10px] font-bold text-label">{label}</span>
       <span className="flex h-12 items-center gap-1">{children}</span>
       <span className="text-xs leading-tight text-ink">{name}</span>
       {sub && <span className="text-[11px] leading-tight text-mute">{sub}</span>}
     </li>
   );
 }
+
+/** Same items counted once: [id, how many]. */
+const stack = (ids: number[]) => [...ids.reduce((m, id) => m.set(id, (m.get(id) ?? 0) + 1), new Map<number, number>())];
+/** Data Dragon versions run 10 behind the public patch name (16.23 is patch 26.23). */
+const patchName = (v: string) => v.replace(/^(\d+)/, (m) => String(Number(m) + 10));
 
 const STYLE_NAME = { aggressive: "Aggressive", safe: "Safe" } as const;
 const STYLE_NOTE = { aggressive: "More damage: for lanes you can win", safe: "More survival: for lanes you must not lose" } as const;
@@ -105,16 +110,21 @@ const STYLE_NOTE = { aggressive: "More damage: for lanes you can win", safe: "Mo
 function PathStrip({ path, suggested, solo }: { path: BuildPath; suggested: boolean; solo: boolean }) {
   const adapted = path.items.filter((i) => i.adapted);
   return (
-    <section className={`bg-night ring-1 ${suggested ? "ring-gold/60" : "ring-line"}`}>
-      <header className="flex flex-wrap items-center gap-x-3 border-b border-line">
-        <h3 className={`cap px-3 py-1.5 text-base font-bold ${suggested ? "bg-gold text-night" : "bg-panel text-ink"}`}>{solo ? "Main build" : STYLE_NAME[path.style]}</h3>
+    <section className={`card overflow-hidden ${suggested && !solo ? "!border-gold/60" : ""}`}>
+      <header className="flex flex-wrap items-center gap-x-3 gap-y-1 px-4 pt-3.5">
+        <h3 className="text-base font-bold">{solo ? "Main build" : STYLE_NAME[path.style]}</h3>
         {!solo && <p className="text-xs text-mute">{STYLE_NOTE[path.style]}</p>}
-        {suggested && !solo && <p className="cap ml-auto px-3 text-[11px] font-bold text-gold">Suggested for this lane</p>}
+        {suggested && !solo && <p className="ml-auto rounded-full bg-gold/15 px-2.5 py-0.5 text-[11px] font-bold text-gold">Suggested for this lane</p>}
       </header>
-      <ol className="flex flex-wrap items-start gap-x-3 gap-y-4 p-3 sm:p-4">
+      <ol className="flex flex-wrap items-start gap-x-3 gap-y-4 px-4 pb-4 pt-3">
         {path.starter && (
-          <Step label="Start" wide name={path.starter.items.map(itemName).join(" + ")} sub={`${pct(path.starter.share, 0)} play`}>
-            {path.starter.items.map((id, i) => <ItemIcon key={i} id={id} size={30} />)}
+          <Step label="Start" wide name={stack(path.starter.items).map(([id, k]) => `${k > 1 ? `${k}× ` : ""}${itemName(id)}`).join(" + ")} sub={`${pct(path.starter.share, 0)} play`}>
+            {stack(path.starter.items).map(([id, k]) => (
+              <span key={id} className="relative inline-flex">
+                <ItemIcon id={id} size={30} />
+                {k > 1 && <span aria-hidden className="absolute -bottom-1 -right-1 rounded bg-deep px-1 text-[10px] font-bold leading-4 ring-1 ring-line">{k}</span>}
+              </span>
+            ))}
           </Step>
         )}
         {path.boots && (
@@ -130,7 +140,7 @@ function PathStrip({ path, suggested, solo }: { path: BuildPath; suggested: bool
         ))}
       </ol>
       {adapted.length > 0 && (
-        <ul className="border-t border-line px-3 py-2 text-sm sm:px-4">
+        <ul className="space-y-1 border-t border-line bg-gold/5 px-4 py-2.5 text-sm">
           {adapted.map((it) => (
             <li key={it.item}><span className="font-semibold text-gold-hi">{itemName(it.item)}</span> <span className="text-mute">{it.adapted}</span></li>
           ))}
@@ -141,8 +151,8 @@ function PathStrip({ path, suggested, solo }: { path: BuildPath; suggested: bool
 }
 
 const SIDE = {
-  ahead: ["Lane going well", "up on your lane opponent", "ring-ally/50", "text-ally"],
-  behind: ["Lane going badly", "down on your lane opponent", "ring-enemy/50", "text-enemy"],
+  ahead: ["Lane going well", "up on your lane opponent", "tint-ally", "text-ally"],
+  behind: ["Lane going badly", "down on your lane opponent", "tint-enemy", "text-enemy"],
 } as const;
 const SLOT = { secondItem: "2nd item", thirdItem: "3rd item" } as const;
 
@@ -153,14 +163,14 @@ function LaneSwing({ data }: { data: RealRole }) {
   if (!sides.length) return null;
   const lead = n(data.gameState!.lead);
   return (
-    <section className="bg-night ring-1 ring-line">
-      <h3 className="cap border-b border-line px-3 py-1.5 text-base font-bold">If your lane goes well, or badly</h3>
-      <div className="grid gap-3 p-3 sm:grid-cols-2 sm:p-4">
+    <section className="card p-4">
+      <h3 className="cap text-xs font-bold text-label">If your lane goes well, or badly</h3>
+      <div className="mt-3 grid gap-3 sm:grid-cols-2">
         {sides.map((k) => {
           const [title, sub, ring, tone] = SIDE[k];
           return (
-            <div key={k} className={`p-3 ring-1 ${ring}`}>
-              <p className={`cap text-sm font-bold ${tone}`}>{title}</p>
+            <div key={k} className={`rounded-lg p-3 ${ring}`}>
+              <p className={`text-sm font-bold ${tone}`}>{title}</p>
               <p className="text-xs text-mute">{lead}+ gold {sub} when you buy the item</p>
               <ul className="mt-3 space-y-3">
                 {swing[k].map((x) => {
@@ -183,6 +193,20 @@ function LaneSwing({ data }: { data: RealRole }) {
         })}
       </div>
     </section>
+  );
+}
+
+const VERDICT_SHORT = {
+  favoured: ["Favoured", "text-ally"], even: ["Even", "text-ink"], hard: ["Hard", "text-enemy"], unknown: ["–", "text-mute"],
+} as const;
+
+/** One headline number of the summary card. */
+function Stat({ label, value, tone = "text-ink" }: { label: string; value: string; tone?: string }) {
+  return (
+    <div>
+      <dt className="cap text-[10px] font-bold text-label">{label}</dt>
+      <dd className={`mt-0.5 text-2xl font-extrabold tracking-tight ${tone}`}>{value}</dd>
+    </div>
   );
 }
 
@@ -210,17 +234,27 @@ export function BuildView({
 }) {
   return (
     <div className="space-y-4">
-      <div className="flex flex-wrap items-end justify-between gap-3">
-        <div>
-          <h2 className="cap text-2xl font-bold leading-none sm:text-3xl">{championName} build</h2>
-          <p className="mt-1 text-sm text-mute">
-            Patch {patch} · {n(data.games)} high-elo games · {pct(data.winRate)} win rate<LowSample games={data.games} />
-          </p>
+      <div className="card flex flex-wrap items-center gap-x-6 gap-y-4 p-4">
+        <div className="flex items-center gap-4">
+          <Icon kind="champion" id={championId} alt="" size={64} className="rounded-xl" />
+          <div>
+            <h2 className="text-2xl font-extrabold tracking-tight sm:text-3xl">{championName} <span className="font-semibold text-mute">{ROLE_NAME[role]}</span></h2>
+            <p className="mt-1 flex flex-wrap gap-1.5 text-xs">
+              <span className="rounded-md bg-panel px-2 py-0.5 font-semibold text-ink">Patch {patchName(patch)}</span>
+              <span className="rounded-md bg-panel px-2 py-0.5 text-mute">High elo</span>
+              <LowSample games={data.games} />
+            </p>
+          </div>
         </div>
-        <nav aria-label="Role" className="flex flex-wrap gap-1">
+        <dl className="flex gap-6 sm:gap-8">
+          <Stat label="Win rate" value={pct(data.winRate)} tone={data.winRate >= 0.5 ? "text-ally" : "text-enemy"} />
+          <Stat label="Games" value={n(data.games)} />
+          <Stat label="This lane" value={VERDICT_SHORT[style.verdict][0]} tone={VERDICT_SHORT[style.verdict][1]} />
+        </dl>
+        <nav aria-label="Role" className="flex flex-wrap gap-1 rounded-lg bg-deep p-1 xl:ml-auto">
           {ROLES.filter((r) => roles.includes(r)).map((r) => (
             <Link key={r} href={roleHref(r)} scroll={false} aria-current={r === role ? "true" : undefined}
-              className={`cap px-2.5 py-1 text-xs font-bold ring-1 ${r === role ? "bg-gold text-night ring-gold" : "text-mute ring-line hover:text-ink"}`}>
+              className={`rounded-md px-3 py-1.5 text-xs font-bold ${r === role ? "bg-panel text-ink shadow" : "text-mute hover:text-ink"}`}>
               {ROLE_NAME[r]}
             </Link>
           ))}
@@ -289,8 +323,8 @@ export function BuildView({
 
 export function NoBuildData({ championName, children }: { championName: string; children?: ReactNode }) {
   return (
-    <div className="space-y-5 bg-night px-5 py-8 ring-1 ring-line">
-      <h2 className="cap text-2xl font-bold">{championName}: no build data yet</h2>
+    <div className="card space-y-5 px-5 py-8">
+      <h2 className="text-2xl font-extrabold tracking-tight">{championName}: no build data yet</h2>
       <p className="mt-2 max-w-prose text-mute">
         We&apos;re still collecting high-elo games for {championName}. The teams are live; the build will show here as soon as we have enough games.
       </p>

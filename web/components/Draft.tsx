@@ -38,7 +38,7 @@ export type Slot = {
 
 function IntroColumn({ s, side, i }: { s: Slot; side: "ally" | "enemy"; i: number }) {
   return (
-    <div className={`lock relative min-w-0 flex-1 overflow-hidden bg-panel ${s.me ? "ring-2 ring-inset ring-gold" : ""}`} style={{ "--i": i } as React.CSSProperties}>
+    <div className={`lock relative min-w-0 flex-1 overflow-hidden rounded-xl bg-panel ${s.me ? "ring-2 ring-inset ring-gold" : ""}`} style={{ "--i": i } as React.CSSProperties}>
       <div className={`absolute inset-x-0 top-0 z-10 h-[3px] ${s.me ? "bg-gold" : side === "ally" ? "bg-ally" : "bg-enemy"}`} />
       {s.champ && (
         // eslint-disable-next-line @next/next/no-img-element
@@ -48,9 +48,9 @@ function IntroColumn({ s, side, i }: { s: Slot; side: "ally" | "enemy"; i: numbe
       <div className="absolute inset-x-0 bottom-0 z-10 p-1.5 sm:p-4">
         <p className="cap flex items-center gap-1.5 text-[10px] font-bold text-mute sm:text-sm">
           {s.role && <RoleIcon role={s.role} className="size-3.5 text-ink sm:size-5" />}
-          {s.me && <span className="bg-gold px-1 text-night">You</span>}
+          {s.me && <span className="rounded bg-gold px-1 text-night">You</span>}
         </p>
-        <p className="cap text-[11px] font-bold leading-tight tracking-[0.01em] [overflow-wrap:normal] sm:text-2xl sm:tracking-[0.06em]">{s.champ?.name}</p>
+        <p className="text-[11px] font-extrabold leading-tight tracking-tight [overflow-wrap:normal] sm:text-2xl">{s.champ?.name}</p>
         {s.riotId && <p className="hidden truncate text-sm text-mute sm:block">{s.riotId}</p>}
       </div>
     </div>
@@ -105,19 +105,19 @@ function Wrap({ s, className, children }: { s: Slot; className: string; children
   );
 }
 
-function Row({ s }: { s: Slot }) {
+function Row({ s, side }: { s: Slot; side: "ally" | "enemy" }) {
   return (
     <li>
-      <Wrap s={s} className={`flex items-center gap-2.5 px-2 py-1.5 ${s.me ? "bg-gold/10" : ""}`}>
+      <Wrap s={s} className={`flex items-center gap-2.5 rounded-lg px-2 py-1.5 ${s.me ? "tint-gold ring-1 ring-gold/60" : `tint-${side}`}`}>
         {s.champ ? (
-          <Icon kind="champion" id={s.champ.id} alt="" size={36} />
+          <Icon kind="champion" id={s.champ.id} alt="" size={40} className="rounded-lg" />
         ) : (
-          <span className="size-9 shrink-0 border border-dashed border-line" />
+          <span className="size-10 shrink-0 rounded-lg border border-dashed border-mute/50" />
         )}
         <div className="min-w-0 flex-1">
           <p className="flex items-baseline gap-1.5">
             {s.role && <RoleIcon role={s.role} className="size-3.5 translate-y-0.5 text-mute" />}
-            <span className={`cap truncate text-sm font-bold ${s.champ ? (s.me ? "text-gold" : "text-ink") : "text-mute"}`}>{s.champ?.name ?? s.hrefLabel ?? "Empty"}</span>
+            <span className={`truncate text-sm font-bold ${s.champ ? (s.me ? "text-gold" : "text-ink") : "text-mute"}`}>{s.champ?.name ?? s.hrefLabel ?? "Empty"}</span>
           </p>
           {s.riotId !== undefined && <p className="truncate text-xs text-mute">{s.riotId}</p>}
         </div>
@@ -135,15 +135,17 @@ function Row({ s }: { s: Slot }) {
   );
 }
 
-type Group = [team: Slot[], label: string, text: string, border: string];
+type Group = [team: Slot[], label: string, text: string, border: string, side: "ally" | "enemy"];
 
 function Lists({ groups }: { groups: Group[] }) {
   return (
-    <div className="space-y-3">
-      {groups.map(([team, label, text, border]) => (
+    <div className="card space-y-4 p-3">
+      {groups.map(([team, label, text, , side]) => (
         <section key={label}>
-          <h2 className={`cap border-b-2 pb-1 text-xs font-bold ${text} ${border}`}>{label}</h2>
-          <ul className="divide-y divide-line bg-night">{team.map((s, i) => <Row key={i} s={s} />)}</ul>
+          <h2 className={`cap mb-2 flex items-center gap-2 text-xs font-bold ${text}`}>
+            <span aria-hidden className={`size-2 rounded-full ${side === "ally" ? "bg-ally" : "bg-enemy"}`} />{label}
+          </h2>
+          <ul className="space-y-1">{team.map((s, i) => <Row key={i} s={s} side={side} />)}</ul>
         </section>
       ))}
     </div>
@@ -153,8 +155,8 @@ function Lists({ groups }: { groups: Group[] }) {
 /** Enemies first, then your team. Desktop: full rows. Phone: two icon strips, rows behind a disclosure. */
 export function Teams({ allies, enemies, allyLabel = "Your team", enemyLabel = "Opponents" }: { allies: Slot[]; enemies: Slot[]; allyLabel?: string; enemyLabel?: string }) {
   const groups: Group[] = [
-    [enemies, enemyLabel, "text-enemy", "border-enemy"],
-    [allies, allyLabel, "text-ally", "border-ally"],
+    [enemies, enemyLabel, "text-enemy", "border-enemy", "enemy"],
+    [allies, allyLabel, "text-ally", "border-ally", "ally"],
   ];
   const detailed = [...allies, ...enemies].some((s) => s.riotId !== undefined);
   return (
@@ -167,7 +169,7 @@ export function Teams({ allies, enemies, allyLabel = "Your team", enemyLabel = "
             <ul className="flex gap-1">
               {team.map((s, i) => (
                 <li key={i} className="w-[calc((100%-1rem)/5)] shrink-0">
-                  <Wrap s={s} className={`block border-t-2 ${s.me ? "border-gold" : border}`}>
+                  <Wrap s={s} className={`block overflow-hidden rounded-lg border-t-2 ${s.me ? "border-gold" : border}`}>
                     {s.champ ? (
                       // eslint-disable-next-line @next/next/no-img-element
                       <img src={`/dd/champion/${s.champ.id}.webp`} alt={s.champ.name} width={96} height={96} className="aspect-square w-full bg-panel" />
@@ -182,7 +184,7 @@ export function Teams({ allies, enemies, allyLabel = "Your team", enemyLabel = "
         ))}
         {detailed && (
           <details className="group">
-            <summary className="cap flex cursor-pointer list-none items-center justify-between bg-night px-3 py-2 text-xs font-bold text-mute ring-1 ring-line">
+            <summary className="card cap flex cursor-pointer list-none items-center justify-between px-3 py-2 text-xs font-bold text-mute">
               Players, ranks and spells <span aria-hidden className="transition-transform group-open:rotate-180">▾</span>
             </summary>
             <div className="mt-2"><Lists groups={groups} /></div>

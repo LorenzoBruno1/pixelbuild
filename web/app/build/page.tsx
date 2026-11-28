@@ -14,7 +14,7 @@ export default function BuildIndex() {
     <>
       <Header />
       <main className="mx-auto max-w-5xl space-y-5 px-3 pb-12 pt-6 sm:px-6">
-        <h1 className="cap text-3xl font-bold sm:text-4xl">Build against any comp</h1>
+        <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">Build against any comp</h1>
         <p className="max-w-2xl text-[15px] text-mute">No live game? Pick your champion, then add the enemies you expect.</p>
         <div className="bg-night p-4 ring-1 ring-line">
           <ChampionPicker champions={allChampions()} hrefTemplate="/build/{id}" label="Your champion" />

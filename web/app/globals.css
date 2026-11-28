@@ -1,19 +1,21 @@
 @import "tailwindcss";
 
 @theme {
-  --color-night: #0a0f1e;
-  --color-deep: #070b16;
-  --color-panel: #101830;
-  --color-line: #1f2a47;
-  --color-ink: #e9eef7;
-  --color-mute: #8d9ab8;
-  --color-ally: #3fa7ff;
-  --color-enemy: #ff4d5e;
-  --color-gold: #c9a65b;
-  --color-gold-hi: #e3c47f;
-  --font-display: var(--font-saira), "Arial Narrow", sans-serif;
-  --font-sans: var(--font-barlow), system-ui, sans-serif;
-  --radius-xs: 2px;
+  /* Tracker look: near-black page, soft navy cards, blue / red team tints, gold for our own accent. */
+  --color-deep: #111219;
+  --color-night: #1a1c26;
+  --color-panel: #232633;
+  --color-line: #2a2e3d;
+  --color-ink: #eceef5;
+  --color-mute: #8a90a8;
+  --color-label: #8f9dff;
+  --color-ally: #5b8cff;
+  --color-enemy: #ff5c6c;
+  --color-gold: #e8b64c;
+  --color-gold-hi: #f5cc6e;
+  --font-display: var(--font-inter), system-ui, sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --radius-xs: 6px;
 }
 
 html {
@@ -29,8 +31,14 @@ body { font-family: var(--font-sans); font-variant-numeric: tabular-nums; overfl
 input { caret-color: var(--color-gold); }
 a { text-underline-offset: 3px; }
 
-/* Broadcast label: condensed caps. */
-.cap { font-family: var(--font-display); text-transform: uppercase; letter-spacing: 0.08em; }
+/* Small section label: bold caps, slightly spaced. Headings are sentence case. */
+.cap { text-transform: uppercase; letter-spacing: 0.05em; }
+/* Card: the base surface of every block. */
+.card { background: var(--color-night); border: 1px solid var(--color-line); border-radius: 12px; }
+/* Team-tinted rows, as in a match history. */
+.tint-ally { background: color-mix(in oklab, var(--color-ally) 13%, var(--color-night)); }
+.tint-enemy { background: color-mix(in oklab, var(--color-enemy) 11%, var(--color-night)); }
+.tint-gold { background: color-mix(in oklab, var(--color-gold) 13%, var(--color-night)); }
 
 /* Signature: draft lock-in. Columns reveal from the seam outward in stepped frames. */
 @media (prefers-reduced-motion: no-preference) {
@@ -44,7 +52,7 @@ a { text-underline-offset: 3px; }
 @keyframes fadein { from { opacity: 0; transform: translateY(6px); } }
 
 /* Skeleton pulse for streamed values. */
-.skel { background: linear-gradient(90deg, #151f3a 0, #1d2a4b 50%, #151f3a 100%); background-size: 200% 100%; }
+.skel { background: linear-gradient(90deg, #1d2030 0, #2a2e40 50%, #1d2030 100%); background-size: 200% 100%; }
 @media (prefers-reduced-motion: no-preference) { .skel { animation: skel 1.2s linear infinite; } }
 @keyframes skel { to { background-position: -200% 0; } }
 

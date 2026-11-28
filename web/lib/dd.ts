@@ -3,8 +3,9 @@ import dd from "@/data/ddragon.json";
 import priors from "@/data/roles.json";
 import model from "@/data/builds/_comp_model.json";
 import profs from "@/data/builds/_profiles.json";
+import gankData from "@/data/builds/_junglers.json";
 import sheets from "@/data/sheets.json";
-import type { CompModel, Profiles } from "./plan";
+import type { CompModel, Ganks, Profiles } from "./plan";
 import type { ChampInfo, ChampionBuild } from "./recommend";
 import type { RolePriors } from "./roles";
 
@@ -59,6 +60,9 @@ export function offense(id: number): number {
   const def = stats.filter((s) => !OFFENSE.test(s) && DEFENSE.test(s)).length;
   return off + def ? off / (off + def) : 0.5;
 }
+
+/** Measured first lane kills of a jungler, overall and per keystone. */
+export const gankProfile = (championId: string) => (gankData as unknown as Record<string, Ganks>)[championId];
 
 /** True for champions with an attack range of 350 or more (same list as the comp model). */
 const rangedKeys = new Set(compModel.ranged.map(String));

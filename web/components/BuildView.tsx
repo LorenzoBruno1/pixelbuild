@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { LOW_SAMPLE, ROLES, type Role } from "@/lib/recommend";
 import { buildSteps, firstBackPlan, lanePlan, type BackPlan, type Build, type Playstyle, type RealRole, type Step } from "@/lib/plan";
-import { abilities, isRanged, item, profiles, rune, shard, sheet, spell } from "@/lib/dd";
+import { abilities, gankProfile, isRanged, item, profiles, rune, shard, sheet, spell } from "@/lib/dd";
 import { Icon } from "./Icon";
 import { Tip } from "./Tip";
 
@@ -79,7 +79,7 @@ function StatLine({ s }: { s: { games: number; winRate: number; share?: number }
 
 function Panel({ title, n: num, children }: { title: string; n: string; children: ReactNode }) {
   return (
-    <section className="card rise p-5" style={{ "--i": 3 } as React.CSSProperties}>
+    <section className="card rise p-5" style={{ "--i": 1 } as React.CSSProperties}>
       <h3 className="hud mb-4"><span className="hud-n">{num}</span>{title}</h3>
       {children}
     </section>
@@ -149,7 +149,7 @@ function FirstBack({ plans }: { plans: BackPlan[] }) {
   if (!plans.length) return null;
   return (
     <section className="card rise px-5 py-4" style={{ "--i": 2 } as React.CSSProperties}>
-      <h3 className="hud"><span className="hud-n">02</span>First back <span className="font-sans text-xs font-normal text-mute max-sm:hidden">≈ {minute(plans[0].minute)} · by kills and deaths so far</span></h3>
+      <h3 className="hud"><span className="hud-n">05</span>First back <span className="font-sans text-xs font-normal text-mute max-sm:hidden">≈ {minute(plans[0].minute)} · by kills and deaths so far</span></h3>
       <ul className="mt-3 grid gap-2.5 md:grid-cols-3">
         {plans.map((p) => {
           const [title, sub, color, tone] = BACK[p.state];
@@ -178,26 +178,30 @@ function FirstBack({ plans }: { plans: BackPlan[] }) {
 function Steps({ build, steps }: { build: Build; steps: Step[] }) {
   const line = "flex items-center gap-2.5 rounded-2xl px-2 py-1.5";
   // The path between the numbers: an arrow to the right-hand step, then one back down to the next row.
-  const arrow = (i: number) => i < rows.length - 1 && (
-    <svg aria-hidden viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"
-      className={`pointer-events-none absolute hidden size-3.5 text-label drop-shadow-[0_0_6px_var(--color-label)] motion-safe:animate-pulse md:block ${i % 2 ? "-bottom-[11px] -left-[21px] rotate-[135deg]" : "-right-[21px] top-1/2 -translate-y-1/2"}`}>
-      <path d="M2 7h9M7.5 3.5 11 7l-3.5 3.5" />
-    </svg>
+  const arrow = (
+    <>
+      {["ar -right-[21px] top-1/2 -translate-y-1/2", "ad -bottom-[11px] -left-[21px] rotate-[135deg]"].map((c) => (
+        <svg key={c} aria-hidden viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"
+          className={`pointer-events-none absolute size-3.5 text-label drop-shadow-[0_0_6px_var(--color-label)] motion-safe:animate-pulse ${c}`}>
+          <path d="M2 7h9M7.5 3.5 11 7l-3.5 3.5" />
+        </svg>
+      ))}
+    </>
   );
   // null = the starting items, then every purchase.
   const rows: (Step | null)[] = [...(build.starter ? [null] : []), ...steps];
   return (
     <section className="card rise p-5" style={{ "--i": 3 } as React.CSSProperties}>
-      <h3 className="hud"><span className="hud-n">03</span>Step by step <span className="font-sans text-xs font-normal text-mute max-sm:hidden">follow the arrows: on each back, buy the next step you can afford</span></h3>
+      <h3 className="hud"><span className="hud-n">06</span>Step by step <span className="font-sans text-xs font-normal text-mute max-sm:hidden">follow the arrows: on each back, buy the next step you can afford</span></h3>
       {/* one grid, read like text: 1 left, 2 right, 3 under 1... */}
-      <ol className="mt-4 grid items-center gap-x-7 gap-y-2 md:grid-cols-2">
+      <ol className="flow mt-4 grid items-center gap-x-7 gap-y-2 md:grid-cols-2 xl:grid-cols-3">
             {rows.map((x, i) => {
               if (!x) return (
                 <li key="start" className={`lift ${line}`}>
                   <span className="node">1</span>
                   <span className="flex shrink-0 gap-1">{stack(build.starter!.items).map(([id, k]) => <span key={id} className="relative inline-flex"><ItemIcon id={id} size={30} /><Count k={k} /></span>)}</span>
                   <span className="min-w-0 leading-tight"><span className="block text-sm font-semibold">Start of the game</span><span className="block text-[11px] text-mute">{pct(build.starter!.share, 0)} play</span></span>
-                  {arrow(i)}
+                  {arrow}
                 </li>
               );
               const s = x.slot;
@@ -219,7 +223,7 @@ function Steps({ build, steps }: { build: Build; steps: Step[] }) {
                     {s?.adapted && <Note title="For this comp" tone="text-gold" text={s.adapted} />}
                     {s?.swaps.map((w) => <Note key={w.kind} id={w.item} title={KIND[w.kind][0]} tone={KIND[w.kind][2]} text={w.text} />)}
                   </span>
-                  {arrow(i)}
+                  {arrow}
                 </li>
               );
             })}
@@ -338,80 +342,83 @@ export function BuildView({
   const foe = laners.find((f) => f.role === role) ?? laners[0];
   const foe2 = laners.find((f) => f !== foe);
   const steps = buildSteps(build, data, (id) => item(id)?.gold ?? 0);
-  const plan = lanePlan({ id: championId, name: championName }, role, style.mate, laners.map((f) => f.champ),
-    style.foes.find((f) => f.where === "jungle")?.champ, sheet, profiles, isRanged, style.partner);
+  const jungler = style.foes.find((f) => f.where === "jungle");
+  const plan = lanePlan({ me: { id: championId, name: championName }, role, mate: style.mate, laners: laners.map((f) => f.champ),
+    jungler: jungler && { ...jungler.champ, keystone: jungler.keystone }, kit: sheet, profiles, ranged: isRanged, partnerLine: style.partner,
+    ganks: gankProfile, runeName: (id) => rune(id)?.name });
   return (
     <div className="space-y-5">
       <Hero me={{ id: championId, name: championName }} mate={style.mate} foe={foe?.champ} foe2={foe2?.champ}
         role={role} patch={patch} data={data} style={style} roles={roles} roleHref={roleHref} />
 
-      <div className="grid gap-x-6 gap-y-5 xl:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)]">
-        <div className="min-w-0 space-y-5">
-          <FinalBuild steps={steps} />
-          <FirstBack plans={firstBackPlan(data.firstBack, foe && { name: foe.champ.name, firstBack: foe.firstBack })} />
-          <Steps build={build} steps={steps} />
-        </div>
+      {/* One wide column in horizontal bands: no side column scrolling at its own pace. */}
+      <div className="grid gap-5 xl:grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)_minmax(0,0.95fr)]">
+        <FinalBuild steps={steps} />
 
-        <div className="space-y-5">
-          <Panel title="Runes" n="04">
-            <ul className="space-y-4">
-              {data.runes.slice(0, 2).map((o, i) => (
-                <li key={i} className="space-y-1.5">
-                  <div className="flex flex-wrap items-center gap-1.5">
-                    <RuneIcon id={o.keystone} size={40} />
-                    {o.perks.map((p) => <RuneIcon key={p} id={p} size={26} />)}
-                    <span aria-hidden className="mx-1 h-5 w-px bg-line" />
-                    {o.perks2.map((p) => <RuneIcon key={p} id={p} size={24} />)}
-                  </div>
-                  <p className="text-sm">{rune(o.keystone)?.name} · {rune(o.secondary)?.name} <span className="text-mute">· {o.shards.map(shard).join(", ")}</span></p>
-                  <StatLine s={o} />
-                </li>
-              ))}
-            </ul>
-          </Panel>
+        <Panel title="Runes" n="02">
+          {data.runes.slice(0, 1).map((o, i) => (
+            <div key={i} className="space-y-2">
+              <div className="flex flex-wrap items-center gap-1.5">
+                <RuneIcon id={o.keystone} size={44} />
+                {o.perks.map((p) => <RuneIcon key={p} id={p} size={28} />)}
+                <span aria-hidden className="mx-1 h-6 w-px bg-white/15" />
+                {o.perks2.map((p) => <RuneIcon key={p} id={p} size={26} />)}
+              </div>
+              <p className="text-sm font-semibold">{rune(o.keystone)?.name} <span className="font-normal text-mute">· {rune(o.secondary)?.name}</span></p>
+              <p className="text-[11px] leading-snug text-mute">Shards: {o.shards.map(shard).join(", ")}</p>
+              <StatLine s={o} />
+            </div>
+          ))}
+          {data.runes.slice(1, 2).map((o, i) => (
+            <p key={i} className="mt-3 flex items-center gap-2 border-t border-white/10 pt-3 text-xs text-mute">
+              <RuneIcon id={o.keystone} size={24} />
+              <span><span className="font-semibold text-ink">Or {rune(o.keystone)?.name} with {rune(o.secondary)?.name}</span> · {pct(o.winRate)} win · {pct(o.share, 0)} play</span>
+            </p>
+          ))}
+        </Panel>
 
-          <Panel title="Summoner spells" n="05">
-            <ul className="space-y-3">
-              {data.spells.slice(0, 2).map((o, i) => (
-                <li key={i} className="flex items-center gap-3">
-                  <span className="flex gap-1">{o.spells.map((s) => <SpellIcon key={s} id={s} size={32} />)}</span>
-                  <span><span className="block text-sm">{o.spells.map((s) => spell(s)?.name).join(" + ")}</span><StatLine s={o} /></span>
-                </li>
-              ))}
-            </ul>
-          </Panel>
-          <Panel title="Skill order" n="06">
-            <ul className="space-y-3">
-              {data.skillOrder.slice(0, 2).map((o, i) => (
-                <li key={i} className="space-y-1.5">
-                  <span className="flex items-center gap-2.5">
-                    {maxOrder(o.order).map((k, j) => (
-                      <span key={k} className="flex items-center gap-2.5">
-                        {j > 0 && <span aria-hidden className="text-mute">›</span>}
-                        <AbilityIcon championId={championId} k={k} />
-                      </span>
-                    ))}
+        <Panel title="Spells and skills" n="03">
+          <ul className="space-y-2">
+            {data.spells.slice(0, 2).map((o, i) => (
+              <li key={i} className={`flex items-center gap-2.5 ${i ? "opacity-70" : ""}`}>
+                <span className="flex gap-1">{o.spells.map((s) => <SpellIcon key={s} id={s} size={i ? 22 : 30} />)}</span>
+                <span className="min-w-0 leading-tight"><span className={`block truncate ${i ? "text-xs" : "text-sm font-semibold"}`}>{o.spells.map((s) => spell(s)?.name).join(" + ")}</span><span className="block text-[11px] text-mute">{pct(o.winRate)} win · {pct(o.share, 0)} play</span></span>
+              </li>
+            ))}
+          </ul>
+          {data.skillOrder.slice(0, 1).map((o, i) => (
+            <div key={i} className="mt-3 border-t border-white/10 pt-3">
+              <p className="cap mb-2 text-[10px] font-bold text-mute">Max order</p>
+              <span className="flex items-center gap-2">
+                {maxOrder(o.order).map((k, j) => (
+                  <span key={k} className="flex items-center gap-2">
+                    {j > 0 && <span aria-hidden className="text-label">›</span>}
+                    <AbilityIcon championId={championId} k={k} />
                   </span>
-                  <StatLine s={o} />
-                </li>
-              ))}
-            </ul>
-          </Panel>
-          {plan.length > 0 && (
-            <Panel title="Lane plan" n="07">
-              <ul className="space-y-3.5">
-                {plan.map((t) => (
-                  <li key={t.title} className="border-l-2 pl-3" style={{ borderColor: TIP[t.kind] }}>
-                    <p className="font-display text-sm font-bold" style={{ color: TIP[t.kind] }}>{t.title}</p>
-                    <p className="mt-0.5 text-[13px] leading-snug text-ink/85">{t.text}</p>
-                  </li>
                 ))}
-              </ul>
-              <p className="mt-4 text-[11px] text-mute">Advice from each champion&apos;s kit and lane fundamentals, not from statistics.</p>
-            </Panel>
-          )}
-        </div>
+              </span>
+              <p className="mt-1.5 text-[11px] text-mute">{pct(o.winRate)} win · {pct(o.share, 0)} play</p>
+            </div>
+          ))}
+        </Panel>
       </div>
+
+      {plan.length > 0 && (
+        <section className="card rise p-5" style={{ "--i": 2 } as React.CSSProperties}>
+          <h3 className="hud"><span className="hud-n">04</span>Lane plan <span className="font-sans text-xs font-normal text-mute max-sm:hidden">advice from each champion&apos;s kit and measured timings</span></h3>
+          <ul className="mt-4 grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+            {plan.map((t) => (
+              <li key={t.title} className={`rounded-2xl bg-white/[0.04] px-3.5 py-3 ring-1 ring-white/10 ${t.kind === "jungle" ? "col-span-full" : ""}`} style={{ boxShadow: `inset 0 2px 0 ${TIP[t.kind]}` }}>
+                <p className="font-display text-sm font-bold" style={{ color: TIP[t.kind] }}>{t.title}</p>
+                <p className="mt-1 text-[13px] leading-snug text-ink/85">{t.text}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <FirstBack plans={firstBackPlan(data.firstBack, foe && { name: foe.champ.name, firstBack: foe.firstBack })} />
+      <Steps build={build} steps={steps} />
     </div>
   );
 }

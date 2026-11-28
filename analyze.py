@@ -103,6 +103,19 @@ assert skill_order(["QWEQQRQWQWRWWEEREE"] * 30 + ["QWEQQRQWQW"] * 150) == "QWEQQ
 assert skill_order(["QWEQQRQWQWRWWEEREE"] * 30 + ["QWEQQRQWQW"] * 10) == "QWEQQRQWQWRWWEEREE"
 
 
+LANE = {"TOP": "TOP", "MIDDLE": "MIDDLE", "BOTTOM": "BOTTOM", "UTILITY": "BOTTOM"}
+
+
+def gank_profile(rows):
+    """When a jungler gets a first kill in a lane (before 10:00) and which lane it is."""
+    firsts = [r["first"] for r in rows if r["first"] is not None]
+    lanes = collections.Counter(l for r in rows for l in r["lanes"])
+    total = sum(lanes.values()) or 1
+    return {"games": len(rows), "firstKill": round(statistics.median(firsts) / 60000, 2) if firsts else None,
+            "before4": ratio(sum(t < 240_000 for t in firsts), len(rows)),
+            "lanes": {l: ratio(lanes[l], total) for l in ("TOP", "MIDDLE", "BOTTOM")}}
+
+
 def first_back(rows, min_games=10):
     """What is bought on the first back when even, after a kill (more kills than deaths) or after a death."""
     out = {}
@@ -134,6 +147,7 @@ def main():
 
     recipe = {i: {int(c) for c in it.get("from", [])} for i, it in sr.items()}
     gear = {i for i, it in sr.items() if not {"Consumable", "Trinket"} & set(it.get("tags", [])) and it["gold"]["total"] > 0}  # no potions, wards, trinkets
+    junglers = []  # one row per jungler-game: when and where the early lane kills happen
     games = []  # one row per participant
     stats = collections.defaultdict(lambda: collections.Counter())  # championId -> summed per-minute stats
     patches = collections.Counter()
@@ -159,6 +173,7 @@ def main():
         pid = {tp["participantId"]: tp["puuid"] for tp in d["timeline"]["info"]["participants"]}
         buys, skills = collections.defaultdict(list), collections.defaultdict(str)
         kills, deaths = collections.defaultdict(list), collections.defaultdict(list)
+        takedowns = []  # (time, victim, everyone credited): to see where junglers get their first lane kills
         for f in d["timeline"]["info"]["frames"]:
             for e in f["events"]:
                 if e["type"] == "CHAMPION_KILL":
@@ -166,6 +181,8 @@ def main():
                         kills[pid[e["killerId"]]].append(e["timestamp"])
                     if e.get("victimId") in pid:
                         deaths[pid[e["victimId"]]].append(e["timestamp"])
+                        takedowns.append((e["timestamp"], pid[e["victimId"]],
+                                          {pid[k] for k in [e.get("killerId"), *e.get("assistingParticipantIds", [])] if k in pid}))
                     continue
                 if e.get("participantId") not in pid:  # 0 = no player (e.g. minion/turret events)
                     continue
@@ -179,6 +196,14 @@ def main():
                     skills[pid[e["participantId"]]] += "QWER"[e["skillSlot"] - 1]
         frames = d["timeline"]["info"]["frames"]
         gold = {pid[k]: [f["participantFrames"].get(str(k), {}).get("totalGold", 0) for f in frames] for k in pid}
+        who = {q["puuid"]: q for q in parts}
+        for p in parts:
+            if p.get("teamPosition") == "JUNGLE":
+                # early lane kills: the jungler is credited, the victim is an enemy laner, before 10:00
+                early = [(t, LANE[who[v]["teamPosition"]]) for t, v, credit in takedowns
+                         if t < 600_000 and p["puuid"] in credit and who[v]["teamId"] != p["teamId"] and who[v].get("teamPosition") in LANE]
+                junglers.append(dict(champ=p["championId"], keystone=p["perks"]["styles"][0]["selections"][0]["perk"],
+                                     first=early[0][0] if early else None, lanes=[l for _, l in early]))
         for p in parts:
             if not p.get("teamPosition"):
                 continue
@@ -354,6 +379,19 @@ def main():
         if roles:
             with open(os.path.join(OUT, f"{champ['id']}.json"), "w") as f:
                 json.dump({"patch": patch, "patches": dict(patches), "champion": champ["id"], "roles": roles}, f, indent=1)
+    by_jungler = collections.defaultdict(list)
+    for r in junglers:
+        by_jungler[r["champ"]].append(r)
+    with open(os.path.join(OUT, "_junglers.json"), "w") as f:
+        out = {}
+        for c, rows in by_jungler.items():
+            if c in champs and len(rows) >= 50:
+                keys = collections.defaultdict(list)
+                for r in rows:
+                    keys[r["keystone"]].append(r)
+                out[champs[c]["id"]] = dict(gank_profile(rows), byKeystone={str(k): gank_profile(v) for k, v in keys.items() if len(v) >= 30})
+        json.dump(out, f, indent=1)
+        assert len(out) >= 20 and all(abs(sum(v["lanes"].values()) - 1) < 0.02 for v in out.values()), len(out)
     with open(os.path.join(OUT, "_profiles.json"), "w") as f:
         json.dump({champs[c]["id"]: x for c, x in prof.items() if c in champs}, f, indent=1)
 

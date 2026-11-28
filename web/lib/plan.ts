@@ -253,8 +253,22 @@ type Who = { id: string; name: string };
  * shortcut: one wave rule per lane from champion archetypes, no per-pair exceptions; upgrade with measured
  * lane states (gold at 10 by matchup) when the data session ships them.
  */
-export function lanePlan(me: Who, role: Role, mate: Who | undefined, laners: Who[], jungler: Who | undefined,
-  kit: (id: string) => Kit | undefined, profiles: Profiles, ranged: (id: string) => boolean, partnerLine?: string): Tip[] {
+/** When and where a jungler gets a first lane kill (data: analyze.py gank_profile). Minutes are decimal. */
+export type Ganks = { games: number; firstKill: number | null; before4: number; lanes: Record<"TOP" | "MIDDLE" | "BOTTOM", number>; byKeystone?: Record<string, Ganks> };
+const clock = (min: number) => `${Math.floor(min)}:${String(Math.round((min % 1) * 60)).padStart(2, "0")}`;
+const LANE_OF: Partial<Record<Role, "TOP" | "MIDDLE" | "BOTTOM">> = { TOP: "TOP", MIDDLE: "MIDDLE", BOTTOM: "BOTTOM", UTILITY: "BOTTOM" };
+/** Kayn's keystone gives away his form: burst runes for Shadow Assassin (orbs from ranged champions), Conqueror for Rhaast (melee). */
+const KAYN_BLUE = [8128, 8369, 8112, 9923], KAYN_RED = 8010;
+
+export type LaneCtx = {
+  me: Who; role: Role; mate?: Who; laners: Who[];
+  /** `keystone`: the rune id read from the live game, when there is one. */
+  jungler?: Who & { keystone?: number };
+  kit: (id: string) => Kit | undefined; profiles: Profiles; ranged: (id: string) => boolean;
+  partnerLine?: string; ganks?: (id: string) => Ganks | undefined; runeName?: (id: number) => string | undefined;
+};
+
+export function lanePlan({ me, role, mate, laners, jungler, kit, profiles, ranged, partnerLine, ganks, runeName }: LaneCtx): Tip[] {
   const tips: Tip[] = [];
   const tags = (c: Who) => profiles[c.id]?.tags ?? [];
   const kind = (c: Who) => kit(c.id)?.kind ?? "";
@@ -290,20 +304,45 @@ export function lanePlan(me: Who, role: Role, mate: Who | undefined, laners: Who
     if (late >= 1) tips.push({ kind: "win", title: "You outscale", text: "A quiet lane is a win for you. Do not force fights early: farm, stay alive, and the game comes to you." });
     else if (late <= -1) tips.push({ kind: "win", title: "They outscale", text: "You need a lead before the mid game. Look for kills, plates and dragons early: an even lane favours them." });
   }
-  const j = jungler && kit(jungler.id)?.jungle;
-  if (j) tips.push({ kind: "jungle", title: `Their jungler: ${jungler!.name}`, text: j });
+  if (jungler) {
+    const all = ganks?.(jungler.id);
+    // The rune's own numbers when it has 30+ games, else the champion's.
+    const g = (jungler.keystone !== undefined && all?.byKeystone?.[jungler.keystone]) || all;
+    const rune = jungler.keystone !== undefined ? runeName?.(jungler.keystone) : undefined;
+    const lines: string[] = [];
+    if (jungler.id === "Kayn" && jungler.keystone !== undefined && role !== "JUNGLE") {
+      const list = (cs: Who[]) => cs.map((c) => c.name).join(" and ");
+      const far = ours.filter((c) => ranged(c.id)), close = ours.filter((c) => !ranged(c.id));
+      if (KAYN_BLUE.includes(jungler.keystone)) lines.push(`${rune ?? "This rune"} means Shadow Assassin: he fills his form by hitting ranged champions${far.length ? `, and ${list(far)} ${far.length > 1 ? "are" : "is"} ranged. Expect him in your lane early` : ", so your melee lane is not his first target"}.`);
+      if (jungler.keystone === KAYN_RED) lines.push(`${rune ?? "Conqueror"} means Rhaast: he fills his form by hitting melee champions${close.length ? `, and ${list(close)} ${close.length > 1 ? "are" : "is"} melee. Expect him in your lane early` : ", so your ranged lane is not his first target"}.`);
+    }
+    if (g?.firstKill) {
+      lines.push(`In ${g.games.toLocaleString("en-US")} high-elo games${g !== all && rune ? ` with ${rune}` : ""}, his first kill in a lane comes around ${clock(g.firstKill)}, and before 4:00 in ${pct(g.before4)} of games.`);
+      const lane = LANE_OF[role];
+      if (lane) {
+        // Bot lane holds two of the four laners: half of all early kills there is the norm, a quarter for a solo lane.
+        const share = g.lanes[lane], norm = lane === "BOTTOM" ? 0.5 : 0.25;
+        lines.push(`${pct(share)} of his early kills are in your lane${share >= norm * 1.12 ? ", more than the usual share: you are a favourite target" : share <= norm * 0.88 ? ", less than the usual share: he looks elsewhere first" : ", the usual share"}.`);
+      }
+      if (lane) lines.push(`Have a ward in the river by ${clock(Math.max(1.5, g.firstKill - 1))}${g.before4 >= 0.25 ? "; his earliest gank can come from 2:45, once he is level 3" : ""}.`);
+    }
+    const sheet = kit(jungler.id)?.jungle;
+    if (sheet) lines.push(sheet);
+    if (lines.length) tips.push({ kind: "jungle", title: `Their jungler: ${jungler.name}${rune ? ` · ${rune}` : ""}`, text: lines.join(" ") });
+  }
   return tips;
 }
 
 /* ---------- Matchups ---------- */
 
-export type Player = { champ: ChampInfo; role?: Role };
+export type Player = { champ: ChampInfo; role?: Role; /** Rune id from the live game. */ keystone?: number };
 export type Verdict = "favoured" | "even" | "hard" | "unknown";
 type LaneItem = { secondItem: number; games: number; of: number };
 /** One enemy, with what we measured against them. Lane opponents first, then the jungler, then the rest. */
 export type Foe = {
   champ: ChampInfo;
   role?: Role;
+  keystone?: number;
   where: "lane" | "jungle" | "other";
   verdict: Verdict;
   games?: number;
@@ -338,7 +377,7 @@ export function playstyle(me: Player, allies: Player[], enemies: Player[], vs: R
 
   const foe = (e: Player, where: Foe["where"]): Foe => {
     const m = vs[e.champ.key];
-    return { champ: e.champ, role: e.role, where, verdict: verdictOf(m?.games ?? 0, m?.winRate ?? null), ...(m && { games: m.games, winRate: m.winRate, byLaneState: m.byLaneState, firstBack: m.firstBack }) };
+    return { champ: e.champ, role: e.role, keystone: e.keystone, where, verdict: verdictOf(m?.games ?? 0, m?.winRate ?? null), ...(m && { games: m.games, winRate: m.winRate, byLaneState: m.byLaneState, firstBack: m.firstBack }) };
   };
   const foes = [
     ...laners.map((e) => foe(e, "lane")),

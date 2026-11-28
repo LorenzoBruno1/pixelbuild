@@ -182,7 +182,7 @@ export default async function GamePage({ params, searchParams }: Props) {
   const enemyChamps = enemies.map((p) => championByKey(p.championId)).filter((c) => c !== null);
   const rec = build ? recommend(build, roleMap.get(me) ?? null, enemyChamps) : null;
   const data = rec ? (rec.picks.data as RealRole) : null;
-  const players = (team: Participant[]) => team.flatMap((p) => { const champ = championByKey(p.championId); return champ ? [{ champ, role: roleMap.get(p) }] : []; });
+  const players = (team: Participant[]) => team.flatMap((p) => { const champ = championByKey(p.championId); return champ ? [{ champ, role: roleMap.get(p), keystone: p.perks?.perkIds?.[0] }] : []; });
   const minutes = Math.max(0, Math.floor((Date.now() - game.gameStartTime) / 60000));
 
   const allySlots = allies.map((p) => slotOf(p, roleMap.get(p), reg.platform, p === me));

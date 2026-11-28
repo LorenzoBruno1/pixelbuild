@@ -1,10 +1,11 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { bestBuild, buildSteps, compLifts, firstBackPlan, lanePlan, laneSwing, playstyle, type CompModel, type Kit, type Profiles, type RealRole } from "./plan.ts";
+import { bestBuild, buildSteps, compLifts, firstBackPlan, lanePlan, laneSwing, playstyle, type CompModel, type Ganks, type Kit, type Profiles, type RealRole } from "./plan.ts";
 import type { ChampInfo } from "./recommend.ts";
 import dd from "../data/ddragon.json" with { type: "json" };
 import model from "../data/builds/_comp_model.json" with { type: "json" };
 import profiles from "../data/builds/_profiles.json" with { type: "json" };
+import junglers from "../data/builds/_junglers.json" with { type: "json" };
 import kaisa from "../data/builds/Kaisa.json" with { type: "json" };
 import seraphine from "../data/builds/Seraphine.json" with { type: "json" };
 
@@ -171,8 +172,10 @@ test("lane plan: poke into engage pushes, engage into range fights for the push,
   const sheets = (await import("../data/sheets.json", { with: { type: "json" } })).default as Record<string, Kit>;
   const rangedKeys = new Set(M.ranged.map(String));
   const kit = (id: string) => sheets[id], ranged = (id: string) => rangedKeys.has(byId[id].key);
-  const plan = (me: string, role: "BOTTOM" | "UTILITY" | "JUNGLE", mate: string | undefined, foes: string[], jg?: string) =>
-    lanePlan(byId[me], role, mate ? byId[mate] : undefined, foes.map((f) => byId[f]), jg ? byId[jg] : undefined, kit, P, ranged, mate && "Trade at the same time as your partner.");
+  const plan = (me: string, role: "BOTTOM" | "UTILITY" | "JUNGLE", mate: string | undefined, foes: string[], jg?: string, keystone?: number) =>
+    lanePlan({ me: byId[me], role, mate: mate ? byId[mate] : undefined, laners: foes.map((f) => byId[f]), jungler: jg ? { ...byId[jg], keystone } : undefined,
+      kit, profiles: P, ranged, partnerLine: mate && "Trade at the same time as your partner.",
+      ganks: (id) => (junglers as unknown as Record<string, Ganks>)[id], runeName: (id) => (dd.runes as any)[id]?.name });
   const a = plan("Jinx", "BOTTOM", "Lux", ["Caitlyn", "Leona"], "Viego");
   assert.equal(a[0].title, "Push the wave");
   assert.match(a[0].text, /Lux can hit Leona under tower/);
@@ -183,4 +186,22 @@ test("lane plan: poke into engage pushes, engage into range fights for the push,
   assert.equal(plan("Jinx", "BOTTOM", "Soraka", ["Ezreal", "Leona"])[0].title, "Hold the wave near your tower");
   assert.deepEqual(plan("Viego", "JUNGLE", undefined, [], "LeeSin").map((t) => t.kind), ["jungle"]);
   for (const t of [...a, ...b]) assert.ok(t.text.length > 20 && !t.text.includes("undefined"));
+});
+
+test("jungler advice: measured timing, share of early kills in your lane, and Kayn's form read from his rune", () => {
+  const sheets = {} as Record<string, Kit>;
+  const rangedKeys = new Set(M.ranged.map(String));
+  const tip = (keystone?: number, mate = "Lux") => lanePlan({ me: byId.Jinx, role: "BOTTOM", mate: byId[mate], laners: [byId.Caitlyn], jungler: { ...byId.Kayn, keystone },
+    kit: (id) => sheets[id], profiles: P, ranged: (id) => rangedKeys.has(byId[id].key),
+    ganks: (id) => (junglers as unknown as Record<string, Ganks>)[id], runeName: (id) => (dd.runes as any)[id]?.name }).find((t) => t.kind === "jungle")!;
+  const blue = tip(8128);
+  assert.match(blue.title, /Kayn · Dark Harvest/);
+  assert.match(blue.text, /Shadow Assassin.*Jinx and Lux are ranged/);
+  assert.match(blue.text, /first kill in a lane comes around \d:\d\d/);
+  assert.match(blue.text, /\d+% of his early kills are in your lane/);
+  assert.match(blue.text, /ward in the river by \d:\d\d/);
+  assert.match(tip(8010, "Leona").text, /Rhaast.*Leona is melee/);
+  assert.doesNotMatch(tip().text, /Shadow Assassin|Rhaast/, "no rune, no form guess");
+  const g = (junglers as unknown as Record<string, Ganks>).Kayn;
+  assert.ok(g.games >= 50 && g.firstKill! > 2 && g.firstKill! < 9 && Math.abs(g.lanes.TOP + g.lanes.MIDDLE + g.lanes.BOTTOM - 1) < 0.02);
 });

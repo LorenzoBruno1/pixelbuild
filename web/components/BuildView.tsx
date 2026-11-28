@@ -89,14 +89,14 @@ function Panel({ title, n: num, children }: { title: string; n: string; children
 const TREE: Record<number, string> = { 8000: "#d9b86c", 8100: "#f0566a", 8200: "#a3a8ff", 8300: "#4fd0dc", 8400: "#8fdb84" };
 const treeColor = (id: number) => TREE[id] ?? "var(--color-label)";
 
-/** A rune tree as a tinted capsule: its name above, its runes joined by a thin line. */
-function Tree({ id, children }: { id: number; children: ReactNode }) {
+/** A rune tree as a long tinted capsule: its name, then its runes spread along a thin line. */
+function Tree({ id, children, className = "" }: { id: number; children: ReactNode; className?: string }) {
   const c = treeColor(id);
   return (
-    <div className="rounded-2xl px-3 pb-2 pt-1.5" style={{ background: `linear-gradient(120deg, color-mix(in oklab, ${c} 20%, transparent), color-mix(in oklab, ${c} 4%, transparent))`, boxShadow: `inset 0 0 0 1px color-mix(in oklab, ${c} 38%, transparent)` }}>
-      <p className="cap text-[9px] font-bold" style={{ color: c }}>{rune(id)?.name}</p>
-      <div className="relative mt-1 flex min-h-[50px] items-center gap-2.5">
-        <span aria-hidden className="absolute inset-x-3 top-1/2 h-px" style={{ background: `color-mix(in oklab, ${c} 55%, transparent)` }} />
+    <div className={`flex items-center gap-4 rounded-2xl px-4 py-1.5 ${className}`} style={{ background: `linear-gradient(120deg, color-mix(in oklab, ${c} 20%, transparent), color-mix(in oklab, ${c} 4%, transparent))`, boxShadow: `inset 0 0 0 1px color-mix(in oklab, ${c} 38%, transparent)` }}>
+      <p className="cap shrink-0 text-[10px] font-bold" style={{ color: c }}>{rune(id)?.name}</p>
+      <div className="relative flex min-h-[52px] flex-1 items-center justify-between gap-3">
+        <span aria-hidden className="absolute inset-x-4 top-1/2 h-px" style={{ background: `color-mix(in oklab, ${c} 55%, transparent)` }} />
         {children}
       </div>
     </div>
@@ -406,24 +406,28 @@ export function BuildView({
       </div>
 
       {/* Runes: one strip across the full width, same header as every other card */}
-      <Panel title="Runes" n="03">
+      <section className="card rise p-5" style={{ "--i": 1 } as React.CSSProperties}>
+        <h3 className="hud mb-3.5">
+          <span className="hud-n">03</span>Runes
+          {data.runes.slice(0, 1).map((o, i) => (
+            <span key={i} className="font-sans text-xs font-normal text-mute">
+              <span className={`glow-text font-display text-base font-bold ${o.winRate >= 0.5 ? "text-ally" : "text-enemy"}`}>{pct(o.winRate)}</span> win · {pct(o.share, 0)} play · {n(o.games)} games
+            </span>
+          ))}
+        </h3>
         <div className="flex flex-wrap items-stretch gap-3">
           {data.runes.slice(0, 1).map((o, i) => (
             <div key={i} className="flex w-full flex-wrap items-stretch gap-3 xl:w-auto xl:min-w-0 xl:flex-1">
-              <Tree id={o.primary}>
+              <Tree id={o.primary} className="min-w-[17rem] flex-[2]">
                 <span className="rounded-full p-[3px]" style={{ boxShadow: `0 0 0 2px ${treeColor(o.primary)}, 0 0 22px -2px ${treeColor(o.primary)}` }}><RuneIcon id={o.keystone} size={44} /></span>
                 {o.perks.map((p) => <RuneIcon key={p} id={p} size={30} />)}
               </Tree>
-              <Tree id={o.secondary}>
+              <Tree id={o.secondary} className="min-w-[11rem] flex-1">
                 {o.perks2.map((p) => <RuneIcon key={p} id={p} size={30} />)}
               </Tree>
-              <div className="flex flex-col justify-center gap-1.5">
+              <div className="flex flex-col justify-center gap-1">
                 <span className="cap text-[9px] font-bold text-mute">Shards</span>
                 <span className="flex flex-wrap gap-1">{o.shards.map((sh, j) => <span key={j} className="rounded-full bg-white/[0.06] px-2 py-0.5 text-[11px] text-ink/85 ring-1 ring-white/10">{shard(sh)}</span>)}</span>
-              </div>
-              <div className="ml-auto flex flex-col items-end justify-center pr-1 leading-tight">
-                <span className={`glow-text font-display text-2xl font-bold ${o.winRate >= 0.5 ? "text-ally" : "text-enemy"}`}>{pct(o.winRate)}</span>
-                <span className="text-[11px] text-mute">win · {pct(o.share, 0)} play · {n(o.games)} games</span>
               </div>
             </div>
           ))}
@@ -438,7 +442,7 @@ export function BuildView({
             </div>
           ))}
         </div>
-      </Panel>
+      </section>
 
       {plan.length > 0 && (
         <section className="card rise p-5" style={{ "--i": 2 } as React.CSSProperties}>

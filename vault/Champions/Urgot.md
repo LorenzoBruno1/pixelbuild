@@ -101,12 +101,12 @@ If the impaled victim falls below {{ rhealththreshold }}% Health, Urgot can Reca
 - Valeurs : `RBaseDamage` 100 / 225 / 350 · `RBonusADRatio` 0.5 · `RMoveSpeedMod` 75 · `RSlowDuration` 4 · `RSlowMultiplier` 1 · `RFearDuration` 1.5 · `RHealthThreshold` 25 · `RChannelTimeReel` 1 · `RFearRadius` 600
 
 ## Builds observés (haut niveau)
-Source : 1080 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 829 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Urgot Top]] : 1000 parties · 52% de victoires · 1er objet [[Black Cleaver]]
-- [[Urgot Jungle]] : 32 parties · 38% de victoires · 1er objet [[Black Cleaver]]
-- [[Urgot Mid]] : 32 parties · 38% de victoires · 1er objet [[Black Cleaver]]
-- [[Urgot Support]] : 16 parties · 44% de victoires · 1er objet [[Black Cleaver]] ⚠️ petit échantillon
+- [[Urgot Top]] : 779 parties · 53% de victoires · 1er objet [[Black Cleaver]]
+- [[Urgot Jungle]] : 20 parties · 40% de victoires · 1er objet [[Black Cleaver]] ⚠️ petit échantillon
+- [[Urgot Mid]] : 18 parties · 39% de victoires · 1er objet [[Black Cleaver]] ⚠️ petit échantillon
+- [[Urgot Support]] : 12 parties · 42% de victoires · 1er objet [[Black Cleaver]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

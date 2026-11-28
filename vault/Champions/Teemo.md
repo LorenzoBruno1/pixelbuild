@@ -93,13 +93,13 @@ Traps last {{ mushroomduration }} minutes and are stealthed. A mushroom tossed o
 - Valeurs : `TriggerRadius` 160 · `MaxAmmo` 3 / 4 / 5 · `MaxBounceDistance` 360 / 440 / 550 · `ArmTime` 1 · `MushroomDuration` 5 · `BaseDamage` 200 / 325 / 450 · `SlowAmount` 30 / 40 / 50 · `DebuffDuration` 4 · `APRatioPerTick` 0.5 · `ExplosionRadius` 450 · `MaxTraps` 25000 · `MinTossDistanceBounceThreshold` 220 / 500 / 500 · `VisionRadius` 210
 
 ## Builds observés (haut niveau)
-Source : 2392 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1906 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Teemo Top]] : 1647 parties · 50% de victoires · 1er objet [[Statikk Shiv]]
-- [[Teemo Jungle]] : 323 parties · 51% de victoires · 1er objet [[Nashor's Tooth]]
-- [[Teemo Support]] : 270 parties · 47% de victoires · 1er objet [[Malignance]]
-- [[Teemo Mid]] : 96 parties · 50% de victoires · 1er objet [[Statikk Shiv]]
-- [[Teemo ADC]] : 56 parties · 52% de victoires · 1er objet [[Statikk Shiv]]
+- [[Teemo Top]] : 1288 parties · 51% de victoires · 1er objet [[Statikk Shiv]]
+- [[Teemo Jungle]] : 265 parties · 50% de victoires · 1er objet [[Nashor's Tooth]]
+- [[Teemo Support]] : 228 parties · 45% de victoires · 1er objet [[Malignance]]
+- [[Teemo Mid]] : 80 parties · 51% de victoires · 1er objet [[Statikk Shiv]]
+- [[Teemo ADC]] : 45 parties · 58% de victoires · 1er objet [[Statikk Shiv]]
 
 ## Conseils
 **Avec :**

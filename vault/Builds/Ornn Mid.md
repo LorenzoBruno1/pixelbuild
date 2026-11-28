@@ -2,44 +2,41 @@
 type: build
 champion: "Ornn"
 role: Mid
-games: 23
-winrate: 0.348
+games: 15
+winrate: 0.267
 patch: "16.23"
 ---
 # Ornn Mid
 
 Champion : [[Ornn]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**23 parties Maître+ · 35% de victoires · 0% des parties** ⚠️ petit échantillon
+**15 parties Maître+ · 27% de victoires · 0% des parties** ⚠️ petit échantillon
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Hollow Radiance]] | 9 | 39% | 33% |
-| 1er objet : [[Sunfire Aegis]] | 4 | 17% | 25% |
-| 1er objet : [[Kaenic Rookern]] | 3 | 13% | 100% |
-| Core : [[Hollow Radiance]] → [[Kaenic Rookern]] → [[Thornmail]] | 1 | 4% | 0% |
-| Core : [[Imperial Mandate]] → [[Unending Despair]] → [[Thornmail]] | 1 | 4% | 100% |
-| Core : [[Sunfire Aegis]] → [[Kaenic Rookern]] → [[Randuin's Omen]] | 1 | 4% | 0% |
-| Bottes : [[Mercury's Treads]] | 14 | 61% | 21% |
-| Bottes : [[Plated Steelcaps]] | 8 | 35% | 50% |
-| Bottes : [[Ionian Boots of Lucidity]] | 1 | 4% | 100% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] | 6 | 26% | 0% |
-| Départ : [[Doran's Helm]] + [[Health Potion]] + [[Stealth Ward]] | 6 | 26% | 33% |
-| Sorts : [[Flash]] + [[Teleport]] | 15 | 65% | 27% |
-| Sorts : [[Flash]] + [[Ignite]] | 8 | 35% | 50% |
-| Compétences : W>Q>E (QWEWWRWQWQRQQEE) | 10 | 44% | 30% |
-| Compétences : W>E>Q (QWEWWRWEWEREEQQR) | 9 | 39% | 56% |
-| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Demolish]] · [[Second Wind]] · Attack Speed, Health Scaling, Health Scaling | 4 | 17% | 25% |
-| Runes : [[Grasp of the Undying]] · [[Font of Life]] · [[Second Wind]] · [[Overgrowth]] / [[Manaflow Band]] · [[Transcendence]] · Ability Haste, Health Scaling, Health Scaling | 3 | 13% | 67% |
+| 1er objet : [[Hollow Radiance]] | 6 | 40% | 17% |
+| 1er objet : [[Sunfire Aegis]] | 2 | 13% | 0% |
+| 1er objet : [[Kaenic Rookern]] | 2 | 13% | 100% |
+| Core : [[Hollow Radiance]] → [[Kaenic Rookern]] → [[Thornmail]] | 1 | 7% | 0% |
+| Core : [[Imperial Mandate]] → [[Unending Despair]] → [[Thornmail]] | 1 | 7% | 100% |
+| Core : [[Sunfire Aegis]] → [[Kaenic Rookern]] → [[Randuin's Omen]] | 1 | 7% | 0% |
+| Bottes : [[Mercury's Treads]] | 8 | 53% | 0% |
+| Bottes : [[Plated Steelcaps]] | 6 | 40% | 50% |
+| Bottes : [[Ionian Boots of Lucidity]] | 1 | 7% | 100% |
+| Départ : [[Doran's Shield]] + [[Health Potion]] | 5 | 33% | 0% |
+| Départ : [[Doran's Helm]] + [[Health Potion]] | 3 | 20% | 33% |
+| Sorts : [[Flash]] + [[Teleport]] | 11 | 73% | 18% |
+| Sorts : [[Flash]] + [[Ignite]] | 4 | 27% | 50% |
+| Compétences : W>Q>E (QWEWWRWQWQRQQEEREE) | 7 | 47% | 14% |
+| Compétences : W>E>Q (QWEWWRWEWEREEQQR) | 5 | 33% | 60% |
+| Runes : [[Summon Aery]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Demolish]] · [[Second Wind]] · Attack Speed, Health Scaling, Health Scaling | 4 | 27% | 25% |
+| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Conditioning]] · [[Overgrowth]] / [[Legend Haste]] · [[Triumph]] · Attack Speed, Health Scaling, Health Scaling | 2 | 13% | 0% |
 
-**Objets les plus achetés** : [[Hollow Radiance]] 48% (36% V) · [[Kaenic Rookern]] 44% (50% V) · [[Unending Despair]] 35% (75% V) · [[Thornmail]] 22% (20% V) · [[Frozen Heart]] 22% (20% V) · [[Sunfire Aegis]] 22% (20% V) · [[Randuin's Omen]] 17% (75% V) · [[Knight's Vow]] 9% (0% V) · [[Jak'Sho, The Protean]] 9% (0% V) · [[Imperial Mandate]] 4% (100% V) · [[Warmog's Armor]] 4% (0% V) · [[Force of Nature]] 4% (100% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 11 parties, 27% V
+**Objets les plus achetés** : [[Hollow Radiance]] 53% (25% V) · [[Kaenic Rookern]] 40% (33% V) · [[Thornmail]] 27% (25% V) · [[Unending Despair]] 27% (75% V) · [[Frozen Heart]] 20% (33% V) · [[Sunfire Aegis]] 13% (0% V) · [[Randuin's Omen]] 13% (50% V) · [[Imperial Mandate]] 7% (100% V) · [[Warmog's Armor]] 7% (0% V) · [[Force of Nature]] 7% (100% V) · [[Dead Man's Plate]] 7% (0% V) · [[Knight's Vow]] 7% (0% V)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 3 | [[Dead Man's Plate]] 33% · [[Kaenic Rookern]] 33% | [[Knight's Vow]] 25% · [[Frozen Heart]] 25% |
-| À égalité | 10 | [[Unending Despair]] 30% · [[Thornmail]] 20% | [[Thornmail]] 25% · [[Unending Despair]] 25% |
-| Derrière | 7 | [[Kaenic Rookern]] 43% · [[Warmog's Armor]] 14% | [[Randuin's Omen]] 40% · [[Force of Nature]] 20% |
+| Devant | 2 | [[Dead Man's Plate]] 50% · [[Kaenic Rookern]] 50% | [[Knight's Vow]] 33% · [[Frozen Heart]] 33% |
+| À égalité | 6 | [[Thornmail]] 33% · [[Unending Despair]] 33% | [[Thornmail]] 33% · [[Unending Despair]] 33% |
+| Derrière | 4 | [[Kaenic Rookern]] 50% · [[Warmog's Armor]] 25% | [[Randuin's Omen]] 50% · [[Force of Nature]] 50% |

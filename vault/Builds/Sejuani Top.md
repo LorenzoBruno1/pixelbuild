@@ -2,56 +2,59 @@
 type: build
 champion: "Sejuani"
 role: Top
-games: 146
-winrate: 0.466
+games: 118
+winrate: 0.475
 patch: "16.23"
 ---
 # Sejuani Top
 
 Champion : [[Sejuani]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**146 parties Maître+ · 47% de victoires · 0% des parties**
+**118 parties Maître+ · 48% de victoires · 0% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Heartsteel]] | 60 | 41% | 40% |
-| 1er objet : [[Dusk and Dawn]] | 34 | 23% | 35% |
-| 1er objet : [[Rylai's Crystal Scepter]] | 11 | 8% | 73% |
-| Core : [[Heartsteel]] → [[Kaenic Rookern]] → [[Frozen Heart]] | 6 | 4% | 50% |
-| Core : [[Dusk and Dawn]] → [[Kaenic Rookern]] → [[Frozen Heart]] | 5 | 3% | 0% |
+| 1er objet : [[Heartsteel]] | 51 | 43% | 39% |
+| 1er objet : [[Dusk and Dawn]] | 21 | 18% | 43% |
+| 1er objet : [[Rylai's Crystal Scepter]] | 10 | 8% | 70% |
+| Core : [[Heartsteel]] → [[Kaenic Rookern]] → [[Frozen Heart]] | 4 | 3% | 50% |
 | Core : [[Heartsteel]] → [[Kaenic Rookern]] → [[Dusk and Dawn]] | 3 | 2% | 0% |
-| Bottes : [[Plated Steelcaps]] | 97 | 66% | 44% |
-| Bottes : [[Mercury's Treads]] | 31 | 21% | 45% |
-| Bottes : [[Ionian Boots of Lucidity]] | 10 | 7% | 50% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] + [[Stealth Ward]] | 71 | 49% | 44% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 31 | 21% | 45% |
-| Sorts : [[Teleport]] + [[Ignite]] | 103 | 70% | 50% |
-| Sorts : [[Flash]] + [[Ignite]] | 20 | 14% | 40% |
-| Compétences : W>Q>E (QWEWWRWQWQRQQEEREE) | 136 | 93% | 47% |
-| Compétences : W>E>Q (WQEWWREWWERQQEQREQ) | 6 | 4% | 33% |
-| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Second Wind]] · [[Overgrowth]] / [[Manaflow Band]] · [[Scorch]] · Attack Speed, Health Scaling, Health | 42 | 29% | 43% |
-| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Second Wind]] · [[Overgrowth]] / [[Manaflow Band]] · [[Scorch]] · Attack Speed, Health Scaling, Health Scaling | 7 | 5% | 71% |
+| Core : [[Heartsteel]] → [[Thornmail]] → [[Hollow Radiance]] | 3 | 2% | 67% |
+| Bottes : [[Plated Steelcaps]] | 75 | 64% | 44% |
+| Bottes : [[Mercury's Treads]] | 26 | 22% | 46% |
+| Bottes : [[Ionian Boots of Lucidity]] | 9 | 8% | 56% |
+| Départ : [[Doran's Shield]] + [[Health Potion]] + [[Stealth Ward]] | 54 | 46% | 41% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 27 | 23% | 48% |
+| Sorts : [[Teleport]] + [[Ignite]] | 83 | 70% | 51% |
+| Sorts : [[Flash]] + [[Ignite]] | 18 | 15% | 44% |
+| Compétences : W>Q>E (QWEWWRWQWQRQQEEREE) | 108 | 92% | 48% |
+| Compétences : W>E>Q (WQEWWREWWERQQEQREQ) | 6 | 5% | 33% |
+| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Second Wind]] · [[Overgrowth]] / [[Manaflow Band]] · [[Scorch]] · Attack Speed, Health Scaling, Health | 34 | 29% | 44% |
+| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Second Wind]] · [[Overgrowth]] / [[Manaflow Band]] · [[Scorch]] · Attack Speed, Health Scaling, Health Scaling | 7 | 6% | 71% |
 
-**Objets les plus achetés** : [[Heartsteel]] 47% (43% V) · [[Dusk and Dawn]] 36% (40% V) · [[Kaenic Rookern]] 32% (50% V) · [[Frozen Heart]] 23% (44% V) · [[Randuin's Omen]] 23% (48% V) · [[Thornmail]] 22% (44% V) · [[Hollow Radiance]] 14% (48% V) · [[Unending Despair]] 12% (35% V) · [[Winter's Approach]] 12% (47% V) · [[Protoplasm Harness]] 10% (47% V) · [[Rylai's Crystal Scepter]] 8% (67% V) · [[Zeke's Convergence]] 5% (71% V)
+**Objets les plus achetés** : [[Heartsteel]] 50% (42% V) · [[Dusk and Dawn]] 31% (40% V) · [[Kaenic Rookern]] 27% (50% V) · [[Thornmail]] 22% (42% V) · [[Randuin's Omen]] 22% (46% V) · [[Frozen Heart]] 20% (42% V) · [[Hollow Radiance]] 14% (53% V) · [[Unending Despair]] 13% (40% V) · [[Winter's Approach]] 12% (43% V) · [[Protoplasm Harness]] 11% (46% V) · [[Rylai's Crystal Scepter]] 8% (70% V) · [[Zeke's Convergence]] 4% (80% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Protoplasm Harness]] si ≥ 3 AD ennemis : vs physical damage, 13 parties, 38% V, ×6.0 plus souvent
-- [[Randuin's Omen]] si ≥ 3 AD ennemis : vs physical damage, 25 parties, 48% V, ×2.9 plus souvent
-- [[Hollow Radiance]] si ≥ 3 AP ennemis : vs magic damage, 12 parties, 58% V, ×2.5 plus souvent
-- [[Winter's Approach]] si ≥ 2 tanks ennemis : vs tanks, 11 parties, 46% V, ×2.3 plus souvent
-- [[Frozen Heart]] si ≥ 2 assassins ennemis : vs burst, 22 parties, 55% V, ×2.0 plus souvent
-- [[Winter's Approach]] si ≥ 2 assassins ennemis : vs burst, 11 parties, 36% V, ×2.0 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 21 parties, 48% V
-- [[Mercury's Treads]] si ≥ 2 assassins ennemis : vs burst, 18 parties, 44% V
+- [[Protoplasm Harness]] si ≥ 3 AD ennemis : vs physical damage, 11 parties, 36% V, ×4.6 plus souvent
+- [[Randuin's Omen]] si ≥ 3 AD ennemis : vs physical damage, 19 parties, 47% V, ×2.3 plus souvent
+- [[Hollow Radiance]] si ≥ 3 AP ennemis : vs magic damage, 9 parties, 67% V, ×2.2 plus souvent
+- [[Winter's Approach]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 33% V, ×1.9 plus souvent
+- [[Frozen Heart]] si ≥ 2 healers ennemis : Anti-heal, 10 parties, 40% V, ×1.9 plus souvent
+- [[Frozen Heart]] si ≥ 3 AD ennemis : vs physical damage, 16 parties, 44% V, ×1.7 plus souvent
+- [[Winter's Approach]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 38% V, ×1.7 plus souvent
+- [[Frozen Heart]] si ≥ 2 assassins ennemis : vs burst, 15 parties, 53% V, ×1.7 plus souvent
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 17 parties, 47% V
+- [[Mercury's Treads]] si ≥ 2 assassins ennemis : vs burst, 16 parties, 44% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 48 parties, 44% V
 
-**Face à (même poste)** : [[Sett]] 38% (8) · [[K'Sante]] 57% (7) · [[Darius]] 57% (7) · [[Ambessa]] 43% (7) · [[Jayce]] 57% (7) · [[Pantheon]] 67% (6) · [[Aatrox]] 50% (6) · [[Jax]] 17% (6) · [[Yasuo]] 33% (6) · [[Garen]] 40% (5)
+**Face à (même poste)** : [[Darius]] 57% (7) · [[Ambessa]] 43% (7) · [[Jayce]] 67% (6) · [[K'Sante]] 80% (5) · [[Jax]] 20% (5) · [[Gangplank]] 20% (5) · [[Illaoi]] 20% (5)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 35 | [[Randuin's Omen]] 20% · [[Dusk and Dawn]] 17% | [[Kaenic Rookern]] 29% · [[Protoplasm Harness]] 17% |
-| À égalité | 51 | [[Frozen Heart]] 18% · [[Winter's Approach]] 14% | [[Kaenic Rookern]] 36% · [[Protoplasm Harness]] 14% |
-| Derrière | 46 | [[Thornmail]] 15% · [[Kaenic Rookern]] 13% | [[Kaenic Rookern]] 24% · [[Randuin's Omen]] 16% |
-- [[Randuin's Omen]] en 2e objet : 20% quand devant, 6% quand derrière → plutôt **devant**
-- [[Thornmail]] en 2e objet : 3% quand devant, 15% quand derrière → plutôt **derrière**
-- [[Kaenic Rookern]] en 2e objet : 3% quand devant, 13% quand derrière → plutôt **derrière**
+| Devant | 26 | [[Randuin's Omen]] 27% · [[Dusk and Dawn]] 15% | [[Kaenic Rookern]] 26% · [[Protoplasm Harness]] 21% |
+| À égalité | 40 | [[Winter's Approach]] 15% · [[Dusk and Dawn]] 15% | [[Kaenic Rookern]] 33% · [[Protoplasm Harness]] 17% |
+| Derrière | 41 | [[Thornmail]] 15% · [[Kaenic Rookern]] 15% | [[Kaenic Rookern]] 19% · [[Randuin's Omen]] 13% |
+- [[Randuin's Omen]] en 2e objet : 27% quand devant, 5% quand derrière → plutôt **devant**
+- [[Kaenic Rookern]] en 2e objet : 0% quand devant, 15% quand derrière → plutôt **derrière**
+- [[Thornmail]] en 2e objet : 4% quand devant, 15% quand derrière → plutôt **derrière**

@@ -103,12 +103,11 @@ During this time, Burst Fire becomes a faster triple shot that chains {{ chainph
 - Valeurs : `StackDuration` 5 · `MaxStacks` 100000 · `DurationIncreasePerHit` 2.5 · `MaxHyperchargeDuration` 2.5 · `BaseASPercent` 0.3 · `MSPercent` 0.015 · `RDuration` 5 · `BonusMagicDamage` 5 / 10 / 15 · `ActiveDamage` 150 / 250 / 350 · `NovaRange` 825 · `MaxChainTargets` 5 · `BaseBonusMS` 0.15 · `ChainADRatio` 0.4
 
 ## Builds observés (haut niveau)
-Source : 1415 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1170 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Zeri ADC]] : 1376 parties · 51% de victoires · 1er objet [[Yun Tal Wildarrows]]
-- [[Zeri Mid]] : 18 parties · 56% de victoires · 1er objet [[Yun Tal Wildarrows]] ⚠️ petit échantillon
+- [[Zeri ADC]] : 1144 parties · 50% de victoires · 1er objet [[Yun Tal Wildarrows]]
+- [[Zeri Mid]] : 15 parties · 60% de victoires · 1er objet [[Yun Tal Wildarrows]] ⚠️ petit échantillon
 - [[Zeri Jungle]] : 11 parties · 36% de victoires · 1er objet [[Stormrazor]] ⚠️ petit échantillon
-- [[Zeri Top]] : 10 parties · 50% de victoires · 1er objet [[Stormrazor]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -92,12 +92,12 @@ Total over {{ duration }} seconds to each enemy: {{ totaldamagecalc }} magic dam
 - Valeurs : `DamagePerTick` 25 / 37.5 / 50 · `TicksPerSecond` 6 · `Duration` 2.5 · `GrievousDuration` 3 · `GrievousAmount` 0.4 · `OnHitRatio` 0.25 / 0.3 / 0.35 · `RAPRatio` 0.19
 
 ## Builds observés (haut niveau)
-Source : 1970 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1595 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Katarina Mid]] : 1668 parties · 49% de victoires · 1er objet [[Lich Bane]]
-- [[Katarina ADC]] : 214 parties · 43% de victoires · 1er objet [[Kraken Slayer]]
-- [[Katarina Top]] : 59 parties · 56% de victoires · 1er objet [[Kraken Slayer]]
-- [[Katarina Support]] : 29 parties · 38% de victoires · 1er objet [[Lich Bane]] ⚠️ petit échantillon
+- [[Katarina Mid]] : 1352 parties · 49% de victoires · 1er objet [[Lich Bane]]
+- [[Katarina ADC]] : 168 parties · 42% de victoires · 1er objet [[Kraken Slayer]]
+- [[Katarina Top]] : 52 parties · 56% de victoires · 1er objet [[Kraken Slayer]]
+- [[Katarina Support]] : 23 parties · 35% de victoires · 1er objet [[Lich Bane]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

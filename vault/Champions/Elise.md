@@ -98,11 +98,11 @@ Transforms into a menacing spider, reducing her attack range in exchange for Mov
 - Valeurs : `PassiveBonusDamage` 14 / 24 / 34 · `PassiveHealing` 6 / 8 / 10 · `PassiveMSOnHit` 0.1 · `BaseSpiderlingsStored` 2 / 3 / 4 · `SpiderlingBaseDamage` 10 / 20 / 30 · `SpiderlingAPRatio` 0.15 · `SpiderlingBonusResist` 0 / 20 / 40 · `SpiderlingArmor` 30 / 50 / 70 · `SpiderlingsStoredCap` 20 · `SpiderlingMagicResist` 50 / 70 / 90
 
 ## Builds observés (haut niveau)
-Source : 1056 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 863 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Elise Jungle]] : 700 parties · 52% de victoires · 1er objet [[Lich Bane]]
-- [[Elise Support]] : 304 parties · 50% de victoires · 1er objet [[Stormsurge]]
-- [[Elise Top]] : 52 parties · 48% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Elise Jungle]] : 567 parties · 51% de victoires · 1er objet [[Lich Bane]]
+- [[Elise Support]] : 254 parties · 50% de victoires · 1er objet [[Stormsurge]]
+- [[Elise Top]] : 42 parties · 48% de victoires · 1er objet [[Dusk and Dawn]]
 
 ## Conseils
 **Avec :**

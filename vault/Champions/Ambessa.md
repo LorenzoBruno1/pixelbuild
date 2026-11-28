@@ -105,11 +105,11 @@ Active: Ambessa becomes Unstoppable and blinks to the farthest enemy champion in
 - Valeurs : `Damage` 150 / 250 / 350 · `ADRatio` 0.8 · `Suppress_Duration` 0.75 · `Stun_Duration` 0.4 · `Armor_Penetration` 0.1 / 0.2 / 0.3 · `Omnivamp` 0.15 / 0.175 / 0.2 · `Omnivamp_LifeStealScaling` 0.5 · `Omnivamp_MinionMod` 0.25 · `Omnivamp_MonsterMod` 0.25
 
 ## Builds observés (haut niveau)
-Source : 1807 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1492 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Ambessa Top]] : 1457 parties · 51% de victoires · 1er objet [[Eclipse]]
-- [[Ambessa Jungle]] : 256 parties · 46% de victoires · 1er objet [[Profane Hydra]]
-- [[Ambessa Mid]] : 94 parties · 55% de victoires · 1er objet [[Eclipse]]
+- [[Ambessa Top]] : 1202 parties · 50% de victoires · 1er objet [[Eclipse]]
+- [[Ambessa Jungle]] : 215 parties · 48% de victoires · 1er objet [[Profane Hydra]]
+- [[Ambessa Mid]] : 75 parties · 53% de victoires · 1er objet [[Eclipse]]
 
 ## Conseils
 **Avec :**

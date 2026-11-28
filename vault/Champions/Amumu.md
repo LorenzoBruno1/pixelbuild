@@ -94,10 +94,10 @@ Amumu entangles surrounding enemy units in bandages, applying his Curse, damagin
 - Valeurs : `RDamage` 200 / 300 / 400 · `RDuration` 1.5 · `RCoefficient` 0.8
 
 ## Builds observés (haut niveau)
-Source : 1093 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 859 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Amumu Jungle]] : 809 parties · 50% de victoires · 1er objet [[Liandry's Torment]]
-- [[Amumu Support]] : 284 parties · 52% de victoires · 1er objet [[Zeke's Convergence]]
+- [[Amumu Jungle]] : 640 parties · 51% de victoires · 1er objet [[Liandry's Torment]]
+- [[Amumu Support]] : 219 parties · 53% de victoires · 1er objet [[Zeke's Convergence]]
 
 ## Conseils
 **Avec :**

@@ -2,48 +2,43 @@
 type: build
 champion: "Yasuo"
 role: Support
-games: 48
-winrate: 0.479
+games: 39
+winrate: 0.462
 patch: "16.23"
 ---
 # Yasuo Support
 
 Champion : [[Yasuo]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**48 parties Maître+ · 48% de victoires · 0% des parties**
+**39 parties Maître+ · 46% de victoires · 0% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Blade of The Ruined King]] | 16 | 33% | 44% |
-| 1er objet : [[Immortal Shieldbow]] | 11 | 23% | 55% |
-| 1er objet : [[Kraken Slayer]] | 6 | 12% | 50% |
-| Core : [[Stormrazor]] → [[Infinity Edge]] → [[Blade of The Ruined King]] | 1 | 2% | 100% |
-| Core : [[Blade of The Ruined King]] → [[Infinity Edge]] → [[Lord Dominik's Regards]] | 1 | 2% | 100% |
-| Core : [[Stormrazor]] → [[Blade of The Ruined King]] → [[Immortal Shieldbow]] | 1 | 2% | 100% |
-| Bottes : [[Berserker's Greaves]] | 40 | 83% | 52% |
-| Bottes : [[Plated Steelcaps]] | 4 | 8% | 50% |
-| Bottes : [[Boots of Swiftness]] | 1 | 2% | 0% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 30 | 62% | 40% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 12 | 25% | 50% |
-| Sorts : [[Flash]] + [[Ignite]] | 27 | 56% | 48% |
-| Sorts : [[Exhaust]] + [[Flash]] | 20 | 42% | 50% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 38 | 79% | 50% |
-| Compétences : E>Q>W (QEWEEREQEQRQ) | 4 | 8% | 25% |
-| Runes : [[Lethal Tempo]] · [[Absorb Life]] · [[Legend Alacrity]] · [[Last Stand]] / [[Overgrowth]] · [[Second Wind]] · Attack Speed, Adaptive Force, Health Scaling | 17 | 35% | 47% |
-| Runes : [[Fleet Footwork]] · [[Absorb Life]] · [[Legend Alacrity]] · [[Last Stand]] / [[Overgrowth]] · [[Second Wind]] · Attack Speed, Adaptive Force, Health Scaling | 6 | 12% | 83% |
+| 1er objet : [[Blade of The Ruined King]] | 12 | 31% | 50% |
+| 1er objet : [[Immortal Shieldbow]] | 10 | 26% | 50% |
+| 1er objet : [[Stormrazor]] | 3 | 8% | 100% |
+| Core : [[Blade of The Ruined King]] → [[Immortal Shieldbow]] | 3 | 8% | 33% |
+| Core : [[Stormrazor]] → [[Blade of The Ruined King]] | 2 | 5% | 100% |
+| Core : [[Immortal Shieldbow]] → [[Infinity Edge]] | 2 | 5% | 50% |
+| Bottes : [[Berserker's Greaves]] | 32 | 82% | 50% |
+| Bottes : [[Plated Steelcaps]] | 4 | 10% | 50% |
+| Bottes : [[Boots of Swiftness]] | 1 | 3% | 0% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 25 | 64% | 36% |
+| Départ : [[Health Potion]] + [[Health Potion]] | 9 | 23% | 56% |
+| Sorts : [[Flash]] + [[Ignite]] | 23 | 59% | 48% |
+| Sorts : [[Exhaust]] + [[Flash]] | 15 | 38% | 47% |
+| Compétences : Q>E>W (QEWQQRQEQEREEW) | 32 | 82% | 50% |
+| Compétences : E>Q>W (QEWEEREQEQRQ) | 3 | 8% | 33% |
+| Runes : [[Lethal Tempo]] · [[Absorb Life]] · [[Legend Alacrity]] · [[Last Stand]] / [[Overgrowth]] · [[Second Wind]] · Attack Speed, Adaptive Force, Health Scaling | 13 | 33% | 46% |
+| Runes : [[Fleet Footwork]] · [[Absorb Life]] · [[Legend Alacrity]] · [[Last Stand]] / [[Overgrowth]] · [[Second Wind]] · Attack Speed, Adaptive Force, Health Scaling | 6 | 15% | 83% |
 
-**Objets les plus achetés** : [[Immortal Shieldbow]] 54% (46% V) · [[Blade of The Ruined King]] 46% (55% V) · [[Infinity Edge]] 25% (67% V) · [[Kraken Slayer]] 21% (40% V) · [[Mortal Reminder]] 19% (22% V) · [[Stormrazor]] 8% (100% V) · [[Lord Dominik's Regards]] 8% (25% V) · [[Death's Dance]] 8% (50% V) · [[Phantom Dancer]] 8% (0% V) · [[Fiendhunter Bolts]] 4% (50% V) · [[Randuin's Omen]] 2% (100% V) · [[Frozen Heart]] 2% (0% V)
+**Objets les plus achetés** : [[Immortal Shieldbow]] 56% (46% V) · [[Blade of The Ruined King]] 46% (61% V) · [[Infinity Edge]] 26% (70% V) · [[Mortal Reminder]] 20% (25% V) · [[Kraken Slayer]] 18% (29% V) · [[Death's Dance]] 10% (50% V) · [[Phantom Dancer]] 10% (0% V) · [[Stormrazor]] 8% (100% V) · [[Lord Dominik's Regards]] 8% (33% V) · [[Fiendhunter Bolts]] 5% (50% V) · [[Randuin's Omen]] 3% (100% V) · [[Frozen Heart]] 3% (0% V)
 
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Mortal Reminder]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 25% V, ×4.4 plus souvent
-
-**Face à (même poste)** : [[Lux]] 62% (8) · [[Alistar]] 60% (5)
+**Face à (même poste)** : [[Lux]] 60% (5)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 12 | [[Infinity Edge]] 33% · [[Immortal Shieldbow]] 25% | [[Immortal Shieldbow]] 27% · [[Infinity Edge]] 18% |
-| À égalité | 16 | [[Mortal Reminder]] 19% · [[Immortal Shieldbow]] 19% | [[Mortal Reminder]] 40% · [[Phantom Dancer]] 20% |
-| Derrière | 10 | [[Immortal Shieldbow]] 40% · [[Infinity Edge]] 20% | [[Mortal Reminder]] 33% · [[Jak'Sho, The Protean]] 33% |
-- [[Immortal Shieldbow]] en 2e objet : 25% quand devant, 40% quand derrière → plutôt **derrière**
-- [[Infinity Edge]] en 2e objet : 33% quand devant, 20% quand derrière → plutôt **devant**
+| Devant | 11 | [[Infinity Edge]] 36% · [[Blade of The Ruined King]] 18% | [[Immortal Shieldbow]] 30% · [[Infinity Edge]] 20% |
+| À égalité | 13 | [[Mortal Reminder]] 15% · [[Immortal Shieldbow]] 15% | [[Mortal Reminder]] 40% · [[Phantom Dancer]] 20% |
+| Derrière | 7 | [[Immortal Shieldbow]] 43% · [[Frozen Heart]] 14% | [[Mortal Reminder]] 33% · [[Jak'Sho, The Protean]] 33% |

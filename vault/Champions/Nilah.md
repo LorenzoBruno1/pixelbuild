@@ -100,9 +100,9 @@ Apotheosis heals Nilah and her nearby allies for {{ champhealingpercent }} (+{{ 
 - Valeurs : `Duration` 6 · `DamageBase` 125 / 225 / 325 · `ShieldBase` 65 / 115 / 165 · `DamagePerTick` 15 / 25 / 35 · `OtherHealingPercent` 0.1 · `Microslow` -0.1 · `NumTicks` 6 · `TickDelay` 0.2
 
 ## Builds observés (haut niveau)
-Source : 981 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 843 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Nilah ADC]] : 981 parties · 55% de victoires · 1er objet [[The Collector]]
+- [[Nilah ADC]] : 843 parties · 56% de victoires · 1er objet [[The Collector]]
 
 ## Conseils
 **Avec :**

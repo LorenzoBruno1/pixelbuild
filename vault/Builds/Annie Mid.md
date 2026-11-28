@@ -2,59 +2,60 @@
 type: build
 champion: "Annie"
 role: Mid
-games: 845
-winrate: 0.543
+games: 683
+winrate: 0.539
 patch: "16.23"
 ---
 # Annie Mid
 
 Champion : [[Annie]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**845 parties Maître+ · 54% de victoires · 2% des parties**
+**683 parties Maître+ · 54% de victoires · 2% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Malignance]] | 669 | 79% | 56% |
-| 1er objet : [[Luden's Echo]] | 83 | 10% | 40% |
-| 1er objet : [[Hextech Rocketbelt]] | 50 | 6% | 54% |
-| Core : [[Malignance]] → [[Shadowflame]] → [[Stormsurge]] | 88 | 10% | 52% |
-| Core : [[Malignance]] → [[Hextech Rocketbelt]] → [[Shadowflame]] | 60 | 7% | 67% |
-| Core : [[Malignance]] → [[Hextech Rocketbelt]] → [[Stormsurge]] | 37 | 4% | 51% |
-| Bottes : [[Sorcerer's Shoes]] | 591 | 70% | 55% |
-| Bottes : [[Ionian Boots of Lucidity]] | 131 | 16% | 56% |
-| Bottes : [[Mercury's Treads]] | 51 | 6% | 51% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 416 | 49% | 55% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 383 | 45% | 55% |
-| Sorts : [[Flash]] + [[Ignite]] | 563 | 67% | 53% |
-| Sorts : [[Flash]] + [[Teleport]] | 192 | 23% | 55% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEE) | 684 | 81% | 54% |
-| Compétences : W>Q>E (EQQWQRWWWWRQQEER) | 129 | 15% | 57% |
-| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Absolute Focus]] · [[Axiom Arcanist]] · Adaptive Force, Adaptive Force, Health Scaling | 240 | 28% | 50% |
-| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health Scaling | 54 | 6% | 61% |
+| 1er objet : [[Malignance]] | 559 | 82% | 56% |
+| 1er objet : [[Luden's Echo]] | 65 | 10% | 38% |
+| 1er objet : [[Hextech Rocketbelt]] | 33 | 5% | 48% |
+| Core : [[Malignance]] → [[Shadowflame]] → [[Stormsurge]] | 80 | 12% | 52% |
+| Core : [[Malignance]] → [[Hextech Rocketbelt]] → [[Shadowflame]] | 52 | 8% | 69% |
+| Core : [[Malignance]] → [[Hextech Rocketbelt]] → [[Stormsurge]] | 31 | 4% | 48% |
+| Bottes : [[Sorcerer's Shoes]] | 490 | 72% | 55% |
+| Bottes : [[Ionian Boots of Lucidity]] | 93 | 14% | 54% |
+| Bottes : [[Mercury's Treads]] | 45 | 7% | 51% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 333 | 49% | 55% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 314 | 46% | 55% |
+| Sorts : [[Flash]] + [[Ignite]] | 454 | 66% | 52% |
+| Sorts : [[Flash]] + [[Teleport]] | 162 | 24% | 57% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWEERE) | 555 | 81% | 54% |
+| Compétences : W>Q>E (QEQWQRWWWWRQQEERE) | 102 | 15% | 54% |
+| Runes : [[Electrocute]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Absolute Focus]] · [[Axiom Arcanist]] · Adaptive Force, Adaptive Force, Health Scaling | 208 | 30% | 52% |
+| Runes : [[Deathfire Touch]] · [[Manaflow Band]] · [[Celerity]] · [[Scorch]] / [[Cut Down]] · [[Legend Haste]] · Attack Speed, Move Speed, Health | 42 | 6% | 55% |
 
-**Objets les plus achetés** : [[Malignance]] 88% (56% V) · [[Hextech Rocketbelt]] 40% (59% V) · [[Shadowflame]] 36% (56% V) · [[Stormsurge]] 34% (53% V) · [[Zhonya's Hourglass]] 17% (63% V) · [[Rabadon's Deathcap]] 13% (63% V) · [[Luden's Echo]] 11% (40% V) · [[Void Staff]] 7% (60% V) · [[Liandry's Torment]] 5% (64% V) · [[Bloodletter's Curse]] 5% (78% V) · [[Rylai's Crystal Scepter]] 4% (68% V) · [[Blackfire Torch]] 3% (41% V)
+**Objets les plus achetés** : [[Malignance]] 90% (56% V) · [[Hextech Rocketbelt]] 39% (59% V) · [[Shadowflame]] 38% (56% V) · [[Stormsurge]] 36% (51% V) · [[Zhonya's Hourglass]] 18% (66% V) · [[Rabadon's Deathcap]] 12% (59% V) · [[Luden's Echo]] 10% (40% V) · [[Void Staff]] 8% (59% V) · [[Liandry's Torment]] 6% (66% V) · [[Rylai's Crystal Scepter]] 4% (73% V) · [[Bloodletter's Curse]] 4% (73% V) · [[Blackfire Torch]] 2% (31% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 87 parties, 59% V, ×1.6 plus souvent
-- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 9 parties, 44% V
+- [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 73 parties, 63% V, ×1.5 plus souvent
+- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 8 parties, 50% V
+- [[Ionian Boots of Lucidity]] si ≥ 2 assassins ennemis : vs burst, 56 parties, 50% V
 
-**Face à (même poste)** : [[Ahri]] 49% (47) · [[Syndra]] 50% (42) · [[Yasuo]] 55% (40) · [[Yone]] 62% (37) · [[LeBlanc]] 56% (32) · [[Zed]] 78% (32) · [[Twisted Fate]] 58% (31) · [[Sylas]] 43% (28) · [[Katarina]] 52% (27) · [[Locke]] 44% (27)
+**Face à (même poste)** : [[Syndra]] 51% (37) · [[Ahri]] 44% (36) · [[Yone]] 61% (31) · [[Yasuo]] 57% (30) · [[Twisted Fate]] 57% (30) · [[LeBlanc]] 54% (26) · [[Zed]] 85% (26) · [[Katarina]] 48% (23) · [[Sylas]] 44% (23) · [[Locke]] 46% (22)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Ahri]] : devant → [[Hextech Rocketbelt]] (5/8) · derrière → [[Stormsurge]] (5/13)
-- vs [[Syndra]] : devant → [[Shadowflame]] (3/6) · derrière → [[Shadowflame]] (5/15)
-- vs [[Yasuo]] : devant → [[Hextech Rocketbelt]] (3/7) · derrière → [[Stormsurge]] (7/15)
-- vs [[Yone]] : devant → [[Stormsurge]] (3/8) · derrière → [[Stormsurge]] (3/7)
-- vs [[LeBlanc]] : devant → [[Shadowflame]] (4/9) · derrière → [[Stormsurge]] (5/13)
-- vs [[Zed]] : derrière → [[Hextech Rocketbelt]] (7/16)
+- vs [[Syndra]] : devant → [[Shadowflame]] (3/5) · derrière → [[Stormsurge]] (4/14)
+- vs [[Ahri]] : derrière → [[Stormsurge]] (5/12)
+- vs [[Yone]] : devant → [[Stormsurge]] (3/7)
+- vs [[Yasuo]] : derrière → [[Hextech Rocketbelt]] (4/9)
 - vs [[Twisted Fate]] : derrière → [[Stormsurge]] (3/7)
-- vs [[Sylas]] : devant → [[Hextech Rocketbelt]] (5/9)
+- vs [[LeBlanc]] : devant → [[Stormsurge]] (3/6) · derrière → [[Stormsurge]] (5/12)
+- vs [[Zed]] : derrière → [[Hextech Rocketbelt]] (6/14)
 - vs [[Katarina]] : devant → [[Shadowflame]] (3/6)
-- vs [[Locke]] : derrière → [[Shadowflame]] (8/16)
+- vs [[Sylas]] : devant → [[Hextech Rocketbelt]] (4/8)
+- vs [[Locke]] : derrière → [[Shadowflame]] (6/13)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 157 | [[Hextech Rocketbelt]] 37% · [[Stormsurge]] 23% | [[Shadowflame]] 27% · [[Zhonya's Hourglass]] 17% |
-| À égalité | 323 | [[Hextech Rocketbelt]] 33% · [[Stormsurge]] 24% | [[Shadowflame]] 25% · [[Stormsurge]] 16% |
-| Derrière | 257 | [[Stormsurge]] 31% · [[Hextech Rocketbelt]] 30% | [[Shadowflame]] 31% · [[Stormsurge]] 14% |
+| Devant | 127 | [[Hextech Rocketbelt]] 38% · [[Stormsurge]] 24% | [[Shadowflame]] 29% · [[Zhonya's Hourglass]] 18% |
+| À égalité | 265 | [[Hextech Rocketbelt]] 33% · [[Stormsurge]] 26% | [[Shadowflame]] 27% · [[Stormsurge]] 18% |
+| Derrière | 209 | [[Stormsurge]] 34% · [[Hextech Rocketbelt]] 29% | [[Shadowflame]] 31% · [[Stormsurge]] 15% |

@@ -2,54 +2,53 @@
 type: build
 champion: "Sylas"
 role: Top
-games: 388
-winrate: 0.438
+games: 323
+winrate: 0.449
 patch: "16.23"
 ---
 # Sylas Top
 
 Champion : [[Sylas]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**388 parties Maître+ · 44% de victoires · 1% des parties**
+**323 parties Maître+ · 45% de victoires · 1% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Hextech Rocketbelt]] | 239 | 62% | 44% |
-| 1er objet : [[Rod of Ages]] | 46 | 12% | 39% |
-| 1er objet : [[Riftmaker]] | 24 | 6% | 58% |
-| Core : [[Hextech Rocketbelt]] → [[Zhonya's Hourglass]] → [[Riftmaker]] | 30 | 8% | 60% |
-| Core : [[Hextech Rocketbelt]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 18 | 5% | 72% |
-| Core : [[Hextech Rocketbelt]] → [[Riftmaker]] → [[Shadowflame]] | 13 | 3% | 31% |
-| Bottes : [[Ionian Boots of Lucidity]] | 195 | 50% | 46% |
-| Bottes : [[Sorcerer's Shoes]] | 88 | 23% | 47% |
-| Bottes : [[Mercury's Treads]] | 51 | 13% | 37% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 208 | 54% | 41% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 150 | 39% | 48% |
-| Sorts : [[Flash]] + [[Ignite]] | 271 | 70% | 43% |
-| Sorts : [[Flash]] + [[Teleport]] | 107 | 28% | 47% |
-| Compétences : W>E>Q (EWQWWRWEWEREEQQRQQ) | 295 | 76% | 44% |
-| Compétences : W>Q>E (EWQWWRWQWQRQQEERE) | 46 | 12% | 30% |
-| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Last Stand]] / [[Second Wind]] · [[Unflinching]] · Adaptive Force, Adaptive Force, Health Scaling | 139 | 36% | 44% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Scorch]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 43 | 11% | 42% |
+| 1er objet : [[Hextech Rocketbelt]] | 201 | 62% | 45% |
+| 1er objet : [[Rod of Ages]] | 42 | 13% | 40% |
+| 1er objet : [[Riftmaker]] | 21 | 6% | 62% |
+| Core : [[Hextech Rocketbelt]] → [[Zhonya's Hourglass]] → [[Riftmaker]] | 23 | 7% | 65% |
+| Core : [[Hextech Rocketbelt]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 16 | 5% | 75% |
+| Core : [[Hextech Rocketbelt]] → [[Riftmaker]] → [[Shadowflame]] | 11 | 3% | 27% |
+| Bottes : [[Ionian Boots of Lucidity]] | 162 | 50% | 47% |
+| Bottes : [[Sorcerer's Shoes]] | 74 | 23% | 49% |
+| Bottes : [[Mercury's Treads]] | 37 | 12% | 32% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 171 | 53% | 43% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 123 | 38% | 48% |
+| Sorts : [[Flash]] + [[Ignite]] | 221 | 68% | 44% |
+| Sorts : [[Flash]] + [[Teleport]] | 96 | 30% | 48% |
+| Compétences : W>E>Q (EWQWWRWEWEREEQQRQQ) | 244 | 76% | 46% |
+| Compétences : W>Q>E (EWQWWRWQWQRQQEERE) | 40 | 12% | 35% |
+| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Last Stand]] / [[Second Wind]] · [[Unflinching]] · Adaptive Force, Adaptive Force, Health Scaling | 111 | 34% | 42% |
+| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Scorch]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 41 | 13% | 42% |
 
-**Objets les plus achetés** : [[Hextech Rocketbelt]] 68% (45% V) · [[Riftmaker]] 56% (46% V) · [[Zhonya's Hourglass]] 28% (55% V) · [[Shadowflame]] 20% (53% V) · [[Rod of Ages]] 13% (39% V) · [[Bloodletter's Curse]] 9% (53% V) · [[Lich Bane]] 9% (42% V) · [[Cosmic Drive]] 5% (29% V) · [[Blackfire Torch]] 5% (38% V) · [[Rabadon's Deathcap]] 5% (55% V) · [[Stormsurge]] 4% (47% V) · [[Dusk and Dawn]] 3% (42% V)
+**Objets les plus achetés** : [[Hextech Rocketbelt]] 68% (45% V) · [[Riftmaker]] 57% (47% V) · [[Zhonya's Hourglass]] 28% (57% V) · [[Shadowflame]] 21% (54% V) · [[Rod of Ages]] 14% (41% V) · [[Lich Bane]] 9% (40% V) · [[Bloodletter's Curse]] 7% (67% V) · [[Cosmic Drive]] 6% (32% V) · [[Rabadon's Deathcap]] 6% (50% V) · [[Blackfire Torch]] 5% (35% V) · [[Stormsurge]] 4% (46% V) · [[Dusk and Dawn]] 3% (33% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Rod of Ages]] si ≥ 3 AP ennemis : vs magic damage, 29 parties, 41% V, ×1.7 plus souvent, **acheté en 1er**
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 32 parties, 38% V
+- [[Rod of Ages]] si ≥ 3 AP ennemis : vs magic damage, 29 parties, 41% V, ×2.3 plus souvent, **acheté en 1er**
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 25 parties, 36% V
 
-**Face à (même poste)** : [[Malphite]] 53% (83) · [[Jayce]] 62% (21) · [[Gnar]] 47% (19) · [[Yone]] 12% (16) · [[Aatrox]] 36% (14) · [[Cho'Gath]] 46% (13) · [[Jax]] 44% (9) · [[Akali]] 67% (9) · [[Renekton]] 38% (8) · [[K'Sante]] 25% (8)
+**Face à (même poste)** : [[Malphite]] 52% (71) · [[Gnar]] 47% (17) · [[Jayce]] 62% (16) · [[Yone]] 13% (15) · [[Aatrox]] 38% (13) · [[Cho'Gath]] 40% (10) · [[Jax]] 38% (8) · [[Akali]] 86% (7) · [[Renekton]] 33% (6) · [[K'Sante]] 33% (6)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Malphite]] : devant → [[Riftmaker]] (16/28) · derrière → [[Riftmaker]] (5/11)
-- vs [[Jayce]] : derrière → [[Riftmaker]] (3/10)
+- vs [[Malphite]] : devant → [[Riftmaker]] (14/25) · derrière → [[Riftmaker]] (5/11)
+- vs [[Jayce]] : derrière → [[Riftmaker]] (3/8)
 - vs [[Yone]] : derrière → [[Riftmaker]] (3/7)
-- vs [[Aatrox]] : derrière → [[Riftmaker]] (3/5)
-- vs [[Cho'Gath]] : derrière → [[Riftmaker]] (4/6)
+- vs [[Cho'Gath]] : derrière → [[Riftmaker]] (3/5)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 90 | [[Riftmaker]] 48% · [[Shadowflame]] 24% | [[Zhonya's Hourglass]] 44% · [[Shadowflame]] 10% |
-| À égalité | 107 | [[Riftmaker]] 63% · [[Shadowflame]] 13% | [[Zhonya's Hourglass]] 45% · [[Shadowflame]] 15% |
-| Derrière | 121 | [[Riftmaker]] 52% · [[Shadowflame]] 15% | [[Zhonya's Hourglass]] 42% · [[Riftmaker]] 13% |
+| Devant | 75 | [[Riftmaker]] 48% · [[Shadowflame]] 25% | [[Zhonya's Hourglass]] 45% · [[Bloodletter's Curse]] 9% |
+| À égalité | 88 | [[Riftmaker]] 61% · [[Shadowflame]] 14% | [[Zhonya's Hourglass]] 46% · [[Shadowflame]] 15% |
+| Derrière | 104 | [[Riftmaker]] 53% · [[Shadowflame]] 15% | [[Zhonya's Hourglass]] 42% · [[Riftmaker]] 14% |

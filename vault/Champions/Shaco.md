@@ -109,11 +109,11 @@ Mini Jack in the Boxes deal {{ aoedamage }} magic damage, or {{ stdamage }} magi
 - Valeurs : `TeleportRange` 150 · `STBaseDamage` 25 / 50 / 75 · `AoEBaseDamage` 10 / 20 / 30 · `CloneAADamagePercent` 0.6 · `CloneIncomingDamagePercent` 0.5 · `BoxFearDuration` 1 · `ExplosionBaseDamage` 150 / 225 / 300 · `BoxArmTime` 2 · `BoxLifetime` 6 · `CloneLifetime` 18
 
 ## Builds observés (haut niveau)
-Source : 1980 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1594 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Shaco Jungle]] : 1526 parties · 49% de victoires · 1er objet [[Blackfire Torch]]
-- [[Shaco Support]] : 412 parties · 48% de victoires · 1er objet [[Blackfire Torch]]
-- [[Shaco Top]] : 42 parties · 43% de victoires · 1er objet [[Blackfire Torch]]
+- [[Shaco Jungle]] : 1225 parties · 49% de victoires · 1er objet [[Blackfire Torch]]
+- [[Shaco Support]] : 335 parties · 50% de victoires · 1er objet [[Blackfire Torch]]
+- [[Shaco Top]] : 34 parties · 41% de victoires · 1er objet [[Blackfire Torch]]
 
 ## Conseils
 **Avec :**

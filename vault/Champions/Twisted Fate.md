@@ -90,12 +90,12 @@ Recast: Twisted Fate teleports up to {{ e4 }} units away.{{ spellmodifierdescrip
 - Valeurs : `RecastDuration` 6 / 8 / 10
 
 ## Builds observés (haut niveau)
-Source : 2378 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2043 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Twisted Fate Mid]] : 2078 parties · 51% de victoires · 1er objet [[Rod of Ages]]
-- [[Twisted Fate Top]] : 109 parties · 50% de victoires · 1er objet [[Kraken Slayer]]
-- [[Twisted Fate Support]] : 99 parties · 52% de victoires · 1er objet [[Rapid Firecannon]]
-- [[Twisted Fate ADC]] : 92 parties · 51% de victoires · 1er objet [[Kraken Slayer]]
+- [[Twisted Fate Mid]] : 1795 parties · 51% de victoires · 1er objet [[Rod of Ages]]
+- [[Twisted Fate Top]] : 93 parties · 52% de victoires · 1er objet [[Kraken Slayer]]
+- [[Twisted Fate Support]] : 79 parties · 52% de victoires · 1er objet [[Rapid Firecannon]]
+- [[Twisted Fate ADC]] : 76 parties · 57% de victoires · 1er objet [[Kraken Slayer]]
 
 ## Conseils
 **Avec :**

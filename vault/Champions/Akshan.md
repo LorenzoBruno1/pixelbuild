@@ -110,12 +110,12 @@ Recast: Akshan unleashes the stored bullets, each dealing at least {{ damageperb
 - Valeurs : `BonusDamage` 25 / 35 / 45 · `ADRatio` 0.15 · `CritDamageMod` 0.3 · `MaxIncrease` 3 · `ChannelDuration` 2.5 · `GraceCooldown` 5 · `CastTimePerBullet` 0.15 · `MinimumChannelDuration` 0.5 · `NumberOfBullets` 5 / 6 / 7
 
 ## Builds observés (haut niveau)
-Source : 1046 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 838 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Akshan Mid]] : 863 parties · 52% de victoires · 1er objet [[The Collector]]
-- [[Akshan Top]] : 65 parties · 51% de victoires · 1er objet [[The Collector]]
-- [[Akshan Support]] : 63 parties · 49% de victoires · 1er objet [[Hubris]]
-- [[Akshan ADC]] : 55 parties · 47% de victoires · 1er objet [[The Collector]]
+- [[Akshan Mid]] : 701 parties · 52% de victoires · 1er objet [[The Collector]]
+- [[Akshan Top]] : 55 parties · 49% de victoires · 1er objet [[The Collector]]
+- [[Akshan ADC]] : 45 parties · 47% de victoires · 1er objet [[The Collector]]
+- [[Akshan Support]] : 37 parties · 49% de victoires · 1er objet [[Hubris]]
 
 ## Conseils
 **Avec :**

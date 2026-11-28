@@ -91,13 +91,13 @@ Devours an enemy unit, dealing a high amount of true damage. If the target is ki
 - Valeurs : `RBaseMonsterDamage` 1200 · `RBaseDamage` 300 / 475 / 650 · `RHealthPerStack` 80 / 120 / 160 · `RMinionMaxStacks` 6 · `RStoneplateRatio` 1 · `CastRangePerStack` 2.5 · `MaxBonusCastRange` 25 · `AttackRangePerStack` 4.7 / 6.2 / 7.7 · `MaxBonusAttackRange` 75
 
 ## Builds observés (haut niveau)
-Source : 3067 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2464 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Cho'Gath Jungle]] : 1697 parties · 53% de victoires · 1er objet [[Heartsteel]]
-- [[Cho'Gath Top]] : 973 parties · 48% de victoires · 1er objet [[Heartsteel]]
-- [[Cho'Gath Mid]] : 231 parties · 50% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Cho'Gath Support]] : 129 parties · 49% de victoires · 1er objet [[Heartsteel]]
-- [[Cho'Gath ADC]] : 37 parties · 62% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Cho'Gath Jungle]] : 1370 parties · 53% de victoires · 1er objet [[Heartsteel]]
+- [[Cho'Gath Top]] : 759 parties · 47% de victoires · 1er objet [[Heartsteel]]
+- [[Cho'Gath Mid]] : 193 parties · 50% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Cho'Gath Support]] : 109 parties · 46% de victoires · 1er objet [[Heartsteel]]
+- [[Cho'Gath ADC]] : 33 parties · 67% de victoires · 1er objet [[Hextech Rocketbelt]]
 
 ## Conseils
 **Avec :**

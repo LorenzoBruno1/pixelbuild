@@ -105,9 +105,9 @@ While Berserk, enemies gain {{ bonusattackspeed*100 }}% Attack Speed.{{ spellmod
 - Valeurs : `BerserkDuration` 1.25 / 1.75 / 2.25 · `BonusAttackSpeed` 1
 
 ## Builds observés (haut niveau)
-Source : 1022 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 782 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Renata Glasc Support]] : 1022 parties · 50% de victoires · 1er objet [[Locket of the Iron Solari]]
+- [[Renata Glasc Support]] : 782 parties · 50% de victoires · 1er objet [[Locket of the Iron Solari]]
 
 ## Conseils
 **Avec :**

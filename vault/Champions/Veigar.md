@@ -91,12 +91,12 @@ Blasts target enemy champion, dealing a large amount of magic damage, increasing
 - Valeurs : `APRatio` 0.65 / 0.7 / 0.75 · `BaseDamage` 175 / 250 / 325 · `MaxExecuteMult` 2
 
 ## Builds observés (haut niveau)
-Source : 1950 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1575 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Veigar Mid]] : 1345 parties · 51% de victoires · 1er objet [[Luden's Echo]]
-- [[Veigar ADC]] : 311 parties · 54% de victoires · 1er objet [[Luden's Echo]]
-- [[Veigar Support]] : 227 parties · 48% de victoires · 1er objet [[Luden's Echo]]
-- [[Veigar Top]] : 67 parties · 49% de victoires · 1er objet [[Rod of Ages]]
+- [[Veigar Mid]] : 1077 parties · 51% de victoires · 1er objet [[Luden's Echo]]
+- [[Veigar ADC]] : 263 parties · 52% de victoires · 1er objet [[Luden's Echo]]
+- [[Veigar Support]] : 182 parties · 50% de victoires · 1er objet [[Luden's Echo]]
+- [[Veigar Top]] : 53 parties · 49% de victoires · 1er objet [[Rod of Ages]]
 
 ## Conseils
 **Avec :**

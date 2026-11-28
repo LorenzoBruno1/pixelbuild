@@ -107,11 +107,11 @@ Recast: Instruct Daisy to Attack or move.{{ spellmodifierdescriptionappend }}
 - Valeurs : `SpawnBuffDuration` 5 · `MSOnSpawn` 40 · `DROnSpawn` 25 · `DaisyAS` 30 / 45 / 60 · `DaisyAD` 70 / 100 / 130 · `DaisyAoeDR` 25 · `DaisyDuration` 45 · `ShockwaveBaseDamage` 90 / 140 / 190 · `ShockwaveCCDuration` 1 · `ShockwaveCD` 3
 
 ## Builds observés (haut niveau)
-Source : 997 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 797 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Ivern Jungle]] : 809 parties · 55% de victoires · 1er objet [[Malignance]]
-- [[Ivern Top]] : 103 parties · 45% de victoires · 1er objet [[Malignance]]
-- [[Ivern Support]] : 85 parties · 53% de victoires · 1er objet [[Moonstone Renewer]]
+- [[Ivern Jungle]] : 640 parties · 54% de victoires · 1er objet [[Malignance]]
+- [[Ivern Top]] : 94 parties · 47% de victoires · 1er objet [[Malignance]]
+- [[Ivern Support]] : 63 parties · 52% de victoires · 1er objet [[Moonstone Renewer]]
 
 ## Conseils
 **Avec :**

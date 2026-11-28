@@ -94,11 +94,11 @@ Graves fires an explosive shell dealing heavy damage to the first champion it hi
 - Valeurs : `RBaseDamage` 275 / 425 / 575 · `RFalloffDamage` 200 / 320 / 440 · `RKnockbackDistance` 400
 
 ## Builds observés (haut niveau)
-Source : 2781 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2267 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Graves Jungle]] : 2717 parties · 49% de victoires · 1er objet [[Hubris]]
-- [[Graves Top]] : 46 parties · 50% de victoires · 1er objet [[Essence Reaver]]
-- [[Graves Mid]] : 18 parties · 56% de victoires · 1er objet [[The Collector]] ⚠️ petit échantillon
+- [[Graves Jungle]] : 2215 parties · 49% de victoires · 1er objet [[Hubris]]
+- [[Graves Top]] : 37 parties · 49% de victoires · 1er objet [[Essence Reaver]]
+- [[Graves Mid]] : 15 parties · 53% de victoires · 1er objet [[The Collector]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

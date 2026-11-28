@@ -20,26 +20,30 @@ Every third Attack deals bonus physical damage On-Hit, increased based on their 
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Kai'Sa ADC]] : acheté dans 80% des parties (5851), 50% de victoires
-- [[Master Yi Jungle]] : acheté dans 83% des parties (2237), 52% de victoires
-- [[Yunara ADC]] : acheté dans 58% des parties (1913), 49% de victoires
-- [[Viego Jungle]] : acheté dans 71% des parties (1458), 51% de victoires
-- [[Jinx ADC]] : acheté dans 27% des parties (987), 49% de victoires
-- [[Bel'Veth Jungle]] : acheté dans 92% des parties (935), 53% de victoires
-- [[Ashe ADC]] : acheté dans 38% des parties (827), 47% de victoires
-- [[Kindred Jungle]] : acheté dans 63% des parties (677), 49% de victoires
-- [[Yasuo Mid]] : acheté dans 21% des parties (657), 53% de victoires
-- [[Katarina Mid]] : acheté dans 27% des parties (455), 49% de victoires
-- [[Irelia Mid]] : acheté dans 48% des parties (440), 57% de victoires
-- [[Vayne ADC]] : acheté dans 40% des parties (431), 48% de victoires
+- [[Kai'Sa ADC]] : acheté dans 81% des parties (4815), 50% de victoires
+- [[Master Yi Jungle]] : acheté dans 83% des parties (1782), 52% de victoires
+- [[Yunara ADC]] : acheté dans 59% des parties (1632), 49% de victoires
+- [[Viego Jungle]] : acheté dans 72% des parties (1192), 51% de victoires
+- [[Bel'Veth Jungle]] : acheté dans 93% des parties (790), 54% de victoires
+- [[Jinx ADC]] : acheté dans 26% des parties (762), 49% de victoires
+- [[Ashe ADC]] : acheté dans 38% des parties (681), 47% de victoires
+- [[Kindred Jungle]] : acheté dans 62% des parties (559), 49% de victoires
+- [[Yasuo Mid]] : acheté dans 20% des parties (501), 53% de victoires
+- [[Katarina Mid]] : acheté dans 27% des parties (370), 48% de victoires
+- [[Irelia Mid]] : acheté dans 48% des parties (352), 58% de victoires
+- [[Vayne ADC]] : acheté dans 39% des parties (341), 47% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Viego Top]] si ≥ 2 assassins (9 parties)
 - [[Yasuo Jungle]] si ≥ 3 AD (8 parties)
-- [[Akshan Top]] si ≥ 3 AP (11 parties)
-- [[Akshan Mid]] si ≥ 3 heavy CC (12 parties)
+- [[Akshan Top]] si ≥ 3 AP (10 parties)
+- [[Akshan Mid]] si ≥ 3 heavy CC (11 parties)
 - [[Vayne Top]] si ≥ 3 heavy CC (8 parties)
-- [[Irelia Top]] si ≥ 3 AD (219 parties)
-- [[Irelia ADC]] si ≥ 2 healers (11 parties)
-- [[Kai'Sa Top]] si ≥ 3 AD (16 parties)
-- [[Kai'Sa Top]] si ≥ 2 tanks (13 parties)
+- [[Tristana Mid]] si ≥ 2 healers (19 parties)
+- [[Irelia Top]] si ≥ 3 AD (162 parties)
+- [[Irelia ADC]] si ≥ 2 healers (9 parties)
+- [[Ashe Top]] si ≥ 2 healers (9 parties)
+- [[Katarina Top]] si ≥ 3 AP (16 parties)
+- [[Kai'Sa Top]] si ≥ 3 AD (13 parties)
+- [[Kai'Sa Mid]] si ≥ 2 assassins (12 parties)
+- [[Kai'Sa Mid]] si ≥ 3 AD (10 parties)
+- [[Kai'Sa Jungle]] si ≥ 3 AD (9 parties)

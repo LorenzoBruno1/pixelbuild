@@ -2,41 +2,41 @@
 type: build
 champion: "Shen"
 role: Mid
-games: 17
-winrate: 0.588
+games: 12
+winrate: 0.5
 patch: "16.23"
 ---
 # Shen Mid
 
 Champion : [[Shen]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**17 parties Maître+ · 59% de victoires · 0% des parties** ⚠️ petit échantillon
+**12 parties Maître+ · 50% de victoires · 0% des parties** ⚠️ petit échantillon
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Titanic Hydra]] | 7 | 41% | 57% |
-| 1er objet : [[Heartsteel]] | 4 | 24% | 75% |
-| 1er objet : [[Hollow Radiance]] | 4 | 24% | 50% |
-| Core : [[Titanic Hydra]] → [[Dusk and Dawn]] → [[Hollow Radiance]] | 1 | 6% | 100% |
-| Core : [[Spirit Visage]] → [[Dusk and Dawn]] → [[Protoplasm Harness]] | 1 | 6% | 100% |
-| Core : [[Heartsteel]] → [[Titanic Hydra]] → [[Hollow Radiance]] | 1 | 6% | 100% |
-| Bottes : [[Mercury's Treads]] | 7 | 41% | 29% |
-| Bottes : [[Plated Steelcaps]] | 5 | 29% | 80% |
-| Bottes : [[Ionian Boots of Lucidity]] | 2 | 12% | 100% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] + [[Stealth Ward]] | 10 | 59% | 40% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] | 4 | 24% | 75% |
-| Sorts : [[Flash]] + [[Ignite]] | 11 | 65% | 64% |
-| Sorts : [[Flash]] + [[Teleport]] | 5 | 29% | 40% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 15 | 88% | 53% |
-| Compétences : Q>W>E (EQWQQRQWQWRWWEEREE) | 1 | 6% | 100% |
-| Runes : [[Grasp of the Undying]] · [[Shield Bash]] · [[Second Wind]] · [[Revitalize]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Attack Speed, Adaptive Force, Health Scaling | 4 | 24% | 50% |
-| Runes : [[Grasp of the Undying]] · [[Shield Bash]] · [[Second Wind]] · [[Overgrowth]] / [[Biscuit Delivery]] · [[Approach Velocity]] · Attack Speed, Health Scaling, Health Scaling | 4 | 24% | 50% |
+| 1er objet : [[Titanic Hydra]] | 5 | 42% | 60% |
+| 1er objet : [[Hollow Radiance]] | 3 | 25% | 33% |
+| 1er objet : [[Heartsteel]] | 2 | 17% | 50% |
+| Core : [[Titanic Hydra]] → [[Dusk and Dawn]] → [[Hollow Radiance]] | 1 | 8% | 100% |
+| Core : [[Spirit Visage]] → [[Dusk and Dawn]] → [[Protoplasm Harness]] | 1 | 8% | 100% |
+| Core : [[Sunfire Aegis]] → [[Thornmail]] → [[Titanic Hydra]] | 1 | 8% | 0% |
+| Bottes : [[Mercury's Treads]] | 7 | 58% | 29% |
+| Bottes : [[Plated Steelcaps]] | 2 | 17% | 50% |
+| Bottes : [[Ionian Boots of Lucidity]] | 1 | 8% | 100% |
+| Départ : [[Doran's Shield]] + [[Health Potion]] + [[Stealth Ward]] | 8 | 67% | 38% |
+| Départ : [[Doran's Shield]] + [[Health Potion]] | 2 | 17% | 50% |
+| Sorts : [[Flash]] + [[Ignite]] | 7 | 58% | 57% |
+| Sorts : [[Flash]] + [[Teleport]] | 5 | 42% | 40% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 10 | 83% | 40% |
+| Compétences : Q>W>E (EQWQQRQWQWRWWEEREE) | 1 | 8% | 100% |
+| Runes : [[Grasp of the Undying]] · [[Shield Bash]] · [[Second Wind]] · [[Revitalize]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Attack Speed, Adaptive Force, Health Scaling | 4 | 33% | 50% |
+| Runes : [[Grasp of the Undying]] · [[Shield Bash]] · [[Second Wind]] · [[Overgrowth]] / [[Biscuit Delivery]] · [[Approach Velocity]] · Attack Speed, Health Scaling, Health Scaling | 4 | 33% | 50% |
 
-**Objets les plus achetés** : [[Titanic Hydra]] 65% (64% V) · [[Hollow Radiance]] 35% (67% V) · [[Thornmail]] 35% (50% V) · [[Heartsteel]] 29% (80% V) · [[Dusk and Dawn]] 18% (67% V) · [[Unending Despair]] 12% (50% V) · [[Spirit Visage]] 6% (100% V) · [[Protoplasm Harness]] 6% (100% V) · [[Kaenic Rookern]] 6% (100% V) · [[Sunfire Aegis]] 6% (0% V) · [[Navori Flickerblade]] 6% (0% V) · [[Stridebreaker]] 6% (0% V)
+**Objets les plus achetés** : [[Titanic Hydra]] 58% (57% V) · [[Thornmail]] 42% (40% V) · [[Hollow Radiance]] 33% (50% V) · [[Dusk and Dawn]] 25% (67% V) · [[Heartsteel]] 25% (67% V) · [[Spirit Visage]] 8% (100% V) · [[Protoplasm Harness]] 8% (100% V) · [[Kaenic Rookern]] 8% (100% V) · [[Sunfire Aegis]] 8% (0% V) · [[Navori Flickerblade]] 8% (0% V) · [[Stridebreaker]] 8% (0% V) · [[Abyssal Mask]] 8% (0% V)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
 | Devant | 2 | [[Dusk and Dawn]] 50% · [[Titanic Hydra]] 50% | [[Hollow Radiance]] 100% |
-| À égalité | 4 | [[Dusk and Dawn]] 25% · [[Titanic Hydra]] 25% | [[Protoplasm Harness]] 50% · [[Dead Man's Plate]] 50% |
-| Derrière | 7 | [[Thornmail]] 43% · [[Titanic Hydra]] 29% | [[Hollow Radiance]] 33% · [[Thornmail]] 33% |
+| À égalité | 2 | [[Dusk and Dawn]] 50% · [[Heartsteel]] 50% | [[Protoplasm Harness]] 50% · [[Dead Man's Plate]] 50% |
+| Derrière | 6 | [[Thornmail]] 50% · [[Titanic Hydra]] 17% | [[Thornmail]] 50% · [[Unending Despair]] 50% |

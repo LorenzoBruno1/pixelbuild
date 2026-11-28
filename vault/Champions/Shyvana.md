@@ -118,10 +118,10 @@ While transformed, Shyvana's basic Abilities are upgraded, she gains {{ calc_bon
 - Valeurs : `MinCastRange` 400 · `JumpDelay` 0.15 · `JumpDampening` 70 · `JumpGravity` 25 · `JumpForwardMultiplier` 100 · `Width` 225 · `FuryGain` 0.5 / 0.75 / 1 · `FuryDrainPerSecond` 6.67 · `Fury_Generation` 1.25 · `FuryDragonFormMult` 3 · `Fury_AoE_Efficacy` 0.25 · `FearDuration` 0.75 · `BaseDamage` 150 / 250 / 350 · `BonusHealth` 150 / 250 / 350 · `SizeScaling` 0.05 / 0.125 / 0.2 · `BonusAttackRange` 25 / 50 / 75 · `FuryGainPerUltHaste` 0.01
 
 ## Builds observés (haut niveau)
-Source : 1152 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 936 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Shyvana Jungle]] : 1066 parties · 50% de victoires · 1er objet [[Trinity Force]]
-- [[Shyvana Top]] : 86 parties · 46% de victoires · 1er objet [[Experimental Hexplate]]
+- [[Shyvana Jungle]] : 869 parties · 51% de victoires · 1er objet [[Trinity Force]]
+- [[Shyvana Top]] : 67 parties · 48% de victoires · 1er objet [[Experimental Hexplate]]
 
 ## Conseils
 **Avec :**

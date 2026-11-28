@@ -94,9 +94,9 @@ Allies hit by the wave gain double the effect of Surging Tides.{{ spellmodifierd
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `PassiveUpdateAreaLength` 200 · `KnockupDuration` 0.5 · `MinSlowDuration` 2 · `MaxSlowDuration` 4 · `DistToSlowRatio` 0.002 · `SlowAmount` 70
 
 ## Builds observés (haut niveau)
-Source : 2570 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2136 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Nami Support]] : 2570 parties · 50% de victoires · 1er objet [[Echoes of Helia]]
+- [[Nami Support]] : 2136 parties · 51% de victoires · 1er objet [[Echoes of Helia]]
 
 ## Conseils
 **Avec :**

@@ -2,41 +2,41 @@
 type: build
 champion: "Dr. Mundo"
 role: Support
-games: 17
-winrate: 0.471
+games: 14
+winrate: 0.571
 patch: "16.23"
 ---
 # Dr. Mundo Support
 
 Champion : [[Dr. Mundo]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**17 parties Maître+ · 47% de victoires · 0% des parties** ⚠️ petit échantillon
+**14 parties Maître+ · 57% de victoires · 0% des parties** ⚠️ petit échantillon
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Heartsteel]] | 7 | 41% | 29% |
-| 1er objet : [[Dead Man's Plate]] | 4 | 24% | 75% |
-| 1er objet : [[Warmog's Armor]] | 3 | 18% | 67% |
-| Core : [[Heartsteel]] → [[Spirit Visage]] → [[Thornmail]] | 3 | 18% | 33% |
-| Core : [[Warmog's Armor]] → [[Spirit Visage]] → [[Thornmail]] | 1 | 6% | 100% |
-| Core : [[Heartsteel]] → [[Spirit Visage]] → [[Warmog's Armor]] | 1 | 6% | 0% |
-| Bottes : [[Boots of Swiftness]] | 6 | 35% | 50% |
-| Bottes : [[Plated Steelcaps]] | 5 | 29% | 40% |
-| Bottes : [[Gluttonous Greaves]] | 1 | 6% | 0% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 10 | 59% | 50% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 2 | 12% | 100% |
-| Sorts : [[Flash]] + [[Ignite]] | 8 | 47% | 50% |
-| Sorts : [[Flash]] + [[Ghost]] | 2 | 12% | 0% |
-| Compétences : Q>E>W (QEWQQRQEQERE) | 12 | 71% | 50% |
-| Compétences : Q>W>E (QWEQQRQEQWRWWWEE) | 2 | 12% | 0% |
-| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Second Wind]] · [[Overgrowth]] / [[Approach Velocity]] · [[Magical Footwear]] · Attack Speed, Health Scaling, Health Scaling | 5 | 29% | 20% |
-| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Second Wind]] · [[Overgrowth]] / [[Last Stand]] · [[Triumph]] · Attack Speed, Health Scaling, Health Scaling | 2 | 12% | 100% |
+| 1er objet : [[Heartsteel]] | 6 | 43% | 33% |
+| 1er objet : [[Warmog's Armor]] | 3 | 21% | 67% |
+| 1er objet : [[Dead Man's Plate]] | 3 | 21% | 100% |
+| Core : [[Heartsteel]] → [[Thornmail]] | 2 | 14% | 50% |
+| Core : [[Warmog's Armor]] → [[Spirit Visage]] | 2 | 14% | 50% |
+| Core : [[Heartsteel]] → [[Spirit Visage]] | 2 | 14% | 0% |
+| Bottes : [[Plated Steelcaps]] | 5 | 36% | 40% |
+| Bottes : [[Boots of Swiftness]] | 5 | 36% | 60% |
+| Bottes : [[Mercury's Treads]] | 1 | 7% | 100% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 9 | 64% | 56% |
+| Départ : [[Health Potion]] + [[Health Potion]] | 2 | 14% | 100% |
+| Sorts : [[Flash]] + [[Ignite]] | 7 | 50% | 57% |
+| Sorts : [[Exhaust]] + [[Flash]] | 2 | 14% | 0% |
+| Compétences : Q>E>W (QEWQQRQEQERE) | 10 | 71% | 60% |
+| Compétences : E>Q>W (QEWEQREEEQRQWQW) | 1 | 7% | 100% |
+| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Second Wind]] · [[Overgrowth]] / [[Approach Velocity]] · [[Magical Footwear]] · Attack Speed, Health Scaling, Health Scaling | 5 | 36% | 20% |
+| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Second Wind]] · [[Overgrowth]] / [[Last Stand]] · [[Triumph]] · Attack Speed, Health Scaling, Health Scaling | 2 | 14% | 100% |
 
-**Objets les plus achetés** : [[Spirit Visage]] 53% (33% V) · [[Heartsteel]] 53% (33% V) · [[Thornmail]] 35% (33% V) · [[Warmog's Armor]] 29% (60% V) · [[Dead Man's Plate]] 24% (75% V) · [[Zeke's Convergence]] 6% (100% V) · [[Randuin's Omen]] 6% (100% V) · [[Protoplasm Harness]] 6% (0% V) · [[Bandlepipes]] 6% (0% V) · [[Jak'Sho, The Protean]] 6% (0% V)
+**Objets les plus achetés** : [[Heartsteel]] 57% (38% V) · [[Spirit Visage]] 50% (43% V) · [[Thornmail]] 36% (40% V) · [[Warmog's Armor]] 29% (75% V) · [[Dead Man's Plate]] 21% (100% V) · [[Zeke's Convergence]] 7% (100% V) · [[Randuin's Omen]] 7% (100% V)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 6 | [[Spirit Visage]] 67% · [[Thornmail]] 17% | [[Thornmail]] 33% · [[Warmog's Armor]] 17% |
-| À égalité | 6 | [[Spirit Visage]] 33% · [[Zeke's Convergence]] 17% | [[Jak'Sho, The Protean]] 100% |
+| Devant | 4 | [[Spirit Visage]] 75% · [[Thornmail]] 25% | [[Thornmail]] 50% · [[Spirit Visage]] 25% |
+| À égalité | 5 | [[Zeke's Convergence]] 20% · [[Randuin's Omen]] 20% | - |
 | Derrière | 1 | [[Thornmail]] 100% | [[Spirit Visage]] 100% |

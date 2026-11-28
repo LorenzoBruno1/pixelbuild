@@ -20,20 +20,23 @@ After using an Ability, your next Attack deals bonus physical damage On-Hit and 
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[K'Sante Top]] : acheté dans 79% des parties (1121), 45% de victoires
-- [[Illaoi Top]] : acheté dans 60% des parties (656), 55% de victoires
-- [[Nasus Top]] : acheté dans 14% des parties (189), 52% de victoires
-- [[Poppy Top]] : acheté dans 28% des parties (93), 50% de victoires
-- [[Poppy Jungle]] : acheté dans 20% des parties (21), 57% de victoires
-- [[K'Sante Mid]] : acheté dans 53% des parties (18), 56% de victoires
-- [[Nasus Jungle]] : acheté dans 17% des parties (16), 25% de victoires
-- [[Illaoi Mid]] : acheté dans 35% des parties (15), 53% de victoires
-- [[Taric Support]] : acheté dans 1% des parties (13), 46% de victoires
-- [[Illaoi Support]] : acheté dans 64% des parties (7), 43% de victoires
-- [[Taric Jungle]] : acheté dans 25% des parties (7), 29% de victoires
-- [[Taric Top]] : acheté dans 47% des parties (7), 29% de victoires
+- [[K'Sante Top]] : acheté dans 79% des parties (922), 44% de victoires
+- [[Illaoi Top]] : acheté dans 62% des parties (551), 56% de victoires
+- [[Nasus Top]] : acheté dans 14% des parties (153), 56% de victoires
+- [[Poppy Top]] : acheté dans 28% des parties (75), 47% de victoires
+- [[Poppy Jungle]] : acheté dans 18% des parties (14), 64% de victoires
+- [[Illaoi Mid]] : acheté dans 45% des parties (14), 57% de victoires
+- [[K'Sante Mid]] : acheté dans 48% des parties (13), 38% de victoires
+- [[Taric Support]] : acheté dans 2% des parties (13), 46% de victoires
+- [[Nasus Jungle]] : acheté dans 15% des parties (11), 36% de victoires
+- [[Taric Jungle]] : acheté dans 26% des parties (6), 33% de victoires
+- [[K'Sante Support]] : acheté dans 24% des parties (5), 60% de victoires
+- [[Zac Top]] : acheté dans 4% des parties (5), 40% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[K'Sante Mid]] si ≥ 3 AD (11 parties)
-- [[Poppy Top]] si ≥ 3 heavy CC (12 parties)
-- [[Poppy Jungle]] si ≥ 2 assassins (15 parties)
+- [[K'Sante Mid]] si ≥ 3 AD (9 parties)
+- [[K'Sante Mid]] si ≥ 2 assassins (9 parties)
+- [[Poppy Top]] si ≥ 3 heavy CC (9 parties)
+- [[Poppy Jungle]] si ≥ 2 assassins (10 parties)
+- [[Poppy Jungle]] si ≥ 3 AD (9 parties)
+- [[Illaoi Mid]] si ≥ 2 assassins (8 parties)

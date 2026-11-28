@@ -3,13 +3,14 @@
 Usage: python3 analyze.py
 Writes web/data/builds/{championKey}.json and web/data/builds/_profiles.json (enemy-profile tags measured from games).
 """
-import collections, glob, gzip, json, os, urllib.request
+import collections, glob, gzip, json, os, urllib.request, zlib
 
 import comp_model
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "web", "data", "builds")  # read by the site and by gen_vault.py
 DD = "https://ddragon.leagueoflegends.com"
+KEEP_PATCHES = 2  # builds are computed on the most recent patches only
 MIN_SIT = 10  # min games under a condition before an item can be called situational
 
 
@@ -89,6 +90,19 @@ def matchup_state(rows):
     return res
 
 
+def skill_order(seqs):
+    """Most common level-up path, as long as at least 20% of the games (and 20+) reached that level."""
+    for n in range(18, 9, -1):
+        c = collections.Counter(s[:n] for s in seqs if len(s) >= n)
+        if sum(c.values()) >= max(20, 0.2 * len(seqs)):
+            return c.most_common(1)[0][0]
+    return collections.Counter(seqs).most_common(1)[0][0]
+
+
+assert skill_order(["QWEQQRQWQWRWWEEREE"] * 30 + ["QWEQQRQWQW"] * 150) == "QWEQQRQWQWRWWEEREE"[:10]
+assert skill_order(["QWEQQRQWQWRWWEEREE"] * 30 + ["QWEQQRQWQW"] * 10) == "QWEQQRQWQWRWWEEREE"
+
+
 def ratio(a, b):
     return round(a / b, 3) if b else 0
 
@@ -114,7 +128,8 @@ def main():
         if info["gameDuration"] < 600:
             continue
         mins = info["gameDuration"] / 60
-        patches[".".join(info["gameVersion"].split(".")[:2])] += 1
+        ver = ".".join(info["gameVersion"].split(".")[:2])
+        patches[ver] += 1
         parts = info["participants"]
         for p in parts:
             s = stats[p["championId"]]
@@ -154,7 +169,7 @@ def main():
             states = [lane_state(gold.get(p["puuid"]), gold.get(opp), t) for t in first_buy.values()]
             perks = p["perks"]["styles"]
             games.append(dict(
-                champ=p["championId"], role=p["teamPosition"], win=p["win"], team=p["teamId"],
+                match=d["match"]["metadata"]["matchId"], patch=ver, champ=p["championId"], role=p["teamPosition"], win=p["win"], team=p["teamId"],
                 enemies=[q["championId"] for q in parts if q["teamId"] != p["teamId"]],
                 lane=next((q["championId"] for q in parts if q["teamId"] != p["teamId"] and q["teamPosition"] == p["teamPosition"]), None),
                 starter=tuple(sorted(i for t, i in b if t < 90_000)),
@@ -205,6 +220,11 @@ def main():
                                     rush=sum(g["legend"][:1] == [i] for g in with_i) / len(with_i) >= 0.5, lift=round(r_on / (r_off or 0.01), 1)))
         return sorted(res, key=lambda x: -x["lift"])[:8]
 
+    # builds use the last 2 patches only (item changes blur older games); profiles above keep every game
+    keep = sorted(patches, key=lambda p: tuple(map(int, p.split("."))))[-KEEP_PATCHES:]
+    games = [g for g in games if g["patch"] in keep]
+    patches = {p: patches[p] for p in keep}
+
     os.makedirs(OUT, exist_ok=True)
     by = collections.defaultdict(list)
     for g in games:
@@ -213,7 +233,14 @@ def main():
     total = len({id(g) for g in games}) / 10 or 1
     patch = max(patches, key=lambda p: tuple(map(int, p.split("."))))
 
+    # validate the comp model on 20% of games it never saw, then refit on everything and keep only the items that held up
+    test = [g for g in games if zlib.crc32(g["match"].encode()) % 5 == 0]
+    m_tr, b_tr = comp_model.fit([g for g in games if zlib.crc32(g["match"].encode()) % 5], champs, prof)
+    validation, good = comp_model.evaluate(m_tr, b_tr, test, champs, prof)
     model, base = comp_model.fit(games, champs, prof)
+    for gk, grp in model["groups"].items():
+        grp["items"] = {it: w for it, w in grp["items"].items() if (gk, it) in good}
+    model["validation"] = validation
     with open(os.path.join(OUT, "_comp_model.json"), "w") as f:
         json.dump(model, f)
     for c, champ in champs.items():
@@ -225,14 +252,15 @@ def main():
             cnt = lambda f: (collections.Counter(f(g) for g in rows if f(g)), collections.Counter(f(g) for g in rows if f(g) and g["win"]))
             st, sw = cnt(lambda g: g["starter"] or None)
             bt, bw = cnt(lambda g: g["boots"])
-            co, cw = cnt(lambda g: (g["legend"][0],) + tuple(sorted(g["legend"][1:3])) if len(g["legend"]) >= 3 else None)  # 1st item fixed, 2nd/3rd any order
+            k = 2 if role == "UTILITY" else 3  # supports rarely finish a 3rd item before the game is decided
+            co, cw = cnt(lambda g: (g["legend"][0],) + tuple(sorted(g["legend"][1:k])) if len(g["legend"]) >= k else None)  # 1st item fixed, rest any order
             ru, rw = cnt(lambda g: g["runes"])
             sp, sw2 = cnt(lambda g: g["spells"])
             fi, fw = cnt(lambda g: g["legend"][0] if g["legend"] else None)
             anyi = collections.Counter(i for g in rows for i in g["legend"])
             anyw = collections.Counter(i for g in rows if g["win"] for i in g["legend"])
             pr, pw = cnt(lambda g: skill_priority(g["skills"]) if len(g["skills"]) >= 9 else None)
-            rep = {k: collections.Counter(g["skills"] for g in rows if len(g["skills"]) >= 9 and skill_priority(g["skills"]) == k).most_common(1)[0][0] for k in pr}
+            rep = {k: skill_order([g["skills"] for g in rows if len(g["skills"]) >= 9 and skill_priority(g["skills"]) == k]) for k in pr}
             vs = collections.defaultdict(lambda: [0, 0])
             for g in rows:
                 if g["lane"]:
@@ -272,7 +300,8 @@ def main():
         for r in json.load(open(path))["roles"].values():
             assert 0 <= r["winRate"] <= 1 and all(0 <= x["share"] <= 1 for x in r["core"] + r["starter"])
     kept = sum(len(g["items"]) for g in model["groups"].values())
-    print(f"{len(games)} champion-games, {len(files)} champions, patches {dict(patches)}, comp model: {len(model['groups'])} groups, {kept} item slopes")
+    print(f"{len(games)} champion-games, {len(files)} champions, patches {dict(patches)}, comp model: {len(model['groups'])} groups, {kept} validated item slopes")
+    print("validation:", json.dumps(validation))
 
 
 if __name__ == "__main__":

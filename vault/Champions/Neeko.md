@@ -98,13 +98,13 @@ This Ability can be prepared in secret if Neeko is disguised. {{ delaybeforepass
 - Valeurs : `Damage` 150 / 350 / 550 · `Duration` 2.5 · `StunDuration` 0.75 · `ShieldAmount` 75 / 100 / 125 · `ShieldDuration` 2 · `DelayUntilReveal` 1.25 · `DelayUntilExplosion` 0.6 · `ShieldPerChampion` 40 / 60 / 80 · `SlowAmount` 40 · `DelayBeforePassiveRemoval` 0.5
 
 ## Builds observés (haut niveau)
-Source : 1191 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1014 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Neeko Support]] : 881 parties · 52% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Neeko Mid]] : 207 parties · 48% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Neeko Jungle]] : 59 parties · 52% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Neeko Top]] : 32 parties · 44% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Neeko ADC]] : 12 parties · 25% de victoires · 1er objet [[Hextech Rocketbelt]] ⚠️ petit échantillon
+- [[Neeko Support]] : 746 parties · 51% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Neeko Mid]] : 173 parties · 49% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Neeko Jungle]] : 55 parties · 53% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Neeko Top]] : 29 parties · 48% de victoires · 1er objet [[Hextech Rocketbelt]] ⚠️ petit échantillon
+- [[Neeko ADC]] : 11 parties · 27% de victoires · 1er objet [[Hextech Rocketbelt]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

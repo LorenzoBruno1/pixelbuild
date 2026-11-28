@@ -111,10 +111,10 @@ Darkin Slayer: Instead deals {{ slayerdamage }} max Health physical damage and r
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `MinimumInfestTime` 0.5 · `InfestDuration` 2.5 · `JumpOutDistance` 300 · `SlayerMaxHPBaseDamage` 0.15 · `SlayerMaxHPDamagerPer100AD` 0.001 · `SlayerHealPercent` 0.75 · `AssassinCastRange` 750 · `BaseCastRange` 550 · `AssassinJumpOutDistance` 500 · `AssCastRange` 750
 
 ## Builds observés (haut niveau)
-Source : 2579 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2096 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Kayn Jungle]] : 2466 parties · 49% de victoires · 1er objet [[Hubris]]
-- [[Kayn Top]] : 113 parties · 50% de victoires · 1er objet [[Eclipse]]
+- [[Kayn Jungle]] : 2003 parties · 49% de victoires · 1er objet [[Hubris]]
+- [[Kayn Top]] : 93 parties · 48% de victoires · 1er objet [[Eclipse]]
 
 ## Conseils
 **Avec :**

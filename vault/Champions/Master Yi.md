@@ -94,13 +94,13 @@ Active: Master Yi enters a trance, gaining {{ rmsbonus }}% Move Speed, {{ rasbon
 - Valeurs : `RDuration` 7 · `RASBonus` 25 / 45 / 65 · `RMSBonus` 40 / 50 / 60 · `RKillAssistExtension` 7 · `RCooldownRefund` 0.7
 
 ## Builds observés (haut niveau)
-Source : 2978 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2374 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Master Yi Jungle]] : 2693 parties · 51% de victoires · 1er objet [[Kraken Slayer]]
-- [[Master Yi Top]] : 159 parties · 46% de victoires · 1er objet [[Blade of The Ruined King]]
-- [[Master Yi Support]] : 63 parties · 57% de victoires · 1er objet [[Kraken Slayer]]
-- [[Master Yi Mid]] : 46 parties · 50% de victoires · 1er objet [[Kraken Slayer]]
-- [[Master Yi ADC]] : 17 parties · 47% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
+- [[Master Yi Jungle]] : 2138 parties · 51% de victoires · 1er objet [[Kraken Slayer]]
+- [[Master Yi Top]] : 125 parties · 48% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Master Yi Support]] : 56 parties · 59% de victoires · 1er objet [[Kraken Slayer]]
+- [[Master Yi Mid]] : 39 parties · 46% de victoires · 1er objet [[Kraken Slayer]]
+- [[Master Yi ADC]] : 16 parties · 50% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

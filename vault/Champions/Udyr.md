@@ -130,11 +130,11 @@ Awaken: Unleash the storm, causing it to follow Udyr's last Attacked enemy, deal
 - Valeurs : `BuffDuration` 4 · `SlowPotency` 0.15 / 0.18 / 0.21 · `SlowDuration` 2 · `StormBaseDamage` 20 / 36 / 52 · `StormAPRatio` 0.00035
 
 ## Builds observés (haut niveau)
-Source : 1060 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 854 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Udyr Jungle]] : 878 parties · 50% de victoires · 1er objet [[Spear of Shojin]]
-- [[Udyr Top]] : 161 parties · 48% de victoires · 1er objet [[Liandry's Torment]]
-- [[Udyr Mid]] : 21 parties · 43% de victoires · 1er objet [[Malignance]] ⚠️ petit échantillon
+- [[Udyr Jungle]] : 699 parties · 50% de victoires · 1er objet [[Spear of Shojin]]
+- [[Udyr Top]] : 136 parties · 46% de victoires · 1er objet [[Liandry's Torment]]
+- [[Udyr Mid]] : 19 parties · 42% de victoires · 1er objet [[Malignance]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

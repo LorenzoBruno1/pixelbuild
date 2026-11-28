@@ -2,62 +2,60 @@
 type: build
 champion: "Naafiri"
 role: Jungle
-games: 1456
-winrate: 0.508
+games: 1281
+winrate: 0.506
 patch: "16.23"
 ---
 # Naafiri Jungle
 
 Champion : [[Naafiri]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
-**1456 parties Maître+ · 51% de victoires · 4% des parties**
+**1281 parties Maître+ · 51% de victoires · 5% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Voltaic Cyclosword]] | 999 | 69% | 49% |
-| 1er objet : [[Hubris]] | 282 | 19% | 58% |
-| 1er objet : [[Eclipse]] | 119 | 8% | 52% |
-| Core : [[Voltaic Cyclosword]] → [[Black Cleaver]] → [[Death's Dance]] | 279 | 19% | 52% |
-| Core : [[Voltaic Cyclosword]] → [[Black Cleaver]] → [[Serpent's Fang]] | 60 | 4% | 68% |
-| Core : [[Voltaic Cyclosword]] → [[Black Cleaver]] → [[Spear of Shojin]] | 57 | 4% | 42% |
-| Bottes : [[Ionian Boots of Lucidity]] | 546 | 38% | 49% |
-| Bottes : [[Plated Steelcaps]] | 331 | 23% | 53% |
-| Bottes : [[Mercury's Treads]] | 274 | 19% | 56% |
-| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 485 | 33% | 54% |
-| Départ : [[Scorchclaw Pup]] + [[Stealth Ward]] | 243 | 17% | 47% |
-| Sorts : [[Flash]] + [[Smite]] | 1428 | 98% | 51% |
-| Sorts : [[Smite]] + [[Ignite]] | 22 | 2% | 55% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 1379 | 95% | 51% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEER) | 56 | 4% | 39% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 368 | 25% | 50% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Sudden Impact]] · [[Treasure Hunter]] · Attack Speed, Adaptive Force, Health Scaling | 237 | 16% | 55% |
+| 1er objet : [[Voltaic Cyclosword]] | 889 | 69% | 49% |
+| 1er objet : [[Hubris]] | 244 | 19% | 58% |
+| 1er objet : [[Eclipse]] | 100 | 8% | 53% |
+| Core : [[Voltaic Cyclosword]] → [[Black Cleaver]] → [[Death's Dance]] | 246 | 19% | 52% |
+| Core : [[Voltaic Cyclosword]] → [[Black Cleaver]] → [[Serpent's Fang]] | 57 | 4% | 67% |
+| Core : [[Voltaic Cyclosword]] → [[Black Cleaver]] → [[Spear of Shojin]] | 50 | 4% | 40% |
+| Bottes : [[Ionian Boots of Lucidity]] | 476 | 37% | 49% |
+| Bottes : [[Plated Steelcaps]] | 284 | 22% | 52% |
+| Bottes : [[Mercury's Treads]] | 246 | 19% | 56% |
+| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 419 | 33% | 53% |
+| Départ : [[Scorchclaw Pup]] + [[Stealth Ward]] | 222 | 17% | 46% |
+| Sorts : [[Flash]] + [[Smite]] | 1257 | 98% | 50% |
+| Sorts : [[Smite]] + [[Ignite]] | 19 | 2% | 47% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 1216 | 95% | 51% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWEER) | 47 | 4% | 40% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 316 | 25% | 49% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Sudden Impact]] · [[Treasure Hunter]] · Attack Speed, Adaptive Force, Health Scaling | 211 | 16% | 56% |
 
-**Objets les plus achetés** : [[Voltaic Cyclosword]] 84% (51% V) · [[Black Cleaver]] 55% (52% V) · [[Death's Dance]] 38% (58% V) · [[Axiom Arc]] 24% (57% V) · [[Hubris]] 22% (57% V) · [[Guardian Angel]] 14% (64% V) · [[Serpent's Fang]] 13% (52% V) · [[Edge of Night]] 13% (58% V) · [[Spear of Shojin]] 12% (54% V) · [[Serylda's Grudge]] 12% (61% V) · [[Eclipse]] 11% (53% V) · [[Maw of Malmortius]] 6% (63% V)
+**Objets les plus achetés** : [[Voltaic Cyclosword]] 84% (51% V) · [[Black Cleaver]] 56% (51% V) · [[Death's Dance]] 39% (58% V) · [[Axiom Arc]] 23% (57% V) · [[Hubris]] 21% (57% V) · [[Guardian Angel]] 14% (65% V) · [[Edge of Night]] 13% (59% V) · [[Serpent's Fang]] 13% (52% V) · [[Spear of Shojin]] 12% (54% V) · [[Serylda's Grudge]] 11% (59% V) · [[Eclipse]] 11% (54% V) · [[Maw of Malmortius]] 6% (62% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Serylda's Grudge]] si ≥ 3 heavy CC ennemis : vs crowd control, 14 parties, 57% V, ×1.6 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 150 parties, 55% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 217 parties, 53% V
+- [[Edge of Night]] si ≥ 3 heavy CC ennemis : vs crowd control, 13 parties, 62% V, ×1.5 plus souvent
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 133 parties, 56% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 184 parties, 53% V
 
-**Face à (même poste)** : [[Lee Sin]] 52% (139) · [[Graves]] 59% (63) · [[Jarvan IV]] 48% (61) · [[Kha'Zix]] 54% (61) · [[Qiyana]] 41% (59) · [[Kayn]] 55% (51) · [[Master Yi]] 50% (48) · [[Vi]] 52% (46) · [[Viego]] 46% (37) · [[Nocturne]] 49% (37)
+**Face à (même poste)** : [[Lee Sin]] 53% (126) · [[Graves]] 57% (54) · [[Jarvan IV]] 50% (54) · [[Qiyana]] 42% (52) · [[Kha'Zix]] 48% (46) · [[Vi]] 54% (43) · [[Master Yi]] 50% (40) · [[Kayn]] 53% (38) · [[Viego]] 46% (35) · [[Nocturne]] 52% (33)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Lee Sin]] : devant → [[Black Cleaver]] (19/35) · derrière → [[Black Cleaver]] (21/32)
-- vs [[Graves]] : devant → [[Axiom Arc]] (7/12) · derrière → [[Black Cleaver]] (7/14)
-- vs [[Jarvan IV]] : devant → [[Black Cleaver]] (9/19) · derrière → [[Black Cleaver]] (6/11)
-- vs [[Kha'Zix]] : devant → [[Black Cleaver]] (7/16) · derrière → [[Black Cleaver]] (6/12)
-- vs [[Qiyana]] : devant → [[Black Cleaver]] (6/10) · derrière → [[Black Cleaver]] (7/15)
-- vs [[Kayn]] : devant → [[Voltaic Cyclosword]] (5/13) · derrière → [[Black Cleaver]] (9/18)
-- vs [[Master Yi]] : derrière → [[Black Cleaver]] (6/15)
-- vs [[Vi]] : devant → [[Black Cleaver]] (7/15) · derrière → [[Black Cleaver]] (6/8)
-- vs [[Viego]] : devant → [[Black Cleaver]] (4/10) · derrière → [[Black Cleaver]] (7/11)
-- vs [[Nocturne]] : devant → [[Black Cleaver]] (4/10) · derrière → [[Black Cleaver]] (4/5)
+- vs [[Lee Sin]] : devant → [[Black Cleaver]] (17/30) · derrière → [[Black Cleaver]] (20/30)
+- vs [[Graves]] : devant → [[Axiom Arc]] (6/10) · derrière → [[Black Cleaver]] (7/13)
+- vs [[Jarvan IV]] : devant → [[Black Cleaver]] (9/19) · derrière → [[Black Cleaver]] (6/9)
+- vs [[Qiyana]] : devant → [[Black Cleaver]] (6/9) · derrière → [[Axiom Arc]] (6/13)
+- vs [[Kha'Zix]] : devant → [[Black Cleaver]] (6/11) · derrière → [[Black Cleaver]] (3/8)
+- vs [[Vi]] : devant → [[Black Cleaver]] (7/14) · derrière → [[Black Cleaver]] (6/8)
+- vs [[Master Yi]] : derrière → [[Black Cleaver]] (5/13)
+- vs [[Kayn]] : devant → [[Voltaic Cyclosword]] (5/11) · derrière → [[Black Cleaver]] (5/12)
+- vs [[Viego]] : devant → [[Black Cleaver]] (4/10) · derrière → [[Black Cleaver]] (6/10)
+- vs [[Nocturne]] : devant → [[Black Cleaver]] (4/9) · derrière → [[Black Cleaver]] (4/5)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 390 | [[Black Cleaver]] 45% · [[Axiom Arc]] 21% | [[Death's Dance]] 31% · [[Serylda's Grudge]] 11% |
-| À égalité | 653 | [[Black Cleaver]] 50% · [[Axiom Arc]] 19% | [[Death's Dance]] 38% · [[Serpent's Fang]] 11% |
-| Derrière | 299 | [[Black Cleaver]] 55% · [[Axiom Arc]] 16% | [[Death's Dance]] 41% · [[Black Cleaver]] 12% |
-- [[Death's Dance]] en 3e objet : 31% quand devant, 41% quand derrière → plutôt **derrière**
-- [[Black Cleaver]] en 2e objet : 45% quand devant, 55% quand derrière → plutôt **derrière**
+| Devant | 348 | [[Black Cleaver]] 46% · [[Axiom Arc]] 20% | [[Death's Dance]] 32% · [[Serylda's Grudge]] 10% |
+| À égalité | 577 | [[Black Cleaver]] 51% · [[Axiom Arc]] 18% | [[Death's Dance]] 38% · [[Serylda's Grudge]] 11% |
+| Derrière | 260 | [[Black Cleaver]] 56% · [[Axiom Arc]] 16% | [[Death's Dance]] 41% · [[Black Cleaver]] 13% |

@@ -101,12 +101,12 @@ At Rank 3, both healing effects are increased by an additional {{ bonuspernearby
 - Valeurs : `Duration` 10 · `SpeedBoostAmount` 0.15 / 0.25 / 0.35 · `MissingHealthHeal` 0.15 / 0.2 / 0.25 · `MaxHealthHoT` 0.2 / 0.4 / 0.6 · `TakedownDurationExtension` 2 · `BonusPerNearbyChampion` 0.05
 
 ## Builds observés (haut niveau)
-Source : 1206 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 996 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Dr. Mundo Top]] : 947 parties · 51% de victoires · 1er objet [[Heartsteel]]
-- [[Dr. Mundo Jungle]] : 211 parties · 50% de victoires · 1er objet [[Heartsteel]]
-- [[Dr. Mundo Mid]] : 31 parties · 58% de victoires · 1er objet [[Heartsteel]]
-- [[Dr. Mundo Support]] : 17 parties · 47% de victoires · 1er objet [[Heartsteel]] ⚠️ petit échantillon
+- [[Dr. Mundo Top]] : 766 parties · 51% de victoires · 1er objet [[Heartsteel]]
+- [[Dr. Mundo Jungle]] : 190 parties · 48% de victoires · 1er objet [[Heartsteel]]
+- [[Dr. Mundo Mid]] : 26 parties · 54% de victoires · 1er objet [[Heartsteel]] ⚠️ petit échantillon
+- [[Dr. Mundo Support]] : 14 parties · 57% de victoires · 1er objet [[Heartsteel]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

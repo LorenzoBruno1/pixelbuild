@@ -101,13 +101,13 @@ Yone blinks behind the last champion in a line with a slash so powerful it pulls
 - Valeurs : `BaseDamage` 200 / 400 / 600 · `ADRatio` 0.8 · `BlinkDistanceBehindTarget` 200 · `Width` 225 · `RKnockupHeight` 0.5 · `RKnockupDuration` 0.75 · `RKnockTowardsSpeed` 3000 · `RKnockTowardsDampener` 0.8
 
 ## Builds observés (haut niveau)
-Source : 5475 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 4386 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Yone Mid]] : 2776 parties · 49% de victoires · 1er objet [[Immortal Shieldbow]]
-- [[Yone Top]] : 2580 parties · 49% de victoires · 1er objet [[Blade of The Ruined King]]
-- [[Yone ADC]] : 70 parties · 61% de victoires · 1er objet [[Blade of The Ruined King]]
-- [[Yone Jungle]] : 30 parties · 43% de victoires · 1er objet [[Yun Tal Wildarrows]]
-- [[Yone Support]] : 19 parties · 47% de victoires · 1er objet [[Blade of The Ruined King]] ⚠️ petit échantillon
+- [[Yone Mid]] : 2227 parties · 49% de victoires · 1er objet [[Immortal Shieldbow]]
+- [[Yone Top]] : 2060 parties · 49% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Yone ADC]] : 58 parties · 55% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Yone Jungle]] : 27 parties · 44% de victoires · 1er objet [[Blade of The Ruined King]] ⚠️ petit échantillon
+- [[Yone Support]] : 14 parties · 57% de victoires · 1er objet [[Blade of The Ruined King]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

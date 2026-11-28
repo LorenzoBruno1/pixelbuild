@@ -95,12 +95,12 @@ A murder of crows flock wildly around Fiddlesticks, dealing damage per second to
 - Valeurs : `DamagePerSecond` 150 / 250 / 350 · `APRatio` 0.5 · `Duration` 5 · `ChannelTime` 1.5
 
 ## Builds observés (haut niveau)
-Source : 1045 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 791 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Fiddlesticks Jungle]] : 630 parties · 49% de victoires · 1er objet [[Malignance]]
-- [[Fiddlesticks Support]] : 271 parties · 52% de victoires · 1er objet [[Malignance]]
-- [[Fiddlesticks Top]] : 111 parties · 46% de victoires · 1er objet [[Malignance]]
-- [[Fiddlesticks Mid]] : 33 parties · 52% de victoires · 1er objet [[Malignance]]
+- [[Fiddlesticks Jungle]] : 483 parties · 50% de victoires · 1er objet [[Malignance]]
+- [[Fiddlesticks Support]] : 200 parties · 52% de victoires · 1er objet [[Malignance]]
+- [[Fiddlesticks Top]] : 79 parties · 49% de victoires · 1er objet [[Malignance]]
+- [[Fiddlesticks Mid]] : 29 parties · 52% de victoires · 1er objet [[Malignance]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

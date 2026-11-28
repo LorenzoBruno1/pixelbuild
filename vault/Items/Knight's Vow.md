@@ -22,22 +22,20 @@ Designate an ally as Worthy.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Thresh Support]] : acheté dans 43% des parties (1728), 56% de victoires
-- [[Nautilus Support]] : acheté dans 44% des parties (1723), 56% de victoires
-- [[Leona Support]] : acheté dans 40% des parties (953), 58% de victoires
-- [[Alistar Support]] : acheté dans 37% des parties (895), 59% de victoires
-- [[Braum Support]] : acheté dans 53% des parties (678), 56% de victoires
-- [[Rell Support]] : acheté dans 36% des parties (520), 60% de victoires
-- [[Rakan Support]] : acheté dans 35% des parties (518), 56% de victoires
-- [[Lulu Support]] : acheté dans 14% des parties (512), 58% de victoires
-- [[Renata Glasc Support]] : acheté dans 42% des parties (427), 56% de victoires
-- [[Blitzcrank Support]] : acheté dans 16% des parties (356), 60% de victoires
-- [[Yuumi Support]] : acheté dans 21% des parties (310), 54% de victoires
-- [[Taric Support]] : acheté dans 28% des parties (272), 58% de victoires
+- [[Nautilus Support]] : acheté dans 44% des parties (1423), 55% de victoires
+- [[Thresh Support]] : acheté dans 44% des parties (1410), 56% de victoires
+- [[Leona Support]] : acheté dans 41% des parties (802), 58% de victoires
+- [[Alistar Support]] : acheté dans 38% des parties (777), 59% de victoires
+- [[Braum Support]] : acheté dans 53% des parties (542), 55% de victoires
+- [[Rell Support]] : acheté dans 36% des parties (446), 60% de victoires
+- [[Lulu Support]] : acheté dans 14% des parties (440), 57% de victoires
+- [[Rakan Support]] : acheté dans 35% des parties (428), 57% de victoires
+- [[Renata Glasc Support]] : acheté dans 42% des parties (331), 54% de victoires
+- [[Blitzcrank Support]] : acheté dans 16% des parties (280), 59% de victoires
+- [[Yuumi Support]] : acheté dans 22% des parties (264), 54% de victoires
+- [[Taric Support]] : acheté dans 28% des parties (224), 58% de victoires
 
 ## Acheté en réaction à la compo adverse
 - [[Skarner Support]] si ≥ 2 tanks (11 parties)
-- [[Skarner Support]] si ≥ 3 AP (9 parties)
-- [[Poppy Support]] si ≥ 3 AD (66 parties)
-- [[Bard Support]] si ≥ 3 AD (95 parties)
+- [[Poppy Support]] si ≥ 3 AD (56 parties)
 - [[Gragas Support]] si ≥ 2 tanks (9 parties)

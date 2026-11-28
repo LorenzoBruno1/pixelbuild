@@ -108,13 +108,13 @@ Kai'Sa dashes near an enemy champion.
 - Valeurs : `RBaseValue` 100 / 150 / 200 · `RRange` 2000 / 2500 / 3000 · `RShieldDuration` 2 · `RTotalADRatio` 0.9 / 1.35 / 1.8 · `RAPRatio` 1.2
 
 ## Builds observés (haut niveau)
-Source : 7503 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 6097 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Kai'Sa ADC]] : 7309 parties · 50% de victoires · 1er objet [[Kraken Slayer]]
-- [[Kai'Sa Mid]] : 77 parties · 40% de victoires · 1er objet [[Statikk Shiv]]
-- [[Kai'Sa Top]] : 47 parties · 40% de victoires · 1er objet [[Kraken Slayer]]
-- [[Kai'Sa Jungle]] : 36 parties · 42% de victoires · 1er objet [[Kraken Slayer]]
-- [[Kai'Sa Support]] : 34 parties · 47% de victoires · 1er objet [[Luden's Echo]]
+- [[Kai'Sa ADC]] : 5949 parties · 50% de victoires · 1er objet [[Kraken Slayer]]
+- [[Kai'Sa Mid]] : 60 parties · 43% de victoires · 1er objet [[Statikk Shiv]]
+- [[Kai'Sa Top]] : 36 parties · 36% de victoires · 1er objet [[Kraken Slayer]]
+- [[Kai'Sa Jungle]] : 26 parties · 42% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
+- [[Kai'Sa Support]] : 26 parties · 54% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

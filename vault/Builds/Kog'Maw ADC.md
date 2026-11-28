@@ -2,59 +2,58 @@
 type: build
 champion: "Kog'Maw"
 role: ADC
-games: 801
-winrate: 0.529
+games: 645
+winrate: 0.526
 patch: "16.23"
 ---
 # Kog'Maw ADC
 
 Champion : [[Kog'Maw]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 
-**801 parties Maître+ · 53% de victoires · 2% des parties**
+**645 parties Maître+ · 53% de victoires · 2% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Guinsoo's Rageblade]] | 466 | 58% | 53% |
-| 1er objet : [[Dusk and Dawn]] | 159 | 20% | 47% |
-| 1er objet : [[Blade of The Ruined King]] | 82 | 10% | 55% |
-| Core : [[Guinsoo's Rageblade]] → [[Terminus]] → [[Navori Flickerblade]] | 148 | 18% | 55% |
-| Core : [[Dusk and Dawn]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 51 | 6% | 49% |
-| Core : [[Guinsoo's Rageblade]] → [[Runaan's Hurricane]] → [[Navori Flickerblade]] | 46 | 6% | 56% |
-| Bottes : [[Berserker's Greaves]] | 453 | 57% | 53% |
-| Bottes : [[Sorcerer's Shoes]] | 151 | 19% | 53% |
-| Bottes : [[Gluttonous Greaves]] | 120 | 15% | 61% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 264 | 33% | 56% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 245 | 31% | 46% |
-| Sorts : [[Flash]] + [[Barrier]] | 437 | 55% | 55% |
-| Sorts : [[Flash]] + [[Ghost]] | 194 | 24% | 50% |
-| Compétences : W>Q>E (WQEWWRWQWQRQQEER) | 656 | 82% | 53% |
-| Compétences : W>E>Q (EQWEERWWWWRQ) | 64 | 8% | 52% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Bloodline]] · [[Last Stand]] / [[Conditioning]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health Scaling | 376 | 47% | 52% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Scorch]] / [[Cut Down]] · [[Presence of Mind]] · Attack Speed, Adaptive Force, Health | 29 | 4% | 55% |
+| 1er objet : [[Guinsoo's Rageblade]] | 386 | 60% | 51% |
+| 1er objet : [[Dusk and Dawn]] | 122 | 19% | 50% |
+| 1er objet : [[Blade of The Ruined King]] | 60 | 9% | 53% |
+| Core : [[Guinsoo's Rageblade]] → [[Terminus]] → [[Navori Flickerblade]] | 116 | 18% | 51% |
+| Core : [[Guinsoo's Rageblade]] → [[Runaan's Hurricane]] → [[Navori Flickerblade]] | 39 | 6% | 51% |
+| Core : [[Dusk and Dawn]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 38 | 6% | 42% |
+| Bottes : [[Berserker's Greaves]] | 364 | 56% | 51% |
+| Bottes : [[Sorcerer's Shoes]] | 122 | 19% | 53% |
+| Bottes : [[Gluttonous Greaves]] | 99 | 15% | 58% |
+| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 226 | 35% | 57% |
+| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 178 | 28% | 43% |
+| Sorts : [[Flash]] + [[Barrier]] | 356 | 55% | 55% |
+| Sorts : [[Flash]] + [[Ghost]] | 156 | 24% | 47% |
+| Compétences : W>Q>E (WQEWWRWQWQRQQEERE) | 530 | 82% | 53% |
+| Compétences : W>E>Q (WEQWWRWEWEREEQQ) | 50 | 8% | 50% |
+| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Bloodline]] · [[Last Stand]] / [[Conditioning]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health Scaling | 305 | 47% | 52% |
+| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Bloodline]] · [[Last Stand]] / [[Conditioning]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health | 21 | 3% | 48% |
 
-**Objets les plus achetés** : [[Guinsoo's Rageblade]] 73% (54% V) · [[Terminus]] 44% (55% V) · [[Navori Flickerblade]] 41% (53% V) · [[Runaan's Hurricane]] 29% (60% V) · [[Blade of The Ruined King]] 26% (56% V) · [[Dusk and Dawn]] 24% (47% V) · [[Jak'Sho, The Protean]] 20% (58% V) · [[Shadowflame]] 19% (50% V) · [[Wit's End]] 14% (62% V) · [[Rabadon's Deathcap]] 11% (56% V) · [[Zhonya's Hourglass]] 5% (54% V) · [[Kraken Slayer]] 5% (62% V)
+**Objets les plus achetés** : [[Guinsoo's Rageblade]] 74% (52% V) · [[Terminus]] 45% (53% V) · [[Navori Flickerblade]] 42% (51% V) · [[Runaan's Hurricane]] 30% (59% V) · [[Blade of The Ruined King]] 25% (55% V) · [[Dusk and Dawn]] 24% (48% V) · [[Jak'Sho, The Protean]] 20% (57% V) · [[Shadowflame]] 19% (51% V) · [[Wit's End]] 14% (64% V) · [[Rabadon's Deathcap]] 10% (52% V) · [[Kraken Slayer]] 6% (61% V) · [[Zhonya's Hourglass]] 5% (48% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Wit's End]] si ≥ 3 AP ennemis : vs magic damage, 62 parties, 56% V, ×2.0 plus souvent
-- [[Blade of The Ruined King]] si ≥ 3 heavy CC ennemis : vs crowd control, 23 parties, 56% V, ×1.9 plus souvent
+- [[Wit's End]] si ≥ 3 AP ennemis : vs magic damage, 51 parties, 59% V, ×1.9 plus souvent
+- [[Blade of The Ruined King]] si ≥ 3 heavy CC ennemis : vs crowd control, 18 parties, 61% V, ×1.9 plus souvent
 
-**Face à (même poste)** : [[Kai'Sa]] 54% (82) · [[Jhin]] 57% (54) · [[Ezreal]] 43% (53) · [[Yunara]] 52% (46) · [[Miss Fortune]] 56% (43) · [[Caitlyn]] 56% (43) · [[Lucian]] 54% (41) · [[Jinx]] 68% (40) · [[Ashe]] 60% (30) · [[Smolder]] 37% (27)
+**Face à (même poste)** : [[Kai'Sa]] 49% (67) · [[Ezreal]] 46% (46) · [[Jhin]] 60% (40) · [[Lucian]] 53% (38) · [[Yunara]] 51% (37) · [[Miss Fortune]] 47% (34) · [[Caitlyn]] 59% (32) · [[Jinx]] 74% (31) · [[Ashe]] 58% (24) · [[Smolder]] 33% (24)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Kai'Sa]] : devant → [[Navori Flickerblade]] (7/26) · derrière → [[Navori Flickerblade]] (9/19)
-- vs [[Jhin]] : devant → [[Navori Flickerblade]] (8/17) · derrière → [[Shadowflame]] (3/11)
-- vs [[Ezreal]] : devant → [[Navori Flickerblade]] (4/13) · derrière → [[Navori Flickerblade]] (6/17)
-- vs [[Yunara]] : devant → [[Navori Flickerblade]] (8/17) · derrière → [[Navori Flickerblade]] (5/8)
-- vs [[Miss Fortune]] : devant → [[Runaan's Hurricane]] (5/11) · derrière → [[Guinsoo's Rageblade]] (6/16)
-- vs [[Caitlyn]] : devant → [[Navori Flickerblade]] (5/9) · derrière → [[Navori Flickerblade]] (8/16)
+- vs [[Kai'Sa]] : devant → [[Navori Flickerblade]] (5/18) · derrière → [[Navori Flickerblade]] (9/19)
+- vs [[Ezreal]] : devant → [[Shadowflame]] (3/11) · derrière → [[Navori Flickerblade]] (6/15)
+- vs [[Jhin]] : devant → [[Navori Flickerblade]] (6/13) · derrière → [[Shadowflame]] (3/8)
 - vs [[Lucian]] : devant → [[Navori Flickerblade]] (6/12) · derrière → [[Navori Flickerblade]] (4/11)
-- vs [[Jinx]] : devant → [[Navori Flickerblade]] (5/15) · derrière → [[Navori Flickerblade]] (4/8)
-- vs [[Ashe]] : devant → [[Runaan's Hurricane]] (3/8) · derrière → [[Navori Flickerblade]] (4/8)
-- vs [[Smolder]] : devant → [[Navori Flickerblade]] (3/5)
+- vs [[Yunara]] : devant → [[Navori Flickerblade]] (6/14) · derrière → [[Navori Flickerblade]] (3/6)
+- vs [[Miss Fortune]] : devant → [[Runaan's Hurricane]] (3/8) · derrière → [[Guinsoo's Rageblade]] (4/11)
+- vs [[Caitlyn]] : devant → [[Navori Flickerblade]] (4/7) · derrière → [[Navori Flickerblade]] (6/11)
+- vs [[Jinx]] : devant → [[Navori Flickerblade]] (5/14)
+- vs [[Ashe]] : devant → [[Runaan's Hurricane]] (3/5) · derrière → [[Navori Flickerblade]] (4/8)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 222 | [[Navori Flickerblade]] 35% · [[Shadowflame]] 16% | [[Terminus]] 32% · [[Runaan's Hurricane]] 17% |
-| À égalité | 306 | [[Navori Flickerblade]] 39% · [[Shadowflame]] 16% | [[Terminus]] 39% · [[Runaan's Hurricane]] 14% |
-| Derrière | 207 | [[Navori Flickerblade]] 34% · [[Shadowflame]] 18% | [[Terminus]] 37% · [[Runaan's Hurricane]] 15% |
+| Devant | 179 | [[Navori Flickerblade]] 34% · [[Runaan's Hurricane]] 15% | [[Terminus]] 31% · [[Runaan's Hurricane]] 15% |
+| À égalité | 245 | [[Navori Flickerblade]] 38% · [[Shadowflame]] 17% | [[Terminus]] 36% · [[Runaan's Hurricane]] 15% |
+| Derrière | 169 | [[Navori Flickerblade]] 36% · [[Guinsoo's Rageblade]] 16% | [[Terminus]] 38% · [[Runaan's Hurricane]] 12% |

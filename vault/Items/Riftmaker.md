@@ -23,22 +23,23 @@ Gain 2% of your bonus Health as Ability Power.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Mordekaiser Top]] : acheté dans 68% des parties (1206), 55% de victoires
-- [[Sylas Mid]] : acheté dans 45% des parties (1006), 49% de victoires
-- [[Sylas Jungle]] : acheté dans 60% des parties (977), 54% de victoires
-- [[Lillia Jungle]] : acheté dans 65% des parties (782), 53% de victoires
-- [[Diana Jungle]] : acheté dans 44% des parties (413), 54% de victoires
-- [[Gwen Top]] : acheté dans 49% des parties (400), 50% de victoires
-- [[Vladimir Mid]] : acheté dans 21% des parties (249), 53% de victoires
-- [[Jax Top]] : acheté dans 10% des parties (221), 58% de victoires
-- [[Sylas Top]] : acheté dans 56% des parties (216), 46% de victoires
-- [[Cho'Gath Jungle]] : acheté dans 12% des parties (208), 62% de victoires
-- [[Cho'Gath Top]] : acheté dans 19% des parties (183), 49% de victoires
-- [[Singed Top]] : acheté dans 16% des parties (145), 59% de victoires
+- [[Mordekaiser Top]] : acheté dans 68% des parties (969), 55% de victoires
+- [[Sylas Mid]] : acheté dans 45% des parties (805), 50% de victoires
+- [[Sylas Jungle]] : acheté dans 59% des parties (768), 55% de victoires
+- [[Lillia Jungle]] : acheté dans 64% des parties (606), 53% de victoires
+- [[Gwen Top]] : acheté dans 48% des parties (332), 50% de victoires
+- [[Diana Jungle]] : acheté dans 43% des parties (331), 53% de victoires
+- [[Jax Top]] : acheté dans 11% des parties (194), 58% de victoires
+- [[Sylas Top]] : acheté dans 57% des parties (184), 47% de victoires
+- [[Vladimir Mid]] : acheté dans 20% des parties (183), 55% de victoires
+- [[Cho'Gath Jungle]] : acheté dans 12% des parties (160), 67% de victoires
+- [[Cho'Gath Top]] : acheté dans 19% des parties (147), 49% de victoires
+- [[Singed Top]] : acheté dans 16% des parties (126), 60% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Zac Top]] si ≥ 3 AD (11 parties)
+- [[Vladimir Top]] si ≥ 3 AD (42 parties)
+- [[Cho'Gath Jungle]] si ≥ 3 heavy CC (13 parties)
 - [[Singed Mid]] si ≥ 2 assassins (8 parties)
-- [[Singed Mid]] si ≥ 3 AD (8 parties)
-- [[Varus Top]] si ≥ 3 AP (18 parties)
-- [[Gwen Jungle]] si ≥ 3 heavy CC (9 parties)
+- [[Varus Top]] si ≥ 3 AP (14 parties)
+- [[Mordekaiser Jungle]] si ≥ 2 healers (17 parties)
+- [[Gwen Jungle]] si ≥ 3 heavy CC (8 parties)

@@ -2,58 +2,58 @@
 type: build
 champion: "Talon"
 role: Jungle
-games: 1430
-winrate: 0.523
+games: 1184
+winrate: 0.524
 patch: "16.23"
 ---
 # Talon Jungle
 
 Champion : [[Talon]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
-**1430 parties Maître+ · 52% de victoires · 4% des parties**
+**1184 parties Maître+ · 52% de victoires · 4% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Umbral Glaive]] | 765 | 54% | 51% |
-| 1er objet : [[Hubris]] | 338 | 24% | 56% |
-| 1er objet : [[Voltaic Cyclosword]] | 154 | 11% | 51% |
-| Core : [[Umbral Glaive]] → [[Bastionbreaker]] → [[Voltaic Cyclosword]] | 206 | 14% | 55% |
-| Core : [[Umbral Glaive]] → [[Edge of Night]] → [[Voltaic Cyclosword]] | 110 | 8% | 52% |
-| Core : [[Umbral Glaive]] → [[Serpent's Fang]] → [[Voltaic Cyclosword]] | 68 | 5% | 54% |
-| Bottes : [[Boots of Swiftness]] | 544 | 38% | 58% |
-| Bottes : [[Ionian Boots of Lucidity]] | 417 | 29% | 50% |
-| Bottes : [[Mercury's Treads]] | 109 | 8% | 61% |
-| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 264 | 18% | 49% |
-| Départ : [[Gustwalker Hatchling]] | 249 | 17% | 57% |
-| Sorts : [[Flash]] + [[Smite]] | 1385 | 97% | 52% |
-| Sorts : [[Smite]] + [[Ignite]] | 44 | 3% | 57% |
-| Compétences : W>Q>E (WQEWWRWQWQRQQEEREE) | 1375 | 96% | 53% |
-| Compétences : Q>W>E (WQEQQRQWQWRWWEEREE) | 35 | 2% | 51% |
-| Runes : [[Fleet Footwork]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Adaptive Force, Adaptive Force, Health Scaling | 365 | 26% | 55% |
-| Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Cosmic Insight]] / [[Sudden Impact]] · [[Treasure Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 225 | 16% | 50% |
+| 1er objet : [[Umbral Glaive]] | 618 | 52% | 49% |
+| 1er objet : [[Hubris]] | 316 | 27% | 57% |
+| 1er objet : [[Voltaic Cyclosword]] | 129 | 11% | 55% |
+| Core : [[Umbral Glaive]] → [[Bastionbreaker]] → [[Voltaic Cyclosword]] | 163 | 14% | 53% |
+| Core : [[Umbral Glaive]] → [[Edge of Night]] → [[Voltaic Cyclosword]] | 92 | 8% | 49% |
+| Core : [[Umbral Glaive]] → [[Serpent's Fang]] → [[Voltaic Cyclosword]] | 61 | 5% | 51% |
+| Bottes : [[Boots of Swiftness]] | 450 | 38% | 57% |
+| Bottes : [[Ionian Boots of Lucidity]] | 343 | 29% | 51% |
+| Bottes : [[Mercury's Treads]] | 93 | 8% | 58% |
+| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 209 | 18% | 46% |
+| Départ : [[Gustwalker Hatchling]] | 208 | 18% | 56% |
+| Sorts : [[Flash]] + [[Smite]] | 1146 | 97% | 52% |
+| Sorts : [[Smite]] + [[Ignite]] | 38 | 3% | 60% |
+| Compétences : W>Q>E (WQEWWRWQWQRQQEEREE) | 1134 | 96% | 53% |
+| Compétences : Q>W>E (WQEQQRQWQWRWWEER) | 33 | 3% | 48% |
+| Runes : [[Fleet Footwork]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Adaptive Force, Adaptive Force, Health Scaling | 301 | 25% | 56% |
+| Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Cosmic Insight]] / [[Sudden Impact]] · [[Treasure Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 176 | 15% | 49% |
 
-**Objets les plus achetés** : [[Umbral Glaive]] 73% (52% V) · [[Voltaic Cyclosword]] 69% (54% V) · [[Edge of Night]] 36% (57% V) · [[Bastionbreaker]] 33% (55% V) · [[Lord Dominik's Regards]] 30% (57% V) · [[Hubris]] 25% (55% V) · [[Serpent's Fang]] 24% (55% V) · [[Youmuu's Ghostblade]] 20% (58% V) · [[Serylda's Grudge]] 13% (57% V) · [[Axiom Arc]] 11% (62% V) · [[Death's Dance]] 7% (67% V) · [[Guardian Angel]] 7% (61% V)
+**Objets les plus achetés** : [[Umbral Glaive]] 73% (52% V) · [[Voltaic Cyclosword]] 69% (54% V) · [[Edge of Night]] 37% (56% V) · [[Bastionbreaker]] 32% (56% V) · [[Lord Dominik's Regards]] 31% (57% V) · [[Hubris]] 28% (56% V) · [[Serpent's Fang]] 24% (56% V) · [[Youmuu's Ghostblade]] 18% (58% V) · [[Serylda's Grudge]] 13% (56% V) · [[Axiom Arc]] 10% (64% V) · [[Death's Dance]] 8% (64% V) · [[Guardian Angel]] 7% (61% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 15 parties, 80% V
+- [[Mercury's Treads]] si ≥ 3 heavy CC ennemis : vs crowd control, 12 parties, 75% V
 
-**Face à (même poste)** : [[Lee Sin]] 53% (79) · [[Qiyana]] 47% (62) · [[Kayn]] 48% (61) · [[Graves]] 46% (59) · [[Hecarim]] 46% (54) · [[Jarvan IV]] 66% (53) · [[Master Yi]] 62% (52) · [[Wukong]] 67% (45) · [[Kha'Zix]] 43% (42) · [[Viego]] 44% (41)
+**Face à (même poste)** : [[Lee Sin]] 49% (63) · [[Qiyana]] 48% (58) · [[Kayn]] 49% (49) · [[Graves]] 47% (47) · [[Master Yi]] 64% (45) · [[Hecarim]] 48% (44) · [[Kha'Zix]] 42% (40) · [[Jarvan IV]] 68% (40) · [[Viego]] 47% (32) · [[Rengar]] 45% (31)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Lee Sin]] : devant → [[Voltaic Cyclosword]] (11/21) · derrière → [[Voltaic Cyclosword]] (5/16)
-- vs [[Qiyana]] : devant → [[Voltaic Cyclosword]] (10/18) · derrière → [[Voltaic Cyclosword]] (8/19)
-- vs [[Kayn]] : devant → [[Voltaic Cyclosword]] (15/22)
-- vs [[Graves]] : devant → [[Bastionbreaker]] (8/20) · derrière → [[Bastionbreaker]] (3/9)
-- vs [[Hecarim]] : devant → [[Bastionbreaker]] (3/8) · derrière → [[Voltaic Cyclosword]] (5/14)
-- vs [[Jarvan IV]] : devant → [[Voltaic Cyclosword]] (10/18) · derrière → [[Voltaic Cyclosword]] (3/7)
-- vs [[Master Yi]] : devant → [[Umbral Glaive]] (5/14) · derrière → [[Voltaic Cyclosword]] (5/10)
-- vs [[Wukong]] : devant → [[Umbral Glaive]] (6/16)
-- vs [[Kha'Zix]] : derrière → [[Voltaic Cyclosword]] (5/8)
-- vs [[Viego]] : devant → [[Voltaic Cyclosword]] (7/14)
+- vs [[Lee Sin]] : devant → [[Voltaic Cyclosword]] (10/18) · derrière → [[Eclipse]] (4/12)
+- vs [[Qiyana]] : devant → [[Voltaic Cyclosword]] (8/15) · derrière → [[Voltaic Cyclosword]] (8/18)
+- vs [[Kayn]] : devant → [[Voltaic Cyclosword]] (15/19)
+- vs [[Graves]] : devant → [[Umbral Glaive]] (6/16) · derrière → [[Bastionbreaker]] (3/7)
+- vs [[Master Yi]] : devant → [[Umbral Glaive]] (4/11) · derrière → [[Voltaic Cyclosword]] (3/6)
+- vs [[Hecarim]] : devant → [[Bastionbreaker]] (3/6) · derrière → [[Voltaic Cyclosword]] (5/13)
+- vs [[Kha'Zix]] : derrière → [[Voltaic Cyclosword]] (5/7)
+- vs [[Jarvan IV]] : devant → [[Voltaic Cyclosword]] (8/16) · derrière → [[Umbral Glaive]] (3/5)
+- vs [[Viego]] : devant → [[Voltaic Cyclosword]] (6/11)
+- vs [[Rengar]] : devant → [[Voltaic Cyclosword]] (5/10)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 455 | [[Voltaic Cyclosword]] 46% · [[Umbral Glaive]] 19% | [[Edge of Night]] 20% · [[Bastionbreaker]] 18% |
-| À égalité | 666 | [[Voltaic Cyclosword]] 44% · [[Bastionbreaker]] 18% | [[Edge of Night]] 25% · [[Voltaic Cyclosword]] 17% |
-| Derrière | 231 | [[Voltaic Cyclosword]] 45% · [[Bastionbreaker]] 20% | [[Edge of Night]] 27% · [[Lord Dominik's Regards]] 14% |
+| Devant | 368 | [[Voltaic Cyclosword]] 47% · [[Umbral Glaive]] 20% | [[Edge of Night]] 20% · [[Bastionbreaker]] 18% |
+| À égalité | 552 | [[Voltaic Cyclosword]] 45% · [[Umbral Glaive]] 20% | [[Edge of Night]] 26% · [[Voltaic Cyclosword]] 16% |
+| Derrière | 200 | [[Voltaic Cyclosword]] 46% · [[Umbral Glaive]] 19% | [[Edge of Night]] 26% · [[Lord Dominik's Regards]] 15% |

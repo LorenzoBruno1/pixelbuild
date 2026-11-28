@@ -100,13 +100,13 @@ If the target is Ablaze, they are briefly Slowed by {{ slowamount }}%.{{ spellmo
 - Valeurs : `BaseDamage` 100 / 175 / 250 · `SlowAmount` 30 / 45 / 60 · `SlowDuration` 0.25 · `APRatio` 0.3
 
 ## Builds observés (haut niveau)
-Source : 1794 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1435 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Brand Support]] : 1021 parties · 52% de victoires · 1er objet [[Rylai's Crystal Scepter]]
-- [[Brand Mid]] : 375 parties · 56% de victoires · 1er objet [[Blackfire Torch]]
-- [[Brand Top]] : 178 parties · 52% de victoires · 1er objet [[Rylai's Crystal Scepter]]
-- [[Brand ADC]] : 125 parties · 54% de victoires · 1er objet [[Blackfire Torch]]
-- [[Brand Jungle]] : 95 parties · 47% de victoires · 1er objet [[Liandry's Torment]]
+- [[Brand Support]] : 807 parties · 54% de victoires · 1er objet [[Rylai's Crystal Scepter]]
+- [[Brand Mid]] : 312 parties · 56% de victoires · 1er objet [[Blackfire Torch]]
+- [[Brand Top]] : 152 parties · 52% de victoires · 1er objet [[Rylai's Crystal Scepter]]
+- [[Brand ADC]] : 90 parties · 56% de victoires · 1er objet [[Blackfire Torch]]
+- [[Brand Jungle]] : 74 parties · 43% de victoires · 1er objet [[Liandry's Torment]]
 
 ## Conseils
 **Avec :**

@@ -96,9 +96,9 @@ Takedowns on recently damaged enemies refreshes the duration of the hunt.{{ spel
 - Valeurs : `HuntAttackSpeed` 0.05 / 0.06 / 0.07 · `MaxMS` 0.2 / 0.25 / 0.3 · `MinMS` 0.3 / 0.35 / 0.4 · `MaxMSDuration` 2 / 3 / 4 · `UltDuration` 8 / 10 / 12 · `AuraRange` 1000 · `BuffExtension` 8 / 10 / 12 · `DamagedMarkerDuration` 3 · `AttackCooldownRefund` 0.5
 
 ## Builds observés (haut niveau)
-Source : 1529 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1212 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Sivir ADC]] : 1529 parties · 50% de victoires · 1er objet [[Yun Tal Wildarrows]]
+- [[Sivir ADC]] : 1212 parties · 50% de victoires · 1er objet [[Yun Tal Wildarrows]]
 
 ## Conseils
 **Avec :**

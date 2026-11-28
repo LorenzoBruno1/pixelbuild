@@ -22,19 +22,19 @@ Your Life Steal applies to this damage.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Fiora Top]] : acheté dans 96% des parties (1330), 52% de victoires
-- [[Camille Top]] : acheté dans 72% des parties (932), 51% de victoires
-- [[Tryndamere Top]] : acheté dans 58% des parties (622), 51% de victoires
-- [[Trundle Top]] : acheté dans 61% des parties (448), 52% de victoires
-- [[Olaf Top]] : acheté dans 19% des parties (219), 58% de victoires
-- [[Tryndamere Mid]] : acheté dans 67% des parties (87), 48% de victoires
-- [[Trundle Jungle]] : acheté dans 15% des parties (64), 66% de victoires
-- [[Tryndamere Jungle]] : acheté dans 24% des parties (53), 40% de victoires
-- [[Rengar Top]] : acheté dans 65% des parties (53), 60% de victoires
-- [[Warwick Jungle]] : acheté dans 5% des parties (49), 57% de victoires
-- [[Zaahen Top]] : acheté dans 4% des parties (37), 65% de victoires
-- [[Riven Top]] : acheté dans 4% des parties (34), 59% de victoires
+- [[Fiora Top]] : acheté dans 96% des parties (1095), 52% de victoires
+- [[Camille Top]] : acheté dans 72% des parties (770), 51% de victoires
+- [[Tryndamere Top]] : acheté dans 58% des parties (509), 52% de victoires
+- [[Trundle Top]] : acheté dans 61% des parties (359), 51% de victoires
+- [[Olaf Top]] : acheté dans 18% des parties (185), 60% de victoires
+- [[Tryndamere Mid]] : acheté dans 67% des parties (69), 49% de victoires
+- [[Trundle Jungle]] : acheté dans 16% des parties (51), 67% de victoires
+- [[Rengar Top]] : acheté dans 66% des parties (44), 59% de victoires
+- [[Tryndamere Jungle]] : acheté dans 22% des parties (41), 44% de victoires
+- [[Warwick Jungle]] : acheté dans 4% des parties (36), 56% de victoires
+- [[Zaahen Top]] : acheté dans 4% des parties (33), 67% de victoires
+- [[Riven Top]] : acheté dans 4% des parties (29), 62% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Olaf ADC]] si ≥ 3 AD (8 parties)
+- [[Tryndamere Jungle]] si ≥ 2 tanks (23 parties)
 - [[Olaf ADC]] si ≥ 2 assassins (8 parties)

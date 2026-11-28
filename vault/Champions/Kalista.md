@@ -100,11 +100,11 @@ Kalista teleports the Oathsworn ally to herself. They gain the ability to dash t
 - Valeurs : `KnockupDuration` 1 / 1.5 / 2
 
 ## Builds observés (haut niveau)
-Source : 1965 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1536 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Kalista ADC]] : 1744 parties · 49% de victoires · 1er objet [[Statikk Shiv]]
-- [[Kalista Top]] : 168 parties · 53% de victoires · 1er objet [[Statikk Shiv]]
-- [[Kalista Mid]] : 53 parties · 62% de victoires · 1er objet [[Statikk Shiv]]
+- [[Kalista ADC]] : 1358 parties · 49% de victoires · 1er objet [[Statikk Shiv]]
+- [[Kalista Top]] : 138 parties · 53% de victoires · 1er objet [[Statikk Shiv]]
+- [[Kalista Mid]] : 40 parties · 60% de victoires · 1er objet [[Statikk Shiv]]
 
 ## Conseils
 **Avec :**

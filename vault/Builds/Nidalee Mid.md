@@ -2,41 +2,40 @@
 type: build
 champion: "Nidalee"
 role: Mid
-games: 21
-winrate: 0.571
+games: 13
+winrate: 0.538
 patch: "16.23"
 ---
 # Nidalee Mid
 
 Champion : [[Nidalee]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**21 parties Maître+ · 57% de victoires · 0% des parties** ⚠️ petit échantillon
+**13 parties Maître+ · 54% de victoires · 0% des parties** ⚠️ petit échantillon
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Lich Bane]] | 13 | 62% | 62% |
-| 1er objet : [[Blackfire Torch]] | 3 | 14% | 33% |
-| 1er objet : [[Luden's Echo]] | 2 | 10% | 50% |
-| Core : [[Lich Bane]] → [[Shurelya's Battlesong]] → [[Stormsurge]] | 1 | 5% | 100% |
-| Core : [[Lich Bane]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 1 | 5% | 100% |
-| Core : [[Lich Bane]] → [[Stormsurge]] → [[Luden's Echo]] | 1 | 5% | 100% |
-| Bottes : [[Sorcerer's Shoes]] | 15 | 71% | 67% |
-| Bottes : [[Ionian Boots of Lucidity]] | 2 | 10% | 50% |
-| Bottes : [[Gluttonous Greaves]] | 2 | 10% | 50% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 8 | 38% | 50% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] + [[Stealth Ward]] | 4 | 19% | 100% |
-| Sorts : [[Flash]] + [[Ignite]] | 19 | 90% | 63% |
-| Sorts : [[Exhaust]] + [[Flash]] | 1 | 5% | 0% |
-| Compétences : E>Q>W (WEQEEREQEQRQ) | 12 | 57% | 58% |
-| Compétences : Q>E>W (QWEQQRQEQWREEEWR) | 5 | 24% | 40% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Second Wind]] · [[Revitalize]] · Attack Speed, Adaptive Force, Health Scaling | 5 | 24% | 100% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Transcendence]] · [[Waterwalking]] · Attack Speed, Adaptive Force, Health Scaling | 1 | 5% | 0% |
+| 1er objet : [[Lich Bane]] | 10 | 77% | 60% |
+| 1er objet : [[Luden's Echo]] | 2 | 15% | 50% |
+| 1er objet : [[Blackfire Torch]] | 1 | 8% | 0% |
+| Core : [[Lich Bane]] → [[Shurelya's Battlesong]] → [[Stormsurge]] | 1 | 8% | 100% |
+| Core : [[Lich Bane]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 1 | 8% | 100% |
+| Core : [[Lich Bane]] → [[Zhonya's Hourglass]] → [[Luden's Echo]] | 1 | 8% | 0% |
+| Bottes : [[Sorcerer's Shoes]] | 9 | 69% | 67% |
+| Bottes : [[Ionian Boots of Lucidity]] | 1 | 8% | 100% |
+| Bottes : [[Gluttonous Greaves]] | 1 | 8% | 0% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 6 | 46% | 50% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 3 | 23% | 33% |
+| Sorts : [[Flash]] + [[Ignite]] | 13 | 100% | 54% |
+| Compétences : E>Q>W (WEQEEREQEQRQQWWR) | 7 | 54% | 57% |
+| Compétences : Q>E>W (EQWQQRQEQEREEWW) | 4 | 31% | 50% |
+| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Sixth Sense]] · [[Treasure Hunter]] / [[Second Wind]] · [[Revitalize]] · Attack Speed, Adaptive Force, Health Scaling | 2 | 15% | 100% |
+| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Second Wind]] · [[Revitalize]] · Attack Speed, Adaptive Force, Health Scaling | 1 | 8% | 100% |
 
-**Objets les plus achetés** : [[Lich Bane]] 67% (57% V) · [[Stormsurge]] 29% (83% V) · [[Shadowflame]] 29% (67% V) · [[Luden's Echo]] 24% (40% V) · [[Shurelya's Battlesong]] 14% (100% V) · [[Blackfire Torch]] 14% (33% V) · [[Hextech Gunblade]] 10% (100% V) · [[Hextech Rocketbelt]] 5% (0% V) · [[Rabadon's Deathcap]] 5% (100% V) · [[Trinity Force]] 5% (100% V) · [[Dusk and Dawn]] 5% (100% V) · [[Nashor's Tooth]] 5% (100% V)
+**Objets les plus achetés** : [[Lich Bane]] 85% (55% V) · [[Stormsurge]] 31% (100% V) · [[Shadowflame]] 31% (50% V) · [[Luden's Echo]] 23% (33% V) · [[Shurelya's Battlesong]] 15% (100% V) · [[Rabadon's Deathcap]] 8% (100% V) · [[Zhonya's Hourglass]] 8% (0% V) · [[Liandry's Torment]] 8% (100% V) · [[Hextech Gunblade]] 8% (100% V) · [[Blackfire Torch]] 8% (0% V)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 5 | [[Luden's Echo]] 20% · [[Hextech Gunblade]] 20% | [[Shadowflame]] 67% · [[Stormsurge]] 33% |
-| À égalité | 5 | [[Stormsurge]] 60% · [[Shadowflame]] 20% | [[Shurelya's Battlesong]] 50% · [[Zhonya's Hourglass]] 50% |
-| Derrière | 7 | [[Shadowflame]] 29% · [[Luden's Echo]] 14% | [[Rabadon's Deathcap]] 100% |
+| Devant | 2 | [[Shurelya's Battlesong]] 50% · [[Stormsurge]] 50% | [[Shadowflame]] 100% |
+| À égalité | 4 | [[Stormsurge]] 50% · [[Shadowflame]] 25% | [[Shurelya's Battlesong]] 50% · [[Zhonya's Hourglass]] 50% |
+| Derrière | 5 | [[Shadowflame]] 40% · [[Lich Bane]] 20% | [[Rabadon's Deathcap]] 100% |

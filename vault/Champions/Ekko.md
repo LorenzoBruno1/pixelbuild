@@ -95,13 +95,13 @@ Ekko shatters his timeline, becoming untargetable and rewinding to a more favora
 - Valeurs : `Damage` 200 / 350 / 500 · `FlatHeal` 100 / 150 / 200 · `AoERadius` 375 · `PercentHealAmpPerPercentMissingHealth` 3
 
 ## Builds observés (haut niveau)
-Source : 2915 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2377 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Ekko Mid]] : 1434 parties · 52% de victoires · 1er objet [[Dusk and Dawn]]
-- [[Ekko Jungle]] : 1276 parties · 53% de victoires · 1er objet [[Dusk and Dawn]]
-- [[Ekko Top]] : 100 parties · 42% de victoires · 1er objet [[Dusk and Dawn]]
-- [[Ekko ADC]] : 58 parties · 50% de victoires · 1er objet [[Dusk and Dawn]]
-- [[Ekko Support]] : 47 parties · 36% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Ekko Mid]] : 1200 parties · 52% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Ekko Jungle]] : 1007 parties · 52% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Ekko Top]] : 85 parties · 41% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Ekko ADC]] : 48 parties · 52% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Ekko Support]] : 37 parties · 38% de victoires · 1er objet [[Dusk and Dawn]]
 
 ## Conseils
 **Avec :**

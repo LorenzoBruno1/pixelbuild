@@ -118,13 +118,13 @@ If Naafiri scores a Takedown within {{ takedownwindow }} seconds she reveals nea
 - Valeurs : `BaseDamage` 125 / 200 / 275 · `DashSpeed` 1800 · `SlowDuration` 0.25 · `SlowPercent` -0.99 · `PackmateModifier` 0.1 · `FailCastCDRefund` 0.5 · `ShredDuration` 3 · `TakedownWindow` 7 · `RecastWindow` 12 · `ShieldDuration` 3 · `ShieldSize` 100 / 150 / 200 · `VisionDuration` 4 · `VisionPulseDuration` 1 · `VisionRadius` 2100 · `WRefreshOnCast` 1.75
 
 ## Builds observés (haut niveau)
-Source : 1870 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1617 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Naafiri Jungle]] : 1456 parties · 51% de victoires · 1er objet [[Voltaic Cyclosword]]
-- [[Naafiri Mid]] : 282 parties · 46% de victoires · 1er objet [[Voltaic Cyclosword]]
-- [[Naafiri Top]] : 101 parties · 52% de victoires · 1er objet [[Eclipse]]
-- [[Naafiri Support]] : 18 parties · 28% de victoires · 1er objet [[Voltaic Cyclosword]] ⚠️ petit échantillon
-- [[Naafiri ADC]] : 13 parties · 54% de victoires · 1er objet [[Voltaic Cyclosword]] ⚠️ petit échantillon
+- [[Naafiri Jungle]] : 1281 parties · 51% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Naafiri Mid]] : 228 parties · 47% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Naafiri Top]] : 82 parties · 48% de victoires · 1er objet [[Eclipse]]
+- [[Naafiri Support]] : 16 parties · 31% de victoires · 1er objet [[Voltaic Cyclosword]] ⚠️ petit échantillon
+- [[Naafiri ADC]] : 10 parties · 50% de victoires · 1er objet [[Voltaic Cyclosword]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

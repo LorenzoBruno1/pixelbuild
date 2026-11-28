@@ -98,12 +98,12 @@ If Mordekaiser kills that enemy in the Death Realm he consumes their soul, keepi
 - Valeurs : `SpiritRealmDuration` 7 · `StatStealPercentScalar` 0.1 · `ZoneRadius` 1200 · `GhostAPRatio` 0.6
 
 ## Builds observés (haut niveau)
-Source : 1957 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1570 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Mordekaiser Top]] : 1776 parties · 53% de victoires · 1er objet [[Rylai's Crystal Scepter]]
-- [[Mordekaiser Jungle]] : 100 parties · 50% de victoires · 1er objet [[Rylai's Crystal Scepter]]
-- [[Mordekaiser Mid]] : 69 parties · 48% de victoires · 1er objet [[Rylai's Crystal Scepter]]
-- [[Mordekaiser Support]] : 12 parties · 17% de victoires · 1er objet [[Rylai's Crystal Scepter]] ⚠️ petit échantillon
+- [[Mordekaiser Top]] : 1423 parties · 53% de victoires · 1er objet [[Rylai's Crystal Scepter]]
+- [[Mordekaiser Jungle]] : 80 parties · 49% de victoires · 1er objet [[Rylai's Crystal Scepter]]
+- [[Mordekaiser Mid]] : 56 parties · 46% de victoires · 1er objet [[Rylai's Crystal Scepter]]
+- [[Mordekaiser Support]] : 11 parties · 9% de victoires · 1er objet [[Rylai's Crystal Scepter]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

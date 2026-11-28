@@ -96,13 +96,12 @@ Kayle makes an ally invulnerable and calls upon former Aspects of Justice to pur
 - Valeurs : `Damage` 200 / 300 / 400 · `InvulnDuration` 2.5 · `AoERadius` 675 / 675 / 775
 
 ## Builds observés (haut niveau)
-Source : 1182 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1000 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Kayle Top]] : 792 parties · 54% de victoires · 1er objet [[Nashor's Tooth]]
-- [[Kayle Mid]] : 257 parties · 56% de victoires · 1er objet [[Nashor's Tooth]]
-- [[Kayle Support]] : 109 parties · 52% de victoires · 1er objet [[Ardent Censer]]
-- [[Kayle Jungle]] : 14 parties · 64% de victoires · 1er objet [[Nashor's Tooth]] ⚠️ petit échantillon
-- [[Kayle ADC]] : 10 parties · 80% de victoires · 1er objet [[Nashor's Tooth]] ⚠️ petit échantillon
+- [[Kayle Top]] : 667 parties · 54% de victoires · 1er objet [[Nashor's Tooth]]
+- [[Kayle Mid]] : 214 parties · 57% de victoires · 1er objet [[Nashor's Tooth]]
+- [[Kayle Support]] : 107 parties · 51% de victoires · 1er objet [[Ardent Censer]]
+- [[Kayle Jungle]] : 12 parties · 58% de victoires · 1er objet [[Nashor's Tooth]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

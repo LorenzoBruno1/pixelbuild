@@ -102,9 +102,9 @@ When an enemy champion dies inside the X, Pyke can Recast this Ability for free 
 - Valeurs : `RRecastDuration` 20 · `ReducedDamage` 0.5 · `DamageCap` 0.5
 
 ## Builds observés (haut niveau)
-Source : 1741 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1381 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Pyke Support]] : 1741 parties · 50% de victoires · 1er objet [[Umbral Glaive]]
+- [[Pyke Support]] : 1381 parties · 51% de victoires · 1er objet [[Umbral Glaive]]
 
 ## Conseils
 **Avec :**

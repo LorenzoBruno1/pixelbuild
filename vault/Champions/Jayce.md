@@ -98,13 +98,13 @@ Cannon Stance: Transforms the Mercury Cannon into the Mercury Hammer gaining new
 - Valeurs : `RangedFormRangeIncrease` 375 · `ShredDuration` 5 · `ADRatio` 0.3
 
 ## Builds observés (haut niveau)
-Source : 3733 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 3115 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Jayce Top]] : 2322 parties · 48% de victoires · 1er objet [[Youmuu's Ghostblade]]
-- [[Jayce Jungle]] : 1098 parties · 46% de victoires · 1er objet [[Voltaic Cyclosword]]
-- [[Jayce Mid]] : 280 parties · 49% de victoires · 1er objet [[Youmuu's Ghostblade]]
-- [[Jayce Support]] : 21 parties · 48% de victoires · 1er objet [[Youmuu's Ghostblade]] ⚠️ petit échantillon
-- [[Jayce ADC]] : 12 parties · 67% de victoires · 1er objet [[Youmuu's Ghostblade]] ⚠️ petit échantillon
+- [[Jayce Top]] : 1890 parties · 48% de victoires · 1er objet [[Youmuu's Ghostblade]]
+- [[Jayce Jungle]] : 975 parties · 45% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Jayce Mid]] : 223 parties · 46% de victoires · 1er objet [[Youmuu's Ghostblade]]
+- [[Jayce Support]] : 16 parties · 50% de victoires · 1er objet [[Youmuu's Ghostblade]] ⚠️ petit échantillon
+- [[Jayce ADC]] : 11 parties · 73% de victoires · 1er objet [[Youmuu's Ghostblade]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

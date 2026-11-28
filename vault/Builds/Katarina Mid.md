@@ -2,7 +2,7 @@
 type: build
 champion: "Katarina"
 role: Mid
-games: 1668
+games: 1352
 winrate: 0.49
 patch: "16.23"
 ---
@@ -10,50 +10,51 @@ patch: "16.23"
 
 Champion : [[Katarina]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**1668 parties Maître+ · 49% de victoires · 5% des parties**
+**1352 parties Maître+ · 49% de victoires · 5% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Lich Bane]] | 892 | 54% | 50% |
-| 1er objet : [[Kraken Slayer]] | 411 | 25% | 49% |
-| 1er objet : [[Hextech Gunblade]] | 232 | 14% | 48% |
-| Core : [[Lich Bane]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 332 | 20% | 53% |
-| Core : [[Lich Bane]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 122 | 7% | 60% |
-| Core : [[Kraken Slayer]] → [[Blade of The Ruined King]] → [[Terminus]] | 106 | 6% | 55% |
-| Bottes : [[Sorcerer's Shoes]] | 1017 | 61% | 50% |
-| Bottes : [[Mercury's Treads]] | 293 | 18% | 50% |
-| Bottes : [[Gluttonous Greaves]] | 154 | 9% | 53% |
-| Départ : [[Dark Seal]] + [[Refillable Potion]] | 336 | 20% | 50% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 313 | 19% | 52% |
-| Sorts : [[Flash]] + [[Ignite]] | 1538 | 92% | 49% |
-| Sorts : [[Flash]] + [[Teleport]] | 64 | 4% | 50% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWR) | 1469 | 88% | 49% |
-| Compétences : E>Q>W (QEWQQREEEERQQWWRWW) | 182 | 11% | 49% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Coup de Grace]] · [[Triumph]] · Adaptive Force, Adaptive Force, Health Scaling | 474 | 28% | 50% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Relentless Hunter]] · [[Sudden Impact]] · Adaptive Force, Adaptive Force, Health Scaling | 206 | 12% | 48% |
+| 1er objet : [[Lich Bane]] | 722 | 53% | 51% |
+| 1er objet : [[Kraken Slayer]] | 331 | 24% | 48% |
+| 1er objet : [[Hextech Gunblade]] | 200 | 15% | 48% |
+| Core : [[Lich Bane]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 267 | 20% | 53% |
+| Core : [[Lich Bane]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 98 | 7% | 62% |
+| Core : [[Kraken Slayer]] → [[Blade of The Ruined King]] → [[Terminus]] | 84 | 6% | 56% |
+| Bottes : [[Sorcerer's Shoes]] | 820 | 61% | 50% |
+| Bottes : [[Mercury's Treads]] | 244 | 18% | 50% |
+| Bottes : [[Gluttonous Greaves]] | 126 | 9% | 52% |
+| Départ : [[Dark Seal]] + [[Refillable Potion]] | 281 | 21% | 49% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] | 252 | 19% | 52% |
+| Sorts : [[Flash]] + [[Ignite]] | 1241 | 92% | 49% |
+| Sorts : [[Flash]] + [[Teleport]] | 55 | 4% | 47% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWWRW) | 1192 | 88% | 49% |
+| Compétences : E>Q>W (QEWQQREEEERQQWWRW) | 148 | 11% | 49% |
+| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Coup de Grace]] · [[Triumph]] · Adaptive Force, Adaptive Force, Health Scaling | 381 | 28% | 50% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Relentless Hunter]] · [[Sudden Impact]] · Adaptive Force, Adaptive Force, Health Scaling | 177 | 13% | 46% |
 
-**Objets les plus achetés** : [[Lich Bane]] 58% (51% V) · [[Shadowflame]] 57% (52% V) · [[Zhonya's Hourglass]] 31% (52% V) · [[Kraken Slayer]] 27% (49% V) · [[Terminus]] 19% (54% V) · [[Rabadon's Deathcap]] 19% (52% V) · [[Hextech Gunblade]] 16% (48% V) · [[Blade of The Ruined King]] 13% (46% V) · [[Death's Dance]] 9% (57% V) · [[Nashor's Tooth]] 8% (52% V) · [[Void Staff]] 7% (54% V) · [[Stormsurge]] 2% (45% V)
+**Objets les plus achetés** : [[Lich Bane]] 58% (52% V) · [[Shadowflame]] 57% (52% V) · [[Zhonya's Hourglass]] 31% (51% V) · [[Kraken Slayer]] 27% (48% V) · [[Rabadon's Deathcap]] 19% (53% V) · [[Terminus]] 19% (55% V) · [[Hextech Gunblade]] 16% (48% V) · [[Blade of The Ruined King]] 13% (42% V) · [[Death's Dance]] 9% (60% V) · [[Nashor's Tooth]] 7% (52% V) · [[Void Staff]] 6% (51% V) · [[Stormsurge]] 3% (51% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 165 parties, 53% V
+- [[Terminus]] si ≥ 2 healers ennemis : Anti-heal, 100 parties, 46% V, ×1.5 plus souvent
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 138 parties, 51% V
 
-**Face à (même poste)** : [[Ahri]] 48% (73) · [[Yasuo]] 47% (70) · [[Yone]] 54% (65) · [[Zed]] 51% (65) · [[Syndra]] 56% (61) · [[Akali]] 45% (60) · [[LeBlanc]] 56% (59) · [[Galio]] 56% (57) · [[Lissandra]] 38% (55) · [[Locke]] 58% (55)
+**Face à (même poste)** : [[Ahri]] 49% (61) · [[Zed]] 47% (55) · [[Yasuo]] 48% (54) · [[Yone]] 57% (51) · [[Syndra]] 55% (49) · [[Galio]] 50% (48) · [[Akali]] 45% (47) · [[Locke]] 59% (46) · [[Fizz]] 42% (43) · [[LeBlanc]] 60% (42)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Ahri]] : devant → [[Shadowflame]] (13/25) · derrière → [[Shadowflame]] (13/19)
-- vs [[Yasuo]] : devant → [[Shadowflame]] (9/17) · derrière → [[Shadowflame]] (20/28)
-- vs [[Yone]] : devant → [[Shadowflame]] (11/20) · derrière → [[Shadowflame]] (6/17)
-- vs [[Zed]] : devant → [[Shadowflame]] (10/14) · derrière → [[Shadowflame]] (8/22)
-- vs [[Syndra]] : devant → [[Shadowflame]] (16/23) · derrière → [[Shadowflame]] (4/8)
-- vs [[Akali]] : devant → [[Shadowflame]] (10/14) · derrière → [[Shadowflame]] (10/21)
-- vs [[LeBlanc]] : devant → [[Shadowflame]] (14/21) · derrière → [[Shadowflame]] (10/13)
-- vs [[Galio]] : devant → [[Shadowflame]] (7/19)
-- vs [[Lissandra]] : devant → [[Shadowflame]] (12/16) · derrière → [[Blade of The Ruined King]] (3/12)
-- vs [[Locke]] : devant → [[Shadowflame]] (9/11) · derrière → [[Shadowflame]] (10/17)
+- vs [[Ahri]] : devant → [[Shadowflame]] (10/19) · derrière → [[Shadowflame]] (13/18)
+- vs [[Zed]] : devant → [[Shadowflame]] (8/10) · derrière → [[Shadowflame]] (7/20)
+- vs [[Yasuo]] : devant → [[Shadowflame]] (8/15) · derrière → [[Shadowflame]] (15/20)
+- vs [[Yone]] : devant → [[Shadowflame]] (10/17) · derrière → [[Shadowflame]] (6/16)
+- vs [[Syndra]] : devant → [[Shadowflame]] (12/18) · derrière → [[Shadowflame]] (4/7)
+- vs [[Galio]] : devant → [[Terminus]] (5/15)
+- vs [[Akali]] : devant → [[Shadowflame]] (8/11) · derrière → [[Shadowflame]] (7/16)
+- vs [[Locke]] : devant → [[Shadowflame]] (8/10) · derrière → [[Shadowflame]] (9/15)
+- vs [[Fizz]] : derrière → [[Shadowflame]] (7/12)
+- vs [[LeBlanc]] : devant → [[Shadowflame]] (11/17) · derrière → [[Shadowflame]] (5/7)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 482 | [[Shadowflame]] 59% · [[Terminus]] 13% | [[Zhonya's Hourglass]] 37% · [[Rabadon's Deathcap]] 17% |
-| À égalité | 535 | [[Shadowflame]] 58% · [[Terminus]] 12% | [[Zhonya's Hourglass]] 39% · [[Rabadon's Deathcap]] 13% |
-| Derrière | 446 | [[Shadowflame]] 53% · [[Terminus]] 13% | [[Zhonya's Hourglass]] 38% · [[Terminus]] 12% |
+| Devant | 393 | [[Shadowflame]] 60% · [[Terminus]] 12% | [[Zhonya's Hourglass]] 36% · [[Rabadon's Deathcap]] 17% |
+| À égalité | 428 | [[Shadowflame]] 56% · [[Terminus]] 13% | [[Zhonya's Hourglass]] 40% · [[Terminus]] 14% |
+| Derrière | 360 | [[Shadowflame]] 53% · [[Terminus]] 13% | [[Zhonya's Hourglass]] 40% · [[Terminus]] 12% |

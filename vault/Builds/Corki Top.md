@@ -2,54 +2,53 @@
 type: build
 champion: "Corki"
 role: Top
-games: 152
-winrate: 0.421
+games: 129
+winrate: 0.411
 patch: "16.23"
 ---
 # Corki Top
 
 Champion : [[Corki]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**152 parties Maître+ · 42% de victoires · 0% des parties**
+**129 parties Maître+ · 41% de victoires · 0% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Trinity Force]] | 56 | 37% | 45% |
-| 1er objet : [[Essence Reaver]] | 53 | 35% | 42% |
-| 1er objet : [[Eclipse]] | 31 | 20% | 36% |
-| Core : [[Essence Reaver]] → [[Infinity Edge]] → [[The Collector]] | 13 | 9% | 46% |
-| Core : [[Essence Reaver]] → [[Black Cleaver]] → [[The Collector]] | 6 | 4% | 50% |
-| Core : [[Trinity Force]] → [[Manamune]] → [[The Collector]] | 6 | 4% | 67% |
-| Bottes : [[Plated Steelcaps]] | 72 | 47% | 36% |
-| Bottes : [[Boots of Swiftness]] | 19 | 12% | 37% |
-| Bottes : [[Mercury's Treads]] | 18 | 12% | 61% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 63 | 41% | 43% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 34 | 22% | 29% |
-| Sorts : [[Flash]] + [[Ignite]] | 96 | 63% | 44% |
-| Sorts : [[Exhaust]] + [[Flash]] | 32 | 21% | 44% |
-| Compétences : W>E>Q (WEQWWRWEWEREEQQRQ) | 57 | 38% | 46% |
-| Compétences : Q>E>W (QWEQQRQEQEREEWWRWW) | 45 | 30% | 47% |
-| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Scorch]] / [[Cut Down]] · [[Presence of Mind]] · Adaptive Force, Adaptive Force, Health | 45 | 30% | 38% |
-| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Scorch]] / [[Presence of Mind]] · [[Cut Down]] · Adaptive Force, Adaptive Force, Health | 16 | 10% | 50% |
+| 1er objet : [[Trinity Force]] | 47 | 36% | 45% |
+| 1er objet : [[Essence Reaver]] | 46 | 36% | 44% |
+| 1er objet : [[Eclipse]] | 28 | 22% | 32% |
+| Core : [[Essence Reaver]] → [[Infinity Edge]] → [[The Collector]] | 11 | 8% | 55% |
+| Core : [[Essence Reaver]] → [[Black Cleaver]] → [[The Collector]] | 6 | 5% | 50% |
+| Core : [[Trinity Force]] → [[Manamune]] → [[The Collector]] | 6 | 5% | 67% |
+| Bottes : [[Plated Steelcaps]] | 64 | 50% | 38% |
+| Bottes : [[Mercury's Treads]] | 15 | 12% | 60% |
+| Bottes : [[Boots of Swiftness]] | 15 | 12% | 33% |
+| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 53 | 41% | 45% |
+| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 28 | 22% | 21% |
+| Sorts : [[Flash]] + [[Ignite]] | 80 | 62% | 45% |
+| Sorts : [[Exhaust]] + [[Flash]] | 28 | 22% | 36% |
+| Compétences : W>E>Q (WEQWWRWEWEREEQQRQQ) | 50 | 39% | 48% |
+| Compétences : Q>E>W (QWEQQRQEQEREEWWRW) | 34 | 26% | 44% |
+| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Scorch]] / [[Cut Down]] · [[Presence of Mind]] · Adaptive Force, Adaptive Force, Health | 38 | 30% | 34% |
+| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Scorch]] / [[Presence of Mind]] · [[Cut Down]] · Adaptive Force, Adaptive Force, Health | 14 | 11% | 50% |
 
-**Objets les plus achetés** : [[Trinity Force]] 39% (44% V) · [[The Collector]] 39% (44% V) · [[Essence Reaver]] 36% (41% V) · [[Black Cleaver]] 30% (52% V) · [[Infinity Edge]] 30% (49% V) · [[Manamune]] 24% (44% V) · [[Eclipse]] 21% (34% V) · [[Immortal Shieldbow]] 15% (52% V) · [[Lord Dominik's Regards]] 10% (33% V) · [[Mortal Reminder]] 4% (17% V) · [[Hexoptics C44]] 3% (40% V) · [[Spear of Shojin]] 3% (50% V)
+**Objets les plus achetés** : [[The Collector]] 40% (49% V) · [[Trinity Force]] 37% (44% V) · [[Essence Reaver]] 36% (43% V) · [[Black Cleaver]] 32% (49% V) · [[Infinity Edge]] 32% (51% V) · [[Manamune]] 26% (41% V) · [[Eclipse]] 22% (31% V) · [[Immortal Shieldbow]] 16% (55% V) · [[Lord Dominik's Regards]] 11% (36% V) · [[Hexoptics C44]] 4% (40% V) · [[Mortal Reminder]] 4% (20% V) · [[Spear of Shojin]] 3% (50% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Infinity Edge]] si ≥ 3 AP ennemis : vs magic damage, 22 parties, 46% V, ×1.7 plus souvent
-- [[Immortal Shieldbow]] si ≥ 3 AP ennemis : vs magic damage, 11 parties, 55% V, ×1.6 plus souvent
-- [[Manamune]] si ≥ 2 assassins ennemis : vs burst, 21 parties, 48% V, ×1.6 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 14 parties, 57% V
-- [[Gluttonous Greaves]] si ≥ 3 AD ennemis : vs physical damage, 10 parties, 50% V
-- [[Boots of Swiftness]] si ≥ 3 AP ennemis : vs magic damage, 11 parties, 36% V
+- [[Infinity Edge]] si ≥ 3 AP ennemis : vs magic damage, 20 parties, 50% V, ×1.7 plus souvent
+- [[Manamune]] si ≥ 2 assassins ennemis : vs burst, 19 parties, 42% V, ×1.7 plus souvent
+- [[Black Cleaver]] si ≥ 2 tanks ennemis : vs tanks, 23 parties, 52% V, ×1.6 plus souvent
+- [[Trinity Force]] si ≥ 2 assassins ennemis : vs burst, 26 parties, 42% V, ×1.6 plus souvent, **acheté en 1er**
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 11 parties, 55% V
+- [[Boots of Swiftness]] si ≥ 3 AP ennemis : vs magic damage, 9 parties, 33% V
+- [[Mercury's Treads]] si ≥ 2 tanks ennemis : vs tanks, 9 parties, 67% V
 
-**Face à (même poste)** : [[Jayce]] 50% (8) · [[Gangplank]] 43% (7) · [[Yone]] 29% (7) · [[Singed]] 86% (7) · [[Malphite]] 57% (7) · [[Zaahen]] 67% (6) · [[Irelia]] 67% (6) · [[Camille]] 40% (5) · [[Tryndamere]] 40% (5) · [[Gnar]] 0% (5)
+**Face à (même poste)** : [[Jayce]] 50% (8) · [[Gangplank]] 43% (7) · [[Singed]] 86% (7) · [[Malphite]] 57% (7) · [[Yone]] 17% (6) · [[Zaahen]] 60% (5) · [[Tryndamere]] 40% (5) · [[Gnar]] 0% (5)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 49 | [[Black Cleaver]] 33% · [[The Collector]] 33% | [[Infinity Edge]] 36% · [[Lord Dominik's Regards]] 13% |
-| À égalité | 38 | [[Black Cleaver]] 34% · [[Manamune]] 32% | [[The Collector]] 47% · [[Infinity Edge]] 20% |
-| Derrière | 39 | [[Manamune]] 31% · [[Black Cleaver]] 23% | [[Infinity Edge]] 32% · [[The Collector]] 21% |
-- [[Manamune]] en 2e objet : 18% quand devant, 31% quand derrière → plutôt **derrière**
-- [[The Collector]] en 2e objet : 33% quand devant, 20% quand derrière → plutôt **devant**
-- [[The Collector]] en 3e objet : 10% quand devant, 21% quand derrière → plutôt **derrière**
+| Devant | 41 | [[Black Cleaver]] 34% · [[The Collector]] 29% | [[Infinity Edge]] 34% · [[The Collector]] 11% |
+| À égalité | 36 | [[Black Cleaver]] 33% · [[Manamune]] 33% | [[The Collector]] 48% · [[Infinity Edge]] 22% |
+| Derrière | 33 | [[Manamune]] 30% · [[Black Cleaver]] 24% | [[Infinity Edge]] 28% · [[The Collector]] 22% |
+- [[The Collector]] en 3e objet : 11% quand devant, 22% quand derrière → plutôt **derrière**

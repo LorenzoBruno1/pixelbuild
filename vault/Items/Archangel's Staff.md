@@ -24,20 +24,20 @@ Transforms into Seraph's Embrace at 360 max Mana.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Kassadin Mid]] : acheté dans 82% des parties (852), 53% de victoires
-- [[Ryze Mid]] : acheté dans 90% des parties (763), 47% de victoires
-- [[Veigar Mid]] : acheté dans 38% des parties (517), 54% de victoires
-- [[Cassiopeia Mid]] : acheté dans 56% des parties (375), 48% de victoires
-- [[Anivia Mid]] : acheté dans 36% des parties (235), 47% de victoires
-- [[Ryze Top]] : acheté dans 89% des parties (183), 52% de victoires
-- [[Sona Support]] : acheté dans 14% des parties (182), 57% de victoires
-- [[Gragas Top]] : acheté dans 20% des parties (181), 52% de victoires
-- [[Taliyah Mid]] : acheté dans 21% des parties (177), 56% de victoires
-- [[Cassiopeia Top]] : acheté dans 57% des parties (133), 44% de victoires
-- [[Malzahar Mid]] : acheté dans 7% des parties (121), 62% de victoires
-- [[Ziggs ADC]] : acheté dans 17% des parties (118), 52% de victoires
+- [[Kassadin Mid]] : acheté dans 81% des parties (688), 54% de victoires
+- [[Ryze Mid]] : acheté dans 90% des parties (585), 48% de victoires
+- [[Veigar Mid]] : acheté dans 37% des parties (403), 54% de victoires
+- [[Cassiopeia Mid]] : acheté dans 55% des parties (300), 48% de victoires
+- [[Anivia Mid]] : acheté dans 35% des parties (185), 46% de victoires
+- [[Sona Support]] : acheté dans 14% des parties (159), 57% de victoires
+- [[Ryze Top]] : acheté dans 87% des parties (143), 52% de victoires
+- [[Taliyah Mid]] : acheté dans 20% des parties (142), 59% de victoires
+- [[Gragas Top]] : acheté dans 20% des parties (140), 51% de victoires
+- [[Cassiopeia Top]] : acheté dans 53% des parties (102), 45% de victoires
+- [[Veigar ADC]] : acheté dans 37% des parties (97), 57% de victoires
+- [[Ziggs ADC]] : acheté dans 17% des parties (96), 50% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Aurelion Sol Mid]] si ≥ 3 heavy CC (8 parties)
-- [[Anivia ADC]] si ≥ 2 healers (10 parties)
-- [[Anivia ADC]] si ≥ 2 assassins (14 parties)
+- [[Anivia ADC]] si ≥ 2 assassins (13 parties)
+- [[Anivia ADC]] si ≥ 2 healers (9 parties)
+- [[Ziggs Mid]] si ≥ 2 tanks (25 parties)

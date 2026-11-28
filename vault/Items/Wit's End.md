@@ -20,30 +20,29 @@ Attacks deal bonus magic damage On-Hit.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Irelia Top]] : acheté dans 40% des parties (584), 54% de victoires
-- [[Master Yi Jungle]] : acheté dans 16% des parties (421), 54% de victoires
-- [[Irelia Mid]] : acheté dans 37% des parties (333), 50% de victoires
-- [[Gnar Top]] : acheté dans 24% des parties (299), 55% de victoires
-- [[Jax Top]] : acheté dans 11% des parties (244), 55% de victoires
-- [[Kalista ADC]] : acheté dans 12% des parties (213), 56% de victoires
-- [[Yone Mid]] : acheté dans 7% des parties (192), 45% de victoires
-- [[Yasuo Mid]] : acheté dans 5% des parties (167), 53% de victoires
-- [[Bel'Veth Jungle]] : acheté dans 15% des parties (157), 65% de victoires
-- [[Yone Top]] : acheté dans 5% des parties (137), 58% de victoires
-- [[Kog'Maw ADC]] : acheté dans 14% des parties (110), 62% de victoires
-- [[Jax Jungle]] : acheté dans 16% des parties (73), 51% de victoires
+- [[Irelia Top]] : acheté dans 41% des parties (466), 55% de victoires
+- [[Master Yi Jungle]] : acheté dans 16% des parties (332), 55% de victoires
+- [[Irelia Mid]] : acheté dans 37% des parties (269), 51% de victoires
+- [[Gnar Top]] : acheté dans 24% des parties (257), 53% de victoires
+- [[Jax Top]] : acheté dans 12% des parties (210), 54% de victoires
+- [[Kalista ADC]] : acheté dans 12% des parties (170), 59% de victoires
+- [[Yone Mid]] : acheté dans 7% des parties (146), 44% de victoires
+- [[Yasuo Mid]] : acheté dans 5% des parties (131), 52% de victoires
+- [[Bel'Veth Jungle]] : acheté dans 14% des parties (123), 67% de victoires
+- [[Yone Top]] : acheté dans 5% des parties (104), 60% de victoires
+- [[Kog'Maw ADC]] : acheté dans 14% des parties (92), 64% de victoires
+- [[Jax Jungle]] : acheté dans 17% des parties (63), 48% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Kog'Maw ADC]] si ≥ 3 AP (62 parties)
-- [[Kalista ADC]] si ≥ 3 AP (105 parties)
-- [[Kalista Top]] si ≥ 3 AP (11 parties)
-- [[Master Yi Jungle]] si ≥ 3 AP (220 parties)
-- [[Master Yi Jungle]] si ≥ 3 heavy CC (42 parties)
-- [[Jax Top]] si ≥ 3 AP (129 parties)
-- [[Jax Jungle]] si ≥ 3 AP (34 parties)
-- [[Vayne Top]] si ≥ 3 AP (36 parties)
-- [[Gnar Top]] si ≥ 3 AP (181 parties)
-- [[Irelia Top]] si ≥ 3 AP (316 parties)
-- [[Irelia Mid]] si ≥ 3 AP (170 parties)
-- [[Bel'Veth Jungle]] si ≥ 3 AP (79 parties)
-- [[Bel'Veth Jungle]] si ≥ 3 heavy CC (15 parties)
+- [[Kog'Maw ADC]] si ≥ 3 AP (51 parties)
+- [[Kalista Top]] si ≥ 3 AP (9 parties)
+- [[Master Yi Jungle]] si ≥ 3 AP (169 parties)
+- [[Master Yi Jungle]] si ≥ 3 heavy CC (29 parties)
+- [[Jax Top]] si ≥ 3 AP (114 parties)
+- [[Jax Jungle]] si ≥ 3 AP (30 parties)
+- [[Gnar Top]] si ≥ 3 AP (155 parties)
+- [[Irelia Mid]] si ≥ 3 AP (137 parties)
+- [[Irelia Mid]] si ≥ 3 heavy CC (23 parties)
+- [[Irelia Top]] si ≥ 3 AP (259 parties)
+- [[Bel'Veth Jungle]] si ≥ 3 AP (60 parties)
+- [[Bel'Veth Jungle]] si ≥ 3 heavy CC (11 parties)

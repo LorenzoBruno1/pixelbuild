@@ -2,59 +2,53 @@
 type: build
 champion: "Mel"
 role: Mid
-games: 768
-winrate: 0.448
+games: 591
+winrate: 0.452
 patch: "16.23"
 ---
 # Mel Mid
 
 Champion : [[Mel]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**768 parties Maître+ · 45% de victoires · 2% des parties**
+**591 parties Maître+ · 45% de victoires · 2% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Luden's Echo]] | 494 | 64% | 45% |
-| 1er objet : [[Blackfire Torch]] | 215 | 28% | 45% |
-| 1er objet : [[Archangel's Staff]] | 30 | 4% | 47% |
-| Core : [[Luden's Echo]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 131 | 17% | 49% |
-| Core : [[Luden's Echo]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 65 | 8% | 46% |
-| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 40 | 5% | 40% |
-| Bottes : [[Sorcerer's Shoes]] | 541 | 70% | 48% |
-| Bottes : [[Ionian Boots of Lucidity]] | 131 | 17% | 39% |
-| Bottes : [[Mercury's Treads]] | 51 | 7% | 35% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 357 | 46% | 46% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 339 | 44% | 44% |
-| Sorts : [[Flash]] + [[Teleport]] | 567 | 74% | 45% |
-| Sorts : [[Flash]] + [[Ignite]] | 99 | 13% | 41% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 725 | 94% | 45% |
-| Compétences : Q>W>E (QEWQQRQEQWRWWWEREE) | 20 | 3% | 45% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Coup de Grace]] · [[Presence of Mind]] · Ability Haste, Adaptive Force, Health Scaling | 307 | 40% | 44% |
-| Runes : [[Dark Harvest]] · [[Cheap Shot]] · [[Sixth Sense]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Scorch]] · Adaptive Force, Adaptive Force, Health | 113 | 15% | 41% |
+| 1er objet : [[Luden's Echo]] | 370 | 63% | 45% |
+| 1er objet : [[Blackfire Torch]] | 176 | 30% | 46% |
+| 1er objet : [[Archangel's Staff]] | 26 | 4% | 50% |
+| Core : [[Luden's Echo]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 97 | 16% | 52% |
+| Core : [[Luden's Echo]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 42 | 7% | 48% |
+| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 30 | 5% | 47% |
+| Bottes : [[Sorcerer's Shoes]] | 411 | 70% | 48% |
+| Bottes : [[Ionian Boots of Lucidity]] | 117 | 20% | 40% |
+| Bottes : [[Mercury's Treads]] | 31 | 5% | 39% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 294 | 50% | 47% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 245 | 42% | 44% |
+| Sorts : [[Flash]] + [[Teleport]] | 444 | 75% | 44% |
+| Sorts : [[Flash]] + [[Ignite]] | 64 | 11% | 42% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWWRWW) | 557 | 94% | 45% |
+| Compétences : E>Q>W (EQWEQRQEQEREQWWRW) | 16 | 3% | 56% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Coup de Grace]] · [[Presence of Mind]] · Ability Haste, Adaptive Force, Health Scaling | 230 | 39% | 45% |
+| Runes : [[Dark Harvest]] · [[Cheap Shot]] · [[Sixth Sense]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Scorch]] · Adaptive Force, Adaptive Force, Health | 88 | 15% | 41% |
 
-**Objets les plus achetés** : [[Shadowflame]] 68% (46% V) · [[Luden's Echo]] 68% (45% V) · [[Zhonya's Hourglass]] 38% (47% V) · [[Blackfire Torch]] 32% (46% V) · [[Rabadon's Deathcap]] 28% (53% V) · [[Liandry's Torment]] 13% (46% V) · [[Stormsurge]] 11% (48% V) · [[Void Staff]] 8% (40% V) · [[Archangel's Staff]] 7% (49% V) · [[Cosmic Drive]] 6% (55% V) · [[Banshee's Veil]] 5% (49% V) · [[Hextech Rocketbelt]] 5% (53% V)
+**Objets les plus achetés** : [[Shadowflame]] 66% (47% V) · [[Luden's Echo]] 66% (45% V) · [[Zhonya's Hourglass]] 36% (48% V) · [[Blackfire Torch]] 33% (46% V) · [[Rabadon's Deathcap]] 27% (53% V) · [[Liandry's Torment]] 14% (49% V) · [[Stormsurge]] 11% (48% V) · [[Archangel's Staff]] 8% (48% V) · [[Void Staff]] 8% (39% V) · [[Cosmic Drive]] 7% (52% V) · [[Horizon Focus]] 5% (50% V) · [[Banshee's Veil]] 5% (59% V)
 
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Void Staff]] si ≥ 3 heavy CC ennemis : vs crowd control, 8 parties, 50% V, ×2.1 plus souvent
-- [[Liandry's Torment]] si ≥ 3 heavy CC ennemis : vs crowd control, 11 parties, 27% V, ×1.7 plus souvent
-
-**Face à (même poste)** : [[Ahri]] 43% (56) · [[Yasuo]] 38% (37) · [[Yone]] 45% (31) · [[Malzahar]] 29% (31) · [[Zed]] 55% (29) · [[Locke]] 41% (27) · [[Veigar]] 52% (25) · [[Akali]] 48% (25) · [[Fizz]] 33% (24) · [[Syndra]] 54% (24)
+**Face à (même poste)** : [[Ahri]] 39% (44) · [[Yasuo]] 32% (28) · [[Zed]] 56% (25) · [[Malzahar]] 30% (23) · [[Syndra]] 57% (21) · [[Locke]] 43% (21) · [[Veigar]] 50% (20) · [[Twisted Fate]] 37% (19) · [[Yone]] 53% (19) · [[Akali]] 44% (18)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Ahri]] : devant → [[Shadowflame]] (15/24) · derrière → [[Shadowflame]] (5/7)
-- vs [[Yasuo]] : devant → [[Shadowflame]] (3/7) · derrière → [[Shadowflame]] (10/12)
-- vs [[Yone]] : devant → [[Shadowflame]] (10/15) · derrière → [[Shadowflame]] (4/7)
-- vs [[Malzahar]] : devant → [[Shadowflame]] (7/8) · derrière → [[Shadowflame]] (4/6)
-- vs [[Zed]] : devant → [[Shadowflame]] (6/8) · derrière → [[Shadowflame]] (5/8)
-- vs [[Locke]] : devant → [[Shadowflame]] (5/6)
-- vs [[Veigar]] : devant → [[Shadowflame]] (6/9) · derrière → [[Shadowflame]] (5/8)
-- vs [[Akali]] : devant → [[Shadowflame]] (4/5)
-- vs [[Fizz]] : derrière → [[Shadowflame]] (5/11)
+- vs [[Ahri]] : devant → [[Shadowflame]] (12/18) · derrière → [[Shadowflame]] (3/5)
+- vs [[Yasuo]] : derrière → [[Shadowflame]] (8/10)
+- vs [[Zed]] : devant → [[Shadowflame]] (5/6) · derrière → [[Shadowflame]] (5/8)
+- vs [[Malzahar]] : devant → [[Shadowflame]] (5/6) · derrière → [[Shadowflame]] (4/6)
 - vs [[Syndra]] : devant → [[Shadowflame]] (4/9)
+- vs [[Veigar]] : devant → [[Shadowflame]] (6/7) · derrière → [[Shadowflame]] (3/5)
+- vs [[Twisted Fate]] : devant → [[Shadowflame]] (8/9)
+- vs [[Yone]] : devant → [[Shadowflame]] (6/11)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 285 | [[Shadowflame]] 62% · [[Zhonya's Hourglass]] 8% | [[Zhonya's Hourglass]] 35% · [[Rabadon's Deathcap]] 24% |
-| À égalité | 251 | [[Shadowflame]] 63% · [[Zhonya's Hourglass]] 6% | [[Zhonya's Hourglass]] 33% · [[Shadowflame]] 20% |
-| Derrière | 154 | [[Shadowflame]] 56% · [[Zhonya's Hourglass]] 12% | [[Zhonya's Hourglass]] 38% · [[Rabadon's Deathcap]] 16% |
+| Devant | 218 | [[Shadowflame]] 58% · [[Zhonya's Hourglass]] 9% | [[Zhonya's Hourglass]] 33% · [[Rabadon's Deathcap]] 22% |
+| À égalité | 203 | [[Shadowflame]] 62% · [[Zhonya's Hourglass]] 6% | [[Zhonya's Hourglass]] 30% · [[Shadowflame]] 20% |
+| Derrière | 116 | [[Shadowflame]] 55% · [[Zhonya's Hourglass]] 11% | [[Zhonya's Hourglass]] 33% · [[Rabadon's Deathcap]] 16% |

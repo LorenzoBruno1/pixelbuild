@@ -119,12 +119,12 @@ Upgraded: The storm moves {{ augmentboost*100 }}% faster. If a champion that the
 - Valeurs : `InitialBurstBaseDamage` 100 / 175 / 250 · `SubsequentBurstBaseDamage` 65 / 105 / 145 · `StormDuration` 6.5 · `TickCadence` 1 · `MaxTicks` 6 · `MaxStormSpeed` 275 · `MinStormSpeed` 200 · `MinDistance` 300 · `MaxDistance` 1000 · `AugmentBoost` 0.25 · `StormRadius` 325 · `EnhancedSizeMult` 0.4 · `EnhancedSlow` 40 · `EnhancedSlowDuration` 2 · `MaxGrowths` 6 · `SubsequentBurstAPRaio` 0.35 · `InitialBurstAPRatio` 0.6 · `Tooltip_DurationExtension` 3
 
 ## Builds observés (haut niveau)
-Source : 2922 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2414 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Viktor Mid]] : 2350 parties · 51% de victoires · 1er objet [[Blackfire Torch]]
-- [[Viktor ADC]] : 452 parties · 49% de victoires · 1er objet [[Blackfire Torch]]
-- [[Viktor Top]] : 100 parties · 52% de victoires · 1er objet [[Blackfire Torch]]
-- [[Viktor Support]] : 20 parties · 30% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
+- [[Viktor Mid]] : 1969 parties · 51% de victoires · 1er objet [[Blackfire Torch]]
+- [[Viktor ADC]] : 347 parties · 51% de victoires · 1er objet [[Blackfire Torch]]
+- [[Viktor Top]] : 84 parties · 52% de victoires · 1er objet [[Blackfire Torch]]
+- [[Viktor Support]] : 14 parties · 36% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

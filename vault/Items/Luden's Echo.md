@@ -20,29 +20,31 @@ Damaging Abilities fire 6 Echoes that deal bonus magic damage to the target and 
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Lux Support]] : acheté dans 70% des parties (1955), 48% de victoires
-- [[LeBlanc Mid]] : acheté dans 85% des parties (1545), 51% de victoires
-- [[Syndra Mid]] : acheté dans 50% des parties (1244), 48% de victoires
-- [[Xerath Mid]] : acheté dans 81% des parties (1059), 53% de victoires
-- [[Xerath Support]] : acheté dans 91% des parties (992), 50% de victoires
-- [[Lux Mid]] : acheté dans 64% des parties (984), 54% de victoires
-- [[Vex Mid]] : acheté dans 80% des parties (833), 52% de victoires
-- [[Veigar Mid]] : acheté dans 59% des parties (791), 50% de victoires
-- [[Zoe Mid]] : acheté dans 84% des parties (781), 52% de victoires
-- [[Orianna Mid]] : acheté dans 47% des parties (683), 46% de victoires
-- [[Vel'Koz Support]] : acheté dans 66% des parties (558), 50% de victoires
-- [[Mel Mid]] : acheté dans 68% des parties (520), 45% de victoires
+- [[Lux Support]] : acheté dans 70% des parties (1555), 49% de victoires
+- [[LeBlanc Mid]] : acheté dans 85% des parties (1219), 50% de victoires
+- [[Syndra Mid]] : acheté dans 50% des parties (1016), 47% de victoires
+- [[Xerath Mid]] : acheté dans 81% des parties (887), 52% de victoires
+- [[Xerath Support]] : acheté dans 92% des parties (799), 49% de victoires
+- [[Lux Mid]] : acheté dans 64% des parties (775), 55% de victoires
+- [[Vex Mid]] : acheté dans 80% des parties (660), 53% de victoires
+- [[Zoe Mid]] : acheté dans 85% des parties (652), 52% de victoires
+- [[Veigar Mid]] : acheté dans 58% des parties (629), 50% de victoires
+- [[Orianna Mid]] : acheté dans 46% des parties (555), 46% de victoires
+- [[Vel'Koz Support]] : acheté dans 65% des parties (452), 51% de victoires
+- [[Ziggs ADC]] : acheté dans 71% des parties (408), 47% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Kog'Maw Support]] si ≥ 2 assassins (12 parties)
+- [[Hwei Support]] si ≥ 3 AD (15 parties)
+- [[Kog'Maw Support]] si ≥ 2 assassins (9 parties)
 - [[Vel'Koz Top]] si ≥ 2 healers (9 parties)
-- [[Syndra Support]] si ≥ 3 AD (21 parties)
-- [[Seraphine Mid]] si ≥ 3 AP (10 parties)
-- [[Veigar Top]] si ≥ 2 tanks (13 parties)
-- [[Zoe Support]] si ≥ 3 heavy CC (12 parties)
-- [[Zoe Top]] si ≥ 3 AP (22 parties)
-- [[Gragas Support]] si ≥ 2 tanks (8 parties)
-- [[Fizz Support]] si ≥ 2 tanks (17 parties)
-- [[Fizz Support]] si ≥ 2 healers (10 parties)
-- [[Miss Fortune Support]] si ≥ 3 AD (16 parties)
-- [[Kai'Sa Top]] si ≥ 3 AP (9 parties)
+- [[Annie Support]] si ≥ 3 AD (9 parties)
+- [[Syndra Support]] si ≥ 3 AD (15 parties)
+- [[Seraphine Mid]] si ≥ 3 AP (9 parties)
+- [[Veigar Top]] si ≥ 2 tanks (11 parties)
+- [[Veigar Top]] si ≥ 3 AP (12 parties)
+- [[Zoe Support]] si ≥ 3 heavy CC (9 parties)
+- [[Zoe Top]] si ≥ 3 AP (17 parties)
+- [[Fizz Support]] si ≥ 2 tanks (15 parties)
+- [[Fizz Support]] si ≥ 2 healers (8 parties)
+- [[Fizz Support]] si ≥ 3 AP (11 parties)
+- [[Miss Fortune Support]] si ≥ 3 AD (14 parties)

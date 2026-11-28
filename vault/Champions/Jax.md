@@ -98,12 +98,12 @@ Active: Jax slams his lantern down, dealing {{ swingdamagetotal }} magic damage 
 - Valeurs : `Duration` 8 · `PassiveBaseDamage` 75 / 130 / 185 · `PassiveFallOffTime` 2.5 · `BaseResists` 45 / 60 / 75 · `ResistsPerExtraTarget` 20 / 25 / 30 · `MRMult` 0.6 · `SwingDamageBase` 100 / 175 / 250 · `AoESize` 375 · `StructureMod` 0.5
 
 ## Builds observés (haut niveau)
-Source : 2740 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2243 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Jax Top]] : 2188 parties · 51% de victoires · 1er objet [[Trinity Force]]
-- [[Jax Jungle]] : 458 parties · 52% de victoires · 1er objet [[Trinity Force]]
-- [[Jax Mid]] : 54 parties · 48% de victoires · 1er objet [[Trinity Force]]
-- [[Jax Support]] : 40 parties · 60% de victoires · 1er objet [[Trinity Force]]
+- [[Jax Top]] : 1800 parties · 51% de victoires · 1er objet [[Trinity Force]]
+- [[Jax Jungle]] : 363 parties · 50% de victoires · 1er objet [[Trinity Force]]
+- [[Jax Mid]] : 46 parties · 48% de victoires · 1er objet [[Trinity Force]]
+- [[Jax Support]] : 34 parties · 56% de victoires · 1er objet [[Dusk and Dawn]]
 
 ## Conseils
 **Avec :**

@@ -95,12 +95,11 @@ Orianna commands her Ball to unleash a shockwave, dealing magic damage and launc
 - Valeurs : `Damage` 225 / 350 / 475 · `AoERadius` 415 · `StunDuration` 0.75
 
 ## Builds observés (haut niveau)
-Source : 1510 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1246 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Orianna Mid]] : 1465 parties · 46% de victoires · 1er objet [[Luden's Echo]]
-- [[Orianna Top]] : 20 parties · 60% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
-- [[Orianna Support]] : 14 parties · 50% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
-- [[Orianna ADC]] : 11 parties · 55% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
+- [[Orianna Mid]] : 1218 parties · 46% de victoires · 1er objet [[Luden's Echo]]
+- [[Orianna Top]] : 18 parties · 56% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
+- [[Orianna Support]] : 10 parties · 40% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

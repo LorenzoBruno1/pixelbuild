@@ -2,46 +2,41 @@
 type: build
 champion: "Karma"
 role: Mid
-games: 52
-winrate: 0.442
+games: 41
+winrate: 0.463
 patch: "16.23"
 ---
 # Karma Mid
 
 Champion : [[Karma]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**52 parties Maître+ · 44% de victoires · 0% des parties**
+**41 parties Maître+ · 46% de victoires · 0% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Malignance]] | 44 | 85% | 46% |
-| 1er objet : [[Luden's Echo]] | 3 | 6% | 33% |
-| 1er objet : [[Blackfire Torch]] | 2 | 4% | 50% |
-| Core : [[Malignance]] → [[Zhonya's Hourglass]] → [[Horizon Focus]] | 3 | 6% | 100% |
-| Core : [[Malignance]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 2 | 4% | 50% |
+| 1er objet : [[Malignance]] | 35 | 85% | 46% |
+| 1er objet : [[Luden's Echo]] | 3 | 7% | 33% |
+| 1er objet : [[Blackfire Torch]] | 1 | 2% | 100% |
+| Core : [[Malignance]] → [[Zhonya's Hourglass]] → [[Horizon Focus]] | 2 | 5% | 100% |
 | Core : [[Luden's Echo]] → [[Shadowflame]] → [[Stormsurge]] | 1 | 2% | 100% |
-| Bottes : [[Ionian Boots of Lucidity]] | 22 | 42% | 41% |
-| Bottes : [[Sorcerer's Shoes]] | 20 | 38% | 50% |
-| Bottes : [[Mercury's Treads]] | 4 | 8% | 75% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 21 | 40% | 43% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 21 | 40% | 52% |
-| Sorts : [[Flash]] + [[Teleport]] | 29 | 56% | 52% |
-| Sorts : [[Flash]] + [[Ignite]] | 12 | 23% | 33% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWR) | 44 | 85% | 43% |
-| Compétences : Q>W>E (QWEQQRQWQWR) | 8 | 15% | 50% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Scorch]] / [[Sixth Sense]] · [[Ultimate Hunter]] · Ability Haste, Adaptive Force, Health | 10 | 19% | 60% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Adaptive Force, Adaptive Force, Health Scaling | 5 | 10% | 20% |
+| Core : [[Malignance]] → [[Liandry's Torment]] → [[Luden's Echo]] | 1 | 2% | 100% |
+| Bottes : [[Sorcerer's Shoes]] | 18 | 44% | 56% |
+| Bottes : [[Ionian Boots of Lucidity]] | 16 | 39% | 31% |
+| Bottes : [[Boots of Swiftness]] | 3 | 7% | 33% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 16 | 39% | 50% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 16 | 39% | 50% |
+| Sorts : [[Flash]] + [[Teleport]] | 25 | 61% | 48% |
+| Sorts : [[Flash]] + [[Ignite]] | 8 | 20% | 50% |
+| Compétences : Q>E>W (QEWQQRQEQEREEW) | 37 | 90% | 46% |
+| Compétences : Q>W>E (QWEQQRQWQWR) | 4 | 10% | 50% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Absolute Focus]] · [[Scorch]] / [[Sixth Sense]] · [[Ultimate Hunter]] · Ability Haste, Adaptive Force, Health | 8 | 20% | 62% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Adaptive Force, Adaptive Force, Health Scaling | 5 | 12% | 20% |
 
-**Objets les plus achetés** : [[Malignance]] 88% (44% V) · [[Horizon Focus]] 25% (54% V) · [[Shadowflame]] 21% (55% V) · [[Luden's Echo]] 15% (25% V) · [[Cosmic Drive]] 12% (50% V) · [[Liandry's Torment]] 10% (40% V) · [[Zhonya's Hourglass]] 8% (100% V) · [[Blackfire Torch]] 8% (75% V) · [[Stormsurge]] 6% (33% V) · [[Moonstone Renewer]] 6% (33% V) · [[Rabadon's Deathcap]] 6% (33% V) · [[Echoes of Helia]] 4% (50% V)
-
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Horizon Focus]] si ≥ 3 AP ennemis : vs magic damage, 9 parties, 67% V, ×2.2 plus souvent
-
-**Face à (même poste)** : [[Lissandra]] 40% (5)
+**Objets les plus achetés** : [[Malignance]] 88% (44% V) · [[Horizon Focus]] 27% (46% V) · [[Shadowflame]] 22% (56% V) · [[Luden's Echo]] 20% (25% V) · [[Cosmic Drive]] 10% (75% V) · [[Stormsurge]] 7% (33% V) · [[Moonstone Renewer]] 7% (33% V) · [[Liandry's Torment]] 7% (67% V) · [[Blackfire Torch]] 5% (100% V) · [[Morellonomicon]] 5% (100% V) · [[Rabadon's Deathcap]] 5% (50% V) · [[Zhonya's Hourglass]] 5% (100% V)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 8 | [[Horizon Focus]] 38% · [[Shadowflame]] 25% | [[Stormsurge]] 25% · [[Rabadon's Deathcap]] 25% |
-| À égalité | 17 | [[Shadowflame]] 24% · [[Horizon Focus]] 24% | [[Zhonya's Hourglass]] 33% · [[Blackfire Torch]] 17% |
-| Derrière | 13 | [[Liandry's Torment]] 31% · [[Horizon Focus]] 23% | [[Moonstone Renewer]] 20% · [[Malignance]] 20% |
+| Devant | 6 | [[Horizon Focus]] 33% · [[Cosmic Drive]] 17% | [[Stormsurge]] 33% · [[Morellonomicon]] 17% |
+| À égalité | 12 | [[Shadowflame]] 33% · [[Horizon Focus]] 25% | [[Morellonomicon]] 25% · [[Zhonya's Hourglass]] 25% |
+| Derrière | 10 | [[Horizon Focus]] 30% · [[Liandry's Torment]] 20% | [[Moonstone Renewer]] 25% · [[Luden's Echo]] 12% |

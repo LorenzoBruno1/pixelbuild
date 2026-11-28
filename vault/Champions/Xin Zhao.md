@@ -105,12 +105,12 @@ Afterwards, Xin Zhao becomes immune to damage from enemies outside the sweep ran
 - Valeurs : `BaseDamage` 75 / 175 / 275 · `PercentCurrentHealthDamage` 0.15 · `MissileDefenseBaseDuration` 4 · `MissileDefenseRadius` 450 · `MarkDuration` 3
 
 ## Builds observés (haut niveau)
-Source : 1210 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 963 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Xin Zhao Jungle]] : 1054 parties · 51% de victoires · 1er objet [[Titanic Hydra]]
-- [[Xin Zhao Top]] : 90 parties · 51% de victoires · 1er objet [[Statikk Shiv]]
-- [[Xin Zhao Mid]] : 51 parties · 51% de victoires · 1er objet [[Statikk Shiv]]
-- [[Xin Zhao Support]] : 15 parties · 33% de victoires · 1er objet [[Voltaic Cyclosword]] ⚠️ petit échantillon
+- [[Xin Zhao Jungle]] : 839 parties · 52% de victoires · 1er objet [[Titanic Hydra]]
+- [[Xin Zhao Top]] : 72 parties · 46% de victoires · 1er objet [[Statikk Shiv]]
+- [[Xin Zhao Mid]] : 40 parties · 45% de victoires · 1er objet [[Statikk Shiv]]
+- [[Xin Zhao Support]] : 12 parties · 33% de victoires · 1er objet [[Voltaic Cyclosword]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

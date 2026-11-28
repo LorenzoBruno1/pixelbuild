@@ -99,12 +99,11 @@ Zaahen then stabs downward, dealing {{ damageendcalc }} physical damage and rest
 - Valeurs : `DashMaxDistance` 600 · `DashMinDistance` 10 · `EndDamage` 250 / 400 / 550 · `DashSpeed` 2800 · `HealPercent` 0.33 · `AoESize` 550 · `DamageReduction` 0.5 · `ArmorPen` 0.1 / 0.2 / 0.3 · `BonusADDamageRatio` 2
 
 ## Builds observés (haut niveau)
-Source : 1126 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 925 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Zaahen Top]] : 899 parties · 52% de victoires · 1er objet [[Trinity Force]]
-- [[Zaahen Jungle]] : 194 parties · 52% de victoires · 1er objet [[Trinity Force]]
-- [[Zaahen Mid]] : 23 parties · 35% de victoires · 1er objet [[Stridebreaker]] ⚠️ petit échantillon
-- [[Zaahen Support]] : 10 parties · 60% de victoires · 1er objet [[Stridebreaker]] ⚠️ petit échantillon
+- [[Zaahen Top]] : 733 parties · 54% de victoires · 1er objet [[Trinity Force]]
+- [[Zaahen Jungle]] : 171 parties · 53% de victoires · 1er objet [[Trinity Force]]
+- [[Zaahen Mid]] : 21 parties · 38% de victoires · 1er objet [[Stridebreaker]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

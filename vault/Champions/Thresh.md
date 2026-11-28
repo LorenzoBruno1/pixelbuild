@@ -98,9 +98,9 @@ A prison of walls that slow and deal damage if broken.
 - Valeurs : `ThreshRCageRadius` 400 · `ThreshRWallThickness` 30 · `ThreshRWallLength` 470 · `APRatio` 1 · `Damage` 200 / 350 / 500 · `SlowDuration` 2 · `SlowAmount` 99 · `WallDuration` 4
 
 ## Builds observés (haut niveau)
-Source : 4000 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 3200 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Thresh Support]] : 4000 parties · 50% de victoires · 1er objet [[Locket of the Iron Solari]]
+- [[Thresh Support]] : 3200 parties · 50% de victoires · 1er objet [[Locket of the Iron Solari]]
 
 ## Conseils
 **Avec :**

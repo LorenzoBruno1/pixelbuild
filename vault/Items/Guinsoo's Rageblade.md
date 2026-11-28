@@ -24,20 +24,21 @@ While fully stacked, every third Attack applies On-Hit effects twice.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Kai'Sa ADC]] : acheté dans 84% des parties (6157), 52% de victoires
-- [[Kalista ADC]] : acheté dans 89% des parties (1548), 50% de victoires
-- [[Master Yi Jungle]] : acheté dans 41% des parties (1097), 54% de victoires
-- [[Varus ADC]] : acheté dans 61% des parties (696), 51% de victoires
-- [[Kog'Maw ADC]] : acheté dans 73% des parties (584), 54% de victoires
-- [[Vayne ADC]] : acheté dans 53% des parties (578), 49% de victoires
-- [[Bel'Veth Jungle]] : acheté dans 22% des parties (221), 58% de victoires
-- [[Vayne Top]] : acheté dans 34% des parties (190), 49% de victoires
-- [[Kayle Top]] : acheté dans 19% des parties (148), 58% de victoires
-- [[Kalista Top]] : acheté dans 84% des parties (142), 56% de victoires
-- [[Master Yi Top]] : acheté dans 33% des parties (53), 47% de victoires
-- [[Kalista Mid]] : acheté dans 77% des parties (41), 66% de victoires
+- [[Kai'Sa ADC]] : acheté dans 84% des parties (5023), 51% de victoires
+- [[Kalista ADC]] : acheté dans 89% des parties (1207), 50% de victoires
+- [[Master Yi Jungle]] : acheté dans 41% des parties (875), 54% de victoires
+- [[Varus ADC]] : acheté dans 60% des parties (547), 50% de victoires
+- [[Kog'Maw ADC]] : acheté dans 74% des parties (477), 52% de victoires
+- [[Vayne ADC]] : acheté dans 52% des parties (451), 49% de victoires
+- [[Bel'Veth Jungle]] : acheté dans 20% des parties (174), 59% de victoires
+- [[Vayne Top]] : acheté dans 33% des parties (165), 48% de victoires
+- [[Kayle Top]] : acheté dans 18% des parties (122), 56% de victoires
+- [[Kalista Top]] : acheté dans 86% des parties (118), 55% de victoires
+- [[Master Yi Top]] : acheté dans 34% des parties (43), 49% de victoires
+- [[Twisted Fate ADC]] : acheté dans 49% des parties (37), 60% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Kog'Maw Top]] si ≥ 3 AD (10 parties)
-- [[Master Yi Support]] si ≥ 3 AP (8 parties)
-- [[Kai'Sa Top]] si ≥ 2 tanks (14 parties)
+- [[Kog'Maw Top]] si ≥ 2 tanks (10 parties)
+- [[Kog'Maw Top]] si ≥ 3 AD (9 parties)
+- [[Kai'Sa Mid]] si ≥ 2 assassins (18 parties)
+- [[Kai'Sa Mid]] si ≥ 3 AD (15 parties)

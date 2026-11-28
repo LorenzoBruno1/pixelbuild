@@ -101,13 +101,13 @@ The dash leaves a Shadow behind for {{ rshadowdurationdisplayed }} seconds. Zed 
 - Valeurs : `RDamageAmp` 0.25 / 0.4 / 0.55 · `RReactivateCD` 0.5 · `RShadowDurationDisplayed` 7.5 · `RDeathMarkDuration` 3 · `RCanSwapBuffDuration` 7.5 · `RGhostedDuration` 4 · `RVisionDuration` 0.5
 
 ## Builds observés (haut niveau)
-Source : 4053 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 3237 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Zed Mid]] : 2846 parties · 49% de victoires · 1er objet [[Voltaic Cyclosword]]
-- [[Zed Jungle]] : 847 parties · 44% de victoires · 1er objet [[Voltaic Cyclosword]]
-- [[Zed Top]] : 252 parties · 52% de victoires · 1er objet [[Voltaic Cyclosword]]
-- [[Zed Support]] : 54 parties · 39% de victoires · 1er objet [[Voltaic Cyclosword]]
-- [[Zed ADC]] : 54 parties · 61% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Zed Mid]] : 2294 parties · 50% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Zed Jungle]] : 656 parties · 46% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Zed Top]] : 203 parties · 52% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Zed Support]] : 44 parties · 39% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Zed ADC]] : 40 parties · 60% de victoires · 1er objet [[Voltaic Cyclosword]]
 
 ## Conseils
 **Avec :**

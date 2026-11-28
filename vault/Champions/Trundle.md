@@ -85,12 +85,11 @@ Trundle immediately steals a percent of his target's Health, Armor and Magic Res
 - Valeurs : `PercentHPDamage` 0.2 / 0.25 / 0.3 · `ArmorMRShred` 0.4 · `DurationOfDrainForTooltip` 4 · `NumberOfTicks` 4 · `ShredDuration` 8 · `PercentOfDamageAndShredUpfront` 0.5 · `ActualDurationOfDrainBuff` 5 · `ScaleModelAmount` 0.02 · `PercentHPDamageAPRatio` 0.0002
 
 ## Builds observés (haut niveau)
-Source : 1244 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 962 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Trundle Top]] : 737 parties · 49% de victoires · 1er objet [[Ravenous Hydra]]
-- [[Trundle Jungle]] : 430 parties · 54% de victoires · 1er objet [[Trinity Force]]
-- [[Trundle Support]] : 67 parties · 46% de victoires · 1er objet [[Bandlepipes]]
-- [[Trundle Mid]] : 10 parties · 70% de victoires · 1er objet [[Ravenous Hydra]] ⚠️ petit échantillon
+- [[Trundle Top]] : 591 parties · 49% de victoires · 1er objet [[Ravenous Hydra]]
+- [[Trundle Jungle]] : 313 parties · 54% de victoires · 1er objet [[Trinity Force]]
+- [[Trundle Support]] : 58 parties · 47% de victoires · 1er objet [[Bandlepipes]]
 
 ## Conseils
 **Avec :**

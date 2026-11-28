@@ -103,12 +103,12 @@ If Diana hits at least one enemy champion, she calls to the moon, dealing {{ rex
 - Valeurs : `Damage` 200 / 300 / 400 · `Delay` 1 · `SlowPotency` -0.4 / -0.5 / -0.6 · `SlowDuration` 2 · `SlowTooltip` 40 / 50 / 60 · `MultihitAmp` 35 / 60 / 85
 
 ## Builds observés (haut niveau)
-Source : 2212 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1785 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Diana Mid]] : 1167 parties · 50% de victoires · 1er objet [[Stormsurge]]
-- [[Diana Jungle]] : 944 parties · 52% de victoires · 1er objet [[Dusk and Dawn]]
-- [[Diana Top]] : 83 parties · 54% de victoires · 1er objet [[Stormsurge]]
-- [[Diana Support]] : 18 parties · 39% de victoires · 1er objet [[Stormsurge]] ⚠️ petit échantillon
+- [[Diana Mid]] : 936 parties · 49% de victoires · 1er objet [[Stormsurge]]
+- [[Diana Jungle]] : 771 parties · 51% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Diana Top]] : 64 parties · 56% de victoires · 1er objet [[Stormsurge]]
+- [[Diana Support]] : 14 parties · 43% de victoires · 1er objet [[Stormsurge]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

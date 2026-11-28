@@ -112,13 +112,13 @@ This Ability instantly readies Mortal Will.{{ spellmodifierdescriptionappend }}
 - Valeurs : `BaseDamage` 300 / 500 / 700 · `EdgeDamageReduction` 0.5 · `Radius` 450 · `SweetSpotRadius` 125 · `CancelCooldown` 30 · `SpearSlow` 0.5 · `SpearSlowDuration` 2 · `ArmorPenetration` 0.1 / 0.2 / 0.3 · `APRatio` 1
 
 ## Builds observés (haut niveau)
-Source : 2892 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2363 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Pantheon Support]] : 1154 parties · 48% de victoires · 1er objet [[Umbral Glaive]]
-- [[Pantheon Top]] : 1046 parties · 47% de victoires · 1er objet [[Eclipse]]
-- [[Pantheon Jungle]] : 356 parties · 48% de victoires · 1er objet [[Eclipse]]
-- [[Pantheon Mid]] : 310 parties · 55% de victoires · 1er objet [[Eclipse]]
-- [[Pantheon ADC]] : 26 parties · 50% de victoires · 1er objet [[Eclipse]] ⚠️ petit échantillon
+- [[Pantheon Support]] : 948 parties · 49% de victoires · 1er objet [[Umbral Glaive]]
+- [[Pantheon Top]] : 842 parties · 47% de victoires · 1er objet [[Eclipse]]
+- [[Pantheon Jungle]] : 297 parties · 48% de victoires · 1er objet [[Eclipse]]
+- [[Pantheon Mid]] : 253 parties · 54% de victoires · 1er objet [[Eclipse]]
+- [[Pantheon ADC]] : 23 parties · 52% de victoires · 1er objet [[Voltaic Cyclosword]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -17,9 +17,9 @@ Champion : [[Riven]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 | 1er objet : [[Eclipse]] | 3 | 30% | 0% |
 | 1er objet : [[Umbral Glaive]] | 3 | 30% | 67% |
 | 1er objet : [[Youmuu's Ghostblade]] | 1 | 10% | 100% |
-| Core : [[Youmuu's Ghostblade]] → [[Black Cleaver]] → [[Sundered Sky]] | 1 | 10% | 100% |
-| Core : [[Umbral Glaive]] → [[Death's Dance]] → [[Axiom Arc]] | 1 | 10% | 0% |
-| Core : [[Death's Dance]] → [[Maw of Malmortius]] → [[Umbral Glaive]] | 1 | 10% | 0% |
+| Core : [[Umbral Glaive]] → [[Death's Dance]] | 2 | 20% | 50% |
+| Core : [[Eclipse]] → [[Death's Dance]] | 1 | 10% | 0% |
+| Core : [[Youmuu's Ghostblade]] → [[Black Cleaver]] | 1 | 10% | 100% |
 | Bottes : [[Ionian Boots of Lucidity]] | 7 | 70% | 29% |
 | Bottes : [[Plated Steelcaps]] | 1 | 10% | 0% |
 | Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 5 | 50% | 40% |

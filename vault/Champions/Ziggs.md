@@ -94,12 +94,12 @@ Ziggs deploys his ultimate creation, the Mega Inferno Bomb, hurling it an enormo
 - Valeurs : `BaseDamage` 300 / 500 / 700 · `APRatio` 1 · `OuterRingModifier` 0.65 · `MaximumRadius` 525 · `EmpoweredRadius` 250
 
 ## Builds observés (haut niveau)
-Source : 1254 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1055 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Ziggs ADC]] : 684 parties · 48% de victoires · 1er objet [[Luden's Echo]]
-- [[Ziggs Mid]] : 388 parties · 50% de victoires · 1er objet [[Luden's Echo]]
-- [[Ziggs Support]] : 163 parties · 44% de victoires · 1er objet [[Luden's Echo]]
-- [[Ziggs Top]] : 19 parties · 42% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
+- [[Ziggs ADC]] : 578 parties · 47% de victoires · 1er objet [[Luden's Echo]]
+- [[Ziggs Mid]] : 328 parties · 48% de victoires · 1er objet [[Luden's Echo]]
+- [[Ziggs Support]] : 132 parties · 46% de victoires · 1er objet [[Luden's Echo]]
+- [[Ziggs Top]] : 17 parties · 47% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -114,12 +114,12 @@ Can only be cast when an enemy champion is affected by Overwhelm.{{ spellmodifie
 - Valeurs : `BasePassiveStackDamage` 3 / 4 / 5 · `BasePassiveFlatDamage` 60 / 70 / 80 · `BaseUltStackDamage` 4 / 7 / 10 · `BaseUltFlatDamage` 125 / 200 / 275 · `DisintegrateDelay` 0.9 · `FlatMinionMod` 0.55
 
 ## Builds observés (haut niveau)
-Source : 1483 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1179 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Mel Mid]] : 768 parties · 45% de victoires · 1er objet [[Luden's Echo]]
-- [[Mel Support]] : 353 parties · 45% de victoires · 1er objet [[Luden's Echo]]
-- [[Mel ADC]] : 336 parties · 47% de victoires · 1er objet [[Luden's Echo]]
-- [[Mel Top]] : 26 parties · 42% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
+- [[Mel Mid]] : 591 parties · 45% de victoires · 1er objet [[Luden's Echo]]
+- [[Mel ADC]] : 302 parties · 48% de victoires · 1er objet [[Blackfire Torch]]
+- [[Mel Support]] : 269 parties · 46% de victoires · 1er objet [[Luden's Echo]]
+- [[Mel Top]] : 17 parties · 41% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

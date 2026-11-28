@@ -93,10 +93,10 @@ Missing Health damage cannot exceed {{ monsterexecutemax }} against Monsters.{{ 
 - Valeurs : `BaseDamage` 20 / 35 / 50 · `MaxDamage` 200 / 350 / 500 · `PercentDamage` 25 / 30 / 35 · `AoEDamageMult` 0.8 · `MonsterExecuteMax` 1200 · `AoERadius` 400
 
 ## Builds observés (haut niveau)
-Source : 3688 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2886 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Jinx ADC]] : 3671 parties · 51% de victoires · 1er objet [[Hexoptics C44]]
-- [[Jinx Mid]] : 17 parties · 47% de victoires · 1er objet [[Hexoptics C44]] ⚠️ petit échantillon
+- [[Jinx ADC]] : 2871 parties · 51% de victoires · 1er objet [[Hexoptics C44]]
+- [[Jinx Mid]] : 15 parties · 47% de victoires · 1er objet [[Hexoptics C44]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

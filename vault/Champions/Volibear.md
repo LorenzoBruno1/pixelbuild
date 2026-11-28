@@ -111,12 +111,12 @@ Upon landing, Volibear cracks the earth, Disabling nearby towers for {{ towerdis
 - Valeurs : `SweetSpotDamage` 300 / 500 / 700 · `DashSpeed` 750 · `TransformDuration` 12 · `HealthAmount` 175 / 350 / 525 · `TowerDamage` 300 / 500 / 700 · `SlowAmount` 0.5 · `SlowDuration` 1 · `BonusAttackRange` 50 · `TowerDisableDuration` 2 / 3 / 4 · `APRatio` 1.25
 
 ## Builds observés (haut niveau)
-Source : 1545 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1298 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Volibear Top]] : 1215 parties · 51% de victoires · 1er objet [[Statikk Shiv]]
-- [[Volibear Jungle]] : 258 parties · 50% de victoires · 1er objet [[Dusk and Dawn]]
-- [[Volibear Mid]] : 51 parties · 47% de victoires · 1er objet [[Statikk Shiv]]
-- [[Volibear Support]] : 21 parties · 48% de victoires · 1er objet [[Dusk and Dawn]] ⚠️ petit échantillon
+- [[Volibear Top]] : 1019 parties · 52% de victoires · 1er objet [[Statikk Shiv]]
+- [[Volibear Jungle]] : 222 parties · 50% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Volibear Mid]] : 41 parties · 54% de victoires · 1er objet [[Statikk Shiv]]
+- [[Volibear Support]] : 16 parties · 44% de victoires · 1er objet [[Heartsteel]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

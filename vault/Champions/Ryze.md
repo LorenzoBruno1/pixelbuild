@@ -100,10 +100,10 @@ Active: Ryze opens a portal to another location. After {{ chargetimetooltip }} s
 - Valeurs : `ChargeTime` 2.1 · `TeleportTime` 0.65 · `AllyIndicatorBuffDuration` 0.75 · `ChargeTimeTooltip` 2 · `OverloadDamageBonus` 40 / 70 / 100 · `OverloadHealPercent` 20 / 25 / 30 · `HealPercentMinionMod` 0.33 · `MinimumCastRange` 1000
 
 ## Builds observés (haut niveau)
-Source : 1063 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 822 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Ryze Mid]] : 847 parties · 46% de victoires · 1er objet [[Rod of Ages]]
-- [[Ryze Top]] : 206 parties · 50% de victoires · 1er objet [[Rod of Ages]]
+- [[Ryze Mid]] : 647 parties · 47% de victoires · 1er objet [[Rod of Ages]]
+- [[Ryze Top]] : 165 parties · 49% de victoires · 1er objet [[Rod of Ages]]
 - [[Ryze ADC]] : 10 parties · 50% de victoires · 1er objet [[Rod of Ages]] ⚠️ petit échantillon
 
 ## Conseils

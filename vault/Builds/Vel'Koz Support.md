@@ -2,57 +2,57 @@
 type: build
 champion: "Vel'Koz"
 role: Support
-games: 849
-winrate: 0.51
+games: 695
+winrate: 0.517
 patch: "16.23"
 ---
 # Vel'Koz Support
 
 Champion : [[Vel'Koz]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**849 parties Maître+ · 51% de victoires · 2% des parties**
+**695 parties Maître+ · 52% de victoires · 2% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Luden's Echo]] | 539 | 64% | 50% |
-| 1er objet : [[Blackfire Torch]] | 134 | 16% | 50% |
-| 1er objet : [[Shurelya's Battlesong]] | 45 | 5% | 53% |
-| Core : [[Luden's Echo]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 45 | 5% | 60% |
-| Core : [[Luden's Echo]] → [[Shadowflame]] → [[Liandry's Torment]] | 34 | 4% | 53% |
-| Core : [[Luden's Echo]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 20 | 2% | 55% |
-| Bottes : [[Sorcerer's Shoes]] | 493 | 58% | 51% |
-| Bottes : [[Ionian Boots of Lucidity]] | 196 | 23% | 49% |
-| Bottes : [[Boots of Swiftness]] | 88 | 10% | 62% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 476 | 56% | 51% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 237 | 28% | 48% |
-| Sorts : [[Flash]] + [[Heal]] | 606 | 71% | 52% |
-| Sorts : [[Exhaust]] + [[Flash]] | 124 | 15% | 48% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWE) | 707 | 83% | 53% |
-| Compétences : Q>E>W (QEWQQRQEQER) | 76 | 9% | 43% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 324 | 38% | 50% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Adaptive Force, Adaptive Force, Health Scaling | 81 | 10% | 42% |
+| 1er objet : [[Luden's Echo]] | 436 | 63% | 51% |
+| 1er objet : [[Blackfire Torch]] | 113 | 16% | 50% |
+| 1er objet : [[Shurelya's Battlesong]] | 40 | 6% | 50% |
+| Core : [[Luden's Echo]] → [[Shadowflame]] | 138 | 20% | 56% |
+| Core : [[Luden's Echo]] → [[Zhonya's Hourglass]] | 72 | 10% | 50% |
+| Core : [[Luden's Echo]] → [[Liandry's Torment]] | 62 | 9% | 58% |
+| Bottes : [[Sorcerer's Shoes]] | 390 | 56% | 53% |
+| Bottes : [[Ionian Boots of Lucidity]] | 170 | 24% | 46% |
+| Bottes : [[Boots of Swiftness]] | 78 | 11% | 63% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 386 | 56% | 51% |
+| Départ : [[Health Potion]] + [[Health Potion]] | 194 | 28% | 48% |
+| Sorts : [[Flash]] + [[Heal]] | 495 | 71% | 52% |
+| Sorts : [[Exhaust]] + [[Flash]] | 106 | 15% | 50% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWEER) | 573 | 82% | 54% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 67 | 10% | 45% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 274 | 39% | 50% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Adaptive Force, Adaptive Force, Health Scaling | 62 | 9% | 42% |
 
-**Objets les plus achetés** : [[Luden's Echo]] 66% (50% V) · [[Shadowflame]] 33% (56% V) · [[Zhonya's Hourglass]] 26% (50% V) · [[Liandry's Torment]] 25% (56% V) · [[Blackfire Torch]] 18% (51% V) · [[Horizon Focus]] 14% (57% V) · [[Shurelya's Battlesong]] 6% (56% V) · [[Morellonomicon]] 6% (55% V) · [[Rabadon's Deathcap]] 5% (56% V) · [[Banshee's Veil]] 5% (47% V) · [[Rylai's Crystal Scepter]] 5% (54% V) · [[Malignance]] 4% (63% V)
+**Objets les plus achetés** : [[Luden's Echo]] 65% (51% V) · [[Shadowflame]] 34% (58% V) · [[Liandry's Torment]] 25% (59% V) · [[Zhonya's Hourglass]] 24% (52% V) · [[Blackfire Torch]] 18% (52% V) · [[Horizon Focus]] 13% (56% V) · [[Shurelya's Battlesong]] 7% (53% V) · [[Rabadon's Deathcap]] 5% (57% V) · [[Morellonomicon]] 5% (57% V) · [[Banshee's Veil]] 5% (44% V) · [[Malignance]] 5% (61% V) · [[Rylai's Crystal Scepter]] 4% (52% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Blackfire Torch]] si ≥ 3 heavy CC ennemis : vs crowd control, 19 parties, 37% V, ×1.8 plus souvent, **acheté en 1er**
+- [[Blackfire Torch]] si ≥ 3 heavy CC ennemis : vs crowd control, 17 parties, 41% V, ×2.0 plus souvent, **acheté en 1er**
 
-**Face à (même poste)** : [[Thresh]] 48% (64) · [[Nautilus]] 48% (54) · [[Lux]] 57% (53) · [[Nami]] 53% (34) · [[Morgana]] 61% (31) · [[Seraphine]] 52% (31) · [[Blitzcrank]] 39% (31) · [[Lulu]] 70% (30) · [[Karma]] 38% (26) · [[Milio]] 48% (23)
+**Face à (même poste)** : [[Thresh]] 45% (53) · [[Nautilus]] 50% (44) · [[Lux]] 56% (41) · [[Nami]] 54% (28) · [[Lulu]] 65% (26) · [[Morgana]] 64% (25) · [[Blitzcrank]] 46% (24) · [[Seraphine]] 56% (23) · [[Karma]] 44% (23) · [[Pyke]] 32% (22)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Thresh]] : devant → [[Shadowflame]] (10/24)
+- vs [[Thresh]] : devant → [[Shadowflame]] (6/17)
 - vs [[Nautilus]] : devant → [[Zhonya's Hourglass]] (5/16)
-- vs [[Lux]] : devant → [[Shadowflame]] (6/10)
-- vs [[Nami]] : devant → [[Shadowflame]] (7/13)
-- vs [[Morgana]] : devant → [[Shadowflame]] (5/8) · derrière → [[Liandry's Torment]] (5/8)
-- vs [[Seraphine]] : devant → [[Shadowflame]] (7/13)
-- vs [[Blitzcrank]] : devant → [[Shadowflame]] (9/15)
-- vs [[Lulu]] : devant → [[Liandry's Torment]] (3/10)
-- vs [[Karma]] : devant → [[Liandry's Torment]] (4/10)
+- vs [[Lux]] : devant → [[Shadowflame]] (4/7)
+- vs [[Nami]] : devant → [[Shadowflame]] (7/12)
+- vs [[Lulu]] : devant → [[Liandry's Torment]] (3/9)
+- vs [[Morgana]] : devant → [[Shadowflame]] (5/7) · derrière → [[Liandry's Torment]] (5/8)
+- vs [[Blitzcrank]] : devant → [[Shadowflame]] (8/13)
+- vs [[Seraphine]] : devant → [[Shadowflame]] (5/10)
+- vs [[Karma]] : devant → [[Liandry's Torment]] (3/9)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 263 | [[Shadowflame]] 37% · [[Zhonya's Hourglass]] 19% | [[Zhonya's Hourglass]] 28% · [[Shadowflame]] 18% |
-| À égalité | 300 | [[Shadowflame]] 30% · [[Liandry's Torment]] 19% | [[Zhonya's Hourglass]] 28% · [[Liandry's Torment]] 18% |
-| Derrière | 77 | [[Shadowflame]] 35% · [[Zhonya's Hourglass]] 22% | [[Zhonya's Hourglass]] 29% · [[Shadowflame]] 18% |
+| Devant | 219 | [[Shadowflame]] 38% · [[Zhonya's Hourglass]] 18% | [[Zhonya's Hourglass]] 28% · [[Shadowflame]] 18% |
+| À égalité | 241 | [[Shadowflame]] 30% · [[Liandry's Torment]] 19% | [[Zhonya's Hourglass]] 26% · [[Liandry's Torment]] 20% |
+| Derrière | 62 | [[Shadowflame]] 40% · [[Zhonya's Hourglass]] 19% | [[Zhonya's Hourglass]] 29% · [[Shadowflame]] 18% |

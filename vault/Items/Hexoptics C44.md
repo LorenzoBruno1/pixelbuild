@@ -22,20 +22,19 @@ When a champion that you damaged within 3 seconds dies, gain 100 additional atta
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Caitlyn ADC]] : acheté dans 51% des parties (2473), 50% de victoires
-- [[Jinx ADC]] : acheté dans 62% des parties (2273), 52% de victoires
-- [[Ashe ADC]] : acheté dans 58% des parties (1274), 50% de victoires
-- [[Yunara ADC]] : acheté dans 21% des parties (701), 56% de victoires
-- [[Aphelios ADC]] : acheté dans 27% des parties (459), 51% de victoires
-- [[Draven ADC]] : acheté dans 33% des parties (392), 56% de victoires
-- [[Tristana ADC]] : acheté dans 11% des parties (268), 54% de victoires
-- [[Corki ADC]] : acheté dans 15% des parties (228), 57% de victoires
-- [[Akshan Mid]] : acheté dans 23% des parties (200), 56% de victoires
-- [[Kindred Jungle]] : acheté dans 18% des parties (198), 57% de victoires
-- [[Jhin ADC]] : acheté dans 3% des parties (172), 55% de victoires
-- [[Senna Support]] : acheté dans 9% des parties (152), 56% de victoires
+- [[Caitlyn ADC]] : acheté dans 51% des parties (1934), 50% de victoires
+- [[Jinx ADC]] : acheté dans 62% des parties (1787), 52% de victoires
+- [[Ashe ADC]] : acheté dans 58% des parties (1039), 50% de victoires
+- [[Yunara ADC]] : acheté dans 23% des parties (626), 56% de victoires
+- [[Aphelios ADC]] : acheté dans 27% des parties (362), 52% de victoires
+- [[Draven ADC]] : acheté dans 33% des parties (308), 55% de victoires
+- [[Corki ADC]] : acheté dans 16% des parties (215), 56% de victoires
+- [[Tristana ADC]] : acheté dans 11% des parties (200), 50% de victoires
+- [[Akshan Mid]] : acheté dans 24% des parties (165), 55% de victoires
+- [[Kindred Jungle]] : acheté dans 18% des parties (160), 55% de victoires
+- [[Jhin ADC]] : acheté dans 3% des parties (138), 57% de victoires
+- [[Senna Support]] : acheté dans 10% des parties (127), 55% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Caitlyn Top]] si ≥ 2 tanks (11 parties)
-- [[Caitlyn Mid]] si ≥ 3 AD (12 parties)
+- [[Caitlyn Top]] si ≥ 2 tanks (10 parties)
 - [[Akshan Top]] si ≥ 2 tanks (8 parties)

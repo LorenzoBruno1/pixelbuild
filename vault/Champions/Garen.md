@@ -90,12 +90,12 @@ Garen calls upon the might of Demacia to attempt to execute an enemy champion.
 - Valeurs : `BaseDamage` 125 / 200 / 275 · `ExecuteDamage` 0.25 / 0.3 / 0.35 · `RevealDuration` 1
 
 ## Builds observés (haut niveau)
-Source : 2254 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1864 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Garen Top]] : 2005 parties · 52% de victoires · 1er objet [[Stridebreaker]]
-- [[Garen Mid]] : 175 parties · 54% de victoires · 1er objet [[Stridebreaker]]
-- [[Garen Jungle]] : 52 parties · 36% de victoires · 1er objet [[Stridebreaker]]
-- [[Garen Support]] : 22 parties · 32% de victoires · 1er objet [[Stridebreaker]] ⚠️ petit échantillon
+- [[Garen Top]] : 1661 parties · 52% de victoires · 1er objet [[Stridebreaker]]
+- [[Garen Mid]] : 148 parties · 55% de victoires · 1er objet [[Stridebreaker]]
+- [[Garen Jungle]] : 40 parties · 38% de victoires · 1er objet [[Stridebreaker]]
+- [[Garen Support]] : 15 parties · 33% de victoires · 1er objet [[Stridebreaker]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

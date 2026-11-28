@@ -93,11 +93,11 @@ Cassiopeia releases a swirl of magical energy from her eyes, stunning any enemie
 - Valeurs : `RCCDuration` 2 · `RSlowPercent` 40 · `RBaseDamage` 125 / 225 / 325 · `APRatio` 0.75
 
 ## Builds observés (haut niveau)
-Source : 1051 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 860 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Cassiopeia Mid]] : 664 parties · 48% de victoires · 1er objet [[Rod of Ages]]
-- [[Cassiopeia Top]] : 235 parties · 50% de victoires · 1er objet [[Rod of Ages]]
-- [[Cassiopeia ADC]] : 152 parties · 45% de victoires · 1er objet [[Rod of Ages]]
+- [[Cassiopeia Mid]] : 546 parties · 48% de victoires · 1er objet [[Rod of Ages]]
+- [[Cassiopeia Top]] : 192 parties · 51% de victoires · 1er objet [[Rod of Ages]]
+- [[Cassiopeia ADC]] : 122 parties · 46% de victoires · 1er objet [[Rod of Ages]]
 
 ## Conseils
 **Avec :**

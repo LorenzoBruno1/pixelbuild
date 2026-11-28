@@ -102,13 +102,13 @@ Afterwards, Yasuo's critical strikes ignore {{ rpercentarmorpen }}% bonus Armor 
 - Valeurs : `RBaseDamage` 200 / 350 / 500 · `RPercentArmorPen` 60 · `RBuffDuration` 15 · `RKnockupDuration` 1 · `RRadius` 400 · `RCastSearchRadius` 1100
 
 ## Builds observés (haut niveau)
-Source : 5181 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 4165 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Yasuo Mid]] : 3092 parties · 51% de victoires · 1er objet [[Immortal Shieldbow]]
-- [[Yasuo Top]] : 1376 parties · 50% de victoires · 1er objet [[Blade of The Ruined King]]
-- [[Yasuo ADC]] : 637 parties · 53% de victoires · 1er objet [[Immortal Shieldbow]]
-- [[Yasuo Support]] : 48 parties · 48% de victoires · 1er objet [[Blade of The Ruined King]]
-- [[Yasuo Jungle]] : 28 parties · 29% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
+- [[Yasuo Mid]] : 2488 parties · 51% de victoires · 1er objet [[Immortal Shieldbow]]
+- [[Yasuo Top]] : 1090 parties · 50% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Yasuo ADC]] : 522 parties · 52% de victoires · 1er objet [[Immortal Shieldbow]]
+- [[Yasuo Support]] : 39 parties · 46% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Yasuo Jungle]] : 26 parties · 23% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

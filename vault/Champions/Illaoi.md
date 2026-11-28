@@ -99,11 +99,10 @@ For the next {{ duration }} seconds, Tentacles are untargetable and Slam 50% fas
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `BuffRadius` 500 · `Duration` 8
 
 ## Builds observés (haut niveau)
-Source : 1140 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 914 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Illaoi Top]] : 1086 parties · 52% de victoires · 1er objet [[Black Cleaver]]
-- [[Illaoi Mid]] : 43 parties · 44% de victoires · 1er objet [[Black Cleaver]]
-- [[Illaoi Support]] : 11 parties · 27% de victoires · 1er objet [[Iceborn Gauntlet]] ⚠️ petit échantillon
+- [[Illaoi Top]] : 883 parties · 54% de victoires · 1er objet [[Black Cleaver]]
+- [[Illaoi Mid]] : 31 parties · 45% de victoires · 1er objet [[Black Cleaver]]
 
 ## Conseils
 **Avec :**

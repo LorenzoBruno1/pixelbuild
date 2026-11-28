@@ -24,20 +24,21 @@ Attacking grants 20 Move Speed for 2 seconds.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Ezreal ADC]] : acheté dans 92% des parties (5527), 47% de victoires
-- [[Jax Top]] : acheté dans 75% des parties (1646), 52% de victoires
-- [[Wukong Jungle]] : acheté dans 92% des parties (1521), 52% de victoires
-- [[Camille Top]] : acheté dans 97% des parties (1250), 50% de victoires
-- [[Gnar Top]] : acheté dans 90% des parties (1141), 53% de victoires
-- [[Vi Jungle]] : acheté dans 63% des parties (957), 52% de victoires
-- [[Nasus Top]] : acheté dans 63% des parties (843), 53% de victoires
-- [[Yorick Top]] : acheté dans 65% des parties (819), 52% de victoires
-- [[Zaahen Top]] : acheté dans 74% des parties (665), 54% de victoires
-- [[Fiora Top]] : acheté dans 48% des parties (665), 57% de victoires
-- [[Corki ADC]] : acheté dans 42% des parties (617), 49% de victoires
-- [[Shyvana Jungle]] : acheté dans 58% des parties (616), 53% de victoires
+- [[Ezreal ADC]] : acheté dans 92% des parties (4649), 47% de victoires
+- [[Jax Top]] : acheté dans 76% des parties (1370), 52% de victoires
+- [[Wukong Jungle]] : acheté dans 92% des parties (1210), 52% de victoires
+- [[Camille Top]] : acheté dans 97% des parties (1035), 49% de victoires
+- [[Gnar Top]] : acheté dans 90% des parties (958), 53% de victoires
+- [[Vi Jungle]] : acheté dans 64% des parties (802), 52% de victoires
+- [[Nasus Top]] : acheté dans 64% des parties (683), 52% de victoires
+- [[Yorick Top]] : acheté dans 64% des parties (656), 52% de victoires
+- [[Corki ADC]] : acheté dans 41% des parties (558), 50% de victoires
+- [[Zaahen Top]] : acheté dans 76% des parties (555), 55% de victoires
+- [[Fiora Top]] : acheté dans 47% des parties (533), 58% de victoires
+- [[Shyvana Jungle]] : acheté dans 59% des parties (516), 56% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Wukong Mid]] si ≥ 3 AD (15 parties)
-- [[Udyr Jungle]] si ≥ 3 heavy CC (13 parties)
-- [[Nasus Jungle]] si ≥ 2 tanks (28 parties)
+- [[Wukong Mid]] si ≥ 3 AD (14 parties)
+- [[Udyr Jungle]] si ≥ 3 heavy CC (10 parties)
+- [[Nasus Jungle]] si ≥ 2 tanks (24 parties)
+- [[Corki Top]] si ≥ 2 assassins (26 parties)

@@ -98,12 +98,12 @@ Blink to a nearby position for 1 second. Then blink back.
 - **Portée** : 575
 
 ## Builds observés (haut niveau)
-Source : 1360 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1121 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Zoe Mid]] : 931 parties · 51% de victoires · 1er objet [[Luden's Echo]]
-- [[Zoe Support]] : 305 parties · 52% de victoires · 1er objet [[Imperial Mandate]]
-- [[Zoe Top]] : 88 parties · 49% de victoires · 1er objet [[Blackfire Torch]]
-- [[Zoe ADC]] : 36 parties · 56% de victoires · 1er objet [[Luden's Echo]]
+- [[Zoe Mid]] : 771 parties · 51% de victoires · 1er objet [[Luden's Echo]]
+- [[Zoe Support]] : 248 parties · 52% de victoires · 1er objet [[Imperial Mandate]]
+- [[Zoe Top]] : 73 parties · 48% de victoires · 1er objet [[Blackfire Torch]]
+- [[Zoe ADC]] : 29 parties · 59% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

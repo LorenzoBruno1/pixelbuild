@@ -95,12 +95,12 @@ Jarvan can Recast to collapse the terrain.{{ spellmodifierdescriptionappend }}
 - Valeurs : `BaseDamage` 200 / 325 / 450 · `WallDuration` 3.5
 
 ## Builds observés (haut niveau)
-Source : 2929 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2255 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Jarvan IV Jungle]] : 2659 parties · 50% de victoires · 1er objet [[Profane Hydra]]
-- [[Jarvan IV Support]] : 197 parties · 47% de victoires · 1er objet [[Umbral Glaive]]
-- [[Jarvan IV Top]] : 38 parties · 45% de victoires · 1er objet [[Profane Hydra]]
-- [[Jarvan IV Mid]] : 35 parties · 54% de victoires · 1er objet [[Profane Hydra]]
+- [[Jarvan IV Jungle]] : 2049 parties · 50% de victoires · 1er objet [[Profane Hydra]]
+- [[Jarvan IV Support]] : 154 parties · 47% de victoires · 1er objet [[Umbral Glaive]]
+- [[Jarvan IV Mid]] : 28 parties · 50% de victoires · 1er objet [[Profane Hydra]] ⚠️ petit échantillon
+- [[Jarvan IV Top]] : 24 parties · 54% de victoires · 1er objet [[Profane Hydra]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

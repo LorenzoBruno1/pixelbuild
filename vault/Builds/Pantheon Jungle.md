@@ -2,46 +2,46 @@
 type: build
 champion: "Pantheon"
 role: Jungle
-games: 356
-winrate: 0.483
+games: 297
+winrate: 0.478
 patch: "16.23"
 ---
 # Pantheon Jungle
 
 Champion : [[Pantheon]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
-**356 parties Maître+ · 48% de victoires · 1% des parties**
+**297 parties Maître+ · 48% de victoires · 1% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Eclipse]] | 102 | 29% | 50% |
-| 1er objet : [[Black Cleaver]] | 78 | 22% | 47% |
-| 1er objet : [[Voltaic Cyclosword]] | 65 | 18% | 52% |
-| Core : [[Eclipse]] → [[Black Cleaver]] → [[Death's Dance]] | 23 | 6% | 52% |
-| Core : [[Black Cleaver]] → [[Guardian Angel]] → [[Death's Dance]] | 15 | 4% | 80% |
-| Core : [[Black Cleaver]] → [[Maw of Malmortius]] → [[Death's Dance]] | 10 | 3% | 50% |
-| Bottes : [[Mercury's Treads]] | 133 | 37% | 45% |
-| Bottes : [[Plated Steelcaps]] | 126 | 35% | 54% |
-| Bottes : [[Ionian Boots of Lucidity]] | 43 | 12% | 51% |
-| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 118 | 33% | 52% |
-| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 46 | 13% | 44% |
-| Sorts : [[Flash]] + [[Smite]] | 356 | 100% | 48% |
-| Compétences : Q>W>E (QWEQQRQWQWRWWEEREE) | 283 | 80% | 48% |
-| Compétences : Q>E>W (QWEQQRQEQER) | 67 | 19% | 54% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 66 | 18% | 50% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Coup de Grace]] / [[Cheap Shot]] · [[Relentless Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 38 | 11% | 50% |
+| 1er objet : [[Eclipse]] | 83 | 28% | 48% |
+| 1er objet : [[Black Cleaver]] | 67 | 23% | 48% |
+| 1er objet : [[Voltaic Cyclosword]] | 61 | 20% | 51% |
+| Core : [[Eclipse]] → [[Black Cleaver]] → [[Death's Dance]] | 17 | 6% | 47% |
+| Core : [[Black Cleaver]] → [[Guardian Angel]] → [[Death's Dance]] | 14 | 5% | 79% |
+| Core : [[Eclipse]] → [[Black Cleaver]] → [[Sundered Sky]] | 9 | 3% | 44% |
+| Bottes : [[Mercury's Treads]] | 116 | 39% | 46% |
+| Bottes : [[Plated Steelcaps]] | 103 | 35% | 50% |
+| Bottes : [[Ionian Boots of Lucidity]] | 39 | 13% | 54% |
+| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 99 | 33% | 52% |
+| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 35 | 12% | 43% |
+| Sorts : [[Flash]] + [[Smite]] | 297 | 100% | 48% |
+| Compétences : Q>W>E (QWEQQRQWQWRWWEERE) | 233 | 78% | 46% |
+| Compétences : Q>E>W (QWEQQRQEQEREEWWR) | 58 | 20% | 59% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Cosmic Insight]] · [[Magical Footwear]] · Attack Speed, Adaptive Force, Health Scaling | 54 | 18% | 48% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Haste]] · [[Coup de Grace]] / [[Cheap Shot]] · [[Relentless Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 31 | 10% | 45% |
 
-**Objets les plus achetés** : [[Black Cleaver]] 57% (47% V) · [[Death's Dance]] 38% (55% V) · [[Eclipse]] 34% (48% V) · [[Voltaic Cyclosword]] 28% (50% V) · [[Sundered Sky]] 19% (51% V) · [[Guardian Angel]] 17% (68% V) · [[Bastionbreaker]] 12% (58% V) · [[Youmuu's Ghostblade]] 10% (40% V) · [[Maw of Malmortius]] 10% (50% V) · [[Spear of Shojin]] 8% (54% V) · [[Edge of Night]] 7% (56% V) · [[Serpent's Fang]] 6% (55% V)
+**Objets les plus achetés** : [[Black Cleaver]] 58% (46% V) · [[Death's Dance]] 38% (54% V) · [[Eclipse]] 33% (47% V) · [[Voltaic Cyclosword]] 30% (51% V) · [[Sundered Sky]] 20% (49% V) · [[Guardian Angel]] 18% (69% V) · [[Bastionbreaker]] 11% (59% V) · [[Maw of Malmortius]] 10% (52% V) · [[Youmuu's Ghostblade]] 9% (46% V) · [[Edge of Night]] 7% (55% V) · [[Spear of Shojin]] 7% (57% V) · [[Serpent's Fang]] 6% (58% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Maw of Malmortius]] si ≥ 3 AP ennemis : vs magic damage, 25 parties, 56% V, ×4.0 plus souvent
-- [[Bastionbreaker]] si ≥ 3 AD ennemis : vs physical damage, 25 parties, 60% V, ×1.8 plus souvent
-- [[Sundered Sky]] si ≥ 2 healers ennemis : Anti-heal, 30 parties, 57% V, ×1.8 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 73 parties, 41% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 80 parties, 57% V
-- [[Plated Steelcaps]] si ≥ 2 assassins ennemis : vs burst, 74 parties, 61% V
+- [[Maw of Malmortius]] si ≥ 3 AP ennemis : vs magic damage, 21 parties, 57% V, ×4.7 plus souvent
+- [[Bastionbreaker]] si ≥ 3 AD ennemis : vs physical damage, 21 parties, 62% V, ×1.9 plus souvent
+- [[Sundered Sky]] si ≥ 2 healers ennemis : Anti-heal, 25 parties, 56% V, ×1.7 plus souvent
+- [[Death's Dance]] si ≥ 2 tanks ennemis : vs tanks, 67 parties, 57% V, ×1.6 plus souvent
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 62 parties, 42% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 64 parties, 55% V
 
-**Face à (même poste)** : [[Lee Sin]] 67% (33) · [[Master Yi]] 38% (21) · [[Jarvan IV]] 35% (17) · [[Viego]] 47% (15) · [[Graves]] 27% (15) · [[Naafiri]] 57% (14) · [[Talon]] 50% (12) · [[Kha'Zix]] 73% (11) · [[Nidalee]] 36% (11) · [[Nocturne]] 60% (10)
+**Face à (même poste)** : [[Lee Sin]] 64% (31) · [[Master Yi]] 37% (19) · [[Jarvan IV]] 36% (14) · [[Naafiri]] 54% (13) · [[Viego]] 42% (12) · [[Graves]] 25% (12) · [[Kha'Zix]] 70% (10) · [[Talon]] 56% (9) · [[Nidalee]] 33% (9) · [[Nocturne]] 62% (8)
 
 **2e objet selon la lane, par matchup** :
 - vs [[Lee Sin]] : devant → [[Black Cleaver]] (3/9)
@@ -50,7 +50,7 @@ Champion : [[Pantheon]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 73 | [[Black Cleaver]] 34% · [[Death's Dance]] 18% | [[Death's Dance]] 27% · [[Sundered Sky]] 8% |
-| À égalité | 136 | [[Black Cleaver]] 29% · [[Death's Dance]] 15% | [[Death's Dance]] 29% · [[Guardian Angel]] 16% |
-| Derrière | 98 | [[Black Cleaver]] 40% · [[Death's Dance]] 14% | [[Death's Dance]] 33% · [[Guardian Angel]] 19% |
-- [[Guardian Angel]] en 3e objet : 7% quand devant, 19% quand derrière → plutôt **derrière**
+| Devant | 60 | [[Black Cleaver]] 35% · [[Death's Dance]] 20% | [[Death's Dance]] 25% · [[Sundered Sky]] 8% |
+| À égalité | 114 | [[Black Cleaver]] 25% · [[Death's Dance]] 17% | [[Death's Dance]] 30% · [[Guardian Angel]] 19% |
+| Derrière | 80 | [[Black Cleaver]] 41% · [[Death's Dance]] 16% | [[Death's Dance]] 31% · [[Guardian Angel]] 19% |
+- [[Guardian Angel]] en 3e objet : 8% quand devant, 19% quand derrière → plutôt **derrière**

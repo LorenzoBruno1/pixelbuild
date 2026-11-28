@@ -100,11 +100,11 @@ Ornn can Recast to dash with a headbutt. If he dashes into the elemental, he red
 - Valeurs : `RCastRange` 2500 · `RBaseDamage` 125 / 175 / 225 · `RMissileMaxSpeed` 1200 · `RMissileAccelerationBase` 100 · `RSlowPercentBasePreMath` 40 / 50 / 60 · `RSlowDuration` 2 · `RRatio` 0.2 · `BrittleDurationTOOLTIPONLY` 3 · `RStunDuration` 1 · `RStunReduction` 0.5
 
 ## Builds observés (haut niveau)
-Source : 1148 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 911 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Ornn Top]] : 1100 parties · 51% de victoires · 1er objet [[Sunfire Aegis]]
-- [[Ornn Support]] : 25 parties · 40% de victoires · 1er objet [[Knight's Vow]] ⚠️ petit échantillon
-- [[Ornn Mid]] : 23 parties · 35% de victoires · 1er objet [[Hollow Radiance]] ⚠️ petit échantillon
+- [[Ornn Top]] : 877 parties · 50% de victoires · 1er objet [[Sunfire Aegis]]
+- [[Ornn Support]] : 19 parties · 42% de victoires · 1er objet [[Knight's Vow]] ⚠️ petit échantillon
+- [[Ornn Mid]] : 15 parties · 27% de victoires · 1er objet [[Hollow Radiance]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

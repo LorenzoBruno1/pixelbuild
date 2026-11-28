@@ -94,12 +94,12 @@ When the storm is fully formed, it Chills, Slows by {{ slowpercentempoweredtt }}
 - Valeurs : `DamagePerSecond` 30 / 45 / 60 · `BonusMultiplier` 300 · `ManaCostPerSecond` 35 / 45 / 55 · `TickRate` 0.5 · `SlowAmount` 20 / 30 / 40 · `ChillDuration` 1 · `GrowthTime` 1.5 · `AdditionalSlowPercentAtMax` 0.5 · `SlowDurationAtMaxMultiplier` 1.5 · `LeashWarning` 1000 · `LeashBreak` 1000 · `SlowPercentEmpoweredTT` 30 / 45 / 60 · `MinCooldown` 1
 
 ## Builds observés (haut niveau)
-Source : 1160 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 975 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Anivia Mid]] : 647 parties · 48% de victoires · 1er objet [[Rod of Ages]]
-- [[Anivia Support]] : 230 parties · 49% de victoires · 1er objet [[Rod of Ages]]
-- [[Anivia Top]] : 226 parties · 49% de victoires · 1er objet [[Rod of Ages]]
-- [[Anivia ADC]] : 57 parties · 63% de victoires · 1er objet [[Rod of Ages]]
+- [[Anivia Mid]] : 534 parties · 48% de victoires · 1er objet [[Rod of Ages]]
+- [[Anivia Support]] : 205 parties · 49% de victoires · 1er objet [[Rod of Ages]]
+- [[Anivia Top]] : 186 parties · 50% de victoires · 1er objet [[Rod of Ages]]
+- [[Anivia ADC]] : 50 parties · 62% de victoires · 1er objet [[Rod of Ages]]
 
 ## Conseils
 **Avec :**

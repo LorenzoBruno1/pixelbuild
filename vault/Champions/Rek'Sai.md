@@ -94,11 +94,10 @@ Rek'Sai passively marks targets by damaging them. She can activate this ability 
 - Valeurs : `TravelDistancePercent` 0.4 · `ExtraDistance` 125 · `LeapMovementSpeed` 1400 · `VODistance` 4000 · `DamageCheckRadius` 1000 · `PreyMarkDuration` 5 · `RBaseDamage` 150 / 250 / 350 · `PercentHealthDamage` 15 / 20 / 25 · `CastBuffDuration` 1.1 · `ADRatio` 1
 
 ## Builds observés (haut niveau)
-Source : 1009 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 840 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Rek'Sai Jungle]] : 885 parties · 49% de victoires · 1er objet [[Stridebreaker]]
-- [[Rek'Sai Top]] : 113 parties · 44% de victoires · 1er objet [[Titanic Hydra]]
-- [[Rek'Sai Support]] : 11 parties · 55% de victoires · 1er objet [[Titanic Hydra]] ⚠️ petit échantillon
+- [[Rek'Sai Jungle]] : 740 parties · 50% de victoires · 1er objet [[Stridebreaker]]
+- [[Rek'Sai Top]] : 100 parties · 46% de victoires · 1er objet [[Titanic Hydra]]
 
 ## Conseils
 **Avec :**

@@ -91,11 +91,11 @@ In either case, dark ice eminates from the target, dealing {{ calculateddamage }
 - Valeurs : `APRatio` 0.75 · `BaseDamage` 150 / 250 / 350 · `SlowAmount` -0.45 / -0.6 / -0.75 · `SlowDuration` 3 · `EnemyCastDuration` 1.5 · `SelfCastDuration` 2.5 · `SelfCastFlatHeal` 100 / 150 / 200 · `SelfCastMissingHPRatio` 1 · `SelfCastMissingHPPerAbove` 1 · `StartingAoESize` 292 · `PercentMissingHPRatio` 0.55
 
 ## Builds observés (haut niveau)
-Source : 1881 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1587 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Lissandra Mid]] : 1663 parties · 50% de victoires · 1er objet [[Malignance]]
-- [[Lissandra Top]] : 160 parties · 44% de victoires · 1er objet [[Malignance]]
-- [[Lissandra Support]] : 58 parties · 52% de victoires · 1er objet [[Imperial Mandate]]
+- [[Lissandra Mid]] : 1406 parties · 50% de victoires · 1er objet [[Malignance]]
+- [[Lissandra Top]] : 131 parties · 43% de victoires · 1er objet [[Malignance]]
+- [[Lissandra Support]] : 50 parties · 50% de victoires · 1er objet [[Malignance]]
 
 ## Conseils
 **Avec :**

@@ -93,12 +93,12 @@ If Fiora strikes all four Vitals within {{ markduration }} seconds or if the tar
 - Valeurs : `MarkDuration` 8 · `PassiveAS` 0.3 / 0.4 / 0.5 · `PercentMS` 0.3 / 0.4 / 0.5 · `MSRingRadius` 500 · `HealDuration` 5 · `HealPerSecond` 80 / 105 / 130 · `HealRingRadius` 600 · `HealDurationExtension` 1 · `Ratio` 0.7
 
 ## Builds observés (haut niveau)
-Source : 1438 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1186 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Fiora Top]] : 1383 parties · 52% de victoires · 1er objet [[Ravenous Hydra]]
-- [[Fiora Mid]] : 25 parties · 36% de victoires · 1er objet [[Ravenous Hydra]] ⚠️ petit échantillon
-- [[Fiora ADC]] : 16 parties · 56% de victoires · 1er objet [[Ravenous Hydra]] ⚠️ petit échantillon
-- [[Fiora Support]] : 14 parties · 50% de victoires · 1er objet [[Eclipse]] ⚠️ petit échantillon
+- [[Fiora Top]] : 1139 parties · 52% de victoires · 1er objet [[Ravenous Hydra]]
+- [[Fiora Mid]] : 21 parties · 38% de victoires · 1er objet [[Ravenous Hydra]] ⚠️ petit échantillon
+- [[Fiora ADC]] : 15 parties · 53% de victoires · 1er objet [[Ravenous Hydra]] ⚠️ petit échantillon
+- [[Fiora Support]] : 11 parties · 46% de victoires · 1er objet [[Eclipse]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

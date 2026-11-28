@@ -95,10 +95,10 @@ Each subsequent use of this Ability within the next {{ rstackduration }} seconds
 - Valeurs : `BaseCD` 5 / 3.5 / 2 · `RBaseCost` 40 · `RBaseDamage` 80 / 95 / 110 · `StackDamage` 35 / 45 / 55 · `APRatio` 0.5 · `APStackRatio` 0.07 · `RStackDuration` 15 · `MaxStacks` 4 · `RManaRatio` 2 · `RStackManaRatio` 1 · `RiftWalkBaseDamage` 70 / 90 / 110 · `CastRange` 500
 
 ## Builds observés (haut niveau)
-Source : 1102 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 903 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Kassadin Mid]] : 1041 parties · 50% de victoires · 1er objet [[Rod of Ages]]
-- [[Kassadin Top]] : 61 parties · 46% de victoires · 1er objet [[Rod of Ages]]
+- [[Kassadin Mid]] : 853 parties · 50% de victoires · 1er objet [[Rod of Ages]]
+- [[Kassadin Top]] : 50 parties · 44% de victoires · 1er objet [[Rod of Ages]]
 
 ## Conseils
 **Avec :**

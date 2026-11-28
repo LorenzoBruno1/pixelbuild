@@ -92,10 +92,10 @@ Soraka fills her allies with hope, instantly restoring health to herself and all
 - Valeurs : `BaseHeal` 150 / 250 / 350 · `HealingAmpForLowHealthAllies` 0.5
 
 ## Builds observés (haut niveau)
-Source : 1337 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1090 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Soraka Support]] : 1319 parties · 50% de victoires · 1er objet [[Moonstone Renewer]]
-- [[Soraka Top]] : 18 parties · 44% de victoires · 1er objet [[Moonstone Renewer]] ⚠️ petit échantillon
+- [[Soraka Support]] : 1074 parties · 51% de victoires · 1er objet [[Moonstone Renewer]]
+- [[Soraka Top]] : 16 parties · 44% de victoires · 1er objet [[Moonstone Renewer]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

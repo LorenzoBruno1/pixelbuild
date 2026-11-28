@@ -2,58 +2,58 @@
 type: build
 champion: "Ryze"
 role: Mid
-games: 847
-winrate: 0.463
+games: 647
+winrate: 0.47
 patch: "16.23"
 ---
 # Ryze Mid
 
 Champion : [[Ryze]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**847 parties Maître+ · 46% de victoires · 2% des parties**
+**647 parties Maître+ · 47% de victoires · 2% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Rod of Ages]] | 688 | 81% | 47% |
-| 1er objet : [[Archangel's Staff]] | 141 | 17% | 44% |
+| 1er objet : [[Rod of Ages]] | 534 | 82% | 48% |
+| 1er objet : [[Archangel's Staff]] | 99 | 15% | 41% |
 | 1er objet : [[Luden's Echo]] | 3 | 0% | 33% |
-| Core : [[Rod of Ages]] → [[Actualizer]] → [[Archangel's Staff]] | 334 | 39% | 52% |
-| Core : [[Archangel's Staff]] → [[Actualizer]] → [[Rod of Ages]] | 53 | 6% | 47% |
-| Core : [[Rod of Ages]] → [[Archangel's Staff]] → [[Zhonya's Hourglass]] | 46 | 5% | 56% |
-| Bottes : [[Mercury's Treads]] | 333 | 39% | 48% |
-| Bottes : [[Sorcerer's Shoes]] | 229 | 27% | 48% |
-| Bottes : [[Ionian Boots of Lucidity]] | 98 | 12% | 41% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 319 | 38% | 44% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 257 | 30% | 47% |
-| Sorts : [[Flash]] + [[Teleport]] | 444 | 52% | 44% |
-| Sorts : [[Flash]] + [[Ghost]] | 292 | 34% | 51% |
-| Compétences : Q>E>W (EQWQQRQEQEREEWWRWW) | 811 | 96% | 46% |
-| Compétences : E>Q>W (EQWEEREQEQRQQWWRWW) | 27 | 3% | 37% |
-| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Transcendence]] · [[Gathering Storm]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health Scaling | 178 | 21% | 44% |
-| Runes : [[Conqueror]] · [[Presence of Mind]] · [[Legend Haste]] · [[Last Stand]] / [[Manaflow Band]] · [[Transcendence]] · Attack Speed, Adaptive Force, Health Scaling | 73 | 9% | 44% |
+| Core : [[Rod of Ages]] → [[Actualizer]] → [[Archangel's Staff]] | 267 | 41% | 54% |
+| Core : [[Archangel's Staff]] → [[Actualizer]] → [[Rod of Ages]] | 36 | 6% | 47% |
+| Core : [[Rod of Ages]] → [[Archangel's Staff]] → [[Zhonya's Hourglass]] | 36 | 6% | 56% |
+| Bottes : [[Mercury's Treads]] | 252 | 39% | 51% |
+| Bottes : [[Sorcerer's Shoes]] | 176 | 27% | 49% |
+| Bottes : [[Ionian Boots of Lucidity]] | 84 | 13% | 40% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 245 | 38% | 43% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 205 | 32% | 50% |
+| Sorts : [[Flash]] + [[Teleport]] | 335 | 52% | 44% |
+| Sorts : [[Flash]] + [[Ghost]] | 237 | 37% | 53% |
+| Compétences : Q>E>W (EQWQQRQEQEREEWWRWW) | 617 | 95% | 48% |
+| Compétences : E>Q>W (EQWEEREQEQRQQW) | 23 | 4% | 35% |
+| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Transcendence]] · [[Gathering Storm]] / [[Bone Plating]] · [[Overgrowth]] · Attack Speed, Adaptive Force, Health Scaling | 138 | 21% | 46% |
+| Runes : [[Stormraider's Surge]] · [[Manaflow Band]] · [[Transcendence]] · [[Waterwalking]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health Scaling | 48 | 7% | 33% |
 
-**Objets les plus achetés** : [[Rod of Ages]] 92% (46% V) · [[Archangel's Staff]] 90% (47% V) · [[Actualizer]] 51% (52% V) · [[Zhonya's Hourglass]] 20% (53% V) · [[Rabadon's Deathcap]] 16% (60% V) · [[Frozen Heart]] 8% (62% V) · [[Void Staff]] 8% (48% V) · [[Banshee's Veil]] 2% (41% V) · [[Shadowflame]] 1% (64% V) · [[Winter's Approach]] 1% (60% V) · [[Cosmic Drive]] 1% (33% V) · [[Morellonomicon]] 1% (50% V)
+**Objets les plus achetés** : [[Rod of Ages]] 92% (48% V) · [[Archangel's Staff]] 90% (48% V) · [[Actualizer]] 52% (53% V) · [[Zhonya's Hourglass]] 20% (54% V) · [[Rabadon's Deathcap]] 16% (61% V) · [[Frozen Heart]] 9% (61% V) · [[Void Staff]] 8% (51% V) · [[Banshee's Veil]] 2% (38% V) · [[Winter's Approach]] 1% (56% V) · [[Shadowflame]] 1% (56% V) · [[Luden's Echo]] 1% (33% V) · [[Morellonomicon]] 1% (40% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 168 parties, 46% V
+- [[Rabadon's Deathcap]] si ≥ 2 assassins ennemis : vs burst, 62 parties, 66% V, ×1.6 plus souvent
 
-**Face à (même poste)** : [[Viktor]] 47% (38) · [[Sylas]] 25% (36) · [[Yasuo]] 38% (32) · [[Yone]] 42% (31) · [[Twisted Fate]] 50% (30) · [[Ahri]] 40% (30) · [[Zed]] 45% (29) · [[Syndra]] 62% (26) · [[Locke]] 35% (26) · [[Akali]] 46% (26)
+**Face à (même poste)** : [[Sylas]] 23% (31) · [[Viktor]] 45% (29) · [[Twisted Fate]] 52% (25) · [[Yasuo]] 32% (25) · [[Syndra]] 70% (23) · [[Ahri]] 46% (22) · [[Yone]] 43% (21) · [[Akali]] 48% (21) · [[LeBlanc]] 37% (19) · [[Zed]] 37% (19)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Viktor]] : devant → [[Archangel's Staff]] (4/6) · derrière → [[Archangel's Staff]] (12/13)
-- vs [[Sylas]] : devant → [[Archangel's Staff]] (4/6) · derrière → [[Archangel's Staff]] (9/10)
-- vs [[Yasuo]] : derrière → [[Archangel's Staff]] (10/12)
-- vs [[Yone]] : devant → [[Archangel's Staff]] (3/5) · derrière → [[Archangel's Staff]] (9/13)
-- vs [[Twisted Fate]] : derrière → [[Archangel's Staff]] (8/10)
-- vs [[Ahri]] : derrière → [[Archangel's Staff]] (13/14)
-- vs [[Zed]] : derrière → [[Archangel's Staff]] (11/14)
-- vs [[Syndra]] : derrière → [[Archangel's Staff]] (8/9)
-- vs [[Locke]] : derrière → [[Archangel's Staff]] (6/8)
-- vs [[Akali]] : devant → [[Archangel's Staff]] (4/6) · derrière → [[Archangel's Staff]] (4/5)
+- vs [[Sylas]] : devant → [[Archangel's Staff]] (4/6) · derrière → [[Archangel's Staff]] (6/7)
+- vs [[Viktor]] : derrière → [[Archangel's Staff]] (11/12)
+- vs [[Twisted Fate]] : derrière → [[Archangel's Staff]] (8/9)
+- vs [[Yasuo]] : derrière → [[Archangel's Staff]] (7/8)
+- vs [[Syndra]] : derrière → [[Archangel's Staff]] (7/7)
+- vs [[Ahri]] : derrière → [[Archangel's Staff]] (9/10)
+- vs [[Yone]] : derrière → [[Archangel's Staff]] (6/9)
+- vs [[Akali]] : devant → [[Archangel's Staff]] (4/6)
+- vs [[LeBlanc]] : derrière → [[Archangel's Staff]] (4/6)
+- vs [[Zed]] : derrière → [[Archangel's Staff]] (7/10)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 123 | [[Archangel's Staff]] 78% · [[Rod of Ages]] 9% | [[Actualizer]] 65% · [[Zhonya's Hourglass]] 10% |
-| À égalité | 351 | [[Archangel's Staff]] 82% · [[Rod of Ages]] 11% | [[Actualizer]] 72% · [[Zhonya's Hourglass]] 8% |
-| Derrière | 285 | [[Archangel's Staff]] 81% · [[Rod of Ages]] 13% | [[Actualizer]] 68% · [[Zhonya's Hourglass]] 13% |
+| Devant | 91 | [[Archangel's Staff]] 79% · [[Rod of Ages]] 8% | [[Actualizer]] 64% · [[Zhonya's Hourglass]] 12% |
+| À égalité | 276 | [[Archangel's Staff]] 83% · [[Rod of Ages]] 10% | [[Actualizer]] 72% · [[Zhonya's Hourglass]] 9% |
+| Derrière | 218 | [[Archangel's Staff]] 83% · [[Rod of Ages]] 12% | [[Actualizer]] 70% · [[Zhonya's Hourglass]] 11% |

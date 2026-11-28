@@ -97,13 +97,13 @@ Hijacking an enemy places a Cooldown on them for {{ pertargetcooldown }}% (modif
 - Valeurs : `EnemyCooldownPercent` 2 · `EnemyCooldownTooltip` 200 · `MinimumEnemyCooldown` 40 · `UltHoldDuration` 90
 
 ## Builds observés (haut niveau)
-Source : 4760 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 3819 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Sylas Mid]] : 2258 parties · 47% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Sylas Jungle]] : 1624 parties · 52% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Sylas Support]] : 465 parties · 48% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Sylas Top]] : 388 parties · 44% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Sylas ADC]] : 25 parties · 36% de victoires · 1er objet [[Hextech Rocketbelt]] ⚠️ petit échantillon
+- [[Sylas Mid]] : 1804 parties · 48% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Sylas Jungle]] : 1306 parties · 52% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Sylas Support]] : 365 parties · 49% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Sylas Top]] : 323 parties · 45% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Sylas ADC]] : 21 parties · 38% de victoires · 1er objet [[Hextech Rocketbelt]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

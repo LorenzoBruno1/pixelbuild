@@ -2,48 +2,48 @@
 type: build
 champion: "Vex"
 role: Support
-games: 59
-winrate: 0.525
+games: 49
+winrate: 0.51
 patch: "16.23"
 ---
 # Vex Support
 
 Champion : [[Vex]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**59 parties Maître+ · 52% de victoires · 0% des parties**
+**49 parties Maître+ · 51% de victoires · 0% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Luden's Echo]] | 25 | 42% | 60% |
-| 1er objet : [[Stormsurge]] | 8 | 14% | 50% |
-| 1er objet : [[Hextech Rocketbelt]] | 6 | 10% | 33% |
-| Core : [[Luden's Echo]] → [[Shadowflame]] → [[Stormsurge]] | 3 | 5% | 67% |
-| Core : [[Stormsurge]] → [[Malignance]] → [[Shadowflame]] | 2 | 3% | 50% |
-| Core : [[Imperial Mandate]] → [[Malignance]] → [[Shadowflame]] | 2 | 3% | 0% |
-| Bottes : [[Sorcerer's Shoes]] | 38 | 64% | 58% |
-| Bottes : [[Ionian Boots of Lucidity]] | 12 | 20% | 42% |
-| Bottes : [[Boots of Swiftness]] | 3 | 5% | 33% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 28 | 48% | 61% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 19 | 32% | 37% |
-| Sorts : [[Flash]] + [[Ignite]] | 38 | 64% | 53% |
-| Sorts : [[Flash]] + [[Heal]] | 14 | 24% | 64% |
-| Compétences : Q>W>E (EQWQQRQWQWRW) | 42 | 71% | 55% |
-| Compétences : Q>E>W (EQQWQRQEQERWEEWRW) | 8 | 14% | 38% |
-| Runes : [[Electrocute]] · [[Taste of Blood]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Transcendence]] · Attack Speed, Adaptive Force, Health Scaling | 12 | 20% | 42% |
-| Runes : [[Electrocute]] · [[Taste of Blood]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health Scaling | 5 | 8% | 60% |
+| 1er objet : [[Luden's Echo]] | 19 | 39% | 63% |
+| 1er objet : [[Hextech Rocketbelt]] | 6 | 12% | 33% |
+| 1er objet : [[Stormsurge]] | 6 | 12% | 50% |
+| Core : [[Luden's Echo]] → [[Stormsurge]] | 7 | 14% | 57% |
+| Core : [[Luden's Echo]] → [[Shadowflame]] | 7 | 14% | 71% |
+| Core : [[Luden's Echo]] → [[Zhonya's Hourglass]] | 4 | 8% | 75% |
+| Bottes : [[Sorcerer's Shoes]] | 30 | 61% | 60% |
+| Bottes : [[Ionian Boots of Lucidity]] | 12 | 24% | 42% |
+| Bottes : [[Boots of Swiftness]] | 3 | 6% | 33% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 22 | 45% | 55% |
+| Départ : [[Health Potion]] + [[Health Potion]] | 15 | 31% | 40% |
+| Sorts : [[Flash]] + [[Ignite]] | 30 | 61% | 53% |
+| Sorts : [[Flash]] + [[Heal]] | 13 | 26% | 62% |
+| Compétences : Q>W>E (EQWQQRQWQWRWW) | 35 | 71% | 54% |
+| Compétences : Q>E>W (EQQWQRQEQERWEEWRW) | 7 | 14% | 29% |
+| Runes : [[Electrocute]] · [[Taste of Blood]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Transcendence]] · Attack Speed, Adaptive Force, Health Scaling | 6 | 12% | 33% |
+| Runes : [[Electrocute]] · [[Taste of Blood]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Attack Speed, Adaptive Force, Health Scaling | 5 | 10% | 60% |
 
-**Objets les plus achetés** : [[Luden's Echo]] 48% (61% V) · [[Stormsurge]] 36% (48% V) · [[Shadowflame]] 36% (52% V) · [[Zhonya's Hourglass]] 20% (83% V) · [[Malignance]] 17% (50% V) · [[Hextech Rocketbelt]] 14% (50% V) · [[Shurelya's Battlesong]] 5% (67% V) · [[Archangel's Staff]] 5% (67% V) · [[Blackfire Torch]] 5% (67% V) · [[Cryptbloom]] 3% (50% V) · [[Knight's Vow]] 3% (50% V) · [[Imperial Mandate]] 3% (0% V)
+**Objets les plus achetés** : [[Luden's Echo]] 45% (64% V) · [[Shadowflame]] 37% (56% V) · [[Stormsurge]] 31% (47% V) · [[Zhonya's Hourglass]] 22% (91% V) · [[Malignance]] 18% (44% V) · [[Hextech Rocketbelt]] 16% (50% V) · [[Blackfire Torch]] 6% (67% V) · [[Shurelya's Battlesong]] 4% (50% V) · [[Cryptbloom]] 4% (50% V) · [[Knight's Vow]] 4% (50% V) · [[Imperial Mandate]] 4% (0% V) · [[Archangel's Staff]] 4% (50% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Zhonya's Hourglass]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 89% V, ×2.7 plus souvent
-- [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 38% V
+- [[Zhonya's Hourglass]] si ≥ 3 AD ennemis : vs physical damage, 8 parties, 100% V, ×2.4 plus souvent
 - [[Ionian Boots of Lucidity]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 50% V
+- [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 38% V
 
-**Face à (même poste)** : [[Lux]] 0% (5) · [[Thresh]] 40% (5) · [[Alistar]] 20% (5)
+**Face à (même poste)** : [[Lux]] 0% (5) · [[Alistar]] 20% (5)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 19 | [[Stormsurge]] 37% · [[Shadowflame]] 16% | [[Shadowflame]] 36% · [[Zhonya's Hourglass]] 29% |
-| À égalité | 22 | [[Shadowflame]] 36% · [[Stormsurge]] 18% | [[Shadowflame]] 60% · [[Banshee's Veil]] 20% |
-| Derrière | 5 | [[Stormsurge]] 40% · [[Luden's Echo]] 20% | [[Shadowflame]] 100% |
+| Devant | 16 | [[Stormsurge]] 31% · [[Shadowflame]] 19% | [[Zhonya's Hourglass]] 33% · [[Shadowflame]] 25% |
+| À égalité | 19 | [[Shadowflame]] 42% · [[Zhonya's Hourglass]] 16% | [[Shadowflame]] 50% · [[Banshee's Veil]] 25% |
+| Derrière | 4 | [[Stormsurge]] 50% · [[Luden's Echo]] 25% | [[Shadowflame]] 100% |

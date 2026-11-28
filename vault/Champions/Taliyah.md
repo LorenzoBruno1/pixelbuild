@@ -92,13 +92,13 @@ This ability cannot be cast if Taliyah has taken damage from Champions or struct
 - Valeurs : `DamageLockoutTime` 3 · `MaxJumpRange` 700 · `MinJumpRange` 150 · `MaxJumpRangeOverWalls` 1000 · `WallDuration` 4 · `WallLength` 2500 / 4500 / 6500 · `DCapPassive` 0.1 · `MissileSpeed` 2000 · `ManaCost` 100
 
 ## Builds observés (haut niveau)
-Source : 1907 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1665 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Taliyah Mid]] : 849 parties · 52% de victoires · 1er objet [[Blackfire Torch]]
-- [[Taliyah Jungle]] : 818 parties · 50% de victoires · 1er objet [[Blackfire Torch]]
-- [[Taliyah ADC]] : 154 parties · 52% de victoires · 1er objet [[Blackfire Torch]]
-- [[Taliyah Support]] : 64 parties · 44% de victoires · 1er objet [[Luden's Echo]]
-- [[Taliyah Top]] : 22 parties · 41% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
+- [[Taliyah Jungle]] : 730 parties · 51% de victoires · 1er objet [[Blackfire Torch]]
+- [[Taliyah Mid]] : 715 parties · 52% de victoires · 1er objet [[Blackfire Torch]]
+- [[Taliyah ADC]] : 144 parties · 50% de victoires · 1er objet [[Blackfire Torch]]
+- [[Taliyah Support]] : 61 parties · 41% de victoires · 1er objet [[Luden's Echo]]
+- [[Taliyah Top]] : 15 parties · 40% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

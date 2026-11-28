@@ -95,11 +95,11 @@ Pulses cosmic energy onto nearby allied champions after a delay, making them inv
 - Valeurs : `InitialDelay` 2.5 · `InvulnDuration` 2.5
 
 ## Builds observés (haut niveau)
-Source : 1010 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 826 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Taric Support]] : 967 parties · 50% de victoires · 1er objet [[Locket of the Iron Solari]]
-- [[Taric Jungle]] : 28 parties · 50% de victoires · 1er objet [[Rod of Ages]] ⚠️ petit échantillon
-- [[Taric Top]] : 15 parties · 40% de victoires · 1er objet [[Iceborn Gauntlet]] ⚠️ petit échantillon
+- [[Taric Support]] : 792 parties · 50% de victoires · 1er objet [[Locket of the Iron Solari]]
+- [[Taric Jungle]] : 23 parties · 48% de victoires · 1er objet [[Rod of Ages]] ⚠️ petit échantillon
+- [[Taric Top]] : 11 parties · 46% de victoires · 1er objet [[Iceborn Gauntlet]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

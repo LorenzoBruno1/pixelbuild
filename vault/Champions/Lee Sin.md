@@ -99,12 +99,12 @@ Enemies the target collides with are briefly Knocked Up and take {{ damage }} pl
 - Valeurs : `BaseDamage` 150 / 350 / 550 · `PercentHPCarryThrough` 12 / 15 / 18 · `KickDistance` 800
 
 ## Builds observés (haut niveau)
-Source : 5309 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 4348 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Lee Sin Jungle]] : 5049 parties · 48% de victoires · 1er objet [[Eclipse]]
-- [[Lee Sin Support]] : 132 parties · 36% de victoires · 1er objet [[Hubris]]
-- [[Lee Sin Mid]] : 72 parties · 49% de victoires · 1er objet [[Eclipse]]
-- [[Lee Sin Top]] : 56 parties · 34% de victoires · 1er objet [[Eclipse]]
+- [[Lee Sin Jungle]] : 4134 parties · 48% de victoires · 1er objet [[Eclipse]]
+- [[Lee Sin Support]] : 108 parties · 39% de victoires · 1er objet [[Hubris]]
+- [[Lee Sin Mid]] : 63 parties · 52% de victoires · 1er objet [[Eclipse]]
+- [[Lee Sin Top]] : 43 parties · 33% de victoires · 1er objet [[Eclipse]]
 
 ## Conseils
 **Avec :**

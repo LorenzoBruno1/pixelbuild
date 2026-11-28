@@ -91,9 +91,9 @@ Hecarim summons spectral riders and charges forward, dealing magic damage in a l
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `FearDurationMin` 0.75 · `FearDurationMax` 1.5 · `APRatio` 1 · `DashSpeed` 1100 · `MaxDashRange` 1000 · `RangeForMaxFearDuration` 950
 
 ## Builds observés (haut niveau)
-Source : 1733 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1406 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Hecarim Jungle]] : 1733 parties · 53% de victoires · 1er objet [[Spear of Shojin]]
+- [[Hecarim Jungle]] : 1406 parties · 53% de victoires · 1er objet [[Spear of Shojin]]
 
 ## Conseils
 **Avec :**

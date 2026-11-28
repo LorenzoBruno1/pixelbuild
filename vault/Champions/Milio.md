@@ -96,9 +96,9 @@ Milio unleashes a wave of soothing flames that heal and remove crowd control eff
 - Valeurs : `HealBase` 150 / 250 / 350 · `TenacityDuration` 3 · `TenacityAmount` 0.65 · `HealFXDelay` 0.1
 
 ## Builds observés (haut niveau)
-Source : 1741 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1412 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Milio Support]] : 1741 parties · 49% de victoires · 1er objet [[Echoes of Helia]]
+- [[Milio Support]] : 1412 parties · 50% de victoires · 1er objet [[Echoes of Helia]]
 
 ## Conseils
 **Avec :**

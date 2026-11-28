@@ -99,12 +99,11 @@ Senna calls upon the relic stones of fallen Sentinels, splitting her relic canno
 - Valeurs : `Damage` 250 / 400 / 550 · `Shield` 120 / 160 / 200 · `ShieldDuration` 3 · `PostCastAnimLock` 0.5 · `DamageAPRatio` 0.7 · `ShieldAPRatio` 0.5
 
 ## Builds observés (haut niveau)
-Source : 1751 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1443 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Senna Support]] : 1612 parties · 51% de victoires · 1er objet [[Black Cleaver]]
-- [[Senna ADC]] : 107 parties · 46% de victoires · 1er objet [[Statikk Shiv]]
-- [[Senna Top]] : 21 parties · 19% de victoires · 1er objet [[Statikk Shiv]] ⚠️ petit échantillon
-- [[Senna Mid]] : 11 parties · 46% de victoires · 1er objet [[Statikk Shiv]] ⚠️ petit échantillon
+- [[Senna Support]] : 1336 parties · 51% de victoires · 1er objet [[Black Cleaver]]
+- [[Senna ADC]] : 91 parties · 45% de victoires · 1er objet [[Statikk Shiv]]
+- [[Senna Top]] : 16 parties · 19% de victoires · 1er objet [[Statikk Shiv]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

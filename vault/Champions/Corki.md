@@ -92,11 +92,11 @@ This Ability has up to {{ maxammotooltip }} charges. Basic attacks against champ
 - Valeurs : `BaseDamage` 100 / 190 / 280 · `ADRatio` 0.9 · `RBaseMissileRadius` 200 · `RBigOneMissileRadius` 300 · `RBigOneMultiplier` 2 · `CDReductionOnHit` 2 · `MaxAmmoTOOLTIP` 4 · `AmmoWhenLearned` 2
 
 ## Builds observés (haut niveau)
-Source : 1826 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1663 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Corki ADC]] : 1482 parties · 50% de victoires · 1er objet [[Essence Reaver]]
-- [[Corki Mid]] : 192 parties · 47% de victoires · 1er objet [[Trinity Force]]
-- [[Corki Top]] : 152 parties · 42% de victoires · 1er objet [[Trinity Force]]
+- [[Corki ADC]] : 1368 parties · 50% de victoires · 1er objet [[Essence Reaver]]
+- [[Corki Mid]] : 166 parties · 48% de victoires · 1er objet [[Trinity Force]]
+- [[Corki Top]] : 129 parties · 41% de victoires · 1er objet [[Trinity Force]]
 
 ## Conseils
 **Avec :**

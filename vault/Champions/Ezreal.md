@@ -87,13 +87,13 @@ Ezreal winds up before firing a powerful barrage of energy that deals massive da
 - Valeurs : `BaseDamage` 350 / 600 / 850 · `DamageReductionPerHit` 0.1 · `MinimumDamagePercent` 0.3 · `RAPRatio` 1.2 · `BaseDamageMinionMonster` 150 / 225 / 300
 
 ## Builds observés (haut niveau)
-Source : 6449 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 5440 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Ezreal ADC]] : 5991 parties · 47% de victoires · 1er objet [[Trinity Force]]
-- [[Ezreal Mid]] : 323 parties · 42% de victoires · 1er objet [[Hextech Gunblade]]
-- [[Ezreal Support]] : 70 parties · 37% de victoires · 1er objet [[Umbral Glaive]]
-- [[Ezreal Top]] : 51 parties · 37% de victoires · 1er objet [[Trinity Force]]
-- [[Ezreal Jungle]] : 14 parties · 43% de victoires · 1er objet [[Trinity Force]] ⚠️ petit échantillon
+- [[Ezreal ADC]] : 5048 parties · 47% de victoires · 1er objet [[Trinity Force]]
+- [[Ezreal Mid]] : 281 parties · 42% de victoires · 1er objet [[Hextech Gunblade]]
+- [[Ezreal Support]] : 55 parties · 33% de victoires · 1er objet [[Umbral Glaive]]
+- [[Ezreal Top]] : 45 parties · 33% de victoires · 1er objet [[Trinity Force]]
+- [[Ezreal Jungle]] : 11 parties · 55% de victoires · 1er objet [[Trinity Force]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -20,23 +20,20 @@ Damaging Abilities Slow enemies below 50% Health by 30% for 1 second.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Ezreal ADC]] : acheté dans 29% des parties (1753), 49% de victoires
-- [[Kha'Zix Jungle]] : acheté dans 31% des parties (605), 56% de victoires
-- [[Zed Mid]] : acheté dans 21% des parties (594), 51% de victoires
-- [[Jayce Top]] : acheté dans 18% des parties (428), 49% de victoires
-- [[Qiyana Jungle]] : acheté dans 21% des parties (405), 53% de victoires
-- [[Kayn Jungle]] : acheté dans 16% des parties (387), 49% de victoires
-- [[Yorick Top]] : acheté dans 20% des parties (254), 56% de victoires
-- [[Jayce Jungle]] : acheté dans 23% des parties (253), 50% de victoires
-- [[Qiyana Mid]] : acheté dans 30% des parties (232), 50% de victoires
-- [[Zed Jungle]] : acheté dans 24% des parties (201), 46% de victoires
-- [[Talon Jungle]] : acheté dans 13% des parties (186), 57% de victoires
-- [[Naafiri Jungle]] : acheté dans 12% des parties (175), 61% de victoires
+- [[Ezreal ADC]] : acheté dans 28% des parties (1419), 49% de victoires
+- [[Zed Mid]] : acheté dans 20% des parties (465), 51% de victoires
+- [[Kha'Zix Jungle]] : acheté dans 30% des parties (465), 58% de victoires
+- [[Jayce Top]] : acheté dans 19% des parties (357), 48% de victoires
+- [[Kayn Jungle]] : acheté dans 16% des parties (313), 49% de victoires
+- [[Qiyana Jungle]] : acheté dans 20% des parties (308), 51% de victoires
+- [[Jayce Jungle]] : acheté dans 22% des parties (217), 50% de victoires
+- [[Yorick Top]] : acheté dans 21% des parties (211), 56% de victoires
+- [[Qiyana Mid]] : acheté dans 30% des parties (186), 50% de victoires
+- [[Talon Jungle]] : acheté dans 13% des parties (155), 56% de victoires
+- [[Zed Jungle]] : acheté dans 22% des parties (145), 47% de victoires
+- [[Naafiri Jungle]] : acheté dans 11% des parties (140), 59% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Zed Top]] si ≥ 2 assassins (33 parties)
-- [[Zed Support]] si ≥ 2 tanks (10 parties)
-- [[Ezreal Mid]] si ≥ 2 tanks (20 parties)
-- [[Naafiri Jungle]] si ≥ 3 heavy CC (14 parties)
-- [[Naafiri Mid]] si ≥ 3 heavy CC (10 parties)
-- [[Jayce Mid]] si ≥ 3 AD (45 parties)
+- [[Zed Top]] si ≥ 2 assassins (26 parties)
+- [[Zed Support]] si ≥ 2 tanks (8 parties)
+- [[Jayce Mid]] si ≥ 3 AD (37 parties)

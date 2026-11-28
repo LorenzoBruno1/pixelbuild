@@ -94,11 +94,11 @@ Tristana loads a massive cannonball into her weapon and fires it at an enemy uni
 - Valeurs : `BaseDamage` 225 / 275 / 325 · `KnockbackDistance` 600 / 800 / 1000 · `KnockbackArea` 200 · `StunDuration` 0.4 / 0.55 / 0.7 · `APRatio` 1
 
 ## Builds observés (haut niveau)
-Source : 2880 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2206 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Tristana ADC]] : 2460 parties · 50% de victoires · 1er objet [[Yun Tal Wildarrows]]
-- [[Tristana Mid]] : 309 parties · 47% de victoires · 1er objet [[Yun Tal Wildarrows]]
-- [[Tristana Top]] : 111 parties · 40% de victoires · 1er objet [[Yun Tal Wildarrows]]
+- [[Tristana ADC]] : 1882 parties · 49% de victoires · 1er objet [[Yun Tal Wildarrows]]
+- [[Tristana Mid]] : 245 parties · 45% de victoires · 1er objet [[Yun Tal Wildarrows]]
+- [[Tristana Top]] : 79 parties · 42% de victoires · 1er objet [[Yun Tal Wildarrows]]
 
 ## Conseils
 **Avec :**

@@ -92,12 +92,12 @@ Subsequent shots within {{ manacostduration }} seconds cost an additional {{ bas
 - Valeurs : `Damage` 100 / 140 / 180 · `ManaCostDuration` 8 · `Range` 130 / 155 / 180 · `BaseCost` 40 · `ManaCostCap` 400 · `VisionDebuffDuration` 2 · `FinalDamageMult` 2 · `MaxExtraCost` 360 · `VisionRadius` 400 · `MidDamageMult` 1.5 · `TooltipMissingHealthDamageAmp` 0.833 · `APRatio` 0.35 / 0.4 / 0.45
 
 ## Builds observés (haut niveau)
-Source : 1143 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 923 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Kog'Maw ADC]] : 801 parties · 53% de victoires · 1er objet [[Guinsoo's Rageblade]]
-- [[Kog'Maw Mid]] : 233 parties · 50% de victoires · 1er objet [[Dusk and Dawn]]
-- [[Kog'Maw Top]] : 73 parties · 48% de victoires · 1er objet [[Dusk and Dawn]]
-- [[Kog'Maw Support]] : 25 parties · 36% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
+- [[Kog'Maw ADC]] : 645 parties · 53% de victoires · 1er objet [[Guinsoo's Rageblade]]
+- [[Kog'Maw Mid]] : 186 parties · 50% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Kog'Maw Top]] : 61 parties · 44% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Kog'Maw Support]] : 20 parties · 40% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
 - [[Kog'Maw Jungle]] : 11 parties · 46% de victoires · 1er objet [[Dusk and Dawn]] ⚠️ petit échantillon
 
 ## Conseils

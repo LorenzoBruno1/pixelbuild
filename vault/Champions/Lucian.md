@@ -100,11 +100,11 @@ Total Damage: {{ totaldamage }} physical damage
 - Valeurs : `BaseDamage` 15 / 30 / 45 · `DamageADRatio` 0.25 · `DamageAPRatio` 0.15 · `CritValueMod` 1 · `PercentDamageAmpToMinions` 200 · `NumShots` 22 · `Duration` 3 · `RecastLockout` 0.75 · `RangeCheck` 1050 · `VisionBubbleRadius` 100 · `VisionBubbleDuration` 1
 
 ## Builds observés (haut niveau)
-Source : 2977 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2399 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Lucian ADC]] : 2737 parties · 49% de victoires · 1er objet [[Essence Reaver]]
-- [[Lucian Mid]] : 176 parties · 39% de victoires · 1er objet [[Essence Reaver]]
-- [[Lucian Top]] : 64 parties · 45% de victoires · 1er objet [[Essence Reaver]]
+- [[Lucian ADC]] : 2209 parties · 49% de victoires · 1er objet [[Essence Reaver]]
+- [[Lucian Mid]] : 139 parties · 38% de victoires · 1er objet [[Essence Reaver]]
+- [[Lucian Top]] : 51 parties · 45% de victoires · 1er objet [[Essence Reaver]]
 
 ## Conseils
 **Avec :**

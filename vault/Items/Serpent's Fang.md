@@ -20,25 +20,22 @@ If they were not already affected by Shield Reaver, reduce Shields on them by %.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Zed Mid]] : acheté dans 18% des parties (526), 48% de victoires
-- [[Jayce Top]] : acheté dans 21% des parties (494), 51% de victoires
-- [[Qiyana Jungle]] : acheté dans 25% des parties (480), 49% de victoires
-- [[Kha'Zix Jungle]] : acheté dans 19% des parties (364), 53% de victoires
-- [[Talon Jungle]] : acheté dans 24% des parties (341), 55% de victoires
-- [[Jayce Jungle]] : acheté dans 30% des parties (334), 50% de victoires
-- [[Kayn Jungle]] : acheté dans 13% des parties (315), 45% de victoires
-- [[Rengar Jungle]] : acheté dans 22% des parties (257), 49% de victoires
-- [[Naafiri Jungle]] : acheté dans 13% des parties (193), 52% de victoires
-- [[Pantheon Support]] : acheté dans 16% des parties (181), 47% de victoires
-- [[Senna Support]] : acheté dans 10% des parties (167), 57% de victoires
-- [[Lee Sin Jungle]] : acheté dans 3% des parties (165), 51% de victoires
+- [[Zed Mid]] : acheté dans 19% des parties (430), 49% de victoires
+- [[Jayce Top]] : acheté dans 21% des parties (400), 50% de victoires
+- [[Qiyana Jungle]] : acheté dans 26% des parties (400), 48% de victoires
+- [[Jayce Jungle]] : acheté dans 30% des parties (296), 50% de victoires
+- [[Kha'Zix Jungle]] : acheté dans 19% des parties (291), 54% de victoires
+- [[Talon Jungle]] : acheté dans 24% des parties (287), 56% de victoires
+- [[Kayn Jungle]] : acheté dans 13% des parties (260), 43% de victoires
+- [[Rengar Jungle]] : acheté dans 22% des parties (215), 48% de victoires
+- [[Naafiri Jungle]] : acheté dans 13% des parties (167), 52% de victoires
+- [[Pantheon Support]] : acheté dans 16% des parties (152), 49% de victoires
+- [[Senna Support]] : acheté dans 11% des parties (144), 56% de victoires
+- [[Lee Sin Jungle]] : acheté dans 3% des parties (141), 51% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Zed Support]] si ≥ 2 assassins (9 parties)
 - [[Garen Mid]] si ≥ 2 assassins (16 parties)
-- [[Naafiri Top]] si ≥ 2 assassins (9 parties)
-- [[Jayce Mid]] si ≥ 3 AD (26 parties)
-- [[Gangplank Mid]] si ≥ 2 assassins (8 parties)
-- [[Qiyana Top]] si ≥ 3 AD (14 parties)
-- [[Qiyana Support]] si ≥ 2 assassins (8 parties)
-- [[Pantheon Mid]] si ≥ 3 AP (22 parties)
+- [[Garen Mid]] si ≥ 3 AD (12 parties)
+- [[Jayce Mid]] si ≥ 3 AD (22 parties)
+- [[Qiyana Top]] si ≥ 3 AD (13 parties)
+- [[Qiyana Top]] si ≥ 2 assassins (12 parties)

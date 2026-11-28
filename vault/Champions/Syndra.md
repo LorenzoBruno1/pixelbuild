@@ -111,12 +111,12 @@ Syndra draws on her full cataclysmic power, launching the 3 Dark Spheres orbitin
 - Valeurs : `DamagePerSphere` 80 / 120 / 160 · `MaxSpheresToUse` 7 · `UpgradeExecuteThreshold` 0.15 · `QHastePerRank` 10 · `TOOLTIPONLYTotalQHaste` 10 / 20 / 30 · `MinSpheresToUse` 3 · `APRatio` 0.2
 
 ## Builds observés (haut niveau)
-Source : 2886 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2324 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Syndra Mid]] : 2513 parties · 47% de victoires · 1er objet [[Luden's Echo]]
-- [[Syndra ADC]] : 264 parties · 51% de victoires · 1er objet [[Blackfire Torch]]
-- [[Syndra Support]] : 63 parties · 51% de victoires · 1er objet [[Luden's Echo]]
-- [[Syndra Top]] : 46 parties · 59% de victoires · 1er objet [[Blackfire Torch]]
+- [[Syndra Mid]] : 2024 parties · 47% de victoires · 1er objet [[Luden's Echo]]
+- [[Syndra ADC]] : 216 parties · 52% de victoires · 1er objet [[Blackfire Torch]]
+- [[Syndra Support]] : 50 parties · 44% de victoires · 1er objet [[Luden's Echo]]
+- [[Syndra Top]] : 34 parties · 56% de victoires · 1er objet [[Blackfire Torch]]
 
 ## Conseils
 **Avec :**

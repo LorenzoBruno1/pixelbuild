@@ -91,9 +91,9 @@ Xayah leaps into the air becoming untargetable and throwing out a fan of daggers
 - Valeurs : `RBaseDamage` 200 / 300 / 400 · `RAttackDelay` 1 · `RUntargetable` 1.25
 
 ## Builds observés (haut niveau)
-Source : 2320 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1889 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Xayah ADC]] : 2320 parties · 53% de victoires · 1er objet [[Yun Tal Wildarrows]]
+- [[Xayah ADC]] : 1889 parties · 54% de victoires · 1er objet [[Yun Tal Wildarrows]]
 
 ## Conseils
 **Avec :**

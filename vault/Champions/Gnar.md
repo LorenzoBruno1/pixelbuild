@@ -101,10 +101,10 @@ Mega Gnar: Gnar tosses nearby enemies, dealing {{ damage }} physical damage, Kno
 - Valeurs : `RBaseDamage` 200 / 300 / 400 · `RHyperMovementSpeedPercent` 40 / 60 / 80 · `RCCDuration` 1.25 / 1.5 / 1.75 · `RAoESize` 475 · `RKnockbackDistance` 500 · `RSlowPercent` 45 · `RWallHitDamageMultiplier` 150
 
 ## Builds observés (haut niveau)
-Source : 1282 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1080 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Gnar Top]] : 1271 parties · 51% de victoires · 1er objet [[Trinity Force]]
-- [[Gnar Mid]] : 11 parties · 55% de victoires · 1er objet [[Trinity Force]] ⚠️ petit échantillon
+- [[Gnar Top]] : 1070 parties · 51% de victoires · 1er objet [[Trinity Force]]
+- [[Gnar Mid]] : 10 parties · 50% de victoires · 1er objet [[Trinity Force]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

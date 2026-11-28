@@ -112,12 +112,12 @@ After {{ fadetime }} seconds, Rengar becomes Camouflaged and can leap without be
 - Valeurs : `StealthDuration` 12 / 16 / 20 · `EnemyDetectionRange` 1600 · `SelfVisionRange` 2500 / 3000 / 3500 · `SelfRevealRange` 750 · `StealthMS` 40 / 50 / 60 · `FadeTime` 2 · `ArmorShred` 15 / 20 / 25 · `ArmorShredDuration` 4 · `LeapRange` 725
 
 ## Builds observés (haut niveau)
-Source : 1320 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1083 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Rengar Jungle]] : 1182 parties · 48% de victoires · 1er objet [[Umbral Glaive]]
-- [[Rengar Top]] : 81 parties · 54% de victoires · 1er objet [[Ravenous Hydra]]
-- [[Rengar Support]] : 42 parties · 40% de victoires · 1er objet [[Umbral Glaive]]
-- [[Rengar ADC]] : 15 parties · 67% de victoires · 1er objet [[Hubris]] ⚠️ petit échantillon
+- [[Rengar Jungle]] : 967 parties · 48% de victoires · 1er objet [[Umbral Glaive]]
+- [[Rengar Top]] : 67 parties · 54% de victoires · 1er objet [[Ravenous Hydra]]
+- [[Rengar Support]] : 36 parties · 39% de victoires · 1er objet [[Umbral Glaive]]
+- [[Rengar ADC]] : 13 parties · 62% de victoires · 1er objet [[Hubris]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

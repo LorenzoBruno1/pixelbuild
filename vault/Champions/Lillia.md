@@ -98,10 +98,10 @@ When awakened by damage, they take an additional {{ totaldamage }} magic damage.
 - Valeurs : `DrowsyDuration` 1.5 · `SleepDuration` 2.5 / 2.75 / 3 · `ImpactDamage` 25 · `BreakDamageBase` 100 / 150 / 200 · `InitialSlow` -0.1
 
 ## Builds observés (haut niveau)
-Source : 1229 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 973 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Lillia Jungle]] : 1200 parties · 51% de victoires · 1er objet [[Liandry's Torment]]
-- [[Lillia Top]] : 29 parties · 34% de victoires · 1er objet [[Liandry's Torment]] ⚠️ petit échantillon
+- [[Lillia Jungle]] : 951 parties · 51% de victoires · 1er objet [[Liandry's Torment]]
+- [[Lillia Top]] : 22 parties · 27% de victoires · 1er objet [[Liandry's Torment]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

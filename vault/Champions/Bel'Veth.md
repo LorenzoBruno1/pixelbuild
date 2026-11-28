@@ -104,10 +104,10 @@ True form lasts {{ steroidduration }} seconds, increased to {{ steroiddurationup
 - Valeurs : `PassiveStacksOnDevour` 1 · `OnHitDamage` 2 / 4 / 6 · `CorpseDuration` 15 · `BaseDamage` 150 / 200 / 250 · `MissingHealthDamage` 0.2 · `AoERange` 500 · `MaxExecuteVsMonsters` 1500 · `SteroidDuration` 45 · `SteroidDurationUpgrade` 90 · `StackThresholdForUpgrade` 40 · `StackThresholdForPermanent` 80 · `VoidDuration` 180 · `MinionRadius` 1000 · `BonusAARange` 25 / 75 / 125 · `RPassiveStackDuration` 5 · `BaseMaxHealth` 100 / 250 / 400 · `TotalASMod` 0.06 / 0.13 / 0.2 · `MaxEpicMonsterStacks` 8 · `VoidlingHPScale` 0.2 / 0.45 / 0.7 · `VoidlingADScale` 1.1 · `MeleeVoidlingSkinScaleMod` 0.15 · `VoidlingMovementSpeedMod` 100 · `SizeIncreasePercent` 0.05 / 0.13 / 0.21
 
 ## Builds observés (haut niveau)
-Source : 1032 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 861 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Bel'Veth Jungle]] : 1019 parties · 52% de victoires · 1er objet [[Kraken Slayer]]
-- [[Bel'Veth Top]] : 13 parties · 15% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
+- [[Bel'Veth Jungle]] : 850 parties · 53% de victoires · 1er objet [[Kraken Slayer]]
+- [[Bel'Veth Top]] : 11 parties · 18% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

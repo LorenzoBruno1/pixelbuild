@@ -102,11 +102,10 @@ When the blessing ends, all units inside heal for {{ healflat }} Health.{{ spell
 - Valeurs : `HealFlat` 225 / 300 / 375 · `BuffDuration` 4 · `AoERadius` 530
 
 ## Builds observés (haut niveau)
-Source : 1114 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 905 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Kindred Jungle]] : 1077 parties · 50% de victoires · 1er objet [[Kraken Slayer]]
-- [[Kindred Mid]] : 23 parties · 65% de victoires · 1er objet [[Trinity Force]] ⚠️ petit échantillon
-- [[Kindred ADC]] : 14 parties · 50% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
+- [[Kindred Jungle]] : 895 parties · 49% de victoires · 1er objet [[Kraken Slayer]]
+- [[Kindred ADC]] : 10 parties · 40% de victoires · 1er objet [[Yun Tal Wildarrows]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

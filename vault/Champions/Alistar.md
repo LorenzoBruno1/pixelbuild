@@ -91,10 +91,10 @@ Alistar lets out a wild roar, removing all crowd control effects on himself, and
 - Valeurs : `RDuration` 7 · `RDamageReduction` 55 / 65 / 75
 
 ## Builds observés (haut niveau)
-Source : 2463 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2090 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Alistar Support]] : 2439 parties · 53% de victoires · 1er objet [[Zeke's Convergence]]
-- [[Alistar Top]] : 24 parties · 42% de victoires · 1er objet [[Imperial Mandate]] ⚠️ petit échantillon
+- [[Alistar Support]] : 2070 parties · 53% de victoires · 1er objet [[Zeke's Convergence]]
+- [[Alistar Top]] : 20 parties · 40% de victoires · 1er objet [[Imperial Mandate]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

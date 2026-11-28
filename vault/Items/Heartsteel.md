@@ -22,21 +22,19 @@ For each 1000 max Health, gain 3% increased size, up to 30%.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Cho'Gath Jungle]] : acheté dans 78% des parties (1324), 52% de victoires
-- [[Dr. Mundo Top]] : acheté dans 91% des parties (861), 53% de victoires
-- [[Tahm Kench Support]] : acheté dans 80% des parties (685), 50% de victoires
-- [[Cho'Gath Top]] : acheté dans 62% des parties (602), 49% de victoires
-- [[Sejuani Jungle]] : acheté dans 67% des parties (586), 52% de victoires
-- [[Skarner Jungle]] : acheté dans 83% des parties (534), 52% de victoires
-- [[Tahm Kench Top]] : acheté dans 85% des parties (450), 45% de victoires
-- [[Sion Top]] : acheté dans 35% des parties (315), 45% de victoires
-- [[Dr. Mundo Jungle]] : acheté dans 97% des parties (205), 51% de victoires
-- [[Shen Top]] : acheté dans 16% des parties (132), 48% de victoires
-- [[Nautilus Support]] : acheté dans 3% des parties (109), 50% de victoires
-- [[Shen Support]] : acheté dans 34% des parties (94), 56% de victoires
+- [[Cho'Gath Jungle]] : acheté dans 79% des parties (1078), 53% de victoires
+- [[Dr. Mundo Top]] : acheté dans 92% des parties (704), 53% de victoires
+- [[Tahm Kench Support]] : acheté dans 80% des parties (569), 50% de victoires
+- [[Sejuani Jungle]] : acheté dans 67% des parties (481), 50% de victoires
+- [[Cho'Gath Top]] : acheté dans 61% des parties (463), 48% de victoires
+- [[Skarner Jungle]] : acheté dans 84% des parties (456), 51% de victoires
+- [[Tahm Kench Top]] : acheté dans 84% des parties (359), 46% de victoires
+- [[Sion Top]] : acheté dans 34% des parties (261), 44% de victoires
+- [[Dr. Mundo Jungle]] : acheté dans 97% des parties (185), 49% de victoires
+- [[Shen Top]] : acheté dans 17% des parties (114), 47% de victoires
+- [[Nautilus Support]] : acheté dans 3% des parties (82), 46% de victoires
+- [[Shen Support]] : acheté dans 34% des parties (73), 57% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Tahm Kench Mid]] si ≥ 2 tanks (8 parties)
-- [[Sion Top]] si ≥ 3 heavy CC (30 parties)
-- [[Sion Support]] si ≥ 2 tanks (21 parties)
+- [[Sion Support]] si ≥ 2 tanks (17 parties)
 - [[Sejuani Support]] si ≥ 2 assassins (9 parties)

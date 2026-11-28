@@ -99,9 +99,9 @@ Passive: Leveling up this Ability allows Kha'zix to Evolve one of his Abilities,
 - Valeurs : `StealthDuration` 1.25 · `RecastWindow` 12 · `BonusMovementSpeedPercent` 0.4 · `EvolutionsAvailable` 1 / 2 / 3 · `EvolvedStealthDuration` 2 · `RecastCD` 2 · `NumberOfCasts` 2 · `EvolvedNumberOfCasts` 3
 
 ## Builds observés (haut niveau)
-Source : 1927 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1525 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Kha'Zix Jungle]] : 1927 parties · 48% de victoires · 1er objet [[Umbral Glaive]]
+- [[Kha'Zix Jungle]] : 1525 parties · 48% de victoires · 1er objet [[Umbral Glaive]]
 
 ## Conseils
 **Avec :**

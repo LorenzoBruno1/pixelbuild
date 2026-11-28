@@ -23,20 +23,18 @@ Gain Move Speed and Ghosting for  seconds.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Jayce Top]] : acheté dans 58% des parties (1356), 48% de victoires
-- [[Darius Top]] : acheté dans 44% des parties (1010), 50% de victoires
-- [[Graves Jungle]] : acheté dans 37% des parties (998), 50% de victoires
-- [[Pyke Support]] : acheté dans 44% des parties (766), 52% de victoires
-- [[Jhin ADC]] : acheté dans 12% des parties (748), 50% de victoires
-- [[Shaco Jungle]] : acheté dans 30% des parties (465), 46% de victoires
-- [[Garen Top]] : acheté dans 19% des parties (374), 55% de victoires
-- [[Kha'Zix Jungle]] : acheté dans 17% des parties (336), 51% de victoires
-- [[Jayce Jungle]] : acheté dans 29% des parties (323), 43% de victoires
-- [[Talon Jungle]] : acheté dans 20% des parties (288), 58% de victoires
-- [[Varus ADC]] : acheté dans 23% des parties (260), 51% de victoires
-- [[Darius Jungle]] : acheté dans 85% des parties (243), 56% de victoires
+- [[Jayce Top]] : acheté dans 59% des parties (1109), 47% de victoires
+- [[Graves Jungle]] : acheté dans 38% des parties (832), 50% de victoires
+- [[Darius Top]] : acheté dans 46% des parties (820), 51% de victoires
+- [[Jhin ADC]] : acheté dans 12% des parties (650), 51% de victoires
+- [[Pyke Support]] : acheté dans 43% des parties (595), 53% de victoires
+- [[Shaco Jungle]] : acheté dans 29% des parties (354), 47% de victoires
+- [[Garen Top]] : acheté dans 19% des parties (317), 56% de victoires
+- [[Jayce Jungle]] : acheté dans 29% des parties (279), 43% de victoires
+- [[Kha'Zix Jungle]] : acheté dans 18% des parties (274), 51% de victoires
+- [[Talon Jungle]] : acheté dans 18% des parties (219), 58% de victoires
+- [[Varus ADC]] : acheté dans 22% des parties (203), 49% de victoires
+- [[Talon Mid]] : acheté dans 48% des parties (203), 57% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Garen Mid]] si ≥ 3 AP (22 parties)
-- [[Vi Support]] si ≥ 3 AD (8 parties)
-- [[Pantheon Mid]] si ≥ 3 heavy CC (8 parties)
+- [[Garen Mid]] si ≥ 3 AP (21 parties)

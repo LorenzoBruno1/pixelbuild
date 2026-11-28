@@ -112,11 +112,11 @@ Third Cast: Fire five needles to deal {{ totaldamage5 }} magic damage{{ spellmod
 - Valeurs : `DebuffDuration` 1.5 · `SlowAmount` 0.15 · `BaseDamage` 30 / 50 / 70 · `InitialSlow` -0.4 / -0.5 / -0.6 · `SubsequentSlow` -0.15 / -0.2 / -0.25 · `LockoutTime` 1
 
 ## Builds observés (haut niveau)
-Source : 1114 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 949 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Gwen Top]] : 821 parties · 49% de victoires · 1er objet [[Dusk and Dawn]]
-- [[Gwen Jungle]] : 218 parties · 47% de victoires · 1er objet [[Dusk and Dawn]]
-- [[Gwen Mid]] : 75 parties · 52% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Gwen Top]] : 691 parties · 49% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Gwen Jungle]] : 187 parties · 49% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Gwen Mid]] : 71 parties · 52% de victoires · 1er objet [[Dusk and Dawn]]
 
 ## Conseils
 **Avec :**

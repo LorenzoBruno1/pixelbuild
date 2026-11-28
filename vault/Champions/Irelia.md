@@ -101,11 +101,11 @@ Irelia fires a massive number of blades that explode outward upon hitting an ene
 - Valeurs : `BaseMissileDamage` 125 / 200 / 275 · `BaseZoneDamage` 125 / 200 / 275 · `CCDuration` 1.5 · `SlowAmount` 90 · `MarkDuration` 5 · `ZoneDuration` 2.5 · `CooldownAmount` 0.5 / 1 / 1.5 · `APRatio` 1
 
 ## Builds observés (haut niveau)
-Source : 2395 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1902 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Irelia Top]] : 1455 parties · 52% de victoires · 1er objet [[Blade of The Ruined King]]
-- [[Irelia Mid]] : 909 parties · 51% de victoires · 1er objet [[Blade of The Ruined King]]
-- [[Irelia ADC]] : 31 parties · 55% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Irelia Top]] : 1142 parties · 53% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Irelia Mid]] : 732 parties · 52% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Irelia ADC]] : 28 parties · 54% de victoires · 1er objet [[Blade of The Ruined King]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

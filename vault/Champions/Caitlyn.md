@@ -97,12 +97,12 @@ Damage scales with Caitlyn's Critical Strike chance and Critical Strike Damage.{
 - Valeurs : `RBaseDamage` 300 / 475 / 650 · `RADRatio` 1 · `CriticalStrikeModifier` 0.3
 
 ## Builds observés (haut niveau)
-Source : 4977 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 3895 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Caitlyn ADC]] : 4837 parties · 50% de victoires · 1er objet [[The Collector]]
-- [[Caitlyn Mid]] : 72 parties · 47% de victoires · 1er objet [[The Collector]]
-- [[Caitlyn Top]] : 50 parties · 54% de victoires · 1er objet [[The Collector]]
-- [[Caitlyn Support]] : 18 parties · 44% de victoires · 1er objet [[The Collector]] ⚠️ petit échantillon
+- [[Caitlyn ADC]] : 3783 parties · 50% de victoires · 1er objet [[The Collector]]
+- [[Caitlyn Mid]] : 57 parties · 42% de victoires · 1er objet [[The Collector]]
+- [[Caitlyn Top]] : 41 parties · 58% de victoires · 1er objet [[The Collector]]
+- [[Caitlyn Support]] : 14 parties · 43% de victoires · 1er objet [[The Collector]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

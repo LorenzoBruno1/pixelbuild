@@ -99,13 +99,13 @@ Zyra's plants within the thicket become enraged, resetting their duration, gaini
 - Valeurs : `PlantDamageBonus` 50 · `KnockupDuration` 1 · `EnragedBonusHealthPercent` 0.5 · `BaseDamage` 200 / 300 / 400 · `EnragePlantsBonusDamage` 150
 
 ## Builds observés (haut niveau)
-Source : 1499 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1198 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Zyra Support]] : 828 parties · 53% de victoires · 1er objet [[Liandry's Torment]]
-- [[Zyra Jungle]] : 544 parties · 54% de victoires · 1er objet [[Liandry's Torment]]
-- [[Zyra ADC]] : 60 parties · 57% de victoires · 1er objet [[Liandry's Torment]]
-- [[Zyra Mid]] : 50 parties · 52% de victoires · 1er objet [[Blackfire Torch]]
-- [[Zyra Top]] : 17 parties · 53% de victoires · 1er objet [[Liandry's Torment]] ⚠️ petit échantillon
+- [[Zyra Support]] : 646 parties · 54% de victoires · 1er objet [[Liandry's Torment]]
+- [[Zyra Jungle]] : 444 parties · 55% de victoires · 1er objet [[Liandry's Torment]]
+- [[Zyra ADC]] : 51 parties · 55% de victoires · 1er objet [[Liandry's Torment]]
+- [[Zyra Mid]] : 42 parties · 57% de victoires · 1er objet [[Blackfire Torch]]
+- [[Zyra Top]] : 15 parties · 53% de victoires · 1er objet [[Liandry's Torment]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -95,12 +95,11 @@ Evelynn briefly goes untargetable and decimates the area in front of her before 
 - Valeurs : `CritMultiplier` 2.4 · `PassiveReset` 1.25 · `BaseDamage` 125 / 250 / 375 · `CritBonus` 1.4 · `CritTreshold` 0.3
 
 ## Builds observés (haut niveau)
-Source : 1164 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1001 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Evelynn Jungle]] : 1120 parties · 48% de victoires · 1er objet [[Lich Bane]]
-- [[Evelynn Support]] : 19 parties · 47% de victoires · 1er objet [[Lich Bane]] ⚠️ petit échantillon
-- [[Evelynn Mid]] : 15 parties · 40% de victoires · 1er objet [[Lich Bane]] ⚠️ petit échantillon
-- [[Evelynn Top]] : 10 parties · 40% de victoires · 1er objet [[Lich Bane]] ⚠️ petit échantillon
+- [[Evelynn Jungle]] : 972 parties · 48% de victoires · 1er objet [[Lich Bane]]
+- [[Evelynn Support]] : 15 parties · 40% de victoires · 1er objet [[Lich Bane]] ⚠️ petit échantillon
+- [[Evelynn Mid]] : 14 parties · 43% de victoires · 1er objet [[Lich Bane]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

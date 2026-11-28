@@ -95,11 +95,11 @@ If Whirling Death would leave an enemy champion with less health than {{ rpassiv
 - Valeurs : `RBaseDamage` 200 / 300 / 400 · `RMinDamagePercent` 50 · `RDamageReductionPerHit` 0.05 · `RCoefficient` 1.1 / 1.3 / 1.5 · `RPassiveStacksCoefficient` 1
 
 ## Builds observés (haut niveau)
-Source : 1226 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 987 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Draven ADC]] : 1175 parties · 52% de victoires · 1er objet [[Bloodthirster]]
-- [[Draven Top]] : 35 parties · 60% de victoires · 1er objet [[Bloodthirster]]
-- [[Draven Mid]] : 16 parties · 50% de victoires · 1er objet [[Bloodthirster]] ⚠️ petit échantillon
+- [[Draven ADC]] : 945 parties · 52% de victoires · 1er objet [[Bloodthirster]]
+- [[Draven Top]] : 29 parties · 59% de victoires · 1er objet [[Bloodthirster]] ⚠️ petit échantillon
+- [[Draven Mid]] : 13 parties · 46% de victoires · 1er objet [[Bloodthirster]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

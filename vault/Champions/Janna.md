@@ -101,10 +101,10 @@ Janna surrounds herself in a magical storm, throwing enemies back. After the sto
 - Valeurs : `HealBasePerSecond` 100 / 150 / 200 · `Duration` 3 · `Range` 700 · `MaxKnockback` 875 · `KnockbackBaseRange` 875 · `KnockbackSpeed` 1200 · `KnockbackGravity` 10 · `KnockbackDuration` 0.5
 
 ## Builds observés (haut niveau)
-Source : 1268 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1044 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Janna Support]] : 1252 parties · 52% de victoires · 1er objet [[Moonstone Renewer]]
-- [[Janna Top]] : 16 parties · 50% de victoires · 1er objet [[Moonstone Renewer]] ⚠️ petit échantillon
+- [[Janna Support]] : 1031 parties · 52% de victoires · 1er objet [[Moonstone Renewer]]
+- [[Janna Top]] : 13 parties · 62% de victoires · 1er objet [[Moonstone Renewer]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

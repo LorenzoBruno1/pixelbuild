@@ -102,12 +102,12 @@ Recast: Manually issue orders to Tibbers.{{ spellmodifierdescriptionappend }}
 - Valeurs : `InitialDamage` 150 / 275 / 400 · `AuraDamage` 10 / 15 / 20 · `TibbersAttackDamage` 30 / 50 / 70 · `TibbersAttackSpeedDecay` -0.1 · `TibbersAttackAPRatio` 0.1 · `MovespeedBurst` 1 · `EnrageDuration` 3 · `AvengerEnrageDuration` 10 · `TibbersLifetime` 45 · `TibbersBonusMS` 0 / 25 / 50 · `TibbersModeSpecificHPMod` 1 · `RPercentPenBuff` 0.1 / 0.15 / 0.2
 
 ## Builds observés (haut niveau)
-Source : 1096 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 843 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Annie Mid]] : 845 parties · 54% de victoires · 1er objet [[Malignance]]
-- [[Annie Support]] : 166 parties · 51% de victoires · 1er objet [[Malignance]]
-- [[Annie Top]] : 67 parties · 51% de victoires · 1er objet [[Malignance]]
-- [[Annie ADC]] : 18 parties · 78% de victoires · 1er objet [[Malignance]] ⚠️ petit échantillon
+- [[Annie Mid]] : 683 parties · 54% de victoires · 1er objet [[Malignance]]
+- [[Annie Support]] : 107 parties · 50% de victoires · 1er objet [[Malignance]]
+- [[Annie Top]] : 41 parties · 58% de victoires · 1er objet [[Malignance]]
+- [[Annie ADC]] : 12 parties · 83% de victoires · 1er objet [[Malignance]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

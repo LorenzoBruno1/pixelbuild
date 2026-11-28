@@ -2,62 +2,61 @@
 type: build
 champion: "Cho'Gath"
 role: Top
-games: 973
-winrate: 0.483
+games: 759
+winrate: 0.474
 patch: "16.23"
 ---
 # Cho'Gath Top
 
 Champion : [[Cho'Gath]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**973 parties Maître+ · 48% de victoires · 3% des parties**
+**759 parties Maître+ · 47% de victoires · 3% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Heartsteel]] | 518 | 53% | 49% |
-| 1er objet : [[Hextech Rocketbelt]] | 290 | 30% | 49% |
-| 1er objet : [[Hollow Radiance]] | 34 | 4% | 53% |
-| Core : [[Heartsteel]] → [[Thornmail]] → [[Hollow Radiance]] | 39 | 4% | 59% |
-| Core : [[Hextech Rocketbelt]] → [[Dead Man's Plate]] → [[Riftmaker]] | 28 | 3% | 54% |
-| Core : [[Heartsteel]] → [[Sunfire Aegis]] → [[Thornmail]] | 18 | 2% | 61% |
-| Bottes : [[Plated Steelcaps]] | 416 | 43% | 50% |
-| Bottes : [[Mercury's Treads]] | 303 | 31% | 46% |
-| Bottes : [[Boots of Swiftness]] | 197 | 20% | 52% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 351 | 36% | 48% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 302 | 31% | 48% |
-| Sorts : [[Flash]] + [[Teleport]] | 618 | 64% | 48% |
-| Sorts : [[Flash]] + [[Ignite]] | 298 | 31% | 49% |
-| Compétences : E>Q>W (EQWEEREQEQRQQWWRWW) | 582 | 60% | 49% |
-| Compétences : E>W>Q (EQWEEREWEWRWWQQRQQ) | 193 | 20% | 50% |
-| Runes : [[Hail of Blades]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Axiom Arcanist]] · [[Celerity]] · Adaptive Force, Move Speed, Health Scaling | 343 | 35% | 46% |
-| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Conditioning]] · [[Overgrowth]] / [[Approach Velocity]] · [[Magical Footwear]] · Attack Speed, Health Scaling, Health Scaling | 123 | 13% | 45% |
+| 1er objet : [[Heartsteel]] | 401 | 53% | 49% |
+| 1er objet : [[Hextech Rocketbelt]] | 228 | 30% | 50% |
+| 1er objet : [[Hollow Radiance]] | 23 | 3% | 48% |
+| Core : [[Heartsteel]] → [[Thornmail]] → [[Hollow Radiance]] | 31 | 4% | 55% |
+| Core : [[Hextech Rocketbelt]] → [[Dead Man's Plate]] → [[Riftmaker]] | 23 | 3% | 56% |
+| Core : [[Heartsteel]] → [[Kaenic Rookern]] → [[Thornmail]] | 16 | 2% | 44% |
+| Bottes : [[Plated Steelcaps]] | 329 | 43% | 48% |
+| Bottes : [[Mercury's Treads]] | 230 | 30% | 45% |
+| Bottes : [[Boots of Swiftness]] | 155 | 20% | 54% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 274 | 36% | 48% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 234 | 31% | 47% |
+| Sorts : [[Flash]] + [[Teleport]] | 480 | 63% | 48% |
+| Sorts : [[Flash]] + [[Ignite]] | 237 | 31% | 48% |
+| Compétences : E>Q>W (EQWEEREQEQRQQWWRWW) | 442 | 58% | 48% |
+| Compétences : E>W>Q (EQWEEREWEWRWWQQRQQ) | 152 | 20% | 50% |
+| Runes : [[Hail of Blades]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Axiom Arcanist]] · [[Celerity]] · Adaptive Force, Move Speed, Health Scaling | 268 | 35% | 46% |
+| Runes : [[Grasp of the Undying]] · [[Demolish]] · [[Conditioning]] · [[Overgrowth]] / [[Approach Velocity]] · [[Magical Footwear]] · Attack Speed, Health Scaling, Health Scaling | 85 | 11% | 40% |
 
-**Objets les plus achetés** : [[Heartsteel]] 62% (49% V) · [[Hextech Rocketbelt]] 36% (49% V) · [[Thornmail]] 31% (48% V) · [[Hollow Radiance]] 22% (60% V) · [[Dead Man's Plate]] 19% (53% V) · [[Riftmaker]] 19% (49% V) · [[Unending Despair]] 17% (49% V) · [[Kaenic Rookern]] 12% (50% V) · [[Randuin's Omen]] 11% (53% V) · [[Jak'Sho, The Protean]] 10% (53% V) · [[Sunfire Aegis]] 9% (54% V) · [[Force of Nature]] 6% (52% V)
+**Objets les plus achetés** : [[Heartsteel]] 61% (48% V) · [[Hextech Rocketbelt]] 36% (49% V) · [[Thornmail]] 31% (46% V) · [[Hollow Radiance]] 21% (58% V) · [[Riftmaker]] 19% (49% V) · [[Dead Man's Plate]] 19% (55% V) · [[Unending Despair]] 17% (48% V) · [[Kaenic Rookern]] 12% (51% V) · [[Randuin's Omen]] 10% (54% V) · [[Jak'Sho, The Protean]] 10% (54% V) · [[Sunfire Aegis]] 9% (54% V) · [[Force of Nature]] 6% (54% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Kaenic Rookern]] si ≥ 3 AP ennemis : vs magic damage, 61 parties, 46% V, ×2.0 plus souvent
-- [[Hollow Radiance]] si ≥ 3 AP ennemis : vs magic damage, 106 parties, 58% V, ×1.7 plus souvent
-- [[Randuin's Omen]] si ≥ 3 heavy CC ennemis : vs crowd control, 8 parties, 38% V, ×1.5 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 177 parties, 44% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 247 parties, 46% V
+- [[Kaenic Rookern]] si ≥ 3 AP ennemis : vs magic damage, 52 parties, 48% V, ×2.2 plus souvent
+- [[Hollow Radiance]] si ≥ 3 AP ennemis : vs magic damage, 78 parties, 55% V, ×1.7 plus souvent
+- [[Unending Despair]] si ≥ 3 AD ennemis : vs physical damage, 70 parties, 43% V, ×1.6 plus souvent
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 128 parties, 42% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 193 parties, 43% V
 
-**Face à (même poste)** : [[Garen]] 40% (43) · [[Teemo]] 36% (36) · [[Yorick]] 53% (34) · [[Yone]] 47% (34) · [[Mordekaiser]] 42% (33) · [[Malphite]] 62% (32) · [[Aatrox]] 60% (30) · [[Jayce]] 40% (30) · [[Darius]] 55% (29) · [[Nasus]] 46% (28)
+**Face à (même poste)** : [[Garen]] 37% (35) · [[Mordekaiser]] 44% (27) · [[Teemo]] 44% (27) · [[Yone]] 44% (27) · [[Yorick]] 46% (26) · [[Jayce]] 42% (24) · [[Nasus]] 46% (24) · [[Aatrox]] 55% (22) · [[Volibear]] 33% (21) · [[Darius]] 57% (21)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Garen]] : devant → [[Thornmail]] (3/11)
-- vs [[Teemo]] : devant → [[Hollow Radiance]] (3/8) · derrière → [[Riftmaker]] (4/14)
-- vs [[Yorick]] : devant → [[Thornmail]] (3/13) · derrière → [[Thornmail]] (3/8)
-- vs [[Yone]] : devant → [[Dead Man's Plate]] (4/11) · derrière → [[Sunfire Aegis]] (3/9)
-- vs [[Mordekaiser]] : devant → [[Riftmaker]] (3/6) · derrière → [[Hollow Radiance]] (4/12)
-- vs [[Malphite]] : devant → [[Hollow Radiance]] (3/16) · derrière → [[Hollow Radiance]] (3/5)
-- vs [[Aatrox]] : derrière → [[Thornmail]] (6/17)
-- vs [[Darius]] : derrière → [[Thornmail]] (6/13)
-- vs [[Nasus]] : devant → [[Thornmail]] (4/13)
+- vs [[Garen]] : devant → [[Thornmail]] (3/8)
+- vs [[Mordekaiser]] : devant → [[Riftmaker]] (3/6) · derrière → [[Hollow Radiance]] (4/10)
+- vs [[Teemo]] : derrière → [[Riftmaker]] (3/11)
+- vs [[Yone]] : devant → [[Dead Man's Plate]] (4/8) · derrière → [[Sunfire Aegis]] (3/8)
+- vs [[Yorick]] : devant → [[Thornmail]] (3/11) · derrière → [[Thornmail]] (3/8)
+- vs [[Nasus]] : devant → [[Thornmail]] (3/11)
+- vs [[Aatrox]] : derrière → [[Thornmail]] (6/14)
+- vs [[Darius]] : derrière → [[Thornmail]] (6/11)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 257 | [[Riftmaker]] 16% · [[Hollow Radiance]] 13% | [[Unending Despair]] 14% · [[Thornmail]] 13% |
-| À égalité | 285 | [[Riftmaker]] 18% · [[Thornmail]] 15% | [[Dead Man's Plate]] 15% · [[Thornmail]] 12% |
-| Derrière | 305 | [[Thornmail]] 22% · [[Hollow Radiance]] 15% | [[Thornmail]] 19% · [[Unending Despair]] 14% |
+| Devant | 198 | [[Riftmaker]] 17% · [[Dead Man's Plate]] 13% | [[Thornmail]] 13% · [[Unending Despair]] 12% |
+| À égalité | 216 | [[Riftmaker]] 18% · [[Thornmail]] 16% | [[Thornmail]] 14% · [[Hollow Radiance]] 13% |
+| Derrière | 249 | [[Thornmail]] 22% · [[Hollow Radiance]] 14% | [[Thornmail]] 19% · [[Unending Despair]] 14% |
 - [[Thornmail]] en 2e objet : 11% quand devant, 22% quand derrière → plutôt **derrière**

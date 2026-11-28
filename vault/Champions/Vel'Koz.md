@@ -94,12 +94,12 @@ Enemies gain stacks of Deconstruction periodically while in the beam.{{ spellmod
 - Valeurs : `PassiveStacksToAddPerTick` 1
 
 ## Builds observés (haut niveau)
-Source : 1406 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1154 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Vel'Koz Support]] : 849 parties · 51% de victoires · 1er objet [[Luden's Echo]]
-- [[Vel'Koz ADC]] : 257 parties · 55% de victoires · 1er objet [[Blackfire Torch]]
-- [[Vel'Koz Mid]] : 249 parties · 53% de victoires · 1er objet [[Luden's Echo]]
-- [[Vel'Koz Top]] : 51 parties · 43% de victoires · 1er objet [[Luden's Echo]]
+- [[Vel'Koz Support]] : 695 parties · 52% de victoires · 1er objet [[Luden's Echo]]
+- [[Vel'Koz ADC]] : 226 parties · 53% de victoires · 1er objet [[Blackfire Torch]]
+- [[Vel'Koz Mid]] : 195 parties · 53% de victoires · 1er objet [[Luden's Echo]]
+- [[Vel'Koz Top]] : 38 parties · 42% de victoires · 1er objet [[Luden's Echo]]
 
 ## Conseils
 **Avec :**

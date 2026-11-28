@@ -97,12 +97,12 @@ After {{ demonflarecastdelay }} seconds and every {{ demonflarecooldowntooltip }
 - Valeurs : `DamagePerSecond` 15 / 25 / 35 · `DamageAPRatio` 0.04 · `HealPerSecond` 15 / 30 / 45 · `HealAPRatio` 0.05 · `HealHPRatio` 0.015 · `MinionMonsterHealReduction` 0.1 · `DemonPowerMax` 50 · `DemonPowerDegen` 10 · `DemonPowerRegen` 20 · `DemonflareDamageBase` 150 / 250 / 350 · `DemonflareDamageRatio` 0.4 · `DemonflareSlowAmount` 0.5 · `DemonflareSlowDuration` 1.5 · `AmpTime` 5 · `DegenAmpAmount` 15 · `DemonflareCastDelay` 2 · `MaxDemonflareCast` 100 · `TimeBetweenTicks` 0.5 · `DemonflareCooldownTooltip` 8
 
 ## Builds observés (haut niveau)
-Source : 1715 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1395 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Swain Support]] : 1010 parties · 48% de victoires · 1er objet [[Rylai's Crystal Scepter]]
-- [[Swain ADC]] : 297 parties · 53% de victoires · 1er objet [[Malignance]]
-- [[Swain Mid]] : 207 parties · 51% de victoires · 1er objet [[Rylai's Crystal Scepter]]
-- [[Swain Top]] : 201 parties · 51% de victoires · 1er objet [[Rylai's Crystal Scepter]]
+- [[Swain Support]] : 819 parties · 49% de victoires · 1er objet [[Rylai's Crystal Scepter]]
+- [[Swain ADC]] : 254 parties · 52% de victoires · 1er objet [[Malignance]]
+- [[Swain Mid]] : 166 parties · 51% de victoires · 1er objet [[Blackfire Torch]]
+- [[Swain Top]] : 156 parties · 55% de victoires · 1er objet [[Rylai's Crystal Scepter]]
 
 ## Conseils
 **Avec :**

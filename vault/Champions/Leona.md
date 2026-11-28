@@ -92,9 +92,9 @@ Leona calls down a beam of solar energy, dealing damage to enemies in an area. E
 - Valeurs : `OnHitBaseDamage` 30 / 40 / 50 · `OnHitStacks` 3 / 4 / 5 · `OnHitDuration` 5 · `AttackRangeIncrease` 100 · `OnHitAPRatio` 0.15 · `ExplosionBaseDamage` 150 / 225 / 300 · `ExplosionAPRatio` 0.8 · `SlowPercent` 80 · `CCDuration` 1.75
 
 ## Builds observés (haut niveau)
-Source : 2387 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1954 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Leona Support]] : 2387 parties · 53% de victoires · 1er objet [[Locket of the Iron Solari]]
+- [[Leona Support]] : 1954 parties · 54% de victoires · 1er objet [[Locket of the Iron Solari]]
 
 ## Conseils
 **Avec :**

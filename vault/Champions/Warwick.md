@@ -89,12 +89,11 @@ Warwick leaps in a direction (scaling with his bonus Move Speed), suppressing th
 - Valeurs : `RDuration` 1.5 · `RBaseDamage` 175 / 350 / 525
 
 ## Builds observés (haut niveau)
-Source : 1576 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1304 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Warwick Jungle]] : 1033 parties · 50% de victoires · 1er objet [[Stridebreaker]]
-- [[Warwick Top]] : 509 parties · 49% de victoires · 1er objet [[Blade of The Ruined King]]
-- [[Warwick Mid]] : 23 parties · 44% de victoires · 1er objet [[Blade of The Ruined King]] ⚠️ petit échantillon
-- [[Warwick Support]] : 11 parties · 36% de victoires · 1er objet [[Blade of The Ruined King]] ⚠️ petit échantillon
+- [[Warwick Jungle]] : 831 parties · 51% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Warwick Top]] : 454 parties · 49% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Warwick Mid]] : 19 parties · 42% de victoires · 1er objet [[Blade of The Ruined King]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

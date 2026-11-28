@@ -87,12 +87,12 @@ Singed drinks a potent brew of chemicals, granting him increased combat stats, a
 - Valeurs : `StatAmount` 25 / 55 / 85 · `Duration` 25 · `GrievousAmount` 0.4 · `GrievousDuration` 1
 
 ## Builds observés (haut niveau)
-Source : 1065 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 914 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Singed Top]] : 916 parties · 55% de victoires · 1er objet [[Liandry's Torment]]
-- [[Singed Mid]] : 102 parties · 56% de victoires · 1er objet [[Liandry's Torment]]
-- [[Singed Support]] : 30 parties · 50% de victoires · 1er objet [[Rylai's Crystal Scepter]]
-- [[Singed Jungle]] : 17 parties · 35% de victoires · 1er objet [[Liandry's Torment]] ⚠️ petit échantillon
+- [[Singed Top]] : 787 parties · 55% de victoires · 1er objet [[Liandry's Torment]]
+- [[Singed Mid]] : 90 parties · 54% de victoires · 1er objet [[Liandry's Torment]]
+- [[Singed Support]] : 23 parties · 56% de victoires · 1er objet [[Rylai's Crystal Scepter]] ⚠️ petit échantillon
+- [[Singed Jungle]] : 14 parties · 36% de victoires · 1er objet [[Liandry's Torment]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

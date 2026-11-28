@@ -86,11 +86,11 @@ Tryndamere's lust for battle becomes so strong that he is unable to die, no matt
 - Valeurs : `TryndRFuryGain` 50 / 75 / 100 · `TryndRMinHealth` 30 / 50 / 70 · `TryndRDuration` 5
 
 ## Builds observés (haut niveau)
-Source : 1433 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1161 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Tryndamere Top]] : 1078 parties · 49% de victoires · 1er objet [[Ravenous Hydra]]
-- [[Tryndamere Jungle]] : 225 parties · 48% de victoires · 1er objet [[Kraken Slayer]]
-- [[Tryndamere Mid]] : 130 parties · 50% de victoires · 1er objet [[Ravenous Hydra]]
+- [[Tryndamere Top]] : 875 parties · 48% de victoires · 1er objet [[Ravenous Hydra]]
+- [[Tryndamere Jungle]] : 183 parties · 51% de victoires · 1er objet [[Kraken Slayer]]
+- [[Tryndamere Mid]] : 103 parties · 50% de victoires · 1er objet [[Ravenous Hydra]]
 
 ## Conseils
 **Avec :**

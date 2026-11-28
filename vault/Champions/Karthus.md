@@ -88,13 +88,13 @@ After channeling for 3 seconds, Karthus deals damage to all enemy champions.
 - Valeurs : `BaseDamage` 200 / 350 / 500 · `APRatio` 0.7
 
 ## Builds observés (haut niveau)
-Source : 1074 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 894 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Karthus Jungle]] : 634 parties · 49% de victoires · 1er objet [[Blackfire Torch]]
-- [[Karthus ADC]] : 267 parties · 57% de victoires · 1er objet [[Blackfire Torch]]
-- [[Karthus Mid]] : 109 parties · 54% de victoires · 1er objet [[Blackfire Torch]]
-- [[Karthus Top]] : 35 parties · 49% de victoires · 1er objet [[Blackfire Torch]]
-- [[Karthus Support]] : 29 parties · 45% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
+- [[Karthus Jungle]] : 529 parties · 50% de victoires · 1er objet [[Blackfire Torch]]
+- [[Karthus ADC]] : 222 parties · 57% de victoires · 1er objet [[Blackfire Torch]]
+- [[Karthus Mid]] : 92 parties · 58% de victoires · 1er objet [[Blackfire Torch]]
+- [[Karthus Top]] : 26 parties · 46% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
+- [[Karthus Support]] : 25 parties · 44% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

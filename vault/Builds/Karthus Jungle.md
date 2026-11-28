@@ -2,55 +2,53 @@
 type: build
 champion: "Karthus"
 role: Jungle
-games: 634
-winrate: 0.492
+games: 529
+winrate: 0.499
 patch: "16.23"
 ---
 # Karthus Jungle
 
 Champion : [[Karthus]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
-**634 parties Maître+ · 49% de victoires · 2% des parties**
+**529 parties Maître+ · 50% de victoires · 2% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 499 | 79% | 52% |
-| 1er objet : [[Malignance]] | 123 | 19% | 36% |
+| 1er objet : [[Blackfire Torch]] | 425 | 80% | 53% |
+| 1er objet : [[Malignance]] | 95 | 18% | 33% |
 | 1er objet : [[Liandry's Torment]] | 7 | 1% | 86% |
-| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 74 | 12% | 53% |
-| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 71 | 11% | 63% |
-| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 70 | 11% | 50% |
-| Bottes : [[Sorcerer's Shoes]] | 581 | 92% | 50% |
-| Bottes : [[Ionian Boots of Lucidity]] | 10 | 2% | 40% |
+| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 67 | 13% | 66% |
+| Core : [[Blackfire Torch]] → [[Zhonya's Hourglass]] → [[Shadowflame]] | 65 | 12% | 51% |
+| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 54 | 10% | 52% |
+| Bottes : [[Sorcerer's Shoes]] | 487 | 92% | 50% |
+| Bottes : [[Ionian Boots of Lucidity]] | 9 | 2% | 33% |
 | Bottes : [[Gluttonous Greaves]] | 1 | 0% | 100% |
-| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 177 | 28% | 48% |
-| Départ : [[Scorchclaw Pup]] | 144 | 23% | 55% |
-| Sorts : [[Flash]] + [[Smite]] | 308 | 49% | 54% |
-| Sorts : [[Exhaust]] + [[Smite]] | 302 | 48% | 45% |
-| Compétences : Q>E>W (QEQWQRQEQEREEWWRWW) | 616 | 97% | 49% |
-| Compétences : Q>W>E (QEQWQRQWQWREWWERE) | 8 | 1% | 38% |
-| Runes : [[Dark Harvest]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Axiom Arcanist]] · [[Gathering Storm]] · Adaptive Force, Adaptive Force, Health Scaling | 237 | 37% | 50% |
-| Runes : [[Dark Harvest]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Coup de Grace]] · [[Presence of Mind]] · Adaptive Force, Adaptive Force, Health Scaling | 89 | 14% | 54% |
+| Départ : [[Scorchclaw Pup]] + [[Health Potion]] + [[Stealth Ward]] | 147 | 28% | 48% |
+| Départ : [[Scorchclaw Pup]] | 129 | 24% | 54% |
+| Sorts : [[Flash]] + [[Smite]] | 262 | 50% | 55% |
+| Sorts : [[Exhaust]] + [[Smite]] | 248 | 47% | 44% |
+| Compétences : Q>E>W (QEQWQRQEQEREEWWRWW) | 514 | 97% | 50% |
+| Compétences : Q>W>E (QEQWQRQWQWREWWERE) | 7 | 1% | 43% |
+| Runes : [[Dark Harvest]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Axiom Arcanist]] · [[Gathering Storm]] · Adaptive Force, Adaptive Force, Health Scaling | 198 | 37% | 50% |
+| Runes : [[Dark Harvest]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Treasure Hunter]] / [[Coup de Grace]] · [[Presence of Mind]] · Adaptive Force, Adaptive Force, Health Scaling | 77 | 15% | 55% |
 
-**Objets les plus achetés** : [[Blackfire Torch]] 84% (52% V) · [[Shadowflame]] 62% (51% V) · [[Liandry's Torment]] 40% (54% V) · [[Zhonya's Hourglass]] 38% (58% V) · [[Rabadon's Deathcap]] 38% (53% V) · [[Malignance]] 26% (43% V) · [[Void Staff]] 24% (52% V) · [[Stormsurge]] 10% (43% V) · [[Morellonomicon]] 4% (71% V) · [[Cryptbloom]] 3% (50% V) · [[Horizon Focus]] 1% (22% V) · [[Banshee's Veil]] 0% (33% V)
+**Objets les plus achetés** : [[Blackfire Torch]] 84% (52% V) · [[Shadowflame]] 62% (52% V) · [[Liandry's Torment]] 41% (56% V) · [[Zhonya's Hourglass]] 40% (58% V) · [[Rabadon's Deathcap]] 37% (53% V) · [[Malignance]] 24% (40% V) · [[Void Staff]] 23% (54% V) · [[Stormsurge]] 9% (40% V) · [[Morellonomicon]] 4% (71% V) · [[Cryptbloom]] 2% (58% V) · [[Horizon Focus]] 2% (12% V) · [[Banshee's Veil]] 1% (33% V)
 
-**Face à (même poste)** : [[Lee Sin]] 40% (42) · [[Jarvan IV]] 44% (27) · [[Master Yi]] 44% (27) · [[Kayn]] 42% (26) · [[Graves]] 44% (23) · [[Qiyana]] 38% (21) · [[Naafiri]] 47% (19) · [[Cho'Gath]] 47% (17) · [[Viego]] 47% (17) · [[Hecarim]] 59% (17)
+**Face à (même poste)** : [[Lee Sin]] 46% (35) · [[Master Yi]] 50% (22) · [[Kayn]] 35% (20) · [[Jarvan IV]] 53% (19) · [[Graves]] 42% (19) · [[Naafiri]] 44% (18) · [[Hecarim]] 59% (17) · [[Cho'Gath]] 44% (16) · [[Nocturne]] 62% (16) · [[Shaco]] 62% (16)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Lee Sin]] : devant → [[Shadowflame]] (7/14) · derrière → [[Liandry's Torment]] (3/6)
-- vs [[Jarvan IV]] : devant → [[Shadowflame]] (3/8) · derrière → [[Shadowflame]] (3/7)
-- vs [[Master Yi]] : devant → [[Zhonya's Hourglass]] (3/9) · derrière → [[Shadowflame]] (3/8)
+- vs [[Lee Sin]] : devant → [[Shadowflame]] (7/14) · derrière → [[Liandry's Torment]] (3/5)
+- vs [[Master Yi]] : devant → [[Zhonya's Hourglass]] (3/8)
 - vs [[Kayn]] : derrière → [[Liandry's Torment]] (6/10)
-- vs [[Graves]] : devant → [[Shadowflame]] (3/5)
-- vs [[Qiyana]] : derrière → [[Shadowflame]] (3/7)
-- vs [[Naafiri]] : derrière → [[Liandry's Torment]] (4/5)
-- vs [[Viego]] : derrière → [[Shadowflame]] (3/6)
+- vs [[Jarvan IV]] : derrière → [[Shadowflame]] (3/6)
+- vs [[Nocturne]] : devant → [[Shadowflame]] (6/8)
+- vs [[Shaco]] : devant → [[Shadowflame]] (4/8)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 193 | [[Shadowflame]] 52% · [[Liandry's Torment]] 18% | [[Rabadon's Deathcap]] 25% · [[Zhonya's Hourglass]] 24% |
-| À égalité | 251 | [[Shadowflame]] 49% · [[Liandry's Torment]] 26% | [[Rabadon's Deathcap]] 26% · [[Zhonya's Hourglass]] 23% |
-| Derrière | 130 | [[Shadowflame]] 39% · [[Liandry's Torment]] 33% | [[Zhonya's Hourglass]] 24% · [[Shadowflame]] 24% |
-- [[Liandry's Torment]] en 2e objet : 18% quand devant, 33% quand derrière → plutôt **derrière**
-- [[Shadowflame]] en 2e objet : 52% quand devant, 39% quand derrière → plutôt **devant**
+| Devant | 164 | [[Shadowflame]] 52% · [[Zhonya's Hourglass]] 20% | [[Zhonya's Hourglass]] 24% · [[Rabadon's Deathcap]] 23% |
+| À égalité | 207 | [[Shadowflame]] 50% · [[Liandry's Torment]] 26% | [[Zhonya's Hourglass]] 25% · [[Rabadon's Deathcap]] 22% |
+| Derrière | 107 | [[Shadowflame]] 40% · [[Liandry's Torment]] 33% | [[Zhonya's Hourglass]] 26% · [[Shadowflame]] 24% |
+- [[Liandry's Torment]] en 2e objet : 16% quand devant, 33% quand derrière → plutôt **derrière**
+- [[Shadowflame]] en 2e objet : 52% quand devant, 40% quand derrière → plutôt **devant**

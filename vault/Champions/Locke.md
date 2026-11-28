@@ -113,13 +113,13 @@ After the duration ends, if at least one champion was sealed, the artifact lands
 - Valeurs : `BaseDamage` 150 / 225 / 300 · `SlowDuration` 2 · `Radius` 400 · `SlowAmount` 0.99 · `ExecutionThreshold` 0.1 / 0.11 / 0.12 · `Duration` 5 · `CooldownReduction` 20 · `AbilityHastePerStack` 6 · `Anim_BiteTime` 0.39 · `ExecuteThresholdPerStack` 0.005
 
 ## Builds observés (haut niveau)
-Source : 2491 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1953 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Locke Mid]] : 2065 parties · 50% de victoires · 1er objet [[Lich Bane]]
-- [[Locke Jungle]] : 244 parties · 41% de victoires · 1er objet [[Lich Bane]]
-- [[Locke Top]] : 82 parties · 45% de victoires · 1er objet [[Lich Bane]]
-- [[Locke Support]] : 54 parties · 39% de victoires · 1er objet [[Lich Bane]]
-- [[Locke ADC]] : 46 parties · 56% de victoires · 1er objet [[Lich Bane]]
+- [[Locke Mid]] : 1607 parties · 50% de victoires · 1er objet [[Lich Bane]]
+- [[Locke Jungle]] : 202 parties · 40% de victoires · 1er objet [[Lich Bane]]
+- [[Locke Top]] : 62 parties · 45% de victoires · 1er objet [[Lich Bane]]
+- [[Locke Support]] : 45 parties · 40% de victoires · 1er objet [[Lich Bane]]
+- [[Locke ADC]] : 37 parties · 57% de victoires · 1er objet [[Lich Bane]]
 
 ## Conseils
 **Avec :**

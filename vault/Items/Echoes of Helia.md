@@ -21,18 +21,18 @@ Gain 30% of pre-mitigation damage dealt to champions as Soul Charges. Healing or
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Nami Support]] : acheté dans 63% des parties (1613), 52% de victoires
-- [[Karma Support]] : acheté dans 56% des parties (1465), 49% de victoires
-- [[Seraphine Support]] : acheté dans 56% des parties (1356), 52% de victoires
-- [[Sona Support]] : acheté dans 73% des parties (964), 54% de victoires
-- [[Milio Support]] : acheté dans 55% des parties (952), 49% de victoires
-- [[Ivern Jungle]] : acheté dans 30% des parties (242), 59% de victoires
-- [[Yuumi Support]] : acheté dans 9% des parties (138), 49% de victoires
-- [[Senna Support]] : acheté dans 4% des parties (70), 61% de victoires
-- [[Janna Support]] : acheté dans 4% des parties (55), 67% de victoires
-- [[Soraka Support]] : acheté dans 4% des parties (51), 51% de victoires
-- [[Nidalee Support]] : acheté dans 25% des parties (24), 62% de victoires
-- [[Lulu Support]] : acheté dans 1% des parties (24), 42% de victoires
+- [[Nami Support]] : acheté dans 64% des parties (1356), 53% de victoires
+- [[Karma Support]] : acheté dans 56% des parties (1196), 49% de victoires
+- [[Seraphine Support]] : acheté dans 57% des parties (1091), 51% de victoires
+- [[Sona Support]] : acheté dans 73% des parties (834), 53% de victoires
+- [[Milio Support]] : acheté dans 55% des parties (777), 50% de victoires
+- [[Ivern Jungle]] : acheté dans 29% des parties (186), 60% de victoires
+- [[Yuumi Support]] : acheté dans 10% des parties (114), 47% de victoires
+- [[Senna Support]] : acheté dans 4% des parties (60), 60% de victoires
+- [[Janna Support]] : acheté dans 5% des parties (47), 68% de victoires
+- [[Soraka Support]] : acheté dans 4% des parties (41), 51% de victoires
+- [[Lulu Support]] : acheté dans 1% des parties (22), 41% de victoires
+- [[Kayle Support]] : acheté dans 18% des parties (19), 58% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Nidalee Support]] si ≥ 2 assassins (15 parties)
+- [[Nidalee Support]] si ≥ 2 assassins (12 parties)

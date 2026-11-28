@@ -23,18 +23,18 @@ Nearby allied siege and super minions gain Armor and Magic Resist.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Irelia Top]] : acheté dans 54% des parties (787), 55% de victoires
-- [[Irelia Mid]] : acheté dans 32% des parties (290), 60% de victoires
-- [[Yorick Top]] : acheté dans 19% des parties (238), 59% de victoires
-- [[Trundle Top]] : acheté dans 32% des parties (233), 55% de victoires
-- [[Kled Top]] : acheté dans 23% des parties (210), 58% de victoires
-- [[Sett Top]] : acheté dans 8% des parties (141), 59% de victoires
-- [[Fiora Top]] : acheté dans 7% des parties (92), 54% de victoires
-- [[Urgot Top]] : acheté dans 9% des parties (86), 52% de victoires
-- [[Illaoi Top]] : acheté dans 4% des parties (42), 50% de victoires
-- [[Gnar Top]] : acheté dans 2% des parties (30), 53% de victoires
-- [[Sion Mid]] : acheté dans 9% des parties (16), 44% de victoires
-- [[Trundle Jungle]] : acheté dans 3% des parties (12), 75% de victoires
+- [[Irelia Top]] : acheté dans 56% des parties (638), 56% de victoires
+- [[Irelia Mid]] : acheté dans 32% des parties (235), 58% de victoires
+- [[Yorick Top]] : acheté dans 19% des parties (192), 56% de victoires
+- [[Trundle Top]] : acheté dans 31% des parties (181), 55% de victoires
+- [[Kled Top]] : acheté dans 22% des parties (174), 57% de victoires
+- [[Sett Top]] : acheté dans 8% des parties (108), 59% de victoires
+- [[Fiora Top]] : acheté dans 7% des parties (80), 55% de victoires
+- [[Urgot Top]] : acheté dans 9% des parties (67), 55% de victoires
+- [[Illaoi Top]] : acheté dans 4% des parties (32), 50% de victoires
+- [[Gnar Top]] : acheté dans 3% des parties (28), 54% de victoires
+- [[Sion Mid]] : acheté dans 8% des parties (12), 42% de victoires
+- [[Trundle Jungle]] : acheté dans 3% des parties (9), 67% de victoires
 
 ## Acheté en réaction à la compo adverse
 -

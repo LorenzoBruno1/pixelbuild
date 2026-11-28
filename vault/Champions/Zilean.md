@@ -89,11 +89,11 @@ Zilean places a protective time rune on an allied champion, teleporting the cham
 - Valeurs : `RBaseHeal` 600 / 850 / 1100 · `RDuration` 5 · `APRatio` 2 · `ReviveStateDuration` 3
 
 ## Builds observés (haut niveau)
-Source : 1094 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 910 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Zilean Support]] : 944 parties · 50% de victoires · 1er objet [[Shurelya's Battlesong]]
-- [[Zilean Mid]] : 82 parties · 51% de victoires · 1er objet [[Archangel's Staff]]
-- [[Zilean Top]] : 68 parties · 54% de victoires · 1er objet [[Archangel's Staff]]
+- [[Zilean Support]] : 792 parties · 50% de victoires · 1er objet [[Shurelya's Battlesong]]
+- [[Zilean Mid]] : 62 parties · 48% de victoires · 1er objet [[Archangel's Staff]]
+- [[Zilean Top]] : 56 parties · 59% de victoires · 1er objet [[Archangel's Staff]]
 
 ## Conseils
 **Avec :**

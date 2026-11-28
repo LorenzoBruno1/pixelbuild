@@ -2,44 +2,45 @@
 type: build
 champion: "Katarina"
 role: Support
-games: 29
-winrate: 0.379
+games: 23
+winrate: 0.348
 patch: "16.23"
 ---
 # Katarina Support
 
 Champion : [[Katarina]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**29 parties Maître+ · 38% de victoires · 0% des parties** ⚠️ petit échantillon
+**23 parties Maître+ · 35% de victoires · 0% des parties** ⚠️ petit échantillon
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Lich Bane]] | 17 | 59% | 41% |
-| 1er objet : [[Stormsurge]] | 4 | 14% | 25% |
-| 1er objet : [[Kraken Slayer]] | 3 | 10% | 33% |
-| Core : [[Lich Bane]] → [[Shadowflame]] → [[Stormsurge]] | 2 | 7% | 100% |
-| Core : [[Lich Bane]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 1 | 3% | 0% |
-| Core : [[Hextech Gunblade]] → [[Lich Bane]] → [[Shadowflame]] | 1 | 3% | 100% |
-| Bottes : [[Sorcerer's Shoes]] | 19 | 66% | 47% |
-| Bottes : [[Mercury's Treads]] | 4 | 14% | 50% |
-| Bottes : [[Plated Steelcaps]] | 2 | 7% | 0% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 12 | 41% | 42% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 10 | 34% | 30% |
-| Sorts : [[Flash]] + [[Ignite]] | 26 | 90% | 38% |
-| Sorts : [[Ignite]] + [[Barrier]] | 2 | 7% | 0% |
-| Compétences : Q>E>W (QEWQQRQEQERE) | 24 | 83% | 42% |
-| Compétences : E>Q>W (QEWEEREQEQRQQWW) | 2 | 7% | 0% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Coup de Grace]] · [[Triumph]] · Adaptive Force, Adaptive Force, Health Scaling | 6 | 21% | 50% |
-| Runes : [[Dark Harvest]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Coup de Grace]] · [[Triumph]] · Adaptive Force, Adaptive Force, Health Scaling | 5 | 17% | 20% |
+| 1er objet : [[Lich Bane]] | 15 | 65% | 40% |
+| 1er objet : [[Stormsurge]] | 3 | 13% | 0% |
+| 1er objet : [[Kraken Slayer]] | 3 | 13% | 33% |
+| Core : [[Lich Bane]] → [[Shadowflame]] | 11 | 48% | 36% |
+| Core : [[Kraken Slayer]] → [[Blade of The Ruined King]] | 2 | 9% | 50% |
+| Core : [[Lich Bane]] → [[Stormsurge]] | 1 | 4% | 100% |
+| Bottes : [[Sorcerer's Shoes]] | 14 | 61% | 43% |
+| Bottes : [[Mercury's Treads]] | 4 | 17% | 50% |
+| Bottes : [[Ionian Boots of Lucidity]] | 1 | 4% | 0% |
+| Départ : [[Health Potion]] + [[Health Potion]] | 11 | 48% | 36% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 6 | 26% | 17% |
+| Sorts : [[Flash]] + [[Ignite]] | 21 | 91% | 38% |
+| Sorts : [[Ignite]] + [[Barrier]] | 2 | 9% | 0% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 18 | 78% | 39% |
+| Compétences : E>Q>W (QEWEEREQEQRQQWW) | 2 | 9% | 0% |
+| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Coup de Grace]] · [[Triumph]] · Adaptive Force, Adaptive Force, Health Scaling | 5 | 22% | 40% |
+| Runes : [[Dark Harvest]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Coup de Grace]] · [[Triumph]] · Adaptive Force, Adaptive Force, Health Scaling | 5 | 22% | 20% |
 
-**Objets les plus achetés** : [[Lich Bane]] 66% (42% V) · [[Shadowflame]] 59% (47% V) · [[Stormsurge]] 21% (50% V) · [[Zhonya's Hourglass]] 10% (67% V) · [[Hextech Gunblade]] 10% (33% V) · [[Kraken Slayer]] 10% (33% V) · [[Rabadon's Deathcap]] 7% (50% V) · [[Blade of The Ruined King]] 7% (50% V) · [[Terminus]] 7% (50% V) · [[Rylai's Crystal Scepter]] 7% (50% V) · [[Heartsteel]] 3% (0% V) · [[Void Staff]] 3% (100% V)
+**Objets les plus achetés** : [[Lich Bane]] 65% (40% V) · [[Shadowflame]] 56% (38% V) · [[Stormsurge]] 22% (40% V) · [[Zhonya's Hourglass]] 13% (67% V) · [[Kraken Slayer]] 13% (33% V) · [[Rabadon's Deathcap]] 9% (50% V) · [[Blade of The Ruined King]] 9% (50% V) · [[Terminus]] 9% (50% V) · [[Rylai's Crystal Scepter]] 9% (50% V) · [[Void Staff]] 4% (100% V) · [[Guardian Angel]] 4% (100% V) · [[Death's Dance]] 4% (0% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Lich Bane]] si ≥ 2 assassins ennemis : vs burst, 17 parties, 35% V, ×2.2 plus souvent, **acheté en 1er**
+- [[Lich Bane]] si ≥ 2 assassins ennemis : vs burst, 13 parties, 31% V, ×1.8 plus souvent, **acheté en 1er**
+- [[Shadowflame]] si ≥ 2 assassins ennemis : vs burst, 11 parties, 27% V, ×1.5 plus souvent
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 13 | [[Shadowflame]] 69% · [[Stormsurge]] 8% | [[Shadowflame]] 12% · [[Rabadon's Deathcap]] 12% |
-| À égalité | 5 | [[Shadowflame]] 80% · [[Blade of The Ruined King]] 20% | - |
+| Devant | 9 | [[Shadowflame]] 67% · [[Stormsurge]] 11% | [[Shadowflame]] 14% · [[Rabadon's Deathcap]] 14% |
+| À égalité | 4 | [[Shadowflame]] 75% · [[Blade of The Ruined King]] 25% | - |
 | Derrière | 5 | [[Shadowflame]] 60% · [[Blade of The Ruined King]] 20% | [[Guardian Angel]] 100% |

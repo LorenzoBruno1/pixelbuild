@@ -98,12 +98,10 @@ Nocturne reduces the sight radius of all enemy champions and removes their ally 
 - Valeurs : `ParanoiaDuration` 6 · `TrackDistance` 3500 / 4250 / 5000 · `BaseDamage` 150 / 275 / 400 · `DashSpeed` 1800
 
 ## Builds observés (haut niveau)
-Source : 1613 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1260 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Nocturne Jungle]] : 1561 parties · 49% de victoires · 1er objet [[Experimental Hexplate]]
-- [[Nocturne Top]] : 28 parties · 57% de victoires · 1er objet [[Stridebreaker]] ⚠️ petit échantillon
-- [[Nocturne Mid]] : 12 parties · 42% de victoires · 1er objet [[Profane Hydra]] ⚠️ petit échantillon
-- [[Nocturne Support]] : 12 parties · 25% de victoires · 1er objet [[Axiom Arc]] ⚠️ petit échantillon
+- [[Nocturne Jungle]] : 1243 parties · 49% de victoires · 1er objet [[Experimental Hexplate]]
+- [[Nocturne Top]] : 17 parties · 59% de victoires · 1er objet [[Stridebreaker]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

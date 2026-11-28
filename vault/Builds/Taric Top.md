@@ -2,41 +2,41 @@
 type: build
 champion: "Taric"
 role: Top
-games: 15
-winrate: 0.4
+games: 11
+winrate: 0.455
 patch: "16.23"
 ---
 # Taric Top
 
 Champion : [[Taric]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**15 parties Maître+ · 40% de victoires · 0% des parties** ⚠️ petit échantillon
+**11 parties Maître+ · 46% de victoires · 0% des parties** ⚠️ petit échantillon
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Iceborn Gauntlet]] | 7 | 47% | 29% |
-| 1er objet : [[Dusk and Dawn]] | 4 | 27% | 25% |
-| 1er objet : [[Thornmail]] | 1 | 7% | 100% |
-| Core : [[Iceborn Gauntlet]] → [[Winter's Approach]] → [[Navori Flickerblade]] | 1 | 7% | 100% |
-| Core : [[Iceborn Gauntlet]] → [[Thornmail]] → [[Winter's Approach]] | 1 | 7% | 0% |
-| Core : [[Thornmail]] → [[Dusk and Dawn]] → [[Winter's Approach]] | 1 | 7% | 100% |
-| Bottes : [[Plated Steelcaps]] | 9 | 60% | 44% |
-| Bottes : [[Ionian Boots of Lucidity]] | 4 | 27% | 25% |
-| Bottes : [[Mercury's Treads]] | 1 | 7% | 0% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Tear of the Goddess]] | 5 | 33% | 80% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] + [[Stealth Ward]] | 4 | 27% | 25% |
-| Sorts : [[Flash]] + [[Teleport]] | 7 | 47% | 57% |
-| Sorts : [[Flash]] + [[Ignite]] | 4 | 27% | 50% |
-| Compétences : E>Q>W (EQWQEREEEQRQQWWRWW) | 10 | 67% | 40% |
-| Compétences : Q>E>W (EQWQQWRQQEREEEWR) | 3 | 20% | 33% |
-| Runes : [[Guardian]] · [[Font of Life]] · [[Bone Plating]] · [[Revitalize]] / [[Legend Haste]] · [[Presence of Mind]] · Attack Speed, Health Scaling, Health Scaling | 3 | 20% | 0% |
-| Runes : [[Press the Attack]] · [[Presence of Mind]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Revitalize]] · [[Second Wind]] · Attack Speed, Adaptive Force, Health Scaling | 2 | 13% | 0% |
+| 1er objet : [[Iceborn Gauntlet]] | 5 | 46% | 20% |
+| 1er objet : [[Dusk and Dawn]] | 3 | 27% | 33% |
+| 1er objet : [[Thornmail]] | 1 | 9% | 100% |
+| Core : [[Iceborn Gauntlet]] → [[Winter's Approach]] → [[Navori Flickerblade]] | 1 | 9% | 100% |
+| Core : [[Thornmail]] → [[Dusk and Dawn]] → [[Winter's Approach]] | 1 | 9% | 100% |
+| Core : [[Navori Flickerblade]] → [[Kaenic Rookern]] → [[Frozen Heart]] | 1 | 9% | 100% |
+| Bottes : [[Plated Steelcaps]] | 8 | 73% | 38% |
+| Bottes : [[Ionian Boots of Lucidity]] | 1 | 9% | 100% |
+| Bottes : [[Mercury's Treads]] | 1 | 9% | 0% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Tear of the Goddess]] | 4 | 36% | 75% |
+| Départ : [[Doran's Helm]] + [[Health Potion]] | 2 | 18% | 50% |
+| Sorts : [[Flash]] + [[Teleport]] | 6 | 55% | 67% |
+| Sorts : [[Flash]] + [[Ignite]] | 3 | 27% | 33% |
+| Compétences : E>Q>W (EQWEEREQQEQRQWWRWW) | 7 | 64% | 43% |
+| Compétences : Q>E>W (EQWQQWRQQEREEEWR) | 2 | 18% | 50% |
+| Runes : [[Guardian]] · [[Font of Life]] · [[Bone Plating]] · [[Revitalize]] / [[Legend Haste]] · [[Presence of Mind]] · Attack Speed, Health Scaling, Health Scaling | 3 | 27% | 0% |
+| Runes : [[Lethal Tempo]] · [[Presence of Mind]] · [[Legend Alacrity]] · [[Last Stand]] / [[Revitalize]] · [[Shield Bash]] · Attack Speed, Adaptive Force, Health Scaling | 1 | 9% | 100% |
 
-**Objets les plus achetés** : [[Winter's Approach]] 60% (44% V) · [[Iceborn Gauntlet]] 47% (29% V) · [[Dusk and Dawn]] 33% (40% V) · [[Navori Flickerblade]] 27% (75% V) · [[Thornmail]] 20% (33% V) · [[Frozen Heart]] 20% (100% V) · [[Kaenic Rookern]] 7% (100% V) · [[Force of Nature]] 7% (100% V)
+**Objets les plus achetés** : [[Winter's Approach]] 64% (43% V) · [[Iceborn Gauntlet]] 46% (20% V) · [[Dusk and Dawn]] 36% (50% V) · [[Navori Flickerblade]] 27% (100% V) · [[Thornmail]] 18% (50% V) · [[Frozen Heart]] 18% (100% V) · [[Kaenic Rookern]] 9% (100% V) · [[Force of Nature]] 9% (100% V)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
 | Devant | 3 | [[Navori Flickerblade]] 33% · [[Dusk and Dawn]] 33% | [[Winter's Approach]] 100% |
-| À égalité | 1 | [[Winter's Approach]] 100% | [[Kaenic Rookern]] 50% · [[Frozen Heart]] 50% |
-| Derrière | 8 | [[Winter's Approach]] 62% · [[Navori Flickerblade]] 25% | [[Thornmail]] 100% |
+| À égalité | 0 | - | [[Kaenic Rookern]] 100% |
+| Derrière | 6 | [[Winter's Approach]] 67% · [[Thornmail]] 17% | - |

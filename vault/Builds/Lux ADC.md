@@ -2,52 +2,54 @@
 type: build
 champion: "Lux"
 role: ADC
-games: 271
-winrate: 0.524
+games: 226
+winrate: 0.522
 patch: "16.23"
 ---
 # Lux ADC
 
 Champion : [[Lux]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 
-**271 parties Maître+ · 52% de victoires · 1% des parties**
+**226 parties Maître+ · 52% de victoires · 1% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Malignance]] | 150 | 55% | 49% |
-| 1er objet : [[Luden's Echo]] | 106 | 39% | 58% |
-| 1er objet : [[Stormsurge]] | 9 | 3% | 67% |
-| Core : [[Malignance]] → [[Shadowflame]] → [[Stormsurge]] | 47 | 17% | 45% |
-| Core : [[Luden's Echo]] → [[Shadowflame]] → [[Stormsurge]] | 35 | 13% | 66% |
-| Core : [[Malignance]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 15 | 6% | 53% |
-| Bottes : [[Sorcerer's Shoes]] | 230 | 85% | 54% |
-| Bottes : [[Ionian Boots of Lucidity]] | 19 | 7% | 42% |
-| Bottes : [[Boots of Swiftness]] | 8 | 3% | 62% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 158 | 58% | 48% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 96 | 35% | 55% |
-| Sorts : [[Flash]] + [[Teleport]] | 117 | 43% | 46% |
-| Sorts : [[Flash]] + [[Barrier]] | 82 | 30% | 56% |
-| Compétences : E>Q>W (EQWEEREQEQRQQW) | 261 | 96% | 53% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWWRW) | 3 | 1% | 67% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 62 | 23% | 50% |
-| Runes : [[Dark Harvest]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 38 | 14% | 55% |
+| 1er objet : [[Malignance]] | 129 | 57% | 50% |
+| 1er objet : [[Luden's Echo]] | 84 | 37% | 56% |
+| 1er objet : [[Stormsurge]] | 7 | 3% | 71% |
+| Core : [[Malignance]] → [[Shadowflame]] → [[Stormsurge]] | 36 | 16% | 47% |
+| Core : [[Luden's Echo]] → [[Shadowflame]] → [[Stormsurge]] | 26 | 12% | 65% |
+| Core : [[Malignance]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 13 | 6% | 62% |
+| Bottes : [[Sorcerer's Shoes]] | 191 | 84% | 53% |
+| Bottes : [[Ionian Boots of Lucidity]] | 18 | 8% | 44% |
+| Bottes : [[Boots of Swiftness]] | 5 | 2% | 80% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 139 | 62% | 49% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 73 | 32% | 55% |
+| Sorts : [[Flash]] + [[Teleport]] | 100 | 44% | 48% |
+| Sorts : [[Flash]] + [[Barrier]] | 66 | 29% | 56% |
+| Compétences : E>Q>W (EQWEEREQEQRQQWWRW) | 218 | 96% | 53% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWWRW) | 2 | 1% | 100% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 51 | 23% | 51% |
+| Runes : [[Dark Harvest]] · [[Cheap Shot]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Manaflow Band]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 27 | 12% | 56% |
 
-**Objets les plus achetés** : [[Shadowflame]] 61% (57% V) · [[Stormsurge]] 60% (55% V) · [[Malignance]] 59% (50% V) · [[Luden's Echo]] 41% (60% V) · [[Rabadon's Deathcap]] 34% (59% V) · [[Void Staff]] 16% (62% V) · [[Zhonya's Hourglass]] 14% (63% V) · [[Horizon Focus]] 8% (48% V) · [[Cryptbloom]] 6% (50% V) · [[Banshee's Veil]] 3% (71% V) · [[Imperial Mandate]] 2% (0% V) · [[Blackfire Torch]] 2% (25% V)
+**Objets les plus achetés** : [[Malignance]] 61% (52% V) · [[Shadowflame]] 60% (58% V) · [[Stormsurge]] 58% (55% V) · [[Luden's Echo]] 39% (57% V) · [[Rabadon's Deathcap]] 35% (59% V) · [[Void Staff]] 16% (62% V) · [[Zhonya's Hourglass]] 13% (69% V) · [[Horizon Focus]] 8% (42% V) · [[Cryptbloom]] 6% (57% V) · [[Banshee's Veil]] 3% (67% V) · [[Imperial Mandate]] 2% (0% V) · [[Blackfire Torch]] 2% (25% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 25 parties, 56% V, ×2.0 plus souvent
+- [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 18 parties, 67% V, ×1.9 plus souvent
 
-**Face à (même poste)** : [[Jhin]] 55% (31) · [[Kai'Sa]] 60% (30) · [[Ezreal]] 42% (26) · [[Caitlyn]] 76% (21) · [[Yunara]] 10% (10) · [[Miss Fortune]] 50% (10) · [[Tristana]] 60% (10) · [[Lucian]] 50% (8) · [[Sivir]] 38% (8) · [[Ashe]] 43% (7)
+**Face à (même poste)** : [[Jhin]] 48% (27) · [[Kai'Sa]] 60% (25) · [[Ezreal]] 40% (20) · [[Caitlyn]] 79% (14) · [[Yunara]] 11% (9) · [[Miss Fortune]] 56% (9) · [[Tristana]] 62% (8) · [[Ashe]] 43% (7) · [[Sivir]] 43% (7) · [[Lucian]] 57% (7)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Jhin]] : devant → [[Stormsurge]] (5/10) · derrière → [[Stormsurge]] (6/9)
-- vs [[Kai'Sa]] : devant → [[Shadowflame]] (4/9) · derrière → [[Stormsurge]] (5/9)
-- vs [[Ezreal]] : derrière → [[Stormsurge]] (6/9)
-- vs [[Caitlyn]] : devant → [[Stormsurge]] (9/11)
+- vs [[Jhin]] : devant → [[Stormsurge]] (4/9) · derrière → [[Stormsurge]] (5/8)
+- vs [[Kai'Sa]] : devant → [[Shadowflame]] (3/8) · derrière → [[Stormsurge]] (4/7)
+- vs [[Ezreal]] : derrière → [[Stormsurge]] (4/5)
+- vs [[Caitlyn]] : devant → [[Stormsurge]] (6/8)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 70 | [[Stormsurge]] 54% · [[Shadowflame]] 31% | [[Shadowflame]] 32% · [[Rabadon's Deathcap]] 27% |
-| À égalité | 116 | [[Stormsurge]] 45% · [[Shadowflame]] 38% | [[Shadowflame]] 35% · [[Rabadon's Deathcap]] 18% |
-| Derrière | 69 | [[Stormsurge]] 48% · [[Shadowflame]] 32% | [[Shadowflame]] 42% · [[Rabadon's Deathcap]] 29% |
+| Devant | 60 | [[Stormsurge]] 52% · [[Shadowflame]] 33% | [[Rabadon's Deathcap]] 30% · [[Shadowflame]] 28% |
+| À égalité | 99 | [[Shadowflame]] 41% · [[Stormsurge]] 41% | [[Shadowflame]] 29% · [[Rabadon's Deathcap]] 20% |
+| Derrière | 54 | [[Stormsurge]] 50% · [[Shadowflame]] 26% | [[Shadowflame]] 43% · [[Rabadon's Deathcap]] 29% |
+- [[Shadowflame]] en 3e objet : 28% quand devant, 43% quand derrière → plutôt **derrière**
+- [[Stormsurge]] en 3e objet : 18% quand devant, 6% quand derrière → plutôt **devant**

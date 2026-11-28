@@ -96,11 +96,11 @@ Maokai summons a colossal wall of brambles and thorns that slowly advances forwa
 - Valeurs : `MinRootDuration` 0.75 · `MaxRootDuration` 2.25 · `BaseDamage` 150 / 225 / 300 · `MoveHaste` 0.4 / 0.5 / 0.6 · `HasteDuration` 2 · `RootDuration` 0.6
 
 ## Builds observés (haut niveau)
-Source : 1081 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 909 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Maokai Support]] : 699 parties · 52% de victoires · 1er objet [[Locket of the Iron Solari]]
-- [[Maokai Jungle]] : 232 parties · 52% de victoires · 1er objet [[Liandry's Torment]]
-- [[Maokai Top]] : 150 parties · 51% de victoires · 1er objet [[Unending Despair]]
+- [[Maokai Support]] : 580 parties · 52% de victoires · 1er objet [[Locket of the Iron Solari]]
+- [[Maokai Jungle]] : 196 parties · 52% de victoires · 1er objet [[Liandry's Torment]]
+- [[Maokai Top]] : 133 parties · 51% de victoires · 1er objet [[Unending Despair]]
 
 ## Conseils
 **Avec :**

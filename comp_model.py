@@ -109,6 +109,49 @@ def predict(model, champ, role, enemies, rates, prof, names=None):
     return sorted(out, key=lambda x: -x["lift"])
 
 
+def evaluate(model, base, rows, champs, prof):
+    """Score a model fitted without `rows` against what those players really bought.
+    Returns (summary, set of (group, item) whose log-loss beats the champion's plain base rate)."""
+    ranged, mean, std = set(model["ranged"]), np.array(model["mean"]), np.array(model["std"])
+    gain, n = {}, {}
+    ll_base = ll_model = 0.0
+    hi = dict(games=0, bought=0, base=0.0, predicted=0.0)  # cases where the comp moves an item up by 10+ points
+    for g in rows:
+        rates = base.get((g["champ"], g["role"]))
+        if not rates or g["champ"] not in champs:
+            continue
+        gk = group_of(champs[g["champ"]], g["role"])
+        items = model["groups"].get(gk, {}).get("items", {})
+        if not items:
+            continue
+        z = (np.array(traits(g["enemies"], prof, ranged)) - mean) / std
+        t = targets(g)
+        for it, w in items.items():
+            b = rates.get(int(it))
+            if not b:
+                continue
+            pb = 1 / (1 + np.exp(-logit(b)))
+            p = 1 / (1 + np.exp(-(logit(b) + float(np.dot(w, z)))))
+            y = int(it) in t
+            lb, lm = -np.log(pb if y else 1 - pb), -np.log(p if y else 1 - p)
+            gain[(gk, it)] = gain.get((gk, it), 0.0) + lb - lm
+            n[(gk, it)] = n.get((gk, it), 0) + 1
+            ll_base += lb
+            ll_model += lm
+            if p - pb >= 0.10:
+                hi["games"] += 1
+                hi["bought"] += y
+                hi["base"] += pb
+                hi["predicted"] += p
+    good = {k for k, v in gain.items() if v > 0}
+    k = hi["games"] or 1
+    summary = dict(testRows=len(rows), itemsTested=len(gain), itemsBetter=len(good),
+                   logLossGainPct=round(100 * (ll_base - ll_model) / (ll_base or 1), 2),
+                   boosted=dict(cases=hi["games"], baseRate=round(hi["base"] / k, 3), predicted=round(hi["predicted"] / k, 3),
+                                actual=round(hi["bought"] / k, 3)))
+    return summary, good
+
+
 def _selftest():
     rng = np.random.default_rng(0)
     Z = rng.normal(size=(2000, 2))

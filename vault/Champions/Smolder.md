@@ -107,11 +107,11 @@ Smolder's mom heals her son for {{ momhealcalc }} Health if she hits him.{{ spel
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `ADRatio` 1 · `MomDistBehindOffset` 600 · `SlowDuration` 2 · `SlowAmount` 0.4 · `MomSpawnDelay` 1 · `SweetspotPercentageIncrease` 1.5 · `MomHeal` 100 / 175 / 250 · `SoundDistanceBehindSmolder` 100 · `SoundDistanceBehindSmolderSelfOnly` 1000 · `LingeringSimmerSoundAmount` 3 · `LingeringSimmerSoundOffset` 1500 · `MissileLandingSound` 500 · `VFXNorthAngleReplacement` 90 · `LingeringSimmerSoundDelay` 1 · `MinionMod` 0.5
 
 ## Builds observés (haut niveau)
-Source : 2077 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1737 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Smolder ADC]] : 1654 parties · 52% de victoires · 1er objet [[Essence Reaver]]
-- [[Smolder Mid]] : 277 parties · 46% de victoires · 1er objet [[Essence Reaver]]
-- [[Smolder Top]] : 146 parties · 45% de victoires · 1er objet [[Essence Reaver]]
+- [[Smolder ADC]] : 1388 parties · 52% de victoires · 1er objet [[Essence Reaver]]
+- [[Smolder Mid]] : 224 parties · 47% de victoires · 1er objet [[Essence Reaver]]
+- [[Smolder Top]] : 125 parties · 46% de victoires · 1er objet [[Essence Reaver]]
 
 ## Conseils
 **Avec :**

@@ -90,12 +90,12 @@ Malphite launches himself to a location at high speed, damaging enemies and knoc
 - Valeurs : `BaseDamage` 200 / 300 / 400 · `KnockupDuration` 1.5
 
 ## Builds observés (haut niveau)
-Source : 3415 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2786 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Malphite Top]] : 2166 parties · 53% de victoires · 1er objet [[Malignance]]
-- [[Malphite Jungle]] : 525 parties · 46% de victoires · 1er objet [[Malignance]]
-- [[Malphite Support]] : 415 parties · 44% de victoires · 1er objet [[Malignance]]
-- [[Malphite Mid]] : 309 parties · 52% de victoires · 1er objet [[Malignance]]
+- [[Malphite Top]] : 1757 parties · 52% de victoires · 1er objet [[Malignance]]
+- [[Malphite Jungle]] : 434 parties · 46% de victoires · 1er objet [[Malignance]]
+- [[Malphite Support]] : 344 parties · 42% de victoires · 1er objet [[Malignance]]
+- [[Malphite Mid]] : 251 parties · 52% de victoires · 1er objet [[Malignance]]
 
 ## Conseils
 **Avec :**

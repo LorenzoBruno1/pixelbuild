@@ -90,12 +90,12 @@ Recast: Riven fires a wind slash that deals between {{ mindamage }} and {{ maxda
 - Valeurs : `MinBase` 100 / 150 / 200 · `MaxBase` 300 / 450 / 600 · `Duration` 15 · `PercentBonusAD` 0.2 · `TooltipAttackRange` 75
 
 ## Builds observés (haut niveau)
-Source : 1116 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 926 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Riven Top]] : 795 parties · 50% de victoires · 1er objet [[Eclipse]]
-- [[Riven Mid]] : 178 parties · 52% de victoires · 1er objet [[Axiom Arc]]
-- [[Riven ADC]] : 85 parties · 56% de victoires · 1er objet [[Axiom Arc]]
-- [[Riven Jungle]] : 48 parties · 60% de victoires · 1er objet [[Axiom Arc]]
+- [[Riven Top]] : 667 parties · 52% de victoires · 1er objet [[Eclipse]]
+- [[Riven Mid]] : 143 parties · 55% de victoires · 1er objet [[Axiom Arc]]
+- [[Riven ADC]] : 66 parties · 55% de victoires · 1er objet [[Axiom Arc]]
+- [[Riven Jungle]] : 40 parties · 57% de victoires · 1er objet [[Axiom Arc]]
 - [[Riven Support]] : 10 parties · 30% de victoires · 1er objet [[Eclipse]] ⚠️ petit échantillon
 
 ## Conseils

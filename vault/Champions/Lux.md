@@ -89,12 +89,12 @@ After gathering energy, Lux fires a beam of light that deals damage to all targe
 - Valeurs : `Damage` 300 / 400 / 500 · `ResetPercent` 0.3 / 0.4 / 0.5 · `ResetAssistWindow` 1.75
 
 ## Builds observés (haut niveau)
-Source : 4664 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 3705 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Lux Support]] : 2814 parties · 49% de victoires · 1er objet [[Luden's Echo]]
-- [[Lux Mid]] : 1545 parties · 53% de victoires · 1er objet [[Luden's Echo]]
-- [[Lux ADC]] : 271 parties · 52% de victoires · 1er objet [[Malignance]]
-- [[Lux Top]] : 34 parties · 29% de victoires · 1er objet [[Luden's Echo]]
+- [[Lux Support]] : 2238 parties · 49% de victoires · 1er objet [[Luden's Echo]]
+- [[Lux Mid]] : 1213 parties · 53% de victoires · 1er objet [[Luden's Echo]]
+- [[Lux ADC]] : 226 parties · 52% de victoires · 1er objet [[Malignance]]
+- [[Lux Top]] : 28 parties · 29% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

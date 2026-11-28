@@ -21,43 +21,45 @@ Heals and Shields on you are increased by 25%.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Nasus Top]] : acheté dans 39% des parties (516), 56% de victoires
-- [[Zac Jungle]] : acheté dans 56% des parties (438), 54% de victoires
-- [[Volibear Top]] : acheté dans 29% des parties (351), 56% de victoires
-- [[Illaoi Top]] : acheté dans 32% des parties (351), 56% de victoires
-- [[Mordekaiser Top]] : acheté dans 19% des parties (334), 61% de victoires
-- [[Warwick Jungle]] : acheté dans 30% des parties (313), 55% de victoires
-- [[Dr. Mundo Top]] : acheté dans 33% des parties (312), 54% de victoires
-- [[Tahm Kench Support]] : acheté dans 22% des parties (188), 54% de victoires
-- [[K'Sante Top]] : acheté dans 13% des parties (180), 52% de victoires
-- [[Swain Support]] : acheté dans 17% des parties (175), 52% de victoires
-- [[Skarner Jungle]] : acheté dans 25% des parties (162), 57% de victoires
-- [[Trundle Jungle]] : acheté dans 35% des parties (149), 59% de victoires
+- [[Nasus Top]] : acheté dans 39% des parties (422), 54% de victoires
+- [[Zac Jungle]] : acheté dans 56% des parties (367), 54% de victoires
+- [[Volibear Top]] : acheté dans 29% des parties (298), 58% de victoires
+- [[Illaoi Top]] : acheté dans 33% des parties (293), 56% de victoires
+- [[Mordekaiser Top]] : acheté dans 19% des parties (269), 64% de victoires
+- [[Dr. Mundo Top]] : acheté dans 34% des parties (261), 53% de victoires
+- [[Warwick Jungle]] : acheté dans 31% des parties (256), 56% de victoires
+- [[Tahm Kench Support]] : acheté dans 22% des parties (160), 53% de victoires
+- [[K'Sante Top]] : acheté dans 13% des parties (156), 49% de victoires
+- [[Swain Support]] : acheté dans 18% des parties (144), 56% de victoires
+- [[Skarner Jungle]] : acheté dans 25% des parties (135), 56% de victoires
+- [[Dr. Mundo Jungle]] : acheté dans 58% des parties (111), 56% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[K'Sante Top]] si ≥ 3 AP (88 parties)
-- [[Skarner Jungle]] si ≥ 3 AP (83 parties)
-- [[Swain Support]] si ≥ 3 AP (85 parties)
-- [[Swain Mid]] si ≥ 3 AP (12 parties)
-- [[Swain ADC]] si ≥ 3 AP (18 parties)
-- [[Trundle Top]] si ≥ 3 AP (54 parties)
+- [[K'Sante Top]] si ≥ 3 AP (77 parties)
+- [[Zac Mid]] si ≥ 3 AP (12 parties)
+- [[Zac Mid]] si ≥ 2 healers (11 parties)
+- [[Skarner Jungle]] si ≥ 3 AP (66 parties)
+- [[Swain ADC]] si ≥ 3 AP (17 parties)
+- [[Swain Support]] si ≥ 3 AP (68 parties)
+- [[Swain Top]] si ≥ 3 AP (11 parties)
 - [[Trundle Top]] si ≥ 3 heavy CC (9 parties)
-- [[Trundle Jungle]] si ≥ 3 AP (73 parties)
-- [[Udyr Jungle]] si ≥ 3 AP (64 parties)
-- [[Udyr Top]] si ≥ 3 AP (23 parties)
-- [[Volibear Top]] si ≥ 3 heavy CC (32 parties)
-- [[Volibear Jungle]] si ≥ 3 AP (41 parties)
-- [[Nasus Top]] si ≥ 3 AP (249 parties)
-- [[Tahm Kench Support]] si ≥ 3 heavy CC (26 parties)
-- [[Tahm Kench Support]] si ≥ 3 AP (91 parties)
-- [[Tahm Kench Top]] si ≥ 3 AP (58 parties)
-- [[Poppy Top]] si ≥ 3 AP (28 parties)
-- [[Warwick Jungle]] si ≥ 3 AP (149 parties)
+- [[Trundle Top]] si ≥ 3 AP (42 parties)
+- [[Trundle Jungle]] si ≥ 3 AP (50 parties)
+- [[Udyr Jungle]] si ≥ 3 AP (52 parties)
+- [[Udyr Jungle]] si ≥ 3 heavy CC (8 parties)
+- [[Udyr Top]] si ≥ 3 AP (19 parties)
+- [[Volibear Top]] si ≥ 3 heavy CC (27 parties)
+- [[Volibear Jungle]] si ≥ 3 AP (34 parties)
+- [[Nasus Top]] si ≥ 3 AP (205 parties)
+- [[Tahm Kench Support]] si ≥ 3 heavy CC (24 parties)
+- [[Tahm Kench Support]] si ≥ 3 AP (81 parties)
+- [[Tahm Kench Top]] si ≥ 3 AP (45 parties)
+- [[Poppy Top]] si ≥ 3 AP (20 parties)
+- [[Warwick Jungle]] si ≥ 3 AP (123 parties)
 - [[Rek'Sai Top]] si ≥ 3 AP (11 parties)
-- [[Mordekaiser Top]] si ≥ 3 AP (148 parties)
+- [[Mordekaiser Top]] si ≥ 3 AP (120 parties)
 - [[Mordekaiser Jungle]] si ≥ 2 healers (9 parties)
-- [[Dr. Mundo Top]] si ≥ 3 AP (171 parties)
-- [[Illaoi Top]] si ≥ 3 AP (173 parties)
-- [[Illaoi Mid]] si ≥ 3 AP (8 parties)
-- [[Maokai Jungle]] si ≥ 3 AP (38 parties)
-- [[Maokai Top]] si ≥ 3 AP (23 parties)
+- [[Dr. Mundo Top]] si ≥ 3 AP (143 parties)
+- [[Illaoi Top]] si ≥ 3 AP (140 parties)
+- [[Maokai Jungle]] si ≥ 3 AP (32 parties)
+- [[Maokai Top]] si ≥ 3 AP (20 parties)

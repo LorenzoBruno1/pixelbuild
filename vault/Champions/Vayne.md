@@ -87,12 +87,12 @@ Readying herself for an epic confrontation, Vayne gains increased Attack Damage,
 - Valeurs : `BonusAttackDamage` 35 / 50 / 65 · `BaseDuration` 8 / 10 / 12 · `TumbleStealthDuration` 1 · `MovementSpeed` 90 · `DurationToAdd` 4 · `DamagedMarkerDuration` 3 · `TumbleCDReduction` 30 / 40 / 50
 
 ## Builds observés (haut niveau)
-Source : 1739 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1442 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Vayne ADC]] : 1092 parties · 46% de victoires · 1er objet [[Blade of The Ruined King]]
-- [[Vayne Top]] : 563 parties · 50% de victoires · 1er objet [[Blade of The Ruined King]]
-- [[Vayne Jungle]] : 43 parties · 54% de victoires · 1er objet [[Umbral Glaive]]
-- [[Vayne Mid]] : 41 parties · 66% de victoires · 1er objet [[Essence Reaver]]
+- [[Vayne ADC]] : 869 parties · 46% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Vayne Top]] : 495 parties · 50% de victoires · 1er objet [[Blade of The Ruined King]]
+- [[Vayne Jungle]] : 41 parties · 56% de victoires · 1er objet [[Umbral Glaive]]
+- [[Vayne Mid]] : 37 parties · 65% de victoires · 1er objet [[Essence Reaver]]
 
 ## Conseils
 **Avec :**

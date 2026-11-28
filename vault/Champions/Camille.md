@@ -99,12 +99,12 @@ Camille dashes to target champion, anchoring them to the area. She also deals bo
 - Valeurs : `RPercentCurrentHPDamage` 4 / 6 / 8 · `RDuration` 2.5 / 3.25 / 4 · `RCircleRadius` 425
 
 ## Builds observés (haut niveau)
-Source : 1783 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1483 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Camille Top]] : 1285 parties · 50% de victoires · 1er objet [[Trinity Force]]
-- [[Camille Support]] : 424 parties · 50% de victoires · 1er objet [[Experimental Hexplate]]
-- [[Camille Jungle]] : 43 parties · 58% de victoires · 1er objet [[Trinity Force]]
-- [[Camille Mid]] : 31 parties · 45% de victoires · 1er objet [[Trinity Force]]
+- [[Camille Top]] : 1066 parties · 49% de victoires · 1er objet [[Trinity Force]]
+- [[Camille Support]] : 352 parties · 50% de victoires · 1er objet [[Experimental Hexplate]]
+- [[Camille Jungle]] : 37 parties · 57% de victoires · 1er objet [[Trinity Force]]
+- [[Camille Mid]] : 28 parties · 50% de victoires · 1er objet [[Trinity Force]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -96,11 +96,11 @@ Azir summons a wall of soldiers which charge forward, knocking back and damaging
 - Valeurs : `BaseDamage` 200 / 400 / 600 · `WallDuration` 5 · `NumberOfSoldiers` 6 / 7 / 8
 
 ## Builds observés (haut niveau)
-Source : 1175 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 950 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Azir Mid]] : 1046 parties · 45% de victoires · 1er objet [[Nashor's Tooth]]
-- [[Azir Top]] : 105 parties · 62% de victoires · 1er objet [[Nashor's Tooth]]
-- [[Azir ADC]] : 24 parties · 67% de victoires · 1er objet [[Nashor's Tooth]] ⚠️ petit échantillon
+- [[Azir Mid]] : 837 parties · 45% de victoires · 1er objet [[Nashor's Tooth]]
+- [[Azir Top]] : 91 parties · 65% de victoires · 1er objet [[Nashor's Tooth]]
+- [[Azir ADC]] : 22 parties · 64% de victoires · 1er objet [[Nashor's Tooth]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

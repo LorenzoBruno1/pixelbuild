@@ -100,12 +100,12 @@ Zac gains up to {{ endingms*100 }}% Move Speed over time and can cast Unstable M
 - Valeurs : `Bounces` 4 · `TimeBetweenBounces` 1 · `KnockupDuration` 1 · `BaseDamageBounce` 120 / 190 / 260 · `DamageReductionBounce` 0.5 · `KnockbackDistance` 250 · `KnockbackRange` 300 · `BeginningMS` 0.2 · `EndingMS` 0.5 · `SlowAmount` 0.2 · `SlowDuration` 1 · `BounceAPRatioTooltip` 0.4
 
 ## Builds observés (haut niveau)
-Source : 1073 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 898 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Zac Jungle]] : 778 parties · 50% de victoires · 1er objet [[Sunfire Aegis]]
-- [[Zac Top]] : 153 parties · 52% de victoires · 1er objet [[Sunfire Aegis]]
-- [[Zac Support]] : 91 parties · 43% de victoires · 1er objet [[Sunfire Aegis]]
-- [[Zac Mid]] : 51 parties · 53% de victoires · 1er objet [[Sunfire Aegis]]
+- [[Zac Jungle]] : 654 parties · 49% de victoires · 1er objet [[Sunfire Aegis]]
+- [[Zac Top]] : 129 parties · 55% de victoires · 1er objet [[Sunfire Aegis]]
+- [[Zac Support]] : 73 parties · 47% de victoires · 1er objet [[Sunfire Aegis]]
+- [[Zac Mid]] : 42 parties · 48% de victoires · 1er objet [[Sunfire Aegis]]
 
 ## Conseils
 **Avec :**

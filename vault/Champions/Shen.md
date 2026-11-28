@@ -97,12 +97,12 @@ Shen shields target allied champion from incoming damage, and soon after telepor
 - Valeurs : `ArrivalPersonalSpace` 175 · `ArrivalCheckRadiusVisible` 2000 · `ArrivalCheckRadiusInvisible` 600 · `BaseShieldAmount` 120 / 220 / 320 · `ShieldAPRatio` 1.35 · `MaxShieldThreshold` 0.4 · `MaxShieldMult` 1.6 · `ShieldDuration` 5 · `ChannelDuration` 3
 
 ## Builds observés (haut niveau)
-Source : 1219 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 982 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Shen Top]] : 842 parties · 49% de victoires · 1er objet [[Titanic Hydra]]
-- [[Shen Support]] : 273 parties · 50% de victoires · 1er objet [[Heartsteel]]
-- [[Shen Jungle]] : 87 parties · 44% de victoires · 1er objet [[Titanic Hydra]]
-- [[Shen Mid]] : 17 parties · 59% de victoires · 1er objet [[Titanic Hydra]] ⚠️ petit échantillon
+- [[Shen Top]] : 680 parties · 49% de victoires · 1er objet [[Titanic Hydra]]
+- [[Shen Support]] : 215 parties · 51% de victoires · 1er objet [[Heartsteel]]
+- [[Shen Jungle]] : 75 parties · 44% de victoires · 1er objet [[Titanic Hydra]]
+- [[Shen Mid]] : 12 parties · 50% de victoires · 1er objet [[Titanic Hydra]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -118,9 +118,9 @@ Yuumi can move and cast Zoomies while channeling.
 - Valeurs : `UltLength` 1300 · `BaseMissileDamage` 75 / 125 / 175 · `MultiMissileReduction` 0.25 · `CCDuration` 1.25 · `UltDuration` 3.5 · `NumberOfWaves` 5 · `WavesToRoot` 3 · `TimeBetweenWaves` 0.75 · `MissileSlowPercent` -0.4 · `SpaceBehindWave` 200 · `BaseHealPerWave` 30 / 50 / 70 · `BaseSlow` -0.1 · `BonusSlowPerWave` -0.1 · `OvershieldBonusDuration` 1.5 · `DegreesPerTick` 10
 
 ## Builds observés (haut niveau)
-Source : 1473 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1189 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Yuumi Support]] : 1473 parties · 44% de victoires · 1er objet [[Ardent Censer]]
+- [[Yuumi Support]] : 1189 parties · 44% de victoires · 1er objet [[Ardent Censer]]
 
 ## Conseils
 **Avec :**

@@ -91,13 +91,13 @@ While casting this Ability, Morgana gains {{ hastepercent }}% Move Speed.{{ spel
 - Valeurs : `Damage` 200 / 275 / 350 · `ChainDuration` 3 · `StunDuration` 1.5 / 1.75 / 2 · `SlowPercent` 20 · `HastePercent` 20 / 40 / 60
 
 ## Builds observés (haut niveau)
-Source : 2261 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1842 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Morgana Support]] : 1879 parties · 51% de victoires · 1er objet [[Liandry's Torment]]
-- [[Morgana Mid]] : 189 parties · 49% de victoires · 1er objet [[Blackfire Torch]]
-- [[Morgana Jungle]] : 131 parties · 44% de victoires · 1er objet [[Blackfire Torch]]
-- [[Morgana Top]] : 48 parties · 56% de victoires · 1er objet [[Blackfire Torch]]
-- [[Morgana ADC]] : 14 parties · 50% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
+- [[Morgana Support]] : 1522 parties · 51% de victoires · 1er objet [[Liandry's Torment]]
+- [[Morgana Mid]] : 160 parties · 49% de victoires · 1er objet [[Blackfire Torch]]
+- [[Morgana Jungle]] : 113 parties · 44% de victoires · 1er objet [[Blackfire Torch]]
+- [[Morgana Top]] : 36 parties · 50% de victoires · 1er objet [[Blackfire Torch]]
+- [[Morgana ADC]] : 11 parties · 55% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

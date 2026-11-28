@@ -94,12 +94,12 @@ Any other enemies Vi collides with are dealt damage, knocked aside, and Stunned 
 - Valeurs : `RBaseSpeed` 800 · `RStunDuration` 1.3 · `RBaseDamage` 150 / 250 / 350 · `SecondaryTargetDamageMultiplier` 1 · `SecondaryTargetKnockbackDistance` 350 · `SecondaryTargetStunDuration` 0.75 · `SecondaryTargetKnockbackDuration` 0.25 · `RBonusADRatio` 0.9
 
 ## Builds observés (haut niveau)
-Source : 1624 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1330 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Vi Jungle]] : 1517 parties · 52% de victoires · 1er objet [[Trinity Force]]
-- [[Vi Support]] : 51 parties · 47% de victoires · 1er objet [[Umbral Glaive]]
-- [[Vi Mid]] : 38 parties · 47% de victoires · 1er objet [[The Collector]]
-- [[Vi Top]] : 18 parties · 39% de victoires · 1er objet [[Voltaic Cyclosword]] ⚠️ petit échantillon
+- [[Vi Jungle]] : 1246 parties · 51% de victoires · 1er objet [[Trinity Force]]
+- [[Vi Support]] : 38 parties · 45% de victoires · 1er objet [[Youmuu's Ghostblade]]
+- [[Vi Mid]] : 30 parties · 43% de victoires · 1er objet [[Voltaic Cyclosword]]
+- [[Vi Top]] : 16 parties · 38% de victoires · 1er objet [[Voltaic Cyclosword]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

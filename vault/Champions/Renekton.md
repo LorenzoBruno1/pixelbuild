@@ -95,10 +95,10 @@ Renekton transforms into the Tyrant form, gaining bonus Health and dealing damag
 - Valeurs : `HealthGain` 300 / 500 / 700 · `AuraDamagePerSecond` 60 / 150 / 240 · `FuryPerSecond` 5 · `FuryOnCast` 20 · `BuffDuration` 15 · `TickRate` 0.5
 
 ## Builds observés (haut niveau)
-Source : 1918 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1592 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Renekton Top]] : 1809 parties · 48% de victoires · 1er objet [[Eclipse]]
-- [[Renekton Mid]] : 109 parties · 51% de victoires · 1er objet [[Eclipse]]
+- [[Renekton Top]] : 1496 parties · 48% de victoires · 1er objet [[Eclipse]]
+- [[Renekton Mid]] : 96 parties · 51% de victoires · 1er objet [[Eclipse]]
 
 ## Conseils
 **Avec :**

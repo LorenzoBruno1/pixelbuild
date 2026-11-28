@@ -97,11 +97,11 @@ Vladimir infects an area with a virulent plague. Affected enemies take increased
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `DamageAmp` 10 · `VampPercentFirstChamp` 100 · `Duration` 4 · `VampPercentAdditionalChamp` 40
 
 ## Builds observés (haut niveau)
-Source : 1642 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1312 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Vladimir Mid]] : 1168 parties · 53% de victoires · 1er objet [[Stormsurge]]
-- [[Vladimir Top]] : 348 parties · 51% de victoires · 1er objet [[Stormsurge]]
-- [[Vladimir ADC]] : 126 parties · 49% de victoires · 1er objet [[Stormsurge]]
+- [[Vladimir Mid]] : 920 parties · 53% de victoires · 1er objet [[Stormsurge]]
+- [[Vladimir Top]] : 284 parties · 53% de victoires · 1er objet [[Stormsurge]]
+- [[Vladimir ADC]] : 108 parties · 49% de victoires · 1er objet [[Stormsurge]]
 
 ## Conseils
 **Avec :**

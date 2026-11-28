@@ -2,53 +2,51 @@
 type: build
 champion: "Fiddlesticks"
 role: Support
-games: 271
-winrate: 0.517
+games: 200
+winrate: 0.525
 patch: "16.23"
 ---
 # Fiddlesticks Support
 
 Champion : [[Fiddlesticks]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**271 parties Maître+ · 52% de victoires · 1% des parties**
+**200 parties Maître+ · 52% de victoires · 1% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Malignance]] | 180 | 66% | 53% |
-| 1er objet : [[Hextech Rocketbelt]] | 19 | 7% | 58% |
-| 1er objet : [[Dead Man's Plate]] | 13 | 5% | 54% |
-| Core : [[Malignance]] → [[Shadowflame]] → [[Liandry's Torment]] | 22 | 8% | 59% |
-| Core : [[Malignance]] → [[Zhonya's Hourglass]] → [[Liandry's Torment]] | 5 | 2% | 60% |
-| Core : [[Hextech Rocketbelt]] → [[Malignance]] → [[Zhonya's Hourglass]] | 4 | 2% | 50% |
-| Bottes : [[Sorcerer's Shoes]] | 147 | 54% | 53% |
-| Bottes : [[Ionian Boots of Lucidity]] | 64 | 24% | 52% |
-| Bottes : [[Boots of Swiftness]] | 27 | 10% | 63% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 253 | 93% | 50% |
+| 1er objet : [[Malignance]] | 134 | 67% | 55% |
+| 1er objet : [[Hextech Rocketbelt]] | 16 | 8% | 56% |
+| 1er objet : [[Zhonya's Hourglass]] | 7 | 4% | 71% |
+| Core : [[Malignance]] → [[Liandry's Torment]] | 58 | 29% | 55% |
+| Core : [[Malignance]] → [[Zhonya's Hourglass]] | 22 | 11% | 59% |
+| Core : [[Malignance]] → [[Shadowflame]] | 6 | 3% | 67% |
+| Bottes : [[Sorcerer's Shoes]] | 109 | 55% | 51% |
+| Bottes : [[Ionian Boots of Lucidity]] | 42 | 21% | 62% |
+| Bottes : [[Boots of Swiftness]] | 20 | 10% | 60% |
+| Départ : [[Health Potion]] + [[Health Potion]] | 185 | 92% | 50% |
 | Départ : [[Health Potion]] | 5 | 2% | 80% |
-| Sorts : [[Flash]] + [[Ignite]] | 210 | 78% | 52% |
-| Sorts : [[Flash]] + [[Heal]] | 35 | 13% | 49% |
-| Compétences : W>Q>E (EQWWWRWQWQRQQE) | 169 | 62% | 56% |
-| Compétences : W>E>Q (EQWWWRWEWQR) | 33 | 12% | 33% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 60 | 22% | 52% |
-| Runes : [[Arcane Comet]] · [[Axiom Arcanist]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health | 41 | 15% | 44% |
+| Sorts : [[Flash]] + [[Ignite]] | 159 | 80% | 53% |
+| Sorts : [[Flash]] + [[Heal]] | 26 | 13% | 46% |
+| Compétences : W>Q>E (EQWWWRWQWQRQQEE) | 125 | 62% | 57% |
+| Compétences : W>E>Q (EWQWWRWEWE) | 21 | 10% | 33% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health Scaling | 38 | 19% | 63% |
+| Runes : [[Arcane Comet]] · [[Axiom Arcanist]] · [[Absolute Focus]] · [[Scorch]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Adaptive Force, Adaptive Force, Health | 33 | 16% | 52% |
 
-**Objets les plus achetés** : [[Malignance]] 72% (52% V) · [[Liandry's Torment]] 35% (51% V) · [[Zhonya's Hourglass]] 32% (56% V) · [[Shadowflame]] 13% (60% V) · [[Hextech Rocketbelt]] 11% (66% V) · [[Rylai's Crystal Scepter]] 7% (67% V) · [[Morellonomicon]] 6% (53% V) · [[Dead Man's Plate]] 6% (47% V) · [[Frozen Heart]] 4% (64% V) · [[Zeke's Convergence]] 3% (50% V) · [[Abyssal Mask]] 2% (80% V) · [[Rabadon's Deathcap]] 2% (60% V)
+**Objets les plus achetés** : [[Malignance]] 72% (53% V) · [[Liandry's Torment]] 38% (51% V) · [[Zhonya's Hourglass]] 29% (60% V) · [[Shadowflame]] 13% (65% V) · [[Hextech Rocketbelt]] 12% (67% V) · [[Rylai's Crystal Scepter]] 7% (64% V) · [[Morellonomicon]] 6% (64% V) · [[Frozen Heart]] 4% (67% V) · [[Dead Man's Plate]] 4% (38% V) · [[Zeke's Convergence]] 3% (33% V) · [[Abyssal Mask]] 2% (100% V) · [[Rabadon's Deathcap]] 2% (33% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Ionian Boots of Lucidity]] si ≥ 3 AD ennemis : vs physical damage, 38 parties, 50% V
-- [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 34 parties, 56% V
+- [[Ionian Boots of Lucidity]] si ≥ 2 tanks ennemis : vs tanks, 24 parties, 62% V
+- [[Ionian Boots of Lucidity]] si ≥ 3 AD ennemis : vs physical damage, 25 parties, 60% V
 
-**Face à (même poste)** : [[Lulu]] 45% (20) · [[Thresh]] 56% (18) · [[Lux]] 35% (17) · [[Nami]] 60% (15) · [[Janna]] 54% (13) · [[Milio]] 58% (12) · [[Soraka]] 46% (11) · [[Seraphine]] 70% (10) · [[Nautilus]] 60% (10) · [[Leona]] 56% (9)
+**Face à (même poste)** : [[Lulu]] 47% (15) · [[Lux]] 36% (14) · [[Nami]] 67% (12) · [[Janna]] 64% (11) · [[Thresh]] 70% (10) · [[Karma]] 44% (9) · [[Milio]] 56% (9) · [[Yuumi]] 43% (7) · [[Nautilus]] 71% (7) · [[Vel'Koz]] 43% (7)
 
 **2e objet selon la lane, par matchup** :
 - vs [[Lulu]] : devant → [[Liandry's Torment]] (5/6)
-- vs [[Lux]] : derrière → [[Liandry's Torment]] (3/5)
-- vs [[Janna]] : devant → [[Liandry's Torment]] (3/5)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 70 | [[Liandry's Torment]] 47% · [[Zhonya's Hourglass]] 24% | [[Shadowflame]] 28% · [[Liandry's Torment]] 16% |
-| À égalité | 89 | [[Liandry's Torment]] 38% · [[Zhonya's Hourglass]] 38% | [[Shadowflame]] 32% · [[Zhonya's Hourglass]] 14% |
-| Derrière | 29 | [[Liandry's Torment]] 34% · [[Zhonya's Hourglass]] 31% | [[Rylai's Crystal Scepter]] 33% · [[Shadowflame]] 22% |
-- [[Liandry's Torment]] en 2e objet : 47% quand devant, 34% quand derrière → plutôt **devant**
+| Devant | 49 | [[Liandry's Torment]] 53% · [[Zhonya's Hourglass]] 18% | [[Shadowflame]] 36% · [[Zhonya's Hourglass]] 19% |
+| À égalité | 66 | [[Liandry's Torment]] 42% · [[Zhonya's Hourglass]] 36% | [[Shadowflame]] 24% · [[Zhonya's Hourglass]] 18% |
+| Derrière | 24 | [[Liandry's Torment]] 42% · [[Zhonya's Hourglass]] 21% | [[Rylai's Crystal Scepter]] 43% · [[Shadowflame]] 29% |
+- [[Liandry's Torment]] en 2e objet : 53% quand devant, 42% quand derrière → plutôt **devant**

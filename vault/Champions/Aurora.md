@@ -110,12 +110,11 @@ Aurora can Recast this Ability to end the effect early.{{ spellmodifierdescripti
 - Valeurs : `BaseDamage` 175 / 275 / 375 · `SlowPercent` -0.3 · `ExitBaseDamage` 50 / 100 / 150 · `ExitSlowPercent` -0.5 · `AreaDuration` 3 / 3.5 / 4 · `AoESize` 700 · `StunDuration` 1.5 / 1.75 / 2 · `MSMultiplier` 2 · `JumpMaxDistance` 250 · `JumpMinDistance` 25
 
 ## Builds observés (haut niveau)
-Source : 1126 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 925 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Aurora Mid]] : 874 parties · 52% de victoires · 1er objet [[Stormsurge]]
-- [[Aurora Top]] : 201 parties · 50% de victoires · 1er objet [[Stormsurge]]
-- [[Aurora ADC]] : 41 parties · 54% de victoires · 1er objet [[Stormsurge]]
-- [[Aurora Support]] : 10 parties · 50% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
+- [[Aurora Mid]] : 725 parties · 52% de victoires · 1er objet [[Stormsurge]]
+- [[Aurora Top]] : 170 parties · 48% de victoires · 1er objet [[Stormsurge]]
+- [[Aurora ADC]] : 30 parties · 60% de victoires · 1er objet [[Stormsurge]]
 
 ## Conseils
 **Avec :**

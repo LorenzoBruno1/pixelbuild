@@ -92,12 +92,11 @@ Kennen summons a storm that strikes at nearby enemy champions for magical damage
 - Valeurs : `BaseDamage` 40 / 80 / 120 · `APRatio` 0.25 · `DamageAmp` 0.1 · `KennenRTickRate` 0.5 · `KennenRDefenses` 25 / 50 / 75 · `KennenRDuration` 3
 
 ## Builds observés (haut niveau)
-Source : 1030 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 843 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Kennen Top]] : 884 parties · 52% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Kennen Mid]] : 96 parties · 49% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Kennen Support]] : 39 parties · 41% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Kennen ADC]] : 11 parties · 55% de victoires · 1er objet [[Hextech Rocketbelt]] ⚠️ petit échantillon
+- [[Kennen Top]] : 734 parties · 52% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Kennen Mid]] : 75 parties · 51% de victoires · 1er objet [[Hextech Rocketbelt]]
+- [[Kennen Support]] : 34 parties · 38% de victoires · 1er objet [[Hextech Rocketbelt]]
 
 ## Conseils
 **Avec :**

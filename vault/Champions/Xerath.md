@@ -93,12 +93,11 @@ Recast: Xerath launches a magical artillery, dealing {{ tooltiptotaldamage }} ma
 - Valeurs : `RampBaseDamage` 20 / 25 / 30 · `BaseDamage` 170 / 220 / 270 · `Duration` 10 · `NumberOfShots` 4 / 5 / 6 · `AoESize` 200 · `CDPerShot` 0.6 · `FailCastRefund` 0.5
 
 ## Builds observés (haut niveau)
-Source : 2605 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2129 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Xerath Mid]] : 1309 parties · 53% de victoires · 1er objet [[Luden's Echo]]
-- [[Xerath Support]] : 1090 parties · 50% de victoires · 1er objet [[Luden's Echo]]
-- [[Xerath ADC]] : 194 parties · 47% de victoires · 1er objet [[Luden's Echo]]
-- [[Xerath Top]] : 12 parties · 42% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
+- [[Xerath Mid]] : 1099 parties · 52% de victoires · 1er objet [[Luden's Echo]]
+- [[Xerath Support]] : 873 parties · 49% de victoires · 1er objet [[Luden's Echo]]
+- [[Xerath ADC]] : 157 parties · 50% de victoires · 1er objet [[Luden's Echo]]
 
 ## Conseils
 **Avec :**

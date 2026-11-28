@@ -100,9 +100,9 @@ Bard sends spirit energy arcing to a location, putting all champions, minions, m
 - Valeurs : `RStasisDuration` 2.5
 
 ## Builds observés (haut niveau)
-Source : 1426 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1188 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Bard Support]] : 1426 parties · 50% de victoires · 1er objet [[Locket of the Iron Solari]]
+- [[Bard Support]] : 1188 parties · 51% de victoires · 1er objet [[Locket of the Iron Solari]]
 
 ## Conseils
 **Avec :**

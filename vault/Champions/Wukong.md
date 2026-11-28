@@ -103,12 +103,12 @@ This Ability can be cast a second time within {{ recastwindow }} seconds before 
 - Valeurs : `KnockupDuration` 0.6 · `SpinDuration` 2 · `MoveSpeed` 0.2 · `BasePercentMaxHPDmgPerSec` 0.04 / 0.06 / 0.08 · `SecondsPerTick` 0.25 · `RecastWindow` 8 · `LockoutTimeBetweenCasts` 1 · `ADRatioPerSecond` 1.38
 
 ## Builds observés (haut niveau)
-Source : 2011 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1616 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Wukong Jungle]] : 1652 parties · 52% de victoires · 1er objet [[Trinity Force]]
-- [[Wukong Top]] : 285 parties · 48% de victoires · 1er objet [[Trinity Force]]
-- [[Wukong Support]] : 39 parties · 28% de victoires · 1er objet [[Eclipse]]
-- [[Wukong Mid]] : 35 parties · 49% de victoires · 1er objet [[Trinity Force]]
+- [[Wukong Jungle]] : 1313 parties · 52% de victoires · 1er objet [[Trinity Force]]
+- [[Wukong Top]] : 240 parties · 48% de victoires · 1er objet [[Trinity Force]]
+- [[Wukong Support]] : 34 parties · 29% de victoires · 1er objet [[Eclipse]]
+- [[Wukong Mid]] : 29 parties · 52% de victoires · 1er objet [[Trinity Force]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

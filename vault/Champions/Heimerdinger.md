@@ -119,12 +119,12 @@ Recast: Cancel this Ability.{{ spellmodifierdescriptionappend }}
 - Valeurs : `QUltBaseDamage` 80 / 100 / 120 · `QUltBaseDamageBeam` 100 / 140 / 180 · `WUltBaseDamage` 135 / 180 / 225 · `WUltExtraHitBaseDamage` 32 / 45 / 58 · `WUltTotalBaseDamage` 503 / 698 / 892 · `EUltBaseDamage` 100 / 200 / 300 · `WUltSecondaryAPRatio` 0.12 · `WUltPrimaryAPRatio` 0.45 · `WUltPrimaryBaseDamage` 135 / 180 / 225 · `WUltSecondaryBaseDamage` 28 / 39 / 49
 
 ## Builds observés (haut niveau)
-Source : 1098 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 884 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Heimerdinger Top]] : 728 parties · 50% de victoires · 1er objet [[Blackfire Torch]]
-- [[Heimerdinger Mid]] : 227 parties · 55% de victoires · 1er objet [[Blackfire Torch]]
-- [[Heimerdinger Support]] : 83 parties · 39% de victoires · 1er objet [[Blackfire Torch]]
-- [[Heimerdinger ADC]] : 60 parties · 65% de victoires · 1er objet [[Blackfire Torch]]
+- [[Heimerdinger Top]] : 568 parties · 50% de victoires · 1er objet [[Blackfire Torch]]
+- [[Heimerdinger Mid]] : 194 parties · 56% de victoires · 1er objet [[Blackfire Torch]]
+- [[Heimerdinger Support]] : 69 parties · 39% de victoires · 1er objet [[Blackfire Torch]]
+- [[Heimerdinger ADC]] : 53 parties · 66% de victoires · 1er objet [[Blackfire Torch]]
 
 ## Conseils
 **Avec :**

@@ -99,12 +99,12 @@ Additionally, Olaf gains {{ haste*100 }}% Move Speed towards enemy champions for
 - Valeurs : `Resists` 10 / 15 / 20 · `Duration` 3 · `FlatAD` 10 / 20 / 30 · `PercentTotalADAmp` 0.25 · `HasteDuration` 1 · `Haste` 0.2 / 0.45 / 0.7 · `DurationExtension` 2.5
 
 ## Builds observés (haut niveau)
-Source : 1349 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1141 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Olaf Top]] : 1172 parties · 52% de victoires · 1er objet [[Stridebreaker]]
-- [[Olaf Jungle]] : 126 parties · 42% de victoires · 1er objet [[Stridebreaker]]
-- [[Olaf ADC]] : 33 parties · 46% de victoires · 1er objet [[Stridebreaker]]
-- [[Olaf Mid]] : 18 parties · 61% de victoires · 1er objet [[Ravenous Hydra]] ⚠️ petit échantillon
+- [[Olaf Top]] : 999 parties · 52% de victoires · 1er objet [[Stridebreaker]]
+- [[Olaf Jungle]] : 100 parties · 38% de victoires · 1er objet [[Stridebreaker]]
+- [[Olaf ADC]] : 28 parties · 54% de victoires · 1er objet [[Stridebreaker]] ⚠️ petit échantillon
+- [[Olaf Mid]] : 14 parties · 64% de victoires · 1er objet [[Ravenous Hydra]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

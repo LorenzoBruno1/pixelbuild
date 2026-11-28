@@ -95,11 +95,11 @@ Any champions struck (including allies) become part of the performance, extendin
 - Valeurs : `RChannelDuration` 1.25 / 1.5 / 1.75 · `R1BaseDamage` 150 / 200 / 250 · `R1APRatio` 0.4 · `RRange` 1200 · `RMinSlow` -0.4 · `RMaxSlow` -0.99
 
 ## Builds observés (haut niveau)
-Source : 2610 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2079 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Seraphine Support]] : 2417 parties · 50% de victoires · 1er objet [[Echoes of Helia]]
-- [[Seraphine ADC]] : 137 parties · 47% de victoires · 1er objet [[Blackfire Torch]]
-- [[Seraphine Mid]] : 56 parties · 50% de victoires · 1er objet [[Blackfire Torch]]
+- [[Seraphine Support]] : 1920 parties · 49% de victoires · 1er objet [[Echoes of Helia]]
+- [[Seraphine ADC]] : 109 parties · 48% de victoires · 1er objet [[Blackfire Torch]]
+- [[Seraphine Mid]] : 50 parties · 52% de victoires · 1er objet [[Blackfire Torch]]
 
 ## Conseils
 **Avec :**

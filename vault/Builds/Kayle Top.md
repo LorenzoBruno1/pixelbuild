@@ -2,7 +2,7 @@
 type: build
 champion: "Kayle"
 role: Top
-games: 792
+games: 667
 winrate: 0.538
 patch: "16.23"
 ---
@@ -10,51 +10,50 @@ patch: "16.23"
 
 Champion : [[Kayle]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**792 parties Maître+ · 54% de victoires · 2% des parties**
+**667 parties Maître+ · 54% de victoires · 2% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Nashor's Tooth]] | 594 | 75% | 55% |
-| 1er objet : [[Guinsoo's Rageblade]] | 33 | 4% | 64% |
-| 1er objet : [[Terminus]] | 27 | 3% | 63% |
-| Core : [[Nashor's Tooth]] → [[Dusk and Dawn]] → [[Rabadon's Deathcap]] | 163 | 21% | 65% |
-| Core : [[Nashor's Tooth]] → [[Dusk and Dawn]] → [[Shadowflame]] | 63 | 8% | 59% |
-| Core : [[Nashor's Tooth]] → [[Dusk and Dawn]] → [[Guinsoo's Rageblade]] | 22 | 3% | 55% |
-| Bottes : [[Boots of Swiftness]] | 517 | 65% | 55% |
-| Bottes : [[Berserker's Greaves]] | 229 | 29% | 55% |
-| Bottes : [[Plated Steelcaps]] | 18 | 2% | 44% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 197 | 25% | 55% |
-| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 140 | 18% | 49% |
-| Sorts : [[Flash]] + [[Teleport]] | 459 | 58% | 50% |
-| Sorts : [[Exhaust]] + [[Flash]] | 134 | 17% | 60% |
-| Compétences : E>Q>W (EQWEEREQEQRQQWWRWW) | 498 | 63% | 53% |
-| Compétences : Q>E>W (EQWQQRQEQEREEWWRWW) | 261 | 33% | 56% |
-| Runes : [[Press the Attack]] · [[Absorb Life]] · [[Legend Alacrity]] · [[Last Stand]] / [[Celerity]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health Scaling | 217 | 27% | 56% |
-| Runes : [[Lethal Tempo]] · [[Absorb Life]] · [[Legend Alacrity]] · [[Last Stand]] / [[Celerity]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health Scaling | 184 | 23% | 52% |
+| 1er objet : [[Nashor's Tooth]] | 505 | 76% | 55% |
+| 1er objet : [[Guinsoo's Rageblade]] | 25 | 4% | 60% |
+| 1er objet : [[Terminus]] | 23 | 3% | 61% |
+| Core : [[Nashor's Tooth]] → [[Dusk and Dawn]] → [[Rabadon's Deathcap]] | 139 | 21% | 68% |
+| Core : [[Nashor's Tooth]] → [[Dusk and Dawn]] → [[Shadowflame]] | 57 | 8% | 58% |
+| Core : [[Nashor's Tooth]] → [[Dusk and Dawn]] → [[Guinsoo's Rageblade]] | 19 | 3% | 58% |
+| Bottes : [[Boots of Swiftness]] | 439 | 66% | 55% |
+| Bottes : [[Berserker's Greaves]] | 189 | 28% | 53% |
+| Bottes : [[Plated Steelcaps]] | 17 | 2% | 47% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] | 168 | 25% | 56% |
+| Départ : [[Doran's Bow]] + [[Health Potion]] + [[Health Potion]] | 121 | 18% | 48% |
+| Sorts : [[Flash]] + [[Teleport]] | 383 | 57% | 51% |
+| Sorts : [[Exhaust]] + [[Flash]] | 112 | 17% | 61% |
+| Compétences : E>Q>W (EQWEEREQEQRQQWWRWW) | 419 | 63% | 53% |
+| Compétences : Q>E>W (EQWQQRQEQEREEWWRWW) | 219 | 33% | 57% |
+| Runes : [[Press the Attack]] · [[Absorb Life]] · [[Legend Alacrity]] · [[Last Stand]] / [[Celerity]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health Scaling | 188 | 28% | 58% |
+| Runes : [[Lethal Tempo]] · [[Absorb Life]] · [[Legend Alacrity]] · [[Last Stand]] / [[Celerity]] · [[Gathering Storm]] · Attack Speed, Adaptive Force, Health Scaling | 149 | 22% | 50% |
 
-**Objets les plus achetés** : [[Nashor's Tooth]] 84% (56% V) · [[Dusk and Dawn]] 60% (59% V) · [[Rabadon's Deathcap]] 32% (65% V) · [[Shadowflame]] 24% (63% V) · [[Guinsoo's Rageblade]] 19% (58% V) · [[Rylai's Crystal Scepter]] 11% (69% V) · [[Terminus]] 8% (64% V) · [[Blade of The Ruined King]] 7% (38% V) · [[Kraken Slayer]] 6% (51% V) · [[Zhonya's Hourglass]] 6% (58% V) · [[Void Staff]] 4% (75% V) · [[Statikk Shiv]] 3% (59% V)
+**Objets les plus achetés** : [[Nashor's Tooth]] 85% (56% V) · [[Dusk and Dawn]] 62% (60% V) · [[Rabadon's Deathcap]] 32% (68% V) · [[Shadowflame]] 24% (64% V) · [[Guinsoo's Rageblade]] 18% (56% V) · [[Rylai's Crystal Scepter]] 10% (70% V) · [[Terminus]] 8% (67% V) · [[Blade of The Ruined King]] 7% (36% V) · [[Zhonya's Hourglass]] 6% (55% V) · [[Kraken Slayer]] 6% (49% V) · [[Void Staff]] 5% (73% V) · [[Statikk Shiv]] 3% (53% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Berserker's Greaves]] si ≥ 3 AD ennemis : vs physical damage, 125 parties, 55% V
+- [[Berserker's Greaves]] si ≥ 3 AD ennemis : vs physical damage, 104 parties, 54% V
 
-**Face à (même poste)** : [[Yone]] 60% (35) · [[Garen]] 52% (27) · [[Nasus]] 50% (26) · [[Aatrox]] 44% (25) · [[K'Sante]] 72% (25) · [[Jax]] 36% (25) · [[Sett]] 48% (23) · [[Teemo]] 78% (23) · [[Gangplank]] 55% (22) · [[Darius]] 80% (20)
+**Face à (même poste)** : [[Yone]] 67% (30) · [[Jax]] 38% (24) · [[Garen]] 48% (23) · [[Nasus]] 48% (23) · [[K'Sante]] 73% (22) · [[Teemo]] 80% (20) · [[Aatrox]] 37% (19) · [[Gangplank]] 58% (19) · [[Sett]] 50% (18) · [[Singed]] 29% (17)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Yone]] : derrière → [[Dusk and Dawn]] (10/17)
-- vs [[Garen]] : devant → [[Dusk and Dawn]] (3/6) · derrière → [[Dusk and Dawn]] (9/14)
-- vs [[Nasus]] : devant → [[Dusk and Dawn]] (4/6) · derrière → [[Dusk and Dawn]] (4/9)
-- vs [[Aatrox]] : derrière → [[Dusk and Dawn]] (4/10)
-- vs [[K'Sante]] : devant → [[Dusk and Dawn]] (4/7) · derrière → [[Dusk and Dawn]] (4/6)
+- vs [[Yone]] : derrière → [[Dusk and Dawn]] (9/14)
 - vs [[Jax]] : derrière → [[Dusk and Dawn]] (5/8)
-- vs [[Sett]] : derrière → [[Dusk and Dawn]] (5/7)
-- vs [[Teemo]] : derrière → [[Dusk and Dawn]] (4/10)
-- vs [[Gangplank]] : derrière → [[Dusk and Dawn]] (10/12)
-- vs [[Darius]] : devant → [[Dusk and Dawn]] (4/7)
+- vs [[Garen]] : derrière → [[Dusk and Dawn]] (8/11)
+- vs [[Nasus]] : devant → [[Dusk and Dawn]] (4/6) · derrière → [[Dusk and Dawn]] (4/8)
+- vs [[K'Sante]] : devant → [[Dusk and Dawn]] (4/7) · derrière → [[Dusk and Dawn]] (3/5)
+- vs [[Teemo]] : derrière → [[Dusk and Dawn]] (4/9)
+- vs [[Aatrox]] : derrière → [[Dusk and Dawn]] (3/8)
+- vs [[Gangplank]] : derrière → [[Dusk and Dawn]] (8/10)
+- vs [[Singed]] : derrière → [[Guinsoo's Rageblade]] (3/9)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 136 | [[Dusk and Dawn]] 60% · [[Guinsoo's Rageblade]] 11% | [[Rabadon's Deathcap]] 47% · [[Shadowflame]] 19% |
-| À égalité | 237 | [[Dusk and Dawn]] 61% · [[Guinsoo's Rageblade]] 10% | [[Rabadon's Deathcap]] 40% · [[Shadowflame]] 16% |
-| Derrière | 318 | [[Dusk and Dawn]] 57% · [[Guinsoo's Rageblade]] 11% | [[Rabadon's Deathcap]] 32% · [[Shadowflame]] 21% |
-- [[Rabadon's Deathcap]] en 3e objet : 47% quand devant, 32% quand derrière → plutôt **devant**
+| Devant | 109 | [[Dusk and Dawn]] 61% · [[Guinsoo's Rageblade]] 13% | [[Rabadon's Deathcap]] 46% · [[Shadowflame]] 18% |
+| À égalité | 207 | [[Dusk and Dawn]] 61% · [[Guinsoo's Rageblade]] 12% | [[Rabadon's Deathcap]] 38% · [[Shadowflame]] 18% |
+| Derrière | 261 | [[Dusk and Dawn]] 59% · [[Guinsoo's Rageblade]] 11% | [[Rabadon's Deathcap]] 35% · [[Shadowflame]] 22% |
+- [[Rabadon's Deathcap]] en 3e objet : 46% quand devant, 35% quand derrière → plutôt **devant**

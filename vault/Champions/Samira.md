@@ -97,9 +97,9 @@ Samira unleashes a torrent of shots from her weapons, wildly shooting all enemie
 - Valeurs : `BaseDamage` 20 / 40 / 60 · `BaseMSBonus` 0.02 · `LifestealMod` 1 · `MinionDamageMod` 0.25 · `ADRatio` 0.3
 
 ## Builds observés (haut niveau)
-Source : 1216 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 975 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Samira ADC]] : 1216 parties · 52% de victoires · 1er objet [[The Collector]]
+- [[Samira ADC]] : 975 parties · 52% de victoires · 1er objet [[The Collector]]
 
 ## Conseils
 **Avec :**

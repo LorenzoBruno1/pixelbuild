@@ -94,12 +94,11 @@ Viego teleports to a nearby location and executes an enemy champion on arrival, 
 - Valeurs : `MaxHealthDamage` 12 / 16 / 20 · `SlowDuration` 0.25 · `SlowPercent` 0.99 · `LockoutTime` 1.5 · `KnockbackBonusRange` 100 · `KnockbackSpeed` 1000 · `KnockbackGravity` 15 · `ADRatio` 1.2 · `CritMod` 0.7
 
 ## Builds observés (haut niveau)
-Source : 2157 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1737 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Viego Jungle]] : 2054 parties · 51% de victoires · 1er objet [[Kraken Slayer]]
-- [[Viego Mid]] : 57 parties · 49% de victoires · 1er objet [[Kraken Slayer]]
-- [[Viego Top]] : 36 parties · 50% de victoires · 1er objet [[Blade of The Ruined King]]
-- [[Viego ADC]] : 10 parties · 30% de victoires · 1er objet [[Kraken Slayer]] ⚠️ petit échantillon
+- [[Viego Jungle]] : 1665 parties · 51% de victoires · 1er objet [[Kraken Slayer]]
+- [[Viego Mid]] : 46 parties · 52% de victoires · 1er objet [[Kraken Slayer]]
+- [[Viego Top]] : 26 parties · 54% de victoires · 1er objet [[Blade of The Ruined King]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

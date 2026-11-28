@@ -2,52 +2,47 @@
 type: build
 champion: "Rammus"
 role: Support
-games: 94
-winrate: 0.511
+games: 61
+winrate: 0.492
 patch: "16.23"
 ---
 # Rammus Support
 
 Champion : [[Rammus]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**94 parties Maître+ · 51% de victoires · 0% des parties**
+**61 parties Maître+ · 49% de victoires · 0% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Thornmail]] | 81 | 86% | 52% |
-| 1er objet : [[Dead Man's Plate]] | 3 | 3% | 67% |
-| 1er objet : [[Force of Nature]] | 2 | 2% | 50% |
-| Core : [[Thornmail]] → [[Dead Man's Plate]] → [[Jak'Sho, The Protean]] | 19 | 20% | 84% |
-| Core : [[Thornmail]] → [[Force of Nature]] → [[Jak'Sho, The Protean]] | 4 | 4% | 0% |
-| Core : [[Dead Man's Plate]] → [[Thornmail]] → [[Force of Nature]] | 2 | 2% | 100% |
-| Bottes : [[Plated Steelcaps]] | 64 | 68% | 53% |
-| Bottes : [[Mercury's Treads]] | 13 | 14% | 54% |
-| Bottes : [[Boots of Swiftness]] | 12 | 13% | 42% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 66 | 70% | 58% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 12 | 13% | 25% |
-| Sorts : [[Flash]] + [[Ignite]] | 65 | 69% | 49% |
-| Sorts : [[Exhaust]] + [[Flash]] | 16 | 17% | 62% |
-| Compétences : Q>E>W (QWEQQRQWQEREEEW) | 45 | 48% | 49% |
-| Compétences : Q>W>E (QWEQQRQWQWREW) | 25 | 27% | 60% |
-| Runes : [[Aftershock]] · [[Font of Life]] · [[Conditioning]] · [[Unflinching]] / [[Legend Alacrity]] · [[Triumph]] · Attack Speed, Health Scaling, Health Scaling | 60 | 64% | 50% |
-| Runes : [[Aftershock]] · [[Font of Life]] · [[Bone Plating]] · [[Unflinching]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Ability Haste, Move Speed, Health | 5 | 5% | 40% |
+| 1er objet : [[Thornmail]] | 51 | 84% | 49% |
+| 1er objet : [[Dead Man's Plate]] | 3 | 5% | 67% |
+| 1er objet : [[Force of Nature]] | 2 | 3% | 50% |
+| Core : [[Thornmail]] → [[Dead Man's Plate]] | 20 | 33% | 60% |
+| Core : [[Thornmail]] → [[Jak'Sho, The Protean]] | 14 | 23% | 43% |
+| Core : [[Thornmail]] → [[Randuin's Omen]] | 4 | 7% | 50% |
+| Bottes : [[Plated Steelcaps]] | 35 | 57% | 51% |
+| Bottes : [[Mercury's Treads]] | 12 | 20% | 50% |
+| Bottes : [[Boots of Swiftness]] | 11 | 18% | 46% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 40 | 66% | 52% |
+| Départ : [[Health Potion]] + [[Health Potion]] | 9 | 15% | 33% |
+| Sorts : [[Flash]] + [[Ignite]] | 37 | 61% | 43% |
+| Sorts : [[Exhaust]] + [[Flash]] | 14 | 23% | 64% |
+| Compétences : Q>E>W (QWEQQRQEQER) | 26 | 43% | 46% |
+| Compétences : Q>W>E (QWEQQRQEQWRWWEERW) | 15 | 25% | 53% |
+| Runes : [[Aftershock]] · [[Font of Life]] · [[Conditioning]] · [[Unflinching]] / [[Legend Alacrity]] · [[Triumph]] · Attack Speed, Health Scaling, Health Scaling | 32 | 52% | 47% |
+| Runes : [[Aftershock]] · [[Font of Life]] · [[Bone Plating]] · [[Unflinching]] / [[Biscuit Delivery]] · [[Cosmic Insight]] · Ability Haste, Move Speed, Health | 5 | 8% | 40% |
 
-**Objets les plus achetés** : [[Thornmail]] 90% (53% V) · [[Dead Man's Plate]] 48% (71% V) · [[Jak'Sho, The Protean]] 45% (55% V) · [[Force of Nature]] 13% (50% V) · [[Randuin's Omen]] 12% (73% V) · [[Protoplasm Harness]] 4% (50% V) · [[Sunfire Aegis]] 4% (50% V) · [[Frozen Heart]] 2% (100% V) · [[Locket of the Iron Solari]] 2% (100% V) · [[Kaenic Rookern]] 2% (50% V) · [[Zeke's Convergence]] 2% (50% V) · [[Knight's Vow]] 1% (0% V)
+**Objets les plus achetés** : [[Thornmail]] 90% (51% V) · [[Dead Man's Plate]] 51% (71% V) · [[Jak'Sho, The Protean]] 39% (50% V) · [[Force of Nature]] 16% (60% V) · [[Randuin's Omen]] 13% (62% V) · [[Sunfire Aegis]] 7% (50% V) · [[Protoplasm Harness]] 5% (33% V) · [[Frozen Heart]] 3% (100% V) · [[Kaenic Rookern]] 3% (50% V) · [[Knight's Vow]] 2% (0% V) · [[Abyssal Mask]] 2% (100% V) · [[Locket of the Iron Solari]] 2% (100% V)
 
-**Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Randuin's Omen]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 67% V, ×3.1 plus souvent
-- [[Randuin's Omen]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 62% V, ×2.3 plus souvent
-- [[Force of Nature]] si ≥ 2 tanks ennemis : vs tanks, 8 parties, 62% V, ×1.8 plus souvent
-
-**Face à (même poste)** : [[Thresh]] 56% (16) · [[Nautilus]] 43% (7) · [[Morgana]] 50% (6) · [[Brand]] 0% (6)
+**Face à (même poste)** : [[Thresh]] 46% (11) · [[Nautilus]] 50% (6) · [[Brand]] 0% (5)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Thresh]] : devant → [[Jak'Sho, The Protean]] (4/8)
+- vs [[Thresh]] : devant → [[Dead Man's Plate]] (3/6)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 19 | [[Jak'Sho, The Protean]] 53% · [[Dead Man's Plate]] 42% | [[Jak'Sho, The Protean]] 33% · [[Dead Man's Plate]] 33% |
-| À égalité | 33 | [[Jak'Sho, The Protean]] 42% · [[Dead Man's Plate]] 36% | [[Jak'Sho, The Protean]] 36% · [[Dead Man's Plate]] 27% |
-| Derrière | 23 | [[Dead Man's Plate]] 48% · [[Jak'Sho, The Protean]] 22% | [[Jak'Sho, The Protean]] 33% · [[Dead Man's Plate]] 33% |
-- [[Jak'Sho, The Protean]] en 2e objet : 53% quand devant, 22% quand derrière → plutôt **devant**
+| Devant | 13 | [[Jak'Sho, The Protean]] 46% · [[Dead Man's Plate]] 46% | [[Jak'Sho, The Protean]] 33% · [[Dead Man's Plate]] 33% |
+| À égalité | 18 | [[Dead Man's Plate]] 39% · [[Jak'Sho, The Protean]] 28% | [[Jak'Sho, The Protean]] 43% · [[Dead Man's Plate]] 29% |
+| Derrière | 18 | [[Dead Man's Plate]] 39% · [[Jak'Sho, The Protean]] 22% | [[Dead Man's Plate]] 38% · [[Jak'Sho, The Protean]] 25% |
+- [[Jak'Sho, The Protean]] en 2e objet : 46% quand devant, 22% quand derrière → plutôt **devant**

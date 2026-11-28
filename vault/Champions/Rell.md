@@ -100,9 +100,9 @@ Rell explodes in a magnetic fury, violently Pulling nearby enemies toward hersel
 - Valeurs : `Duration` 2 · `BaseDamagePerSecond` 75 / 125 / 175 · `GravityHorizon` 225 · `GravityRadius` 375 · `GravityForce` 300 · `InitialRadius` 425
 
 ## Builds observés (haut niveau)
-Source : 1465 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1227 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Rell Support]] : 1465 parties · 55% de victoires · 1er objet [[Zeke's Convergence]]
+- [[Rell Support]] : 1227 parties · 55% de victoires · 1er objet [[Zeke's Convergence]]
 
 ## Conseils
 **Avec :**

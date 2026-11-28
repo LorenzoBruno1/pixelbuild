@@ -95,12 +95,12 @@ Gragas hurls his cask to a location, dealing damage and knocking back enemies ca
 - Valeurs : `BaseDamage` 200 / 300 / 400 · `APRatio` 0.8 · `KnockbackDistance` 900
 
 ## Builds observés (haut niveau)
-Source : 1514 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1235 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Gragas Top]] : 889 parties · 50% de victoires · 1er objet [[Rod of Ages]]
-- [[Gragas Jungle]] : 339 parties · 53% de victoires · 1er objet [[Lich Bane]]
-- [[Gragas Mid]] : 183 parties · 51% de victoires · 1er objet [[Luden's Echo]]
-- [[Gragas Support]] : 103 parties · 48% de victoires · 1er objet [[Imperial Mandate]]
+- [[Gragas Top]] : 715 parties · 50% de victoires · 1er objet [[Rod of Ages]]
+- [[Gragas Jungle]] : 283 parties · 52% de victoires · 1er objet [[Lich Bane]]
+- [[Gragas Mid]] : 147 parties · 52% de victoires · 1er objet [[Luden's Echo]]
+- [[Gragas Support]] : 90 parties · 48% de victoires · 1er objet [[Imperial Mandate]]
 
 ## Conseils
 **Avec :**

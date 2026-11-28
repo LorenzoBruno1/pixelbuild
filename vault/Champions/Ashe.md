@@ -92,12 +92,12 @@ Ashe fires a missile of ice in a straight line. If the arrow collides with an en
 - Valeurs : `RBaseDamage` 200 / 400 / 600 · `MinStunDuration` 1 · `MaxStunDuration` 3.5 · `SlowRadius` 400 · `AoECoefficient` 1 · `APRatio` 1.2
 
 ## Builds observés (haut niveau)
-Source : 2839 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2316 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Ashe ADC]] : 2207 parties · 48% de victoires · 1er objet [[Hexoptics C44]]
-- [[Ashe Support]] : 484 parties · 49% de victoires · 1er objet [[Malignance]]
-- [[Ashe Top]] : 81 parties · 43% de victoires · 1er objet [[Kraken Slayer]]
-- [[Ashe Mid]] : 67 parties · 43% de victoires · 1er objet [[Malignance]]
+- [[Ashe ADC]] : 1790 parties · 48% de victoires · 1er objet [[Hexoptics C44]]
+- [[Ashe Support]] : 396 parties · 50% de victoires · 1er objet [[Malignance]]
+- [[Ashe Top]] : 70 parties · 37% de victoires · 1er objet [[Stormrazor]]
+- [[Ashe Mid]] : 60 parties · 45% de victoires · 1er objet [[Malignance]]
 
 ## Conseils
 **Avec :**

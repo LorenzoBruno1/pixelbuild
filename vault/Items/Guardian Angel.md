@@ -19,20 +19,20 @@ Upon taking lethal damage, restores 50% base Health and 100% max Mana after 4 se
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Lee Sin Jungle]] : acheté dans 18% des parties (891), 61% de victoires
-- [[Jarvan IV Jungle]] : acheté dans 21% des parties (554), 62% de victoires
-- [[Caitlyn ADC]] : acheté dans 11% des parties (520), 59% de victoires
-- [[Jhin ADC]] : acheté dans 8% des parties (497), 58% de victoires
-- [[Kai'Sa ADC]] : acheté dans 6% des parties (446), 54% de victoires
-- [[Miss Fortune ADC]] : acheté dans 13% des parties (418), 66% de victoires
-- [[Jinx ADC]] : acheté dans 10% des parties (351), 63% de victoires
-- [[Vi Jungle]] : acheté dans 22% des parties (341), 66% de victoires
-- [[Nocturne Jungle]] : acheté dans 20% des parties (306), 60% de victoires
-- [[Yunara ADC]] : acheté dans 9% des parties (299), 66% de victoires
-- [[Wukong Jungle]] : acheté dans 17% des parties (286), 73% de victoires
-- [[Tristana ADC]] : acheté dans 11% des parties (271), 62% de victoires
+- [[Lee Sin Jungle]] : acheté dans 18% des parties (741), 62% de victoires
+- [[Jarvan IV Jungle]] : acheté dans 22% des parties (444), 63% de victoires
+- [[Caitlyn ADC]] : acheté dans 11% des parties (416), 60% de victoires
+- [[Jhin ADC]] : acheté dans 8% des parties (408), 58% de victoires
+- [[Kai'Sa ADC]] : acheté dans 6% des parties (366), 52% de victoires
+- [[Miss Fortune ADC]] : acheté dans 13% des parties (333), 66% de victoires
+- [[Vi Jungle]] : acheté dans 23% des parties (281), 63% de victoires
+- [[Jinx ADC]] : acheté dans 10% des parties (280), 62% de victoires
+- [[Nocturne Jungle]] : acheté dans 21% des parties (256), 60% de victoires
+- [[Yunara ADC]] : acheté dans 9% des parties (246), 65% de victoires
+- [[Wukong Jungle]] : acheté dans 18% des parties (234), 74% de victoires
+- [[Graves Jungle]] : acheté dans 10% des parties (220), 64% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Briar Jungle]] si ≥ 3 AD (110 parties)
-- [[Xin Zhao Jungle]] si ≥ 2 assassins (81 parties)
-- [[Irelia Mid]] si ≥ 3 AD (63 parties)
+- [[Xin Zhao Jungle]] si ≥ 2 assassins (65 parties)
+- [[Tryndamere Jungle]] si ≥ 3 AP (9 parties)
+- [[Quinn Jungle]] si ≥ 2 healers (19 parties)

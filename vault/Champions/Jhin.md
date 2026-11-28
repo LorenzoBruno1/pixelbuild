@@ -101,13 +101,13 @@ Jhin channels, transforming Whisper into a shoulder-mounted mega-cannon. It is a
 - Valeurs : `Damage` 64 / 128 / 192 · `FourthShotMultiplier` 2 · `SlowPercent` 0.8 · `SlowDuration` 0.5 · `PercentMissingAmp` 3 · `MInimumDelayBetweenShots` 1 · `ADRatio` 0.25
 
 ## Builds observés (haut niveau)
-Source : 6509 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 5326 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Jhin ADC]] : 6346 parties · 49% de victoires · 1er objet [[Hubris]]
-- [[Jhin Mid]] : 78 parties · 55% de victoires · 1er objet [[Hubris]]
-- [[Jhin Top]] : 37 parties · 51% de victoires · 1er objet [[The Collector]]
-- [[Jhin Support]] : 35 parties · 43% de victoires · 1er objet [[The Collector]]
-- [[Jhin Jungle]] : 13 parties · 38% de victoires · 1er objet [[The Collector]] ⚠️ petit échantillon
+- [[Jhin ADC]] : 5191 parties · 50% de victoires · 1er objet [[Hubris]]
+- [[Jhin Mid]] : 64 parties · 56% de victoires · 1er objet [[Hubris]]
+- [[Jhin Top]] : 32 parties · 53% de victoires · 1er objet [[The Collector]]
+- [[Jhin Support]] : 29 parties · 45% de victoires · 1er objet [[The Collector]] ⚠️ petit échantillon
+- [[Jhin Jungle]] : 10 parties · 40% de victoires · 1er objet [[Hubris]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

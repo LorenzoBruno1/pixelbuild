@@ -97,11 +97,11 @@ Each wave can critically strike for %i:scaleCrit% {{ critdamageperwave }} physic
 - Valeurs : `BaseWaves` 14 / 16 / 18 · `BaseDamage` 20 / 30 / 40 · `tADRatio` 0.6 · `APRatio` 0.25 · `CritDamageMultiplier` 0.45 · `BaseChannelDuration` 3
 
 ## Builds observés (haut niveau)
-Source : 3505 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2815 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Miss Fortune ADC]] : 3257 parties · 52% de victoires · 1er objet [[Bloodthirster]]
-- [[Miss Fortune Support]] : 188 parties · 38% de victoires · 1er objet [[Blackfire Torch]]
-- [[Miss Fortune Mid]] : 60 parties · 50% de victoires · 1er objet [[The Collector]]
+- [[Miss Fortune ADC]] : 2615 parties · 52% de victoires · 1er objet [[Bloodthirster]]
+- [[Miss Fortune Support]] : 146 parties · 37% de victoires · 1er objet [[Blackfire Torch]]
+- [[Miss Fortune Mid]] : 54 parties · 56% de victoires · 1er objet [[The Collector]]
 
 ## Conseils
 **Avec :**

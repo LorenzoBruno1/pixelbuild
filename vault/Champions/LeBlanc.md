@@ -107,12 +107,12 @@ Mimicked Ethereal Chains deals {{ re1damage }} magic damage when shackled and {{
 - Valeurs : `RQ1Base` 70 / 150 / 230 · `RQ2Base` 140 / 300 / 460 · `RWBase` 150 / 315 / 480 · `RE1Base` 70 / 150 / 230 · `RE2Base` 140 / 300 / 460 · `RQMarkDuration` 3.5 · `RQ1RE1BaseAPRatio` 0.4
 
 ## Builds observés (haut niveau)
-Source : 2119 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1684 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[LeBlanc Mid]] : 1813 parties · 51% de victoires · 1er objet [[Luden's Echo]]
-- [[LeBlanc Support]] : 250 parties · 46% de victoires · 1er objet [[Luden's Echo]]
-- [[LeBlanc Top]] : 43 parties · 60% de victoires · 1er objet [[Luden's Echo]]
-- [[LeBlanc ADC]] : 13 parties · 46% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
+- [[LeBlanc Mid]] : 1439 parties · 50% de victoires · 1er objet [[Luden's Echo]]
+- [[LeBlanc Support]] : 197 parties · 49% de victoires · 1er objet [[Luden's Echo]]
+- [[LeBlanc Top]] : 38 parties · 60% de victoires · 1er objet [[Luden's Echo]]
+- [[LeBlanc ADC]] : 10 parties · 50% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -103,12 +103,12 @@ After 10 seconds, Yorick can Recast this Ability to free the Maiden, sending her
 - Valeurs : `RGhoulNumbers` 2 / 3 / 4 · `RBigGhoulBonusAD` 50 / 75 / 100 · `RMarkDamagePercent` 2 / 2.5 / 3 · `RMarkMaxDamage` 30 · `RRadius` 700 · `RSummonDelay` 1 · `RControlTime` 25000 · `MinionDamageTakenModifier` 0.3 · `MaidenHealthRatio` 0.6 · `MaidenADRatio` 0.3
 
 ## Builds observés (haut niveau)
-Source : 1372 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1109 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Yorick Top]] : 1268 parties · 51% de victoires · 1er objet [[Trinity Force]]
-- [[Yorick Mid]] : 52 parties · 46% de victoires · 1er objet [[Trinity Force]]
-- [[Yorick Jungle]] : 40 parties · 62% de victoires · 1er objet [[Trinity Force]]
-- [[Yorick Support]] : 12 parties · 33% de victoires · 1er objet [[Rylai's Crystal Scepter]] ⚠️ petit échantillon
+- [[Yorick Top]] : 1025 parties · 50% de victoires · 1er objet [[Trinity Force]]
+- [[Yorick Mid]] : 39 parties · 51% de victoires · 1er objet [[Trinity Force]]
+- [[Yorick Jungle]] : 35 parties · 60% de victoires · 1er objet [[Trinity Force]]
+- [[Yorick Support]] : 10 parties · 30% de victoires · 1er objet [[Rylai's Crystal Scepter]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

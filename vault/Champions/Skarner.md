@@ -99,12 +99,12 @@ If Shattered Earth is active, Skarner will cast Upheaval first.{{ spellmodifierd
 - Valeurs : `BackwardOffset` 50 · `HitboxStartHalfWidth` 175 · `HitboxEndHalfWidth` 100 · `BaseDamage` 150 / 250 / 350 · `Duration` 1.5 · `HoldDistance` 300 · `SpeedBoostAmount` 0.4 · `SpeedBoostDuration` 1.5 · `DropDistance` 200
 
 ## Builds observés (haut niveau)
-Source : 1018 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 890 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Skarner Jungle]] : 641 parties · 50% de victoires · 1er objet [[Heartsteel]]
-- [[Skarner Top]] : 210 parties · 47% de victoires · 1er objet [[Heartsteel]]
-- [[Skarner Support]] : 153 parties · 48% de victoires · 1er objet [[Titanic Hydra]]
-- [[Skarner Mid]] : 14 parties · 36% de victoires · 1er objet [[Titanic Hydra]] ⚠️ petit échantillon
+- [[Skarner Jungle]] : 546 parties · 50% de victoires · 1er objet [[Heartsteel]]
+- [[Skarner Top]] : 195 parties · 47% de victoires · 1er objet [[Heartsteel]]
+- [[Skarner Support]] : 136 parties · 48% de victoires · 1er objet [[Titanic Hydra]]
+- [[Skarner Mid]] : 13 parties · 31% de victoires · 1er objet [[Titanic Hydra]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

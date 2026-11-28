@@ -24,21 +24,20 @@ Casting an ability heals for 25% of Mana spent.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Twisted Fate Mid]] : acheté dans 74% des parties (1529), 52% de victoires
-- [[Ryze Mid]] : acheté dans 92% des parties (778), 46% de victoires
-- [[Kassadin Mid]] : acheté dans 56% des parties (588), 49% de victoires
-- [[Anivia Mid]] : acheté dans 88% des parties (568), 50% de victoires
-- [[Cassiopeia Mid]] : acheté dans 76% des parties (501), 48% de victoires
-- [[Veigar Mid]] : acheté dans 33% des parties (443), 54% de victoires
-- [[Gragas Top]] : acheté dans 30% des parties (267), 48% de victoires
-- [[Anivia Top]] : acheté dans 84% des parties (191), 51% de victoires
-- [[Ryze Top]] : acheté dans 92% des parties (189), 49% de victoires
-- [[Anivia Support]] : acheté dans 63% des parties (144), 51% de victoires
-- [[Cassiopeia Top]] : acheté dans 61% des parties (144), 51% de victoires
-- [[Orianna Mid]] : acheté dans 9% des parties (128), 41% de victoires
+- [[Twisted Fate Mid]] : acheté dans 76% des parties (1363), 52% de victoires
+- [[Ryze Mid]] : acheté dans 92% des parties (598), 48% de victoires
+- [[Anivia Mid]] : acheté dans 89% des parties (475), 50% de victoires
+- [[Kassadin Mid]] : acheté dans 53% des parties (455), 49% de victoires
+- [[Cassiopeia Mid]] : acheté dans 77% des parties (420), 49% de victoires
+- [[Veigar Mid]] : acheté dans 33% des parties (356), 55% de victoires
+- [[Gragas Top]] : acheté dans 30% des parties (215), 49% de victoires
+- [[Anivia Top]] : acheté dans 85% des parties (158), 51% de victoires
+- [[Ryze Top]] : acheté dans 91% des parties (150), 47% de victoires
+- [[Anivia Support]] : acheté dans 64% des parties (131), 52% de victoires
+- [[Cassiopeia Top]] : acheté dans 62% des parties (118), 52% de victoires
+- [[Orianna Mid]] : acheté dans 9% des parties (114), 41% de victoires
 
 ## Acheté en réaction à la compo adverse
 - [[Sylas Top]] si ≥ 3 AP (29 parties)
-- [[Veigar Support]] si ≥ 2 assassins (22 parties)
-- [[Viktor Top]] si ≥ 2 assassins (10 parties)
-- [[Viktor Top]] si ≥ 3 AD (8 parties)
+- [[Veigar Support]] si ≥ 2 assassins (20 parties)
+- [[Viktor Top]] si ≥ 2 assassins (8 parties)

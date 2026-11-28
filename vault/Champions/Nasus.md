@@ -89,12 +89,12 @@ While the storm rages, nearby enemies take {{ damagecalc }} of their maximum Hea
 - Valeurs : `BonusHealth` 300 / 450 / 600 · `AttackRangeIncrease` 50 · `AOEDamagePercent` 0.03 / 0.04 / 0.05 · `TickRate` 0.5 · `InitialResistGain` 40 / 55 / 70 · `MaxDamageCap` 240 · `Duration` 15 · `QCDR` 0.5 · `SizeIncreasePercent` 0.3 / 0.35 / 0.4 · `BaseAoERadius` 376 · `MinAoERadius` 400
 
 ## Builds observés (haut niveau)
-Source : 1725 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1385 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Nasus Top]] : 1330 parties · 52% de victoires · 1er objet [[Trinity Force]]
-- [[Nasus Mid]] : 281 parties · 56% de victoires · 1er objet [[Trinity Force]]
-- [[Nasus Jungle]] : 92 parties · 47% de victoires · 1er objet [[Trinity Force]]
-- [[Nasus Support]] : 22 parties · 32% de victoires · 1er objet [[Frozen Heart]] ⚠️ petit échantillon
+- [[Nasus Top]] : 1071 parties · 52% de victoires · 1er objet [[Trinity Force]]
+- [[Nasus Mid]] : 221 parties · 58% de victoires · 1er objet [[Trinity Force]]
+- [[Nasus Jungle]] : 73 parties · 51% de victoires · 1er objet [[Trinity Force]]
+- [[Nasus Support]] : 20 parties · 35% de victoires · 1er objet [[Frozen Heart]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

@@ -97,12 +97,12 @@ Cougar Form: Nidalee transforms into Human Form, gaining ranged Attacks and repl
 - Valeurs : `PassivePercentMS` 10 · `TakedownBaseDamage` 5 / 30 / 55 · `TakedownADRatio` 0.75 · `TakedownAPRatio` 0.4 · `TakedownDamageAmp` 1 / 1.25 / 1.5 · `PounceCooldown` 3 / 2.5 / 2 · `PounceDamage` 50 / 90 / 130 · `PounceADRatio` 0.5 · `PounceAPRatio` 0.3 · `SwipeDamage` 70 / 130 / 190 · `SwipeADRatio` 0.7 · `SwipeAPRatio` 0.55
 
 ## Builds observés (haut niveau)
-Source : 1186 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 951 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Nidalee Jungle]] : 1044 parties · 50% de victoires · 1er objet [[Lich Bane]]
-- [[Nidalee Support]] : 96 parties · 45% de victoires · 1er objet [[Luden's Echo]]
-- [[Nidalee Top]] : 25 parties · 48% de victoires · 1er objet [[Trinity Force]] ⚠️ petit échantillon
-- [[Nidalee Mid]] : 21 parties · 57% de victoires · 1er objet [[Lich Bane]] ⚠️ petit échantillon
+- [[Nidalee Jungle]] : 852 parties · 50% de victoires · 1er objet [[Lich Bane]]
+- [[Nidalee Support]] : 68 parties · 46% de victoires · 1er objet [[Luden's Echo]]
+- [[Nidalee Top]] : 18 parties · 44% de victoires · 1er objet [[Trinity Force]] ⚠️ petit échantillon
+- [[Nidalee Mid]] : 13 parties · 54% de victoires · 1er objet [[Lich Bane]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

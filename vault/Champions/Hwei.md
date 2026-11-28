@@ -135,12 +135,12 @@ Upon completion, the vision shatters, dealing {{ damage }} magic damage.{{ spell
 - Valeurs : `RBaseDamage` 200 / 325 / 450 · `Duration` 3 · `BaseDamageOverTime` 10 / 20 / 30 · `SlowPercentPerStack` 10 · `SlowDuration` 0.35 · `MaxDamageHelper` 230 / 360 / 490
 
 ## Builds observés (haut niveau)
-Source : 1377 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1121 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Hwei Mid]] : 901 parties · 53% de victoires · 1er objet [[Blackfire Torch]]
-- [[Hwei ADC]] : 268 parties · 55% de victoires · 1er objet [[Blackfire Torch]]
-- [[Hwei Support]] : 176 parties · 55% de victoires · 1er objet [[Blackfire Torch]]
-- [[Hwei Top]] : 32 parties · 41% de victoires · 1er objet [[Blackfire Torch]]
+- [[Hwei Mid]] : 736 parties · 54% de victoires · 1er objet [[Blackfire Torch]]
+- [[Hwei ADC]] : 227 parties · 54% de victoires · 1er objet [[Blackfire Torch]]
+- [[Hwei Support]] : 133 parties · 59% de victoires · 1er objet [[Blackfire Torch]]
+- [[Hwei Top]] : 25 parties · 40% de victoires · 1er objet [[Blackfire Torch]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

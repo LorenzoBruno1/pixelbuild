@@ -98,13 +98,13 @@ After {{ detonationtime }} seconds a shark erupts on the target, Knocking Up the
 - Valeurs : `SmallDamage` 180 / 300 / 420 · `SmallAPRatio` 0.6 · `MidDamageMulti` 1.25 · `LargeDamageMulti` 1.5 · `SmallFishSize` 200 · `MidFishSize` 325 · `BigFishSize` 450 · `MissileWidthTiers` 80 / 120 / 160 · `MaxDistance` 1300 · `DetonationTime` 2 · `SlowDuration` 2 · `SlowAmount` 60
 
 ## Builds observés (haut niveau)
-Source : 2227 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1790 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Fizz Mid]] : 1878 parties · 50% de victoires · 1er objet [[Lich Bane]]
-- [[Fizz Jungle]] : 211 parties · 49% de victoires · 1er objet [[Dusk and Dawn]]
-- [[Fizz Support]] : 63 parties · 54% de victoires · 1er objet [[Lich Bane]]
-- [[Fizz Top]] : 63 parties · 48% de victoires · 1er objet [[Lich Bane]]
-- [[Fizz ADC]] : 12 parties · 42% de victoires · 1er objet [[Lich Bane]] ⚠️ petit échantillon
+- [[Fizz Mid]] : 1506 parties · 50% de victoires · 1er objet [[Lich Bane]]
+- [[Fizz Jungle]] : 168 parties · 51% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Fizz Support]] : 56 parties · 54% de victoires · 1er objet [[Lich Bane]]
+- [[Fizz Top]] : 49 parties · 47% de victoires · 1er objet [[Lich Bane]]
+- [[Fizz ADC]] : 11 parties · 36% de victoires · 1er objet [[Lich Bane]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

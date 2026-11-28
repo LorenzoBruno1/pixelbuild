@@ -20,26 +20,25 @@ Dash in target direction, unleashing missiles that deal magic damage.
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Sylas Mid]] : acheté dans 77% des parties (1740), 46% de victoires
-- [[Sylas Jungle]] : acheté dans 76% des parties (1235), 53% de victoires
-- [[Neeko Support]] : acheté dans 88% des parties (776), 53% de victoires
-- [[Galio Mid]] : acheté dans 43% des parties (683), 52% de victoires
-- [[Kennen Top]] : acheté dans 66% des parties (579), 52% de victoires
-- [[Cho'Gath Jungle]] : acheté dans 31% des parties (529), 54% de victoires
-- [[Viktor Mid]] : acheté dans 19% des parties (451), 54% de victoires
-- [[Syndra Mid]] : acheté dans 18% des parties (440), 51% de victoires
-- [[Nidalee Jungle]] : acheté dans 42% des parties (438), 54% de victoires
-- [[Orianna Mid]] : acheté dans 26% des parties (386), 52% de victoires
-- [[Cho'Gath Top]] : acheté dans 36% des parties (354), 49% de victoires
-- [[Annie Mid]] : acheté dans 40% des parties (339), 59% de victoires
+- [[Sylas Mid]] : acheté dans 78% des parties (1404), 47% de victoires
+- [[Sylas Jungle]] : acheté dans 75% des parties (977), 54% de victoires
+- [[Neeko Support]] : acheté dans 89% des parties (663), 53% de victoires
+- [[Galio Mid]] : acheté dans 44% des parties (566), 52% de victoires
+- [[Kennen Top]] : acheté dans 67% des parties (490), 54% de victoires
+- [[Cho'Gath Jungle]] : acheté dans 31% des parties (422), 54% de victoires
+- [[Viktor Mid]] : acheté dans 18% des parties (363), 55% de victoires
+- [[Nidalee Jungle]] : acheté dans 42% des parties (356), 55% de victoires
+- [[Syndra Mid]] : acheté dans 17% des parties (349), 51% de victoires
+- [[Orianna Mid]] : acheté dans 27% des parties (334), 53% de victoires
+- [[Cho'Gath Top]] : acheté dans 36% des parties (274), 49% de victoires
+- [[Annie Mid]] : acheté dans 39% des parties (267), 59% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Singed Mid]] si ≥ 3 AP (13 parties)
-- [[Annie Top]] si ≥ 2 assassins (15 parties)
-- [[Nautilus Jungle]] si ≥ 2 assassins (9 parties)
+- [[Cho'Gath Jungle]] si ≥ 3 heavy CC (34 parties)
+- [[Singed Mid]] si ≥ 3 AP (11 parties)
+- [[Singed Mid]] si ≥ 2 healers (9 parties)
+- [[Nautilus Jungle]] si ≥ 2 assassins (8 parties)
 - [[Viktor Top]] si ≥ 2 assassins (8 parties)
-- [[Taliyah ADC]] si ≥ 2 assassins (12 parties)
-- [[Taliyah ADC]] si ≥ 3 AP (10 parties)
-- [[Gragas Mid]] si ≥ 2 healers (10 parties)
-- [[Lissandra Top]] si ≥ 2 assassins (13 parties)
-- [[Galio Top]] si ≥ 3 AD (17 parties)
+- [[Gragas Jungle]] si ≥ 2 assassins (23 parties)
+- [[Lissandra Top]] si ≥ 2 assassins (12 parties)
+- [[Galio Top]] si ≥ 3 AD (15 parties)

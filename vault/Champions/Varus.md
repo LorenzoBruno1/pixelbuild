@@ -103,12 +103,12 @@ The corruption spreads from its target to uninfected enemy champions. If it reac
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `RootDuration` 2 · `VarusRTargetAcquisitionRange` 650 · `PassiveStacksAdded` 3 · `TimeBetweenStackAddition` 0.5 · `VarusRTargetLeashRange` 600 · `VarusRLeashTimer` 1.75 · `VarusWDebuffDuration` 6 · `VarusWMaxStacks` 3 · `PassiveStacks` 3
 
 ## Builds observés (haut niveau)
-Source : 1430 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1126 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Varus ADC]] : 1142 parties · 51% de victoires · 1er objet [[Statikk Shiv]]
-- [[Varus Top]] : 193 parties · 48% de victoires · 1er objet [[Dusk and Dawn]]
-- [[Varus Mid]] : 73 parties · 42% de victoires · 1er objet [[Statikk Shiv]]
-- [[Varus Support]] : 22 parties · 55% de victoires · 1er objet [[Malignance]] ⚠️ petit échantillon
+- [[Varus ADC]] : 905 parties · 50% de victoires · 1er objet [[Statikk Shiv]]
+- [[Varus Top]] : 148 parties · 45% de victoires · 1er objet [[Dusk and Dawn]]
+- [[Varus Mid]] : 56 parties · 39% de victoires · 1er objet [[Statikk Shiv]]
+- [[Varus Support]] : 17 parties · 59% de victoires · 1er objet [[Statikk Shiv]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

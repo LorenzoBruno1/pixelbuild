@@ -2,60 +2,60 @@
 type: build
 champion: "Sejuani"
 role: Jungle
-games: 869
-winrate: 0.506
+games: 716
+winrate: 0.497
 patch: "16.23"
 ---
 # Sejuani Jungle
 
 Champion : [[Sejuani]] · Rôle : [[Jungle]] · Patch : [[Patch 26.23]]
 
-**869 parties Maître+ · 51% de victoires · 2% des parties**
+**716 parties Maître+ · 50% de victoires · 2% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Heartsteel]] | 557 | 64% | 52% |
-| 1er objet : [[Sunfire Aegis]] | 174 | 20% | 47% |
-| 1er objet : [[Zeke's Convergence]] | 49 | 6% | 53% |
-| Core : [[Heartsteel]] → [[Unending Despair]] → [[Thornmail]] | 68 | 8% | 60% |
-| Core : [[Heartsteel]] → [[Unending Despair]] → [[Kaenic Rookern]] | 49 | 6% | 57% |
-| Core : [[Heartsteel]] → [[Kaenic Rookern]] → [[Thornmail]] | 38 | 4% | 50% |
-| Bottes : [[Plated Steelcaps]] | 457 | 53% | 49% |
-| Bottes : [[Mercury's Treads]] | 367 | 42% | 53% |
-| Bottes : [[Ionian Boots of Lucidity]] | 9 | 1% | 56% |
-| Départ : [[Mosstomper Seedling]] + [[Health Potion]] + [[Stealth Ward]] | 259 | 30% | 56% |
-| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 137 | 16% | 51% |
-| Sorts : [[Flash]] + [[Smite]] | 863 | 99% | 50% |
+| 1er objet : [[Heartsteel]] | 457 | 64% | 50% |
+| 1er objet : [[Sunfire Aegis]] | 143 | 20% | 50% |
+| 1er objet : [[Zeke's Convergence]] | 40 | 6% | 60% |
+| Core : [[Heartsteel]] → [[Unending Despair]] → [[Thornmail]] | 57 | 8% | 56% |
+| Core : [[Heartsteel]] → [[Unending Despair]] → [[Kaenic Rookern]] | 41 | 6% | 54% |
+| Core : [[Heartsteel]] → [[Kaenic Rookern]] → [[Thornmail]] | 29 | 4% | 52% |
+| Bottes : [[Plated Steelcaps]] | 382 | 53% | 49% |
+| Bottes : [[Mercury's Treads]] | 297 | 42% | 50% |
+| Bottes : [[Ionian Boots of Lucidity]] | 8 | 1% | 62% |
+| Départ : [[Mosstomper Seedling]] + [[Health Potion]] + [[Stealth Ward]] | 199 | 28% | 53% |
+| Départ : [[Gustwalker Hatchling]] + [[Health Potion]] + [[Stealth Ward]] | 121 | 17% | 51% |
+| Sorts : [[Flash]] + [[Smite]] | 710 | 99% | 50% |
 | Sorts : [[Exhaust]] + [[Smite]] | 2 | 0% | 100% |
-| Compétences : W>Q>E (EWQWWRWQWQRQQE) | 681 | 78% | 50% |
-| Compétences : W>E>Q (EWQWWRWEWEREEQQR) | 93 | 11% | 56% |
-| Runes : [[Aftershock]] · [[Font of Life]] · [[Conditioning]] · [[Overgrowth]] / [[Legend Alacrity]] · [[Triumph]] · Attack Speed, Health Scaling, Health Scaling | 441 | 51% | 55% |
-| Runes : [[Aftershock]] · [[Font of Life]] · [[Conditioning]] · [[Overgrowth]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Attack Speed, Adaptive Force, Health Scaling | 145 | 17% | 37% |
+| Compétences : W>Q>E (EWQWWRWQWQRQQEERE) | 570 | 80% | 49% |
+| Compétences : W>E>Q (EWQWWRWEWEREEQQRQ) | 71 | 10% | 54% |
+| Runes : [[Aftershock]] · [[Font of Life]] · [[Conditioning]] · [[Overgrowth]] / [[Legend Alacrity]] · [[Triumph]] · Attack Speed, Health Scaling, Health Scaling | 370 | 52% | 53% |
+| Runes : [[Aftershock]] · [[Font of Life]] · [[Conditioning]] · [[Overgrowth]] / [[Cheap Shot]] · [[Ultimate Hunter]] · Attack Speed, Adaptive Force, Health Scaling | 121 | 17% | 34% |
 
-**Objets les plus achetés** : [[Heartsteel]] 67% (52% V) · [[Thornmail]] 44% (55% V) · [[Unending Despair]] 32% (58% V) · [[Sunfire Aegis]] 28% (48% V) · [[Kaenic Rookern]] 28% (52% V) · [[Jak'Sho, The Protean]] 15% (56% V) · [[Frozen Heart]] 12% (43% V) · [[Randuin's Omen]] 12% (59% V) · [[Zeke's Convergence]] 11% (53% V) · [[Protoplasm Harness]] 9% (53% V) · [[Hollow Radiance]] 7% (48% V) · [[Knight's Vow]] 4% (72% V)
+**Objets les plus achetés** : [[Heartsteel]] 67% (50% V) · [[Thornmail]] 43% (54% V) · [[Unending Despair]] 32% (56% V) · [[Kaenic Rookern]] 28% (50% V) · [[Sunfire Aegis]] 28% (49% V) · [[Jak'Sho, The Protean]] 14% (57% V) · [[Frozen Heart]] 12% (43% V) · [[Zeke's Convergence]] 11% (56% V) · [[Randuin's Omen]] 10% (56% V) · [[Protoplasm Harness]] 10% (54% V) · [[Hollow Radiance]] 7% (42% V) · [[Knight's Vow]] 4% (70% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Frozen Heart]] si ≥ 3 AD ennemis : vs physical damage, 66 parties, 42% V, ×2.1 plus souvent
-- [[Kaenic Rookern]] si ≥ 3 AP ennemis : vs magic damage, 138 parties, 52% V, ×1.9 plus souvent
-- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 216 parties, 49% V
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 266 parties, 52% V
+- [[Kaenic Rookern]] si ≥ 3 AP ennemis : vs magic damage, 115 parties, 50% V, ×1.9 plus souvent
+- [[Frozen Heart]] si ≥ 3 AD ennemis : vs physical damage, 53 parties, 40% V, ×1.8 plus souvent
+- [[Mercury's Treads]] si ≥ 3 AP ennemis : vs magic damage, 173 parties, 47% V
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 218 parties, 52% V
 
-**Face à (même poste)** : [[Lee Sin]] 55% (56) · [[Kayn]] 46% (46) · [[Master Yi]] 40% (42) · [[Sylas]] 52% (27) · [[Cho'Gath]] 41% (27) · [[Viego]] 63% (27) · [[Ekko]] 50% (26) · [[Graves]] 62% (26) · [[Briar]] 48% (23) · [[Kha'Zix]] 56% (23)
+**Face à (même poste)** : [[Lee Sin]] 58% (45) · [[Kayn]] 42% (41) · [[Master Yi]] 37% (35) · [[Sylas]] 46% (24) · [[Cho'Gath]] 38% (21) · [[Viego]] 65% (20) · [[Briar]] 47% (19) · [[Ekko]] 47% (19) · [[Wukong]] 32% (19) · [[Jarvan IV]] 47% (19)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Lee Sin]] : devant → [[Unending Despair]] (5/7) · derrière → [[Thornmail]] (9/21)
-- vs [[Kayn]] : derrière → [[Thornmail]] (3/10)
-- vs [[Master Yi]] : derrière → [[Unending Despair]] (4/18)
-- vs [[Sylas]] : derrière → [[Kaenic Rookern]] (5/13)
-- vs [[Viego]] : derrière → [[Unending Despair]] (4/11)
-- vs [[Ekko]] : derrière → [[Thornmail]] (3/8)
-- vs [[Briar]] : derrière → [[Thornmail]] (5/12)
-- vs [[Kha'Zix]] : derrière → [[Thornmail]] (3/6)
+- vs [[Lee Sin]] : devant → [[Unending Despair]] (4/5) · derrière → [[Thornmail]] (6/17)
+- vs [[Kayn]] : derrière → [[Thornmail]] (3/9)
+- vs [[Master Yi]] : derrière → [[Unending Despair]] (3/14)
+- vs [[Sylas]] : derrière → [[Kaenic Rookern]] (3/11)
+- vs [[Viego]] : derrière → [[Unending Despair]] (3/7)
+- vs [[Briar]] : derrière → [[Thornmail]] (4/10)
+- vs [[Ekko]] : derrière → [[Thornmail]] (3/7)
+- vs [[Jarvan IV]] : derrière → [[Thornmail]] (3/5)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 126 | [[Unending Despair]] 36% · [[Thornmail]] 21% | [[Thornmail]] 22% · [[Kaenic Rookern]] 17% |
-| À égalité | 372 | [[Unending Despair]] 27% · [[Thornmail]] 27% | [[Thornmail]] 21% · [[Kaenic Rookern]] 19% |
-| Derrière | 282 | [[Thornmail]] 27% · [[Unending Despair]] 23% | [[Thornmail]] 26% · [[Kaenic Rookern]] 25% |
-- [[Unending Despair]] en 2e objet : 36% quand devant, 23% quand derrière → plutôt **devant**
+| Devant | 100 | [[Unending Despair]] 35% · [[Thornmail]] 19% | [[Thornmail]] 20% · [[Kaenic Rookern]] 18% |
+| À égalité | 314 | [[Thornmail]] 28% · [[Unending Despair]] 27% | [[Thornmail]] 23% · [[Kaenic Rookern]] 18% |
+| Derrière | 228 | [[Thornmail]] 27% · [[Unending Despair]] 24% | [[Thornmail]] 26% · [[Kaenic Rookern]] 26% |
+- [[Unending Despair]] en 2e objet : 35% quand devant, 24% quand derrière → plutôt **devant**

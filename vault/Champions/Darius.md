@@ -97,13 +97,13 @@ If this kills the target, Darius may Recast this Ability once within {{ rrecastd
 - Valeurs : `RBaseDamage` 125 / 250 / 375 · `RDamagePercentPerHemoStack` 0.2 · `RRecastDuration` 20
 
 ## Builds observés (haut niveau)
-Source : 2636 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 2078 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Darius Top]] : 2273 parties · 48% de victoires · 1er objet [[Youmuu's Ghostblade]]
-- [[Darius Jungle]] : 285 parties · 55% de victoires · 1er objet [[Youmuu's Ghostblade]]
-- [[Darius Mid]] : 33 parties · 42% de victoires · 1er objet [[Youmuu's Ghostblade]]
-- [[Darius Support]] : 31 parties · 36% de victoires · 1er objet [[Youmuu's Ghostblade]]
-- [[Darius ADC]] : 14 parties · 29% de victoires · 1er objet [[Youmuu's Ghostblade]] ⚠️ petit échantillon
+- [[Darius Top]] : 1799 parties · 48% de victoires · 1er objet [[Youmuu's Ghostblade]]
+- [[Darius Jungle]] : 218 parties · 53% de victoires · 1er objet [[Youmuu's Ghostblade]]
+- [[Darius Mid]] : 25 parties · 48% de victoires · 1er objet [[Youmuu's Ghostblade]] ⚠️ petit échantillon
+- [[Darius Support]] : 24 parties · 46% de victoires · 1er objet [[Youmuu's Ghostblade]] ⚠️ petit échantillon
+- [[Darius ADC]] : 12 parties · 25% de victoires · 1er objet [[Youmuu's Ghostblade]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

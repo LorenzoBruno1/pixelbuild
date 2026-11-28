@@ -97,12 +97,12 @@ Twitch unleashes the full power of his crossbow, shooting bolts over a great dis
 - Valeurs : `BonusRange` 300 · `FallOffDamage` 0.1 · `MinimumFallOffDamage` 0.6 · `BonusAD` 30 / 45 / 60 · `Duration` 6 · `OvershootMult` 0.3 · `OvershootMin` 250
 
 ## Builds observés (haut niveau)
-Source : 1785 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1461 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Twitch ADC]] : 1498 parties · 50% de victoires · 1er objet [[The Collector]]
-- [[Twitch Support]] : 146 parties · 43% de victoires · 1er objet [[The Collector]]
-- [[Twitch Jungle]] : 88 parties · 48% de victoires · 1er objet [[The Collector]]
-- [[Twitch Mid]] : 53 parties · 53% de victoires · 1er objet [[Nashor's Tooth]]
+- [[Twitch ADC]] : 1226 parties · 50% de victoires · 1er objet [[The Collector]]
+- [[Twitch Support]] : 120 parties · 42% de victoires · 1er objet [[The Collector]]
+- [[Twitch Jungle]] : 68 parties · 47% de victoires · 1er objet [[The Collector]]
+- [[Twitch Mid]] : 47 parties · 53% de victoires · 1er objet [[Nashor's Tooth]]
 
 ## Conseils
 **Avec :**

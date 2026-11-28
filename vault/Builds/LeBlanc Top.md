@@ -2,7 +2,7 @@
 type: build
 champion: "LeBlanc"
 role: Top
-games: 43
+games: 38
 winrate: 0.605
 patch: "16.23"
 ---
@@ -10,39 +10,36 @@ patch: "16.23"
 
 Champion : [[LeBlanc]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**43 parties Maître+ · 60% de victoires · 0% des parties**
+**38 parties Maître+ · 60% de victoires · 0% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Luden's Echo]] | 29 | 67% | 62% |
-| 1er objet : [[Hextech Gunblade]] | 4 | 9% | 75% |
-| 1er objet : [[Stormsurge]] | 2 | 5% | 50% |
-| Core : [[Luden's Echo]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 4 | 9% | 50% |
-| Core : [[Luden's Echo]] → [[Banshee's Veil]] → [[Shadowflame]] | 3 | 7% | 67% |
-| Core : [[Luden's Echo]] → [[Shadowflame]] → [[Stormsurge]] | 3 | 7% | 67% |
-| Bottes : [[Sorcerer's Shoes]] | 34 | 79% | 62% |
-| Bottes : [[Ionian Boots of Lucidity]] | 3 | 7% | 67% |
-| Bottes : [[Mercury's Treads]] | 1 | 2% | 100% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 22 | 51% | 68% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 18 | 42% | 56% |
-| Sorts : [[Flash]] + [[Ignite]] | 39 | 91% | 59% |
-| Sorts : [[Teleport]] + [[Ignite]] | 2 | 5% | 50% |
-| Compétences : W>Q>E (WQEWWRWQWQRQQEEREE) | 39 | 91% | 64% |
-| Compétences : W>E>Q (WQEQQREWEQREWWWRE) | 3 | 7% | 0% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Gathering Storm]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 10 | 23% | 70% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Absorb Life]] · [[Cut Down]] · Attack Speed, Adaptive Force, Health | 7 | 16% | 57% |
+| 1er objet : [[Luden's Echo]] | 26 | 68% | 62% |
+| 1er objet : [[Hextech Gunblade]] | 4 | 10% | 75% |
+| 1er objet : [[Malignance]] | 2 | 5% | 100% |
+| Core : [[Luden's Echo]] → [[Banshee's Veil]] → [[Shadowflame]] | 3 | 8% | 67% |
+| Core : [[Luden's Echo]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 3 | 8% | 67% |
+| Core : [[Luden's Echo]] → [[Shadowflame]] → [[Stormsurge]] | 3 | 8% | 67% |
+| Bottes : [[Sorcerer's Shoes]] | 30 | 79% | 63% |
+| Bottes : [[Ionian Boots of Lucidity]] | 2 | 5% | 50% |
+| Bottes : [[Mercury's Treads]] | 1 | 3% | 100% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 20 | 53% | 65% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 15 | 40% | 60% |
+| Sorts : [[Flash]] + [[Ignite]] | 36 | 95% | 61% |
+| Sorts : [[Teleport]] + [[Ignite]] | 1 | 3% | 0% |
+| Compétences : W>Q>E (WQEWWRWQWQRQQEER) | 34 | 90% | 65% |
+| Compétences : W>E>Q (WQEQQREWEQREWWWRE) | 3 | 8% | 0% |
+| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Gathering Storm]] · [[Transcendence]] · Adaptive Force, Adaptive Force, Health Scaling | 10 | 26% | 70% |
+| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Relentless Hunter]] / [[Absorb Life]] · [[Cut Down]] · Attack Speed, Adaptive Force, Health | 7 | 18% | 57% |
 
-**Objets les plus achetés** : [[Luden's Echo]] 67% (62% V) · [[Shadowflame]] 51% (59% V) · [[Stormsurge]] 33% (71% V) · [[Rabadon's Deathcap]] 23% (40% V) · [[Void Staff]] 21% (22% V) · [[Zhonya's Hourglass]] 16% (57% V) · [[Banshee's Veil]] 12% (80% V) · [[Hextech Gunblade]] 9% (75% V) · [[Cryptbloom]] 9% (75% V) · [[Malignance]] 5% (100% V) · [[Blackfire Torch]] 5% (50% V) · [[Cosmic Drive]] 2% (100% V)
+**Objets les plus achetés** : [[Luden's Echo]] 68% (62% V) · [[Shadowflame]] 50% (63% V) · [[Stormsurge]] 32% (75% V) · [[Rabadon's Deathcap]] 24% (44% V) · [[Void Staff]] 21% (25% V) · [[Zhonya's Hourglass]] 18% (57% V) · [[Banshee's Veil]] 13% (80% V) · [[Hextech Gunblade]] 10% (75% V) · [[Cryptbloom]] 8% (67% V) · [[Malignance]] 5% (100% V) · [[Cosmic Drive]] 3% (100% V) · [[Statikk Shiv]] 3% (0% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Stormsurge]] si ≥ 2 assassins ennemis : vs burst, 10 parties, 80% V, ×2.4 plus souvent
-- [[Stormsurge]] si ≥ 3 AD ennemis : vs physical damage, 9 parties, 89% V, ×2.3 plus souvent
+- [[Stormsurge]] si ≥ 2 assassins ennemis : vs burst, 8 parties, 88% V, ×2.0 plus souvent
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 17 | [[Shadowflame]] 59% · [[Stormsurge]] 41% | [[Zhonya's Hourglass]] 31% · [[Rabadon's Deathcap]] 23% |
+| Devant | 14 | [[Shadowflame]] 57% · [[Stormsurge]] 43% | [[Zhonya's Hourglass]] 33% · [[Banshee's Veil]] 17% |
 | À égalité | 10 | [[Shadowflame]] 60% · [[Zhonya's Hourglass]] 10% | [[Banshee's Veil]] 50% · [[Rabadon's Deathcap]] 25% |
-| Derrière | 10 | [[Stormsurge]] 30% · [[Cryptbloom]] 30% | [[Cryptbloom]] 25% · [[Rabadon's Deathcap]] 25% |
-- [[Shadowflame]] en 2e objet : 59% quand devant, 20% quand derrière → plutôt **devant**
-- [[Stormsurge]] en 2e objet : 41% quand devant, 30% quand derrière → plutôt **devant**
+| Derrière | 8 | [[Stormsurge]] 38% · [[Shadowflame]] 25% | [[Cryptbloom]] 33% · [[Rabadon's Deathcap]] 33% |

@@ -98,12 +98,12 @@ If the bola travels at least 25% of its range, it Stuns and reveals for {{ empow
 - Valeurs : `BaseDamage` 125 / 150 / 175 · `BaseStunDuration` 1 · `ZoneDuration` 2 · `ExplosionSlowAmount` 80 · `ExplosionSlowDuration` 1 · `EmpoweredStunDuration` 1.5 · `EmpoweredBaseDamage` 200 / 300 / 400 · `ZoneSlowAmount` 30
 
 ## Builds observés (haut niveau)
-Source : 1101 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 900 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Sejuani Jungle]] : 869 parties · 51% de victoires · 1er objet [[Heartsteel]]
-- [[Sejuani Top]] : 146 parties · 47% de victoires · 1er objet [[Heartsteel]]
-- [[Sejuani Support]] : 46 parties · 41% de victoires · 1er objet [[Heartsteel]]
-- [[Sejuani Mid]] : 40 parties · 57% de victoires · 1er objet [[Hollow Radiance]]
+- [[Sejuani Jungle]] : 716 parties · 50% de victoires · 1er objet [[Heartsteel]]
+- [[Sejuani Top]] : 118 parties · 48% de victoires · 1er objet [[Heartsteel]]
+- [[Sejuani Support]] : 38 parties · 37% de victoires · 1er objet [[Heartsteel]]
+- [[Sejuani Mid]] : 28 parties · 54% de victoires · 1er objet [[Hollow Radiance]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

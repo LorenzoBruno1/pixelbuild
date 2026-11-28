@@ -96,10 +96,10 @@ Raise Morale: Allies inside Cannon Barrage gain {{ raisemoralehaste }}% Move Spe
 - Valeurs : `DamagePerWave` 40 / 70 / 100 · `DeathsDaughterBaseDamage` 120 / 210 / 300 · `RaiseMoraleHaste` 40 · `ZoneDuration` 8 · `CannonDelay` 0.5 · `CannonInterval` 2 · `SlowPercent` 30 · `SlowDuration` 0.5 · `DeathsDaughterSlow` 75 · `DeathsDaughterSlowDuration` 1 · `RaiseMoraleHasteDuration` 2 · `TotalWavesTooltip` 12
 
 ## Builds observés (haut niveau)
-Source : 1567 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1276 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Gangplank Top]] : 1453 parties · 51% de victoires · 1er objet [[Essence Reaver]]
-- [[Gangplank Mid]] : 114 parties · 39% de victoires · 1er objet [[Essence Reaver]]
+- [[Gangplank Top]] : 1183 parties · 51% de victoires · 1er objet [[Essence Reaver]]
+- [[Gangplank Mid]] : 93 parties · 40% de victoires · 1er objet [[Essence Reaver]]
 
 ## Conseils
 **Avec :**

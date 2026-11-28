@@ -2,43 +2,41 @@
 type: build
 champion: "Wukong"
 role: Support
-games: 39
-winrate: 0.282
+games: 34
+winrate: 0.294
 patch: "16.23"
 ---
 # Wukong Support
 
 Champion : [[Wukong]] · Rôle : [[Support]] · Patch : [[Patch 26.23]]
 
-**39 parties Maître+ · 28% de victoires · 0% des parties**
+**34 parties Maître+ · 29% de victoires · 0% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Eclipse]] | 12 | 31% | 33% |
-| 1er objet : [[Black Cleaver]] | 5 | 13% | 60% |
-| 1er objet : [[Voltaic Cyclosword]] | 5 | 13% | 20% |
-| Core : [[Voltaic Cyclosword]] → [[Black Cleaver]] → [[Serpent's Fang]] | 1 | 3% | 0% |
-| Core : [[Eclipse]] → [[Black Cleaver]] → [[Umbral Glaive]] | 1 | 3% | 0% |
-| Core : [[Black Cleaver]] → [[Death's Dance]] → [[Voltaic Cyclosword]] | 1 | 3% | 100% |
-| Bottes : [[Plated Steelcaps]] | 14 | 36% | 14% |
-| Bottes : [[Ionian Boots of Lucidity]] | 10 | 26% | 30% |
-| Bottes : [[Mercury's Treads]] | 9 | 23% | 44% |
-| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 15 | 38% | 13% |
-| Départ : [[Health Potion]] + [[Health Potion]] | 14 | 36% | 36% |
-| Sorts : [[Flash]] + [[Ignite]] | 29 | 74% | 28% |
-| Sorts : [[Flash]] + [[Heal]] | 5 | 13% | 60% |
-| Compétences : Q>E>W (EQWQQRQEQERE) | 31 | 80% | 36% |
-| Compétences : E>Q>W (EQWEEREQEQRQ) | 4 | 10% | 0% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Sudden Impact]] · [[Ultimate Hunter]] · Attack Speed, Adaptive Force, Health Scaling | 7 | 18% | 0% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Coup de Grace]] · [[Triumph]] · Attack Speed, Adaptive Force, Health Scaling | 6 | 15% | 17% |
+| 1er objet : [[Eclipse]] | 9 | 26% | 33% |
+| 1er objet : [[Black Cleaver]] | 5 | 15% | 60% |
+| 1er objet : [[Voltaic Cyclosword]] | 5 | 15% | 20% |
+| Core : [[Eclipse]] → [[Black Cleaver]] | 4 | 12% | 0% |
+| Core : [[Black Cleaver]] → [[Eclipse]] | 2 | 6% | 0% |
+| Core : [[Umbral Glaive]] → [[Voltaic Cyclosword]] | 2 | 6% | 0% |
+| Bottes : [[Plated Steelcaps]] | 13 | 38% | 15% |
+| Bottes : [[Ionian Boots of Lucidity]] | 10 | 29% | 30% |
+| Bottes : [[Mercury's Treads]] | 6 | 18% | 50% |
+| Départ : [[Health Potion]] + [[Health Potion]] | 12 | 35% | 42% |
+| Départ : [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 12 | 35% | 8% |
+| Sorts : [[Flash]] + [[Ignite]] | 26 | 76% | 27% |
+| Sorts : [[Flash]] + [[Heal]] | 4 | 12% | 75% |
+| Compétences : Q>E>W (EWQQQRQEQER) | 26 | 76% | 38% |
+| Compétences : E>Q>W (EQWEEREQEQRQ) | 4 | 12% | 0% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Coup de Grace]] / [[Sudden Impact]] · [[Ultimate Hunter]] · Attack Speed, Adaptive Force, Health Scaling | 5 | 15% | 0% |
+| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Coup de Grace]] · [[Triumph]] · Attack Speed, Adaptive Force, Health Scaling | 5 | 15% | 20% |
 
-**Objets les plus achetés** : [[Eclipse]] 41% (25% V) · [[Black Cleaver]] 38% (33% V) · [[Voltaic Cyclosword]] 26% (30% V) · [[Umbral Glaive]] 20% (12% V) · [[Zeke's Convergence]] 13% (80% V) · [[Serpent's Fang]] 10% (25% V) · [[Trinity Force]] 8% (0% V) · [[Maw of Malmortius]] 5% (50% V) · [[Sundered Sky]] 5% (0% V) · [[Stridebreaker]] 5% (0% V) · [[Bastionbreaker]] 5% (0% V) · [[Axiom Arc]] 5% (50% V)
-
-**Face à (même poste)** : [[Janna]] 40% (5)
+**Objets les plus achetés** : [[Black Cleaver]] 41% (29% V) · [[Eclipse]] 38% (23% V) · [[Voltaic Cyclosword]] 26% (33% V) · [[Umbral Glaive]] 24% (12% V) · [[Serpent's Fang]] 12% (25% V) · [[Zeke's Convergence]] 12% (75% V) · [[Maw of Malmortius]] 6% (50% V) · [[Trinity Force]] 6% (0% V) · [[Bastionbreaker]] 6% (0% V) · [[Axiom Arc]] 6% (50% V) · [[Chempunk Chainsword]] 6% (0% V) · [[Titanic Hydra]] 3% (0% V)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 14 | [[Eclipse]] 14% · [[Black Cleaver]] 14% | [[Black Cleaver]] 22% · [[Zeke's Convergence]] 22% |
-| À égalité | 15 | [[Black Cleaver]] 33% · [[Voltaic Cyclosword]] 27% | [[Bastionbreaker]] 100% |
+| Devant | 11 | [[Eclipse]] 18% · [[Endless Hunger]] 9% | [[Black Cleaver]] 25% · [[Umbral Glaive]] 12% |
+| À égalité | 14 | [[Black Cleaver]] 36% · [[Voltaic Cyclosword]] 21% | [[Bastionbreaker]] 100% |
 | Derrière | 1 | [[Black Cleaver]] 100% | [[Serpent's Fang]] 50% · [[Spear of Shojin]] 50% |

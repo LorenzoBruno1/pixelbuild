@@ -93,11 +93,11 @@ If Talon cancels the Invisibility with an Attack or with Noxian Diplomacy, the b
 - Valeurs : `BaseDamage` 90 / 135 / 180 · `MoveSpeed` 0.4 / 0.55 / 0.7 · `Duration` 2.5
 
 ## Builds observés (haut niveau)
-Source : 1981 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1618 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Talon Jungle]] : 1430 parties · 52% de victoires · 1er objet [[Umbral Glaive]]
-- [[Talon Mid]] : 529 parties · 56% de victoires · 1er objet [[Youmuu's Ghostblade]]
-- [[Talon Top]] : 22 parties · 55% de victoires · 1er objet [[Eclipse]] ⚠️ petit échantillon
+- [[Talon Jungle]] : 1184 parties · 52% de victoires · 1er objet [[Umbral Glaive]]
+- [[Talon Mid]] : 419 parties · 55% de victoires · 1er objet [[Youmuu's Ghostblade]]
+- [[Talon Top]] : 15 parties · 53% de victoires · 1er objet [[Youmuu's Ghostblade]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

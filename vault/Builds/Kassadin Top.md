@@ -2,50 +2,48 @@
 type: build
 champion: "Kassadin"
 role: Top
-games: 61
-winrate: 0.459
+games: 50
+winrate: 0.44
 patch: "16.23"
 ---
 # Kassadin Top
 
 Champion : [[Kassadin]] · Rôle : [[Top]] · Patch : [[Patch 26.23]]
 
-**61 parties Maître+ · 46% de victoires · 0% des parties**
+**50 parties Maître+ · 44% de victoires · 0% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Rod of Ages]] | 43 | 70% | 46% |
-| 1er objet : [[Malignance]] | 15 | 25% | 53% |
-| 1er objet : [[Archangel's Staff]] | 2 | 3% | 0% |
-| Core : [[Rod of Ages]] → [[Archangel's Staff]] → [[Malignance]] | 17 | 28% | 53% |
-| Core : [[Rod of Ages]] → [[Archangel's Staff]] → [[Manamune]] | 7 | 12% | 71% |
-| Core : [[Malignance]] → [[Archangel's Staff]] → [[Zhonya's Hourglass]] | 5 | 8% | 40% |
-| Bottes : [[Sorcerer's Shoes]] | 33 | 54% | 52% |
-| Bottes : [[Plated Steelcaps]] | 17 | 28% | 47% |
-| Bottes : [[Mercury's Treads]] | 4 | 7% | 25% |
-| Départ : [[Dark Seal]] + [[Refillable Potion]] | 15 | 25% | 53% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] | 12 | 20% | 42% |
-| Sorts : [[Flash]] + [[Teleport]] | 42 | 69% | 43% |
-| Sorts : [[Flash]] + [[Ignite]] | 14 | 23% | 64% |
-| Compétences : E>W>Q (EQWEEREWEWWRWQQQRQ) | 28 | 46% | 46% |
-| Compétences : Q>E>W (QWEQQRQEQEREEWWRWW) | 16 | 26% | 38% |
-| Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Cosmic Insight]] / [[Sudden Impact]] · [[Ultimate Hunter]] · Adaptive Force, Health Scaling, Health Scaling | 16 | 26% | 38% |
-| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Overgrowth]] · [[Second Wind]] · Adaptive Force, Health Scaling, Health Scaling | 4 | 7% | 50% |
+| 1er objet : [[Rod of Ages]] | 34 | 68% | 41% |
+| 1er objet : [[Malignance]] | 14 | 28% | 57% |
+| 1er objet : [[Archangel's Staff]] | 1 | 2% | 0% |
+| Core : [[Rod of Ages]] → [[Archangel's Staff]] → [[Malignance]] | 11 | 22% | 46% |
+| Core : [[Malignance]] → [[Archangel's Staff]] → [[Zhonya's Hourglass]] | 5 | 10% | 40% |
+| Core : [[Rod of Ages]] → [[Archangel's Staff]] → [[Manamune]] | 5 | 10% | 60% |
+| Bottes : [[Sorcerer's Shoes]] | 23 | 46% | 48% |
+| Bottes : [[Plated Steelcaps]] | 16 | 32% | 50% |
+| Bottes : [[Mercury's Treads]] | 4 | 8% | 25% |
+| Départ : [[Dark Seal]] + [[Refillable Potion]] | 12 | 24% | 58% |
+| Départ : [[Doran's Shield]] + [[Health Potion]] | 11 | 22% | 36% |
+| Sorts : [[Flash]] + [[Teleport]] | 33 | 66% | 39% |
+| Sorts : [[Flash]] + [[Ignite]] | 13 | 26% | 62% |
+| Compétences : E>W>Q (QWEEEREWEWRWWQQR) | 24 | 48% | 42% |
+| Compétences : Q>E>W (QWEQQRQEQEREEWWRWW) | 12 | 24% | 50% |
+| Runes : [[First Strike]] · [[Cash Back]] · [[Triple Tonic]] · [[Cosmic Insight]] / [[Sudden Impact]] · [[Ultimate Hunter]] · Adaptive Force, Health Scaling, Health Scaling | 9 | 18% | 33% |
+| Runes : [[Electrocute]] · [[Sudden Impact]] · [[Grisly Mementos]] · [[Ultimate Hunter]] / [[Overgrowth]] · [[Second Wind]] · Adaptive Force, Health Scaling, Health Scaling | 3 | 6% | 67% |
 
-**Objets les plus achetés** : [[Rod of Ages]] 75% (46% V) · [[Malignance]] 75% (54% V) · [[Archangel's Staff]] 74% (44% V) · [[Manamune]] 30% (50% V) · [[Zhonya's Hourglass]] 21% (46% V) · [[Rabadon's Deathcap]] 12% (57% V) · [[Frozen Heart]] 10% (50% V) · [[Void Staff]] 7% (50% V) · [[Shadowflame]] 5% (33% V) · [[Randuin's Omen]] 3% (50% V) · [[Lich Bane]] 3% (50% V) · [[Winter's Approach]] 2% (100% V)
+**Objets les plus achetés** : [[Malignance]] 74% (54% V) · [[Rod of Ages]] 72% (42% V) · [[Archangel's Staff]] 68% (41% V) · [[Manamune]] 30% (47% V) · [[Zhonya's Hourglass]] 26% (46% V) · [[Rabadon's Deathcap]] 10% (80% V) · [[Frozen Heart]] 8% (75% V) · [[Void Staff]] 6% (67% V) · [[Shadowflame]] 4% (50% V) · [[Randuin's Omen]] 2% (0% V) · [[Winter's Approach]] 2% (100% V) · [[Lich Bane]] 2% (100% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 56% V, ×2.0 plus souvent
-- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 11 parties, 36% V
-
-**Face à (même poste)** : [[Malphite]] 83% (6) · [[Yone]] 40% (5)
+- [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 9 parties, 56% V, ×1.8 plus souvent
+- [[Manamune]] si ≥ 2 assassins ennemis : vs burst, 10 parties, 40% V, ×1.6 plus souvent
+- [[Plated Steelcaps]] si ≥ 3 AD ennemis : vs physical damage, 10 parties, 40% V
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 12 | [[Archangel's Staff]] 67% · [[Malignance]] 17% | [[Malignance]] 43% · [[Archangel's Staff]] 29% |
-| À égalité | 25 | [[Archangel's Staff]] 40% · [[Manamune]] 32% | [[Archangel's Staff]] 43% · [[Malignance]] 14% |
-| Derrière | 19 | [[Archangel's Staff]] 53% · [[Malignance]] 26% | [[Malignance]] 38% · [[Archangel's Staff]] 19% |
-- [[Zhonya's Hourglass]] en 3e objet : 24% quand devant, 6% quand derrière → plutôt **devant**
-- [[Archangel's Staff]] en 2e objet : 67% quand devant, 53% quand derrière → plutôt **devant**
-- [[Manamune]] en 2e objet : 8% quand devant, 21% quand derrière → plutôt **derrière**
+| Devant | 7 | [[Archangel's Staff]] 71% · [[Malignance]] 14% | [[Zhonya's Hourglass]] 38% · [[Malignance]] 31% |
+| À égalité | 21 | [[Archangel's Staff]] 43% · [[Manamune]] 29% | [[Archangel's Staff]] 43% · [[Malignance]] 14% |
+| Derrière | 17 | [[Archangel's Staff]] 53% · [[Malignance]] 29% | [[Malignance]] 43% · [[Manamune]] 14% |
+- [[Zhonya's Hourglass]] en 3e objet : 38% quand devant, 7% quand derrière → plutôt **devant**
+- [[Malignance]] en 3e objet : 31% quand devant, 43% quand derrière → plutôt **derrière**

@@ -100,12 +100,12 @@ Malzahar channels the essence of the Void to suppress an enemy champion over a z
 - Valeurs : `BeamDamage` 125 / 200 / 275 · `BeamAPRatio` 0.8 · `BeamDamageTicks` 10 · `SuppressDuration` 2.5 · `NeutralMonsterDamageCap` 120 · `ZoneDuration` 5 · `MaxHealthDamage` 2 / 3 / 4 · `MaxHealthRatio` 0.005 · `BeamTetherRange` 1250 · `PoolDuration` 5 · `CCDuration` 2.5
 
 ## Builds observés (haut niveau)
-Source : 2044 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1633 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Malzahar Mid]] : 1717 parties · 51% de victoires · 1er objet [[Blackfire Torch]]
-- [[Malzahar Top]] : 193 parties · 49% de victoires · 1er objet [[Blackfire Torch]]
-- [[Malzahar ADC]] : 70 parties · 49% de victoires · 1er objet [[Blackfire Torch]]
-- [[Malzahar Support]] : 64 parties · 50% de victoires · 1er objet [[Blackfire Torch]]
+- [[Malzahar Mid]] : 1380 parties · 51% de victoires · 1er objet [[Blackfire Torch]]
+- [[Malzahar Top]] : 147 parties · 48% de victoires · 1er objet [[Blackfire Torch]]
+- [[Malzahar Support]] : 53 parties · 49% de victoires · 1er objet [[Blackfire Torch]]
+- [[Malzahar ADC]] : 53 parties · 49% de victoires · 1er objet [[Blackfire Torch]]
 
 ## Conseils
 **Avec :**

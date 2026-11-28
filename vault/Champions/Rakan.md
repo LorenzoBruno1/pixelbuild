@@ -96,9 +96,9 @@ Gains Move Speed, charming and dealing magic damage to enemies touched.
 - Valeurs : `BaseDamage` 100 / 200 / 300 · `Duration` 4 · `CharmDuration` 1 / 1.25 / 1.5 · `BuffExtensionDuration` 0.25 · `InitialCastSpeed` 75 · `TouchSpeed` 150 · `TouchRadius` 150
 
 ## Builds observés (haut niveau)
-Source : 1492 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1235 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Rakan Support]] : 1492 parties · 50% de victoires · 1er objet [[Zeke's Convergence]]
+- [[Rakan Support]] : 1235 parties · 50% de victoires · 1er objet [[Zeke's Convergence]]
 
 ## Conseils
 **Avec :**

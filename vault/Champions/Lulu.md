@@ -96,11 +96,10 @@ Lulu enlarges an ally, knocking nearby enemies into the air and granting the all
 - Valeurs : `BonusHealth` 275 / 425 / 575 · `SlowPercent` 30 / 45 / 60 · `BuffDuration` 7 · `AoERadius` 400 · `KnockbackDuration` 1 · `KnockbackDistance` 275
 
 ## Builds observés (haut niveau)
-Source : 3764 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 3057 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Lulu Support]] : 3731 parties · 51% de victoires · 1er objet [[Ardent Censer]]
-- [[Lulu Top]] : 23 parties · 30% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
-- [[Lulu Mid]] : 10 parties · 30% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
+- [[Lulu Support]] : 3037 parties · 50% de victoires · 1er objet [[Ardent Censer]]
+- [[Lulu Top]] : 20 parties · 30% de victoires · 1er objet [[Luden's Echo]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

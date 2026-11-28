@@ -92,13 +92,13 @@ Recast: Quinn and Valor perform an aerial maneuver, dealing {{ damage }} physica
 - Valeurs : `MovementSpeedMod` 0.7 / 1 / 1.3 · `SlowDuration` 3 · `HarrierCooldown` 7 · `RHarrierMarkDuration` 4.5 · `ADRatio` 0.35 · `BaseDamage` 60 / 90 / 120
 
 ## Builds observés (haut niveau)
-Source : 1175 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 952 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Quinn Jungle]] : 580 parties · 48% de victoires · 1er objet [[Profane Hydra]]
-- [[Quinn Top]] : 388 parties · 47% de victoires · 1er objet [[Profane Hydra]]
-- [[Quinn Mid]] : 147 parties · 52% de victoires · 1er objet [[Profane Hydra]]
-- [[Quinn Support]] : 33 parties · 58% de victoires · 1er objet [[Youmuu's Ghostblade]]
-- [[Quinn ADC]] : 27 parties · 37% de victoires · 1er objet [[The Collector]] ⚠️ petit échantillon
+- [[Quinn Jungle]] : 449 parties · 49% de victoires · 1er objet [[Profane Hydra]]
+- [[Quinn Top]] : 329 parties · 47% de victoires · 1er objet [[Profane Hydra]]
+- [[Quinn Mid]] : 121 parties · 53% de victoires · 1er objet [[Profane Hydra]]
+- [[Quinn Support]] : 28 parties · 54% de victoires · 1er objet [[Youmuu's Ghostblade]] ⚠️ petit échantillon
+- [[Quinn ADC]] : 25 parties · 40% de victoires · 1er objet [[The Collector]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

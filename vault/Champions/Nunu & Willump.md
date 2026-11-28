@@ -105,12 +105,12 @@ When the blizzard ends, it detonates, dealing up to {{ maximumdamage }} magic da
 - Valeurs : `BaseDamage` 750 / 1100 / 1450 · `SlowStartAmount` -0.5 · `MaxSlowAmount` -0.95 · `ChannelDuration` 3 · `SlowDuration` 3 · `MaxShieldDuration` 6 · `ShieldDecayDuration` 3 · `BaseShieldAmount` 65 / 75 / 85 · `ShieldBonusHealthPercent` 0.3 / 0.4 / 0.5
 
 ## Builds observés (haut niveau)
-Source : 1016 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 806 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Nunu & Willump Jungle]] : 780 parties · 53% de victoires · 1er objet [[Liandry's Torment]]
-- [[Nunu & Willump Mid]] : 136 parties · 57% de victoires · 1er objet [[Stormsurge]]
-- [[Nunu & Willump Support]] : 87 parties · 54% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Nunu & Willump Top]] : 13 parties · 46% de victoires · 1er objet [[Stormsurge]] ⚠️ petit échantillon
+- [[Nunu & Willump Jungle]] : 630 parties · 52% de victoires · 1er objet [[Liandry's Torment]]
+- [[Nunu & Willump Mid]] : 125 parties · 55% de victoires · 1er objet [[Stormsurge]]
+- [[Nunu & Willump Support]] : 39 parties · 51% de victoires · 1er objet [[Stormsurge]]
+- [[Nunu & Willump Top]] : 12 parties · 50% de victoires · 1er objet [[Stormsurge]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

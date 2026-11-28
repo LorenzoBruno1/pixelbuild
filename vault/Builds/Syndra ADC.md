@@ -2,53 +2,52 @@
 type: build
 champion: "Syndra"
 role: ADC
-games: 264
-winrate: 0.508
+games: 216
+winrate: 0.523
 patch: "16.23"
 ---
 # Syndra ADC
 
 Champion : [[Syndra]] · Rôle : [[ADC]] · Patch : [[Patch 26.23]]
 
-**264 parties Maître+ · 51% de victoires · 1% des parties**
+**216 parties Maître+ · 52% de victoires · 1% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Blackfire Torch]] | 129 | 49% | 50% |
-| 1er objet : [[Luden's Echo]] | 106 | 40% | 52% |
-| 1er objet : [[Stormsurge]] | 19 | 7% | 53% |
-| Core : [[Luden's Echo]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 21 | 8% | 52% |
-| Core : [[Luden's Echo]] → [[Shadowflame]] → [[Stormsurge]] | 16 | 6% | 50% |
-| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Cosmic Drive]] | 15 | 6% | 33% |
-| Bottes : [[Sorcerer's Shoes]] | 179 | 68% | 49% |
-| Bottes : [[Ionian Boots of Lucidity]] | 57 | 22% | 47% |
-| Bottes : [[Boots of Swiftness]] | 14 | 5% | 64% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 139 | 53% | 50% |
-| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 118 | 45% | 52% |
-| Sorts : [[Flash]] + [[Teleport]] | 191 | 72% | 49% |
-| Sorts : [[Flash]] + [[Ghost]] | 30 | 11% | 37% |
-| Compétences : Q>W>E (QEWQQRQWQWWRWEEER) | 221 | 84% | 52% |
-| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 39 | 15% | 46% |
-| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cosmic Insight]] · [[Triple Tonic]] · Attack Speed, Adaptive Force, Health | 44 | 17% | 48% |
-| Runes : [[First Strike]] · [[Magical Footwear]] · [[Biscuit Delivery]] · [[Cosmic Insight]] / [[Manaflow Band]] · [[Transcendence]] · Attack Speed, Adaptive Force, Health Scaling | 22 | 8% | 50% |
+| 1er objet : [[Blackfire Torch]] | 106 | 49% | 49% |
+| 1er objet : [[Luden's Echo]] | 86 | 40% | 55% |
+| 1er objet : [[Stormsurge]] | 16 | 7% | 56% |
+| Core : [[Luden's Echo]] → [[Rabadon's Deathcap]] → [[Shadowflame]] | 16 | 7% | 62% |
+| Core : [[Blackfire Torch]] → [[Rabadon's Deathcap]] → [[Cosmic Drive]] | 14 | 6% | 29% |
+| Core : [[Luden's Echo]] → [[Shadowflame]] → [[Stormsurge]] | 11 | 5% | 55% |
+| Bottes : [[Sorcerer's Shoes]] | 143 | 66% | 52% |
+| Bottes : [[Ionian Boots of Lucidity]] | 48 | 22% | 46% |
+| Bottes : [[Boots of Swiftness]] | 12 | 6% | 58% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] | 113 | 52% | 49% |
+| Départ : [[Doran's Ring]] + [[Health Potion]] + [[Health Potion]] + [[Stealth Ward]] | 96 | 44% | 57% |
+| Sorts : [[Flash]] + [[Teleport]] | 157 | 73% | 50% |
+| Sorts : [[Flash]] + [[Ghost]] | 26 | 12% | 38% |
+| Compétences : Q>W>E (QEWQQRQWQWWRWEEER) | 178 | 82% | 52% |
+| Compétences : Q>E>W (QEWQQRQEQEREEWW) | 34 | 16% | 53% |
+| Runes : [[Arcane Comet]] · [[Manaflow Band]] · [[Transcendence]] · [[Scorch]] / [[Cosmic Insight]] · [[Triple Tonic]] · Attack Speed, Adaptive Force, Health | 39 | 18% | 49% |
+| Runes : [[First Strike]] · [[Magical Footwear]] · [[Biscuit Delivery]] · [[Cosmic Insight]] / [[Manaflow Band]] · [[Transcendence]] · Attack Speed, Adaptive Force, Health Scaling | 19 | 9% | 53% |
 
-**Objets les plus achetés** : [[Shadowflame]] 50% (49% V) · [[Blackfire Torch]] 50% (50% V) · [[Luden's Echo]] 42% (52% V) · [[Rabadon's Deathcap]] 38% (52% V) · [[Zhonya's Hourglass]] 28% (45% V) · [[Stormsurge]] 24% (52% V) · [[Cosmic Drive]] 17% (46% V) · [[Imperial Mandate]] 17% (57% V) · [[Void Staff]] 14% (56% V) · [[Cryptbloom]] 13% (37% V) · [[Hextech Rocketbelt]] 13% (50% V) · [[Banshee's Veil]] 6% (53% V)
+**Objets les plus achetés** : [[Blackfire Torch]] 50% (49% V) · [[Shadowflame]] 50% (51% V) · [[Luden's Echo]] 42% (54% V) · [[Rabadon's Deathcap]] 40% (51% V) · [[Zhonya's Hourglass]] 25% (44% V) · [[Stormsurge]] 24% (53% V) · [[Cosmic Drive]] 18% (46% V) · [[Imperial Mandate]] 18% (62% V) · [[Cryptbloom]] 14% (39% V) · [[Void Staff]] 13% (55% V) · [[Hextech Rocketbelt]] 12% (52% V) · [[Banshee's Veil]] 7% (53% V)
 
 **Adaptations à la compo adverse** (achat nettement plus fréquent quand la condition est vraie) :
-- [[Cosmic Drive]] si ≥ 2 assassins ennemis : vs burst, 31 parties, 45% V, ×1.5 plus souvent
+- [[Void Staff]] si ≥ 2 tanks ennemis : vs tanks, 18 parties, 50% V, ×1.8 plus souvent
+- [[Void Staff]] si ≥ 3 AD ennemis : vs physical damage, 17 parties, 59% V, ×1.6 plus souvent
+- [[Zhonya's Hourglass]] si ≥ 2 assassins ennemis : vs burst, 36 parties, 50% V, ×1.5 plus souvent
+- [[Cosmic Drive]] si ≥ 2 assassins ennemis : vs burst, 26 parties, 42% V, ×1.5 plus souvent
 
-**Face à (même poste)** : [[Kai'Sa]] 37% (30) · [[Jhin]] 48% (27) · [[Ezreal]] 54% (26) · [[Caitlyn]] 50% (12) · [[Miss Fortune]] 20% (10) · [[Samira]] 88% (8) · [[Yasuo]] 57% (7) · [[Jinx]] 57% (7) · [[Yunara]] 29% (7) · [[Lucian]] 57% (7)
+**Face à (même poste)** : [[Ezreal]] 54% (24) · [[Jhin]] 39% (23) · [[Kai'Sa]] 38% (21) · [[Caitlyn]] 44% (9) · [[Yasuo]] 57% (7) · [[Jinx]] 57% (7) · [[Miss Fortune]] 29% (7) · [[Yunara]] 33% (6) · [[Varus]] 83% (6) · [[Aphelios]] 67% (6)
 
 **2e objet selon la lane, par matchup** :
-- vs [[Kai'Sa]] : devant → [[Shadowflame]] (3/6) · derrière → [[Shadowflame]] (3/9)
-- vs [[Jhin]] : derrière → [[Shadowflame]] (3/7)
-- vs [[Ezreal]] : devant → [[Shadowflame]] (3/9) · derrière → [[Shadowflame]] (4/9)
+- vs [[Ezreal]] : devant → [[Shadowflame]] (3/7) · derrière → [[Shadowflame]] (4/9)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 65 | [[Shadowflame]] 31% · [[Hextech Rocketbelt]] 15% | [[Rabadon's Deathcap]] 36% · [[Shadowflame]] 19% |
-| À égalité | 99 | [[Shadowflame]] 36% · [[Cosmic Drive]] 18% | [[Rabadon's Deathcap]] 36% · [[Shadowflame]] 24% |
-| Derrière | 75 | [[Shadowflame]] 37% · [[Cosmic Drive]] 17% | [[Zhonya's Hourglass]] 27% · [[Rabadon's Deathcap]] 25% |
-- [[Rabadon's Deathcap]] en 3e objet : 36% quand devant, 25% quand derrière → plutôt **devant**
-- [[Zhonya's Hourglass]] en 3e objet : 17% quand devant, 27% quand derrière → plutôt **derrière**
+| Devant | 50 | [[Shadowflame]] 32% · [[Hextech Rocketbelt]] 16% | [[Rabadon's Deathcap]] 37% · [[Shadowflame]] 20% |
+| À égalité | 86 | [[Shadowflame]] 36% · [[Cosmic Drive]] 19% | [[Rabadon's Deathcap]] 38% · [[Shadowflame]] 25% |
+| Derrière | 63 | [[Shadowflame]] 36% · [[Cosmic Drive]] 21% | [[Rabadon's Deathcap]] 27% · [[Zhonya's Hourglass]] 23% |

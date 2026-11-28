@@ -20,32 +20,31 @@ After taking or dealing damage, deal magic damage per second to nearby enemies f
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Malphite Top]] : acheté dans 41% des parties (889), 54% de victoires
-- [[Zac Jungle]] : acheté dans 79% des parties (617), 50% de victoires
-- [[Amumu Jungle]] : acheté dans 54% des parties (436), 53% de victoires
-- [[Ornn Top]] : acheté dans 36% des parties (391), 55% de victoires
-- [[Rammus Jungle]] : acheté dans 35% des parties (322), 54% de victoires
-- [[Sejuani Jungle]] : acheté dans 28% des parties (248), 48% de victoires
-- [[Sion Top]] : acheté dans 20% des parties (182), 57% de victoires
-- [[Skarner Jungle]] : acheté dans 18% des parties (116), 51% de victoires
-- [[Nunu & Willump Jungle]] : acheté dans 13% des parties (102), 61% de victoires
-- [[Malphite Jungle]] : acheté dans 18% des parties (93), 42% de victoires
-- [[Cho'Gath Top]] : acheté dans 9% des parties (89), 54% de victoires
-- [[Poppy Top]] : acheté dans 27% des parties (88), 51% de victoires
+- [[Malphite Top]] : acheté dans 42% des parties (730), 54% de victoires
+- [[Zac Jungle]] : acheté dans 80% des parties (526), 49% de victoires
+- [[Amumu Jungle]] : acheté dans 52% des parties (332), 53% de victoires
+- [[Ornn Top]] : acheté dans 36% des parties (311), 53% de victoires
+- [[Rammus Jungle]] : acheté dans 35% des parties (271), 54% de victoires
+- [[Sejuani Jungle]] : acheté dans 28% des parties (202), 49% de victoires
+- [[Sion Top]] : acheté dans 20% des parties (149), 54% de victoires
+- [[Skarner Jungle]] : acheté dans 20% des parties (108), 51% de victoires
+- [[Nunu & Willump Jungle]] : acheté dans 13% des parties (80), 61% de victoires
+- [[Poppy Top]] : acheté dans 28% des parties (76), 51% de victoires
+- [[Zac Top]] : acheté dans 57% des parties (74), 64% de victoires
+- [[Malphite Jungle]] : acheté dans 17% des parties (73), 45% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Malphite Support]] si ≥ 3 AD (43 parties)
-- [[Malphite Support]] si ≥ 3 heavy CC (8 parties)
-- [[Malphite Mid]] si ≥ 3 AD (43 parties)
-- [[Zac Mid]] si ≥ 3 AD (9 parties)
-- [[Zac Support]] si ≥ 2 tanks (15 parties)
-- [[Skarner Jungle]] si ≥ 3 AD (68 parties)
-- [[Amumu Jungle]] si ≥ 3 AD (232 parties)
-- [[Tahm Kench Top]] si ≥ 2 assassins (42 parties)
-- [[Poppy Top]] si ≥ 2 tanks (50 parties)
-- [[Poppy Top]] si ≥ 3 AD (47 parties)
-- [[Sion Top]] si ≥ 3 AD (116 parties)
+- [[Malphite Support]] si ≥ 3 AD (38 parties)
+- [[Malphite Mid]] si ≥ 3 AD (33 parties)
+- [[Zac Support]] si ≥ 2 tanks (13 parties)
+- [[Skarner Jungle]] si ≥ 3 AD (64 parties)
+- [[Amumu Jungle]] si ≥ 3 AD (170 parties)
+- [[Tahm Kench Top]] si ≥ 2 assassins (38 parties)
+- [[Poppy Top]] si ≥ 3 AD (45 parties)
+- [[Poppy Top]] si ≥ 2 tanks (44 parties)
+- [[Sion Top]] si ≥ 3 AD (94 parties)
 - [[Sion Jungle]] si ≥ 2 assassins (11 parties)
-- [[Ornn Top]] si ≥ 3 AD (236 parties)
-- [[Maokai Jungle]] si ≥ 3 AD (46 parties)
-- [[Maokai Top]] si ≥ 2 healers (19 parties)
+- [[Sion Jungle]] si ≥ 3 AD (8 parties)
+- [[Ornn Top]] si ≥ 3 AD (190 parties)
+- [[Nunu & Willump Jungle]] si ≥ 2 assassins (47 parties)
+- [[Maokai Top]] si ≥ 2 healers (18 parties)

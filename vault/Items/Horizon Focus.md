@@ -22,20 +22,19 @@ When Hypershot is triggered, Reveal all other enemy champions within 1400 range 
 **Mène à :** -
 
 ## Quand les pros l'achètent
-- [[Xerath Support]] : acheté dans 34% des parties (371), 53% de victoires
-- [[Xerath Mid]] : acheté dans 28% des parties (362), 55% de victoires
-- [[Ziggs ADC]] : acheté dans 19% des parties (132), 46% de victoires
-- [[Zoe Support]] : acheté dans 40% des parties (122), 55% de victoires
-- [[Vel'Koz Support]] : acheté dans 14% des parties (115), 57% de victoires
-- [[Zoe Mid]] : acheté dans 10% des parties (89), 48% de victoires
-- [[Xerath ADC]] : acheté dans 45% des parties (88), 50% de victoires
-- [[Vel'Koz ADC]] : acheté dans 26% des parties (68), 60% de victoires
-- [[Lux Support]] : acheté dans 2% des parties (68), 47% de victoires
-- [[Lux Mid]] : acheté dans 4% des parties (63), 46% de victoires
-- [[Hwei Mid]] : acheté dans 5% des parties (46), 52% de victoires
-- [[Mel ADC]] : acheté dans 14% des parties (46), 56% de victoires
+- [[Xerath Support]] : acheté dans 35% des parties (309), 53% de victoires
+- [[Xerath Mid]] : acheté dans 28% des parties (306), 55% de victoires
+- [[Ziggs ADC]] : acheté dans 20% des parties (114), 42% de victoires
+- [[Zoe Support]] : acheté dans 41% des parties (101), 56% de victoires
+- [[Vel'Koz Support]] : acheté dans 13% des parties (91), 56% de victoires
+- [[Zoe Mid]] : acheté dans 10% des parties (75), 48% de victoires
+- [[Xerath ADC]] : acheté dans 43% des parties (67), 57% de victoires
+- [[Vel'Koz ADC]] : acheté dans 27% des parties (61), 59% de victoires
+- [[Lux Support]] : acheté dans 2% des parties (57), 47% de victoires
+- [[Lux Mid]] : acheté dans 4% des parties (50), 38% de victoires
+- [[Mel ADC]] : acheté dans 15% des parties (46), 56% de victoires
+- [[Hwei Mid]] : acheté dans 6% des parties (42), 55% de victoires
 
 ## Acheté en réaction à la compo adverse
-- [[Hwei ADC]] si ≥ 2 healers (12 parties)
-- [[Karma Mid]] si ≥ 3 AP (9 parties)
-- [[Zoe Top]] si ≥ 3 AP (11 parties)
+- [[Hwei ADC]] si ≥ 2 healers (9 parties)
+- [[Zoe Top]] si ≥ 3 AP (10 parties)

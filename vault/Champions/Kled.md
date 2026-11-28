@@ -105,12 +105,12 @@ Kled and Skaarl charge to a location, leaving a speed-granting trail behind them
 - Valeurs : `ShieldCapBase` 200 / 300 / 400 · `PercentHPBase` 4 / 6 / 8 · `DashAreaRange` 700 · `BackwardsCheckRange` 150 · `AreaTriggerRadius` 500 · `TOOLTIPRange` 3500 / 4000 / 4500 · `SecondsToMaxPower` 3
 
 ## Builds observés (haut niveau)
-Source : 1021 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 869 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Kled Top]] : 928 parties · 53% de victoires · 1er objet [[Titanic Hydra]]
-- [[Kled Mid]] : 48 parties · 54% de victoires · 1er objet [[Profane Hydra]]
-- [[Kled Support]] : 31 parties · 32% de victoires · 1er objet [[Hubris]]
-- [[Kled Jungle]] : 14 parties · 43% de victoires · 1er objet [[Titanic Hydra]] ⚠️ petit échantillon
+- [[Kled Top]] : 783 parties · 53% de victoires · 1er objet [[Titanic Hydra]]
+- [[Kled Mid]] : 44 parties · 50% de victoires · 1er objet [[Profane Hydra]]
+- [[Kled Support]] : 29 parties · 31% de victoires · 1er objet [[Hubris]] ⚠️ petit échantillon
+- [[Kled Jungle]] : 13 parties · 46% de victoires · 1er objet [[Hubris]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

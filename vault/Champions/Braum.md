@@ -102,9 +102,9 @@ The fissure also creates a zone for {{ slowzoneduration }} seconds, that Slows b
 - Valeurs : `BaseDamage` 150 / 250 / 350 · `KnockupDuration` 0.6 · `FirstKnockupDuration` 1 / 1.5 / 2 · `MoveSpeedMod` 40 / 50 / 60 · `SlowZoneDuration` 4 · `SlowDebuffDuration` 0.25 · `MinKnockup` 0.6 · `MaxKnockup` 1 / 1.5 / 2 · `MaxKnockupRatio` 0.9
 
 ## Builds observés (haut niveau)
-Source : 1285 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 1025 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Braum Support]] : 1285 parties · 49% de victoires · 1er objet [[Locket of the Iron Solari]]
+- [[Braum Support]] : 1025 parties · 48% de victoires · 1er objet [[Locket of the Iron Solari]]
 
 ## Conseils
 **Avec :**

@@ -93,11 +93,11 @@ Nautilus fires a shockwave into the earth that chases an opponent. This shockwav
 - Valeurs : `PrimaryDamage` 150 / 275 / 400 · `SecondaryDamage` 125 / 175 / 225 · `StunDuration` 1 / 1.5 / 2
 
 ## Builds observés (haut niveau)
-Source : 3964 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 3257 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Nautilus Support]] : 3908 parties · 50% de victoires · 1er objet [[Locket of the Iron Solari]]
-- [[Nautilus Jungle]] : 30 parties · 37% de victoires · 1er objet [[Hextech Rocketbelt]]
-- [[Nautilus Top]] : 26 parties · 42% de victoires · 1er objet [[Sunfire Aegis]] ⚠️ petit échantillon
+- [[Nautilus Support]] : 3214 parties · 49% de victoires · 1er objet [[Locket of the Iron Solari]]
+- [[Nautilus Jungle]] : 26 parties · 31% de victoires · 1er objet [[Hextech Rocketbelt]] ⚠️ petit échantillon
+- [[Nautilus Top]] : 17 parties · 35% de victoires · 1er objet [[Sunfire Aegis]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

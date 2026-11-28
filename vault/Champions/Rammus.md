@@ -102,11 +102,11 @@ The range of this Ability is increased by Rammus's Move Speed.{{ spellmodifierde
 - Valeurs : `SlowDuration` 1.5 · `SlowAmount` 0.3 / 0.4 / 0.5 · `TurretDamageModifier` 2 · `InitialDamage` 150 / 250 / 350 · `NumberOfPulses` 3 · `BuffDuration` 3.5 · `BaseCastRange` 800 · `TremorsAoERange` 400 · `TremorsKnockupRange` 200 · `KnockupDuration` 0.75 · `DashRangeGrowth` 1.5 · `MaxRangeForDmgGrowth` 1700 · `DashSpeedGrowth` 1.1 · `MinDashSpeed` 900 · `MaxDashSpeed` 2000 · `APRatio` 0.6
 
 ## Builds observés (haut niveau)
-Source : 1044 parties Maître+ (patchs 16.17, 16.18, 16.19, 16.20, 16.21, 16.22, 16.23), patch de référence 16.23.
+Source : 852 parties Maître+ (patchs 16.22, 16.23), patch de référence 16.23.
 
-- [[Rammus Jungle]] : 928 parties · 54% de victoires · 1er objet [[Thornmail]]
-- [[Rammus Support]] : 94 parties · 51% de victoires · 1er objet [[Thornmail]]
-- [[Rammus Top]] : 22 parties · 50% de victoires · 1er objet [[Thornmail]] ⚠️ petit échantillon
+- [[Rammus Jungle]] : 773 parties · 54% de victoires · 1er objet [[Thornmail]]
+- [[Rammus Support]] : 61 parties · 49% de victoires · 1er objet [[Thornmail]]
+- [[Rammus Top]] : 18 parties · 44% de victoires · 1er objet [[Thornmail]] ⚠️ petit échantillon
 
 ## Conseils
 **Avec :**

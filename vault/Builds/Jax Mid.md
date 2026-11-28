@@ -2,43 +2,43 @@
 type: build
 champion: "Jax"
 role: Mid
-games: 54
-winrate: 0.481
+games: 46
+winrate: 0.478
 patch: "16.23"
 ---
 # Jax Mid
 
 Champion : [[Jax]] · Rôle : [[Mid]] · Patch : [[Patch 26.23]]
 
-**54 parties Maître+ · 48% de victoires · 0% des parties**
+**46 parties Maître+ · 48% de victoires · 0% des parties**
 
 | Choix | Parties | Part | Victoires |
 |---|---|---|---|
-| 1er objet : [[Trinity Force]] | 28 | 52% | 36% |
-| 1er objet : [[Dusk and Dawn]] | 17 | 32% | 53% |
-| 1er objet : [[Stridebreaker]] | 3 | 6% | 67% |
+| 1er objet : [[Trinity Force]] | 26 | 56% | 35% |
+| 1er objet : [[Dusk and Dawn]] | 15 | 33% | 53% |
+| 1er objet : [[Stridebreaker]] | 2 | 4% | 100% |
 | Core : [[Trinity Force]] → [[Blade of The Ruined King]] → [[Sundered Sky]] | 2 | 4% | 0% |
 | Core : [[Dusk and Dawn]] → [[Nashor's Tooth]] → [[Hextech Gunblade]] | 1 | 2% | 100% |
-| Core : [[Stridebreaker]] → [[Dusk and Dawn]] → [[Death's Dance]] | 1 | 2% | 0% |
-| Bottes : [[Mercury's Treads]] | 21 | 39% | 43% |
-| Bottes : [[Plated Steelcaps]] | 17 | 32% | 53% |
-| Bottes : [[Ionian Boots of Lucidity]] | 7 | 13% | 43% |
-| Départ : [[Doran's Shield]] + [[Health Potion]] | 11 | 20% | 27% |
-| Départ : [[Doran's Blade]] + [[Health Potion]] | 10 | 18% | 60% |
-| Sorts : [[Flash]] + [[Ignite]] | 39 | 72% | 54% |
-| Sorts : [[Flash]] + [[Teleport]] | 10 | 18% | 30% |
-| Compétences : W>E>Q (EQWWWRWEWEREEQ) | 43 | 80% | 46% |
-| Compétences : E>W>Q (EWQEEREWEWRWWQQ) | 5 | 9% | 60% |
-| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Bone Plating]] · [[Unflinching]] · Attack Speed, Adaptive Force, Health Scaling | 12 | 22% | 33% |
-| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Bone Plating]] · [[Unflinching]] · Attack Speed, Adaptive Force, Health Scaling | 7 | 13% | 29% |
+| Core : [[Dusk and Dawn]] → [[Blade of The Ruined King]] → [[Sundered Sky]] | 1 | 2% | 100% |
+| Bottes : [[Mercury's Treads]] | 19 | 41% | 47% |
+| Bottes : [[Plated Steelcaps]] | 16 | 35% | 50% |
+| Bottes : [[Ionian Boots of Lucidity]] | 6 | 13% | 33% |
+| Départ : [[Doran's Blade]] + [[Health Potion]] | 10 | 22% | 60% |
+| Départ : [[Doran's Shield]] + [[Health Potion]] | 9 | 20% | 11% |
+| Sorts : [[Flash]] + [[Ignite]] | 35 | 76% | 54% |
+| Sorts : [[Flash]] + [[Teleport]] | 7 | 15% | 14% |
+| Compétences : W>E>Q (EQWWWRWEWEREEQQ) | 39 | 85% | 46% |
+| Compétences : E>W>Q (EWQEEREWEWRWWQQ) | 3 | 6% | 67% |
+| Runes : [[Lethal Tempo]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Bone Plating]] · [[Unflinching]] · Attack Speed, Adaptive Force, Health Scaling | 11 | 24% | 36% |
+| Runes : [[Conqueror]] · [[Triumph]] · [[Legend Alacrity]] · [[Last Stand]] / [[Bone Plating]] · [[Unflinching]] · Attack Speed, Adaptive Force, Health Scaling | 6 | 13% | 33% |
 
-**Objets les plus achetés** : [[Trinity Force]] 54% (38% V) · [[Dusk and Dawn]] 37% (55% V) · [[Blade of The Ruined King]] 26% (29% V) · [[Zhonya's Hourglass]] 22% (58% V) · [[Hextech Gunblade]] 15% (50% V) · [[Sundered Sky]] 11% (67% V) · [[Death's Dance]] 9% (40% V) · [[Stridebreaker]] 7% (50% V) · [[Stormsurge]] 6% (67% V) · [[Titanic Hydra]] 6% (33% V) · [[Zeke's Convergence]] 6% (33% V) · [[Riftmaker]] 6% (67% V)
+**Objets les plus achetés** : [[Trinity Force]] 59% (37% V) · [[Dusk and Dawn]] 35% (56% V) · [[Blade of The Ruined King]] 30% (29% V) · [[Zhonya's Hourglass]] 24% (55% V) · [[Hextech Gunblade]] 15% (43% V) · [[Sundered Sky]] 13% (67% V) · [[Titanic Hydra]] 6% (33% V) · [[Stridebreaker]] 6% (67% V) · [[Zeke's Convergence]] 6% (33% V) · [[Death's Dance]] 6% (33% V) · [[Nashor's Tooth]] 4% (50% V) · [[Guinsoo's Rageblade]] 4% (50% V)
 
-**Face à (même poste)** : [[Yone]] 56% (9) · [[Yasuo]] 60% (5)
+**Face à (même poste)** : [[Yone]] 50% (8)
 
 **Selon l'avance en lane** (± 1000 or face à l'adversaire direct, au moment de l'achat) :
 | État | Décisions | 2e objet le plus pris | 3e objet le plus pris |
 |---|---|---|---|
-| Devant | 16 | [[Blade of The Ruined King]] 31% · [[Nashor's Tooth]] 6% | [[Hextech Gunblade]] 12% · [[Stormsurge]] 12% |
-| À égalité | 21 | [[Blade of The Ruined King]] 14% · [[Zeke's Convergence]] 10% | [[Zhonya's Hourglass]] 50% · [[Sundered Sky]] 33% |
-| Derrière | 8 | [[Blade of The Ruined King]] 62% · [[Dusk and Dawn]] 12% | [[Death's Dance]] 33% · [[Hextech Gunblade]] 33% |
+| Devant | 15 | [[Blade of The Ruined King]] 33% · [[Nashor's Tooth]] 7% | [[Hextech Gunblade]] 15% · [[Titanic Hydra]] 15% |
+| À égalité | 17 | [[Blade of The Ruined King]] 18% · [[Zeke's Convergence]] 12% | [[Sundered Sky]] 40% · [[Zhonya's Hourglass]] 40% |
+| Derrière | 7 | [[Blade of The Ruined King]] 71% · [[Hextech Gunblade]] 14% | [[Hextech Gunblade]] 50% · [[Zhonya's Hourglass]] 50% |

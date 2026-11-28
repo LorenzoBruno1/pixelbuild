@@ -124,7 +124,7 @@ function FinalBuild({ steps }: { steps: Step[] }) {
       <h3 className="hud"><span className="hud-n">01</span>Final build</h3>
       <ol className="rail mt-5 grid grid-cols-3 gap-y-5 sm:grid-cols-6">
         {steps.filter((x) => x.slot).map((x, i) => (
-          <li key={x.item} className="relative flex flex-col items-center gap-1.5 px-1 text-center">
+          <li key={x.item} className="lift flex flex-col items-center gap-1.5 px-1 text-center">
             <span className="relative">
               <span className={`slot ${x.slot!.adapted ? "!bg-gold shadow-[0_0_26px_-4px_var(--color-gold)]" : ""}`}><ItemIcon id={x.item} size={54} /></span>
               <span aria-hidden className="btn-grad absolute -left-2 -top-2 grid size-[22px] place-items-center rounded-full font-display text-[11px] font-bold">{i + 1}</span>
@@ -155,9 +155,10 @@ function FirstBack({ plans }: { plans: BackPlan[] }) {
           const [title, sub, color, tone] = BACK[p.state];
           const gold = p.items.reduce((sum, id) => sum + (item(id)?.gold ?? 0), 0);
           return (
-            <li key={p.state} className="relative overflow-hidden rounded-2xl bg-white/[0.04] p-4 ring-1 ring-white/10 transition hover:-translate-y-0.5 hover:bg-white/[0.07]"
+            <li key={p.state} className="lift rounded-2xl bg-white/[0.04] p-4 ring-1 ring-white/10 transition-colors hover:bg-white/[0.07]"
               style={{ boxShadow: `inset 0 2px 0 ${color}, 0 18px 40px -26px ${color}` }}>
-              <span aria-hidden className="absolute -right-10 -top-10 size-28 rounded-full opacity-25 blur-2xl" style={{ background: color }} />
+              {/* the glow is clipped by its own box, so the item hover cards can leave the tile */}
+              <span aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden rounded-2xl"><span className="absolute -right-10 -top-10 size-28 rounded-full opacity-25 blur-2xl" style={{ background: color }} /></span>
               <p className={`font-display text-base font-bold ${tone}`}>{title}</p>
               <p className="text-[11px] text-mute">{sub}</p>
               <p className="mt-3 flex items-center gap-2">
@@ -176,42 +177,50 @@ function FirstBack({ plans }: { plans: BackPlan[] }) {
 
 /** Every purchase in order, items mixed, so the player only reads the next line. */
 function Steps({ build, steps }: { build: Build; steps: Step[] }) {
-  const line = "mb-1 flex break-inside-avoid items-center gap-2.5 rounded-2xl px-2 py-1.5";
+  const line = "mb-1 flex items-center gap-2.5 rounded-2xl px-2 py-1.5";
+  // null = the starting items, then every purchase; split into two columns that read top to bottom.
+  const rows: (Step | null)[] = [...(build.starter ? [null] : []), ...steps];
+  const half = Math.ceil(rows.length / 2);
   return (
     <section className="card rise p-5" style={{ "--i": 3 } as React.CSSProperties}>
       <h3 className="hud"><span className="hud-n">03</span>Step by step <span className="font-sans text-xs font-normal text-mute max-sm:hidden">on each back, buy the next line you can afford</span></h3>
-      <ol className="tl mt-4 gap-x-5 md:columns-2">
-        {build.starter && (
-          <li className={line}>
-            <span className="node">1</span>
-            <span className="flex shrink-0 gap-1">{stack(build.starter.items).map(([id, k]) => <span key={id} className="relative inline-flex"><ItemIcon id={id} size={30} /><Count k={k} /></span>)}</span>
-            <span className="min-w-0 leading-tight"><span className="block text-sm font-semibold">Start of the game</span><span className="block text-[11px] text-mute">{pct(build.starter.share, 0)} play</span></span>
-          </li>
-        )}
-        {steps.map((x, i) => {
-          const s = x.slot;
-          return (
-            <li key={`${x.item}-${i}`} className={`${line} ${s ? "fin" : "hover:bg-white/[0.05]"}`}>
-              <span className="node">{i + 2}</span>
-              <ItemIcon id={x.item} size={s ? 34 : 26} className={s?.adapted ? "ring-2 ring-gold" : ""} />
-              <span className="min-w-0 flex-1 leading-tight">
-                <span className="flex items-center gap-2">
-                  <span className="min-w-0">
-                    <span className={`block truncate text-sm ${s ? "font-display font-bold" : "font-medium text-ink/90"}`}>
-                      {itemName(x.item)}
-                      {!s && x.into !== undefined && <span className="text-[11px] font-normal text-mute"> · for {itemName(x.into)}</span>}
+      <div className="mt-4 grid gap-x-5 md:grid-cols-2">
+        {[rows.slice(0, half), rows.slice(half)].map((col, c) => (
+          <ol key={c} className="tl">
+            {col.map((x, j) => {
+              const i = c * half + j;
+              if (!x) return (
+                <li key="start" className={`lift ${line}`}>
+                  <span className="node">1</span>
+                  <span className="flex shrink-0 gap-1">{stack(build.starter!.items).map(([id, k]) => <span key={id} className="relative inline-flex"><ItemIcon id={id} size={30} /><Count k={k} /></span>)}</span>
+                  <span className="min-w-0 leading-tight"><span className="block text-sm font-semibold">Start of the game</span><span className="block text-[11px] text-mute">{pct(build.starter!.share, 0)} play</span></span>
+                </li>
+              );
+              const s = x.slot;
+              return (
+                <li key={`${x.item}-${i}`} className={`lift ${line} ${s ? "fin" : "hover:bg-white/[0.05]"}`}>
+                  <span className="node">{i + 1}</span>
+                  <ItemIcon id={x.item} size={s ? 34 : 26} className={s?.adapted ? "ring-2 ring-gold" : ""} />
+                  <span className="min-w-0 flex-1 leading-tight">
+                    <span className="flex items-center gap-2">
+                      <span className="min-w-0">
+                        <span className={`block truncate text-sm ${s ? "font-display font-bold" : "font-medium text-ink/90"}`}>
+                          {itemName(x.item)}
+                          {!s && x.into !== undefined && <span className="text-[11px] font-normal text-mute"> · for {itemName(x.into)}</span>}
+                        </span>
+                        {s && <span className="block text-[11px] text-label">Item finished · ≈ {minute(x.at)}</span>}
+                      </span>
+                      {x.gold > 0 && <Gold g={x.gold} />}
                     </span>
-                    {s && <span className="block text-[11px] text-label">Item finished · ≈ {minute(x.at)}</span>}
+                    {s?.adapted && <Note title="For this comp" tone="text-gold" text={s.adapted} />}
+                    {s?.swaps.map((w) => <Note key={w.kind} id={w.item} title={KIND[w.kind][0]} tone={KIND[w.kind][2]} text={w.text} />)}
                   </span>
-                  {x.gold > 0 && <Gold g={x.gold} />}
-                </span>
-                {s?.adapted && <Note title="For this comp" tone="text-gold" text={s.adapted} />}
-                {s?.swaps.map((w) => <Note key={w.kind} id={w.item} title={KIND[w.kind][0]} tone={KIND[w.kind][2]} text={w.text} />)}
-              </span>
-            </li>
-          );
-        })}
-      </ol>
+                </li>
+              );
+            })}
+          </ol>
+        ))}
+      </div>
     </section>
   );
 }

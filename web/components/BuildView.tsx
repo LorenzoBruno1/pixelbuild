@@ -176,20 +176,28 @@ function FirstBack({ plans }: { plans: BackPlan[] }) {
 
 /** Every purchase in order, items mixed, so the player only reads the next line. */
 function Steps({ build, steps }: { build: Build; steps: Step[] }) {
-  const line = "mb-1 flex items-center gap-2.5 rounded-2xl px-2 py-1.5";
+  const line = "flex items-center gap-2.5 rounded-2xl px-2 py-1.5";
+  // The path between the numbers: an arrow to the right-hand step, then one back down to the next row.
+  const arrow = (i: number) => i < rows.length - 1 && (
+    <svg aria-hidden viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"
+      className={`pointer-events-none absolute hidden size-3.5 text-label drop-shadow-[0_0_6px_var(--color-label)] motion-safe:animate-pulse md:block ${i % 2 ? "-bottom-[11px] -left-[21px] rotate-[135deg]" : "-right-[21px] top-1/2 -translate-y-1/2"}`}>
+      <path d="M2 7h9M7.5 3.5 11 7l-3.5 3.5" />
+    </svg>
+  );
   // null = the starting items, then every purchase.
   const rows: (Step | null)[] = [...(build.starter ? [null] : []), ...steps];
   return (
     <section className="card rise p-5" style={{ "--i": 3 } as React.CSSProperties}>
-      <h3 className="hud"><span className="hud-n">03</span>Step by step <span className="font-sans text-xs font-normal text-mute max-sm:hidden">on each back, buy the next line you can afford</span></h3>
+      <h3 className="hud"><span className="hud-n">03</span>Step by step <span className="font-sans text-xs font-normal text-mute max-sm:hidden">follow the arrows: on each back, buy the next step you can afford</span></h3>
       {/* one grid, read like text: 1 left, 2 right, 3 under 1... */}
-      <ol className="mt-4 grid items-center gap-x-5 md:grid-cols-2">
+      <ol className="mt-4 grid items-center gap-x-7 gap-y-2 md:grid-cols-2">
             {rows.map((x, i) => {
               if (!x) return (
                 <li key="start" className={`lift ${line}`}>
                   <span className="node">1</span>
                   <span className="flex shrink-0 gap-1">{stack(build.starter!.items).map(([id, k]) => <span key={id} className="relative inline-flex"><ItemIcon id={id} size={30} /><Count k={k} /></span>)}</span>
                   <span className="min-w-0 leading-tight"><span className="block text-sm font-semibold">Start of the game</span><span className="block text-[11px] text-mute">{pct(build.starter!.share, 0)} play</span></span>
+                  {arrow(i)}
                 </li>
               );
               const s = x.slot;
@@ -211,6 +219,7 @@ function Steps({ build, steps }: { build: Build; steps: Step[] }) {
                     {s?.adapted && <Note title="For this comp" tone="text-gold" text={s.adapted} />}
                     {s?.swaps.map((w) => <Note key={w.kind} id={w.item} title={KIND[w.kind][0]} tone={KIND[w.kind][2]} text={w.text} />)}
                   </span>
+                  {arrow(i)}
                 </li>
               );
             })}

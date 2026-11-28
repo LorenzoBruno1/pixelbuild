@@ -60,6 +60,10 @@ export function offense(id: number): number {
   return off + def ? off / (off + def) : 0.5;
 }
 
+/** True for champions with an attack range of 350 or more (same list as the comp model). */
+const rangedKeys = new Set(compModel.ranged.map(String));
+export const isRanged = (championId: string) => rangedKeys.has(championById(championId)?.key ?? "");
+
 /** Editorial "how to play against" notes per champion (data/sheets.json). Ratings are 1 to 5. */
 export type Sheet = { kind: string; danger: string; when: string; notes: string[]; jungle?: string; early: number; kill: number; scaling: number };
 export const sheet = (championId: string): Sheet | undefined => (sheets as Record<string, Sheet>)[championId];

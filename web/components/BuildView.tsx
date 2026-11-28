@@ -1,8 +1,8 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { LOW_SAMPLE, ROLES, type Role } from "@/lib/recommend";
-import { buildSteps, firstBackPlan, type BackPlan, type Build, type Playstyle, type RealRole, type Step } from "@/lib/plan";
-import { abilities, item, rune, shard, spell } from "@/lib/dd";
+import { buildSteps, firstBackPlan, lanePlan, type BackPlan, type Build, type Playstyle, type RealRole, type Step } from "@/lib/plan";
+import { abilities, isRanged, item, profiles, rune, shard, sheet, spell } from "@/lib/dd";
 import { Icon } from "./Icon";
 import { Tip } from "./Tip";
 
@@ -225,6 +225,8 @@ function Steps({ build, steps }: { build: Build; steps: Step[] }) {
   );
 }
 
+const TIP = { wave: "var(--color-label)", danger: "var(--color-enemy)", team: "var(--color-ally)", jungle: "var(--color-gold)", win: "#a78bfa" } as const;
+
 const VERDICT_SHORT = {
   favoured: ["Favoured", "text-ally"], even: ["Even", "text-ink"], hard: ["Hard", "text-enemy"], unknown: ["–", "text-mute"],
 } as const;
@@ -333,6 +335,8 @@ export function BuildView({
   const foe = laners.find((f) => f.role === role) ?? laners[0];
   const foe2 = laners.find((f) => f !== foe);
   const steps = buildSteps(build, data, (id) => item(id)?.gold ?? 0);
+  const plan = lanePlan({ id: championId, name: championName }, role, style.mate, laners.map((f) => f.champ),
+    style.foes.find((f) => f.where === "jungle")?.champ, sheet, profiles, isRanged, style.partner);
   return (
     <div className="space-y-5">
       <Hero me={{ id: championId, name: championName }} mate={style.mate} foe={foe?.champ} foe2={foe2?.champ}
@@ -390,6 +394,19 @@ export function BuildView({
               ))}
             </ul>
           </Panel>
+          {plan.length > 0 && (
+            <Panel title="Lane plan" n="07">
+              <ul className="space-y-3.5">
+                {plan.map((t) => (
+                  <li key={t.title} className="border-l-2 pl-3" style={{ borderColor: TIP[t.kind] }}>
+                    <p className="font-display text-sm font-bold" style={{ color: TIP[t.kind] }}>{t.title}</p>
+                    <p className="mt-0.5 text-[13px] leading-snug text-ink/85">{t.text}</p>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-4 text-[11px] text-mute">Advice from each champion&apos;s kit and lane fundamentals, not from statistics.</p>
+            </Panel>
+          )}
         </div>
       </div>
     </div>

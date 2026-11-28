@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { bestBuild, buildSteps, compLifts, firstBackPlan, laneSwing, playstyle, type CompModel, type Profiles, type RealRole } from "./plan.ts";
+import { bestBuild, buildSteps, compLifts, firstBackPlan, lanePlan, laneSwing, playstyle, type CompModel, type Kit, type Profiles, type RealRole } from "./plan.ts";
 import type { ChampInfo } from "./recommend.ts";
 import dd from "../data/ddragon.json" with { type: "json" };
 import model from "../data/builds/_comp_model.json" with { type: "json" };
@@ -165,4 +165,22 @@ test("first back: three states, the matchup's own pick wins over the usual one",
   const real = firstBackPlan((kaisa.roles.BOTTOM as unknown as RealRole).firstBack);
   assert.equal(real.length, 3);
   for (const p of real) assert.ok(p.items.length >= 1 && p.share > 0 && p.share <= 1);
+});
+
+test("lane plan: poke into engage pushes, engage into range fights for the push, jungle gets no wave advice", async () => {
+  const sheets = (await import("../data/sheets.json", { with: { type: "json" } })).default as Record<string, Kit>;
+  const rangedKeys = new Set(M.ranged.map(String));
+  const kit = (id: string) => sheets[id], ranged = (id: string) => rangedKeys.has(byId[id].key);
+  const plan = (me: string, role: "BOTTOM" | "UTILITY" | "JUNGLE", mate: string | undefined, foes: string[], jg?: string) =>
+    lanePlan(byId[me], role, mate ? byId[mate] : undefined, foes.map((f) => byId[f]), jg ? byId[jg] : undefined, kit, P, ranged, mate && "Trade at the same time as your partner.");
+  const a = plan("Jinx", "BOTTOM", "Lux", ["Caitlyn", "Leona"], "Viego");
+  assert.equal(a[0].title, "Push the wave");
+  assert.match(a[0].text, /Lux can hit Leona under tower/);
+  assert.deepEqual(a.map((t) => t.kind).filter((k) => k !== "win"), ["wave", "danger", "team", "jungle"]);
+  const b = plan("Jinx", "BOTTOM", "Alistar", ["Caitlyn", "Lulu"]);
+  assert.equal(b[0].title, "Fight for the push");
+  assert.match(b[0].text, /Caitlyn .*Alistar/);
+  assert.equal(plan("Jinx", "BOTTOM", "Soraka", ["Ezreal", "Leona"])[0].title, "Hold the wave near your tower");
+  assert.deepEqual(plan("Viego", "JUNGLE", undefined, [], "LeeSin").map((t) => t.kind), ["jungle"]);
+  for (const t of [...a, ...b]) assert.ok(t.text.length > 20 && !t.text.includes("undefined"));
 });

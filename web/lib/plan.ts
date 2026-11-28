@@ -239,6 +239,62 @@ export function buildSteps(build: Build, data: Pick<RealRole, "pace" | "bootsAt"
   return timed.sort((a, b) => a.t - b.t).map((x) => x.step);
 }
 
+/* ---------- Lane plan ---------- */
+
+/** Editorial sheet of a champion (data/sheets.json). Ratings are 1 to 5. */
+export type Kit = { kind: string; danger: string; when: string; notes: string[]; jungle?: string; early: number; kill: number; scaling: number };
+export type Tip = { kind: "wave" | "danger" | "team" | "jungle" | "win"; title: string; text: string };
+type Who = { id: string; name: string };
+
+/**
+ * How to play the lane, from who is in it on both sides: what to do with the wave, the main threat, your partner,
+ * their jungler, and who wins late. Rules are lane fundamentals applied to each champion's kit (sheets) and
+ * measured profile; they are advice, not statistics.
+ * shortcut: one wave rule per lane from champion archetypes, no per-pair exceptions; upgrade with measured
+ * lane states (gold at 10 by matchup) when the data session ships them.
+ */
+export function lanePlan(me: Who, role: Role, mate: Who | undefined, laners: Who[], jungler: Who | undefined,
+  kit: (id: string) => Kit | undefined, profiles: Profiles, ranged: (id: string) => boolean, partnerLine?: string): Tip[] {
+  const tips: Tip[] = [];
+  const tags = (c: Who) => profiles[c.id]?.tags ?? [];
+  const kind = (c: Who) => kit(c.id)?.kind ?? "";
+  const engage = (c: Who) => !ranged(c.id) && (/engage|hook|div/i.test(kind(c)) || (tags(c).includes("HeavyCC") && tags(c).includes("Tank")));
+  const poke = (c: Who) => ranged(c.id) && /poke|artillery|bully|control|zone|burst.*mage|pick mage/i.test(kind(c));
+  const avg = (team: Who[], k: "early" | "scaling") => team.reduce((sum, c) => sum + (kit(c.id)?.[k] ?? 3), 0) / Math.max(1, team.length);
+  const ours = [me, ...(mate ? [mate] : [])];
+  const bot = role === "BOTTOM" || role === "UTILITY";
+  const level2 = bot ? "the first wave and three melee minions of the second" : "the first wave and one melee minion of the second";
+
+  if (role !== "JUNGLE" && laners.length) {
+    const ourPoke = ours.find(poke), ourEngage = ours.find(engage);
+    const theirPoke = laners.find(poke), theirEngage = laners.find(engage);
+    const early = avg(ours, "early") - avg(laners, "early");
+    if (ourPoke && theirEngage && !(ourEngage && theirPoke)) {
+      tips.push({ kind: "wave", title: "Push the wave", text: `Keep the wave on their side so ${ourPoke.name} can hit ${theirEngage.name} under tower. ${theirEngage.name} cannot engage through a big wave: the minions and your range do the work. Ward the river first, a pushed lane is open to ganks.` });
+    } else if (ourEngage && theirPoke) {
+      tips.push({ kind: "wave", title: "Fight for the push", text: `Do not let ${theirPoke.name} shove you under tower: from there they hit you for free and take plates. Push hard from the first wave, reach level 2 first (${level2}), and ${ourEngage.name} gets an engage window before they can poke.` });
+    } else if (theirEngage) {
+      tips.push({ kind: "wave", title: "Hold the wave near your tower", text: `${theirEngage.name} needs you far from your tower to engage. Let the wave come to you, last-hit, and only step up when their engage is on cooldown.` });
+    } else if (early <= -1) {
+      tips.push({ kind: "wave", title: "Give up the push", text: `Their lane is stronger early. Let them push, farm near your tower, and do not trade until you have your key levels or items.` });
+    } else if (early >= 1) {
+      tips.push({ kind: "wave", title: "Push for level 2", text: `Your lane is stronger early. Push the first waves, reach level 2 first (${level2}) and trade the moment you get it.` });
+    } else {
+      tips.push({ kind: "wave", title: "Match their push", text: `The lane is even early. Keep the wave in the middle: push when they push so you are never stuck under tower, and trade when their main spell is on cooldown.` });
+    }
+    const threat = [...laners].sort((x, y) => (kit(y.id)?.kill ?? 0) - (kit(x.id)?.kill ?? 0))[0];
+    const k = kit(threat.id);
+    if (k) tips.push({ kind: "danger", title: `${threat.name}: ${k.danger}`, text: `Dangerous ${k.when}. ${(k.notes[1] ?? "").split(/(?<=\.)\s/)[0]}` });
+    if (partnerLine) tips.push({ kind: "team", title: `With ${mate?.name ?? "your partner"}`, text: partnerLine });
+    const late = avg(ours, "scaling") - avg(laners, "scaling");
+    if (late >= 1) tips.push({ kind: "win", title: "You outscale", text: "A quiet lane is a win for you. Do not force fights early: farm, stay alive, and the game comes to you." });
+    else if (late <= -1) tips.push({ kind: "win", title: "They outscale", text: "You need a lead before the mid game. Look for kills, plates and dragons early: an even lane favours them." });
+  }
+  const j = jungler && kit(jungler.id)?.jungle;
+  if (j) tips.push({ kind: "jungle", title: `Their jungler: ${jungler!.name}`, text: j });
+  return tips;
+}
+
 /* ---------- Matchups ---------- */
 
 export type Player = { champ: ChampInfo; role?: Role };

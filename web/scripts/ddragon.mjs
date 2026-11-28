@@ -97,8 +97,10 @@ const jobs = [
   ...Object.values(spells).map((s) => [`${DD}/cdn/${version}/img/spell/${s.id}.png`, `spell/${s.id}.webp`, 64]),
   // Loading-screen art (308x560 portrait): the draft columns.
   ...Object.values(champions).map((c) => [`${DD}/cdn/img/champion/loading/${c.id}_0.jpg`, `loading/${c.id}.webp`, [240, 436]]),
+  // Splash art (1215x717): the face-off banner at the top of a build.
+  ...Object.values(champions).map((c) => [`${DD}/cdn/img/champion/splash/${c.id}_0.jpg`, `splash/${c.id}.webp`, [960, 566]]),
 ];
-for (const d of ["champion", "item", "rune", "spell", "loading", "ability"]) await fs.mkdir(path.join(outImg, d), { recursive: true });
+for (const d of ["champion", "item", "rune", "spell", "loading", "splash", "ability"]) await fs.mkdir(path.join(outImg, d), { recursive: true });
 
 let n = 0;
 const worker = async () => {

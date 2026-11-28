@@ -24,6 +24,8 @@ export const allChampions = () =>
 
 export type Item = { name: string; gold: number; plaintext: string; stats: string[]; effects: { kind: string; name: string; text: string }[] };
 export const item = (id: number): Item | undefined => (dd.items as unknown as Record<string, Item>)[id];
+/** True for items that apply Grievous Wounds (anti-heal). */
+export const antiHeal = (id: number) => !!item(id)?.effects.some((e) => /Wounds/.test(e.text));
 export const rune = (id: number): { name: string; desc?: string } | undefined => (dd.runes as Record<string, { name: string; desc: string }>)[id] ?? (dd.styles as Record<string, { name: string }>)[id];
 export const spell = (id: number) => (dd.spells as Record<string, { id: string; name: string; desc: string; cd: string }>)[id];
 /** Q, W, E, R of a champion (Data Dragon id), in that order. */

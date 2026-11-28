@@ -4,7 +4,7 @@ import { Header } from "@/components/Header";
 import { Teams, type Slot } from "@/components/Draft";
 import { BuildView, NoBuildData } from "@/components/BuildView";
 import { ChampionPicker } from "@/components/ChampionPicker";
-import { allChampions, championById, compModel, loadBuild, offense, profiles, rolePriors } from "@/lib/dd";
+import { allChampions, antiHeal, championById, compModel, loadBuild, offense, profiles, rolePriors } from "@/lib/dd";
 import { bestBuild, compLifts, playstyle, type RealRole } from "@/lib/plan";
 import { deduceRoles } from "@/lib/roles";
 import { ROLES, pickRole, recommend, type Role } from "@/lib/recommend";
@@ -80,7 +80,7 @@ export default async function BuildPage({ params, searchParams }: Props) {
           {rec && build ? (
             <BuildView championId={me.id} championName={me.name} patch={build.patch} role={rec.picks.role} data={data!}
               roles={Object.keys(build.roles) as Role[]} roleHref={(r) => href(enemyIds, r)}
-              build={bestBuild(data!, compLifts(compModel, data!, foes, profiles), offense, rec.picks.boots)}
+              build={bestBuild(data!, compLifts(compModel, data!, foes, profiles), offense, rec.picks.boots, antiHeal)}
               style={playstyle({ champ: me, role: rec.picks.role }, [], foes.map((champ, i) => ({ champ, role: foeRoles[i] })), data!.vs, profiles)} />
           ) : (
             <NoBuildData championName={me.name} />

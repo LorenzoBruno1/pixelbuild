@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { bestBuild, compLifts, laneSwing, playstyle, type CompModel, type Profiles, type RealRole } from "./plan.ts";
+import { bestBuild, buildSteps, compLifts, firstBackPlan, laneSwing, playstyle, type CompModel, type Profiles, type RealRole } from "./plan.ts";
 import type { ChampInfo } from "./recommend.ts";
 import dd from "../data/ddragon.json" with { type: "json" };
 import model from "../data/builds/_comp_model.json" with { type: "json" };
@@ -49,6 +49,16 @@ test("best build: one build, 5 different items in order, none are boots, start a
     assert.ok(b.starter && b.boots);
     assert.ok(!ids.some((i) => data.boots.some((o) => o.item === i)));
     for (const s of b.slots) for (const w of s.swaps) assert.notEqual(w.item, s.item);
+    // Step by step: every item gets finished, in build order, after its own components, with a price on each line.
+    const steps = buildSteps(b, data, (id) => (dd.items as any)[id]?.gold ?? 0);
+    const done = steps.filter((x) => x.slot);
+    assert.deepEqual(done.filter((x) => !x.slot!.boots).map((x) => x.item), ids);
+    assert.equal(done.filter((x) => x.slot!.boots).length, 1);
+    assert.ok(steps.some((x) => x.into), "components are listed");
+    for (const [i, x] of steps.entries()) {
+      assert.ok(x.gold >= 0);
+      if (x.into) assert.ok(steps.findIndex((y) => y.slot && y.item === x.into) > i, "a component comes before its item is finished");
+    }
   }
 });
 
@@ -120,4 +130,39 @@ test("lane swing: real data, one entry per item, favoured side only, enough buys
   assert.equal(laneSwing([{ ...sh(9, "ahead", 0.6, 20), behindShare: 0.45 }]).ahead.length, 0); // 60% vs 45% over 20 games: noise
   const real = laneSwing((kaisa.roles.BOTTOM as unknown as RealRole).gameState?.shifts);
   for (const x of [...real.ahead, ...real.behind]) assert.ok(Math.abs(x.aheadShare - x.behindShare) >= 0.1);
+});
+
+test("your team: allies change the lifts, an unknown team changes nothing, each reason names a side", () => {
+  const data = kaisa.roles.BOTTOM as unknown as RealRole;
+  const foes = team("Zed", "Khazix", "Lux", "Jinx", "Malphite");
+  const alone = compLifts(M, data, foes, P);
+  assert.deepEqual(compLifts(M, data, foes, P, []), alone, "no teammates given = team unknown");
+  const tanky = compLifts(M, data, foes, P, team("Malphite", "Sejuani", "Ornn", "Leona"));
+  const squishy = compLifts(M, data, foes, P, team("Lux", "Zed", "Yuumi", "Teemo"));
+  const key = (ls: typeof alone) => ls.map((l) => [l.item, l.p.toFixed(3)]);
+  assert.notDeepEqual(key(tanky), key(squishy));
+  for (const l of [...tanky, ...squishy]) assert.ok(l.p > 0 && l.p < 1);
+  assert.ok(M.features.includes("allyTanks"));
+});
+
+test("an anti-heal slot offers a swap for when a teammate already has it", () => {
+  const data = kaisa.roles.BOTTOM as unknown as RealRole;
+  const plain = bestBuild(data, [], offense);
+  const target = plain.slots[3].item;
+  const b = bestBuild(data, [], offense, data.boots, (i) => i === target);
+  const swap = b.slots[3].swaps.find((w) => w.kind === "ally")!;
+  assert.ok(swap && swap.item !== target && !b.slots.some((s) => s.item === swap.item));
+  assert.equal(plain.slots.flatMap((s) => s.swaps).filter((w) => w.kind === "ally").length, 0);
+});
+
+test("first back: three states, the matchup's own pick wins over the usual one", () => {
+  const st = (items: number[], games = 40) => ({ games, minute: 4.5, picks: [{ items, games: games / 2, share: 0.5 }] });
+  const role = { even: st([1]), kill: st([2]), death: st([3]) };
+  assert.deepEqual(firstBackPlan(role).map((p) => [p.state, p.items[0], p.vs]), [["even", 1, undefined], ["kill", 2, undefined], ["death", 3, undefined]]);
+  const vs = firstBackPlan(role, { name: "Draven", firstBack: { kill: st([9], 12), death: st([8], 6) } });
+  assert.deepEqual(vs.map((p) => [p.state, p.items[0], p.vs]), [["even", 1, undefined], ["kill", 9, "Draven"], ["death", 3, undefined]], "3 games is too few to replace the usual pick");
+  assert.deepEqual(firstBackPlan(undefined), []);
+  const real = firstBackPlan((kaisa.roles.BOTTOM as unknown as RealRole).firstBack);
+  assert.equal(real.length, 3);
+  for (const p of real) assert.ok(p.items.length >= 1 && p.share > 0 && p.share <= 1);
 });

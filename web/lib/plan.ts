@@ -18,26 +18,39 @@ export type CompModel = {
 };
 export type Lift = { item: number; base: number; p: number; lift: number; because: string | null; champions: string[] };
 
-const TAG: Record<string, string> = { healers: "Healer", tanks: "Tank", assassins: "Assassin", heavyCC: "HeavyCC" };
-const LABELS: Record<string, string> = {
-  enemyAPShare: "magic damage", healers: "healers", tanks: "tanks", assassins: "assassins",
-  heavyCC: "heavy crowd control", ranged: "ranged champions",
+const TAG: Record<string, string> = { healers: "Healer", tanks: "Tank", assassins: "Assassin", heavyCC: "HeavyCC", allyTanks: "Tank", allyHeavyCC: "HeavyCC" };
+/** feature -> [reason when above average, reason when below]. Same wording as comp_model.py. */
+const LABELS: Record<string, [string, string]> = {
+  enemyAPShare: ["magic damage", "physical damage"], healers: ["healers", "few healers"], tanks: ["tanks", "few tanks"],
+  assassins: ["assassins", "few assassins"], heavyCC: ["heavy crowd control", "little crowd control"],
+  ranged: ["ranged champions", "few ranged champions"],
+  allyAPShare: ["your team deals mostly magic damage", "your team deals mostly physical damage"],
+  allyTanks: ["your team has tanks", "your team has no tank"],
+  allyHeavyCC: ["your team has heavy crowd control", "your team has little crowd control"],
 };
+
 const logit = (p: number) => Math.log(Math.min(Math.max(p, 0.01), 0.99) / (1 - Math.min(Math.max(p, 0.01), 0.99)));
 
-/** How much this enemy comp raises each item's play rate for this champion-role, best lift first. */
-export function compLifts(model: CompModel, data: Pick<RealRole, "group" | "itemRates">, enemies: ChampInfo[], profiles: Profiles): Lift[] {
+/**
+ * How much this game's teams raise each item's play rate for this champion-role, best lift first.
+ * `allies`: your 4 teammates. Left out (team unknown), the ally traits stay at their average and move nothing.
+ */
+export function compLifts(model: CompModel, data: Pick<RealRole, "group" | "itemRates">, enemies: ChampInfo[], profiles: Profiles, allies?: ChampInfo[]): Lift[] {
   const weights = model.groups[data.group ?? ""]?.items;
-  if (!weights || !data.itemRates || !enemies.length) return [];
-  const prof = enemies.map((e) => profiles[e.id]);
+  if (!weights || !data.itemRates || !(enemies.length || allies?.length)) return [];
   const ranged = new Set(model.ranged);
-  const count = (f: string) => prof.filter((p) => p?.tags.includes(TAG[f])).length;
-  const traits = [
-    prof.reduce((s, p) => s + (p?.apShare ?? 0.5), 0) / prof.length,
-    count("healers"), count("tanks"), count("assassins"), count("heavyCC"),
-    enemies.filter((e) => ranged.has(Number(e.key))).length,
-  ];
-  const z = traits.map((t, i) => (t - model.mean[i]) / model.std[i]);
+  const mates = allies ?? [];
+  const ap = (team: ChampInfo[]) => (team.length ? team.reduce((s, c) => s + (profiles[c.id]?.apShare ?? 0.5), 0) / team.length : 0.5);
+  const tagged = (team: ChampInfo[], f: string) => team.filter((c) => profiles[c.id]?.tags.includes(TAG[f]));
+  const byName: Record<string, number> = {
+    enemyAPShare: ap(enemies), healers: tagged(enemies, "healers").length, tanks: tagged(enemies, "tanks").length,
+    assassins: tagged(enemies, "assassins").length, heavyCC: tagged(enemies, "heavyCC").length,
+    ranged: enemies.filter((e) => ranged.has(Number(e.key))).length,
+    allyAPShare: ap(mates), allyTanks: tagged(mates, "allyTanks").length, allyHeavyCC: tagged(mates, "allyHeavyCC").length,
+  };
+  // A side we know nothing about sits at the average: it moves no item.
+  const known = (f: string) => (f.startsWith("ally") ? !!allies?.length : enemies.length > 0);
+  const z = model.features.map((f, i) => (known(f) ? ((byName[f] ?? model.mean[i]) - model.mean[i]) / model.std[i] : 0));
   const out: Lift[] = [];
   for (const [id, w] of Object.entries(weights)) {
     const base = data.itemRates[id];
@@ -47,8 +60,9 @@ export function compLifts(model: CompModel, data: Pick<RealRole, "group" | "item
     const top = contrib.reduce((best, c, i) => (Math.abs(c) > Math.abs(contrib[best]) ? i : best), 0);
     const f = model.features[top];
     const more = z[top] > 0;
-    const because = contrib[top] ? (more ? LABELS[f] : f === "enemyAPShare" ? "physical damage" : `few ${LABELS[f]}`) : null;
-    const champions = TAG[f] && more ? enemies.filter((e) => profiles[e.id]?.tags.includes(TAG[f])).map((e) => e.name) : [];
+    const because = contrib[top] ? (LABELS[f]?.[more ? 0 : 1] ?? null) : null;
+    const side = f.startsWith("ally") ? mates : enemies;
+    const champions = more && TAG[f] ? tagged(side, f).map((c) => c.name) : [];
     out.push({ item: Number(id), base, p, lift: p - base, because, champions });
   }
   return out.sort((a, b) => b.lift - a.lift);
@@ -63,9 +77,35 @@ export type RealRole = RoleBuild & {
   items?: (Stat & { item: number })[];
   group?: string;
   itemRates?: Record<string, number>;
-  vs: Record<string, RoleBuild["vs"][string] & { byLaneState?: Foe["byLaneState"] }>;
+  /** Median minute the 1st, 2nd... item is finished. */
+  pace?: number[];
+  /** Median minute the boots are finished. */
+  bootsAt?: number | null;
+  /** Finished item -> [component, minutes before the item is finished], for the components most players buy on the way. */
+  parts?: Record<string, [number, number][]>;
+  vs: Record<string, RoleBuild["vs"][string] & { byLaneState?: Foe["byLaneState"]; firstBack?: FirstBack }>;
+  firstBack?: FirstBack;
   gameState?: { lead: number; shifts: Shift[] } & Partial<Record<"ahead" | "even" | "behind", Record<"secondItem" | "thirdItem", { games: number; picks: { item: number; games: number; share: number }[] }>>>;
 };
+
+/* ---------- First back ---------- */
+
+export type BackState = "even" | "kill" | "death";
+/** What players buy on their first back, by kill state (data: analyze.py first_back). */
+export type FirstBack = Partial<Record<BackState, { games: number; minute: number; picks: { items: number[]; games: number; share: number }[] }>>;
+export type BackPlan = { state: BackState; items: number[]; share: number; games: number; minute: number; /** Set when the pick is measured against this lane opponent. */ vs?: string };
+
+/** One purchase per state: the lane matchup's own pick when it has enough games, else the champion's usual one. */
+export function firstBackPlan(role: FirstBack | undefined, foe?: { name: string; firstBack?: FirstBack }): BackPlan[] {
+  return (["even", "kill", "death"] as const).flatMap((state) => {
+    // A matchup replaces the usual pick only when it is clear: the same purchase 5+ times and in 30%+ of its first backs.
+    const m = foe?.firstBack?.[state];
+    const own = m && m.picks[0].games >= 5 && m.picks[0].share >= 0.3 ? m : undefined;
+    const src = own ?? role?.[state];
+    const pick = src?.picks[0];
+    return pick ? [{ state, items: pick.items, share: pick.share, games: src.games, minute: src.minute, ...(own && { vs: foe!.name }) }] : [];
+  });
+}
 
 /* ---------- Lane going well / badly ---------- */
 
@@ -97,8 +137,8 @@ export function laneSwing(shifts: Shift[] | undefined, n = 2): Record<"ahead" | 
 export type Style = "aggressive" | "safe";
 
 /** A reason to buy another item in this slot. */
-export type Swap = { item: number; kind: "ahead" | "behind" | "comp" | "damage" | "safe" | "option"; text: string };
-export type BuildSlot = { item: number; share?: number; /** Why this comp pushes the item up. */ adapted?: string; swaps: Swap[] };
+export type Swap = { item: number; kind: "ahead" | "behind" | "comp" | "ally" | "damage" | "safe" | "option"; text: string };
+export type BuildSlot = { item: number; share?: number; /** Why this comp pushes the item up. */ adapted?: string; swaps: Swap[]; boots?: boolean };
 export type Build = { starter?: RoleBuild["starter"][number]; boots?: BuildSlot; slots: BuildSlot[] };
 
 /** Lift (in play-rate points) from which an item counts as "for this comp". Same threshold as the data session. */
@@ -113,8 +153,9 @@ const pct = (x: number) => `${Math.round(x * 100)}%`;
  * Slots 2 and 3 come from real purchase order (gameState); a slot gets a swap only when the data shows a real change.
  * `offense(item)` is 0..1, the share of the item's stats that are damage: it names an alternative "more damage" or "safer".
  * `boots`: pass recommend()'s list (comp-matched boots first) to adapt the boots too.
+ * `antiHeal(item)`: true for Grievous Wounds items. The effect does not stack, so such a slot gets an "ally has it" swap.
  */
-export function bestBuild(data: RealRole, lifts: Lift[], offense: (item: number) => number, boots: (RoleBuild["boots"][number] & { matched?: string })[] = data.boots): Build {
+export function bestBuild(data: RealRole, lifts: Lift[], offense: (item: number) => number, boots: (RoleBuild["boots"][number] & { matched?: string })[] = data.boots, antiHeal: (item: number) => boolean = () => false): Build {
   const pool = data.items?.length ? data.items : (data.core[0]?.items ?? []).map((item) => ({ item, share: data.core[0].share }));
   const firsts = data.firstItem?.length ? data.firstItem : pool.slice(0, 1);
   const bootIds = new Set(data.boots.map((b) => b.item));
@@ -162,15 +203,40 @@ export function bestBuild(data: RealRole, lifts: Lift[], offense: (item: number)
     }
   }
 
+  // An alternative that is already bought later in the build is not an alternative.
+  for (const c of slots) c.swaps = c.swaps.filter((w) => w.kind === "ahead" || w.kind === "behind" || !slots.some((o) => o.item === w.item));
+  for (const c of slots) {
+    const other = antiHeal(c.item) && pool.find((o) => !has(o.item) && !antiHeal(o.item));
+    if (other) c.swaps.push({ item: other.item, kind: "ally", text: "Anti-heal does not stack: if a teammate already has it, buy this instead" });
+  }
   // Boots: the most played pair stays the pick; a pair that fits this comp is a swap, not the default.
   const b = [...boots].sort((x, y) => y.share - x.share)[0];
   const fit = boots.find((o) => o.matched && o.item !== b?.item);
-  return {
-    starter: data.starter[0],
-    boots: b && { item: b.item, share: b.share, adapted: b.matched,
-      swaps: fit ? [{ item: fit.item, kind: "comp", text: fit.matched! }] : alt(b.item, boots.find((o) => !o.when && o.item !== b.item), "take these") },
-    slots,
+  const pair: BuildSlot | undefined = b && { item: b.item, share: b.share, adapted: b.matched, boots: true,
+    swaps: fit ? [{ item: fit.item, kind: "comp", text: fit.matched! }] : alt(b.item, boots.find((o) => !o.when && o.item !== b.item), "take these") };
+  return { starter: data.starter[0], boots: pair, slots };
+}
+
+/** One purchase. `into`: the finished item this component goes into. `slot`: set on the purchase that finishes an item. */
+export type Step = { item: number; gold: number; /** Median minute players make this purchase. */ at: number; into?: number; slot?: BuildSlot };
+
+/**
+ * Every purchase of the build in the order players really make them, items mixed: a component of item 1,
+ * the boots, then the end of item 1... Each finished item is placed at the minute players finish their Nth item,
+ * each component as long before it as players buy it. `gold(item)` is the item's full price.
+ */
+export function buildSteps(build: Build, data: Pick<RealRole, "pace" | "bootsAt" | "parts">, gold: (item: number) => number): Step[] {
+  const pace = data.pace ?? [];
+  const timed: { t: number; step: Step }[] = [];
+  const add = (s: BuildSlot, t: number) => {
+    const parts = data.parts?.[s.item] ?? [];
+    for (const [id, lead] of parts) timed.push({ t: t - lead, step: { item: id, gold: gold(id), at: t - lead, into: s.item } });
+    timed.push({ t, step: { item: s.item, gold: Math.max(0, gold(s.item) - parts.reduce((sum, [id]) => sum + gold(id), 0)), at: t, slot: s } });
   };
+  // Past the measured pace (long games are rare): about one item every 6 minutes.
+  build.slots.forEach((s, k) => add(s, pace[k] ?? (pace.at(-1) ?? 10) + 6 * (k - pace.length + 1)));
+  if (build.boots) add(build.boots, data.bootsAt ?? (pace[0] ?? 10) + 1);
+  return timed.sort((a, b) => a.t - b.t).map((x) => x.step);
 }
 
 /* ---------- Matchups ---------- */
@@ -181,12 +247,14 @@ type LaneItem = { secondItem: number; games: number; of: number };
 /** One enemy, with what we measured against them. Lane opponents first, then the jungler, then the rest. */
 export type Foe = {
   champ: ChampInfo;
+  role?: Role;
   where: "lane" | "jungle" | "other";
   verdict: Verdict;
   games?: number;
   winRate?: number;
   /** Second item bought most often when ahead / behind in this matchup. */
   byLaneState?: { ahead?: LaneItem; behind?: LaneItem };
+  firstBack?: FirstBack;
 };
 export type Playstyle = {
   /** Over the lane opponents together. */
@@ -195,6 +263,8 @@ export type Playstyle = {
   foes: Foe[];
   /** How to play with your lane partner (bot lane only). */
   partner?: string;
+  /** Your lane partner (bot lane only). */
+  mate?: ChampInfo;
 };
 
 const BOT: Role[] = ["BOTTOM", "UTILITY"];
@@ -212,7 +282,7 @@ export function playstyle(me: Player, allies: Player[], enemies: Player[], vs: R
 
   const foe = (e: Player, where: Foe["where"]): Foe => {
     const m = vs[e.champ.key];
-    return { champ: e.champ, where, verdict: verdictOf(m?.games ?? 0, m?.winRate ?? null), ...(m && { games: m.games, winRate: m.winRate, byLaneState: m.byLaneState }) };
+    return { champ: e.champ, role: e.role, where, verdict: verdictOf(m?.games ?? 0, m?.winRate ?? null), ...(m && { games: m.games, winRate: m.winRate, byLaneState: m.byLaneState, firstBack: m.firstBack }) };
   };
   const foes = [
     ...laners.map((e) => foe(e, "lane")),
@@ -237,5 +307,5 @@ export function playstyle(me: Player, allies: Player[], enemies: Player[], vs: R
 
   const dangers = [...laners, ...(jungler ? [jungler] : [])].filter((e) => (profiles[e.champ.id]?.tags ?? []).some((t) => t === "Assassin" || t === "HeavyCC")).length;
   const lean: Style = verdict === "favoured" ? "aggressive" : verdict === "hard" ? "safe" : dangers >= 2 ? "safe" : "aggressive";
-  return { verdict, lean, foes, ...(line && { partner: line }) };
+  return { verdict, lean, foes, ...(line && { partner: line }), ...(partner && { mate: partner.champ }) };
 }

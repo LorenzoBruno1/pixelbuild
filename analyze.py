@@ -3,7 +3,7 @@
 Usage: python3 analyze.py
 Writes web/data/builds/{championKey}.json and web/data/builds/_profiles.json (enemy-profile tags measured from games).
 """
-import collections, glob, gzip, json, os, urllib.request, zlib
+import collections, glob, gzip, json, os, statistics, urllib.request, zlib
 
 import comp_model
 
@@ -103,6 +103,19 @@ assert skill_order(["QWEQQRQWQWRWWEEREE"] * 30 + ["QWEQQRQWQW"] * 150) == "QWEQQ
 assert skill_order(["QWEQQRQWQWRWWEEREE"] * 30 + ["QWEQQRQWQW"] * 10) == "QWEQQRQWQWRWWEEREE"
 
 
+def first_back(rows, min_games=10):
+    """What is bought on the first back when even, after a kill (more kills than deaths) or after a death."""
+    out = {}
+    for st in ("even", "kill", "death"):
+        trips = [g["first_back"] for g in rows if g["first_back"] and g["first_back"][0] == st]
+        if len(trips) < min_games:
+            continue
+        c = collections.Counter(t[1] for t in trips)
+        out[st] = {"games": len(trips), "minute": round(statistics.median(t[2] for t in trips) / 60000, 1),
+                   "picks": [{"items": list(items), "games": k, "share": ratio(k, len(trips))} for items, k in c.most_common(3)]}
+    return out
+
+
 def ratio(a, b):
     return round(a / b, 3) if b else 0
 
@@ -119,6 +132,8 @@ def main():
     boots = {i for i, it in sr.items() if "Boots" in it.get("tags", []) and it["gold"]["total"] > 300}
     legendary = {i for i, it in sr.items() if not it.get("into") and it["gold"]["total"] >= 2200 and i not in boots}
 
+    recipe = {i: {int(c) for c in it.get("from", [])} for i, it in sr.items()}
+    gear = {i for i, it in sr.items() if not {"Consumable", "Trinket"} & set(it.get("tags", [])) and it["gold"]["total"] > 0}  # no potions, wards, trinkets
     games = []  # one row per participant
     stats = collections.defaultdict(lambda: collections.Counter())  # championId -> summed per-minute stats
     patches = collections.Counter()
@@ -143,8 +158,15 @@ def main():
             continue
         pid = {tp["participantId"]: tp["puuid"] for tp in d["timeline"]["info"]["participants"]}
         buys, skills = collections.defaultdict(list), collections.defaultdict(str)
+        kills, deaths = collections.defaultdict(list), collections.defaultdict(list)
         for f in d["timeline"]["info"]["frames"]:
             for e in f["events"]:
+                if e["type"] == "CHAMPION_KILL":
+                    if e.get("killerId") in pid:
+                        kills[pid[e["killerId"]]].append(e["timestamp"])
+                    if e.get("victimId") in pid:
+                        deaths[pid[e["victimId"]]].append(e["timestamp"])
+                    continue
                 if e.get("participantId") not in pid:  # 0 = no player (e.g. minion/turret events)
                     continue
                 if e["type"] == "ITEM_PURCHASED":
@@ -167,14 +189,38 @@ def main():
                     first_buy[i] = t
             opp = next((q["puuid"] for q in parts if q["teamId"] != p["teamId"] and q["teamPosition"] == p["teamPosition"]), None)
             states = [lane_state(gold.get(p["puuid"]), gold.get(opp), t) for t in first_buy.values()]
+            # first back: the first shopping trip after the start, and whether the player was up or down in kills
+            t0 = next((t for t, i in b if t >= 90_000), None)
+            trip = tuple(sorted(i for t, i in b if t0 is not None and t0 <= t <= t0 + 45_000 and i in gear))
+            fb = None
+            if trip and t0 < 12 * 60_000:
+                k, dd_ = sum(t < t0 for t in kills[p["puuid"]]), sum(t < t0 for t in deaths[p["puuid"]])
+                fb = ("kill" if k > dd_ else "death" if dd_ > k else "even", trip, t0)
+            boots_buy = next(((t, i) for t, i in b if i in boots), None)
+            # per finished item (and boots): how long before finishing it each direct component was first bought (ms)
+            leads, prev = {}, 0
+            for x, done in first_buy.items():
+                first = {}
+                for t, i in b:
+                    # only what was bought since the previous item: a Pickaxe bought for item 1 is not a part of item 2
+                    if prev < t <= done and i in recipe[x]:
+                        first.setdefault(i, done - t)
+                leads[x], prev = first, done
+            if boots_buy:
+                leads[boots_buy[1]] = {}
+                for t, i in b:
+                    if t <= boots_buy[0] and i in recipe[boots_buy[1]]:
+                        leads[boots_buy[1]].setdefault(i, boots_buy[0] - t)
             perks = p["perks"]["styles"]
             games.append(dict(
                 match=d["match"]["metadata"]["matchId"], patch=ver, champ=p["championId"], role=p["teamPosition"], win=p["win"], team=p["teamId"],
                 enemies=[q["championId"] for q in parts if q["teamId"] != p["teamId"]],
+                allies=[q["championId"] for q in parts if q["teamId"] == p["teamId"] and q is not p],
                 lane=next((q["championId"] for q in parts if q["teamId"] != p["teamId"] and q["teamPosition"] == p["teamPosition"]), None),
                 starter=tuple(sorted(i for t, i in b if t < 90_000)),
                 boots=next((i for t, i in b if i in boots), None),
-                legend=list(first_buy), legend_state=states,
+                legend=list(first_buy), legend_state=states, done=list(first_buy.values()), leads=leads,
+                boots_t=boots_buy[0] if boots_buy else None, first_back=fb,
                 runes=(perks[0]["style"], tuple(x["perk"] for x in perks[0]["selections"]), perks[1]["style"],
                        tuple(x["perk"] for x in perks[1]["selections"]),
                        (p["perks"]["statPerks"]["offense"], p["perks"]["statPerks"]["flex"], p["perks"]["statPerks"]["defense"])),
@@ -267,6 +313,15 @@ def main():
                     vs[g["lane"]][0] += 1
                     vs[g["lane"]][1] += g["win"]
             sit_boots = situational(rows, lambda g: {g["boots"]} - {None})
+            mins = lambda xs: round(statistics.median(xs) / 60000, 1)
+            pace = [mins([g["done"][k] for g in rows if len(g["done"]) > k]) for k in range(6) if sum(len(g["done"]) > k for g in rows) >= 10]
+            boots_ts = [g["boots_t"] for g in rows if g["boots_t"] is not None]
+            lead = collections.defaultdict(lambda: collections.defaultdict(list))  # item -> component -> leads
+            owners = collections.Counter(x for g in rows for x in g["leads"])
+            for g in rows:
+                for x, first in g["leads"].items():
+                    for i, d in first.items():
+                        lead[x][i].append(d)
             roles[role] = dict(
                 games=n, winRate=ratio(sum(g["win"] for g in rows), n), pickRate=ratio(n, total),
                 starter=top(st, sw, n, 3, lambda k: {"items": list(k)}),
@@ -284,9 +339,17 @@ def main():
                 group=comp_model.group_of(champ, role),
                 itemRates={str(i): round(b, 3) for i, b in sorted(base[(c, role)].items(), key=lambda kv: -kv[1]) if b * (n + 1) >= 2.5},  # bought at least twice: rare counter-items stay candidates
                 vs={str(e): {"games": a, "winRate": ratio(w, a), "note": f"vs {champs[e]['name'] if e in champs else e}: {round(100 * w / a)}% win rate over {a} high-elo games",
-                             "byLaneState": matchup_state([g for g in rows if g["lane"] == e])}
+                             "byLaneState": matchup_state([g for g in rows if g["lane"] == e]),
+                             # per matchup: only states with 5+ first backs whose top pick was bought 3+ times
+                             "firstBack": {st: v for st, v in first_back([g for g in rows if g["lane"] == e], 5).items() if v["picks"][0]["games"] >= 3}}
                     for e, (a, w) in sorted(vs.items(), key=lambda x: -x[1][0]) if a >= 5},
                 gameState=game_state(rows, champs),
+                firstBack=first_back(rows),
+                pace=pace,  # median minute the 1st, 2nd... item is finished
+                bootsAt=mins(boots_ts) if len(boots_ts) >= 10 else None,  # median minute the boots are finished
+                # item -> [component, minutes before the item is finished], earliest first; only components most players buy on the way
+                parts={str(x): sorted(([i, mins(d)] for i, d in comps.items() if len(d) >= 0.5 * owners[x]), key=lambda v: -v[1])
+                       for x, comps in lead.items() if owners[x] >= 5},
             )
         if roles:
             with open(os.path.join(OUT, f"{champ['id']}.json"), "w") as f:

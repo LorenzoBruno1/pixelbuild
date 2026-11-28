@@ -1,6 +1,8 @@
-"""Whole-comp adaptation model: how high-elo players change their items against the full enemy team.
+"""Whole-comp adaptation model: how high-elo players change their items against the full enemy team and with their own.
 
-The enemy team is reduced to 6 traits (measured profiles). For each (role, champion class) group and each item,
+The enemy team is reduced to 6 traits (measured profiles), the 4 allies to 3 more.
+Tried and dropped (2026-11-28): "allies who usually buy anti-heal". Players do not skip theirs for it, and the
+trait only stood in for Thornmail tanks. For each (role, champion class) group and each item,
 a ridge logistic regression learns how each trait moves the purchase odds, starting from the champion's own
 purchase rate (offset). Champions of a group share the slopes, so rare champions benefit from the whole class.
 Only slopes at least 2 standard errors from zero are kept.
@@ -9,18 +11,24 @@ p(item | champion, role, enemies) = sigmoid( logit(base rate of the champion-rol
 """
 import numpy as np
 
-FEATURES = ["enemyAPShare", "healers", "tanks", "assassins", "heavyCC", "ranged"]
-LABELS = {"enemyAPShare": "magic damage", "healers": "healers", "tanks": "tanks", "assassins": "assassins",
-          "heavyCC": "heavy crowd control", "ranged": "ranged champions"}
-TAG = {"healers": "Healer", "tanks": "Tank", "assassins": "Assassin", "heavyCC": "HeavyCC"}
+FEATURES = ["enemyAPShare", "healers", "tanks", "assassins", "heavyCC", "ranged", "allyAPShare", "allyTanks", "allyHeavyCC"]
+# feature -> (reason when above average, reason when below)
+LABELS = {"enemyAPShare": ("magic damage", "physical damage"), "healers": ("healers", "few healers"), "tanks": ("tanks", "few tanks"),
+          "assassins": ("assassins", "few assassins"), "heavyCC": ("heavy crowd control", "little crowd control"),
+          "ranged": ("ranged champions", "few ranged champions"),
+          "allyAPShare": ("your team deals mostly magic damage", "your team deals mostly physical damage"),
+          "allyTanks": ("your team has tanks", "your team has no tank"),
+          "allyHeavyCC": ("your team has heavy crowd control", "your team has little crowd control")}
+TAG = {"healers": "Healer", "tanks": "Tank", "assassins": "Assassin", "heavyCC": "HeavyCC", "allyTanks": "Tank", "allyHeavyCC": "HeavyCC"}
 MIN_RATE, MIN_GAMES, RIDGE, Z_KEEP = 0.03, 20, 2.0, 2.0
 
 
-def traits(enemies, prof, ranged):
-    p = [prof.get(e, {}) for e in enemies]
-    return [float(np.mean([x.get("apShare", 0.5) for x in p])) if p else 0.5,
-            *[sum(TAG[f] in x.get("tags", []) for x in p) for f in ("healers", "tanks", "assassins", "heavyCC")],
-            sum(e in ranged for e in enemies)]
+def traits(enemies, prof, ranged, allies=()):
+    p, a = [prof.get(e, {}) for e in enemies], [prof.get(e, {}) for e in allies]
+    ap = lambda xs: float(np.mean([x.get("apShare", 0.5) for x in xs])) if xs else 0.5
+    return [ap(p), *[sum(TAG[f] in x.get("tags", []) for x in p) for f in ("healers", "tanks", "assassins", "heavyCC")],
+            sum(e in ranged for e in enemies),
+            ap(a), *[sum(TAG[f] in x.get("tags", []) for x in a) for f in ("allyTanks", "allyHeavyCC")]]
 
 
 def targets(g):
@@ -51,9 +59,9 @@ def group_of(champ, role):
 
 
 def fit(rows, champs, prof):
-    """rows: participant-games with champ, role, enemies, legend, boots. Returns the model dict (JSON-ready)."""
+    """rows: participant-games with champ, role, enemies, allies, legend, boots. Returns the model dict (JSON-ready)."""
     ranged = {c for c, ch in champs.items() if ch["stats"]["attackrange"] >= 350}
-    X = np.array([traits(g["enemies"], prof, ranged) for g in rows])
+    X = np.array([traits(g["enemies"], prof, ranged, g["allies"]) for g in rows])
     mean, std = X.mean(0), X.std(0) + 1e-9
     Z = (X - mean) / std
     base = {}  # (champ, role) -> {item: smoothed share}
@@ -91,9 +99,12 @@ def fit(rows, champs, prof):
             "ranged": sorted(ranged), "groups": groups}, base
 
 
-def predict(model, champ, role, enemies, rates, prof, names=None):
-    """rates: the champion-role's {item: share}. Returns items sorted by how much this comp raises them."""
-    z = (np.array(traits(enemies, prof, set(model["ranged"]))) - model["mean"]) / model["std"]
+def predict(model, champ, role, enemies, rates, prof, names=None, allies=None):
+    """rates: the champion-role's {item: share}. Returns items sorted by how much this comp raises them.
+    allies=None (team unknown): ally traits stay at their average and move nothing."""
+    z = (np.array(traits(enemies, prof, set(model["ranged"]), allies or ())) - model["mean"]) / model["std"]
+    if allies is None:
+        z[6:] = 0
     out = []
     for it, w in model["groups"].get(group_of(champ, role), {}).get("items", {}).items():
         b = rates.get(it) or rates.get(int(it))
@@ -103,8 +114,9 @@ def predict(model, champ, role, enemies, rates, prof, names=None):
         p = 1 / (1 + np.exp(-(logit(b) + contrib.sum())))
         top = int(np.argmax(np.abs(contrib)))
         f, more = FEATURES[top], z[top] > 0
-        because = (LABELS[f] if more else ("physical damage" if f == "enemyAPShare" else "few " + LABELS[f])) if contrib[top] else None
-        who = [names.get(e, e) if names else e for e in enemies if TAG.get(f) in prof.get(e, {}).get("tags", [])] if f in TAG and more else []
+        because = LABELS[f][0 if more else 1] if contrib[top] else None
+        side = (allies or ()) if f.startswith("ally") else enemies
+        who = [names.get(e, e) if names else e for e in side if TAG.get(f) in prof.get(e, {}).get("tags", [])] if f in TAG and more else []
         out.append(dict(item=int(it), base=round(b, 3), p=round(float(p), 3), lift=round(float(p - b), 3), because=because, champions=who))
     return sorted(out, key=lambda x: -x["lift"])
 
@@ -124,7 +136,7 @@ def evaluate(model, base, rows, champs, prof):
         items = model["groups"].get(gk, {}).get("items", {})
         if not items:
             continue
-        z = (np.array(traits(g["enemies"], prof, ranged)) - mean) / std
+        z = (np.array(traits(g["enemies"], prof, ranged, g["allies"])) - mean) / std
         t = targets(g)
         for it, w in items.items():
             b = rates.get(int(it))

@@ -1,11 +1,10 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { LOW_SAMPLE, ROLES, type Role } from "@/lib/recommend";
-import type { Build, Playstyle, RealRole, Swap } from "@/lib/plan";
+import { buildSteps, firstBackPlan, type BackPlan, type Build, type Playstyle, type RealRole, type Step } from "@/lib/plan";
 import { abilities, item, rune, shard, spell } from "@/lib/dd";
 import { Icon } from "./Icon";
 import { Tip } from "./Tip";
-import { Matchups } from "./Matchups";
 
 const ROLE_NAME: Record<Role, string> = { TOP: "Top", JUNGLE: "Jungle", MIDDLE: "Mid", BOTTOM: "Bot", UTILITY: "Support" };
 const pct = (x: number, d = 1) => `${(x * 100).toFixed(d)}%`;
@@ -78,24 +77,12 @@ function StatLine({ s }: { s: { games: number; winRate: number; share?: number }
   );
 }
 
-function Panel({ title, children, accent }: { title: string; children: ReactNode; accent?: boolean }) {
+function Panel({ title, n: num, children }: { title: string; n: string; children: ReactNode }) {
   return (
-    <section className="card p-4">
-      <h3 className={`cap mb-3 text-xs font-bold ${accent ? "text-gold" : "text-label"}`}>{title}</h3>
+    <section className="card rise p-5" style={{ "--i": 3 } as React.CSSProperties}>
+      <h3 className="hud mb-4"><span className="hud-n">{num}</span>{title}</h3>
       {children}
     </section>
-  );
-}
-
-function Step({ label, children, name, sub, wide, extra }: { label: string; children: ReactNode; name: string; sub?: string; wide?: boolean; extra?: ReactNode }) {
-  return (
-    <li className={`flex flex-col gap-1.5 ${wide ? "w-28" : "w-[4.9rem]"}`}>
-      <span className="cap text-[10px] font-bold text-label">{label}</span>
-      <span className="flex h-12 items-center gap-1">{children}</span>
-      <span className="text-xs leading-tight text-ink">{name}</span>
-      {sub && <span className="text-[11px] leading-tight text-mute">{sub}</span>}
-      {extra}
-    </li>
   );
 }
 
@@ -108,68 +95,123 @@ const KIND = {
   ahead: ["Winning lane", "tint-ally", "text-ally"],
   behind: ["Losing lane", "tint-enemy", "text-enemy"],
   comp: ["For this comp", "tint-gold", "text-gold"],
+  ally: ["Ally has anti-heal", "tint-label", "text-label"],
   damage: ["More damage", "tint-gold", "text-gold"],
   safe: ["Safer", "tint-label", "text-label"],
   option: ["Also played", "tint-label", "text-label"],
 } as const;
 
-/** The swaps of a slot, right under its item: a small icon and when to take it. */
-function Swaps({ swaps }: { swaps: Swap[] }) {
-  return swaps.map((w) => (
-    <span key={w.kind} className={`mt-0.5 flex items-center gap-1 rounded-lg py-1 pl-1.5 pr-0.5 ${KIND[w.kind][1]}`}>
-      <ItemIcon id={w.item} size={22} />
-      <span className={`text-[10px] font-bold leading-tight ${KIND[w.kind][2]}`}>{KIND[w.kind][0]}</span>
+function Note({ id, title, tone, text }: { id?: number; title: string; tone: string; text: string }) {
+  return (
+    <span className="mt-1 flex min-w-0 items-center gap-2 text-xs leading-tight">
+      {id !== undefined && <ItemIcon id={id} size={24} />}
+      <span className="min-w-0">
+        <span className="block"><span className={`font-bold ${tone}`}>{title}</span>{id !== undefined && <span className="font-semibold"> → {itemName(id)}</span>}</span>
+        <span className="block text-[11px] text-mute">{text}</span>
+      </span>
     </span>
-  ));
+  );
 }
 
-/** The one build we recommend, left to right in buying order, with the conditions that change a slot. */
-function BuildCard({ build }: { build: Build }) {
-  const steps = [...(build.boots ? [["Boots", build.boots] as const] : []), ...build.slots.map((s, i) => [`Item ${i + 1}`, s] as const)];
-  const notes = steps.flatMap(([label, s]) => [
-    ...(s.adapted ? [{ label, item: s.item, title: "For this comp", tone: "text-gold", text: s.adapted }] : []),
-    ...s.swaps.map((w) => ({ label, item: w.item, title: KIND[w.kind][0], tone: KIND[w.kind][2], text: w.text })),
-  ]);
+const Gold = ({ g }: { g: number }) => <span className="ml-auto shrink-0 rounded-full bg-gold/10 px-2 py-0.5 font-display text-xs font-bold text-gold ring-1 ring-gold/25">{n(g)}<span className="font-sans font-semibold opacity-70"> g</span></span>;
+const minute = (t: number) => `${Math.max(1, Math.round(t))} min`;
+const Count = ({ k }: { k: number }) => (k > 1 ? <span aria-hidden className="absolute -bottom-1 -right-1 rounded-md bg-deep px-1 text-[10px] font-bold leading-4 ring-1 ring-white/20">{k}</span> : null);
+
+/** The whole build at a glance, on a lit rail, in the order the items get finished. */
+function FinalBuild({ steps }: { steps: Step[] }) {
   return (
-    <section className="card overflow-hidden">
-      <header className="flex flex-wrap items-baseline gap-x-3 gap-y-1 px-5 pt-4">
-        <h3 className="text-xl font-black tracking-tight">Recommended <span className="grad-text">build</span></h3>
-        <p className="text-xs text-mute">What high-elo players buy, in order, adjusted to this enemy comp</p>
-      </header>
-      <ol className="flex flex-wrap items-start gap-x-3 gap-y-5 px-5 pb-5 pt-4">
-        {build.starter && (
-          <Step label="Start" wide name={stack(build.starter.items).map(([id, k]) => `${k > 1 ? `${k}× ` : ""}${itemName(id)}`).join(" + ")} sub={`${pct(build.starter.share, 0)} play`}>
-            {stack(build.starter.items).map(([id, k]) => (
-              <span key={id} className="relative inline-flex">
-                <ItemIcon id={id} size={30} />
-                {k > 1 && <span aria-hidden className="absolute -bottom-1 -right-1 rounded bg-deep px-1 text-[10px] font-bold leading-4 ring-1 ring-line">{k}</span>}
-              </span>
-            ))}
-          </Step>
-        )}
-        {steps.map(([label, s]) => (
-          <Step key={label} label={label} name={itemName(s.item)} sub={s.adapted ? "For this comp" : s.share !== undefined ? `${pct(s.share, 0)} play` : undefined} extra={<Swaps swaps={s.swaps} />}>
-            <ItemIcon id={s.item} size={label === "Item 1" ? 52 : 46} className={s.adapted ? "ring-2 ring-gold shadow-[0_0_18px_-2px_var(--color-gold)]" : "ring-1 ring-white/10"} />
-          </Step>
+    <section className="card rise p-5" style={{ "--i": 1 } as React.CSSProperties}>
+      <h3 className="hud"><span className="hud-n">01</span>Final build</h3>
+      <ol className="rail mt-5 grid grid-cols-3 gap-y-5 sm:grid-cols-6">
+        {steps.filter((x) => x.slot).map((x, i) => (
+          <li key={x.item} className="relative flex flex-col items-center gap-1.5 px-1 text-center">
+            <span className="relative">
+              <span className={`slot ${x.slot!.adapted ? "!bg-gold shadow-[0_0_26px_-4px_var(--color-gold)]" : ""}`}><ItemIcon id={x.item} size={54} /></span>
+              <span aria-hidden className="btn-grad absolute -left-2 -top-2 grid size-[22px] place-items-center rounded-full font-display text-[11px] font-bold">{i + 1}</span>
+            </span>
+            <span className="text-xs font-semibold leading-tight">{itemName(x.item)}</span>
+            <span className="font-display text-[11px] text-mute">{x.slot!.adapted ? <span className="text-gold">for this comp</span> : `≈ ${minute(x.at)}`}</span>
+          </li>
         ))}
       </ol>
-      {notes.length > 0 && (
-        <div className="border-t border-white/10 bg-black/20 px-5 py-3.5">
-          <h4 className="cap text-[10px] font-bold text-label">When to change it</h4>
-          <ul className="mt-2 space-y-2">
-            {notes.map((x, i) => (
-              <li key={i} className="flex items-center gap-2.5 text-sm">
-                <span className="w-12 shrink-0 text-xs font-semibold text-mute">{x.label}</span>
-                <ItemIcon id={x.item} size={28} />
-                <span className="leading-snug">
-                  <span className={`font-bold ${x.tone}`}>{x.title}</span> <span className="font-semibold">→ {itemName(x.item)}</span>
-                  <span className="block text-xs text-mute">{x.text}</span>
+    </section>
+  );
+}
+
+const BACK = {
+  even: ["Even lane", "No kill, no death, or as many of each", "var(--color-label)", "text-label"],
+  kill: ["After a kill", "More kills than deaths", "var(--color-ally)", "text-ally"],
+  death: ["After a death", "More deaths than kills", "var(--color-enemy)", "text-enemy"],
+} as const;
+
+/** The first back, three ways: what players buy when even, ahead in kills, or behind. */
+function FirstBack({ plans }: { plans: BackPlan[] }) {
+  if (!plans.length) return null;
+  return (
+    <section className="card rise p-5" style={{ "--i": 2 } as React.CSSProperties}>
+      <h3 className="hud"><span className="hud-n">02</span>First back <span className="font-sans text-xs font-normal text-mute max-sm:hidden">≈ {minute(plans[0].minute)} · pick the card that matches your lane</span></h3>
+      <ul className="mt-4 grid gap-3 md:grid-cols-3">
+        {plans.map((p) => {
+          const [title, sub, color, tone] = BACK[p.state];
+          const gold = p.items.reduce((sum, id) => sum + (item(id)?.gold ?? 0), 0);
+          return (
+            <li key={p.state} className="relative overflow-hidden rounded-2xl bg-white/[0.04] p-4 ring-1 ring-white/10 transition hover:-translate-y-0.5 hover:bg-white/[0.07]"
+              style={{ boxShadow: `inset 0 2px 0 ${color}, 0 18px 40px -26px ${color}` }}>
+              <span aria-hidden className="absolute -right-10 -top-10 size-28 rounded-full opacity-25 blur-2xl" style={{ background: color }} />
+              <p className={`font-display text-base font-bold ${tone}`}>{title}</p>
+              <p className="text-[11px] text-mute">{sub}</p>
+              <p className="mt-3 flex items-center gap-2">
+                {stack(p.items).map(([id, k]) => <span key={id} className="relative inline-flex"><span className="slot"><ItemIcon id={id} size={40} /></span><Count k={k} /></span>)}
+                <span className="ml-auto text-right leading-none"><span className="block font-display text-2xl font-bold text-gold">{n(gold)}</span><span className="text-[10px] font-semibold uppercase tracking-wider text-gold/70">gold</span></span>
+              </p>
+              <p className="mt-2.5 text-sm font-semibold leading-tight">{stack(p.items).map(([id, k]) => `${k > 1 ? `${k}× ` : ""}${itemName(id)}`).join(" + ")}</p>
+              <p className="mt-1 text-[11px] text-mute">{pct(p.share, 0)} of {n(p.games)} first backs{p.vs ? ` vs ${p.vs}` : ""}</p>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}
+
+/** Every purchase in order, items mixed, so the player only reads the next line. */
+function Steps({ build, steps }: { build: Build; steps: Step[] }) {
+  const line = "mb-1 flex break-inside-avoid items-center gap-2.5 rounded-2xl px-2 py-1.5";
+  return (
+    <section className="card rise p-5" style={{ "--i": 3 } as React.CSSProperties}>
+      <h3 className="hud"><span className="hud-n">03</span>Step by step <span className="font-sans text-xs font-normal text-mute max-sm:hidden">on each back, buy the next line you can afford</span></h3>
+      <ol className="tl mt-4 gap-x-5 md:columns-2">
+        {build.starter && (
+          <li className={line}>
+            <span className="node">1</span>
+            <span className="flex shrink-0 gap-1">{stack(build.starter.items).map(([id, k]) => <span key={id} className="relative inline-flex"><ItemIcon id={id} size={30} /><Count k={k} /></span>)}</span>
+            <span className="min-w-0 leading-tight"><span className="block text-sm font-semibold">Start of the game</span><span className="block text-[11px] text-mute">{pct(build.starter.share, 0)} play</span></span>
+          </li>
+        )}
+        {steps.map((x, i) => {
+          const s = x.slot;
+          return (
+            <li key={`${x.item}-${i}`} className={`${line} ${s ? "fin" : "hover:bg-white/[0.05]"}`}>
+              <span className="node">{i + 2}</span>
+              <ItemIcon id={x.item} size={s ? 34 : 26} className={s?.adapted ? "ring-2 ring-gold" : ""} />
+              <span className="min-w-0 flex-1 leading-tight">
+                <span className="flex items-center gap-2">
+                  <span className="min-w-0">
+                    <span className={`block truncate text-sm ${s ? "font-display font-bold" : "font-medium text-ink/90"}`}>
+                      {itemName(x.item)}
+                      {!s && x.into !== undefined && <span className="text-[11px] font-normal text-mute"> · for {itemName(x.into)}</span>}
+                    </span>
+                    {s && <span className="block text-[11px] text-label">Item finished · ≈ {minute(x.at)}</span>}
+                  </span>
+                  {x.gold > 0 && <Gold g={x.gold} />}
                 </span>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
+                {s?.adapted && <Note title="For this comp" tone="text-gold" text={s.adapted} />}
+                {s?.swaps.map((w) => <Note key={w.kind} id={w.item} title={KIND[w.kind][0]} tone={KIND[w.kind][2]} text={w.text} />)}
+              </span>
+            </li>
+          );
+        })}
+      </ol>
     </section>
   );
 }
@@ -178,13 +220,80 @@ const VERDICT_SHORT = {
   favoured: ["Favoured", "text-ally"], even: ["Even", "text-ink"], hard: ["Hard", "text-enemy"], unknown: ["–", "text-mute"],
 } as const;
 
-/** One headline number of the summary card. */
-function Stat({ label, value, tone = "text-ink" }: { label: string; value: string; tone?: string }) {
+type Face = { id: string; name: string };
+const Chip = ({ c, pre }: { c: Face; pre: string }) => (
+  <span className="inline-flex items-center gap-1.5 rounded-full bg-black/45 py-0.5 pl-0.5 pr-2.5 text-xs font-semibold text-ink ring-1 ring-white/15 backdrop-blur">
+    <Icon kind="champion" id={c.id} alt="" size={22} className="rounded-full" />{pre} {c.name}
+  </span>
+);
+
+/** One headline number of the banner's stat strip. */
+function Stat({ label, value, tone = "text-ink", bar }: { label: string; value: string; tone?: string; bar?: number }) {
   return (
-    <div>
-      <dt className="cap text-[10px] font-bold text-label">{label}</dt>
-      <dd className={`glow-text mt-0.5 text-2xl font-black sm:text-3xl tracking-tight ${tone}`}>{value}</dd>
+    <div className="px-4 py-3 sm:px-6">
+      <dt className="cap text-[10px] font-bold text-mute">{label}</dt>
+      <dd className={`glow-text font-display text-2xl font-bold tracking-tight sm:text-3xl ${tone}`}>{value}</dd>
+      {bar !== undefined && <span aria-hidden className="mt-1.5 block h-1 max-w-28 overflow-hidden rounded-full bg-white/10"><span className="btn-grad block h-full rounded-full" style={{ width: `${Math.round(100 * Math.min(1, Math.max(0.04, bar)))}%` }} /></span>}
     </div>
+  );
+}
+
+/** The face-off: both splash arts fading into a beam of light, names over them, then the stats on glass. */
+function Hero({ me, mate, foe, foe2, role, patch, data, style, roles, roleHref }: {
+  me: Face; mate?: Face; foe?: Face; foe2?: Face; role: Role; patch: string; data: RealRole; style: Playstyle; roles: Role[]; roleHref: (r: Role) => string;
+}) {
+  const name = "font-display text-[clamp(1.6rem,5.2vw,4rem)] font-bold leading-[0.95] tracking-tight [text-shadow:0_4px_30px_rgb(0_0_0/0.8)]";
+  return (
+    <section className="card rise relative isolate overflow-hidden">
+      <div aria-hidden className="absolute inset-0 -z-10">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={`/dd/splash/${me.id}.webp`} alt="" className={`hero-l absolute inset-y-0 left-0 h-full object-cover object-[50%_20%] ${foe ? "w-[64%]" : "w-full"}`} />
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        {foe && <img src={`/dd/splash/${foe.id}.webp`} alt="" className="hero-r absolute inset-y-0 right-0 h-full w-[64%] object-cover object-[50%_20%]" />}
+        <div className="absolute inset-y-0 left-0 w-1/2 bg-gradient-to-r from-ally/30 to-transparent mix-blend-screen" />
+        {foe && <div className="absolute inset-y-0 right-0 w-1/2 bg-gradient-to-l from-enemy/30 to-transparent mix-blend-screen" />}
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0a0b14] via-[#0a0b14]/45 to-[#0a0b14]/10" />
+        {foe && <div className="absolute inset-y-0 left-1/2 w-px -translate-x-1/2 bg-gradient-to-b from-transparent via-white/70 to-transparent shadow-[0_0_30px_3px_rgb(140_120_255/0.9)]" />}
+      </div>
+
+      <div className="flex flex-wrap items-start justify-between gap-2 p-4 sm:p-5">
+        <p className="flex flex-wrap gap-1.5 text-xs">
+          <span className="rounded-full bg-black/50 px-2.5 py-1 font-semibold text-ink ring-1 ring-white/15 backdrop-blur">Patch {patchName(patch)}</span>
+          <span className="rounded-full bg-black/50 px-2.5 py-1 text-mute ring-1 ring-white/15 backdrop-blur">High elo</span>
+          <LowSample games={data.games} />
+        </p>
+        <nav aria-label="Role" className="flex flex-wrap gap-1 rounded-full bg-black/55 p-1 ring-1 ring-white/15 backdrop-blur">
+          {ROLES.filter((r) => roles.includes(r)).map((r) => (
+            <Link key={r} href={roleHref(r)} scroll={false} aria-current={r === role ? "true" : undefined}
+              className={`rounded-full px-3.5 py-1.5 text-xs font-bold ${r === role ? "btn-grad" : "text-mute hover:text-ink"}`}>
+              {ROLE_NAME[r]}
+            </Link>
+          ))}
+        </nav>
+      </div>
+
+      <div className={`grid items-end gap-3 px-4 pb-5 pt-8 sm:px-6 sm:pt-14 ${foe ? "grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)]" : ""}`}>
+        <div className="min-w-0">
+          <p className="cap text-[10px] font-bold text-label">You · {ROLE_NAME[role]}</p>
+          <h2 className={name}>{me.name}</h2>
+          {mate && <p className="mt-2"><Chip c={mate} pre="with" /></p>}
+        </div>
+        {foe && <span aria-label="versus" className="grad-text glow-text self-center font-display text-4xl font-bold italic tracking-tighter sm:text-6xl">VS</span>}
+        {foe && (
+          <div className="min-w-0 text-right">
+            <p className="cap text-[10px] font-bold text-enemy">Lane opponent</p>
+            <p className={name}>{foe.name}</p>
+            {foe2 && <p className="mt-2"><Chip c={foe2} pre="and" /></p>}
+          </div>
+        )}
+      </div>
+
+      <dl className="grid grid-cols-3 divide-x divide-white/10 border-t border-white/10 bg-black/40 backdrop-blur-md">
+        <Stat label="Win rate" value={pct(data.winRate)} tone={data.winRate >= 0.5 ? "text-ally" : "text-enemy"} bar={(data.winRate - 0.4) / 0.2} />
+        <Stat label="High-elo games" value={n(data.games)} />
+        <Stat label="This lane" value={VERDICT_SHORT[style.verdict][0]} tone={VERDICT_SHORT[style.verdict][1]} />
+      </dl>
+    </section>
   );
 }
 
@@ -210,44 +319,25 @@ export function BuildView({
   build: Build;
   style: Playstyle;
 }) {
+  // Your direct lane opponent (same role), and in bot lane the other one beside them.
+  const laners = style.foes.filter((f) => f.where === "lane");
+  const foe = laners.find((f) => f.role === role) ?? laners[0];
+  const foe2 = laners.find((f) => f !== foe);
+  const steps = buildSteps(build, data, (id) => item(id)?.gold ?? 0);
   return (
-    <div className="space-y-4">
-      <div className="card flex flex-wrap items-center gap-x-8 gap-y-4 p-5">
-        <div className="flex items-center gap-4">
-          <span className="btn-grad rounded-[22px] p-[3px]"><Icon kind="champion" id={championId} alt="" size={72} className="block rounded-[19px]" /></span>
-          <div>
-            <h2 className="text-3xl font-black tracking-tight sm:text-4xl">{championName} <span className="grad-text">{ROLE_NAME[role]}</span></h2>
-            <p className="mt-1 flex flex-wrap gap-1.5 text-xs">
-              <span className="rounded-full bg-white/10 px-2.5 py-0.5 font-semibold text-ink">Patch {patchName(patch)}</span>
-              <span className="rounded-full bg-white/5 px-2.5 py-0.5 text-mute">High elo</span>
-              <LowSample games={data.games} />
-            </p>
-          </div>
-        </div>
-        <dl className="flex flex-wrap gap-x-5 gap-y-2 sm:gap-x-8">
-          <Stat label="Win rate" value={pct(data.winRate)} tone={data.winRate >= 0.5 ? "text-ally" : "text-enemy"} />
-          <Stat label="Games" value={n(data.games)} />
-          <Stat label="This lane" value={VERDICT_SHORT[style.verdict][0]} tone={VERDICT_SHORT[style.verdict][1]} />
-        </dl>
-        <nav aria-label="Role" className="flex flex-wrap gap-1 rounded-full bg-black/40 p-1 ring-1 ring-white/10 xl:ml-auto">
-          {ROLES.filter((r) => roles.includes(r)).map((r) => (
-            <Link key={r} href={roleHref(r)} scroll={false} aria-current={r === role ? "true" : undefined}
-              className={`rounded-full px-4 py-1.5 text-xs font-bold ${r === role ? "btn-grad" : "text-mute hover:text-ink"}`}>
-              {ROLE_NAME[r]}
-            </Link>
-          ))}
-        </nav>
-      </div>
+    <div className="space-y-5">
+      <Hero me={{ id: championId, name: championName }} mate={style.mate} foe={foe?.champ} foe2={foe2?.champ}
+        role={role} patch={patch} data={data} style={style} roles={roles} roleHref={roleHref} />
 
-      <div className="grid gap-x-8 gap-y-6 xl:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)]">
-        <div className="min-w-0 space-y-4">
-          <BuildCard build={build} />
-
-          <Matchups style={style} />
+      <div className="grid gap-x-6 gap-y-5 xl:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)]">
+        <div className="min-w-0 space-y-5">
+          <FinalBuild steps={steps} />
+          <FirstBack plans={firstBackPlan(data.firstBack, foe && { name: foe.champ.name, firstBack: foe.firstBack })} />
+          <Steps build={build} steps={steps} />
         </div>
 
-        <div className="space-y-6">
-          <Panel title="Runes">
+        <div className="space-y-5">
+          <Panel title="Runes" n="04">
             <ul className="space-y-4">
               {data.runes.slice(0, 2).map((o, i) => (
                 <li key={i} className="space-y-1.5">
@@ -264,7 +354,7 @@ export function BuildView({
             </ul>
           </Panel>
 
-          <Panel title="Summoner spells">
+          <Panel title="Summoner spells" n="05">
             <ul className="space-y-3">
               {data.spells.slice(0, 2).map((o, i) => (
                 <li key={i} className="flex items-center gap-3">
@@ -274,7 +364,7 @@ export function BuildView({
               ))}
             </ul>
           </Panel>
-          <Panel title="Skill order">
+          <Panel title="Skill order" n="06">
             <ul className="space-y-3">
               {data.skillOrder.slice(0, 2).map((o, i) => (
                 <li key={i} className="space-y-1.5">

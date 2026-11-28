@@ -148,25 +148,24 @@ const BACK = {
 function FirstBack({ plans }: { plans: BackPlan[] }) {
   if (!plans.length) return null;
   return (
-    <section className="card rise p-5" style={{ "--i": 2 } as React.CSSProperties}>
-      <h3 className="hud"><span className="hud-n">02</span>First back <span className="font-sans text-xs font-normal text-mute max-sm:hidden">≈ {minute(plans[0].minute)} · pick the card that matches your lane</span></h3>
-      <ul className="mt-4 grid gap-3 md:grid-cols-3">
+    <section className="card rise px-5 py-4" style={{ "--i": 2 } as React.CSSProperties}>
+      <h3 className="hud"><span className="hud-n">02</span>First back <span className="font-sans text-xs font-normal text-mute max-sm:hidden">≈ {minute(plans[0].minute)} · by kills and deaths so far</span></h3>
+      <ul className="mt-3 grid gap-2.5 md:grid-cols-3">
         {plans.map((p) => {
           const [title, sub, color, tone] = BACK[p.state];
           const gold = p.items.reduce((sum, id) => sum + (item(id)?.gold ?? 0), 0);
           return (
-            <li key={p.state} className="lift rounded-2xl bg-white/[0.04] p-4 ring-1 ring-white/10 transition-colors hover:bg-white/[0.07]"
-              style={{ boxShadow: `inset 0 2px 0 ${color}, 0 18px 40px -26px ${color}` }}>
-              {/* the glow is clipped by its own box, so the item hover cards can leave the tile */}
-              <span aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden rounded-2xl"><span className="absolute -right-10 -top-10 size-28 rounded-full opacity-25 blur-2xl" style={{ background: color }} /></span>
-              <p className={`font-display text-base font-bold ${tone}`}>{title}</p>
-              <p className="text-[11px] text-mute">{sub}</p>
-              <p className="mt-3 flex items-center gap-2">
-                {stack(p.items).map(([id, k]) => <span key={id} className="relative inline-flex"><span className="slot"><ItemIcon id={id} size={40} /></span><Count k={k} /></span>)}
-                <span className="ml-auto text-right leading-none"><span className="block font-display text-2xl font-bold text-gold">{n(gold)}</span><span className="text-[10px] font-semibold uppercase tracking-wider text-gold/70">gold</span></span>
+            <li key={p.state} title={sub} className="lift rounded-2xl bg-white/[0.04] px-3 py-2.5 ring-1 ring-white/10 transition-colors hover:bg-white/[0.07]"
+              style={{ boxShadow: `inset 0 2px 0 ${color}, 0 14px 30px -24px ${color}` }}>
+              <p className="flex items-baseline justify-between gap-2">
+                <span className={`font-display text-sm font-bold ${tone}`}>{title}</span>
+                <span className="text-[10px] text-mute">{pct(p.share, 0)} of {n(p.games)}{p.vs ? ` vs ${p.vs}` : ""}</span>
               </p>
-              <p className="mt-2.5 text-sm font-semibold leading-tight">{stack(p.items).map(([id, k]) => `${k > 1 ? `${k}× ` : ""}${itemName(id)}`).join(" + ")}</p>
-              <p className="mt-1 text-[11px] text-mute">{pct(p.share, 0)} of {n(p.games)} first backs{p.vs ? ` vs ${p.vs}` : ""}</p>
+              <p className="mt-1.5 flex items-center gap-2">
+                {stack(p.items).map(([id, k]) => <span key={id} className="relative inline-flex shrink-0"><ItemIcon id={id} size={30} /><Count k={k} /></span>)}
+                <span className="min-w-0 truncate text-[13px] font-semibold">{stack(p.items).map(([id, k]) => `${k > 1 ? `${k}× ` : ""}${itemName(id)}`).join(" + ")}</span>
+                <Gold g={gold} />
+              </p>
             </li>
           );
         })}

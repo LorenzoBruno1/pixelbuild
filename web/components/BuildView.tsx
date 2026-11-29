@@ -90,12 +90,12 @@ const TREE: Record<number, string> = { 8000: "#d9b86c", 8100: "#f0566a", 8200: "
 const treeColor = (id: number) => TREE[id] ?? "var(--color-label)";
 
 /** A rune tree as a long tinted capsule: its name, then its runes spread along a thin line. */
-function Tree({ id, children, className = "" }: { id: number; children: ReactNode; className?: string }) {
-  const c = treeColor(id);
+function Tree({ id, label, children, className = "" }: { id?: number; /** For a capsule that is not a rune tree (the shards). */ label?: string; children: ReactNode; className?: string }) {
+  const c = id === undefined ? "#9aa0bd" : treeColor(id);
   return (
-    <div className={`flex items-center gap-4 rounded-2xl px-4 py-1.5 ${className}`} style={{ background: `linear-gradient(120deg, color-mix(in oklab, ${c} 20%, transparent), color-mix(in oklab, ${c} 4%, transparent))`, boxShadow: `inset 0 0 0 1px color-mix(in oklab, ${c} 38%, transparent)` }}>
-      <p className="cap shrink-0 text-[10px] font-bold" style={{ color: c }}>{rune(id)?.name}</p>
-      <div className="relative flex min-h-[52px] flex-1 items-center justify-between gap-3">
+    <div className={`flex shrink-0 items-center gap-3 rounded-2xl px-3 py-1.5 ${className}`} style={{ background: `linear-gradient(120deg, color-mix(in oklab, ${c} 20%, transparent), color-mix(in oklab, ${c} 4%, transparent))`, boxShadow: `inset 0 0 0 1px color-mix(in oklab, ${c} 38%, transparent)` }}>
+      {(label ?? id) !== undefined && <p className="cap shrink-0 text-[10px] font-bold" style={{ color: c }}>{label ?? rune(id!)?.name}</p>}
+      <div className="relative flex min-h-[48px] flex-1 items-center justify-between gap-2">
         <span aria-hidden className="absolute inset-x-4 top-1/2 h-px" style={{ background: `color-mix(in oklab, ${c} 55%, transparent)` }} />
         {children}
       </div>
@@ -435,22 +435,22 @@ export function BuildView({
         </h3>
         <div className="flex flex-wrap items-stretch gap-3">
           {data.runes.slice(0, 1).map((o, i) => (
-            <div key={i} className="flex w-full flex-wrap items-stretch gap-3 xl:w-auto xl:min-w-0 xl:flex-1">
-              <Tree id={o.primary} className="min-w-[15rem] flex-[2]">
-                <span className="relative grid size-[50px] shrink-0 place-items-center rounded-full bg-[#1c1b24]" style={{ boxShadow: `0 0 0 2px ${treeColor(o.primary)}, 0 0 22px -2px ${treeColor(o.primary)}` }}><RuneIcon id={o.keystone} size={44} /></span>
-                {o.perks.map((p) => <RuneIcon key={p} id={p} size={30} />)}
+            <div key={i} className="flex w-full flex-wrap items-stretch gap-2.5 xl:w-auto xl:flex-1">
+              <Tree id={o.primary} className="flex-[2]">
+                <span className="relative grid size-[44px] shrink-0 place-items-center rounded-full bg-[#1c1b24]" style={{ boxShadow: `0 0 0 2px ${treeColor(o.primary)}, 0 0 22px -2px ${treeColor(o.primary)}` }}><RuneIcon id={o.keystone} size={38} /></span>
+                {o.perks.map((p) => <RuneIcon key={p} id={p} size={27} />)}
               </Tree>
-              <Tree id={o.secondary} className="min-w-[10rem] flex-1">
-                {o.perks2.map((p) => <RuneIcon key={p} id={p} size={30} />)}
+              <Tree id={o.secondary} className="flex-1">
+                {o.perks2.map((p) => <RuneIcon key={p} id={p} size={27} />)}
               </Tree>
-              <div className="flex items-center gap-1.5" aria-label="Shards">
+              <Tree>
                 {o.shards.map((sh, j) => (
                   <Tip key={j} title={shard(sh)} aside={`${["Offense", "Flex", "Defense"][j]} shard`}>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={`/dd/shard/${sh}.png`} alt={shard(sh)} width={24} height={24} className="size-6 rounded-full bg-black/40 ring-1 ring-white/15" />
+                    <img src={`/dd/shard/${sh}.png`} alt={shard(sh)} width={22} height={22} className="size-[22px] rounded-full bg-[#15161f] ring-1 ring-white/20" />
                   </Tip>
                 ))}
-              </div>
+              </Tree>
             </div>
           ))}
           {data.runes.slice(1, 2).map((o, i) => (

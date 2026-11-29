@@ -117,6 +117,16 @@ const worker = async () => {
   }
 };
 await Promise.all(Array.from({ length: 12 }, worker));
+// Stat shard icons are not in Data Dragon either.
+const SHARDS = { 5001: "healthscaling", 5005: "attackspeed", 5007: "cdrscaling", 5008: "adaptiveforce", 5010: "movementspeed", 5011: "healthplus", 5013: "tenacity" };
+await fs.mkdir(path.join(outImg, "shard"), { recursive: true });
+for (const [id, name] of Object.entries(SHARDS)) {
+  try {
+    await fs.writeFile(path.join(outImg, "shard", `${id}.png`), await get(`https://raw.communitydragon.org/latest/game/assets/perks/statmods/statmods${name}icon.png`, "buf"));
+  } catch (e) {
+    console.warn(String(e.message ?? e));
+  }
+}
 // Rank crests are not in Data Dragon: the client's mini crests (SVG) come from CommunityDragon.
 await fs.mkdir(path.join(outImg, "rank"), { recursive: true });
 for (const t of ["iron", "bronze", "silver", "gold", "platinum", "emerald", "diamond", "master", "grandmaster", "challenger", "unranked"]) {

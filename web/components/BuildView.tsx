@@ -144,7 +144,7 @@ function FinalBuild({ steps }: { steps: Step[] }) {
   return (
     <section className="card rise p-5" style={{ "--i": 1 } as React.CSSProperties}>
       <h3 className="hud"><span className="hud-n">01</span>Final build</h3>
-      <ol className="rail mt-3.5 grid grid-cols-3 gap-y-5 sm:grid-cols-6">
+      <ol className="rail stagger mt-3.5 grid grid-cols-3 gap-y-5 sm:grid-cols-6">
         {steps.filter((x) => x.slot).map((x, i) => (
           <li key={x.item} className="lift flex flex-col items-center gap-1.5 px-1 text-center">
             <span className="font-display text-xs font-bold text-label">≈ {minute(x.at)}</span>
@@ -182,12 +182,12 @@ function FirstBack({ plans }: { plans: BackPlan[] }) {
       <h3 className="hud"><span className="hud-n">05</span>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/dd/ui/recall.png" alt="" width={24} height={24} className="size-6 rounded-lg ring-1 ring-white/20" />First back <span className="font-sans text-xs font-normal text-mute max-sm:hidden">≈ {minute(plans[0].minute)} · by kills and deaths so far</span></h3>
-      <ul className="mt-3 grid gap-2.5 md:grid-cols-3">
+      <ul className="stagger mt-3 grid gap-2.5 md:grid-cols-3">
         {plans.map((p) => {
           const [title, sub, color, tone] = BACK[p.state];
           const gold = p.items.reduce((sum, id) => sum + (item(id)?.gold ?? 0), 0);
           return (
-            <li key={p.state} title={sub} className="lift rounded-2xl bg-white/[0.04] px-3 py-2.5 ring-1 ring-white/10 transition-colors hover:bg-white/[0.07]"
+            <li key={p.state} title={sub} className="lift pop rounded-2xl bg-white/[0.04] px-3 py-2.5 ring-1 ring-white/10 hover:bg-white/[0.08]"
               style={{ boxShadow: `inset 0 2px 0 ${color}, 0 14px 30px -24px ${color}` }}>
               <p className="flex items-center justify-between gap-2">
                 <span className={`inline-flex items-center gap-1.5 font-display text-sm font-bold ${tone}`}>
@@ -228,7 +228,7 @@ function Steps({ build, steps }: { build: Build; steps: Step[] }) {
     <section className="card rise p-5" style={{ "--i": 3 } as React.CSSProperties}>
       <h3 className="hud"><span className="hud-n">06</span>Step by step <span className="font-sans text-xs font-normal text-mute max-sm:hidden">follow the arrows: on each back, buy the next step you can afford</span></h3>
       {/* one grid, read like text: 1 left, 2 right, 3 under 1... */}
-      <ol className="flow mt-4 grid items-center gap-x-7 gap-y-2 md:grid-cols-2">
+      <ol className="flow stagger mt-4 grid items-center gap-x-7 gap-y-2 md:grid-cols-2">
             {rows.map((x, i) => {
               if (!x) return (
                 <li key="start" className={`lift ${line}`}>
@@ -292,7 +292,7 @@ function Stat({ label, value, tone = "text-ink", bar }: { label: string; value: 
     <div className="px-4 py-2 sm:px-6">
       <dt className="cap text-[10px] font-bold text-mute">{label}</dt>
       <dd className={`glow-text font-display text-xl font-bold leading-tight tracking-tight sm:text-2xl ${tone}`}>{value}</dd>
-      {bar !== undefined && <span aria-hidden className="mt-1 block h-1 max-w-28 overflow-hidden rounded-full bg-white/10"><span className="btn-grad block h-full rounded-full" style={{ width: `${Math.round(100 * Math.min(1, Math.max(0.04, bar)))}%` }} /></span>}
+      {bar !== undefined && <span aria-hidden className="mt-1 block h-1 max-w-28 overflow-hidden rounded-full bg-white/10"><span className="btn-grad grow-x block h-full rounded-full" style={{ width: `${Math.round(100 * Math.min(1, Math.max(0.04, bar)))}%` }} /></span>}
     </div>
   );
 }
@@ -474,9 +474,9 @@ export function BuildView({
       {plan.length > 0 && (
         <section className="card rise p-5" style={{ "--i": 2 } as React.CSSProperties}>
           <h3 className="hud"><span className="hud-n">04</span>Lane plan</h3>
-          <ul className="mt-3.5 grid gap-2.5 sm:grid-cols-2 xl:grid-cols-3">
+          <ul className="stagger mt-3.5 grid gap-2.5 sm:grid-cols-2 xl:grid-cols-3">
             {plan.map((t) => (
-              <li key={t.label} className={`rounded-2xl bg-white/[0.04] px-3.5 py-3 ring-1 ring-white/10 ${t.stats ? `sm:col-span-2 ${SPAN[(plan.length - 1) % 3]}` : ""}`} style={{ boxShadow: `inset 0 2px 0 ${TIP[t.kind]}` }}>
+              <li key={t.label} className={`pop rounded-2xl bg-white/[0.04] px-3.5 py-3 ring-1 ring-white/10 hover:bg-white/[0.08] ${t.stats ? `sm:col-span-2 ${SPAN[(plan.length - 1) % 3]}` : ""}`} style={{ boxShadow: `inset 0 2px 0 ${TIP[t.kind]}` }}>
                 <p className="cap flex h-[26px] items-center gap-2 text-[10px] font-bold" style={{ color: TIP[t.kind] }}>
                   {t.champ ? (
                     <Icon kind="champion" id={t.champ} alt="" size={26} className="!rounded-full ring-1 ring-white/20" />

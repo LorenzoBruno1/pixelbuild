@@ -151,7 +151,7 @@ function Lists({ groups }: { groups: Group[] }) {
             <span aria-hidden className={`size-2 rounded-full ${side === "ally" ? "bg-ally shadow-[0_0_10px_var(--color-ally)]" : "bg-enemy shadow-[0_0_10px_var(--color-enemy)]"}`} />{label}
             <span aria-hidden className={`h-px flex-1 bg-gradient-to-r to-transparent ${side === "ally" ? "from-ally/50" : "from-enemy/50"}`} />
           </h2>
-          <ul className="grid min-h-0 auto-rows-[minmax(0,3.75rem)] grid-cols-[minmax(0,1fr)] gap-1.5" style={{ height: `${team.length * 4.125}rem` }}>{team.map((s, i) => <Row key={i} s={s} side={side} />)}</ul>
+          <ul className="stagger grid min-h-0 auto-rows-[minmax(0,3.75rem)] grid-cols-[minmax(0,1fr)] gap-1.5" style={{ height: `${team.length * 4.125}rem` }}>{team.map((s, i) => <Row key={i} s={s} side={side} />)}</ul>
         </section>
       ))}
     </div>

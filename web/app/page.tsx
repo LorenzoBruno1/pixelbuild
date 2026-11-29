@@ -67,9 +67,9 @@ export default function Home() {
       </section>
 
       <section className="mx-auto max-w-[1240px] px-3 pb-16 sm:px-6">
-        <ol className="grid gap-4 md:grid-cols-3">
+        <ol className="stagger grid gap-4 md:grid-cols-3">
           {STEPS.map(([num, title, text]) => (
-            <li key={num} className="card p-5">
+            <li key={num} className="card pop p-5">
               <p className="hud-n font-display font-bold">{num}</p>
               <h2 className="mt-2 font-display text-xl font-bold tracking-tight">{title}</h2>
               <p className="mt-1.5 text-sm leading-relaxed text-mute">{text}</p>
@@ -78,7 +78,7 @@ export default function Home() {
         </ol>
 
         <h2 className="hud mt-12">Most played champions</h2>
-        <ul className="mt-4 grid grid-cols-4 gap-2 sm:grid-cols-6 lg:grid-cols-12">
+        <ul className="stagger mt-4 grid grid-cols-4 gap-2 sm:grid-cols-6 lg:grid-cols-12">
           {byGames.slice(0, 12).map((c) => (
             <li key={c.id}>
               <Link href={`/build/${c.id}`} className="group flex flex-col items-center gap-1.5 rounded-2xl p-2 text-center transition hover:-translate-y-0.5 hover:bg-white/[0.07]">

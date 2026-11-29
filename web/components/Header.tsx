@@ -5,7 +5,7 @@ import { SearchForm } from "./SearchForm";
 /** The mark: three blocks stepping up, a build taking shape, in the brand gradient. */
 export function Mark({ className = "size-7" }: { className?: string }) {
   return (
-    <svg viewBox="0 0 24 24" aria-hidden className={`shrink-0 drop-shadow-[0_0_10px_rgb(110_100_255/0.7)] ${className}`}>
+    <svg viewBox="0 0 24 24" aria-hidden className={`mark shrink-0 drop-shadow-[0_0_10px_rgb(110_100_255/0.7)] ${className}`}>
       <defs><linearGradient id="pb-mark" x1="0" y1="1" x2="1" y2="0"><stop stopColor="#8b5cf6" /><stop offset=".55" stopColor="#3ea6ff" /><stop offset="1" stopColor="#22e3c4" /></linearGradient></defs>
       <g fill="url(#pb-mark)"><rect x="2" y="14" width="6" height="8" rx="1.5" /><rect x="9" y="8" width="6" height="14" rx="1.5" /><rect x="16" y="2" width="6" height="20" rx="1.5" /></g>
     </svg>

@@ -425,10 +425,9 @@ export function BuildView({
               <Tree id={o.secondary} className="min-w-[11rem] flex-1">
                 {o.perks2.map((p) => <RuneIcon key={p} id={p} size={30} />)}
               </Tree>
-              <div className="flex flex-col justify-center gap-1">
-                <span className="cap text-[9px] font-bold text-mute">Shards</span>
-                <span className="flex flex-wrap gap-1">{o.shards.map((sh, j) => (
-                  <span key={j} className="inline-flex items-center gap-1.5 rounded-full bg-white/[0.06] py-0.5 pl-1 pr-2 text-[11px] text-ink/85 ring-1 ring-white/10">
+              <div className="flex flex-col justify-center" aria-label="Shards">
+                <span className="flex flex-col items-start gap-1">{o.shards.map((sh, j) => (
+                  <span key={j} className="inline-flex items-center gap-1.5 rounded-full bg-white/[0.06] py-px pl-0.5 pr-2 text-[11px] leading-[18px] text-ink/85 ring-1 ring-white/10">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={`/dd/shard/${sh}.png`} alt="" width={18} height={18} className="size-[18px] rounded-full bg-black/40" />{shard(sh)}
                   </span>

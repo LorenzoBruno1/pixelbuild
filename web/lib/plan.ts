@@ -243,7 +243,8 @@ export function buildSteps(build: Build, data: Pick<RealRole, "pace" | "bootsAt"
 
 /** Editorial sheet of a champion (data/sheets.json). Ratings are 1 to 5. */
 export type Kit = { kind: string; danger: string; when: string; notes: string[]; jungle?: string; early: number; kill: number; scaling: number };
-export type Tip = { kind: "wave" | "danger" | "team" | "jungle" | "win"; title: string; text: string };
+/** `label`: what the tip is about. `title`: the action, a few words. `text`: one short sentence. `stats`: [value, caption] key numbers. */
+export type Tip = { kind: "wave" | "danger" | "team" | "jungle" | "win"; label: string; title: string; text: string; stats?: [string, string][] };
 type Who = { id: string; name: string };
 
 /**
@@ -283,52 +284,44 @@ export function lanePlan({ me, role, mate, laners, jungler, kit, profiles, range
     const ourPoke = ours.find(poke), ourEngage = ours.find(engage);
     const theirPoke = laners.find(poke), theirEngage = laners.find(engage);
     const early = avg(ours, "early") - avg(laners, "early");
-    if (ourPoke && theirEngage && !(ourEngage && theirPoke)) {
-      tips.push({ kind: "wave", title: "Push the wave", text: `Keep the wave on their side so ${ourPoke.name} can hit ${theirEngage.name} under tower. ${theirEngage.name} cannot engage through a big wave: the minions and your range do the work. Ward the river first, a pushed lane is open to ganks.` });
-    } else if (ourEngage && theirPoke) {
-      tips.push({ kind: "wave", title: "Fight for the push", text: `Do not let ${theirPoke.name} shove you under tower: from there they hit you for free and take plates. Push hard from the first wave, reach level 2 first (${level2}), and ${ourEngage.name} gets an engage window before they can poke.` });
-    } else if (theirEngage) {
-      tips.push({ kind: "wave", title: "Hold the wave near your tower", text: `${theirEngage.name} needs you far from your tower to engage. Let the wave come to you, last-hit, and only step up when their engage is on cooldown.` });
-    } else if (early <= -1) {
-      tips.push({ kind: "wave", title: "Give up the push", text: `Their lane is stronger early. Let them push, farm near your tower, and do not trade until you have your key levels or items.` });
-    } else if (early >= 1) {
-      tips.push({ kind: "wave", title: "Push for level 2", text: `Your lane is stronger early. Push the first waves, reach level 2 first (${level2}) and trade the moment you get it.` });
-    } else {
-      tips.push({ kind: "wave", title: "Match their push", text: `The lane is even early. Keep the wave in the middle: push when they push so you are never stuck under tower, and trade when their main spell is on cooldown.` });
-    }
+    const wave = (title: string, text: string) => tips.push({ kind: "wave", label: "Wave", title, text });
+    if (ourPoke && theirEngage && !(ourEngage && theirPoke)) wave("Push the wave", `${ourPoke.name} pokes ${theirEngage.name} under tower, and ${theirEngage.name} cannot engage through a big wave. Ward the river first.`);
+    else if (ourEngage && theirPoke) wave("Fight for the push", `Do not let ${theirPoke.name} shove you under tower. Hit level 2 first, then ${ourEngage.name} engages.`);
+    else if (theirEngage) wave("Hold the wave near your tower", `${theirEngage.name} needs you far from it to engage. Step up only when the engage is down.`);
+    else if (early <= -1) wave("Give up the push", "They are stronger early. Farm near your tower, no trades before your key items.");
+    else if (early >= 1) wave("Push for level 2", `You are stronger early. Reach level 2 first (${level2}), then trade.`);
+    else wave("Match their push", "Even lane. Never get stuck under tower; trade when their main spell is down.");
     const threat = [...laners].sort((x, y) => (kit(y.id)?.kill ?? 0) - (kit(x.id)?.kill ?? 0))[0];
     const k = kit(threat.id);
-    if (k) tips.push({ kind: "danger", title: `${threat.name}: ${k.danger}`, text: `Dangerous ${k.when}. ${(k.notes[1] ?? "").split(/(?<=\.)\s/)[0]}` });
-    if (partnerLine) tips.push({ kind: "team", title: `With ${mate?.name ?? "your partner"}`, text: partnerLine });
+    if (k) tips.push({ kind: "danger", label: `Danger · ${threat.name}`, title: k.danger, text: `${k.when[0].toUpperCase()}${k.when.slice(1)}. ${(k.notes[1] ?? "").split(/(?<=\.)\s/)[0]}` });
+    // Partner lines read "<what to do>: <how>".
+    const [head, ...rest] = (partnerLine ?? "").split(": ");
+    if (partnerLine) tips.push({ kind: "team", label: `With ${mate?.name ?? "your partner"}`, title: rest.length ? head : "Trade together", text: rest.length ? `${rest.join(": ")[0].toUpperCase()}${rest.join(": ").slice(1)}` : partnerLine });
     const late = avg(ours, "scaling") - avg(laners, "scaling");
-    if (late >= 1) tips.push({ kind: "win", title: "You outscale", text: "A quiet lane is a win for you. Do not force fights early: farm, stay alive, and the game comes to you." });
-    else if (late <= -1) tips.push({ kind: "win", title: "They outscale", text: "You need a lead before the mid game. Look for kills, plates and dragons early: an even lane favours them." });
+    if (late >= 1) tips.push({ kind: "win", label: "Scaling", title: "You outscale", text: "Do not force fights early. Farm and stay alive: the game comes to you." });
+    else if (late <= -1) tips.push({ kind: "win", label: "Scaling", title: "They outscale", text: "Get a lead early: kills, plates, dragons. An even lane favours them." });
   }
   if (jungler) {
     const all = ganks?.(jungler.id);
     // The rune's own numbers when it has 30+ games, else the champion's.
     const g = (jungler.keystone !== undefined && all?.byKeystone?.[jungler.keystone]) || all;
     const rune = jungler.keystone !== undefined ? runeName?.(jungler.keystone) : undefined;
-    const lines: string[] = [];
+    const lane = LANE_OF[role];
+    const stats: [string, string][] = [];
+    let title = "", text = kit(jungler.id)?.jungle?.split(/(?<=[.;])\s/)[0] ?? "";
+    if (g?.firstKill) {
+      title = lane ? `Ward the river by ${clock(Math.max(1.5, g.firstKill - 1))}` : "";
+      stats.push([clock(g.firstKill), "first lane kill"], [pct(g.before4), "kill before 4:00"]);
+      if (lane) stats.push([pct(g.lanes[lane]), "of early kills in your lane"]);
+    }
     if (jungler.id === "Kayn" && jungler.keystone !== undefined && role !== "JUNGLE") {
       const list = (cs: Who[]) => cs.map((c) => c.name).join(" and ");
       const far = ours.filter((c) => ranged(c.id)), close = ours.filter((c) => !ranged(c.id));
-      if (KAYN_BLUE.includes(jungler.keystone)) lines.push(`${rune ?? "This rune"} means Shadow Assassin: he fills his form by hitting ranged champions${far.length ? `, and ${list(far)} ${far.length > 1 ? "are" : "is"} ranged. Expect him in your lane early` : ", so your melee lane is not his first target"}.`);
-      if (jungler.keystone === KAYN_RED) lines.push(`${rune ?? "Conqueror"} means Rhaast: he fills his form by hitting melee champions${close.length ? `, and ${list(close)} ${close.length > 1 ? "are" : "is"} melee. Expect him in your lane early` : ", so your ranged lane is not his first target"}.`);
+      const blue = KAYN_BLUE.includes(jungler.keystone), red = jungler.keystone === KAYN_RED;
+      const prey = blue ? far : close;
+      if (blue || red) text = `${rune ?? "This rune"} means ${blue ? "Shadow Assassin" : "Rhaast"}: he charges his form on ${blue ? "ranged" : "melee"} champions. ${prey.length ? `${list(prey)} ${prey.length > 1 ? "are" : "is"} ${blue ? "ranged" : "melee"}: expect him early.` : "Your lane is not his first target."}`;
     }
-    if (g?.firstKill) {
-      lines.push(`In ${g.games.toLocaleString("en-US")} high-elo games${g !== all && rune ? ` with ${rune}` : ""}, his first kill in a lane comes around ${clock(g.firstKill)}, and before 4:00 in ${pct(g.before4)} of games.`);
-      const lane = LANE_OF[role];
-      if (lane) {
-        // Bot lane holds two of the four laners: half of all early kills there is the norm, a quarter for a solo lane.
-        const share = g.lanes[lane], norm = lane === "BOTTOM" ? 0.5 : 0.25;
-        lines.push(`${pct(share)} of his early kills are in your lane${share >= norm * 1.12 ? ", more than the usual share: you are a favourite target" : share <= norm * 0.88 ? ", less than the usual share: he looks elsewhere first" : ", the usual share"}.`);
-      }
-      if (lane) lines.push(`Have a ward in the river by ${clock(Math.max(1.5, g.firstKill - 1))}${g.before4 >= 0.25 ? "; his earliest gank can come from 2:45, once he is level 3" : ""}.`);
-    }
-    const sheet = kit(jungler.id)?.jungle;
-    if (sheet) lines.push(sheet);
-    if (lines.length) tips.push({ kind: "jungle", title: `Their jungler: ${jungler.name}${rune ? ` · ${rune}` : ""}`, text: lines.join(" ") });
+    if (title || text) tips.push({ kind: "jungle", label: `Jungler · ${jungler.name}${rune ? ` · ${rune}` : ""}`, title: title || "Track their jungler", text, ...(stats.length && { stats }) });
   }
   return tips;
 }

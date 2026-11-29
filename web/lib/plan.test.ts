@@ -178,14 +178,14 @@ test("lane plan: poke into engage pushes, engage into range fights for the push,
       ganks: (id) => (junglers as unknown as Record<string, Ganks>)[id], runeName: (id) => (dd.runes as any)[id]?.name });
   const a = plan("Jinx", "BOTTOM", "Lux", ["Caitlyn", "Leona"], "Viego");
   assert.equal(a[0].title, "Push the wave");
-  assert.match(a[0].text, /Lux can hit Leona under tower/);
+  assert.match(a[0].text, /Lux pokes Leona under tower/);
   assert.deepEqual(a.map((t) => t.kind).filter((k) => k !== "win"), ["wave", "danger", "team", "jungle"]);
   const b = plan("Jinx", "BOTTOM", "Alistar", ["Caitlyn", "Lulu"]);
   assert.equal(b[0].title, "Fight for the push");
   assert.match(b[0].text, /Caitlyn .*Alistar/);
   assert.equal(plan("Jinx", "BOTTOM", "Soraka", ["Ezreal", "Leona"])[0].title, "Hold the wave near your tower");
   assert.deepEqual(plan("Viego", "JUNGLE", undefined, [], "LeeSin").map((t) => t.kind), ["jungle"]);
-  for (const t of [...a, ...b]) assert.ok(t.text.length > 20 && !t.text.includes("undefined"));
+  for (const t of [...a, ...b]) assert.ok(t.title.length <= 34 && t.text.length > 20 && t.text.length <= 150 && !t.text.includes("undefined"), t.text);
 });
 
 test("jungler advice: measured timing, share of early kills in your lane, and Kayn's form read from his rune", () => {
@@ -195,11 +195,11 @@ test("jungler advice: measured timing, share of early kills in your lane, and Ka
     kit: (id) => sheets[id], profiles: P, ranged: (id) => rangedKeys.has(byId[id].key),
     ganks: (id) => (junglers as unknown as Record<string, Ganks>)[id], runeName: (id) => (dd.runes as any)[id]?.name }).find((t) => t.kind === "jungle")!;
   const blue = tip(8128);
-  assert.match(blue.title, /Kayn · Dark Harvest/);
+  assert.match(blue.label, /Kayn · Dark Harvest/);
   assert.match(blue.text, /Shadow Assassin.*Jinx and Lux are ranged/);
-  assert.match(blue.text, /first kill in a lane comes around \d:\d\d/);
-  assert.match(blue.text, /\d+% of his early kills are in your lane/);
-  assert.match(blue.text, /ward in the river by \d:\d\d/);
+  assert.match(blue.title, /^Ward the river by \d:\d\d$/);
+  assert.deepEqual(blue.stats!.map((x) => x[1]), ["first lane kill", "kill before 4:00", "of early kills in your lane"]);
+  assert.match(blue.stats![0][0], /^\d:\d\d$/);
   assert.match(tip(8010, "Leona").text, /Rhaast.*Leona is melee/);
   assert.doesNotMatch(tip().text, /Shadow Assassin|Rhaast/, "no rune, no form guess");
   const g = (junglers as unknown as Record<string, Ganks>).Kayn;

@@ -450,12 +450,20 @@ export function BuildView({
 
       {plan.length > 0 && (
         <section className="card rise p-5" style={{ "--i": 2 } as React.CSSProperties}>
-          <h3 className="hud"><span className="hud-n">04</span>Lane plan <span className="font-sans text-xs font-normal text-mute max-sm:hidden">advice from each champion&apos;s kit and measured timings</span></h3>
-          <ul className="mt-4 grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+          <h3 className="hud"><span className="hud-n">04</span>Lane plan</h3>
+          <ul className="mt-3.5 grid gap-2.5 sm:grid-cols-2 xl:grid-cols-[repeat(auto-fit,minmax(11rem,1fr))]">
             {plan.map((t) => (
-              <li key={t.title} className={`rounded-2xl bg-white/[0.04] px-3.5 py-3 ring-1 ring-white/10 ${t.kind === "jungle" ? "col-span-full" : ""}`} style={{ boxShadow: `inset 0 2px 0 ${TIP[t.kind]}` }}>
-                <p className="font-display text-sm font-bold" style={{ color: TIP[t.kind] }}>{t.title}</p>
-                <p className="mt-1 text-[13px] leading-snug text-ink/85">{t.text}</p>
+              <li key={t.label} className={`rounded-2xl bg-white/[0.04] px-3.5 py-3 ring-1 ring-white/10 ${t.stats ? "sm:col-span-2" : ""}`} style={{ boxShadow: `inset 0 2px 0 ${TIP[t.kind]}` }}>
+                <p className="cap text-[10px] font-bold" style={{ color: TIP[t.kind] }}>{t.label}</p>
+                <p className="mt-1 font-display text-[17px] font-bold leading-tight">{t.title}</p>
+                {t.stats && (
+                  <dl className="mt-2 flex flex-wrap gap-x-5 gap-y-1">
+                    {t.stats.map(([v, l]) => (
+                      <div key={l}><dd className="font-display text-xl font-bold leading-none" style={{ color: TIP[t.kind] }}>{v}</dd><dt className="mt-0.5 text-[10px] text-mute">{l}</dt></div>
+                    ))}
+                  </dl>
+                )}
+                <p className="mt-1.5 text-xs leading-snug text-mute">{t.text}</p>
               </li>
             ))}
           </ul>

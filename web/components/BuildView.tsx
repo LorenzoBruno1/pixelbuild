@@ -130,7 +130,12 @@ function Note({ id, title, tone, text }: { id?: number; title: string; tone: str
   );
 }
 
-const Gold = ({ g }: { g: number }) => <span className="ml-auto shrink-0 rounded-full bg-gold/10 px-2 py-0.5 font-display text-xs font-bold text-gold ring-1 ring-gold/25">{n(g)}<span className="font-sans font-semibold opacity-70"> g</span></span>;
+const Gold = ({ g }: { g: number }) => (
+  <span className="ml-auto inline-flex shrink-0 items-center gap-1 rounded-full bg-gold/10 py-0.5 pl-1.5 pr-2 font-display text-xs font-bold text-gold ring-1 ring-gold/25">
+    {/* eslint-disable-next-line @next/next/no-img-element */}
+    <img src="/dd/ui/gold.png" alt="gold" width={14} height={14} className="size-3.5 scale-[1.7]" />{n(g)}
+  </span>
+);
 const minute = (t: number) => `${Math.max(1, Math.round(t))} min`;
 const Count = ({ k }: { k: number }) => (k > 1 ? <span aria-hidden className="absolute -bottom-1 -right-1 rounded-md bg-deep px-1 text-[10px] font-bold leading-4 ring-1 ring-white/20">{k}</span> : null);
 
@@ -167,7 +172,9 @@ function FirstBack({ plans }: { plans: BackPlan[] }) {
   if (!plans.length) return null;
   return (
     <section className="card rise px-5 py-4" style={{ "--i": 2 } as React.CSSProperties}>
-      <h3 className="hud"><span className="hud-n">05</span>First back <span className="font-sans text-xs font-normal text-mute max-sm:hidden">≈ {minute(plans[0].minute)} · by kills and deaths so far</span></h3>
+      <h3 className="hud"><span className="hud-n">05</span>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/dd/ui/recall.png" alt="" width={24} height={24} className="size-6 rounded-lg ring-1 ring-white/20" />First back <span className="font-sans text-xs font-normal text-mute max-sm:hidden">≈ {minute(plans[0].minute)} · by kills and deaths so far</span></h3>
       <ul className="mt-3 grid gap-2.5 md:grid-cols-3">
         {plans.map((p) => {
           const [title, sub, color, tone] = BACK[p.state];

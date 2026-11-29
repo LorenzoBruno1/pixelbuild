@@ -127,6 +127,15 @@ for (const [id, name] of Object.entries(SHARDS)) {
     console.warn(String(e.message ?? e));
   }
 }
+// Interface icons: the gold coins (Data Dragon keeps them under an old version) and the Recall spell (CommunityDragon).
+await fs.mkdir(path.join(outImg, "ui"), { recursive: true });
+for (const [file, url] of [["gold.png", `${DD}/cdn/5.5.1/img/ui/gold.png`], ["recall.png", "https://raw.communitydragon.org/latest/game/data/spells/icons2d/icon_spell_summonerspell_recall_01.png"]]) {
+  try {
+    await fs.writeFile(path.join(outImg, "ui", file), await get(url, "buf"));
+  } catch (e) {
+    console.warn(String(e.message ?? e));
+  }
+}
 // Rank crests are not in Data Dragon: the client's mini crests (SVG) come from CommunityDragon.
 await fs.mkdir(path.join(outImg, "rank"), { recursive: true });
 for (const t of ["iron", "bronze", "silver", "gold", "platinum", "emerald", "diamond", "master", "grandmaster", "challenger", "unranked"]) {

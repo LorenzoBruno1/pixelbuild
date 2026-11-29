@@ -205,3 +205,9 @@ test("jungler advice: measured timing, share of early kills in your lane, and Ka
   const g = (junglers as unknown as Record<string, Ganks>).Kayn;
   assert.ok(g.games >= 50 && g.firstKill! > 2 && g.firstKill! < 9 && Math.abs(g.lanes.TOP + g.lanes.MIDDLE + g.lanes.BOTTOM - 1) < 0.02);
 });
+
+test("brand: the games claim never exceeds the data, and is not stale by more than 5,000", async () => {
+  const { GAMES } = await import("./brand.ts");
+  const real = Object.values(kaisa.patches as Record<string, number>).reduce((a, b) => a + b, 0);
+  assert.ok(GAMES <= real && real - GAMES < 5000, `${GAMES} vs ${real}`);
+});

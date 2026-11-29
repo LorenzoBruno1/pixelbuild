@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { Role } from "@/lib/recommend";
+import { PROOF } from "@/lib/brand";
+import { Mark } from "./Header";
 import { Icon } from "./Icon";
 
 const ROLE_NAME: Record<Role, string> = { TOP: "Top", JUNGLE: "Jungle", MIDDLE: "Mid", BOTTOM: "Bot", UTILITY: "Support" };
@@ -79,7 +81,15 @@ export function IntroSkeleton() {
       {row("border-enemy/50")}
       <Seam />
       {row("border-ally/50")}
-      <p role="status" className="cap absolute inset-x-0 top-6 text-center text-sm font-bold text-mute">Finding your game…</p>
+      {/* the wait is the brand's moment: mark, slogan and proof over the empty draft */}
+      <div className="absolute inset-0 grid place-items-center p-4">
+        <div className="card flex max-w-md flex-col items-center gap-3 px-8 py-7 text-center">
+          <Mark className="size-12 motion-safe:animate-pulse" />
+          <p className="font-display text-2xl font-bold leading-tight tracking-tight">The <span className="grad-text">perfect build</span> for every situation</p>
+          <p className="text-xs text-mute">{PROOF}</p>
+          <p role="status" className="cap mt-1 text-[11px] font-bold text-label">Finding your game…</p>
+        </div>
+      </div>
     </div>
   );
 }

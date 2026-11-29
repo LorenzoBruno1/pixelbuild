@@ -33,6 +33,7 @@ export function SearchForm({ variant = "hero", defaultValue = "", defaultRegion 
       <ViewTransition name="riot-id" share="morph" default="none">
       <div className={`flex items-stretch overflow-hidden bg-white/5 ring-1 ring-white/10 backdrop-blur focus-within:ring-2 focus-within:ring-label focus-within:shadow-[0_0_30px_-6px_var(--color-label)] ${hero ? "h-16 rounded-3xl p-2 sm:h-[76px]" : "h-11 rounded-full p-1"}`}>
         <label className="sr-only" htmlFor={`riot-${variant}`}>Riot ID</label>
+        <svg aria-hidden viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" className={`shrink-0 self-center text-mute ${hero ? "ml-3 size-5" : "ml-3 size-4"}`}><circle cx="9" cy="9" r="6" /><path d="m14 14 4 4" /></svg>
         <input
           id={`riot-${variant}`}
           name="riotId"
@@ -44,14 +45,14 @@ export function SearchForm({ variant = "hero", defaultValue = "", defaultRegion 
           placeholder="Name#TAG"
           aria-invalid={!!error}
           aria-describedby={error ? `err-${variant}` : undefined}
-          className={`min-w-0 flex-1 bg-transparent px-4 text-ink placeholder:text-mute/80 focus:outline-none ${hero ? "text-lg sm:text-xl" : "text-sm"}`}
+          className={`min-w-0 flex-1 bg-transparent text-ink placeholder:text-mute/80 focus:outline-none ${hero ? "px-3 text-lg sm:text-xl" : "px-2.5 text-sm"}`}
         />
         <label className="sr-only" htmlFor={`region-${variant}`}>Server</label>
         <select
           id={`region-${variant}`}
           value={region}
           onChange={(e) => setRegion(e.target.value)}
-          className={`cursor-pointer border-l border-white/10 bg-transparent font-semibold text-mute hover:text-ink focus:outline-none ${hero ? "px-3 text-base sm:px-4" : "px-2 text-xs"}`}
+          className={`region cursor-pointer appearance-none self-center rounded-full bg-white/[0.08] font-bold text-ink ring-1 ring-white/10 hover:bg-white/[0.14] focus:outline-none ${hero ? "mr-2 py-2 pl-4 pr-8 text-base" : "mr-1 py-1.5 pl-3 pr-7 text-xs"}`}
         >
           {REGIONS.map(([slug, , , label]) => (
             <option key={slug} value={slug} className="bg-night text-ink">{label}</option>
@@ -60,7 +61,7 @@ export function SearchForm({ variant = "hero", defaultValue = "", defaultRegion 
         <button
           type="submit"
           disabled={busy}
-          className={`btn-grad shrink-0 font-bold disabled:opacity-70 ${hero ? "rounded-2xl px-5 text-lg sm:px-8 sm:text-xl" : "rounded-full px-4 text-sm"}`}
+          className={`btn-grad shrink-0 font-bold disabled:opacity-70 ${hero ? "rounded-2xl px-5 text-lg sm:px-8 sm:text-xl" : "rounded-full px-5 text-sm"}`}
         >
           {busy ? "Loading" : hero ? "Lock in" : "Go"}
         </button>

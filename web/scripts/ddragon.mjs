@@ -131,7 +131,8 @@ for (const [id, name] of Object.entries(SHARDS)) {
 await fs.mkdir(path.join(outImg, "ui"), { recursive: true });
 for (const [file, url] of [["gold.png", `${DD}/cdn/5.5.1/img/ui/gold.png`], ["recall.png", "https://raw.communitydragon.org/latest/game/data/spells/icons2d/icon_spell_summonerspell_recall_01.png"]]) {
   try {
-    await fs.writeFile(path.join(outImg, "ui", file), await get(url, "buf"));
+    // The coins sit off-centre in a padded square: trim to the artwork so the icon centres in its pill.
+    await sharp(await get(url, "buf")).trim().toFile(path.join(outImg, "ui", file));
   } catch (e) {
     console.warn(String(e.message ?? e));
   }

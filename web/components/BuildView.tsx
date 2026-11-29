@@ -131,9 +131,9 @@ function Note({ id, title, tone, text }: { id?: number; title: string; tone: str
 }
 
 const Gold = ({ g }: { g: number }) => (
-  <span className="ml-auto inline-flex shrink-0 items-center gap-1 rounded-full bg-gold/10 py-0.5 pl-1.5 pr-2 font-display text-xs font-bold text-gold ring-1 ring-gold/25">
+  <span className="ml-auto inline-flex shrink-0 items-center gap-1.5 rounded-full bg-gold/10 py-0.5 pl-2 pr-2 font-display text-xs font-bold text-gold ring-1 ring-gold/25">
     {/* eslint-disable-next-line @next/next/no-img-element */}
-    <img src="/dd/ui/gold.png" alt="gold" width={14} height={14} className="size-3.5 scale-[1.7]" />{n(g)}
+    <img src="/dd/ui/gold.png" alt="gold" width={16} height={12} className="h-3 w-auto" />{n(g)}
   </span>
 );
 const minute = (t: number) => `${Math.max(1, Math.round(t))} min`;

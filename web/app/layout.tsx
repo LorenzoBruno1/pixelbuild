@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
+import Link from "next/link";
 import "./globals.css";
 import { PROOF, SLOGAN } from "@/lib/brand";
 import { Mark } from "@/components/Header";
@@ -28,6 +29,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <span className="font-display text-sm font-bold text-ink">pixelbuild.gg</span>
             <span>{SLOGAN}</span>
             <span className="text-mute/70">· {PROOF}</span>
+            <span className="flex gap-4 sm:ml-auto">
+              <Link href="/privacy" className="hover:text-ink">Privacy</Link>
+              <Link href="/terms" className="hover:text-ink">Terms</Link>
+            </span>
           </p>
           <p className="mx-auto max-w-[1240px] px-3 sm:px-6">
             pixelbuild.gg isn&apos;t endorsed by Riot Games and doesn&apos;t reflect the views or opinions of Riot Games or

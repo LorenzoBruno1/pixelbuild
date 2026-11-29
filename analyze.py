@@ -365,8 +365,9 @@ def main():
                 itemRates={str(i): round(b, 3) for i, b in sorted(base[(c, role)].items(), key=lambda kv: -kv[1]) if b * (n + 1) >= 2.5},  # bought at least twice: rare counter-items stay candidates
                 vs={str(e): {"games": a, "winRate": ratio(w, a), "note": f"vs {champs[e]['name'] if e in champs else e}: {round(100 * w / a)}% win rate over {a} high-elo games",
                              "byLaneState": matchup_state([g for g in rows if g["lane"] == e]),
-                             # per matchup: only states with 5+ first backs whose top pick was bought 3+ times
-                             "firstBack": {st: v for st, v in first_back([g for g in rows if g["lane"] == e], 5).items() if v["picks"][0]["games"] >= 3}}
+                             # per matchup: only a clear pick (5+ times, 30%+ of first backs), the one the site shows; the rest only weighed the bundle down
+                             "firstBack": {st: dict(v, picks=v["picks"][:1]) for st, v in first_back([g for g in rows if g["lane"] == e], 5).items()
+                                           if v["picks"][0]["games"] >= 5 and v["picks"][0]["share"] >= 0.3}}
                     for e, (a, w) in sorted(vs.items(), key=lambda x: -x[1][0]) if a >= 5},
                 gameState=game_state(rows, champs),
                 firstBack=first_back(rows),

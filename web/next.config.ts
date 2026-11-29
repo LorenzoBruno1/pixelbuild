@@ -5,6 +5,8 @@ import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
 const nextConfig: NextConfig = {
   images: { unoptimized: true },
   poweredByHeader: false,
+  // The dev disk cache kept serving an old globals.css after edits and restarts: off.
+  experimental: { turbopackFileSystemCacheForDev: false },
   turbopack: {
     rules: {
       "*.css": { loaders: ["@tailwindcss/turbopack"], as: "*.css" },

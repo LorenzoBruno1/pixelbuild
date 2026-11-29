@@ -107,11 +107,12 @@ function Wrap({ s, className, children }: { s: Slot; className: string; children
 
 function Row({ s, side }: { s: Slot; side: "ally" | "enemy" }) {
   return (
-    <li>
-      <Wrap s={s} className={`flex items-center gap-3 rounded-2xl px-2.5 py-2 transition-colors ${s.me ? "tint-gold" : `tint-${side}`}`}>
+    <li className="prow min-h-0 min-w-0">
+      {/* rows share the panel's height: on a short screen they get thinner and the portrait follows */}
+      <Wrap s={s} className={`flex h-full min-h-0 items-center gap-3 rounded-2xl px-2.5 py-1 transition-colors ${s.me ? "tint-gold" : `tint-${side}`}`}>
         {s.champ ? (
-          <span className="relative shrink-0">
-            <Icon kind="champion" id={s.champ.id} alt="" size={44} className="rounded-[14px] ring-1 ring-white/20" />
+          <span className="relative aspect-square h-full max-h-11 min-h-7 shrink-0">
+            <Icon kind="champion" id={s.champ.id} alt="" size={44} className="h-full w-full rounded-[14px] ring-1 ring-white/20" />
             {s.role && (
               <span className="absolute -bottom-1 -right-1.5 grid size-5 place-items-center rounded-full bg-[#10111d] ring-1 ring-white/25">
                 <RoleIcon role={s.role} className={`size-3 ${s.me ? "text-gold" : "text-ink"}`} />
@@ -122,19 +123,19 @@ function Row({ s, side }: { s: Slot; side: "ally" | "enemy" }) {
           <span className="size-11 shrink-0 rounded-[14px] border border-dashed border-mute/50" />
         )}
         <div className="min-w-0 flex-1 leading-tight">
-          <p className={`truncate font-display text-[15px] font-bold ${s.champ ? (s.me ? "text-gold" : "text-ink") : "text-mute"}`}>{s.champ?.name ?? s.hrefLabel ?? "Empty"}</p>
+          <p className={`prow-name truncate font-display font-bold ${s.champ ? (s.me ? "text-gold" : "text-ink") : "text-mute"}`}>{s.champ?.name ?? s.hrefLabel ?? "Empty"}</p>
           {/* the name gets the full line; the Riot ID gives way to the rank */}
           {(s.riotId !== undefined || s.rank) && (
-            <p className="mt-1 flex items-center justify-between gap-2 text-[11px]">
+            <p className="prow-sub flex items-center justify-between gap-2">
               <span className="min-w-0 truncate text-mute">{s.riotId}</span>
               {s.rank && <span className="shrink-0">{s.rank}</span>}
             </p>
           )}
         </div>
         {(s.spells || s.keystone) && (
-          <div className="flex shrink-0 flex-col items-center gap-1 rounded-xl bg-black/30 p-1 ring-1 ring-white/10">
-            <span className="flex gap-0.5">{s.spells?.map((sp) => <Icon key={sp.id} kind="spell" id={sp.id} alt={sp.name} size={17} className="rounded-[5px]" />)}</span>
-            {s.keystone && <Icon kind="rune" id={s.keystone.id} alt={s.keystone.name} size={17} className="rounded-full" />}
+          <div className="flex shrink-0 items-center gap-0.5 rounded-lg bg-black/30 p-0.5 ring-1 ring-white/10">
+            {s.keystone && <Icon kind="rune" id={s.keystone.id} alt={s.keystone.name} size={16} className="rounded-full" />}
+            {s.spells?.map((sp) => <Icon key={sp.id} kind="spell" id={sp.id} alt={sp.name} size={16} className="rounded-[5px]" />)}
           </div>
         )}
       </Wrap>
@@ -146,14 +147,14 @@ type Group = [team: Slot[], label: string, text: string, border: string, side: "
 
 function Lists({ groups }: { groups: Group[] }) {
   return (
-    <div className="card space-y-4 p-3">
+    <div className="card flex min-h-0 flex-1 flex-col gap-3 p-3">
       {groups.map(([team, label, text, , side]) => (
-        <section key={label}>
-          <h2 className={`mb-2.5 flex items-center gap-2 font-display text-sm font-bold ${text}`}>
+        <section key={label} className="flex min-h-0 flex-col" style={{ flex: `${team.length} 1 0%` }}>
+          <h2 className={`mb-2 flex shrink-0 items-center gap-2 font-display text-sm font-bold ${text}`}>
             <span aria-hidden className={`size-2 rounded-full ${side === "ally" ? "bg-ally shadow-[0_0_10px_var(--color-ally)]" : "bg-enemy shadow-[0_0_10px_var(--color-enemy)]"}`} />{label}
             <span aria-hidden className={`h-px flex-1 bg-gradient-to-r to-transparent ${side === "ally" ? "from-ally/50" : "from-enemy/50"}`} />
           </h2>
-          <ul className="space-y-1.5">{team.map((s, i) => <Row key={i} s={s} side={side} />)}</ul>
+          <ul className="grid min-h-0 flex-1 auto-rows-[minmax(0,3.75rem)] grid-cols-[minmax(0,1fr)] gap-1.5">{team.map((s, i) => <Row key={i} s={s} side={side} />)}</ul>
         </section>
       ))}
     </div>
@@ -168,8 +169,8 @@ export function Teams({ allies, enemies, allyLabel = "Your team", enemyLabel = "
   ];
   const detailed = [...allies, ...enemies].some((s) => s.riotId !== undefined);
   return (
-    <div>
-      <div className="hidden lg:block"><Lists groups={groups} /></div>
+    <div className="lg:flex lg:min-h-0 lg:flex-1 lg:flex-col">
+      <div className="hidden lg:flex lg:min-h-0 lg:flex-1 lg:flex-col"><Lists groups={groups} /></div>
       <div className="space-y-2 lg:hidden">
         {groups.map(([team, label, text, border]) => (
           <section key={label}>

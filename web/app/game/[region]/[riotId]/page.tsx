@@ -192,14 +192,14 @@ export default async function GamePage({ params, searchParams }: Props) {
       {/* The face-off plays once on arrival, not again when the role is corrected. */}
       {!roleParam && <Intro allies={allySlots} enemies={enemySlots} />}
 
-      <aside className="space-y-4 lg:sticky lg:top-[4.5rem] lg:self-start">
-        <p className="text-xs text-mute">
+      <aside className="flex flex-col gap-3 lg:sticky lg:top-[5.25rem] lg:h-[calc(100dvh-6.25rem)] lg:self-start">
+        <p className="shrink-0 text-xs text-mute">
           {reg.label} · {QUEUES[game.gameQueueConfigId] ?? game.gameMode} · {game.gameStartTime > 0 ? `${minutes} min in` : "loading screen"}
           {classic && " · roles are guessed"}
         </p>
         <Teams allies={allySlots} enemies={enemySlots} />
         {game.bannedChampions.some((b) => b.championId > 0) && (
-          <div className="flex flex-wrap items-center gap-1 text-xs text-mute">
+          <div className="flex shrink-0 flex-wrap items-center gap-1 text-xs text-mute">
             <span className="cap mr-1">Bans</span>
             {game.bannedChampions.map((b) => {
               const c = championByKey(b.championId);

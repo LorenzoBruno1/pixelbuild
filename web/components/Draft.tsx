@@ -168,7 +168,7 @@ export function Teams({ allies, enemies, allyLabel = "Your team", enemyLabel = "
   return (
     <div className="lg:flex lg:min-h-0 lg:flex-col">
       <div className="hidden lg:flex lg:min-h-0 lg:flex-col"><Lists groups={groups} /></div>
-      <div className="space-y-2 lg:hidden">
+      <div className="grid gap-x-4 gap-y-2 sm:grid-cols-2 lg:hidden">
         {groups.map(([team, label, text, border]) => (
           <section key={label}>
             <h2 className={`cap mb-1 text-[11px] font-bold ${text}`}>{label}</h2>
@@ -189,7 +189,7 @@ export function Teams({ allies, enemies, allyLabel = "Your team", enemyLabel = "
           </section>
         ))}
         {detailed && (
-          <details className="group">
+          <details className="group sm:col-span-2">
             <summary className="card cap flex cursor-pointer list-none items-center justify-between px-3 py-2 text-xs font-bold text-mute">
               Players, ranks and spells <span aria-hidden className="transition-transform group-open:rotate-180">▾</span>
             </summary>

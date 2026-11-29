@@ -11,10 +11,10 @@ const pct = (x: number, d = 1) => `${(x * 100).toFixed(d)}%`;
 const n = (x: number) => x.toLocaleString("en-US");
 const itemName = (id: number) => item(id)?.name ?? `Item ${id}`;
 
-export function ItemIcon({ id, size = 32, className = "" }: { id: number; size?: number; className?: string }) {
+export function ItemIcon({ id, size = 32, className = "", end }: { id: number; size?: number; className?: string; /** Open the hover card leftward (icons near the right edge). */ end?: boolean }) {
   const it = item(id);
   return (
-    <Tip title={itemName(id)} aside={it && (it.gold > 0 ? `${n(it.gold)} gold` : "Free")}
+    <Tip end={end} title={itemName(id)} aside={it && (it.gold > 0 ? `${n(it.gold)} gold` : "Free")}
       card={<>
         {it?.stats.length ? <span className="mt-2 block text-mute">{it.stats.map((s) => <span key={s} className="block">{s}</span>)}</span> : null}
         {it?.effects.map((e, i) => (
@@ -149,7 +149,7 @@ function FinalBuild({ steps }: { steps: Step[] }) {
           <li key={x.item} className="lift flex flex-col items-center gap-1.5 px-1 text-center">
             <span className="font-display text-xs font-bold text-label">≈ {minute(x.at)}</span>
             <span className="relative">
-              <span className={`slot ${x.slot!.adapted ? "!bg-gold shadow-[0_0_26px_-4px_var(--color-gold)]" : ""}`}><ItemIcon id={x.item} size={54} /></span>
+              <span className={`slot ${x.slot!.adapted ? "!bg-gold shadow-[0_0_26px_-4px_var(--color-gold)]" : ""}`}><ItemIcon id={x.item} size={54} end={i >= 4} /></span>
               <span aria-hidden className="btn-grad absolute -left-2 -top-2 grid size-[22px] place-items-center rounded-full font-display text-[11px] font-bold">{i + 1}</span>
             </span>
             <span className="text-xs font-semibold leading-tight">{itemName(x.item)}</span>
@@ -228,7 +228,7 @@ function Steps({ build, steps }: { build: Build; steps: Step[] }) {
     <section className="card rise p-5" style={{ "--i": 3 } as React.CSSProperties}>
       <h3 className="hud"><span className="hud-n">06</span>Step by step <span className="font-sans text-xs font-normal text-mute max-sm:hidden">follow the arrows: on each back, buy the next step you can afford</span></h3>
       {/* one grid, read like text: 1 left, 2 right, 3 under 1... */}
-      <ol className="flow stagger mt-4 grid items-center gap-x-7 gap-y-2 md:grid-cols-2">
+      <ol className="flow stagger mt-4 grid grid-cols-[minmax(0,1fr)] items-center gap-x-7 gap-y-2 md:grid-cols-2">
             {rows.map((x, i) => {
               if (!x) return (
                 <li key="start" className={`lift ${line}`}>
@@ -242,7 +242,7 @@ function Steps({ build, steps }: { build: Build; steps: Step[] }) {
               return (
                 <li key={`${x.item}-${i}`} className={`lift ${line} ${s ? "fin" : "hover:bg-white/[0.05]"}`}>
                   <span className="node">{i + 1}</span>
-                  <ItemIcon id={x.item} size={s ? 34 : 26} className={s?.adapted ? "ring-2 ring-gold" : ""} />
+                  <ItemIcon id={x.item} size={s ? 34 : 26} end={i % 2 === 1} className={s?.adapted ? "ring-2 ring-gold" : ""} />
                   <span className="min-w-0 flex-1 leading-tight">
                     <span className="flex items-center gap-2">
                       <span className="min-w-0">
@@ -324,7 +324,7 @@ function Hero({ me, mate, foe, foe2, role, patch, data, style, roles, roleHref }
         <nav aria-label="Role" className="flex flex-wrap gap-1 rounded-full bg-black/55 p-1 ring-1 ring-white/15 backdrop-blur">
           {ROLES.filter((r) => roles.includes(r)).map((r) => (
             <Link key={r} href={roleHref(r)} scroll={false} aria-current={r === role ? "true" : undefined}
-              className={`rounded-full px-3.5 py-1.5 text-xs font-bold ${r === role ? "btn-grad" : "text-mute hover:text-ink"}`}>
+              className={`inline-flex items-center rounded-full px-3.5 py-1.5 text-xs font-bold ${r === role ? "btn-grad" : "text-mute hover:text-ink"}`}>
               {ROLE_NAME[r]}
             </Link>
           ))}

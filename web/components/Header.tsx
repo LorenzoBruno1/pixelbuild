@@ -15,7 +15,7 @@ export function Mark({ className = "size-7" }: { className?: string }) {
 /** Mark and wordmark. `tagline`: the slogan under the name (wide screens only, so the header stays one row on phones). */
 export function Logo({ className = "", tagline = false }: { className?: string; tagline?: boolean }) {
   return (
-    <Link href="/" className={`flex shrink-0 items-center gap-2.5 text-ink ${className}`} aria-label={`pixelbuild.gg: ${SLOGAN}`}>
+    <Link href="/" className={`flex min-h-10 shrink-0 items-center gap-2.5 text-ink ${className}`} aria-label={`pixelbuild.gg: ${SLOGAN}`}>
       <Mark />
       <span className="leading-none">
         <span className={`font-display text-xl font-bold tracking-tight ${tagline ? "hidden sm:block" : "block"}`}>pixel<span className="grad-text">build</span><span className="text-mute">.gg</span></span>

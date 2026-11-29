@@ -443,11 +443,11 @@ export function BuildView({
               <Tree id={o.secondary} className="min-w-[10rem] flex-1">
                 {o.perks2.map((p) => <RuneIcon key={p} id={p} size={30} />)}
               </Tree>
-              <div className="flex flex-col justify-center gap-1" aria-label="Shards">
+              <div className="flex items-center gap-1.5" aria-label="Shards">
                 {o.shards.map((sh, j) => (
                   <Tip key={j} title={shard(sh)} aside={`${["Offense", "Flex", "Defense"][j]} shard`}>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={`/dd/shard/${sh}.png`} alt={shard(sh)} width={18} height={18} className="size-[18px] rounded-full bg-black/40 ring-1 ring-white/15" />
+                    <img src={`/dd/shard/${sh}.png`} alt={shard(sh)} width={24} height={24} className="size-6 rounded-full bg-black/40 ring-1 ring-white/15" />
                   </Tip>
                 ))}
               </div>

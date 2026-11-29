@@ -459,7 +459,7 @@ export function BuildView({
             </div>
           ))}
           {data.runes.slice(1, 2).map((o, i) => (
-            <div key={i} className="flex items-center gap-2.5 rounded-2xl bg-white/[0.03] px-3 py-2 ring-1 ring-white/10">
+            <div key={i} className="flex items-center gap-2.5 rounded-2xl bg-white/[0.03] px-3 py-2 ring-1 ring-white/10 max-xl:w-full">
               <span className="cap text-[9px] font-bold text-mute">or</span>
               <RuneIcon id={o.keystone} size={30} />
               <span className="leading-tight">

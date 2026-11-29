@@ -428,7 +428,7 @@ export function BuildView({
           {data.runes.slice(0, 1).map((o, i) => (
             <div key={i} className="flex w-full flex-wrap items-stretch gap-3 xl:w-auto xl:min-w-0 xl:flex-1">
               <Tree id={o.primary} className="min-w-[15rem] flex-[2]">
-                <span className="rounded-full p-[3px]" style={{ boxShadow: `0 0 0 2px ${treeColor(o.primary)}, 0 0 22px -2px ${treeColor(o.primary)}` }}><RuneIcon id={o.keystone} size={44} /></span>
+                <span className="grid size-[50px] shrink-0 place-items-center rounded-full" style={{ boxShadow: `0 0 0 2px ${treeColor(o.primary)}, 0 0 22px -2px ${treeColor(o.primary)}` }}><RuneIcon id={o.keystone} size={44} /></span>
                 {o.perks.map((p) => <RuneIcon key={p} id={p} size={30} />)}
               </Tree>
               <Tree id={o.secondary} className="min-w-[10rem] flex-1">

@@ -244,7 +244,7 @@ export function buildSteps(build: Build, data: Pick<RealRole, "pace" | "bootsAt"
 /** Editorial sheet of a champion (data/sheets.json). Ratings are 1 to 5. */
 export type Kit = { kind: string; danger: string; when: string; notes: string[]; jungle?: string; early: number; kill: number; scaling: number };
 /** `label`: what the tip is about. `title`: the action, a few words. `text`: one short sentence. `stats`: [value, caption] key numbers. */
-export type Tip = { kind: "wave" | "danger" | "team" | "jungle" | "win"; label: string; title: string; text: string; stats?: [string, string][] };
+export type Tip = { kind: "wave" | "danger" | "team" | "jungle" | "win"; label: string; title: string; text: string; stats?: [string, string][]; /** Champion the tip is about (Data Dragon id): shown as its portrait. */ champ?: string };
 type Who = { id: string; name: string };
 
 /**
@@ -293,10 +293,10 @@ export function lanePlan({ me, role, mate, laners, jungler, kit, profiles, range
     else wave("Match their push", "Even lane. Never get stuck under tower; trade when their main spell is down.");
     const threat = [...laners].sort((x, y) => (kit(y.id)?.kill ?? 0) - (kit(x.id)?.kill ?? 0))[0];
     const k = kit(threat.id);
-    if (k) tips.push({ kind: "danger", label: `Danger · ${threat.name}`, title: k.danger, text: `${k.when[0].toUpperCase()}${k.when.slice(1)}. ${(k.notes[1] ?? "").split(/(?<=\.)\s/)[0]}` });
+    if (k) tips.push({ kind: "danger", champ: threat.id, label: `Danger · ${threat.name}`, title: k.danger, text: `${k.when[0].toUpperCase()}${k.when.slice(1)}. ${(k.notes[1] ?? "").split(/(?<=\.)\s/)[0]}` });
     // Partner lines read "<what to do>: <how>".
     const [head, ...rest] = (partnerLine ?? "").split(": ");
-    if (partnerLine) tips.push({ kind: "team", label: `With ${mate?.name ?? "your partner"}`, title: rest.length ? head : "Trade together", text: rest.length ? `${rest.join(": ")[0].toUpperCase()}${rest.join(": ").slice(1)}` : partnerLine });
+    if (partnerLine) tips.push({ kind: "team", champ: mate?.id, label: `With ${mate?.name ?? "your partner"}`, title: rest.length ? head : "Trade together", text: rest.length ? `${rest.join(": ")[0].toUpperCase()}${rest.join(": ").slice(1)}` : partnerLine });
     const late = avg(ours, "scaling") - avg(laners, "scaling");
     if (late >= 1) tips.push({ kind: "win", label: "Scaling", title: "You outscale", text: "Do not force fights early. Farm and stay alive: the game comes to you." });
     else if (late <= -1) tips.push({ kind: "win", label: "Scaling", title: "They outscale", text: "Get a lead early: kills, plates, dragons. An even lane favours them." });
@@ -321,7 +321,7 @@ export function lanePlan({ me, role, mate, laners, jungler, kit, profiles, range
       const prey = blue ? far : close;
       if (blue || red) text = `${rune ?? "This rune"} means ${blue ? "Shadow Assassin" : "Rhaast"}: he charges his form on ${blue ? "ranged" : "melee"} champions. ${prey.length ? `${list(prey)} ${prey.length > 1 ? "are" : "is"} ${blue ? "ranged" : "melee"}: expect him early.` : "Your lane is not his first target."}`;
     }
-    if (title || text) tips.push({ kind: "jungle", label: `Jungler · ${jungler.name}${rune ? ` · ${rune}` : ""}`, title: title || "Track their jungler", text, ...(stats.length && { stats }) });
+    if (title || text) tips.push({ kind: "jungle", champ: jungler.id, label: `Jungler · ${jungler.name}${rune ? ` · ${rune}` : ""}`, title: title || "Track their jungler", text, ...(stats.length && { stats }) });
   }
   return tips;
 }

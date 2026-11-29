@@ -268,6 +268,11 @@ function Steps({ build, steps }: { build: Build; steps: Step[] }) {
 
 /** The jungler card fills what is left of the last row of three. */
 const SPAN = ["xl:col-span-3", "xl:col-span-2", "xl:col-span-1"];
+/** Marks for tips that are not about one champion: a wave, a rising curve. */
+const TIP_MARK: Partial<Record<keyof typeof TIP, ReactNode>> = {
+  wave: <path d="M2 8c2.5-3 5-3 7.5 0s5 3 7.5 0 3.5-2.5 5-2M2 15c2.5-3 5-3 7.5 0s5 3 7.5 0 3.5-2.5 5-2" />,
+  win: <path d="M3 17l6-6 4 4 8-8M15 7h6v6" />,
+};
 const TIP = { wave: "var(--color-label)", danger: "var(--color-enemy)", team: "var(--color-ally)", jungle: "var(--color-gold)", win: "#a78bfa" } as const;
 
 const VERDICT_SHORT = {
@@ -472,7 +477,14 @@ export function BuildView({
           <ul className="mt-3.5 grid gap-2.5 sm:grid-cols-2 xl:grid-cols-3">
             {plan.map((t) => (
               <li key={t.label} className={`rounded-2xl bg-white/[0.04] px-3.5 py-3 ring-1 ring-white/10 ${t.stats ? `sm:col-span-2 ${SPAN[(plan.length - 1) % 3]}` : ""}`} style={{ boxShadow: `inset 0 2px 0 ${TIP[t.kind]}` }}>
-                <p className="cap text-[10px] font-bold" style={{ color: TIP[t.kind] }}>{t.label}</p>
+                <p className="cap flex h-[26px] items-center gap-2 text-[10px] font-bold" style={{ color: TIP[t.kind] }}>
+                  {t.champ ? (
+                    <Icon kind="champion" id={t.champ} alt="" size={26} className="!rounded-full ring-1 ring-white/20" />
+                  ) : (
+                    <svg aria-hidden viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="size-[22px] drop-shadow-[0_0_6px_currentColor]">{TIP_MARK[t.kind]}</svg>
+                  )}
+                  {t.label}
+                </p>
                 <p className="mt-1 font-display text-base font-bold leading-tight">{t.title}</p>
                 {t.stats && (
                   <dl className="mt-2 flex flex-wrap gap-x-4 gap-y-1">

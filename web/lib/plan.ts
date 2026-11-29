@@ -312,7 +312,7 @@ export function lanePlan({ me, role, mate, laners, jungler, kit, profiles, range
     if (g?.firstKill) {
       title = lane ? `Ward the river by ${clock(Math.max(1.5, g.firstKill - 1))}` : "";
       stats.push([clock(g.firstKill), "first lane kill"], [pct(g.before4), "kill before 4:00"]);
-      if (lane) stats.push([pct(g.lanes[lane]), "of early kills in your lane"]);
+      if (lane) stats.push([pct(g.lanes[lane]), "of his kills in your lane"]);
     }
     if (jungler.id === "Kayn" && jungler.keystone !== undefined && role !== "JUNGLE") {
       const list = (cs: Who[]) => cs.map((c) => c.name).join(" and ");

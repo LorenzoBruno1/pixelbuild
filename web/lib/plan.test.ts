@@ -198,7 +198,7 @@ test("jungler advice: measured timing, share of early kills in your lane, and Ka
   assert.match(blue.label, /Kayn · Dark Harvest/);
   assert.match(blue.text, /Shadow Assassin.*Jinx and Lux are ranged/);
   assert.match(blue.title, /^Ward the river by \d:\d\d$/);
-  assert.deepEqual(blue.stats!.map((x) => x[1]), ["first lane kill", "kill before 4:00", "of early kills in your lane"]);
+  assert.deepEqual(blue.stats!.map((x) => x[1]), ["first lane kill", "kill before 4:00", "of his kills in your lane"]);
   assert.match(blue.stats![0][0], /^\d:\d\d$/);
   assert.match(tip(8010, "Leona").text, /Rhaast.*Leona is melee/);
   assert.doesNotMatch(tip().text, /Shadow Assassin|Rhaast/, "no rune, no form guess");

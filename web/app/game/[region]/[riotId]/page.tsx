@@ -7,6 +7,7 @@ import { BuildView, NoBuildData } from "@/components/BuildView";
 import { ChampionPicker } from "@/components/ChampionPicker";
 import { ButtonLink, StatePanel } from "@/components/StatePanel";
 import { Icon } from "@/components/Icon";
+import { GameClock } from "@/components/GameClock";
 import { parseRiotId, regionInfo } from "@/lib/regions";
 import { RiotError, getAccount, getActiveGame, getSoloRank, hasSummoner, type Participant } from "@/lib/riot";
 import { allChampions, antiHeal, championByKey, compModel, loadBuild, offense, profiles, rolePriors, rune, spell } from "@/lib/dd";
@@ -16,7 +17,7 @@ import { deduceRoles } from "@/lib/roles";
 
 type Props = { params: Promise<{ region: string; riotId: string }>; searchParams: Promise<{ role?: string }> };
 
-const QUEUES: Record<number, string> = { 420: "Ranked Solo/Duo", 440: "Ranked Flex", 400: "Normal Draft", 430: "Normal Blind", 490: "Quickplay", 450: "ARAM", 1700: "Arena", 1900: "URF" };
+const QUEUES: Record<number, string> = { 420: "Solo/Duo", 440: "Flex", 400: "Normal Draft", 430: "Normal Blind", 490: "Quickplay", 450: "ARAM", 1700: "Arena", 1900: "URF" };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { riotId } = await params;
@@ -181,7 +182,6 @@ export default async function GamePage({ params, searchParams }: Props) {
   const rec = build ? recommend(build, roleMap.get(me) ?? null, enemyChamps) : null;
   const data = rec ? (rec.picks.data as RealRole) : null;
   const players = (team: Participant[]) => team.flatMap((p) => { const champ = championByKey(p.championId); return champ ? [{ champ, role: roleMap.get(p), keystone: p.perks?.perkIds?.[0] }] : []; });
-  const minutes = Math.max(0, Math.floor((Date.now() - game.gameStartTime) / 60000));
 
   const allySlots = allies.map((p) => slotOf(p, roleMap.get(p), reg.platform, p === me));
   const enemySlots = enemies.map((p) => slotOf(p, roleMap.get(p), reg.platform, false));
@@ -193,10 +193,15 @@ export default async function GamePage({ params, searchParams }: Props) {
       {!roleParam && <Intro allies={allySlots} enemies={enemySlots} />}
 
       <aside className="flex flex-col gap-3 lg:sticky lg:top-[5.25rem] lg:h-[calc(100dvh-6.25rem)] lg:self-start">
-        <p className="shrink-0 text-xs text-mute">
-          {reg.label} · {QUEUES[game.gameQueueConfigId] ?? game.gameMode} · {game.gameStartTime > 0 ? `${minutes} min in` : "loading screen"}
-          {classic && " · roles are guessed"}
-        </p>
+        <div className="flex shrink-0 flex-wrap items-center gap-1.5 text-[11px]">
+          <span className="inline-flex items-center gap-2 rounded-full bg-enemy/10 py-1 pl-2.5 pr-3 ring-1 ring-enemy/30">
+            <span aria-hidden className="size-2 rounded-full bg-enemy shadow-[0_0_10px_var(--color-enemy)] motion-safe:animate-pulse" />
+            <span className="cap text-[10px] font-bold text-enemy">Live</span>
+            {game.gameStartTime > 0 ? <GameClock start={game.gameStartTime} /> : <span className="font-semibold text-ink">Loading screen</span>}
+          </span>
+          <span className="rounded-full bg-white/[0.06] px-2.5 py-1 text-mute ring-1 ring-white/10">{QUEUES[game.gameQueueConfigId] ?? game.gameMode}</span>
+          {classic && <span className="ml-auto text-mute underline decoration-dotted underline-offset-2" title="Riot does not send roles for a live game: we deduce them from champions and summoner spells. Use the role tabs if yours is wrong.">Roles guessed</span>}
+        </div>
         <Teams allies={allySlots} enemies={enemySlots} />
         {game.bannedChampions.some((b) => b.championId > 0) && (
           <div className="flex shrink-0 flex-wrap items-center gap-1 text-xs text-mute">

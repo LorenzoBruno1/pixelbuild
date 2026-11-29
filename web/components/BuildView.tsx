@@ -161,6 +161,13 @@ function FinalBuild({ steps }: { steps: Step[] }) {
   );
 }
 
+/** Small marks for the three first-back states: a shield (even), crossed swords (kill), a cartoon skull (death). */
+const MARK = {
+  even: <><path d="M12 2.5 20 5.5v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-6z" fill="currentColor" fillOpacity=".25" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" /><path d="M8.5 11.5h7" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" /></>,
+  kill: <g stroke="currentColor" strokeWidth="2.2" strokeLinecap="round"><path d="M4 3.5 15 14.5M12.5 17.5l5-5M17 17l3.5 3.5M20 3.5 9 14.5M6.5 12.5l5 5M7 17l-3.5 3.5" /></g>,
+  death: <><path d="M12 2.5c-5 0-8.5 3.4-8.5 8 0 2.8 1.300 4.900 3.5 6.300V19a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-2.2c2.2-1.4 3.5-3.5 3.5-6.300 0-4.6-3.5-8-8.5-8z" fill="currentColor" /><circle cx="8.6" cy="11" r="2.2" fill="#12131f" /><circle cx="15.4" cy="11" r="2.2" fill="#12131f" /><path d="m12 13.6-1.2 2.2h2.4z" fill="#12131f" /><path d="M10 18.2V21M12 18.2V21M14 18.2V21" stroke="#12131f" strokeWidth="1" /></>,
+} as const;
+
 const BACK = {
   even: ["Even lane", "No kill, no death, or as many of each", "var(--color-label)", "text-label"],
   kill: ["After a kill", "More kills than deaths", "var(--color-ally)", "text-ally"],
@@ -182,8 +189,10 @@ function FirstBack({ plans }: { plans: BackPlan[] }) {
           return (
             <li key={p.state} title={sub} className="lift rounded-2xl bg-white/[0.04] px-3 py-2.5 ring-1 ring-white/10 transition-colors hover:bg-white/[0.07]"
               style={{ boxShadow: `inset 0 2px 0 ${color}, 0 14px 30px -24px ${color}` }}>
-              <p className="flex items-baseline justify-between gap-2">
-                <span className={`font-display text-sm font-bold ${tone}`}>{title}</span>
+              <p className="flex items-center justify-between gap-2">
+                <span className={`inline-flex items-center gap-1.5 font-display text-sm font-bold ${tone}`}>
+                  <svg aria-hidden viewBox="0 0 24 24" fill="none" className="size-[18px] drop-shadow-[0_0_6px_currentColor]">{MARK[p.state]}</svg>{title}
+                </span>
                 <span className="text-[10px] text-mute">{pct(p.share, 0)} of {n(p.games)}{p.vs ? ` vs ${p.vs}` : ""}</span>
               </p>
               <p className="mt-1.5 flex items-center gap-2">

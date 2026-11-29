@@ -137,6 +137,15 @@ for (const [file, url] of [["gold.png", `${DD}/cdn/5.5.1/img/ui/gold.png`], ["re
     console.warn(String(e.message ?? e));
   }
 }
+// Position icons (top, jungle, middle, bottom, utility), named by the API's role keys.
+await fs.mkdir(path.join(outImg, "position"), { recursive: true });
+for (const role of ["TOP", "JUNGLE", "MIDDLE", "BOTTOM", "UTILITY"]) {
+  try {
+    await fs.writeFile(path.join(outImg, "position", `${role}.svg`), await get(`https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/svg/position-${role.toLowerCase()}.svg`, "buf"));
+  } catch (e) {
+    console.warn(String(e.message ?? e));
+  }
+}
 // Rank crests are not in Data Dragon: the client's mini crests (SVG) come from CommunityDragon.
 await fs.mkdir(path.join(outImg, "rank"), { recursive: true });
 for (const t of ["iron", "bronze", "silver", "gold", "platinum", "emerald", "diamond", "master", "grandmaster", "challenger", "unranked"]) {

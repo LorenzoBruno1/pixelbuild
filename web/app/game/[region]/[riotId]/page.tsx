@@ -36,7 +36,7 @@ async function RankLine({ platform, puuid }: { platform: string; puuid: string }
     const r = await getSoloRank(platform, puuid);
     if (!r) {
       return (
-        <span className="inline-flex items-center gap-1.5 text-mute">
+        <span className="grid grid-cols-[1.9em_8.8em] items-center gap-x-1 whitespace-nowrap text-mute">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/dd/rank/unranked.svg" alt="" width={24} height={18} className="h-[18px] w-6 opacity-60" />Unranked
         </span>
@@ -47,12 +47,12 @@ async function RankLine({ platform, puuid }: { platform: string; puuid: string }
     const wr = Math.round((100 * r.wins) / Math.max(1, r.wins + r.losses));
     const label = `${full}${apex ? "" : ` ${r.rank}`}, ${r.leaguePoints} LP, ${wr}% win rate`;
     return (
-      <span className="inline-flex items-center gap-1.5 whitespace-nowrap" title={label}>
+      <span className="grid grid-cols-[1.9em_6.3em_2.5em] items-center gap-x-1 whitespace-nowrap" title={label}>
         <span className="sr-only">{label}</span>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={`/dd/rank/${r.tier.toLowerCase()}.svg`} alt="" width={24} height={18} className="h-[18px] w-6 drop-shadow-[0_0_8px_rgb(255_255_255/0.25)]" />
         <span aria-hidden className="font-display font-bold text-ink">{apex ? "" : `${r.rank} · `}{r.leaguePoints.toLocaleString("en-US")} LP</span>
-        <span aria-hidden className={`font-semibold ${wr >= 55 ? "text-ally" : wr < 50 ? "text-enemy" : "text-mute"}`}>{wr}%</span>
+        <span aria-hidden className={`text-right font-semibold ${wr >= 55 ? "text-ally" : wr < 50 ? "text-enemy" : "text-mute"}`}>{wr}%</span>
       </span>
     );
   } catch {

@@ -4,21 +4,10 @@ import type { Role } from "@/lib/recommend";
 import { Icon } from "./Icon";
 
 const ROLE_NAME: Record<Role, string> = { TOP: "Top", JUNGLE: "Jungle", MIDDLE: "Mid", BOTTOM: "Bot", UTILITY: "Support" };
-// Our own lane marks (Riot's position icons are not in Data Dragon): the map as a square, the lane drawn bold.
-const ROLE_PATH: Record<Role, React.ReactNode> = {
-  TOP: <><path d="M2.5 13.5v-11h11" strokeWidth="3" /><path d="M13.5 6.5v7h-7" strokeWidth="1" opacity=".35" /></>,
-  BOTTOM: <><path d="M13.5 2.5v11h-11" strokeWidth="3" /><path d="M2.5 9.5v-7h7" strokeWidth="1" opacity=".35" /></>,
-  MIDDLE: <><path d="M3 13 13 3" strokeWidth="3" /><path d="M2.5 8.5v-6h6M13.5 7.5v6h-6" strokeWidth="1" opacity=".35" /></>,
-  JUNGLE: <path d="M8 14V8M8 10 4 2.5c2.5 1 4 3 4 5.5 0-2.5 1.5-4.5 4-5.5L8 10" strokeWidth="1.6" fill="currentColor" strokeLinejoin="round" />,
-  UTILITY: <path d="M8 2 13 4v4c0 3-2 5-5 6-3-1-5-3-5-6V4z" strokeWidth="1.4" fill="currentColor" fillOpacity=".3" strokeLinejoin="round" />,
-};
+/** The game's own position icon (public/dd/position, from CommunityDragon). */
 export function RoleIcon({ role, className = "" }: { role: Role; className?: string }) {
-  return (
-    <svg viewBox="0 0 16 16" role="img" aria-label={ROLE_NAME[role]} fill="none" stroke="currentColor" strokeLinecap="square" className={`shrink-0 ${className}`}>
-      <title>{ROLE_NAME[role]}</title>
-      {ROLE_PATH[role]}
-    </svg>
-  );
+  // eslint-disable-next-line @next/next/no-img-element
+  return <img src={`/dd/position/${role}.svg`} alt={ROLE_NAME[role]} title={ROLE_NAME[role]} width={34} height={34} className={`shrink-0 ${className}`} />;
 }
 
 export type Slot = {
@@ -115,7 +104,7 @@ function Row({ s, side }: { s: Slot; side: "ally" | "enemy" }) {
             <Icon kind="champion" id={s.champ.id} alt="" size={44} className="h-full w-full rounded-[14px] ring-1 ring-white/20" />
             {s.role && (
               <span className="absolute -bottom-1 -right-1.5 grid size-5 place-items-center rounded-full bg-[#10111d] ring-1 ring-white/25">
-                <RoleIcon role={s.role} className={`size-3 ${s.me ? "text-gold" : "text-ink"}`} />
+                <RoleIcon role={s.role} className="size-3.5" />
               </span>
             )}
           </span>
@@ -123,14 +112,12 @@ function Row({ s, side }: { s: Slot; side: "ally" | "enemy" }) {
           <span className="size-11 shrink-0 rounded-[14px] border border-dashed border-mute/50" />
         )}
         <div className="min-w-0 flex-1 leading-tight">
-          <p className={`prow-name truncate font-display font-bold ${s.champ ? (s.me ? "text-gold" : "text-ink") : "text-mute"}`}>{s.champ?.name ?? s.hrefLabel ?? "Empty"}</p>
-          {/* the name gets the full line; the Riot ID gives way to the rank */}
-          {(s.riotId !== undefined || s.rank) && (
-            <p className="prow-sub flex items-center justify-between gap-2">
-              <span className="min-w-0 truncate text-mute">{s.riotId}</span>
-              {s.rank && <span className="shrink-0">{s.rank}</span>}
-            </p>
-          )}
+          {/* champion first, the Riot ID takes what is left of the line; ranks sit below in fixed columns so they line up */}
+          <p className="flex items-baseline gap-2">
+            <span className={`prow-name shrink-0 font-display font-bold ${s.champ ? (s.me ? "text-gold" : "text-ink") : "text-mute"}`}>{s.champ?.name ?? s.hrefLabel ?? "Empty"}</span>
+            {s.riotId !== undefined && <span className="prow-sub min-w-0 truncate text-mute" title={s.riotId}>{s.riotId}</span>}
+          </p>
+          {s.rank && <p className="prow-sub pl-1.5">{s.rank}</p>}
         </div>
         {(s.spells || s.keystone) && (
           <div className="flex shrink-0 items-center gap-0.5 rounded-lg bg-black/30 p-0.5 ring-1 ring-white/10">
@@ -147,14 +134,14 @@ type Group = [team: Slot[], label: string, text: string, border: string, side: "
 
 function Lists({ groups }: { groups: Group[] }) {
   return (
-    <div className="card flex min-h-0 flex-1 flex-col gap-3 p-3">
+    <div className="card flex min-h-0 flex-col gap-3 p-3">
       {groups.map(([team, label, text, , side]) => (
-        <section key={label} className="flex min-h-0 flex-col" style={{ flex: `${team.length} 1 0%` }}>
+        <section key={label} className="flex min-h-0 flex-col" style={{ flex: `0 ${team.length} auto` }}>
           <h2 className={`mb-2 flex shrink-0 items-center gap-2 font-display text-sm font-bold ${text}`}>
             <span aria-hidden className={`size-2 rounded-full ${side === "ally" ? "bg-ally shadow-[0_0_10px_var(--color-ally)]" : "bg-enemy shadow-[0_0_10px_var(--color-enemy)]"}`} />{label}
             <span aria-hidden className={`h-px flex-1 bg-gradient-to-r to-transparent ${side === "ally" ? "from-ally/50" : "from-enemy/50"}`} />
           </h2>
-          <ul className="grid min-h-0 flex-1 auto-rows-[minmax(0,3.75rem)] grid-cols-[minmax(0,1fr)] gap-1.5">{team.map((s, i) => <Row key={i} s={s} side={side} />)}</ul>
+          <ul className="grid min-h-0 auto-rows-[minmax(0,3.75rem)] grid-cols-[minmax(0,1fr)] gap-1.5" style={{ height: `${team.length * 4.125}rem` }}>{team.map((s, i) => <Row key={i} s={s} side={side} />)}</ul>
         </section>
       ))}
     </div>
@@ -169,8 +156,8 @@ export function Teams({ allies, enemies, allyLabel = "Your team", enemyLabel = "
   ];
   const detailed = [...allies, ...enemies].some((s) => s.riotId !== undefined);
   return (
-    <div className="lg:flex lg:min-h-0 lg:flex-1 lg:flex-col">
-      <div className="hidden lg:flex lg:min-h-0 lg:flex-1 lg:flex-col"><Lists groups={groups} /></div>
+    <div className="lg:flex lg:min-h-0 lg:flex-col">
+      <div className="hidden lg:flex lg:min-h-0 lg:flex-col"><Lists groups={groups} /></div>
       <div className="space-y-2 lg:hidden">
         {groups.map(([team, label, text, border]) => (
           <section key={label}>

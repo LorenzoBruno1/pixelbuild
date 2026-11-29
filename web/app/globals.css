@@ -86,10 +86,9 @@ a { text-underline-offset: 3px; }
 .slot { display: inline-flex; padding: 3px; border-radius: 18px; background: linear-gradient(140deg, rgb(255 255 255 / 0.5), rgb(255 255 255 / 0.08)) ; box-shadow: 0 10px 26px -10px rgb(0 0 0 / 0.9); transition: box-shadow 180ms; }
 .slot:hover { box-shadow: 0 0 0 1px rgb(255 255 255 / 0.5), 0 14px 34px -8px rgb(110 100 255 / 0.95); }
 .slot img { border-radius: 15px; }
-/* Step arrows: one to the next step on the row, one back down at the end of a row; which shows depends on the column count. */
+/* Step arrows: one to the next step on the row, one back down at the end of a row (two columns from 48rem). */
 .flow .ar, .flow .ad { display: none; }
-@media (min-width: 48rem) and (max-width: 79.99rem) { .flow > li:nth-child(odd) .ar, .flow > li:nth-child(even) .ad { display: block; } }
-@media (min-width: 80rem) { .flow > li:not(:nth-child(3n)) .ar, .flow > li:nth-child(3n) .ad { display: block; } }
+@media (min-width: 48rem) { .flow > li:nth-child(odd) .ar, .flow > li:nth-child(even) .ad { display: block; } }
 .flow > li:last-child .ar, .flow > li:last-child .ad { display: none; }
 /* Steps: numbered nodes; finishing an item is a lit capsule. */
 .node { position: relative; display: grid; place-items: center; width: 1.4rem; height: 1.4rem; flex: none; border-radius: 999px; font-size: 0.68rem; font-weight: 700; color: var(--color-mute); background: #14162a; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.14); }

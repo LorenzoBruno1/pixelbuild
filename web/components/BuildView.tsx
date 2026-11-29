@@ -219,7 +219,7 @@ function Steps({ build, steps }: { build: Build; steps: Step[] }) {
     <section className="card rise p-5" style={{ "--i": 3 } as React.CSSProperties}>
       <h3 className="hud"><span className="hud-n">06</span>Step by step <span className="font-sans text-xs font-normal text-mute max-sm:hidden">follow the arrows: on each back, buy the next step you can afford</span></h3>
       {/* one grid, read like text: 1 left, 2 right, 3 under 1... */}
-      <ol className="flow mt-4 grid items-center gap-x-7 gap-y-2 md:grid-cols-2 xl:grid-cols-3">
+      <ol className="flow mt-4 grid items-center gap-x-7 gap-y-2 md:grid-cols-2">
             {rows.map((x, i) => {
               if (!x) return (
                 <li key="start" className={`lift ${line}`}>
@@ -257,6 +257,8 @@ function Steps({ build, steps }: { build: Build; steps: Step[] }) {
   );
 }
 
+/** The jungler card fills what is left of the last row of three. */
+const SPAN = ["xl:col-span-3", "xl:col-span-2", "xl:col-span-1"];
 const TIP = { wave: "var(--color-label)", danger: "var(--color-enemy)", team: "var(--color-ally)", jungle: "var(--color-gold)", win: "#a78bfa" } as const;
 
 const VERDICT_SHORT = {
@@ -377,11 +379,11 @@ export function BuildView({
         role={role} patch={patch} data={data} style={style} roles={roles} roleHref={roleHref} />
 
       {/* One wide column in horizontal bands: no side column scrolling at its own pace. */}
-      <div className="grid gap-5 xl:grid-cols-[minmax(0,1.9fr)_minmax(0,1fr)]">
+      <div className="grid gap-5 xl:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)]">
         <FinalBuild steps={steps} />
 
         <Panel title="Spells and skills" n="02">
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 gap-3">
             {data.spells.slice(0, 1).map((o, i) => (
               <div key={i} className="min-w-0">
                 <p className="cap mb-2 text-[10px] font-bold text-mute">Summoner spells</p>
@@ -394,13 +396,13 @@ export function BuildView({
               </div>
             ))}
             {data.skillOrder.slice(0, 1).map((o, i) => (
-              <div key={i} className="min-w-0 border-l border-white/10 pl-4">
+              <div key={i} className="min-w-0 border-l border-white/10 pl-3">
                 <p className="cap mb-2 text-[10px] font-bold text-mute">Max order</p>
-                <span className="flex items-center gap-1.5">
+                <span className="flex items-center gap-1">
                   {maxOrder(o.order).map((k, j) => (
-                    <span key={k} className="flex items-center gap-1.5">
+                    <span key={k} className="flex items-center gap-1">
                       {j > 0 && <span aria-hidden className="text-label">›</span>}
-                      <AbilityIcon championId={championId} k={k} />
+                      <AbilityIcon championId={championId} k={k} size={28} />
                     </span>
                   ))}
                 </span>
@@ -425,11 +427,11 @@ export function BuildView({
         <div className="flex flex-wrap items-stretch gap-3">
           {data.runes.slice(0, 1).map((o, i) => (
             <div key={i} className="flex w-full flex-wrap items-stretch gap-3 xl:w-auto xl:min-w-0 xl:flex-1">
-              <Tree id={o.primary} className="min-w-[17rem] flex-[2]">
+              <Tree id={o.primary} className="min-w-[15rem] flex-[2]">
                 <span className="rounded-full p-[3px]" style={{ boxShadow: `0 0 0 2px ${treeColor(o.primary)}, 0 0 22px -2px ${treeColor(o.primary)}` }}><RuneIcon id={o.keystone} size={44} /></span>
                 {o.perks.map((p) => <RuneIcon key={p} id={p} size={30} />)}
               </Tree>
-              <Tree id={o.secondary} className="min-w-[11rem] flex-1">
+              <Tree id={o.secondary} className="min-w-[10rem] flex-1">
                 {o.perks2.map((p) => <RuneIcon key={p} id={p} size={30} />)}
               </Tree>
               <div className="flex flex-col justify-center" aria-label="Shards">
@@ -458,9 +460,9 @@ export function BuildView({
       {plan.length > 0 && (
         <section className="card rise p-5" style={{ "--i": 2 } as React.CSSProperties}>
           <h3 className="hud"><span className="hud-n">04</span>Lane plan</h3>
-          <ul className="mt-3.5 grid gap-2.5 sm:grid-cols-2 xl:flex">
+          <ul className="mt-3.5 grid gap-2.5 sm:grid-cols-2 xl:grid-cols-3">
             {plan.map((t) => (
-              <li key={t.label} className={`rounded-2xl bg-white/[0.04] px-3.5 py-3 ring-1 ring-white/10 xl:min-w-0 ${t.stats ? "sm:col-span-2 xl:flex-[1.75]" : "xl:flex-1"}`} style={{ boxShadow: `inset 0 2px 0 ${TIP[t.kind]}` }}>
+              <li key={t.label} className={`rounded-2xl bg-white/[0.04] px-3.5 py-3 ring-1 ring-white/10 ${t.stats ? `sm:col-span-2 ${SPAN[(plan.length - 1) % 3]}` : ""}`} style={{ boxShadow: `inset 0 2px 0 ${TIP[t.kind]}` }}>
                 <p className="cap text-[10px] font-bold" style={{ color: TIP[t.kind] }}>{t.label}</p>
                 <p className="mt-1 font-display text-base font-bold leading-tight">{t.title}</p>
                 {t.stats && (

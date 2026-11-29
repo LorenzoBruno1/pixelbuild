@@ -20,8 +20,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className={`${inter.variable} ${grotesk.variable} antialiased`}>
       <body className="min-h-dvh flex flex-col">
         <div className="flex-1">{children}</div>
-        <footer className="border-t border-line px-5 py-8 text-xs leading-relaxed text-mute sm:px-8">
-          <p className="max-w-3xl">
+        <footer className="border-t border-white/10 py-8 text-xs leading-relaxed text-mute">
+          <p className="mx-auto max-w-[1240px] px-3 sm:px-6">
             pixelbuild.gg isn&apos;t endorsed by Riot Games and doesn&apos;t reflect the views or opinions of Riot Games or
             anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated
             properties are trademarks or registered trademarks of Riot Games, Inc.

@@ -35,9 +35,9 @@ async function RankLine({ platform, puuid }: { platform: string; puuid: string }
     const r = await getSoloRank(platform, puuid);
     if (!r) {
       return (
-        <span className="inline-flex items-center gap-2 text-mute">
+        <span className="inline-flex items-center gap-1.5 text-mute">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/dd/rank/unranked.svg" alt="" width={26} height={20} className="h-5 w-[26px] opacity-60" />Unranked
+          <img src="/dd/rank/unranked.svg" alt="" width={24} height={18} className="h-[18px] w-6 opacity-60" />Unranked
         </span>
       );
     }
@@ -46,14 +46,12 @@ async function RankLine({ platform, puuid }: { platform: string; puuid: string }
     const wr = Math.round((100 * r.wins) / Math.max(1, r.wins + r.losses));
     const label = `${full}${apex ? "" : ` ${r.rank}`}, ${r.leaguePoints} LP, ${wr}% win rate`;
     return (
-      <span className="inline-flex items-center gap-2 whitespace-nowrap" title={label}>
+      <span className="inline-flex items-center gap-1.5 whitespace-nowrap" title={label}>
         <span className="sr-only">{label}</span>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={`/dd/rank/${r.tier.toLowerCase()}.svg`} alt="" width={30} height={23} className="h-[23px] w-[30px] drop-shadow-[0_0_8px_rgb(255_255_255/0.25)]" />
-        <span aria-hidden className="text-left leading-tight">
-          <span className="block font-display text-xs font-bold text-ink">{apex ? "" : `${r.rank} · `}{r.leaguePoints.toLocaleString("en-US")} LP</span>
-          <span className={`block text-[11px] font-semibold ${wr >= 55 ? "text-ally" : wr < 50 ? "text-enemy" : "text-mute"}`}>{wr}% WR</span>
-        </span>
+        <img src={`/dd/rank/${r.tier.toLowerCase()}.svg`} alt="" width={24} height={18} className="h-[18px] w-6 drop-shadow-[0_0_8px_rgb(255_255_255/0.25)]" />
+        <span aria-hidden className="font-display font-bold text-ink">{apex ? "" : `${r.rank} · `}{r.leaguePoints.toLocaleString("en-US")} LP</span>
+        <span aria-hidden className={`font-semibold ${wr >= 55 ? "text-ally" : wr < 50 ? "text-enemy" : "text-mute"}`}>{wr}%</span>
       </span>
     );
   } catch {
@@ -189,7 +187,7 @@ export default async function GamePage({ params, searchParams }: Props) {
   const enemySlots = enemies.map((p) => slotOf(p, roleMap.get(p), reg.platform, false));
 
   return shell(
-    <main className="mx-auto grid max-w-[1600px] gap-x-8 gap-y-4 px-3 pb-12 pt-4 sm:px-6 lg:grid-cols-[340px_minmax(0,1fr)]">
+    <main className="mx-auto grid max-w-[1240px] gap-x-6 gap-y-4 px-3 pb-12 pt-5 sm:px-6 lg:grid-cols-[300px_minmax(0,1fr)]">
       <h1 className="sr-only">{account.gameName}#{account.tagLine} live game</h1>
       {/* The face-off plays once on arrival, not again when the role is corrected. */}
       {!roleParam && <Intro allies={allySlots} enemies={enemySlots} />}

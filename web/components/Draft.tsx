@@ -122,12 +122,15 @@ function Row({ s, side }: { s: Slot; side: "ally" | "enemy" }) {
           <span className="size-11 shrink-0 rounded-[14px] border border-dashed border-mute/50" />
         )}
         <div className="min-w-0 flex-1 leading-tight">
-          <p className="flex items-center gap-1.5">
-            <span className={`truncate font-display text-[15px] font-bold ${s.champ ? (s.me ? "text-gold" : "text-ink") : "text-mute"}`}>{s.champ?.name ?? s.hrefLabel ?? "Empty"}</span>
-          </p>
-          {s.riotId !== undefined && <p className="mt-0.5 truncate text-xs text-mute">{s.riotId}</p>}
+          <p className={`truncate font-display text-[15px] font-bold ${s.champ ? (s.me ? "text-gold" : "text-ink") : "text-mute"}`}>{s.champ?.name ?? s.hrefLabel ?? "Empty"}</p>
+          {/* the name gets the full line; the Riot ID gives way to the rank */}
+          {(s.riotId !== undefined || s.rank) && (
+            <p className="mt-1 flex items-center justify-between gap-2 text-[11px]">
+              <span className="min-w-0 truncate text-mute">{s.riotId}</span>
+              {s.rank && <span className="shrink-0">{s.rank}</span>}
+            </p>
+          )}
         </div>
-        {s.rank && <div className="shrink-0 text-[11px]">{s.rank}</div>}
         {(s.spells || s.keystone) && (
           <div className="flex shrink-0 flex-col items-center gap-1 rounded-xl bg-black/30 p-1 ring-1 ring-white/10">
             <span className="flex gap-0.5">{s.spells?.map((sp) => <Icon key={sp.id} kind="spell" id={sp.id} alt={sp.name} size={17} className="rounded-[5px]" />)}</span>

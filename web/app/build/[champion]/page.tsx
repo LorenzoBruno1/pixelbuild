@@ -61,7 +61,7 @@ export default async function BuildPage({ params, searchParams }: Props) {
   return (
     <>
       <Header />
-      <main className="mx-auto grid max-w-[1600px] gap-x-8 gap-y-4 px-3 pb-12 pt-4 sm:px-6 lg:grid-cols-[340px_minmax(0,1fr)]">
+      <main className="mx-auto grid max-w-[1240px] gap-x-6 gap-y-4 px-3 pb-12 pt-5 sm:px-6 lg:grid-cols-[300px_minmax(0,1fr)]">
         <aside className="space-y-4 lg:sticky lg:top-[4.5rem] lg:self-start">
           <Teams allies={allies} enemies={enemySlots} allyLabel="You"
             enemyLabel={enemies.length ? `Opponents · ${enemies.length}/5 · click to remove` : "Opponents · 0/5"} />

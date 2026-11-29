@@ -24,9 +24,9 @@ export default function Home() {
       <section className="relative isolate flex min-h-[100svh] flex-col overflow-hidden">
         <div aria-hidden className="absolute inset-0 -z-10">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          {left && <img src={`/dd/splash/${left.id}.webp`} alt="" className="hero-l absolute inset-y-0 left-0 h-full w-[42%] object-cover object-[60%_20%]  opacity-55" />}
+          {left && <img src={`/dd/splash/${left.id}.webp`} alt="" className="hero-l home-l absolute inset-y-0 left-0 h-full w-[42%] object-cover object-[60%_20%]  opacity-55" />}
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          {right && <img src={`/dd/splash/${right.id}.webp`} alt="" className="hero-r absolute inset-y-0 right-0 h-full w-[42%] object-cover object-[40%_20%]  opacity-55" />}
+          {right && <img src={`/dd/splash/${right.id}.webp`} alt="" className="hero-r home-r absolute inset-y-0 right-0 h-full w-[42%] object-cover object-[40%_20%]  opacity-55" />}
           <div className="absolute inset-0 bg-gradient-to-b from-deep/30 via-deep/60 to-deep" />
           <div className="absolute inset-0 bg-[radial-gradient(42%_50%_at_50%_45%,var(--color-deep)_25%,transparent)]" />
         </div>

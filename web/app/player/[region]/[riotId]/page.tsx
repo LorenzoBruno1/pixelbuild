@@ -38,24 +38,32 @@ const loadLines = cache(async (cluster: string, puuid: string, queue?: number) =
   return { lines, failed };
 });
 
+/** Flat panel: this page is a dense data table, so no glow and small corners. */
+const PANEL = "rounded-lg bg-[#10121d] ring-1 ring-white/[0.08]";
+const HEAD = "cap text-[11px] font-bold tracking-wider text-label";
+const TIER: Record<string, string> = {
+  IRON: "#8d8a88", BRONZE: "#c08457", SILVER: "#a9bacb", GOLD: "#e6b94f", PLATINUM: "#4fc8bd", EMERALD: "#3ed083",
+  DIAMOND: "#86b1ff", MASTER: "#cf8bff", GRANDMASTER: "#ff7a7a", CHALLENGER: "#6ee7ff",
+};
+
 function Busy({ what }: { what: string }) {
-  return <p className="card p-5 text-sm text-mute">Riot&apos;s servers are busy: {what} could not be loaded. Reload the page in a few seconds.</p>;
+  return <p className={`${PANEL} p-4 text-sm text-mute`}>Riot&apos;s servers are busy: {what} could not be loaded. Reload the page in a few seconds.</p>;
 }
 
 function RankCard({ title, r }: { title: string; r?: Rank }) {
   const wr = r ? pct(r.wins, r.wins + r.losses) : 0;
   return (
-    <section className="card p-4">
-      <h2 className="cap text-[11px] font-bold text-label">{title}</h2>
-      <div className="mt-3 flex items-center gap-3">
+    <section className={`${PANEL} p-4`}>
+      <h2 className={HEAD}>{title}</h2>
+      <div className="mt-3 flex items-center justify-between gap-3">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={`/dd/rank/${r ? r.tier.toLowerCase() : "unranked"}.svg`} alt="" width={52} height={40} className={`h-10 w-[52px] ${r ? "drop-shadow-[0_0_14px_rgb(255_255_255/0.3)]" : "opacity-50"}`} />
+        <img src={`/dd/rank/${r ? r.tier.toLowerCase() : "unranked"}.svg`} alt="" width={56} height={43} className={`h-[43px] w-14 ${r ? "" : "opacity-40"}`} />
         {r ? (
-          <div className="min-w-0 flex-1">
-            <p className="font-display text-lg font-bold leading-tight">{r.tier[0] + r.tier.slice(1).toLowerCase()}{APEX.has(r.tier) ? "" : ` ${r.rank}`} <span className="grad-text">{r.leaguePoints.toLocaleString("en-US")} LP</span></p>
-            <p className="text-sm text-mute">{r.wins}W {r.losses}L <span className={`font-semibold ${wrTone(wr)}`}>{wr}%</span></p>
+          <div className="text-right">
+            <p className="cap text-[17px] font-extrabold leading-tight tracking-normal" style={{ color: TIER[r.tier] }}>{r.tier}{APEX.has(r.tier) ? "" : ` ${r.rank}`} {r.leaguePoints.toLocaleString("en-US")} LP</p>
+            <p className="mt-0.5 text-xs tabular-nums text-mute">{r.wins}W - {r.losses}L <span className={wrTone(wr)}>({wr}%)</span></p>
           </div>
-        ) : <p className="text-mute">Unranked</p>}
+        ) : <p className="text-sm font-semibold text-mute">Unranked</p>}
       </div>
     </section>
   );
@@ -67,22 +75,22 @@ async function Champions({ cluster, puuid, queue }: { cluster: string; puuid: st
   const { champs } = summarize(lines);
   if (!champs.length) return null;
   return (
-    <section className="card p-4">
-      <h2 className="cap text-[11px] font-bold text-label">Champions, last {lines.length} games</h2>
-      <ul className="mt-2 divide-y divide-white/[0.06]">
+    <section className={`${PANEL} p-4`}>
+      <h2 className={HEAD}>Champion performance</h2>
+      <ul className="mt-2">
         {champs.slice(0, 7).map((c) => {
           const ch = championByKey(c.championId), wr = pct(c.wins, c.games);
           return ch && (
             <li key={c.championId}>
-              <Link href={`/build/${ch.id}`} className="flex items-center gap-3 rounded-lg py-2 hover:bg-white/[0.04]">
-                <Icon kind="champion" id={ch.id} alt="" size={36} className="rounded-lg" />
+              <Link href={`/build/${ch.id}`} className="-mx-2 flex items-center gap-3 rounded-md px-2 py-1.5 hover:bg-white/[0.05]">
+                <Icon kind="champion" id={ch.id} alt="" size={36} className="rounded-md" />
                 <span className="min-w-0 flex-1">
-                  <span className="block truncate font-semibold">{ch.name}</span>
-                  <span className="block text-xs text-mute">{kda(c).toFixed(1)} KDA · {(c.cs / c.minutes).toFixed(1)} CS/m</span>
+                  <span className="block truncate text-sm font-bold">{ch.name}</span>
+                  <span className="block text-[11px] tabular-nums text-mute">{kda(c).toFixed(1)} KDA · {(c.cs / c.minutes).toFixed(1)} CS/m</span>
                 </span>
-                <span className="text-right">
-                  <span className={`block font-display font-bold ${wrTone(wr)}`}>{wr}%</span>
-                  <span className="block text-xs text-mute">{c.wins}W {c.games - c.wins}L</span>
+                <span className="text-right tabular-nums">
+                  <span className={`block text-sm font-bold ${wrTone(wr)}`}>{wr}% <span className="text-[10px]">WR</span></span>
+                  <span className="block text-[11px] text-mute">{c.wins}W - {c.games - c.wins}L</span>
                 </span>
               </Link>
             </li>
@@ -94,15 +102,16 @@ async function Champions({ cluster, puuid, queue }: { cluster: string; puuid: st
 }
 
 function Items({ me }: { me: MatchPlayer }) {
-  const ids = [me.item0, me.item1, me.item2, me.item3, me.item4, me.item5, me.item6];
+  const box = (id: number, i: number, round = false) => {
+    const it = id ? item(id) : undefined;
+    return it
+      ? <Icon key={i} kind="item" id={id} alt={it.name} size={24} className={round ? "rounded-full" : "rounded"} />
+      : <span key={i} aria-hidden className={`size-6 bg-black/30 ring-1 ring-inset ring-white/[0.06] ${round ? "rounded-full" : "rounded"}`} />;
+  };
   return (
-    <span className="flex gap-1">
-      {ids.map((id, i) => {
-        const it = id ? item(id) : undefined;
-        return it
-          ? <Icon key={i} kind="item" id={id} alt={it.name} size={26} className={i === 6 ? "ml-1 rounded-full" : "rounded-md"} />
-          : <span key={i} aria-hidden className={`size-[26px] bg-white/[0.05] ${i === 6 ? "ml-1 rounded-full" : "rounded-md"}`} />;
-      })}
+    <span className="flex shrink-0 items-center gap-1.5">
+      <span className="grid grid-cols-3 gap-0.5">{[me.item0, me.item1, me.item2, me.item3, me.item4, me.item5].map((id, i) => box(id, i))}</span>
+      {box(me.item6, 6, true)}
     </span>
   );
 }
@@ -113,9 +122,9 @@ function Team({ players, me, region }: { players: MatchPlayer[]; me: string; reg
       {players.map((p, i) => {
         const ch = championByKey(p.championId);
         const who = p.riotIdGameName && p.riotIdTagline ? `${p.riotIdGameName}#${p.riotIdTagline}` : "";
-        const img = ch ? <Icon kind="champion" id={ch.id} alt={`${ch.name}${who ? `, ${who}` : ""}`} size={20} className={`rounded ${p.puuid === me ? "ring-2 ring-gold" : ""}`} /> : <span className="size-5" />;
+        const img = ch ? <Icon kind="champion" id={ch.id} alt={`${ch.name}${who ? `, ${who}` : ""}`} size={20} className={`rounded-sm ${p.puuid === me ? "ring-2 ring-gold" : "opacity-80"}`} /> : <span className="size-5" />;
         return who && p.puuid !== me
-          ? <Link key={i} href={`/player/${region}/${riotIdSlug(p.riotIdGameName!, p.riotIdTagline!)}`} className="hover:brightness-125">{img}</Link>
+          ? <Link key={i} href={`/player/${region}/${riotIdSlug(p.riotIdGameName!, p.riotIdTagline!)}`} className="hover:brightness-150">{img}</Link>
           : <span key={i}>{img}</span>;
       })}
     </span>
@@ -127,38 +136,37 @@ function Row({ l, now, region, puuid }: { l: Line; now: number; region: string; 
   const ch = championByKey(me.championId), foe = l.foe && championByKey(l.foe.championId);
   const keystone = me.perks?.styles[0]?.selections[0]?.perk, second = me.perks?.styles[1]?.style;
   const ratio = kda({ k: me.kills, d: me.deaths, a: me.assists });
-  const tone = l.remake ? "bg-white/[0.04]" : l.win ? "tint-ally" : "tint-enemy";
+  const tone = l.remake ? "bg-[#161824] shadow-[inset_3px_0_0_#5b6079]" : l.win ? "bg-[#152242] shadow-[inset_3px_0_0_var(--color-ally)]" : "bg-[#2b1826] shadow-[inset_3px_0_0_var(--color-enemy)]";
+  const small = (node: React.ReactNode, key: string | number) => <span key={key} className="size-[22px]">{node}</span>;
   return (
-    <li className={`lift flex flex-wrap items-center gap-x-5 gap-y-2 rounded-2xl py-2.5 pl-4 pr-3 ring-1 ring-white/[0.06] transition-[filter] hover:brightness-110 ${tone}`}>
-      <div className="w-24 shrink-0 text-xs leading-snug">
-        <p className={`font-display text-sm font-bold ${l.remake ? "text-mute" : l.win ? "text-ally" : "text-enemy"}`}>{l.remake ? "Remake" : l.win ? "Victory" : "Defeat"}</p>
-        <p className="font-semibold text-ink">{QUEUES[l.queue] ?? "Other"} <span className="font-normal text-mute">{Math.floor(l.minutes)}:{String(Math.floor((l.minutes % 1) * 60)).padStart(2, "0")}</span></p>
-        <p className="text-mute">{ago(l.end, now)}</p>
+    <li className={`lift flex flex-wrap items-center gap-x-4 gap-y-2 rounded-md py-2 pl-4 pr-3 ring-1 ring-white/[0.07] hover:ring-white/20 lg:flex-nowrap lg:justify-between ${tone}`}>
+      <div className="w-[6.5rem] shrink-0 text-xs leading-[1.35]">
+        <p className="tabular-nums"><span className="font-bold text-ink">{Math.floor(l.minutes)}:{String(Math.floor((l.minutes % 1) * 60)).padStart(2, "0")}</span> <span className="text-[11px] text-mute">{ago(l.end, now)}</span></p>
+        <p className="font-bold text-ink">{QUEUES[l.queue] ?? "Other"}</p>
+        <p className={`mt-0.5 inline-block rounded px-1.5 text-[11px] font-bold ${l.remake ? "bg-white/10 text-mute" : l.win ? "bg-ally/20 text-ally" : "bg-enemy/20 text-enemy"}`}>{l.remake ? "Remake" : l.win ? "Victory" : "Defeat"}</p>
       </div>
-      <div className="flex shrink-0 items-center gap-1.5">
-        {ch && <Icon kind="champion" id={ch.id} alt={ch.name} size={48} className="rounded-xl" />}
-        <span className="grid grid-cols-2 gap-1">
-          {[me.summoner1Id, me.summoner2Id].map((s) => { const sp = spell(s); return sp ? <Icon key={s} kind="spell" id={sp.id} alt={sp.name} size={22} className="rounded-md" /> : <span key={s} className="size-[22px]" />; })}
-          {keystone ? <Icon kind="rune" id={keystone} alt={rune(keystone)?.name ?? "Keystone"} size={22} className="rounded-full bg-black/40" /> : <span className="size-[22px]" />}
-          {second ? <Icon kind="rune" id={second} alt={rune(second)?.name ?? "Secondary tree"} size={22} className="rounded-full bg-black/40 p-0.5" /> : <span className="size-[22px]" />}
+      <div className="flex shrink-0 items-center gap-1">
+        {ch && <Icon kind="champion" id={ch.id} alt={ch.name} size={48} className="rounded-md" />}
+        <span className="grid grid-cols-2 gap-0.5">
+          {[me.summoner1Id, me.summoner2Id].map((s) => { const sp = spell(s); return small(sp && <Icon kind="spell" id={sp.id} alt={sp.name} size={22} className="rounded" />, s); })}
+          {small(keystone && <Icon kind="rune" id={keystone} alt={rune(keystone)?.name ?? "Keystone"} size={22} className="rounded-full bg-black/50" />, "k")}
+          {small(second && <Icon kind="rune" id={second} alt={rune(second)?.name ?? "Secondary tree"} size={22} className="rounded-full bg-black/50 p-[3px]" />, "s")}
         </span>
-        {foe && (
-          <span className="ml-1 flex items-center gap-1 text-[10px] font-bold text-mute max-sm:hidden">
-            VS<Icon kind="champion" id={foe.id} alt={`against ${foe.name}`} size={26} className="rounded-full" />
-          </span>
-        )}
       </div>
-      <div className="w-24 shrink-0">
-        <p className="font-display text-lg font-bold leading-tight">{me.kills}<span className="text-mute"> / </span><span className="text-enemy">{me.deaths}</span><span className="text-mute"> / </span>{me.assists}</p>
-        <p className={`text-xs font-semibold ${kdaTone(ratio)}`}>{me.deaths ? `${ratio.toFixed(1)} KDA` : "Perfect KDA"}</p>
+      <div className="w-[6.5rem] shrink-0 text-center">
+        <p className="text-[17px] font-extrabold leading-tight tabular-nums">{me.kills}<span className="font-normal text-mute/60"> / </span><span className="text-enemy">{me.deaths}</span><span className="font-normal text-mute/60"> / </span>{me.assists}</p>
+        <p className={`text-[11px] font-bold tabular-nums ${kdaTone(ratio)}`}>{me.deaths ? `${ratio.toFixed(1)} KDA` : "Perfect KDA"}</p>
       </div>
-      <div className="w-20 shrink-0 text-xs leading-snug text-mute">
-        <p><span className="font-semibold text-ink">{(l.cs / Math.max(1, l.minutes)).toFixed(1)}</span> CS/m</p>
-        <p><span className="font-semibold text-ink">{Math.round(l.kp * 100)}%</span> KP</p>
-        <p><span className="font-semibold text-ink">{me.visionScore}</span> vision</p>
+      <div className="w-[4.5rem] shrink-0 text-[11px] leading-[1.4] tabular-nums text-mute">
+        <p>{(l.cs / Math.max(1, l.minutes)).toFixed(1)} CS/m</p>
+        <p>{Math.round(l.kp * 100)}% KP</p>
+        <p>{me.visionScore} vision</p>
       </div>
       <Items me={me} />
-      <div className="ml-auto flex flex-col gap-0.5 max-lg:hidden">
+      <div className="flex w-14 shrink-0 items-center justify-center gap-1 max-sm:hidden">
+        {foe && (<><span className="text-[9px] font-extrabold text-mute">VS</span><Icon kind="champion" id={foe.id} alt={`against ${foe.name}`} size={34} className="rounded-md" /></>)}
+      </div>
+      <div className="flex shrink-0 flex-col gap-0.5 max-lg:hidden">
         <Team players={l.teams[0]} me={puuid} region={region} />
         <Team players={l.teams[1]} me={puuid} region={region} />
       </div>
@@ -166,58 +174,73 @@ function Row({ l, now, region, puuid }: { l: Line; now: number; region: string; 
   );
 }
 
+function Stat({ label, children }: { label: string; children: React.ReactNode }) {
+  return <div className="text-center"><p className="cap text-[10px] font-bold text-mute">{label}</p>{children}</div>;
+}
+
 async function History({ cluster, puuid, queue, region }: { cluster: string; puuid: string; queue?: number; region: string }) {
   let lines, failed;
   try { ({ lines, failed } = await loadLines(cluster, puuid, queue)); } catch { return <Busy what="the match history" />; }
-  if (!lines.length) return failed ? <Busy what="the match history" /> : <p className="card p-5 text-mute">No recent games in this queue.</p>;
+  if (!lines.length) return failed ? <Busy what="the match history" /> : <p className={`${PANEL} p-4 text-sm text-mute`}>No recent games in this queue.</p>;
   const now = Date.now();
   const { all, champs } = summarize(lines);
-  const wr = pct(all.wins, all.games);
+  const wr = pct(all.wins, all.games), n = Math.max(1, all.games);
+  const played = lines.filter((l) => !l.remake);
+  const kp = Math.round((100 * played.reduce((x, l) => x + l.kp, 0)) / Math.max(1, played.length));
   const days = new Map<string, Line[]>();
   for (const l of lines) {
-    const day = new Date(l.end).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
+    const day = new Date(l.end).toLocaleDateString("en-US", { month: "short", day: "2-digit", timeZone: "UTC" });
     days.set(day, [...(days.get(day) ?? []), l]);
   }
   return (
     <>
-      <section className="card flex flex-wrap items-center gap-x-8 gap-y-4 p-5">
-        <h2 className="cap w-full text-[11px] font-bold text-label">Last {lines.length} games</h2>
-        <div className="flex items-center gap-4">
-          <svg viewBox="0 0 36 36" className="size-20 -rotate-90" role="img" aria-label={`${wr}% win rate`}>
-            <circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--color-enemy)" strokeWidth="3.5" opacity=".75" />
-            <circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--color-ally)" strokeWidth="3.5" strokeLinecap="round" pathLength="100" strokeDasharray={`${wr} 100`} />
-          </svg>
-          <div>
-            <p className={`font-display text-3xl font-bold leading-none ${wrTone(wr)}`}>{wr}%</p>
-            <p className="mt-1 text-sm"><span className="font-semibold text-ally">{all.wins}W</span> <span className="font-semibold text-enemy">{all.games - all.wins}L</span></p>
+      <section className={`${PANEL} p-4`}>
+        <h2 className={HEAD}>Last {lines.length} games</h2>
+        <div className="mt-2 grid grid-cols-2 items-center gap-x-4 gap-y-5 sm:grid-cols-[auto_1fr_auto_auto] sm:gap-x-10 sm:px-4">
+          <div className="relative w-28 justify-self-center text-center">
+            <svg viewBox="0 0 100 54" role="img" aria-label={`${wr}% win rate`}>
+              <path d="M8 50 A42 42 0 0 1 92 50" fill="none" stroke="var(--color-enemy)" strokeWidth="7" strokeLinecap="round" />
+              {wr > 0 && <path d="M8 50 A42 42 0 0 1 92 50" fill="none" stroke="var(--color-ally)" strokeWidth="7" strokeLinecap="round" pathLength="100" strokeDasharray={`${wr} 100`} />}
+            </svg>
+            <p className="-mt-7 text-xl font-extrabold leading-none tabular-nums">{wr}%</p>
+            <p className="cap mt-0.5 text-[9px] font-bold text-mute">Win rate</p>
+            <p className="mt-0.5 text-xs font-bold tabular-nums"><span className="text-ally">{all.wins}W</span> <span className="text-mute">-</span> <span className="text-enemy">{all.games - all.wins}L</span></p>
           </div>
+          <ul className="space-y-1.5 justify-self-center">
+            {champs.slice(0, 3).map((c) => {
+              const ch = championByKey(c.championId), w = pct(c.wins, c.games);
+              return ch && (
+                <li key={c.championId} className="flex items-center gap-2.5 text-xs tabular-nums">
+                  <Icon kind="champion" id={ch.id} alt={ch.name} size={28} className="rounded" />
+                  <span>
+                    <span className="block"><span className={`font-bold ${wrTone(w)}`}>{w}%</span> <span className="text-mute">{c.wins}W - {c.games - c.wins}L</span></span>
+                    <span className={`block font-bold ${kdaTone(kda(c))}`}>{kda(c).toFixed(1)} <span className="font-normal text-mute">KDA</span></span>
+                  </span>
+                </li>
+              );
+            })}
+          </ul>
+          <Stat label="KDA">
+            <p className={`text-3xl font-extrabold leading-tight tabular-nums ${kdaTone(kda(all))}`}>{kda(all).toFixed(2)}</p>
+            <p className="text-xs tabular-nums text-mute">{(all.k / n).toFixed(1)} / <span className="text-enemy">{(all.d / n).toFixed(1)}</span> / {(all.a / n).toFixed(1)}</p>
+          </Stat>
+          <Stat label="Kill participation">
+            <p className="text-3xl font-extrabold leading-tight tabular-nums">{kp}%</p>
+            <p className="text-xs tabular-nums text-mute">{(all.cs / Math.max(1, all.minutes)).toFixed(1)} CS/m</p>
+          </Stat>
         </div>
-        <div>
-          <p className={`font-display text-3xl font-bold leading-none ${kdaTone(kda(all))}`}>{kda(all).toFixed(2)} <span className="text-sm text-mute">KDA</span></p>
-          <p className="mt-1 text-sm text-mute">{(all.k / all.games).toFixed(1)} / <span className="text-enemy">{(all.d / all.games).toFixed(1)}</span> / {(all.a / all.games).toFixed(1)} · {(all.cs / all.minutes).toFixed(1)} CS/m</p>
-        </div>
-        <ul className="ml-auto space-y-1.5 max-sm:ml-0">
-          {champs.slice(0, 3).map((c) => {
-            const ch = championByKey(c.championId), w = pct(c.wins, c.games);
-            return ch && (
-              <li key={c.championId} className="flex items-center gap-2 text-sm">
-                <Icon kind="champion" id={ch.id} alt={ch.name} size={24} className="rounded-md" />
-                <span className={`w-10 font-bold ${wrTone(w)}`}>{w}%</span>
-                <span className="text-mute">{c.wins}W {c.games - c.wins}L · {kda(c).toFixed(1)} KDA</span>
-              </li>
-            );
-          })}
-        </ul>
       </section>
       {[...days].map(([day, ls]) => {
-        const played = ls.filter((l) => !l.remake), wins = played.filter((l) => l.win).length;
+        const real = ls.filter((l) => !l.remake), wins = real.filter((l) => l.win).length, losses = real.length - wins;
+        const chip = "rounded px-2 py-0.5 text-[11px] font-bold tabular-nums ring-1";
         return (
           <section key={day}>
-            <h2 className="mb-2 mt-1 flex items-baseline gap-3 px-1">
-              <span className="font-display text-lg font-bold">{day}</span>
-              <span className="text-xs text-mute"><span className="font-semibold text-ally">{wins}W</span> <span className="font-semibold text-enemy">{played.length - wins}L</span></span>
+            <h2 className="mb-1.5 flex items-center gap-2 px-0.5">
+              <span className="mr-auto text-base font-extrabold">{day}</span>
+              {wins > 0 && <span className={`${chip} bg-ally/15 text-ally ring-ally/25`}>{wins} win{wins > 1 ? "s" : ""}</span>}
+              {losses > 0 && <span className={`${chip} bg-enemy/15 text-enemy ring-enemy/25`}>{losses} loss{losses > 1 ? "es" : ""}</span>}
             </h2>
-            <ul className="space-y-2">{ls.map((l) => <Row key={l.id} l={l} now={now} region={region} puuid={puuid} />)}</ul>
+            <ul className="space-y-1.5">{ls.map((l) => <Row key={l.id} l={l} now={now} region={region} puuid={puuid} />)}</ul>
           </section>
         );
       })}
@@ -266,47 +289,57 @@ export default async function PlayerPage({ params, searchParams }: Props) {
   const tab = TABS.find((t) => t[0] === q) ?? TABS[0];
   const queue = tab[2];
   const gameHref = `/game/${region}/${riotId}`;
+  const tabCls = (on: boolean) => `-mb-px inline-flex h-11 items-center border-b-2 px-3 text-sm font-semibold ${on ? "border-label text-ink" : "border-transparent text-mute hover:text-ink"}`;
   return shell(
-    <main className="mx-auto max-w-[1240px] space-y-4 px-3 pb-12 pt-5 sm:px-6">
-      <section className="card rise flex flex-wrap items-center gap-x-5 gap-y-4 p-5">
-        <span className="relative shrink-0">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`https://ddragon.leagueoflegends.com/cdn/${ddVersion}/img/profileicon/${summoner.profileIconId}.png`} alt="" width={88} height={88} className="size-[88px] rounded-3xl ring-2 ring-white/15" />
-          <span className="absolute -bottom-2 left-1/2 -translate-x-1/2 rounded-full bg-night px-2 py-0.5 text-xs font-bold ring-1 ring-white/15">{summoner.summonerLevel}</span>
-        </span>
-        <div className="min-w-[13rem] flex-1">
-          <h1 className="truncate font-display text-3xl font-bold tracking-tight sm:text-4xl">{account.gameName} <span className="text-xl font-semibold text-mute sm:text-2xl">#{account.tagLine}</span></h1>
-          <p className="mt-2 flex flex-wrap items-center gap-2 text-xs">
-            <span className="cap rounded-full bg-white/[0.06] px-2.5 py-1 font-bold ring-1 ring-white/10">{reg.label}</span>
-            {live ? (
-              <span className="inline-flex items-center gap-2 rounded-full bg-enemy/10 px-2.5 py-1 ring-1 ring-enemy/30">
-                <span aria-hidden className="size-2 rounded-full bg-enemy shadow-[0_0_10px_var(--color-enemy)] motion-safe:animate-pulse" />
-                <span className="cap font-bold text-enemy">In game</span>
-              </span>
-            ) : <span className="rounded-full bg-white/[0.06] px-2.5 py-1 text-mute ring-1 ring-white/10">Not in a game right now</span>}
-          </p>
+    <main className="mx-auto max-w-[1240px] space-y-3 px-3 pb-12 pt-5 sm:px-6">
+      <section className={`${PANEL} rise`}>
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-4 p-5">
+          <span className="relative shrink-0">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={`https://ddragon.leagueoflegends.com/cdn/${ddVersion}/img/profileicon/${summoner.profileIconId}.png`} alt="" width={80} height={80} className="size-20 rounded-lg ring-1 ring-white/15" />
+            <span className="absolute bottom-0 right-0 rounded-tl-md rounded-br-lg bg-black/80 px-1.5 text-[11px] font-bold tabular-nums">{summoner.summonerLevel}</span>
+          </span>
+          <div className="min-w-[13rem] flex-1">
+            <h1 className="flex flex-wrap items-baseline gap-x-2 text-[26px] font-extrabold leading-tight tracking-tight">
+              <span className="truncate">{account.gameName}</span>
+              <span className="text-base font-semibold text-mute">#{account.tagLine}</span>
+              <span className="cap self-center rounded bg-white/[0.08] px-1.5 py-0.5 text-[10px] font-bold tracking-wider ring-1 ring-white/10">{reg.label}</span>
+            </h1>
+            <p className="mt-2.5 flex flex-wrap items-center gap-2 text-xs">
+              <a href={self} className="inline-flex h-7 items-center gap-2 rounded bg-white/[0.07] px-2.5 font-bold ring-1 ring-white/10 hover:bg-white/[0.13]">
+                <span aria-hidden className="size-1.5 rounded-full bg-gold" />Update
+              </a>
+              {live ? (
+                <a href={gameHref} className="btn-grad inline-flex h-7 items-center gap-2 rounded px-2.5 font-bold">
+                  <span aria-hidden className="size-1.5 rounded-full bg-white motion-safe:animate-pulse" />In game: see the live build
+                </a>
+              ) : <span className="text-mute">Not in a game right now</span>}
+            </p>
+          </div>
         </div>
-        {live
-          ? <ButtonLink href={gameHref} primary>See the live build</ButtonLink>
-          : <ButtonLink href={self}>Check again</ButtonLink>}
+        <nav aria-label="Profile" className="flex gap-1 border-t border-white/[0.08] px-4">
+          <span aria-current="page" className={tabCls(true)}>Overview</span>
+          <Link href={gameHref} className={tabCls(false)}>Live</Link>
+          <Link href="/build" className={tabCls(false)}>Champion builds</Link>
+        </nav>
       </section>
 
-      <div className="grid gap-4 lg:grid-cols-[300px_minmax(0,1fr)]">
-        <aside className="space-y-4">
-          <RankCard title="Ranked Solo/Duo" r={ranks.find((r) => r.queueType === "RANKED_SOLO_5x5")} />
+      <div className="grid gap-3 lg:grid-cols-[296px_minmax(0,1fr)]">
+        <aside className="space-y-3">
+          <RankCard title="Ranked Solo" r={ranks.find((r) => r.queueType === "RANKED_SOLO_5x5")} />
           <RankCard title="Ranked Flex" r={ranks.find((r) => r.queueType === "RANKED_FLEX_SR")} />
-          <Suspense key={tab[0]} fallback={<div className="skel h-64 rounded-[22px]" />}>
+          <nav aria-label="Queue" className={`${PANEL} grid grid-cols-4 gap-1 p-1`}>
+            {TABS.map(([slug, label]) => (
+              <Link key={slug} href={slug === "all" ? self : `${self}?q=${slug}`} aria-current={slug === tab[0] ? "page" : undefined}
+                className={`inline-flex h-8 items-center justify-center rounded text-sm font-semibold ${slug === tab[0] ? "bg-white/[0.12] text-ink ring-1 ring-white/15" : "text-mute hover:bg-white/[0.06] hover:text-ink"}`}>{label}</Link>
+            ))}
+          </nav>
+          <Suspense key={tab[0]} fallback={<div className="skel h-64 rounded-lg" />}>
             <Champions cluster={reg.cluster} puuid={account.puuid} queue={queue} />
           </Suspense>
         </aside>
-        <div className="min-w-0 space-y-4">
-          <nav aria-label="Queue" className="flex gap-1.5">
-            {TABS.map(([slug, label]) => (
-              <Link key={slug} href={slug === "all" ? self : `${self}?q=${slug}`} aria-current={slug === tab[0] ? "page" : undefined}
-                className={`inline-flex h-9 items-center rounded-full px-4 text-sm font-semibold ring-1 ring-white/10 ${slug === tab[0] ? "btn-grad" : "bg-white/[0.06] text-mute hover:bg-white/[0.12] hover:text-ink"}`}>{label}</Link>
-            ))}
-          </nav>
-          <Suspense key={tab[0]} fallback={<div className="space-y-2"><div className="skel h-32 rounded-[22px]" />{[0, 1, 2, 3, 4].map((i) => <div key={i} className="skel h-[72px] rounded-2xl" />)}</div>}>
+        <div className="min-w-0 space-y-3">
+          <Suspense key={tab[0]} fallback={<div className="space-y-1.5"><div className="skel h-36 rounded-lg" />{[0, 1, 2, 3, 4].map((i) => <div key={i} className="skel h-16 rounded-md" />)}</div>}>
             <History cluster={reg.cluster} puuid={account.puuid} queue={queue} region={region} />
           </Suspense>
         </div>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import Link from "next/link";
+import { notFound, redirect } from "next/navigation";
 import { Suspense } from "react";
 import { Header } from "@/components/Header";
 import { Intro, Teams, type Slot } from "@/components/Draft";
@@ -102,7 +103,7 @@ export default async function GamePage({ params, searchParams }: Props) {
     );
   }
 
-  let account, game;
+  let account, game, notPlaying = false;
   try {
     account = await getAccount(reg.cluster, id.name, id.tag);
     if (!account) {
@@ -115,19 +116,12 @@ export default async function GamePage({ params, searchParams }: Props) {
     game = await getActiveGame(reg.platform, account.puuid);
     if (!game) {
       const onServer = await hasSummoner(reg.platform, account.puuid);
-      const champions = allChampions();
-      return shell(
-        onServer ? (
-          <StatePanel title="Not in a game right now">
-            <p><span className="text-ink">{account.gameName}#{account.tagLine}</span> isn&apos;t in a game on {reg.label}. Live games show up once the loading screen starts.</p>
-            <div className="flex flex-wrap gap-3"><ButtonLink href={self} primary>Check again</ButtonLink></div>
-            <div className="pt-4"><ChampionPicker champions={champions} hrefTemplate="/build/{id}" label="Or pick your champion and build the enemy comp yourself" /></div>
-          </StatePanel>
-        ) : (
-          <StatePanel title={`Not on ${reg.label}`} tone="error">
-            <p><span className="text-ink">{account.gameName}#{account.tagLine}</span> exists but has never played on {reg.label}. Pick the right server in the search bar above.</p>
-          </StatePanel>
-        ),
+      // Not playing: the profile (rank, recent games) is more useful than an empty page.
+      if (onServer) notPlaying = true;
+      else return shell(
+        <StatePanel title={`Not on ${reg.label}`} tone="error">
+          <p><span className="text-ink">{account.gameName}#{account.tagLine}</span> exists but has never played on {reg.label}. Pick the right server in the search bar above.</p>
+        </StatePanel>,
       );
     }
   } catch (e) {
@@ -146,6 +140,8 @@ export default async function GamePage({ params, searchParams }: Props) {
       </StatePanel>,
     );
   }
+
+  if (notPlaying || !game) redirect(`/player/${region}/${riotId}`); // outside the try: redirect() works by throwing
 
   const me = game.participants.find((p) => p.puuid === account.puuid);
   if (!me) {
@@ -200,6 +196,7 @@ export default async function GamePage({ params, searchParams }: Props) {
             {game.gameStartTime > 0 ? <GameClock start={game.gameStartTime} /> : <span className="font-semibold text-ink">Loading screen</span>}
           </span>
           <span className="rounded-full bg-white/[0.06] px-2.5 py-1 text-mute ring-1 ring-white/10">{QUEUES[game.gameQueueConfigId] ?? game.gameMode}</span>
+          <Link href={`/player/${region}/${riotId}`} className="rounded-full bg-white/[0.06] px-2.5 py-1 font-semibold text-ink ring-1 ring-white/10 hover:bg-white/[0.12]">Profile</Link>
           {classic && <span className="ml-auto text-mute underline decoration-dotted underline-offset-2" title="Riot does not send roles for a live game: we deduce them from champions and summoner spells. Use the role tabs if yours is wrong.">Roles guessed</span>}
         </div>
         <Teams allies={allySlots} enemies={enemySlots} />

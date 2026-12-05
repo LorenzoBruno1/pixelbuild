@@ -65,17 +65,57 @@ export const getActiveGame = (platform: string, puuid: string) =>
     riot<ActiveGame>(`https://${platform}.api.riotgames.com/lol/spectator/v5/active-games/by-summoner/${puuid}`),
   );
 
-/** Distinguishes "not in game" from "never played on this server". */
-export const hasSummoner = (platform: string, puuid: string) =>
-  cached(`sum:${platform}:${puuid}`, 60 * 60_000, async () =>
-    !!(await riot(`https://${platform}.api.riotgames.com/lol/summoner/v4/summoners/by-puuid/${puuid}`)),
+export type Summoner = { profileIconId: number; summonerLevel: number };
+export const getSummoner = (platform: string, puuid: string) =>
+  cached(`sum:${platform}:${puuid}`, 10 * 60_000, () =>
+    riot<Summoner>(`https://${platform}.api.riotgames.com/lol/summoner/v4/summoners/by-puuid/${puuid}`),
   );
+/** Distinguishes "not in game" from "never played on this server". */
+export const hasSummoner = async (platform: string, puuid: string) => !!(await getSummoner(platform, puuid));
 
-export type Rank = { tier: string; rank: string; leaguePoints: number; wins: number; losses: number };
-export const getSoloRank = (platform: string, puuid: string) =>
-  cached(`rank:${platform}:${puuid}`, 10 * 60_000, async () => {
-    const entries = await riot<(Rank & { queueType: string })[]>(
-      `https://${platform}.api.riotgames.com/lol/league/v4/entries/by-puuid/${puuid}`,
-    );
-    return entries?.find((e) => e.queueType === "RANKED_SOLO_5x5") ?? null;
+export type Rank = { queueType: string; tier: string; rank: string; leaguePoints: number; wins: number; losses: number };
+export const getRanks = (platform: string, puuid: string) =>
+  cached(`rank:${platform}:${puuid}`, 10 * 60_000, async () =>
+    (await riot<Rank[]>(`https://${platform}.api.riotgames.com/lol/league/v4/entries/by-puuid/${puuid}`)) ?? [],
+  );
+export const getSoloRank = async (platform: string, puuid: string) =>
+  (await getRanks(platform, puuid)).find((e) => e.queueType === "RANKED_SOLO_5x5") ?? null;
+
+export type MatchPlayer = {
+  puuid: string; teamId: number; win: boolean; championId: number; teamPosition: string;
+  riotIdGameName?: string; riotIdTagline?: string;
+  kills: number; deaths: number; assists: number; totalMinionsKilled: number; neutralMinionsKilled: number;
+  visionScore: number; totalDamageDealtToChampions: number; gameEndedInEarlySurrender: boolean;
+  item0: number; item1: number; item2: number; item3: number; item4: number; item5: number; item6: number;
+  summoner1Id: number; summoner2Id: number;
+  perks?: { styles: { style: number; selections: { perk: number }[] }[] };
+};
+export type Match = {
+  metadata: { matchId: string };
+  info: { gameCreation: number; gameDuration: number; gameEndTimestamp?: number; queueId: number; participants: MatchPlayer[] };
+};
+/** Most recent first. `queue`: a Riot queue id (420 solo, 440 flex, 450 ARAM), or none for every queue. */
+export const getMatchIds = (cluster: string, puuid: string, queue?: number, count = 20) =>
+  cached(`ids:${puuid}:${queue ?? ""}:${count}`, 60_000, async () =>
+    (await riot<string[]>(`https://${cluster}.api.riotgames.com/lol/match/v5/matches/by-puuid/${puuid}/ids?count=${count}${queue ? `&queue=${queue}` : ""}`)) ?? [],
+  );
+const KEEP = ["puuid", "teamId", "win", "championId", "teamPosition", "riotIdGameName", "riotIdTagline", "kills", "deaths", "assists",
+  "totalMinionsKilled", "neutralMinionsKilled", "visionScore", "totalDamageDealtToChampions", "gameEndedInEarlySurrender",
+  "item0", "item1", "item2", "item3", "item4", "item5", "item6", "summoner1Id", "summoner2Id"] as const;
+/** A finished game never changes: kept for a day, trimmed to the fields we show (a raw match is ~40 KB, the isolate has 128 MB). */
+export const getMatch = (cluster: string, id: string) =>
+  cached(`match:${id}`, 24 * 60 * 60_000, async () => {
+    const m = await riot<Match>(`https://${cluster}.api.riotgames.com/lol/match/v5/matches/${id}`);
+    if (!m) return null;
+    const { gameCreation, gameDuration, gameEndTimestamp, queueId, participants } = m.info;
+    return {
+      metadata: { matchId: id },
+      info: {
+        gameCreation, gameDuration, gameEndTimestamp, queueId,
+        participants: participants.map((p) => ({
+          ...(Object.fromEntries(KEEP.map((k) => [k, p[k]])) as unknown as MatchPlayer),
+          perks: p.perks && { styles: p.perks.styles.map((s) => ({ style: s.style, selections: s.selections.slice(0, 1).map((x) => ({ perk: x.perk })) })) },
+        })),
+      },
+    } satisfies Match;
   });

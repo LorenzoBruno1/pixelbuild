@@ -151,6 +151,8 @@ await fs.mkdir(path.join(outImg, "rank"), { recursive: true });
 for (const t of ["iron", "bronze", "silver", "gold", "platinum", "emerald", "diamond", "master", "grandmaster", "challenger", "unranked"]) {
   try {
     await fs.writeFile(path.join(outImg, "rank", `${t}.svg`), await get(`https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/${t}.svg`, "buf"));
+    // The big 3D emblem, for the profile page. Padded artwork: trimmed. There is none for unranked.
+    if (t !== "unranked") await sharp(await get(`https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-emblem/emblem-${t}.png`, "buf")).trim().resize({ height: 160 }).webp({ quality: 90 }).toFile(path.join(outImg, "rank", `${t}.webp`));
   } catch (e) {
     console.warn(String(e.message ?? e));
   }

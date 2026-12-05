@@ -57,7 +57,7 @@ function RankCard({ title, r }: { title: string; r?: Rank }) {
       <h2 className={HEAD}>{title}</h2>
       <div className="mt-3 flex items-center justify-between gap-3">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={`/dd/rank/${r ? r.tier.toLowerCase() : "unranked"}.svg`} alt="" width={56} height={43} className={`h-[43px] w-14 ${r ? "" : "opacity-40"}`} />
+        <img src={r ? `/dd/rank/${r.tier.toLowerCase()}.webp` : "/dd/rank/unranked.svg"} alt="" className={r ? "h-16 w-auto drop-shadow-[0_4px_10px_rgb(0_0_0/0.6)]" : "h-9 w-auto opacity-40"} />
         {r ? (
           <div className="text-right">
             <p className="cap text-[17px] font-extrabold leading-tight tracking-normal" style={{ color: TIER[r.tier] }}>{r.tier}{APEX.has(r.tier) ? "" : ` ${r.rank}`} {r.leaguePoints.toLocaleString("en-US")} LP</p>

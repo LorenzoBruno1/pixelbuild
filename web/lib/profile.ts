@@ -1,25 +1,68 @@
 import type { Match, MatchPlayer } from "./riot";
 
-/** One finished game seen from one player. */
+export type Rated = MatchPlayer & { score: number; place: number; tag: string };
+
+/** How much each number counts in the score. Supports are judged on presence and vision, not on damage and gold. */
+const WEIGHTS = { kda: 0.3, kp: 0.2, dmg: 0.25, gold: 0.15, vision: 0.1 };
+const SUPPORT: typeof WEIGHTS = { kda: 0.3, kp: 0.3, dmg: 0.1, gold: 0.05, vision: 0.25 };
+const ordinal = (n: number) => `${n}${n === 1 ? "st" : n === 2 ? "nd" : n === 3 ? "rd" : "th"}`;
+
+/**
+ * Our game score, 1 to 99: each player's KDA, kill participation, damage, gold and vision compared with the nine
+ * other players of the same game (how far above or below the average), plus 5 for a win and minus 5 for a loss.
+ * 50 is an average game. The best of the winners is tagged MVP, the best of the losers ACE.
+ */
+export function rate(ps: MatchPlayer[]): Rated[] {
+  const kills = new Map<number, number>();
+  for (const p of ps) kills.set(p.teamId, (kills.get(p.teamId) ?? 0) + p.kills);
+  const raw = ps.map((p) => ({
+    kda: Math.min(10, (p.kills + p.assists) / Math.max(1, p.deaths)),
+    kp: (p.kills + p.assists) / Math.max(1, kills.get(p.teamId)!),
+    dmg: p.totalDamageDealtToChampions ?? 0, gold: p.goldEarned ?? 0, vision: p.visionScore ?? 0,
+  }));
+  const keys = Object.keys(WEIGHTS) as (keyof typeof WEIGHTS)[];
+  const stat = Object.fromEntries(keys.map((k) => {
+    const mean = raw.reduce((s, r) => s + r[k], 0) / raw.length;
+    return [k, { mean, std: Math.sqrt(raw.reduce((s, r) => s + (r[k] - mean) ** 2, 0) / raw.length) }];
+  }));
+  const scores = ps.map((p, i) => {
+    const w = p.teamPosition === "UTILITY" ? SUPPORT : WEIGHTS;
+    const z = keys.reduce((s, k) => s + (stat[k].std ? (w[k] * (raw[i][k] - stat[k].mean)) / stat[k].std : 0), 0);
+    return Math.round(Math.min(99, Math.max(1, 50 + 25 * z + (p.win ? 5 : -5))));
+  });
+  const order = scores.map((s, i) => [s, i]).sort((a, b) => b[0] - a[0]).map((x) => x[1]);
+  const best = (win: boolean) => order.find((i) => ps[i].win === win);
+  return ps.map((p, i) => {
+    const place = order.indexOf(i) + 1;
+    return { ...p, score: scores[i], place, tag: i === best(true) ? "MVP" : i === best(false) ? "ACE" : ordinal(place) };
+  });
+}
+
+/** One finished game seen from one player. `teams`: the player's team, then the other one. */
 export type Line = {
   id: string; queue: number; end: number; minutes: number; remake: boolean; win: boolean;
-  me: MatchPlayer; foe?: MatchPlayer; teams: [MatchPlayer[], MatchPlayer[]];
+  me: Rated; foe?: Rated; teams: [Rated[], Rated[]]; objectives: [Record<string, number>, Record<string, number>];
   cs: number; kp: number;
 };
 
+const LANES = ["TOP", "JUNGLE", "MIDDLE", "BOTTOM", "UTILITY"];
 export function lineOf(m: Match, puuid: string): Line | null {
-  const ps = m.info.participants;
+  const ps = rate(m.info.participants).sort((a, b) => LANES.indexOf(a.teamPosition) - LANES.indexOf(b.teamPosition));
   const me = ps.find((p) => p.puuid === puuid);
   if (!me) return null;
   const mine = ps.filter((p) => p.teamId === me.teamId), theirs = ps.filter((p) => p.teamId !== me.teamId);
   const teamKills = mine.reduce((n, p) => n + p.kills, 0);
+  const taken = (mineSide: boolean) => {
+    const t = m.info.teams?.find((t) => (t.teamId === me.teamId) === mineSide);
+    return Object.fromEntries(Object.entries(t?.objectives ?? {}).map(([k, v]) => [k, v.kills]));
+  };
   return {
     id: m.metadata.matchId, queue: m.info.queueId, me, win: me.win,
     end: m.info.gameEndTimestamp ?? m.info.gameCreation + m.info.gameDuration * 1000,
     minutes: m.info.gameDuration / 60,
     remake: me.gameEndedInEarlySurrender || m.info.gameDuration < 300,
     foe: me.teamPosition ? theirs.find((p) => p.teamPosition === me.teamPosition) : undefined,
-    teams: [mine, theirs],
+    teams: [mine, theirs], objectives: [taken(true), taken(false)],
     cs: me.totalMinionsKilled + me.neutralMinionsKilled,
     kp: teamKills ? (me.kills + me.assists) / teamKills : 0,
   };

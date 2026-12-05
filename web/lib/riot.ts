@@ -85,14 +85,18 @@ export type MatchPlayer = {
   puuid: string; teamId: number; win: boolean; championId: number; teamPosition: string;
   riotIdGameName?: string; riotIdTagline?: string;
   kills: number; deaths: number; assists: number; totalMinionsKilled: number; neutralMinionsKilled: number;
-  visionScore: number; totalDamageDealtToChampions: number; gameEndedInEarlySurrender: boolean;
+  visionScore: number; totalDamageDealtToChampions: number; goldEarned: number; champLevel: number; gameEndedInEarlySurrender: boolean;
   item0: number; item1: number; item2: number; item3: number; item4: number; item5: number; item6: number;
   summoner1Id: number; summoner2Id: number;
   perks?: { styles: { style: number; selections: { perk: number }[] }[] };
 };
 export type Match = {
   metadata: { matchId: string };
-  info: { gameCreation: number; gameDuration: number; gameEndTimestamp?: number; queueId: number; participants: MatchPlayer[] };
+  info: {
+    gameCreation: number; gameDuration: number; gameEndTimestamp?: number; queueId: number; participants: MatchPlayer[];
+    /** Objectives taken by each team: towers, dragons, barons, void grubs (horde), heralds. */
+    teams?: { teamId: number; objectives: Record<string, { kills: number }> }[];
+  };
 };
 /** Most recent first. `queue`: a Riot queue id (420 solo, 440 flex, 450 ARAM), or none for every queue. */
 export const getMatchIds = (cluster: string, puuid: string, queue?: number, count = 20) =>
@@ -100,18 +104,20 @@ export const getMatchIds = (cluster: string, puuid: string, queue?: number, coun
     (await riot<string[]>(`https://${cluster}.api.riotgames.com/lol/match/v5/matches/by-puuid/${puuid}/ids?count=${count}${queue ? `&queue=${queue}` : ""}`)) ?? [],
   );
 const KEEP = ["puuid", "teamId", "win", "championId", "teamPosition", "riotIdGameName", "riotIdTagline", "kills", "deaths", "assists",
-  "totalMinionsKilled", "neutralMinionsKilled", "visionScore", "totalDamageDealtToChampions", "gameEndedInEarlySurrender",
+  "totalMinionsKilled", "neutralMinionsKilled", "visionScore", "totalDamageDealtToChampions", "goldEarned", "champLevel", "gameEndedInEarlySurrender",
   "item0", "item1", "item2", "item3", "item4", "item5", "item6", "summoner1Id", "summoner2Id"] as const;
+export const OBJECTIVES = ["tower", "dragon", "baron", "horde", "riftHerald"] as const;
 /** A finished game never changes: kept for a day, trimmed to the fields we show (a raw match is ~40 KB, the isolate has 128 MB). */
 export const getMatch = (cluster: string, id: string) =>
   cached(`match:${id}`, 24 * 60 * 60_000, async () => {
     const m = await riot<Match>(`https://${cluster}.api.riotgames.com/lol/match/v5/matches/${id}`);
     if (!m) return null;
-    const { gameCreation, gameDuration, gameEndTimestamp, queueId, participants } = m.info;
+    const { gameCreation, gameDuration, gameEndTimestamp, queueId, participants, teams } = m.info;
     return {
       metadata: { matchId: id },
       info: {
         gameCreation, gameDuration, gameEndTimestamp, queueId,
+        teams: teams?.map((t) => ({ teamId: t.teamId, objectives: Object.fromEntries(OBJECTIVES.map((o) => [o, { kills: t.objectives?.[o]?.kills ?? 0 }])) })),
         participants: participants.map((p) => ({
           ...(Object.fromEntries(KEEP.map((k) => [k, p[k]])) as unknown as MatchPlayer),
           perks: p.perks && { styles: p.perks.styles.map((s) => ({ style: s.style, selections: s.selections.slice(0, 1).map((x) => ({ perk: x.perk })) })) },

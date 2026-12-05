@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { ago, kda, lineOf, summarize } from "./profile.ts";
+import { ago, kda, lineOf, rate, summarize } from "./profile.ts";
 
 const p = (puuid: string, teamId: number, win: boolean, championId: number, k: number, d: number, a: number, pos = "MIDDLE") =>
   ({ puuid, teamId, win, championId, teamPosition: pos, kills: k, deaths: d, assists: a, totalMinionsKilled: 150, neutralMinionsKilled: 10, gameEndedInEarlySurrender: false }) as never;
@@ -27,6 +27,17 @@ test("totals skip remakes and rank champions by games", () => {
   assert.equal(s.champs.length, 1);
   assert.equal(kda(s.all), 10 / 6);
   assert.equal(kda({ k: 3, d: 0, a: 2 }), 5); // no death: no division by zero
+});
+
+test("the score ranks the players of a game", () => {
+  const q = (win: boolean, k: number, d: number, a: number, dmg: number, pos = "MIDDLE") =>
+    ({ teamId: win ? 100 : 200, win, teamPosition: pos, kills: k, deaths: d, assists: a, totalDamageDealtToChampions: dmg, goldEarned: dmg / 2, visionScore: 20 }) as never;
+  const r = rate([q(true, 15, 0, 5, 40000), q(true, 2, 5, 3, 9000), q(false, 8, 4, 2, 25000), q(false, 0, 9, 1, 5000)]);
+  assert.deepEqual(r.map((p) => p.tag), ["MVP", "3rd", "ACE", "4th"]);
+  assert.ok(r[0].score > r[2].score && r[2].score > r[3].score);
+  assert.ok(r.every((p) => p.score >= 1 && p.score <= 99));
+  // identical players: nothing to compare, only the result moves the score
+  assert.deepEqual(rate([q(true, 1, 1, 1, 100), q(false, 1, 1, 1, 100)]).map((p) => p.score), [55, 45]);
 });
 
 test("ago", () => {

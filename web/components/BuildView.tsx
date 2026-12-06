@@ -562,7 +562,7 @@ async function Hero({ me, mate, foe, foe2, role, patch, data, style, roles, role
             <div className="min-w-0">
               <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
                 <h2 className="font-display text-[clamp(2.2rem,5vw,4rem)] font-bold leading-[1.02] tracking-tight">{me.name}</h2>
-                <span className="role-word">{role === "UTILITY" ? "Sup" : ROLE_NAME[role]}</span>
+                <span className="role-word">{ROLE_NAME[role]}</span>
                 <LowSample games={data.games} />
               </div>
               <SkinName label="Skin" />

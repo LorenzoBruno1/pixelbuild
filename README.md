@@ -73,3 +73,29 @@ npx tsc --noEmit -p .   # les types
 npm test                # les tests
 npx next build          # la compilation
 ```
+
+## Données attendues par l'interface
+
+Les parties brutes sont trop lourdes pour passer d'un ordinateur à l'autre : elles restent sur le PC de Lorenzo. Cette liste dit ce que l'interface attend et où le déposer. Emma produit ces fichiers depuis le PC de Lorenzo, puis les envoie sur une branche comme le reste. Quand un besoin est rempli, cocher sa case.
+
+Seuls les fichiers résumés vont dans le dépôt (quelques Ko à quelques Mo, dans `web/data/`), jamais les parties brutes. Les formats ci-dessous sont des propositions : s'ils changent, le dire dans la demande de fusion pour que l'interface suive.
+
+### 1. Tier list par rang
+
+- [ ] **Besoin** : sur la page d'accueil, choisir le rang d'où la tier list est vue (Fer, Bronze, Argent, Or, Platine, Émeraude, Diamant, Master+), avec Platine présélectionné.
+- **Aujourd'hui** : `collect.py` ne récupère que des parties Challenger, Grandmaster et Master. `web/data/tierlist.json` ne décrit donc que le Master+.
+- **Ce qu'il faut produire** : des parties classées par rang (collecte), puis un fichier par rang avec exactement le format de `web/data/tierlist.json` :
+  - `web/data/tierlist/IRON.json`, `BRONZE.json`, `SILVER.json`, `GOLD.json`, `PLATINUM.json`, `EMERALD.json`, `DIAMOND.json`, `MASTER.json` (Master et au-dessus).
+  - Chaque fichier : `{ patch, games, minGames, rows: [{ id, role, g, wr, pr, score, counters, rank, tier }], picks }`.
+- **Comment** : `web/scripts/tierlist.mjs` sait déjà calculer ce fichier à partir de `web/data/builds/*.json`. Il faut des builds calculés par rang (`analyze.py` sur les parties d'un seul rang), puis le lancer une fois par rang.
+- **Tant que c'est vide** : l'accueil n'affiche que la tier list Master+ et ne propose pas de choix de rang.
+
+### 2. Chemins de jungle
+
+- [ ] **Besoin** : sur la fiche d'un jungler, dessiner sur la carte par quel camp il commence, dans quel ordre il fait ses camps, et où il va gank en premier.
+- **Aujourd'hui** : `web/data/builds/_junglers.json` donne par champion `games`, `firstKill`, `before4`, `lanes` et `byKeystone`. La carte montre donc seulement la part des kills par lane avant 10:00.
+- **Ce qu'il faut ajouter** dans `_junglers.json`, pour chaque champion, à partir des timelines des parties :
+  - `routes` : les 3 chemins les plus joués, du plus fréquent au moins fréquent. Chaque chemin : `{ "camps": ["red", "krugs", "raptors", ...], "games": 412, "winRate": 0.521 }`.
+  - Noms de camps attendus par la carte : `blue`, `gromp`, `wolves`, `raptors`, `red`, `krugs`, `scuttleTop`, `scuttleBot`. L'ordre est celui dans lequel les camps sont tués, jusqu'au premier retour à la base ou au premier gank.
+  - `firstGank` : pour chaque lane, la part des parties où le premier gank y va et le taux de victoire qui suit : `{ "TOP": { "share": 0.24, "winRate": 0.512 }, "MIDDLE": {...}, "BOTTOM": {...} }`.
+- **Tant que c'est vide** : la carte reste comme aujourd'hui, sans chemin dessiné. Le composant `web/components/JungleMap.tsx` accepte déjà des chemins (`routes`) ; la page `/jungle-demo` les montre avec des exemples inventés.

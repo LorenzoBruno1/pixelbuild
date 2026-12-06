@@ -1,0 +1,564 @@
+{
+  "patch": "26.23",
+  "ddragon": "16.23",
+  "date": "2026-11-17",
+  "source": {
+    "title": "League of Legends Patch 26.23 Notes (Riot Games)",
+    "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-23-notes/"
+  },
+  "champions": [
+    {
+      "id": "Annie",
+      "kind": "buff",
+      "en": "Tibbers: more health (now scales with bonus HP), aura and attack damage up",
+      "fr": "Tibbers : plus de PV (bonus des PV additionnels), aura et attaques plus fortes",
+      "keys": [
+        "R"
+      ],
+      "changes": [
+        {
+          "k": "R",
+          "tags": [
+            {
+              "en": "Tibbers health",
+              "fr": "PV de Tibbers",
+              "dir": "up",
+              "good": true
+            },
+            {
+              "en": "Damage",
+              "fr": "Dégâts",
+              "dir": "up",
+              "good": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Azir",
+      "kind": "buff",
+      "en": "Attack range 525 ⇒ 550, W attack damage ratio 50% ⇒ 67%",
+      "fr": "Portée 525 ⇒ 550, ratio d'attaque du W 50 % ⇒ 67 %",
+      "keys": [
+        "W"
+      ],
+      "changes": [
+        {
+          "k": "",
+          "tags": [
+            {
+              "en": "Attack range",
+              "fr": "Portée d'attaque",
+              "dir": "up",
+              "good": true
+            }
+          ]
+        },
+        {
+          "k": "W",
+          "tags": [
+            {
+              "en": "AD ratio",
+              "fr": "Ratio AD",
+              "dir": "up",
+              "good": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Bard",
+      "kind": "buff",
+      "en": "Q damage 80–240 (+80% AP) ⇒ 80–260 (+100% AP)",
+      "fr": "Dégâts du Q 80–240 (+80 % PA) ⇒ 80–260 (+100 % PA)",
+      "keys": [
+        "Q"
+      ],
+      "changes": [
+        {
+          "k": "Q",
+          "tags": [
+            {
+              "en": "Damage",
+              "fr": "Dégâts",
+              "dir": "up",
+              "good": true
+            },
+            {
+              "en": "AP ratio",
+              "fr": "Ratio PA",
+              "dir": "up",
+              "good": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Ezreal",
+      "kind": "buff",
+      "en": "W and R ratios up, R damage 350/550/750 ⇒ 350/600/850",
+      "fr": "Ratios du W et du R en hausse, R 350/550/750 ⇒ 350/600/850",
+      "keys": [
+        "W",
+        "R"
+      ],
+      "changes": [
+        {
+          "k": "W",
+          "tags": [
+            {
+              "en": "Ratios",
+              "fr": "Ratios",
+              "dir": "up",
+              "good": true
+            }
+          ]
+        },
+        {
+          "k": "R",
+          "tags": [
+            {
+              "en": "Damage",
+              "fr": "Dégâts",
+              "dir": "up",
+              "good": true
+            },
+            {
+              "en": "Ratios",
+              "fr": "Ratios",
+              "dir": "up",
+              "good": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Galio",
+      "kind": "buff",
+      "en": "W shield 7.5–13.5% ⇒ 8–20% of max HP (also on R)",
+      "fr": "Bouclier du W 7,5–13,5 % ⇒ 8–20 % des PV max (aussi sur le R)",
+      "keys": [
+        "W"
+      ],
+      "changes": [
+        {
+          "k": "W",
+          "tags": [
+            {
+              "en": "Shield",
+              "fr": "Bouclier",
+              "dir": "up",
+              "good": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Gnar",
+      "kind": "buff",
+      "en": "Q ratio +10% AD in both forms",
+      "fr": "Ratio du Q +10 % AD sous les deux formes",
+      "keys": [
+        "Q"
+      ],
+      "changes": [
+        {
+          "k": "Q",
+          "tags": [
+            {
+              "en": "AD ratio",
+              "fr": "Ratio AD",
+              "dir": "up",
+              "good": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Mel",
+      "kind": "buff",
+      "en": "Q damage and ratios up, W shield 50–170 ⇒ 50–210",
+      "fr": "Dégâts et ratios du Q en hausse, bouclier du W 50–170 ⇒ 50–210",
+      "keys": [
+        "Q",
+        "W"
+      ],
+      "changes": [
+        {
+          "k": "Q",
+          "tags": [
+            {
+              "en": "Damage",
+              "fr": "Dégâts",
+              "dir": "up",
+              "good": true
+            },
+            {
+              "en": "Ratios",
+              "fr": "Ratios",
+              "dir": "up",
+              "good": true
+            }
+          ]
+        },
+        {
+          "k": "W",
+          "tags": [
+            {
+              "en": "Shield",
+              "fr": "Bouclier",
+              "dir": "up",
+              "good": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Velkoz",
+      "kind": "buff",
+      "en": "R damage at rank 3: 925 ⇒ 950",
+      "fr": "Dégâts du R au rang 3 : 925 ⇒ 950",
+      "keys": [
+        "R"
+      ],
+      "changes": [
+        {
+          "k": "R",
+          "tags": [
+            {
+              "en": "Damage",
+              "fr": "Dégâts",
+              "dir": "up",
+              "good": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Vi",
+      "kind": "buff",
+      "en": "E damage 10–90 ⇒ 10–110",
+      "fr": "Dégâts du E 10–90 ⇒ 10–110",
+      "keys": [
+        "E"
+      ],
+      "changes": [
+        {
+          "k": "E",
+          "tags": [
+            {
+              "en": "Damage",
+              "fr": "Dégâts",
+              "dir": "up",
+              "good": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KSante",
+      "kind": "adjust",
+      "en": "W: flat 45 mana, more base damage, less charge bonus",
+      "fr": "W : 45 de mana fixe, plus de dégâts de base, moins de bonus en charge",
+      "keys": [
+        "W"
+      ],
+      "changes": [
+        {
+          "k": "W",
+          "tags": [
+            {
+              "en": "Base damage",
+              "fr": "Dégâts de base",
+              "dir": "up",
+              "good": true
+            },
+            {
+              "en": "Charge bonus",
+              "fr": "Bonus de charge",
+              "dir": "down",
+              "good": false
+            },
+            {
+              "en": "Flat mana cost",
+              "fr": "Coût en mana fixe",
+              "dir": "same",
+              "good": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Leblanc",
+      "kind": "nerf",
+      "en": "Q AP ratio 40% ⇒ 35% (hit and mark)",
+      "fr": "Ratio PA du Q 40 % ⇒ 35 % (impact et marque)",
+      "keys": [
+        "Q"
+      ],
+      "changes": [
+        {
+          "k": "Q",
+          "tags": [
+            {
+              "en": "AP ratio",
+              "fr": "Ratio PA",
+              "dir": "down",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MasterYi",
+      "kind": "nerf",
+      "en": "Q ratio 70% ⇒ 60% AD, single-target max 122.5% ⇒ 105% AD",
+      "fr": "Ratio du Q 70 % ⇒ 60 % AD, max sur une cible 122,5 % ⇒ 105 % AD",
+      "keys": [
+        "Q"
+      ],
+      "changes": [
+        {
+          "k": "Q",
+          "tags": [
+            {
+              "en": "AD ratio",
+              "fr": "Ratio AD",
+              "dir": "down",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Syndra",
+      "kind": "nerf",
+      "en": "E mana 50 ⇒ 60, cooldown 15 ⇒ 17–15 s",
+      "fr": "Mana du E 50 ⇒ 60, délai 15 ⇒ 17–15 s",
+      "keys": [
+        "E"
+      ],
+      "changes": [
+        {
+          "k": "E",
+          "tags": [
+            {
+              "en": "Mana cost",
+              "fr": "Coût en mana",
+              "dir": "up",
+              "good": false
+            },
+            {
+              "en": "Cooldown",
+              "fr": "Délai",
+              "dir": "up",
+              "good": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": 6699,
+      "kind": "nerf",
+      "en": "Firmament bonus damage 9% / 7% ⇒ 8% / 6% of current HP",
+      "fr": "Dégâts bonus de Firmament 9 % / 7 % ⇒ 8 % / 6 % des PV actuels",
+      "tags": [
+        {
+          "en": "Bonus damage",
+          "fr": "Dégâts bonus",
+          "dir": "down",
+          "good": false
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "en": "The Winter Map is back on Summoner's Rift, team voice chat starts its test in North America and Oceania, DJ Sona's interactive music is restored, and nine underperforming champions get buffs.",
+    "fr": "La carte d'hiver revient sur la Faille de l'invocateur, le chat vocal d'équipe démarre en test en Amérique du Nord et en Océanie, la musique interactive de DJ Sona est restaurée et neuf champions en difficulté sont buffés."
+  },
+  "skins": [
+    {
+      "id": "Neeko",
+      "num": 50
+    },
+    {
+      "id": "Zoe",
+      "num": 45
+    },
+    {
+      "id": "Sona",
+      "num": 77
+    }
+  ],
+  "skinsDate": "2026-11-18",
+  "features": [
+    {
+      "key": "winter",
+      "en": {
+        "title": "Winter Map",
+        "points": [
+          "The snowy Summoner's Rift returns with this patch and stays into early next year.",
+          "Every legacy winter skin is back in the shop for as long as the map is live.",
+          "A new batch of winter skins arrives in patch 26.24."
+        ]
+      },
+      "fr": {
+        "title": "Carte d'hiver",
+        "points": [
+          "La Faille de l'invocateur enneigée revient avec ce patch et reste jusqu'au début de l'année prochaine.",
+          "Tous les anciens skins d'hiver sont de retour en boutique tant que la carte est active.",
+          "Une nouvelle série de skins d'hiver arrive au patch 26.24."
+        ]
+      }
+    },
+    {
+      "key": "voice",
+      "en": {
+        "title": "Team voice chat",
+        "points": [
+          "In test in North America and Oceania only; other regions in later patches.",
+          "Works in champion select and in game, in every queue except Classic.",
+          "Push-to-talk only, default key C. Champion info moves to Z.",
+          "Noise suppression on by default, five voice skins, and a report option for voice abuse.",
+          "Below Honor level 3 you can listen but not speak."
+        ]
+      },
+      "fr": {
+        "title": "Chat vocal d'équipe",
+        "points": [
+          "En test en Amérique du Nord et en Océanie uniquement ; les autres régions suivront dans de prochains patchs.",
+          "Actif en sélection des champions et en partie, dans toutes les files sauf Classique.",
+          "Appuyer pour parler uniquement, touche C par défaut. Les infos du champion passent sur Z.",
+          "Réduction de bruit activée par défaut, cinq voix modifiées, et un signalement pour les abus vocaux.",
+          "En dessous du niveau d'Honneur 3, tu peux écouter mais pas parler."
+        ]
+      }
+    },
+    {
+      "key": "sona",
+      "en": {
+        "title": "DJ Sona interactive music",
+        "points": [
+          "Her music is closer to the 2015 original again.",
+          "Each ability you cast adds a layer until the full track plays; dying resets the layers.",
+          "Casting R at levels 6, 11 and 16 switches to a more intense playlist.",
+          "The mute button on the HUD works properly again."
+        ]
+      },
+      "fr": {
+        "title": "Musique interactive de DJ Sona",
+        "points": [
+          "Sa musique se rapproche de nouveau de l'originale de 2015.",
+          "Chaque sort lancé ajoute une couche jusqu'au morceau complet ; mourir remet les couches à zéro.",
+          "Lancer le R aux niveaux 6, 11 et 16 fait passer à une playlist plus intense.",
+          "Le bouton muet de l'interface fonctionne de nouveau correctement."
+        ]
+      }
+    },
+    {
+      "key": "replay",
+      "en": {
+        "title": "Replays and champion select",
+        "points": [
+          "Replay downloads: 50 per day instead of 10 per hour.",
+          "If someone holds champion select hostage, a vote to end the game is offered within the first 60 seconds."
+        ]
+      },
+      "fr": {
+        "title": "Replays et sélection des champions",
+        "points": [
+          "Téléchargement de replays : 50 par jour au lieu de 10 par heure.",
+          "Si quelqu'un prend la sélection des champions en otage, un vote pour arrêter la partie est proposé dans les 60 premières secondes."
+        ]
+      }
+    }
+  ],
+  "modes": [
+    {
+      "key": "mayhem",
+      "en": {
+        "title": "ARAM: Mayhem",
+        "points": [
+          "Four new Headliners: Arcade, Debonair, La Ilusion and Maestro.",
+          "Four new Augments: Fortified, Mystic Guard, Slime Time and Steadfaster Presence.",
+          "Turrets: 120 armor and magic resist all game, and outer and inhibitor turrets get plating in three parts worth 100 gold each.",
+          "Superfans bonus experience 30% ⇒ 60%; Salvation cooldown 90 s ⇒ 70 s."
+        ]
+      },
+      "fr": {
+        "title": "ARAM : Chaos",
+        "points": [
+          "Quatre nouvelles têtes d'affiche : Arcade, Debonair, La Ilusion et Maestro.",
+          "Quatre nouveaux Augments : Fortified, Mystic Guard, Slime Time et Steadfaster Presence.",
+          "Tourelles : 120 d'armure et de résistance magique toute la partie ; les tourelles extérieures et d'inhibiteur gagnent un blindage en trois parties valant 100 PO chacune.",
+          "Expérience bonus de Superfans 30 % ⇒ 60 % ; délai de Salvation 90 s ⇒ 70 s."
+        ]
+      }
+    },
+    {
+      "key": "aram",
+      "en": {
+        "title": "ARAM",
+        "points": [
+          "Kalista: damage dealt 110% ⇒ 105%, damage taken 90% ⇒ 100%."
+        ]
+      },
+      "fr": {
+        "title": "ARAM",
+        "points": [
+          "Kalista : dégâts infligés 110 % ⇒ 105 %, dégâts subis 90 % ⇒ 100 %."
+        ]
+      }
+    },
+    {
+      "key": "arena",
+      "en": {
+        "title": "Arena",
+        "points": [
+          "Sixteen champions adjusted, including Annie, Azir, Cho'Gath, Lulu, Nami, Skarner, Tristana, Vayne, Vladimir and Yorick.",
+          "Six items adjusted: Diadem of Songs, Iceborn Gauntlet, Nashor's Tooth, Perplexity, Runecarver and Turbo Chemtank.",
+          "Ranged champions: bonus ability haste 20 ⇒ 10."
+        ]
+      },
+      "fr": {
+        "title": "Arena",
+        "points": [
+          "Seize champions ajustés, dont Annie, Azir, Cho'Gath, Lulu, Nami, Skarner, Tristana, Vayne, Vladimir et Yorick.",
+          "Six objets ajustés : Diadem of Songs, Iceborn Gauntlet, Nashor's Tooth, Perplexity, Runecarver et Turbo Chemtank.",
+          "Champions à distance : accélération de compétence bonus 20 ⇒ 10."
+        ]
+      }
+    }
+  ],
+  "fixes": {
+    "en": [
+      "Swain: voice lines restored, no longer reveals himself from the fog of war during R, visual fixes on Q and when knocked up.",
+      "Volibear's E no longer shows through the fog of war.",
+      "Elise: voice lines restored in human form, visual fixes when stunned or knocked up.",
+      "Hecarim's E sound and Yorick's R visuals fixed.",
+      "Illaoi's W works correctly again while she has a spell shield."
+    ],
+    "fr": [
+      "Swain : voix restaurées, ne se révèle plus dans le brouillard de guerre pendant son R, corrections visuelles sur le Q et quand il est projeté en l'air.",
+      "Le E de Volibear n'est plus visible à travers le brouillard de guerre.",
+      "Elise : voix restaurées en forme humaine, corrections visuelles quand elle est étourdie ou projetée.",
+      "Son du E d'Hecarim et effets du R de Yorick corrigés.",
+      "Le W d'Illaoi fonctionne de nouveau correctement quand elle a un bouclier magique."
+    ]
+  }
+}

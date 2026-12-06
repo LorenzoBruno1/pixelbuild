@@ -414,7 +414,7 @@ a.btn-grad:hover::after, button.btn-grad:hover::after { transform: translateX(12
 /* The last 20 games as small pills: the champion behind, tinted by the result, with a soft gloss on top. */
 /* Tic-tac capsules: always taller than wide whatever the column width, spread edge to edge. */
 .pill-strip { display: flex; gap: 4px; height: 24px; }
-.pill { position: relative; flex: 0 0 16px; min-width: 0; overflow: hidden; border-radius: 999px; }
+.pill { position: relative; flex: 1 1 0; max-width: 18px; min-width: 0; overflow: hidden; border-radius: 999px; }
 /* The result colour first (clearly blue or red); the champion only as a light texture inside it. */
 .pill.is-w { background: linear-gradient(180deg, var(--win-edge), var(--win-bg)); box-shadow: inset 0 0 0 1px var(--win-edge); }
 .pill.is-l { background: linear-gradient(180deg, var(--loss-edge), var(--loss-bg)); box-shadow: inset 0 0 0 1px var(--loss-edge); }

@@ -1075,7 +1075,7 @@ async function History({ cluster, puuid, queue, region, L, snaps, part }: { clus
           {stat(t.kp, f.pct(kp / 100, 0), <span className={lines.filter((l) => l.me.teamPosition === "UTILITY").length * 2 > lines.length ? "" : "font-bold text-ink"}>{d(all.cs / Math.max(1, all.minutes))} CS/m</span>)}
         </div>
         {/* The games, oldest to newest: small pills tinted by the result, the champion played glowing behind. */}
-        <div className="mt-auto w-fit max-w-full pt-2">
+        <div className="mt-auto pt-2">
           <div className="pill-strip" role="img" aria-label={t.wrLabel(f.pct(wr / 100, 0))}>
             {[...lines].reverse().map((l) => {
               const c = championByKey(l.me.championId);
@@ -1325,7 +1325,7 @@ export default async function PlayerPage({ params, searchParams }: Props) {
         </Suspense>
       ) : (<>
       {/* Rank and LP history in one panel: they tell the same story. */}
-      <section className={`${PANEL} grid lg:grid-cols-[296px_minmax(0,1fr)] xl:grid-cols-[296px_356px_minmax(0,1fr)]`}>
+      <section className={`${PANEL} grid lg:grid-cols-[296px_minmax(0,1fr)] xl:grid-cols-[296px_minmax(0,1fr)_440px]`}>
         <div className="flex flex-col border-white/[0.07] max-lg:border-b lg:border-r">
           <RankCard bare title={t.solo} r={solo} L={L}
             extra={solo && (

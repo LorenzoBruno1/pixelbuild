@@ -140,7 +140,7 @@ export function ChampionStats({ championId, role, data, roles, points, lang }: {
 
   return (
     <section id="stats" className="card scroll-mt-20 p-4 sm:p-6">
-      <h2 className="hud"><span className="hud-n">07</span>{t.title}<span className="text-xs font-normal text-mute">{t.sub(ROLE[role])}</span></h2>
+      <h2 className="hud"><span className="hud-n auto" />{t.title}<span className="text-xs font-normal text-mute">{t.sub(ROLE[role])}</span></h2>
       <div className="mt-4 grid gap-4 lg:grid-cols-2">
         {points.length >= 8 && (
           <Card title={t.place} sub={t.placeSub(points.length, ROLE[role])}><Scatter points={points} me={championId} lang={lang} /></Card>

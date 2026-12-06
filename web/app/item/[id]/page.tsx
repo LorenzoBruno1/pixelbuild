@@ -150,7 +150,7 @@ function Drivers({ info, lang }: { info: ItemInfo; lang: Lang }) {
               <span className="mt-3 flex gap-1.5">
                 {champs.map((id) => {
                   const c = championById(id);
-                  return c && <Icon key={id} kind="champion" id={c.id} alt={c.name} size={30} className="rounded-md ring-1 ring-white/10" />;
+                  return c && <Icon link key={id} kind="champion" id={c.id} alt={c.name} size={30} className="rounded-md ring-1 ring-white/10" />;
                 })}
               </span>
             )}

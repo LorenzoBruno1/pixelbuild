@@ -151,7 +151,7 @@ export default async function MatchPage({ params }: Props) {
         )}
         <div style={{ position: "relative", padding: 22, boxShadow: `inset 4px 0 0 ${me.win ? ALLY : ENEMY}` }}>
           <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 18 }}>
-            {ch && <Icon kind="champion" id={ch.id} alt={ch.name} size={72} className="rounded-xl ring-1 ring-white/15" />}
+            {ch && <Icon link kind="champion" id={ch.id} alt={ch.name} size={72} className="rounded-xl ring-1 ring-white/15" />}
             <div style={{ minWidth: 0 }}>
               <p style={{ fontSize: 12, fontWeight: 700, color: "var(--color-mute)" }}>
                 <span style={{ color: me.win ? ALLY : ENEMY, fontWeight: 800 }}>{me.win ? t("Victory", "Victoire") : t("Defeat", "Défaite")}</span>

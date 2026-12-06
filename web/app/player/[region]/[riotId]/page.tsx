@@ -751,7 +751,7 @@ function Detail({ l, region, puuid, L }: { l: Line; region: string; puuid: strin
                     const c = championByKey(id);
                     return c && (
                       <span key={i} className="ban" title={t.bannedChamp(c.name)}>
-                        <Icon kind="champion" id={c.id} alt={t.bannedChamp(c.name)} size={22} className="rounded" />
+                        <Icon link kind="champion" id={c.id} alt={t.bannedChamp(c.name)} size={22} className="rounded" />
                       </span>
                     );
                   })}
@@ -772,7 +772,7 @@ function Detail({ l, region, puuid, L }: { l: Line; region: string; puuid: strin
                     <td className={cell}>
                       <span className="flex items-center gap-2">
                         <span className="relative shrink-0">
-                          {ch ? <Icon kind="champion" id={ch.id} alt={ch.name} size={32} className="rounded" /> : <span className="block size-8" />}
+                          {ch ? <Icon link kind="champion" id={ch.id} alt={ch.name} size={32} className="rounded" /> : <span className="block size-8" />}
                           <span className="absolute -bottom-0.5 -right-1 rounded bg-black/85 px-0.5 text-[9px] font-bold leading-tight">{p.champLevel}</span>
                         </span>
                         {who && !mine
@@ -865,12 +865,12 @@ async function ChampBadge({ ranks, L }: { ranks: Promise<Map<number, { rank: num
   const ch = championByKey(id);
   if (!ch) return null;
   return (
-    <span title={L.t.champRankHelp(r.total)} className="champ-badge">
+    <Link href={`/build/${ch.id}`} title={L.t.champRankHelp(r.total)} className="champ-badge">
       <Icon kind="champion" id={ch.id} alt="" size={22} className="rounded-full" />
       <span className="font-extrabold">#{L.f.n(r.rank)}</span>
       <span className="text-mute">{ch.name}</span>
       <span className="text-mute/70">/ {L.f.n(r.total)}</span>
-    </span>
+    </Link>
   );
 }
 
@@ -917,7 +917,7 @@ function Row({ l, now, region, puuid, L, snaps, bs }: { l: Line; now: number; re
   const portrait = (p: MatchPlayer | undefined, size: number, alt: (n: string) => string, cls = "") => {
     const c = p && championByKey(p.championId);
     // Riot's square icons carry a dark frame: the image is zoomed inside a rounded box so only the face shows.
-    return c ? <span className={`pt ${cls}`} style={{ width: size, height: size }}><Icon kind="champion" id={c.id} alt={alt(c.name)} size={size} /></span> : null;
+    return c ? <span className={`pt ${cls}`} style={{ width: size, height: size }}><Icon link kind="champion" id={c.id} alt={alt(c.name)} size={size} /></span> : null;
   };
   const roleIcon = (pos: string | undefined, cls: string, px: number) => pos && ROLE_SHORT[pos] ? (
     <span title={ROLE_SHORT[pos]} className={`absolute z-10 grid place-items-center rounded bg-[#141722] ring-1 ring-white/15 ${cls}`}>
@@ -1069,13 +1069,13 @@ async function History({ cluster, puuid, queue, region, L, snaps, part }: { clus
             </span>
           )}
         </div>
-        <div className="mt-2 grid grid-cols-3 gap-6">
+        <div className="my-auto grid grid-cols-3 gap-6 py-2">
           {stat(t.winRate, f.pct(wr / 100, 0), <><span className="ink-win">{all.wins}{t.w}</span> - <span className="ink-loss">{all.games - all.wins}{t.l}</span></>, wrTone(wr))}
           {stat("KDA", d(kda(all), 2), <>{d(all.k / n)} / <span className="text-enemy">{d(all.d / n)}</span> / {d(all.a / n)}</>, kdaTone(kda(all)))}
           {stat(t.kp, f.pct(kp / 100, 0), <span className={lines.filter((l) => l.me.teamPosition === "UTILITY").length * 2 > lines.length ? "" : "font-bold text-ink"}>{d(all.cs / Math.max(1, all.minutes))} CS/m</span>)}
         </div>
         {/* The games, oldest to newest: small pills tinted by the result, the champion played glowing behind. */}
-        <div className="mt-auto pt-2">
+        <div>
           <div className="pill-strip" role="img" aria-label={t.wrLabel(f.pct(wr / 100, 0))}>
             {[...lines].reverse().map((l) => {
               const c = championByKey(l.me.championId);
@@ -1102,7 +1102,7 @@ async function History({ cluster, puuid, queue, region, L, snaps, part }: { clus
               const ch = championByKey(c.championId), w = pct(c.wins, c.games);
               return ch && (
                 <li key={c.championId} className="flex items-center gap-2.5 text-xs tabular-nums">
-                  <Icon kind="champion" id={ch.id} alt={ch.name} size={28} className="rounded" />
+                  <Icon link kind="champion" id={ch.id} alt={ch.name} size={28} className="rounded" />
                   <span>
                     <span className="block"><span className={`font-bold ${wrTone(w)}`}>{f.pct(w / 100, 0)}</span> <span className="text-mute">{c.wins}{t.w} - {c.games - c.wins}{t.l}</span></span>
                     <span className={`block font-bold ${kdaTone(kda(c))}`}>{d(kda(c))} <span className="font-normal text-mute">KDA</span></span>

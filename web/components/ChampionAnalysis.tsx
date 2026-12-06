@@ -54,7 +54,7 @@ export function ChampionAnalysis({ champs, sort, href, lang, now, total, reading
     <div className="top-col ca-high" style={{ "--art": `url(${bannerSrc(c.id)})` } as React.CSSProperties}>
       <h2 className="top-title cap text-[11px] font-bold tracking-wider text-label">{title}</h2>
       <div className="mt-2.5 flex items-center gap-3">
-        <span className="pt" style={{ width: 48, height: 48, borderRadius: 12 }}><Icon kind="champion" id={c.id} alt="" size={48} /></span>
+        <span className="pt" style={{ width: 48, height: 48, borderRadius: 12 }}><Icon link kind="champion" id={c.id} alt={c.name} size={48} /></span>
         <div className="min-w-0">
           <p className="truncate text-[17px] font-extrabold leading-tight">{c.name}</p>
           <p className={`text-[26px] font-extrabold leading-none tracking-tight tabular-nums ${tone}`} style={{ marginTop: 3 }}>{value}</p>
@@ -97,7 +97,7 @@ export function ChampionAnalysis({ champs, sort, href, lang, now, total, reading
           return (
             <li key={c.key} className="ca-card row-in" style={{ "--art": `url(${bannerSrc(c.id)})` } as React.CSSProperties}>
               <div className="ca-id">
-                <span className="pt" style={{ width: 52, height: 52, borderRadius: 12 }}><Icon kind="champion" id={c.id} alt="" size={52} /></span>
+                <span className="pt" style={{ width: 52, height: 52, borderRadius: 12 }}><Icon link kind="champion" id={c.id} alt={c.name} size={52} /></span>
                 <div className="min-w-0">
                   <p className="flex items-center gap-2">
                     <span className="truncate text-[17px] font-extrabold leading-tight">{c.name}</span>

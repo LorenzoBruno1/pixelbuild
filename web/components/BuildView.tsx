@@ -1,7 +1,10 @@
 import Link from "next/link";
+import { bannerSrc } from "@/lib/skins";
+import { RUNE_TREES, SHARD_ROWS } from "@/lib/runeTrees";
 import type { ReactNode } from "react";
 import { LOW_SAMPLE, ROLES, type Role } from "@/lib/recommend";
 import { buildSteps, firstBackPlan, lanePlan, type BackPlan, type Build, type Playstyle, type RealRole, type Step } from "@/lib/plan";
+import { JungleMap } from "./JungleMap";
 import { abilities, gankProfile, isRanged, item, profiles, rune, shard, sheet, spell } from "@/lib/dd";
 import { COMMON, dict, fmt, type Lang } from "@/lib/i18n";
 import { itemText } from "@/lib/items";
@@ -14,6 +17,7 @@ import passiveData from "@/data/passives.json";
 import type { Tier } from "@/lib/tiers";
 import { Tip } from "./Tip";
 import { Coins, GoldIcon } from "./GoldIcon";
+import { BuildClock } from "./BuildClock";
 
 const T = dict({
   lang: "en" as Lang,
@@ -64,14 +68,32 @@ const T = dict({
   with: "with",
   and: "and",
   versus: "versus",
-  laneOpponent: "Lane opponent",
+  changeFoe: "Change",
+  laneOpponent: "Lane opponent", directOpponent: "Opposing jungler",
   winRate: "Win rate",
   highEloGames: "High-elo games",
   thisLane: "This lane",
+  analysed: (n: string) => `${n} games analysed`, overall: (c: string, wr: string, n: string) => `${c} overall: ${wr} over ${n} games`,
+  power: "Power", earlyGame: "Early game", killPressure: "Kill pressure", lateGame: "Late game",
+  profile: { early: "early game champion", late: "late game champion", always: "strong all game", steady: "steady" },
+  read: (foe: string, early: number, late: number) => {
+    const e = early > 0 ? "You are stronger early" : early < 0 ? `${foe} is stronger early` : "Even early";
+    const l = late > 0 ? "you outscale" : late < 0 ? `${foe} outscales you` : "even late";
+    const tip = early < 0 && late > 0 ? " Survive the early game, time is on your side." : early > 0 && late < 0 ? " Get your lead early, a long game favours them." : early < 0 && late < 0 ? " Play around your team, do not look for the 1v1." : "";
+    return `${e}, ${l}.${tip}`;
+  },
+  thisMatchup: "This matchup", winRateVs: (c: string) => `Win rate vs ${c}`, gamesVs: (c: string) => `Games vs ${c}`, winRateAll: "Win rate, all games", tooFew: "Too few games",
+  timeline: "The build, minute by minute", timelineSub: "Each bar runs from the first component to the finished item, at the minutes high-elo players buy them. Move the pointer across to read the clock.",
+  phase: { early: "Early game", mid: "Mid game", late: "Late game" }, youStronger: "you are stronger", stronger: (c: string) => `${c} is stronger`, evenPhase: "even",
+  facing: "Facing you", yourBuild: "Your build", strongerAt: (p: string) => `Stronger: ${p.toLowerCase()}`, evenAt: (p: string) => `Even: ${p.toLowerCase()}`, wrFor: (c: string) => `win rate for ${c}`,
+  spent: "{m} min · {g} gold spent", loadout: "Before the game", skillOrder: "Skill order", strong: "strong", weak: "weak", scaleNote: "Ratings from 1 to 5, from each champion's kit.",
+  matchup: { favoured: "Favoured matchup", even: "Even matchup", hard: "Hard matchup", unknown: "–" },
   spellsSkills: "Spells and skills",
   summonerSpells: "Summoner spells",
   or: "or",
   maxOrder: "Max order",
+  nth: ["1st", "2nd", "3rd"],
+  jungle: "Your jungle", jungleSub: (n: string, c: string) => `From ${n} high-elo games of ${c} in the jungle.`, firstKill: "First lane kill", median: "median time", before4: "of games with a kill before 4:00", before4Short: "with a kill before 4:00", firstKillShort: "first kill", topLane: "Most visited lane", ofKills: "of kills", killsIn: "Lane kills before 10:00", ganksTip: (l: string) => `First kills mostly land ${l}: finish your first clear on that side.`, laneAt: { TOP: "top", MIDDLE: "mid", BOTTOM: "bot" }, laneShort: { TOP: "Top", MIDDLE: "Mid", BOTTOM: "Bot" }, theirJungle: (c: string) => `${c}, across`, camps: { gromp: "Gromp", blue: "Blue buff", wolves: "Wolves", raptors: "Raptors", red: "Red buff", krugs: "Krugs", scuttleTop: "Scuttle", scuttleBot: "Scuttle" }, epics: { baron: "Baron Nashor", dragon: "Dragon" },
   runes: "Runes",
   shard: ["Offense shard", "Flex shard", "Defense shard"],
   lanePlan: "Lane plan",
@@ -127,14 +149,32 @@ const T = dict({
     with: "avec",
     and: "et",
     versus: "contre",
-    laneOpponent: "Adversaire de lane",
+    changeFoe: "Changer",
+    laneOpponent: "Adversaire de lane", directOpponent: "Jungler adverse",
     winRate: "Taux de victoire",
     highEloGames: "Parties high-elo",
     thisLane: "Cette lane",
+    analysed: (n) => `${n} parties analysées`, overall: (c, wr, n) => `${c} en général : ${wr} sur ${n} parties`,
+    power: "Rapport de force", earlyGame: "Début de partie", killPressure: "Potentiel de kill", lateGame: "Fin de partie",
+    profile: { early: "champion d'early", late: "champion de late game", always: "fort toute la partie", steady: "régulier" },
+    read: (foe, early, late) => {
+      const e = early > 0 ? "Tu es plus fort en début de partie" : early < 0 ? `${foe} est plus fort en début de partie` : "Début de partie équilibré";
+      const l = late > 0 ? "tu scales mieux" : late < 0 ? `${foe} scale mieux que toi` : "fin de partie équilibrée";
+      const tip = early < 0 && late > 0 ? " Survis au début de partie, le temps joue pour toi." : early > 0 && late < 0 ? " Prends ton avance tôt, une partie longue l'avantage." : early < 0 && late < 0 ? " Joue avec ton équipe, ne cherche pas le 1v1." : "";
+      return `${e}, ${l}.${tip}`;
+    },
+    thisMatchup: "Ce match-up", winRateVs: (c) => `Victoires contre ${c}`, gamesVs: (c) => `Parties contre ${c}`, winRateAll: "Victoires, toutes parties", tooFew: "Trop peu de parties",
+    timeline: "Le build, minute par minute", timelineSub: "Chaque barre va du premier composant à l'objet terminé, aux minutes où les joueurs high-elo les achètent. Passe la souris pour lire l'horloge.",
+    phase: { early: "Début de partie", mid: "Milieu de partie", late: "Fin de partie" }, youStronger: "tu es plus fort", stronger: (c) => `${c} est plus fort`, evenPhase: "équilibré",
+    facing: "En face", yourBuild: "Ton build", strongerAt: (p) => `Plus fort · ${p.toLowerCase()}`, evenAt: (p) => `Égal · ${p.toLowerCase()}`, wrFor: (c) => `de victoires pour ${c}`,
+    spent: "{m} min · {g} golds dépensés", loadout: "Avant la partie", skillOrder: "Ordre des compétences", strong: "fort", weak: "faible", scaleNote: "Notes de 1 à 5, d'après le kit de chaque champion.",
+    matchup: { favoured: "Match-up favorable", even: "Match-up équilibré", hard: "Match-up difficile", unknown: "–" },
     spellsSkills: "Sorts et compétences",
     summonerSpells: "Sorts d'invocateur",
     or: "ou",
     maxOrder: "Ordre de montée",
+    nth: ["1er", "2e", "3e"],
+    jungle: "Ta jungle", jungleSub: (n: string, c: string) => `D’après ${n} parties de ${c} en jungle, high elo.`, firstKill: "Premier kill en lane", median: "temps médian", before4: "des parties avec un kill avant 4:00", before4Short: "avec un kill avant 4:00", firstKillShort: "premier kill", topLane: "Lane la plus visitée", ofKills: "des kills", killsIn: "Kills en lane avant 10:00", ganksTip: (l: string) => `Les premiers kills tombent surtout ${l} : finis ton premier tour de camps de ce côté.`, laneAt: { TOP: "en top", MIDDLE: "au mid", BOTTOM: "en bot" }, laneShort: { TOP: "Top", MIDDLE: "Mid", BOTTOM: "Bot" }, theirJungle: (c: string) => `${c}, en face`, camps: { gromp: "Gromp", blue: "Buff bleu", wolves: "Loups", raptors: "Raptors", red: "Buff rouge", krugs: "Krugs", scuttleTop: "Crabe", scuttleBot: "Crabe" }, epics: { baron: "Baron Nashor", dragon: "Dragon" },
     runes: "Runes",
     shard: ["Fragment offensif", "Fragment flexible", "Fragment défensif"],
     lanePlan: "Plan de lane",
@@ -241,38 +281,11 @@ async function LowSample({ games }: { games: number }) {
   return games < LOW_SAMPLE ? <span className="ml-1.5 rounded-full bg-enemy/15 px-1.5 py-0.5 text-[10px] font-bold text-enemy">{t.lowSample}</span> : null;
 }
 
-function Panel({ title, n: num, children }: { title: string; n: string; children: ReactNode }) {
-  return (
-    <section className="card rise p-5" style={{ "--i": 1 } as React.CSSProperties}>
-      <h3 className="hud mb-3.5"><span className="hud-n">{num}</span>{title}</h3>
-      {children}
-    </section>
-  );
-}
-
 /** The five rune trees, in the colours the game gives them. */
 const TREE: Record<number, string> = { 8000: "#d9b86c", 8100: "#f0566a", 8200: "#a3a8ff", 8300: "#4fd0dc", 8400: "#8fdb84" };
 const treeColor = (id: number) => TREE[id] ?? "var(--color-label)";
-
-/** A rune tree as a long tinted capsule: its name, then its runes spread along a thin line. */
-async function Tree({ id, label, children, className = "" }: { id?: number; /** For a capsule that is not a rune tree (the shards). */ label?: string; children: ReactNode; className?: string }) {
-  const { lang } = await L();
-  const c = id === undefined ? "#9aa0bd" : treeColor(id);
-  return (
-    <div className={`flex shrink-0 items-center gap-3 rounded-2xl px-3 py-1.5 ${className}`} style={{ background: `linear-gradient(120deg, color-mix(in oklab, ${c} 20%, transparent), color-mix(in oklab, ${c} 4%, transparent))`, boxShadow: `inset 0 0 0 1px color-mix(in oklab, ${c} 38%, transparent)` }}>
-      {(label ?? id) !== undefined && <p className="cap shrink-0 text-[10px] font-bold" style={{ color: c }}>{label ?? rune(id!, lang)?.name}</p>}
-      <div className="relative flex min-h-[48px] flex-1 items-center justify-between gap-2">
-        <span aria-hidden className="absolute inset-x-4 top-1/2 h-px" style={{ background: `color-mix(in oklab, ${c} 55%, transparent)` }} />
-        {children}
-      </div>
-    </div>
-  );
-}
-
 /** Same items counted once: [id, how many]. */
 const stack = (ids: number[]) => [...ids.reduce((m, id) => m.set(id, (m.get(id) ?? 0) + 1), new Map<number, number>())];
-/** Data Dragon versions run 10 behind the public patch name (16.23 is patch 26.23). */
-const patchName = (v: string) => v.replace(/^(\d+)/, (m) => String(Number(m) + 10));
 
 /** Text colour per kind of swap; the names are in T.kind. */
 const KIND = {
@@ -303,29 +316,6 @@ const Gold = async ({ g }: { g: number }) => {
 const minute = (x: number) => `${Math.max(1, Math.round(x))} min`;
 const Count = ({ k }: { k: number }) => (k > 1 ? <span aria-hidden className="absolute -bottom-1 -right-1 rounded-md bg-deep px-1 text-[10px] font-bold leading-4 ring-1 ring-white/20">{k}</span> : null);
 
-/** The whole build at a glance, on a lit rail, in the order the items get finished. */
-async function FinalBuild({ steps }: { steps: Step[] }) {
-  const { t } = await L();
-  return (
-    <section className="card rise p-5" style={{ "--i": 1 } as React.CSSProperties}>
-      <h3 className="hud"><span className="hud-n">01</span>{t.finalBuild}</h3>
-      <ol className="rail stagger mt-3.5 grid grid-cols-3 gap-y-5 sm:grid-cols-6">
-        {steps.filter((x) => x.slot).map((x, i) => (
-          <li key={x.item} className="lift flex flex-col items-center gap-1.5 px-1 text-center">
-            <span className="font-display text-xs font-bold text-label">≈ {minute(x.at)}</span>
-            <span className="relative">
-              <span className={`slot ${x.slot!.adapted ? "!bg-accent shadow-[0_0_26px_-4px_var(--color-accent)]" : ""}`}><ItemIcon id={x.item} size={54} end={i >= 4} /></span>
-              <span aria-hidden className="btn-grad absolute -left-2 -top-2 grid size-[22px] place-items-center rounded-full font-display text-[11px] font-bold">{i + 1}</span>
-            </span>
-            <span className="text-xs font-semibold leading-tight">{itemName(x.item, t)}</span>
-            {x.slot!.adapted && <span className="text-[11px] font-semibold text-accent">{t.forComp}</span>}
-          </li>
-        ))}
-      </ol>
-    </section>
-  );
-}
-
 /** Small marks for the three first-back states: a shield (even), crossed swords (kill), a cartoon skull (death). */
 const MARK = {
   even: <><path d="M12 2.5 20 5.5v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-6z" fill="currentColor" fillOpacity=".25" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" /><path d="M8.5 11.5h7" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" /></>,
@@ -340,45 +330,9 @@ const BACK = {
   death: ["var(--color-enemy)", "text-enemy"],
 } as const;
 
-/** The first back, three ways: what players buy when even, ahead in kills, or behind. */
-async function FirstBack({ plans }: { plans: BackPlan[] }) {
-  if (!plans.length) return null;
-  const { t, pct, n } = await L();
-  return (
-    <section className="card rise px-5 py-4" style={{ "--i": 2 } as React.CSSProperties}>
-      <h3 className="hud"><span className="hud-n">05</span>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/dd/ui/recall.png" alt="" width={24} height={24} className="size-6 rounded-lg ring-1 ring-white/20" />{t.firstBack} <span className="font-sans text-xs font-normal text-mute max-sm:hidden">≈ {minute(plans[0].minute)} · {t.firstBackSub}</span></h3>
-      <ul className="stagger mt-3 grid gap-2.5 md:grid-cols-3">
-        {plans.map((p) => {
-          const [title, sub] = t.back[p.state];
-          const [color, tone] = BACK[p.state];
-          const gold = p.items.reduce((sum, id) => sum + (item(id)?.gold ?? 0), 0);
-          return (
-            <li key={p.state} title={sub} className="lift pop rounded-2xl bg-white/[0.04] px-3 py-2.5 ring-1 ring-white/10 hover:bg-white/[0.08]"
-              style={{ boxShadow: `inset 0 2px 0 ${color}, 0 14px 30px -24px ${color}` }}>
-              <p className="flex items-center justify-between gap-2">
-                <span className={`inline-flex items-center gap-1.5 font-display text-sm font-bold ${tone}`}>
-                  <svg aria-hidden viewBox="0 0 24 24" fill="none" className="size-[18px] drop-shadow-[0_0_6px_currentColor]">{MARK[p.state]}</svg>{title}
-                </span>
-                <span className="text-[10px] text-mute">{t.of(pct(p.share, 0), n(p.games), p.vs)}</span>
-              </p>
-              <p className="mt-1.5 flex items-center gap-2">
-                {stack(p.items).map(([id, k]) => <span key={id} className="relative inline-flex shrink-0"><ItemIcon id={id} size={30} /><Count k={k} /></span>)}
-                <span className="min-w-0 truncate text-[13px] font-semibold">{stack(p.items).map(([id, k]) => `${k > 1 ? `${k}× ` : ""}${itemName(id, t)}`).join(" + ")}</span>
-                <Gold g={gold} />
-              </p>
-            </li>
-          );
-        })}
-      </ul>
-    </section>
-  );
-}
-
-/** The purchases grouped by finished item: one card per item, in the order they get finished, its parts left to right. */
-async function Steps({ build, steps }: { build: Build; steps: Step[] }) {
-  const { t, pct } = await L();
+/** The build drawn over the game clock: one bar per item, from its first component to the minute it is finished, cascading down the page. */
+async function Timeline({ build, steps, backs, phases }: { build: Build; steps: Step[]; backs: BackPlan[]; phases?: { early: number; late: number; foe: string } }) {
+  const { t, pct, n, lang } = await L();
   // Each part goes to the item it builds into; a part with no target joins the next finished item.
   const cards: { done: Step; parts: Step[] }[] = [];
   const parts = new Map<number, Step[]>();
@@ -390,73 +344,125 @@ async function Steps({ build, steps }: { build: Build; steps: Step[] }) {
     } else if (x.into !== undefined) parts.set(x.into, [...(parts.get(x.into) ?? []), x]);
     else loose.push(x);
   }
-  const num = "grid size-6 shrink-0 place-items-center rounded-full font-cond text-xs font-bold";
+  if (!cards.length) return null;
+  const max = Math.max(20, ...steps.map((x) => x.at)) + 1.4;
+  const X = (m: number) => Math.round((Math.max(0, Math.min(max, m)) / max) * 10000) / 100;
+  const ticks = Array.from({ length: Math.floor(max / 5) }, (_, i) => (i + 1) * 5);
+  // Gold spent by each purchase, starter included: what the playhead reads out.
+  let sum = (build.starter?.items ?? []).reduce((s, id) => s + (item(id)?.gold ?? 0), 0);
+  const spend: [number, number][] = [[0, sum], ...steps.map((x) => [x.at, (sum += x.gold)] as [number, number])];
+  // The three phases of a game, tinted by who is stronger when the champion sheets say so.
+  const cut = [0, Math.min(14, max), Math.min(25, max), max];
+  const tone = (s: number | undefined) => (s === undefined || s === 0 ? "" : s > 0 ? "is-me" : "is-foe");
+  const who = (s: number | undefined) => (s === undefined || !phases ? "" : s > 0 ? t.youStronger : s < 0 ? t.stronger(phases.foe) : t.evenPhase);
+  const bands = [
+    { name: t.phase.early, tone: tone(phases?.early), note: who(phases?.early) },
+    { name: t.phase.mid, tone: "", note: "" },
+    { name: t.phase.late, tone: tone(phases?.late), note: who(phases?.late) },
+  ].map((b, i) => ({ ...b, from: X(cut[i]), to: X(cut[i + 1]) })).filter((b) => b.to - b.from > 4);
+  const back = backs[0] ? X(backs[0].minute) : 0;
   return (
-    <section className="card rise p-5" style={{ "--i": 3 } as React.CSSProperties}>
-      <h3 className="hud"><span className="hud-n">06</span>{t.steps}</h3>
-      <p className="mt-1 text-sm text-mute">{t.stepsSub}</p>
-      {build.starter && (
-        <div className="mt-4 flex items-center gap-3 rounded-xl bg-white/[0.03] px-4 py-3 ring-1 ring-white/10">
-          <span className={`${num} bg-white/[0.08] text-mute`}>0</span>
-          <span className="text-[15px] font-semibold">{t.start}</span>
-          <span className="flex gap-2">{stack(build.starter.items).map(([id, k]) => <span key={id} className="relative inline-flex"><ItemIcon id={id} size={32} /><Count k={k} /></span>)}</span>
-          <span className="ml-auto text-xs text-mute">{pct(build.starter.share, 0)} {t.play}</span>
-        </div>
-      )}
-      <ol className="mt-3 grid gap-3 md:grid-cols-2 xl:grid-cols-3">
-        {cards.map(({ done, parts: ps }, i) => {
-          const s = done.slot!;
-          return (
-            <li key={`${done.item}-${i}`} className={`flex flex-col rounded-xl p-4 ring-1 ${s.adapted ? "bg-accent/[0.05] ring-accent/30" : "bg-white/[0.03] ring-white/10"}`}>
-              <div className="flex items-center gap-3">
-                <span className={`${num} bg-ally/20 text-ally`}>{i + 1}</span>
-                <ItemIcon id={done.item} size={44} end={i % 3 === 2} className={s.adapted ? "ring-2 ring-accent" : ""} />
-                <span className="min-w-0 flex-1 leading-tight">
-                  <span className="block truncate text-[15px] font-semibold">{itemName(done.item, t)}</span>
-                  <span className="block text-xs text-mute">{t.ready(minute(done.at))}</span>
+    <section className="card rise tl" style={{ "--i": 3 } as React.CSSProperties}>
+      <div className="px-5 pt-5">
+        <h3 className="hud"><span className="hud-n auto" />{t.timeline}</h3>
+        <p className="mt-1 text-sm text-mute">{t.timelineSub}</p>
+      </div>
+      <div className="tl-scroll">
+        <BuildClock max={max} spend={spend} label={t.spent} locale={lang === "fr" ? "fr-FR" : "en-US"}>
+          <div aria-hidden className="tl-grid">{ticks.map((m) => <i key={m} style={{ left: `${X(m)}%` }} />)}</div>
+          <div className="tl-ruler">
+            <div className="tl-bands">
+              {bands.map((b) => (
+                <span key={b.name} className={`tl-band ${b.tone}`} style={{ left: `${b.from}%`, width: `${b.to - b.from}%` }}>
+                  <b>{b.name}</b>{b.note && <em>{b.note}</em>}
                 </span>
-              </div>
-              {ps.length > 0 && (
-                <div className="mt-4">
-                  <p className="text-[11px] text-mute">{t.buyOrder}</p>
-                  <ol className="mt-1.5 flex flex-wrap items-center gap-x-1.5 gap-y-2">
-                    {ps.map((x, k) => (
-                      <li key={`${x.item}-${k}`} className="flex items-center gap-1.5">
-                        {k > 0 && <span aria-hidden className="text-xs text-mute/60">+</span>}
-                        <span className="flex flex-col items-center gap-0.5">
-                          <ItemIcon id={x.item} size={30} />
-                          <Coins value={x.gold} size={9} className="text-[10px] text-mute" />
-                        </span>
-                      </li>
-                    ))}
-                    <li className="flex items-center gap-1.5">
-                      <span aria-hidden className="text-xs text-mute/60">+</span>
-                      <span className="flex flex-col items-center gap-0.5">
-                        <span className="flex h-[30px] items-center gap-1 rounded-md bg-white/[0.05] px-2 text-[11px] font-semibold tabular-nums ring-1 ring-white/10">
-                          <GoldIcon size={11} />{done.gold}
-                        </span>
-                        <span className="text-[10px] text-mute">{t.toFinish}</span>
-                      </span>
-                    </li>
-                  </ol>
+              ))}
+            </div>
+            <div aria-hidden className="tl-ticks">
+              <span style={{ left: 0 }} className="is-first">0</span>
+              {ticks.map((m) => <span key={m} style={{ left: `${X(m)}%` }}>{t.minute(m)}</span>)}
+            </div>
+          </div>
+
+          <ol className="tl-rows">
+            {build.starter && (
+              <li className="tl-row" style={{ "--k": 0 } as React.CSSProperties}>
+                <div className="tl-bar is-start">
+                  {stack(build.starter.items).map(([id, k]) => <span key={id} className="relative inline-flex"><ItemIcon id={id} size={34} /><Count k={k} /></span>)}
                 </div>
-              )}
-              {(s.adapted || s.swaps.length > 0) && (
-                <div className="mt-3 space-y-1.5 border-t border-white/10 pt-3">
+                <div className="tl-text">
+                  <p className="tl-name">{t.start}</p>
+                  <p className="tl-meta">{stack(build.starter.items).map(([id, k]) => `${k > 1 ? `${k}× ` : ""}${itemName(id, t)}`).join(" + ")} · {pct(build.starter.share, 0)} {t.play}</p>
+                </div>
+              </li>
+            )}
+            {backs.length > 0 && (
+              <li className="tl-row tl-back" style={{ "--k": 1 } as React.CSSProperties}>
+                <span className="tl-pad" style={{ width: `${back}%` }} />
+                <span className="tl-recall">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src="/dd/ui/recall.png" alt="" width={30} height={30} />
+                </span>
+                <div className="tl-text">
+                  <p className="tl-name">{t.firstBack} <span className="tl-meta">≈ {minute(backs[0].minute)} · {t.firstBackSub}</span></p>
+                  <ul className="tl-forks">
+                    {backs.map((p) => {
+                      const [title, sub] = t.back[p.state];
+                      const gold = p.items.reduce((s, id) => s + (item(id)?.gold ?? 0), 0);
+                      return (
+                        <li key={p.state} title={`${sub} · ${t.of(pct(p.share, 0), n(p.games), p.vs)}`} style={{ "--c": BACK[p.state][0] } as React.CSSProperties}>
+                          <span className="tl-fork-title"><svg aria-hidden viewBox="0 0 24 24" fill="none" className="size-[15px]">{MARK[p.state]}</svg>{title}</span>
+                          <span className="tl-fork-items">
+                            {stack(p.items).map(([id, k]) => <span key={id} className="relative inline-flex shrink-0"><ItemIcon id={id} size={26} /><Count k={k} /></span>)}
+                            <Coins value={n(gold)} size={10} className="text-[11px] font-semibold text-ink/80" />
+                          </span>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
+              </li>
+            )}
+            {cards.map(({ done, parts: ps }, i) => {
+              const s = done.slot!;
+              const from = X(Math.min(done.at - 1.6, ...ps.map((x) => x.at))), to = X(done.at);
+              const left = to > 55;
+              const total = done.gold + ps.reduce((g, x) => g + x.gold, 0);
+              const bar = (
+                <div className={`tl-bar ${s.adapted ? "is-comp" : ""}`}>
+                  {ps.map((x, k) => <span key={`${x.item}-${k}`} className="tl-part"><ItemIcon id={x.item} size={26} end={left} /></span>)}
+                  <span className="tl-done"><ItemIcon id={done.item} size={46} end={left} /><b aria-hidden>{i + 1}</b></span>
+                </div>
+              );
+              const text = (
+                <div className="tl-text">
+                  <p className="tl-name">{itemName(done.item, t)}</p>
+                  <p className="tl-meta">{t.ready(minute(done.at))} · <Coins value={n(total)} size={10} /></p>
                   {s.adapted && <Note title={t.kind.comp} tone="text-accent" text={s.adapted} />}
                   {s.swaps.map((w) => <Note key={w.kind} id={w.item} title={t.kind[w.kind]} tone={KIND[w.kind]} text={w.text} />)}
                 </div>
-              )}
-            </li>
-          );
-        })}
-      </ol>
+              );
+              return left ? (
+                <li key={`${done.item}-${i}`} className="tl-row is-left" style={{ "--k": i + 2 } as React.CSSProperties}>
+                  {text}
+                  <div className="tl-lead" style={{ width: `${to - from}%` }}>{bar}</div>
+                  <span className="tl-pad" style={{ width: `${100 - to}%` }} />
+                </li>
+              ) : (
+                <li key={`${done.item}-${i}`} className="tl-row" style={{ "--k": i + 2 } as React.CSSProperties}>
+                  <div className="tl-lead is-end" style={{ width: `${to}%` }}><div style={{ minWidth: `${((to - from) / to) * 100}%` }}>{bar}</div></div>
+                  {text}
+                </li>
+              );
+            })}
+          </ol>
+        </BuildClock>
+      </div>
     </section>
   );
 }
 
-/** The jungler card fills what is left of the last row of three. */
-const SPAN = ["xl:col-span-3", "xl:col-span-2", "xl:col-span-1"];
+
 /** Marks for tips that are not about one champion: a wave, a rising curve. */
 const TIP_MARK: Partial<Record<keyof typeof TIP, ReactNode>> = {
   wave: <path d="M2 8c2.5-3 5-3 7.5 0s5 3 7.5 0 3.5-2.5 5-2M2 15c2.5-3 5-3 7.5 0s5 3 7.5 0 3.5-2.5 5-2" />,
@@ -469,21 +475,10 @@ const VERDICT_TONE = { favoured: "text-ally", even: "text-ink", hard: "text-enem
 
 type Face = { id: string; name: string };
 const Chip = ({ c, pre }: { c: Face; pre: string }) => (
-  <span className="inline-flex items-center gap-1.5 rounded-full bg-black/45 py-0.5 pl-0.5 pr-2.5 text-xs font-semibold text-ink ring-1 ring-white/15 backdrop-blur">
+  <Link href={`/build/${c.id}`} className="inline-flex items-center gap-1.5 rounded-full bg-black/45 py-0.5 pl-0.5 pr-2.5 text-xs font-semibold text-ink ring-1 ring-white/15 backdrop-blur transition hover:ring-white/40">
     <Icon kind="champion" id={c.id} alt="" size={22} className="rounded-full" />{pre} {c.name}
-  </span>
+  </Link>
 );
-
-/** One headline number of the banner's stat strip. */
-function Stat({ label, value, tone = "text-ink", bar }: { label: string; value: string; tone?: string; bar?: number }) {
-  return (
-    <div className="px-4 py-2 sm:px-6">
-      <dt className="cap text-[10px] font-bold text-mute">{label}</dt>
-      <dd className={`glow-text font-display text-xl font-bold leading-tight tracking-tight sm:text-2xl ${tone}`}>{value}</dd>
-      {bar !== undefined && <span aria-hidden className="mt-1 block h-1 max-w-28 overflow-hidden rounded-full bg-white/10"><span className="btn-grad grow-x block h-full rounded-full" style={{ width: `${Math.round(100 * Math.min(1, Math.max(0.04, bar)))}%` }} /></span>}
-    </div>
-  );
-}
 
 /** One headline number with a thin bar under it. `mid`: the bar grows from the middle (50 %) to the right in blue or to the left in red. */
 function Meter({ label, value, fill, color, tone = "text-ink", mid }: { label: string; value: string; fill: number; color: string; tone?: string; mid?: boolean }) {
@@ -507,12 +502,48 @@ function Meter({ label, value, fill, color, tone = "text-ink", mid }: { label: s
 /** Where the champion stands in its role's tier list. */
 export type Standing = { tier: Tier; rank: number; of: number; pr: number; prMax: number; gMax: number };
 
+
+/** The role switch, drawn with the game's own position icons (public/dd/position, used as masks so they take the text colour). The name stays for screen readers and on hover. */
+function RoleLinks({ role, roles, roleHref, names }: { role: Role; roles: Role[]; roleHref: (r: Role) => string; names: Record<Role, string> }) {
+  return (
+    <>
+      {ROLES.filter((r) => roles.includes(r)).map((r) => (
+        <Link key={r} href={roleHref(r)} scroll={false} aria-current={r === role ? "true" : undefined} aria-label={names[r]} title={names[r]}
+          className={`role-pick ${r === role ? "btn-grad is-on" : ""}`}>
+          <i aria-hidden style={{ WebkitMaskImage: `url(/dd/position/${r}.svg)`, maskImage: `url(/dd/position/${r}.svg)` }} />
+        </Link>
+      ))}
+    </>
+  );
+}
+
+/** The patch and sample chips, then the role switch: above the banner, or above the content when the matchup sits in the side column. */
+async function RoleBar({ role, roles, roleHref, patch, games, className = "flex flex-wrap items-start justify-between gap-2" }: { role: Role; roles: Role[]; roleHref: (r: Role) => string; patch: string; games: number; className?: string }) {
+  const { t, roles: ROLE_NAME } = await L();
+  const chips = (
+    <p className="flex flex-wrap gap-1.5 text-xs">
+      <LowSample games={games} />
+    </p>
+  );
+  const nav = (
+    <nav aria-label={t.role} className="flex flex-wrap gap-1 rounded-full bg-black/55 p-1 ring-1 ring-white/15 backdrop-blur">
+      <RoleLinks role={role} roles={roles} roleHref={roleHref} names={ROLE_NAME} />
+    </nav>
+  );
+  return <div className={className}>{chips}{nav}</div>;
+}
+
 /** The face-off: both splash arts fading into a beam of light, names over them, then the stats on glass. */
-async function Hero({ me, mate, foe, foe2, role, patch, data, style, roles, roleHref, fullArt, standing }: {
-  standing?: Standing; me: Face; mate?: Face; foe?: Face; foe2?: Face; role: Role; patch: string; data: RealRole; style: Playstyle; roles: Role[]; roleHref: (r: Role) => string; fullArt?: boolean;
+async function Hero({ me, mate, foe, foe2, role, patch, data, style, roles, roleHref, fullArt, standing, changeFoeHref }: {
+  changeFoeHref?: string; standing?: Standing; me: Face; mate?: Face; foe?: Face; foe2?: Face; role: Role; patch: string; data: RealRole; style: Playstyle; roles: Role[]; roleHref: (r: Role) => string; fullArt?: boolean;
 }) {
   const { t, pct, n, lang, roles: ROLE_NAME } = await L();
   const name = "font-display text-[clamp(1.6rem,4.4vw,3.25rem)] font-bold leading-[0.95] tracking-tight [text-shadow:0_4px_30px_rgb(0_0_0/0.8)]";
+  // The matchup's own record against the opponent shown, when we have analysed games of it.
+  const seen = foe ? style.foes.find((f) => f.champ.id === foe.id) : undefined;
+  const mu = seen?.games && seen.winRate != null ? { games: seen.games, winRate: seen.winRate } : undefined;
+  const mine = sheet(me.id, lang), theirs = foe ? sheet(foe.id, lang) : undefined;
+  const bar = <RoleBar role={role} roles={roles} roleHref={roleHref} patch={patch} games={data.games} />;
   // Champion page, no lane opponent: the whole splash art, uncropped, beside the name and the numbers.
   if (fullArt && !foe) {
     return (
@@ -523,42 +554,36 @@ async function Hero({ me, mate, foe, foe2, role, patch, data, style, roles, role
           <div className="relative lg:order-last">
             <SkinArt name={me.name} />
             <nav aria-label={t.role} className="absolute right-4 top-4 flex flex-wrap gap-1 rounded-full bg-black/55 p-1 ring-1 ring-white/15 backdrop-blur">
-              {ROLES.filter((r) => roles.includes(r)).map((r) => (
-                <Link key={r} href={roleHref(r)} scroll={false} aria-current={r === role ? "true" : undefined}
-                  className={`inline-flex items-center rounded-full px-3.5 py-1.5 text-xs font-bold ${r === role ? "btn-grad" : "text-mute hover:text-ink"}`}>
-                  {ROLE_NAME[r]}
-                </Link>
-              ))}
+              <RoleLinks role={role} roles={roles} roleHref={roleHref} names={ROLE_NAME} />
             </nav>
           </div>
-          <div className="flex min-w-0 flex-col justify-between gap-5 p-5 sm:p-6 lg:pl-16 lg:pr-0">
-            <p className="flex flex-wrap gap-1.5 text-xs">
-              <span className="rounded-full bg-black/50 px-2.5 py-1 font-semibold text-ink ring-1 ring-white/15">{t.patch(patchName(patch))}</span>
-              <span className="rounded-full bg-black/50 px-2.5 py-1 text-mute ring-1 ring-white/15">{t.highElo}</span>
-              <LowSample games={data.games} />
-            </p>
+          {/* Name, skin and kit, then the numbers: one column, even gaps, centred against the art. */}
+          <div className="flex min-w-0 flex-col justify-center gap-7 p-5 sm:p-7 lg:py-8 lg:pl-10 lg:pr-2">
             <div className="min-w-0">
-              <p className="cap text-[10px] font-bold text-label">{ROLE_NAME[role]}</p>
-              <h2 className="font-display text-[clamp(2.2rem,5vw,4rem)] font-bold leading-[0.95] tracking-tight">{me.name}</h2>
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+                <h2 className="font-display text-[clamp(2.2rem,5vw,4rem)] font-bold leading-[1.02] tracking-tight">{me.name}</h2>
+                <span className="role-word">{role === "UTILITY" ? "Sup" : ROLE_NAME[role]}</span>
+                <LowSample games={data.games} />
+              </div>
               <SkinName label="Skin" />
               <Kit championId={me.id} />
               {mate && <p className="mt-2"><Chip c={mate} pre={t.with} /></p>}
             </div>
             {/* The headline numbers, straight on the banner (no box): the tier and rank in the tier's colour, then win rate, pick rate and games as bars. */}
-            <dl className="w-full max-w-[20rem] space-y-3.5 border-l-2 pl-4" style={{ borderColor: standing ? tierColor(standing.tier) : "rgb(255 255 255 / 0.15)" }}>
+            <dl className="w-full max-w-[21rem] space-y-4 border-l-2 pl-5" style={{ borderColor: standing ? tierColor(standing.tier) : "rgb(255 255 255 / 0.15)" }}>
               {standing ? (
                 <div className="flex items-center gap-3">
                   <TierBadge tier={standing.tier} size={46} />
                   <div className="min-w-0">
-                    <dt className="cap text-[10px] font-bold text-mute">{t.stRank} · {ROLE_NAME[role]}</dt>
+                    <dt className="cap text-[10px] font-bold text-mute">{t.stRank}</dt>
                     <dd className="font-display text-2xl font-bold leading-none tracking-tight tabular-nums" style={{ color: standing.tier === "D" ? "#d0525f" : tierColor(standing.tier) }}>
                       {standing.rank}<span className="ml-1 text-base font-semibold text-mute">/ {standing.of}</span>
                     </dd>
                   </div>
                 </div>
               ) : <p className="text-xs font-semibold text-mute">{t.stUnranked}</p>}
-              <Meter mid label={t.winRate} value={pct(data.winRate)} tone={data.winRate >= 0.5 ? "text-ally" : "text-enemy"}
-                color={data.winRate >= 0.5 ? "#86b9e8" : "#e8877c"} fill={(data.winRate - 0.5) / 0.08} />
+              <Meter label={t.winRate} value={pct(data.winRate)} tone={data.winRate >= 0.5 ? "text-ally" : "text-enemy"}
+                color={data.winRate >= 0.5 ? "#86b9e8" : "#e8877c"} fill={data.winRate} />
               {standing && <Meter label={t.stPick} value={pct(standing.pr)} color="var(--color-accent)" fill={standing.pr / standing.prMax} />}
               <Meter label={t.highEloGames} value={n(data.games)} color="rgb(255 255 255 / 0.45)" fill={standing ? data.games / standing.gMax : 0} />
             </dl>
@@ -569,56 +594,89 @@ async function Hero({ me, mate, foe, foe2, role, patch, data, style, roles, role
       </section>
     );
   }
-  return (
-    <section className="card rise relative isolate overflow-hidden">
-      <div aria-hidden className="absolute inset-0 -z-10">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={`/dd/splash/${me.id}.webp`} alt="" className={`hero-l absolute inset-y-0 left-0 h-full object-cover object-[50%_20%] ${foe ? "w-[64%]" : "w-full"}`} />
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        {foe && <img src={`/dd/splash/${foe.id}.webp`} alt="" className="hero-r absolute inset-y-0 right-0 h-full w-[64%] object-cover object-[50%_20%]" />}
-        <div className="absolute inset-y-0 left-0 w-1/2 bg-gradient-to-r from-ally/30 to-transparent mix-blend-screen" />
-        {foe && <div className="absolute inset-y-0 right-0 w-1/2 bg-gradient-to-l from-enemy/30 to-transparent mix-blend-screen" />}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0a0b14] via-[#0a0b14]/45 to-[#0a0b14]/10" />
-        {foe && <div className="absolute inset-y-0 left-1/2 w-px -translate-x-1/2 bg-gradient-to-b from-transparent via-white/70 to-transparent shadow-[0_0_30px_3px_rgb(140_120_255/0.9)]" />}
-      </div>
-
-      <div className="flex flex-wrap items-start justify-between gap-2 p-4 sm:p-5">
-        <p className="flex flex-wrap gap-1.5 text-xs">
-          <span className="rounded-full bg-black/50 px-2.5 py-1 font-semibold text-ink ring-1 ring-white/15 backdrop-blur">{t.patch(patchName(patch))}</span>
-          <span className="rounded-full bg-black/50 px-2.5 py-1 text-mute ring-1 ring-white/15 backdrop-blur">{t.highElo}</span>
-          <LowSample games={data.games} />
-        </p>
-        <nav aria-label={t.role} className="flex flex-wrap gap-1 rounded-full bg-black/55 p-1 ring-1 ring-white/15 backdrop-blur">
-          {ROLES.filter((r) => roles.includes(r)).map((r) => (
-            <Link key={r} href={roleHref(r)} scroll={false} aria-current={r === role ? "true" : undefined}
-              className={`inline-flex items-center rounded-full px-3.5 py-1.5 text-xs font-bold ${r === role ? "btn-grad" : "text-mute hover:text-ink"}`}>
-              {ROLE_NAME[r]}
-            </Link>
-          ))}
-        </nav>
-      </div>
-
-      <div className={`grid items-end gap-3 px-4 pb-4 pt-2 sm:px-6 sm:pt-3 ${foe ? "grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)]" : ""}`}>
-        <div className="min-w-0">
-          <p className="cap text-[10px] font-bold text-label">{t.you} · {ROLE_NAME[role]}</p>
-          <h2 className={name}>{me.name}</h2>
-          {mate && <p className="mt-2"><Chip c={mate} pre={t.with} /></p>}
+  if (!foe) {
+    return (
+      <section className="card rise relative isolate overflow-hidden">
+        <div aria-hidden className="absolute inset-0 -z-10">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={`/dd/splash/${me.id}.webp`} alt="" className="hero-l absolute inset-y-0 left-0 h-full w-full object-cover object-[50%_20%]" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0a0b14] via-[#0a0b14]/45 to-[#0a0b14]/10" />
         </div>
-        {foe && <span aria-label={t.versus} className="grad-text self-center px-[0.18em] font-display text-4xl font-bold italic leading-none sm:text-6xl [filter:drop-shadow(0_0_18px_rgb(110_120_255/0.8))]">VS</span>}
-        {foe && (
-          <div className="min-w-0 text-right">
-            <p className="cap text-[10px] font-bold text-enemy">{t.laneOpponent}</p>
-            <p className={name}>{foe.name}</p>
-            {foe2 && <p className="mt-2"><Chip c={foe2} pre={t.and} /></p>}
-          </div>
-        )}
+        <div className="flex flex-wrap items-start justify-between gap-2 p-4 sm:p-5">{bar}</div>
+        <div className="px-4 pb-6 pt-16 sm:px-6">
+          <p className="cap text-[10px] font-bold text-label">{t.you} · {ROLE_NAME[role]}</p>
+          <h2 className={name}><Link href={`/build/${me.id}`} className="champ-name">{me.name}</Link></h2>
+          {mate && <p className="mt-2"><Chip c={mate} pre={t.with} /></p>}
+          <p className="mt-3 text-xs text-mute">{t.overall(me.name, pct(data.winRate), n(data.games))}</p>
+        </div>
+      </section>
+    );
+  }
+  // Facing an opponent: the two splash arts melt into each other across the band, a little darkened (the one under the pointer brightens).
+  // Under each name, what that champion has the upper hand on; in the middle, the matchup's win rate bar and verdict.
+  const kind = (k: { early: number; scaling: number }) => (k.scaling - k.early >= 2 ? "late" : k.early - k.scaling >= 2 ? "early" : k.early >= 4 && k.scaling >= 4 ? "always" : "steady") as "late" | "early" | "always" | "steady";
+  const rowsPw = mine && theirs ? [
+    { label: t.earlyGame, a: mine.early, b: theirs.early },
+    { label: t.lateGame, a: mine.scaling, b: theirs.scaling },
+  ] : [];
+  // The balance of power between the two names: per phase, your bar runs left in blue, theirs right in red (1 to 5 each),
+  // drawn like the meters of the champion page; the side ahead is lit. The bars grow from the centre on arrival.
+  const power = rowsPw.length > 0 && (
+    <div className="vs-pw" role="img" aria-label={rowsPw.map((r) => `${r.label}: ${me.name} ${r.a}/5, ${foe.name} ${r.b}/5`).join(". ")}>
+      {rowsPw.map((r, j) => (
+        <div key={r.label} className={`vs-pw-row ${r.a > r.b ? "me-up" : r.b > r.a ? "foe-up" : ""}`}>
+          <span className={`vs-meter is-me ${r.a >= 5 ? "is-max" : ""}`}><i style={{ width: `${r.a * 20}%`, "--k": j } as React.CSSProperties} /></span>
+          <span className="vs-pw-label">{r.label}</span>
+          <span className={`vs-meter is-foe ${r.b >= 5 ? "is-max" : ""}`}><i style={{ width: `${r.b * 20}%`, "--k": j } as React.CSSProperties} /></span>
+        </div>
+      ))}
+    </div>
+  );
+  return (
+    <section className="card rise vs">
+      <div aria-hidden className="vs-art">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={bannerSrc(me.id)} alt="" className="vs-img is-me" />
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={bannerSrc(foe.id)} alt="" className="vs-img is-foe" />
+        <span className="vs-shade" />
       </div>
+      {/* Pointing at a half brightens its art and opens that champion's page on click. */}
+      <Link href={`/build/${me.id}`} className="vs-zone is-me" aria-label={me.name} tabIndex={-1} />
+      <Link href={`/build/${foe.id}`} className="vs-zone is-foe" aria-label={foe.name} tabIndex={-1} />
 
-      <dl className="grid grid-cols-3 divide-x divide-white/10 border-t border-white/10 bg-black/40 backdrop-blur-md">
-        <Stat label={t.winRate} value={pct(data.winRate)} tone={data.winRate >= 0.5 ? "text-ally" : "text-enemy"} bar={(data.winRate - 0.4) / 0.2} />
-        <Stat label={t.highEloGames} value={n(data.games)} />
-        <Stat label={t.thisLane} value={t.verdict[style.verdict]} tone={VERDICT_TONE[style.verdict]} />
-      </dl>
+      <div className="vs-body">
+        {bar}
+        <div className="vs-sides">
+          <div className="vs-side is-me">
+            <p className="cap text-[10px] font-bold"><span className="vs-you">{t.yourBuild}</span>{mine && kind(mine) !== "steady" && <span className="vs-kind">{t.profile[kind(mine)]}</span>}</p>
+            <h2 className={`vs-name ${Math.max(me.name.length, foe.name.length) > 10 ? "is-long" : ""}`}><Link href={`/build/${me.id}`} className="champ-name">{me.name}</Link></h2>
+            {mate && <p className="mt-1.5"><Chip c={mate} pre={t.with} /></p>}
+          </div>
+          {power}
+          <div className="vs-side is-foe">
+            <p className="cap text-[10px] font-bold text-enemy">
+              {changeFoeHref && <Link href={changeFoeHref} scroll={false} className="vs-change">{t.changeFoe}</Link>}
+              {theirs && kind(theirs) !== "steady" && <span className="vs-kind">{t.profile[kind(theirs)]}</span>}
+            </p>
+            <p className={`vs-name ${Math.max(me.name.length, foe.name.length) > 10 ? "is-long" : ""}`}><Link href={`/build/${foe.id}`} className="champ-name">{foe.name}</Link></p>
+            {foe2 && <p className="mt-1.5"><Chip c={foe2} pre={t.and} /></p>}
+          </div>
+        </div>
+        <div className="vs-score">
+          {mu && (
+            <div className="vs-wr" role="img" aria-label={`${me.name} ${pct(mu.winRate)}, ${foe.name} ${pct(1 - mu.winRate)}`}>
+              <b className="text-ally">{pct(mu.winRate)}</b>
+              <span className="vs-bar" style={{ "--w": `${(mu.winRate * 100).toFixed(1)}%` } as React.CSSProperties}><i /></span>
+              <b className="text-enemy">{pct(1 - mu.winRate)}</b>
+            </div>
+          )}
+          <p className="vs-verdict">
+            <strong className={VERDICT_TONE[style.verdict]}>{style.verdict === "unknown" ? t.tooFew : t.matchup[style.verdict]}</strong>
+            <span>{mu ? t.analysed(n(mu.games)) : t.overall(me.name, pct(data.winRate), n(data.games))}</span>
+          </p>
+        </div>
+      </div>
     </section>
   );
 }
@@ -631,9 +689,42 @@ function maxOrder(order: string) {
 }
 
 
+const mmss = (m: number) => { const s = Math.round(m * 60); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
+
+/** Junglers only, third column of "Before the game": where and when this champion gets its first lane kills (analyze.py gank_profile), on the Rift. */
+async function JungleBlock({ championId, championName, keystone, foe }: { championId: string; championName: string; keystone?: number; foe?: { id: string; name: string } }) {
+  const { t, n, pct } = await L();
+  const all = gankProfile(championId);
+  if (!all || all.games < 30) return null;
+  const k = keystone !== undefined ? all.byKeystone?.[keystone] : undefined;
+  const g = k && k.games >= 100 ? k : all;
+  const lanes = (["TOP", "MIDDLE", "BOTTOM"] as const).map((l) => ({ l, v: g.lanes[l] ?? 0 }));
+  const best = lanes.reduce((a, b) => (b.v > a.v ? b : a));
+  const them = foe ? gankProfile(foe.id) : undefined;
+  return (
+    <div className="kit-col kit-jg">
+      <p className="kit-title">{t.killsIn}<span>{t.games(n(g.games))}</span></p>
+      <div className="kit-body">
+        <JungleMap lanes={g.lanes} best={best.l} laneNames={t.laneShort} campNames={t.camps} epicNames={t.epics} />
+      </div>
+      <p className="kit-foot jg-line">
+        <span><b>{pct(g.before4, 0)}</b> {t.before4Short}</span>
+        {g.firstKill !== null && <span><b>{mmss(g.firstKill)}</b> {t.firstKillShort}</span>}
+        {foe && them?.firstKill != null && (
+          <span className="is-them"><Icon kind="champion" id={foe.id} alt={foe.name} size={18} className="!rounded-full" /><b>{mmss(them.firstKill)}</b> {foe.name}</span>
+        )}
+      </p>
+    </div>
+  );
+}
+
 export async function BuildView({
-  championId, championName, patch, role, data, roles, roleHref, build, style, fullArt, standing,
+  championId, championName, patch, role, data, roles, roleHref, build, style, fullArt, standing, afterHero, changeFoeHref,
 }: {
+  /** Champion page with an opponent set: where "change" leads (the page without it). */
+  changeFoeHref?: string;
+  /** Rendered right under the banner (the matchup picker on the champion page). */
+  afterHero?: React.ReactNode;
   standing?: Standing;
   /** Data Dragon id, e.g. "Kaisa": used for the ability icons. */
   championId: string;
@@ -652,130 +743,160 @@ export async function BuildView({
   const laners = style.foes.filter((f) => f.where === "lane");
   const foe = laners.find((f) => f.role === role) ?? laners[0];
   const foe2 = laners.find((f) => f !== foe);
-  const { lang, t, pct, n } = await L();
+  const { lang, t, pct } = await L();
   const steps = buildSteps(build, data, (id) => item(id)?.gold ?? 0);
   const jungler = style.foes.find((f) => f.where === "jungle");
   const plan = lanePlan({ me: { id: championId, name: championName }, role, mate: style.mate, laners: laners.map((f) => f.champ),
     jungler: jungler && { ...jungler.champ, keystone: jungler.keystone }, kit: (id) => sheet(id, lang), profiles, ranged: isRanged, partnerLine: style.partner,
     ganks: gankProfile, runeName: (id) => rune(id, lang)?.name, lang });
+  // Power over the game, from the champion sheets (1 to 5): who is stronger early, who scales, and what kind of champion each one is.
+  const mine = sheet(championId, lang), theirs = foe ? sheet(foe.champ.id, lang) : undefined;
+  const power = mine && theirs && foe ? { mine, theirs, foe: foe.champ, early: Math.sign(mine.early - theirs.early), late: Math.sign(mine.scaling - theirs.scaling) } : undefined;
+  const rune0 = data.runes[0], skills = data.skillOrder[0], spells0 = data.spells[0];
+  const hasJungle = role === "JUNGLE" && (gankProfile(championId)?.games ?? 0) >= 30;
   return (
-    <div className="space-y-5">
+    <div className="bv space-y-5">
+      {/* The first screen: banner, lane plan and "before the game" fill the window exactly, so the next section starts below the fold instead of being cut. */}
+      <div className="bv-first">
       <Hero me={{ id: championId, name: championName }} mate={style.mate} foe={foe?.champ} foe2={foe2?.champ}
-        role={role} patch={patch} data={data} style={style} roles={roles} roleHref={roleHref} fullArt={fullArt} standing={standing} />
-
-      {/* One wide column in horizontal bands: no side column scrolling at its own pace. */}
-      <div className="grid gap-5 xl:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)]">
-        <FinalBuild steps={steps} />
-
-        <Panel title={t.spellsSkills} n="02">
-          <div className="grid grid-cols-2 gap-3">
-            {data.spells.slice(0, 1).map((o, i) => (
-              <div key={i} className="min-w-0">
-                <p className="cap mb-2 text-[10px] font-bold text-mute">{t.summonerSpells}</p>
-                <span className="flex gap-1.5">{o.spells.map((s) => <SpellIcon key={s} id={s} size={34} />)}</span>
-                <p className="mt-2 truncate text-sm font-semibold">{o.spells.map((s) => spell(s, lang)?.name).join(" + ")}</p>
-                <p className="text-[11px] text-mute">{pct(o.winRate)} {t.win} · {pct(o.share, 0)} {t.play}</p>
-                {data.spells.slice(1, 2).map((alt, j) => (
-                  <p key={j} className="mt-1.5 truncate text-[11px] text-mute">{t.or} {alt.spells.map((s) => spell(s, lang)?.name).join(" + ")} · {pct(alt.share, 0)}</p>
-                ))}
-              </div>
-            ))}
-            {data.skillOrder.slice(0, 1).map((o, i) => (
-              <div key={i} className="min-w-0 border-l border-white/10 pl-3">
-                <p className="cap mb-2 text-[10px] font-bold text-mute">{t.maxOrder}</p>
-                <span className="flex items-center gap-1">
-                  {maxOrder(o.order).map((k, j) => (
-                    <span key={k} className="flex items-center gap-1">
-                      {j > 0 && <span aria-hidden className="text-label">›</span>}
-                      <AbilityIcon championId={championId} k={k} size={28} />
-                    </span>
-                  ))}
-                </span>
-                <p className="mt-2 text-sm font-semibold">{maxOrder(o.order).join(" › ")}</p>
-                <p className="text-[11px] text-mute">{pct(o.winRate)} {t.win} · {pct(o.share, 0)} {t.play}</p>
-              </div>
-            ))}
-          </div>
-        </Panel>
-      </div>
-
-      {/* Runes: one strip across the full width, same header as every other card */}
-      <section className="card rise p-5" style={{ "--i": 1 } as React.CSSProperties}>
-        <h3 className="hud mb-3.5">
-          <span className="hud-n">03</span>{t.runes}
-          {data.runes.slice(0, 1).map((o, i) => (
-            <span key={i} className="font-sans text-xs font-normal text-mute">
-              <span className={`glow-text font-display text-base font-bold ${o.winRate >= 0.5 ? "text-ally" : "text-enemy"}`}>{pct(o.winRate)}</span> {t.win} · {pct(o.share, 0)} {t.play} · {t.games(n(o.games))}
-            </span>
-          ))}
-        </h3>
-        <div className="flex flex-wrap items-stretch gap-3">
-          {data.runes.slice(0, 1).map((o, i) => (
-            <div key={i} className="flex w-full flex-wrap items-stretch gap-2.5 xl:w-auto xl:flex-1">
-              <Tree id={o.primary} className="flex-[2]">
-                <span className="relative grid size-[44px] shrink-0 place-items-center rounded-full bg-[#1c1b24]" style={{ boxShadow: `0 0 0 2px ${treeColor(o.primary)}, 0 0 22px -2px ${treeColor(o.primary)}` }}><RuneIcon id={o.keystone} size={38} /></span>
-                {o.perks.map((p) => <RuneIcon key={p} id={p} size={27} />)}
-              </Tree>
-              <Tree id={o.secondary} className="flex-1">
-                {o.perks2.map((p) => <RuneIcon key={p} id={p} size={27} />)}
-              </Tree>
-              <Tree>
-                {o.shards.map((sh, j) => (
-                  <Tip key={j} title={shard(sh, lang)} aside={t.shard[j]}>
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={`/dd/shard/${sh}.png`} alt={shard(sh, lang)} width={22} height={22} className="size-[22px] rounded-full bg-[#15161f] ring-1 ring-white/20" />
-                  </Tip>
-                ))}
-              </Tree>
-            </div>
-          ))}
-          {data.runes.slice(1, 2).map((o, i) => (
-            <div key={i} className="flex items-center gap-2.5 rounded-2xl bg-white/[0.03] px-3 py-2 ring-1 ring-white/10 max-xl:w-full">
-              <span className="cap text-[9px] font-bold text-mute">{t.or}</span>
-              <RuneIcon id={o.keystone} size={30} />
-              <span className="leading-tight">
-                <span className="block text-xs font-semibold">{rune(o.keystone, lang)?.name} <span className="font-normal" style={{ color: treeColor(o.secondary) }}>· {rune(o.secondary, lang)?.name}</span></span>
-                <span className="block text-[11px] text-mute">{pct(o.winRate)} {t.win} · {pct(o.share, 0)} {t.play}</span>
-              </span>
-            </div>
-          ))}
-        </div>
-      </section>
+        role={role} patch={patch} data={data} style={style} roles={roles} roleHref={roleHref} fullArt={fullArt} standing={standing} changeFoeHref={changeFoeHref} />
+      {afterHero}
 
       {plan.length > 0 && (
-        <section className="card rise p-5" style={{ "--i": 2 } as React.CSSProperties}>
-          <h3 className="hud"><span className="hud-n">04</span>{t.lanePlan}</h3>
-          <ul className="stagger mt-3.5 grid gap-2.5 sm:grid-cols-2 xl:grid-cols-3">
-            {plan.map((t) => (
-              <li key={t.label} className={`pop rounded-2xl bg-white/[0.04] px-3.5 py-3 ring-1 ring-white/10 hover:bg-white/[0.08] ${t.stats ? `sm:col-span-2 ${SPAN[(plan.length - 1) % 3]}` : ""}`} style={{ boxShadow: `inset 0 2px 0 ${TIP[t.kind]}` }}>
-                <p className="cap flex h-[26px] items-center gap-2 text-[10px] font-bold" style={{ color: TIP[t.kind] }}>
-                  {t.champ ? (
-                    <Icon kind="champion" id={t.champ} alt="" size={26} className="!rounded-full ring-1 ring-white/20" />
-                  ) : (
-                    <svg aria-hidden viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="size-[22px] drop-shadow-[0_0_6px_currentColor]">{TIP_MARK[t.kind]}</svg>
-                  )}
-                  {t.label}
+        <section className="card rise lp" style={{ "--i": 1 } as React.CSSProperties}>
+          <h3 className="hud"><span className="hud-n auto" />{t.lanePlan}</h3>
+          <ol className="lp-list">
+            {plan.map((p, i) => (
+              <li key={`${p.label}-${i}`} className="lp-item" style={{ "--c": TIP[p.kind], "--k": i } as React.CSSProperties}>
+                <p className="lp-label">
+                  {p.champ ? <Icon link kind="champion" id={p.champ} alt={p.champ} size={20} className="!rounded-full" />
+                    : <svg aria-hidden viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="size-4">{TIP_MARK[p.kind]}</svg>}
+                  {p.label}
                 </p>
-                <p className="mt-1 font-display text-base font-bold leading-tight">{t.title}</p>
-                {t.stats && (
-                  <dl className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
-                    {t.stats.map(([v, l]) => (
-                      <div key={l}><dd className="font-display text-xl font-bold leading-none" style={{ color: TIP[t.kind] }}>{v}</dd><dt className="mt-0.5 text-[10px] text-mute">{l}</dt></div>
-                    ))}
+                <p className="lp-title">{p.title}</p>
+                <p className="lp-text">{p.text}</p>
+                {p.stats && (
+                  <dl className="lp-stats">
+                    {p.stats.map(([v, l]) => <div key={l}><dd>{v}</dd><dt>{l}</dt></div>)}
                   </dl>
                 )}
-                <p className="mt-1.5 text-xs leading-snug text-mute">{t.text}</p>
               </li>
             ))}
-          </ul>
+          </ol>
         </section>
       )}
 
-      <FirstBack plans={firstBackPlan(data.firstBack, foe && { name: foe.champ.name, firstBack: foe.firstBack })} />
-      <Steps build={build} steps={steps} />
+      {/* What to lock in before the game: runes, skill order, summoner spells. Three columns on shared title and footer lines. */}
+      <section className={`rise kit ${hasJungle ? "has-map" : ""}`} style={{ "--i": 2 } as React.CSSProperties}>
+        <div className="kit-main">
+        <h3 className="hud"><span className="hud-n auto" />{t.loadout}</h3>
+        <div className="kit-grid">
+          {rune0 && (
+            <div className="kit-col">
+              <p className="kit-title">{t.runes}<span><b className={rune0.winRate >= 0.5 ? "text-ally" : "text-enemy"}>{pct(rune0.winRate)}</b> {t.win} · {pct(rune0.share, 0)} {t.play}</span></p>
+              {/* The rune page as the game shows it: every rune of both trees, the ones taken lit and ringed in gold, the rest greyed. */}
+              <div className="kit-body rp">
+                <div className="rp-tree" style={{ "--c": treeColor(rune0.primary) } as React.CSSProperties}>
+                  <p className="rp-name"><RuneIcon id={rune0.primary} size={18} className="!rounded-full !bg-transparent" />{rune(rune0.primary, lang)?.name}</p>
+                  {(RUNE_TREES[rune0.primary] ?? []).map((row, i) => (
+                    <div key={i} className={`rp-row ${i === 0 ? "is-key" : ""}`}>
+                      {row.map((id) => {
+                        const on = id === rune0.keystone || rune0.perks.includes(id);
+                        return <span key={id} className={`rp-rune ${on ? "is-on" : ""}`}><RuneIcon id={id} size={i === 0 ? 36 : 28} /></span>;
+                      })}
+                    </div>
+                  ))}
+                </div>
+                <div className="rp-tree" style={{ "--c": treeColor(rune0.secondary) } as React.CSSProperties}>
+                  <p className="rp-name"><RuneIcon id={rune0.secondary} size={18} className="!rounded-full !bg-transparent" />{rune(rune0.secondary, lang)?.name}</p>
+                  {(RUNE_TREES[rune0.secondary] ?? []).slice(1).map((row, i) => (
+                    <div key={i} className="rp-row">
+                      {row.map((id) => <span key={id} className={`rp-rune ${rune0.perks2.includes(id) ? "is-on" : ""}`}><RuneIcon id={id} size={28} /></span>)}
+                    </div>
+                  ))}
+                  <div className="rp-shards">
+                    {SHARD_ROWS.map((row, j) => (
+                      <div key={j} className="rp-row">
+                        {row.map((sh, k) => (
+                          <span key={k} className={`rp-shard ${rune0.shards[j] === sh ? "is-on" : ""}`}>
+                            <Tip end title={shard(sh, lang)} aside={t.shard[j]}>
+                              {/* eslint-disable-next-line @next/next/no-img-element */}
+                              <img src={`/dd/shard/${sh}.png`} alt={shard(sh, lang)} width={20} height={20} />
+                            </Tip>
+                          </span>
+                        ))}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+              <p className="kit-foot">
+                {data.runes.slice(1, 2).map((o, i) => (
+                  <span key={i} className="inline-flex items-center gap-2">
+                    <span className="cap text-[9px] font-bold">{t.or}</span><RuneIcon id={o.keystone} size={22} />
+                    <span><span className="font-semibold text-ink">{rune(o.keystone, lang)?.name}</span> · {pct(o.winRate)} {t.win} · {pct(o.share, 0)} {t.play}</span>
+                  </span>
+                ))}
+              </p>
+            </div>
+          )}
+          <div className="kit-stack">
+          {skills && (
+            <div className="kit-col">
+              <p className="kit-title">{t.maxOrder}<span><b className={skills.winRate >= 0.5 ? "text-ally" : "text-enemy"}>{pct(skills.winRate)}</b> {t.win} · {pct(skills.share, 0)} {t.play}</span></p>
+              {/* Only which spell to max first, second and third: three round icons joined by a line. */}
+              <div className="kit-body">
+                <ol className="sko" aria-label={`${t.maxOrder}: ${maxOrder(skills.order).join(" › ")}`}>
+                  {maxOrder(skills.order).map((k, i) => (
+                    <li key={k} className={`sko-step ${i === 0 ? "is-first" : ""}`} style={{ "--k": i } as React.CSSProperties}>
+                      <span className="sko-n">{t.nth[i]}</span>
+                      <span className="sko-ic"><AbilityIcon championId={championId} k={k} size={i === 0 ? 42 : 36} /></span>
+                      <span className="sko-k" aria-hidden>{k}</span>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+              <p className="kit-foot">
+                {data.skillOrder.slice(1, 2).map((o, j) => (
+                  <span key={j}><span className="cap text-[9px] font-bold">{t.or}</span> <span className="font-display font-bold text-ink">{maxOrder(o.order).join(" › ")}</span> · {pct(o.winRate)} {t.win} · {pct(o.share, 0)} {t.play}</span>
+                ))}
+              </p>
+            </div>
+          )}
+          {spells0 && (
+            <div className="kit-col">
+              <p className="kit-title">{t.summonerSpells}</p>
+              <div className="kit-body spl-row">
+                <span className="spl flex gap-3">{spells0.spells.map((s) => <SpellIcon key={s} id={s} size={42} />)}</span>
+                <div><p className="text-sm font-semibold leading-tight">{spells0.spells.map((s) => spell(s, lang)?.name).join(" + ")}</p>
+                <p className="mt-1 text-[11px] text-mute"><b className={spells0.winRate >= 0.5 ? "text-ally" : "text-enemy"}>{pct(spells0.winRate)}</b> {t.win} · {pct(spells0.share, 0)} {t.play}</p></div>
+              </div>
+              <p className="kit-foot">
+                {data.spells.slice(1, 2).map((alt, j) => (
+                  <span key={j}><span className="cap text-[9px] font-bold">{t.or}</span> <span className="font-semibold text-ink">{alt.spells.map((s) => spell(s, lang)?.name).join(" + ")}</span> · {pct(alt.share, 0)}</span>
+                ))}
+              </p>
+            </div>
+          )}
+          </div>
+        </div>
+        </div>
+        {/* Junglers: the Rift beside it, under its own title. */}
+        {hasJungle && (
+          <div className="kit-side">
+            <h3 className="hud"><span className="hud-n auto" />{t.jungle}</h3>
+            <JungleBlock championId={championId} championName={championName} keystone={rune0?.keystone} foe={foe?.role === "JUNGLE" ? foe.champ : undefined} />
+          </div>
+        )}
+      </section>
+      </div>
+
+      <Timeline build={build} steps={steps} backs={firstBackPlan(data.firstBack, foe && { name: foe.champ.name, firstBack: foe.firstBack })}
+        phases={power && { early: power.early, late: power.late, foe: power.foe.name }} />
     </div>
   );
 }
+
 
 export async function NoBuildData({ championName, children }: { championName: string; children?: ReactNode }) {
   const { t } = await L();

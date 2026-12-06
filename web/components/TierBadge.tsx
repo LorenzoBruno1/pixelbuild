@@ -30,21 +30,10 @@ const SHAPE: Record<Exclude<TierBadgeStyle, "medal">, string> = {
 export function TierBadge({ tier, size = 28, variant = "medal", className = "" }: { tier: Tier; size?: number; variant?: TierBadgeStyle; className?: string }) {
   const c = TONE[tier];
   const plus = tier === "S+";
-  // S+ has no emblem at all: just a big golden "S+" with a warm glow. Every other tier keeps its disc.
-  if (plus) {
-    return (
-      <span role="img" aria-label="Tier S+" className={`shrink-0 font-display ${className}`}
-        style={{ display: "inline-grid", placeItems: "center", minWidth: size, height: size, flexShrink: 0, fontSize: size * 0.6, fontWeight: 700, lineHeight: 1, letterSpacing: "-0.02em",
-          backgroundImage: "linear-gradient(180deg, #fff0b8 5%, #f0c455 48%, #c98f28 95%)", WebkitBackgroundClip: "text", backgroundClip: "text", color: "transparent",
-          filter: "drop-shadow(0 0 5px rgb(240 190 70 / 0.55)) drop-shadow(0 0 14px rgb(240 190 70 / 0.3))" }}>
-        S+
-      </span>
-    );
-  }
   return (
     <span role="img" aria-label={`Tier ${tier}`} className={`shrink-0 ${className}`}
       // S+ stands apart: a golden disc with no inner ring, a little larger than the others, a bigger letter and a warm glow.
-      style={{ position: "relative", display: "inline-grid", placeItems: "center", width: size, height: size, flexShrink: 0 }}>
+      style={{ position: "relative", display: "inline-grid", placeItems: "center", width: size, height: size, flexShrink: 0, filter: plus ? "drop-shadow(0 0 5px rgb(240 190 70 / 0.35))" : undefined }}>
       <svg viewBox="0 0 32 32" width={size} height={size} aria-hidden style={{ position: "absolute", inset: 0 }}>
         {plus && (
           <defs>
@@ -56,7 +45,7 @@ export function TierBadge({ tier, size = 28, variant = "medal", className = "" }
         {variant === "medal" ? (
           <>
             <circle cx="16" cy="16" r="15" fill={plus ? "url(#tb-splus)" : c.fill} stroke={plus ? "#8a6420" : c.edge} strokeWidth="1.5" />
-            {!plus && <circle cx="16" cy="16" r="11.6" fill="none" stroke={c.edge} strokeOpacity=".55" strokeWidth="1" />}
+            <circle cx="16" cy="16" r="11.6" fill="none" stroke={c.edge} strokeOpacity=".55" strokeWidth="1" />
           </>
         ) : (
           <>
@@ -67,7 +56,7 @@ export function TierBadge({ tier, size = 28, variant = "medal", className = "" }
       </svg>
       {/* The letter as HTML text, so it uses the site font (Inter, extra bold) like every other label. */}
       <span className="font-sans"
-        style={{ position: "relative", color: c.ink, fontSize: size * (plus ? 0.46 : 0.42), fontWeight: 800, lineHeight: 1, letterSpacing: "-0.03em", marginTop: variant === "shield" ? -size * 0.06 : 0 }}>
+        style={{ position: "relative", color: c.ink, fontSize: size * (plus ? 0.4 : 0.42), fontWeight: 800, lineHeight: 1, letterSpacing: "-0.03em", marginTop: variant === "shield" ? -size * 0.06 : 0 }}>
         {tier}
       </span>
     </span>

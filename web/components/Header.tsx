@@ -1,6 +1,7 @@
 "use client";
 // Client: the game page's loading screen (a client component) renders this header too.
 import Link from "next/link";
+import { useEffect, useState } from "react";
 import { COMMON } from "@/lib/i18n";
 import { AccountLink } from "./AccountLink";
 import { useLang } from "./LangProvider";
@@ -31,8 +32,17 @@ export function Logo({ className = "", tagline = false }: { className?: string; 
 /** One fixed-height row: brand left, the Riot ID search in the middle, navigation and language right. Labels never wrap. */
 export function Header({ riotId, region }: { riotId?: string; region?: string }) {
   const t = COMMON[useLang()].nav;
+  // At the very top the header melts into the page: no background, no line. Once the page scrolls it gets a solid
+  // background of the page's own colour, so nothing shows through its labels, still with no line or shadow.
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const on = () => setScrolled(window.scrollY > 2);
+    on();
+    window.addEventListener("scroll", on, { passive: true });
+    return () => window.removeEventListener("scroll", on);
+  }, []);
   return (
-    <header className="sticky top-0 z-50 border-b border-line bg-deep/85 backdrop-blur-xl">
+    <header className={`site-head sticky top-0 z-50 ${scrolled ? "is-scrolled" : ""}`}>
       <div className="mx-auto flex h-16 max-w-[1240px] items-center gap-3 px-3 sm:gap-5 sm:px-6">
         <Logo />
         <div className="min-w-0 flex-1 lg:mx-auto lg:max-w-[30rem]">

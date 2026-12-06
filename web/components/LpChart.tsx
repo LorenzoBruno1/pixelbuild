@@ -49,7 +49,7 @@ function Plot({ start, points, ticks, labels, width, height, big, wide, dpm }: {
   const float = big || wide;
   const [at, setAt] = useState<number | null>(null);
   const gid = useId();
-  const padL = big ? 34 : dpm ? 32 : 26, padR = big ? 20 : dpm ? 6 : 10, padT = big ? 18 : 10, padB = big ? 30 : dpm ? 8 : 20;
+  const padL = big ? 34 : dpm ? 30 : 26, padR = big ? 20 : dpm ? 1 : 10, padT = big ? 18 : 10, padB = big ? 30 : dpm ? 8 : 20;
   const raw = [start, ...points.map((p) => p.v)];
   const vs = raw;
   const lo = Math.min(...vs), hi = Math.max(...vs);
@@ -115,7 +115,7 @@ function Plot({ start, points, ticks, labels, width, height, big, wide, dpm }: {
         {dpm && shown.filter((t) => t.v % 400 === 0 && t.v <= 2800).map((t) => (
           <g key={`d${t.v}`}>
             <line x1={padL} x2={width - padR} y1={Y(t.v)} y2={Y(t.v)} stroke="rgb(255 255 255 / 0.22)" strokeWidth="1" strokeDasharray="5 5" />
-            <g transform={`translate(3 ${Y(t.v) - 7.5})`}><TierShape tier={t.tier} /></g>
+            <g transform={`translate(0 ${Y(t.v) - 7.5})`}><TierShape tier={t.tier} /></g>
           </g>
         ))}
         {!dpm && shown.map((t) => (
@@ -217,7 +217,7 @@ export function LpChart({ start, points, trendStart, trend, ticks, days, labels,
           {/* No visible title: the curve speaks for itself beside the rank. */}
           <h2 className="sr-only">{labels.title}</h2>
           {/* The curve takes the height; the two totals sit on the footer line, level with the neighbouring columns' last line. */}
-          <div onClick={() => setOpen(true)} style={{ flex: 1, minWidth: 0, cursor: "zoom-in", marginTop: 2, marginBottom: 6, paddingRight: 6 }}>
+          <div onClick={() => setOpen(true)} style={{ flex: 1, minWidth: 0, cursor: "zoom-in", marginTop: 2, marginBottom: 6 }}>
             <Plot start={trendStart} points={trend} ticks={ticks} labels={labels} width={380} height={140} wide dpm />
           </div>
           <div className="top-foot" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, fontSize: 11, whiteSpace: "nowrap" }}>

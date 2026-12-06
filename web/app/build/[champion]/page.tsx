@@ -3,10 +3,10 @@ import { notFound } from "next/navigation";
 import { Header } from "@/components/Header";
 import { Teams, type Slot } from "@/components/Draft";
 import { BuildView, NoBuildData } from "@/components/BuildView";
-import { ChampionPicker } from "@/components/ChampionPicker";
+import { MatchupPicker } from "@/components/MatchupPicker";
 import { ChampionStats } from "@/components/ChampionStats";
 import { TIERS, tierlist } from "@/lib/tierlist";
-import { allChampions, antiHeal, championById, compModel, loadBuild, offense, profiles, rolePriors } from "@/lib/dd";
+import { allChampions, antiHeal, championById, championByKey, compModel, loadBuild, offense, profiles, rolePriors } from "@/lib/dd";
 import { bestBuild, compLifts, playstyle, type RealRole } from "@/lib/plan";
 import { deduceRoles } from "@/lib/roles";
 import { ROLES, pickRole, recommend, type Role } from "@/lib/recommend";
@@ -23,6 +23,7 @@ const T = dict({
   addAnEnemy: "Add an enemy",
   h1: (c: string) => `${c} vs your enemy comp`,
   lead: "Add the champions you're facing: the build updates for that comp.",
+  against: "Matchup", searchFoe: "Search an opposing champion", noChamp: (q: string) => `No champion matches “${q}”.`, pickFoe: "Pick your opponent", mostAnalysed: "Most analysed matchups", gamesN: (n: string) => `${n} games`, closeList: "Close",
 }, {
   fr: {
     title: (c) => `Build ${c} contre n'importe quelle compo`,
@@ -34,6 +35,7 @@ const T = dict({
     addAnEnemy: "Ajoute un adversaire",
     h1: (c) => `${c} contre la compo adverse`,
     lead: "Ajoute les champions que tu affrontes : le build s'adapte à cette compo.",
+    against: "Match-up", searchFoe: "Cherche un champion adverse", noChamp: (q) => `Aucun champion ne correspond à « ${q} ».`, pickFoe: "Choisis ton adversaire", mostAnalysed: "Match-ups les plus analysés", gamesN: (n) => `${n} parties`, closeList: "Fermer",
   },
 });
 
@@ -62,7 +64,7 @@ export default async function BuildPage({ params, searchParams }: Props) {
   const lang = await getLang();
   const t = T[lang];
 
-  const enemies = [...new Set((vs ?? "").split(",").map((s) => championById(s.trim())).filter((c) => c !== null && c.id !== me.id))].slice(0, 5);
+  const enemies = [...new Set((vs ?? "").split(",").map((s) => championById(s.trim())).filter((c) => c !== null && c.id !== me.id))].slice(0, 1); // 1v1 only: the full enemy team is analysed on the live game page
   const enemyIds = enemies.map((c) => c!.id);
   const build = await loadBuild(me.id);
   const askedRole = ROLES.find((r) => r === roleParam) ?? null;
@@ -70,8 +72,9 @@ export default async function BuildPage({ params, searchParams }: Props) {
   const foes = enemies as NonNullable<(typeof enemies)[number]>[];
   const rec = build ? recommend(build, role, foes, lang) : null;
   const data = rec ? (rec.picks.data as RealRole) : null;
-  // No spells to read here, so enemy roles come from champion habits only.
-  const foeRoles = deduceRoles(foes.map((c) => ({ championId: Number(c.key), spell1Id: 0, spell2Id: 0, tags: c.tags })), rolePriors);
+  // A 1v1 matchup: the opponent picked is the direct one, so it plays my role whatever its habits are
+  // (guessing its role from habits sent a jungler picked against a jungler to another lane, and the VS banner never showed).
+  const foeRoles = rec ? foes.map(() => rec.picks.role) : deduceRoles(foes.map((c) => ({ championId: Number(c.key), spell1Id: 0, spell2Id: 0, tags: c.tags })), rolePriors);
 
   const href = (ids: string[], r: Role | null = role) => {
     const q = new URLSearchParams();
@@ -101,6 +104,13 @@ export default async function BuildPage({ params, searchParams }: Props) {
         <h1 className="sr-only">{t.h1(me.name)}</h1>
         {rec && build ? (
           <BuildView championId={me.id} championName={me.name} patch={build.patch} role={rec.picks.role} data={data!} fullArt standing={standing}
+            changeFoeHref={enemies.length ? href([]) : undefined}
+            afterHero={enemies.length ? undefined :
+              <MatchupPicker me={{ id: me.id, name: me.name }}
+                suggestions={Object.entries(data!.vs).sort((a, b) => b[1].games - a[1].games).flatMap(([key, m]) => { const c = championByKey(Number(key)); return c && c.id !== me.id ? [{ id: c.id, name: c.name, games: String(m.games) }] : []; }).slice(0, 5)} champions={allChampions().map((c) => ({ id: c.id, name: c.name }))} hrefTemplate={href([...enemyIds, "{id}"])}
+                enemies={enemies.map((c) => ({ id: c!.id, name: c!.name, removeHref: href(enemyIds.filter((x) => x !== c!.id)) }))}
+                labels={{ title: t.against, pick: t.pickFoe, search: t.searchFoe, none: t.noChamp("{q}"), remove: t.remove("{c}"), close: t.closeList, vs: "VS", suggest: t.mostAnalysed, games: t.gamesN("{n}") }} />
+            }
             roles={Object.keys(build.roles) as Role[]} roleHref={(r) => href(enemyIds, r)}
             build={bestBuild(data!, compLifts(compModel, data!, foes, profiles, undefined, lang), offense, rec.picks.boots, antiHeal, lang)}
             style={playstyle({ champ: me, role: rec.picks.role }, [], foes.map((champ, i) => ({ champ, role: foeRoles[i] })), data!.vs, profiles, lang)} />
@@ -114,19 +124,6 @@ export default async function BuildPage({ params, searchParams }: Props) {
             points={tierlist.rows.filter((r) => r.role === rec.picks.role).flatMap((r) => { const c = championById(r.id); return c ? [{ id: c.id, name: c.name, wr: r.wr, pr: r.pr }] : []; })} />
         )}
 
-        {/* The enemy comp, in its own section under the build (it used to be a column on the left). */}
-        <section id="comp" className="card scroll-mt-20 p-4 sm:p-6">
-          <h2 className="text-xl font-extrabold tracking-tight">{t.h1(me.name)}</h2>
-          <p className="mt-1 max-w-2xl text-sm text-mute">{t.lead}</p>
-          <div className="mt-4 grid gap-6 lg:grid-cols-[300px_minmax(0,1fr)]">
-            <Teams allies={allies} enemies={enemySlots} allyLabel={t.you} enemyLabel={t.opponents(enemies.length)} />
-            {enemies.length < 5 && (
-              <div id="picker" className="scroll-mt-20">
-                <ChampionPicker champions={allChampions()} hrefTemplate={href([...enemyIds, "{id}"])} label={t.addAnEnemy} disabled={[me.id, ...enemyIds]} />
-              </div>
-            )}
-          </div>
-        </section>
       </main>
     </>
   );

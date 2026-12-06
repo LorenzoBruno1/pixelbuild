@@ -1,10 +1,11 @@
-// One-off, run by hand after the builds are regenerated: node scripts/tierlist.mjs
+// One-off, run by hand after the builds are regenerated: node scripts/tierlist.mjs [buildsDir] [outFile]
+// The arguments are for the per-rank tier lists (tierlist_ranks.py); without them: Master+ from data/builds.
 // Reads data/builds/*.json (our own high-elo aggregates) and writes data/tierlist.json:
 // one row per champion and role, with a tier from S+ to D ranked inside that role.
 import fs from "node:fs";
 import path from "node:path";
 
-const dir = path.resolve(import.meta.dirname, "../data/builds");
+const dir = process.argv[2] ? path.resolve(process.argv[2]) : path.resolve(import.meta.dirname, "../data/builds");
 const MIN_GAMES = 100; // below this a role is too rare to rank
 const PRIOR = 500; // games of a 50% "prior": small samples are pulled toward 50%
 const MATCHUP_MIN = 30; // games for a matchup to count as a counter
@@ -66,5 +67,5 @@ picks.sort((a, b) => b.s - a.s);
 
 // Every build file counts the same set of games per patch.
 const out = { patch, games, minGames: MIN_GAMES, rows, picks: picks.slice(0, 40).map(({ s, ...p }) => p) };
-fs.writeFileSync(path.resolve(import.meta.dirname, "../data/tierlist.json"), JSON.stringify(out));
+fs.writeFileSync(process.argv[3] ? path.resolve(process.argv[3]) : path.resolve(import.meta.dirname, "../data/tierlist.json"), JSON.stringify(out));
 console.log(`tierlist ${patch}: ${rows.length} champion-roles from ~${out.games.toLocaleString("en-US")} games`);

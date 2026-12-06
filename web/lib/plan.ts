@@ -340,7 +340,19 @@ type Who = { id: string; name: string };
  * lane states (gold at 10 by matchup) when the data session ships them.
  */
 /** When and where a jungler gets a first lane kill (data: analyze.py gank_profile). Minutes are decimal. */
-export type Ganks = { games: number; firstKill: number | null; before4: number; lanes: Record<"TOP" | "MIDDLE" | "BOTTOM", number>; byKeystone?: Record<string, Ganks> };
+export type JungleCamp = "blue" | "gromp" | "wolves" | "raptors" | "red" | "krugs";
+/** share: of the games; winRate: of those games. */
+export type Split = { share: number; winRate: number };
+/**
+ * firstGank: lane of the first kill the jungler takes part in before 10:00 (a successful gank; failed ones leave no trace).
+ * starts: the camp they stand at at 1:00, named as on the blue side. Champion-wide only, not in byKeystone.
+ * Riot records no camp kills and positions only once a minute, so the full clear order cannot be measured.
+ */
+export type Ganks = {
+  games: number; firstKill: number | null; before4: number; lanes: Record<"TOP" | "MIDDLE" | "BOTTOM", number>;
+  firstGank?: Partial<Record<"TOP" | "MIDDLE" | "BOTTOM", Split>>; starts?: Partial<Record<JungleCamp, Split>>;
+  byKeystone?: Record<string, Ganks>;
+};
 const clock = (min: number) => `${Math.floor(min)}:${String(Math.round((min % 1) * 60)).padStart(2, "0")}`;
 const LANE_OF: Partial<Record<Role, "TOP" | "MIDDLE" | "BOTTOM">> = { TOP: "TOP", MIDDLE: "MIDDLE", BOTTOM: "BOTTOM", UTILITY: "BOTTOM" };
 /** Kayn's keystone gives away his form: burst runes for Shadow Assassin (orbs from ranged champions), Conqueror for Rhaast (melee). */

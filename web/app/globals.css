@@ -1,23 +1,46 @@
 @import "tailwindcss";
+/* Explicit: files kept out of git locally (.git/info/exclude) are skipped by automatic detection. */
+@source "../components/home/ChampionGrid.tsx";
+@source "../components/home/RecentSearches.tsx";
+@source "../components/home/HomeTierList.tsx";
+@source "../components/LangSwitch.tsx";
+@source "../components/LogoMarks.tsx";
+@source "../components/TierBadge.tsx";
+@source "../app/tier-list/page.tsx";
+@source "../app/logo-lab/page.tsx";
+@source "../app/tier-lab/page.tsx";
+@source "../lib/tiers.ts";
+@source "../components/SkinStage.tsx";
+@source "./patch/page.tsx";
+@source "../components/home/PatchChampions.tsx";
+@source "../components/GoldIcon.tsx";
+@source "../components/ChampionStats.tsx";
+@source "../app/item";
+@source "../components/LpChart.tsx";
+@source "../components/GameAnalysis.tsx";
+@source "../app/player";
+@source "../lib/coach.ts";
 
 @theme {
-  /* Neon glass: near-black page lit by colour halos, translucent cards, a violet-to-teal brand gradient. */
-  --color-deep: #07080f;
-  --color-night: #12131f;
-  --color-panel: #1d1f31;
-  --color-line: #2b2d42;
-  --color-ink: #f4f5ff;
-  --color-mute: #9aa0bd;
-  --color-label: #6ee7ff;
-  --color-ally: #3ea6ff;
-  --color-enemy: #ff4d7a;
-  --color-gold: #ffc84a;
-  --color-gold-hi: #ffdc85;
-  --font-display: var(--font-grotesk), var(--font-inter), system-ui, sans-serif;
-  --font-sans: var(--font-inter), system-ui, sans-serif;
+  /* Neon glass: near-black page lit by colour halos, translucent cards, a Summoner's Rift green brand gradient (forest to fresh leaf). */
+  --color-deep: #0e1210;
+  --color-night: #151a17;
+  --color-panel: #1a201d;
+  --color-line: #29312c;
+  --color-ink: #f2f5f1;
+  --color-mute: #98a39b;
+  --color-label: #b5d6a7;
+  --color-ally: #86b9e8;
+  --color-enemy: #e8877c;
+  --color-accent: #7cbf6e;
+  --color-accent-hi: #9dd18c;
+  --font-display: var(--font-jakarta), var(--font-inter), system-ui, sans-serif;
+  --font-sans: var(--font-jakarta), var(--font-inter), system-ui, sans-serif;
+  /* One typeface everywhere: Plus Jakarta Sans. Labels keep the font-cond name but use it too. */
+  --font-cond: var(--font-jakarta), var(--font-inter), system-ui, sans-serif;
   --radius-xs: 8px;
 }
-:root { --brand: linear-gradient(120deg, #8b5cf6, #3ea6ff 55%, #22e3c4); }
+:root { --brand: linear-gradient(120deg, #2f8a4f, #5db35f 55%, #b6dc78); }
 
 html {
   background: var(--color-deep);
@@ -26,21 +49,15 @@ html {
   scrollbar-color: var(--color-line) var(--color-deep);
   -webkit-tap-highlight-color: transparent;
 }
-/* Backdrop: a slow aurora behind a fine grid that fades out from the top. */
+/* Backdrop: a slow aurora. No grid. */
 body::before, body::after { content: ""; position: fixed; z-index: -1; pointer-events: none; }
 body::after {
   inset: -15%;
   background:
-    radial-gradient(42% 36% at 14% 8%, rgb(124 92 255 / 0.5), transparent 70%),
-    radial-gradient(38% 34% at 90% 6%, rgb(255 77 122 / 0.3), transparent 70%),
-    radial-gradient(46% 40% at 55% 100%, rgb(34 227 196 / 0.2), transparent 70%);
-}
-body::before {
-  inset: 0;
-  background-image: linear-gradient(rgb(255 255 255 / 0.04) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / 0.04) 1px, transparent 1px);
-  background-size: 48px 48px;
-  -webkit-mask-image: radial-gradient(ellipse 85% 65% at 50% 0%, #000, transparent 78%);
-  mask-image: radial-gradient(ellipse 85% 65% at 50% 0%, #000, transparent 78%);
+    /* Warm gold top left, a faint green top right (the brand), a dim amber glow at the bottom. */
+    radial-gradient(42% 36% at 14% 8%, rgb(214 158 46 / 0.24), transparent 70%),
+    radial-gradient(36% 32% at 88% 4%, rgb(47 138 79 / 0.14), transparent 70%),
+    radial-gradient(46% 40% at 50% 104%, rgb(200 120 40 / 0.08), transparent 70%);
 }
 @media (prefers-reduced-motion: no-preference) {
   body::after { animation: drift 26s ease-in-out infinite alternate; }
@@ -48,14 +65,26 @@ body::before {
   .rise { animation: rise 650ms cubic-bezier(0.16, 1, 0.3, 1) backwards; animation-delay: calc(var(--i, 0) * 80ms); }
 }
 @keyframes drift { to { transform: translate3d(3%, 2%, 0) scale(1.08) rotate(2deg); } }
+/* Item bubbles: a glass sphere around the icon. Rim light, a soft green core reflection, a specular spot on top. */
+.orb { border-radius: 999px; padding: 7px; isolation: isolate;
+  background: radial-gradient(circle at 50% 120%, rgb(255 255 255 / 0.12), transparent 60%), radial-gradient(circle at 50% 50%, rgb(255 255 255 / 0.03) 55%, rgb(255 255 255 / 0.16) 72%, rgb(255 255 255 / 0.04) 74%);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.22), inset 0 -10px 18px -6px rgb(255 255 255 / 0.14), inset 0 8px 14px -8px rgb(255 255 255 / 0.4), 0 14px 26px -10px rgb(0 0 0 / 0.8);
+  transition: box-shadow 200ms, transform 200ms; }
+.orb img { display: block; width: 100%; height: 100%; border-radius: 999px; opacity: 0.92; box-shadow: 0 0 0 1px rgb(0 0 0 / 0.5); }
+.orb::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: 1;
+  background: radial-gradient(ellipse 34% 22% at 34% 20%, rgb(255 255 255 / 0.85), rgb(255 255 255 / 0.25) 45%, transparent 70%), radial-gradient(circle at 72% 82%, rgb(255 255 255 / 0.22) 0 4%, transparent 9%), linear-gradient(160deg, rgb(255 255 255 / 0.10), transparent 45%, rgb(0 0 0 / 0.25)); }
+.orb:hover { box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.4), inset 0 -10px 18px -6px rgb(255 255 255 / 0.2), inset 0 8px 14px -8px rgb(255 255 255 / 0.5), 0 16px 30px -10px rgb(0 0 0 / 0.8); }
+.orb:hover img { opacity: 1; }
+@keyframes bob { 50% { transform: translateY(-10px); } }
+@media (prefers-reduced-motion: no-preference) { .bubble { animation: bob 7s ease-in-out infinite; } }
 @keyframes rise { from { opacity: 0; transform: translateY(16px); } }
 /* Hidden hover cards near the right edge must never give the page a sideways scroll. */
 html { overflow-x: clip; }
 /* Fingers need bigger targets than a mouse. */
 @media (pointer: coarse) { .region, nav[aria-label="Role"] a { min-height: 2.5rem; } }
 body { font-family: var(--font-sans); font-variant-numeric: tabular-nums; overflow-x: clip; }
-::selection { background: var(--color-gold); color: var(--color-night); }
-:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 2px; }
+::selection { background: var(--color-accent); color: var(--color-night); }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
 input { caret-color: var(--color-label); }
 /* Text fields show focus on their rounded wrapper (ring + glow), not as a square outline. */
 input:focus-visible, select:focus-visible { outline: none; }
@@ -71,9 +100,9 @@ a { text-underline-offset: 3px; }
   border: 1px solid transparent;
   border-radius: 22px;
   background:
-    linear-gradient(180deg, rgb(22 24 40 / 0.9), rgb(12 13 23 / 0.92)) padding-box,
-    linear-gradient(140deg, rgb(255 255 255 / 0.28), rgb(255 255 255 / 0.05) 38%, rgb(124 92 255 / 0.4)) border-box;
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.07), 0 24px 60px -28px rgb(0 0 0 / 0.9), 0 0 60px -34px rgb(124 92 255 / 0.55);
+    linear-gradient(180deg, rgb(21 26 23 / 0.9), rgb(12 15 13 / 0.92)) padding-box,
+    linear-gradient(140deg, rgb(255 255 255 / 0.28), rgb(255 255 255 / 0.05) 38%, rgb(255 255 255 / 0.12)) border-box;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.07), 0 24px 60px -28px rgb(0 0 0 / 0.9), 0 0 60px -34px rgb(0 0 0 / 0.5);
 }
 /* Each card is its own layer (entrance animation): the one being used comes to the front so its hover cards are never covered. */
 .card { position: relative; }
@@ -88,6 +117,34 @@ a { text-underline-offset: 3px; }
 /* Face-off banner: each splash fades toward the middle. */
 .hero-l { -webkit-mask-image: linear-gradient(90deg, #000 42%, transparent); mask-image: linear-gradient(90deg, #000 42%, transparent); }
 .hero-r { -webkit-mask-image: linear-gradient(270deg, #000 42%, transparent); mask-image: linear-gradient(270deg, #000 42%, transparent); }
+/* Champion page banner: the whole splash art, melting on its left into a blurred copy of itself (long eased fade, no hard edge). */
+.splash-full { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: 50% 20%; aspect-ratio: 1215 / 717;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, rgb(0 0 0 / 0.05) 7%, rgb(0 0 0 / 0.2) 15%, rgb(0 0 0 / 0.5) 25%, rgb(0 0 0 / 0.82) 35%, #000 46%);
+  mask-image: linear-gradient(90deg, transparent 0, rgb(0 0 0 / 0.05) 7%, rgb(0 0 0 / 0.2) 15%, rgb(0 0 0 / 0.5) 25%, rgb(0 0 0 / 0.82) 35%, #000 46%); }
+/* The blurred copy sits in the art cell but spans the whole card (the cell is the right 60% on wide screens). */
+.splash-back-wrap { position: absolute; top: 0; bottom: 0; right: 0; width: 100%; z-index: -1; overflow: hidden; }
+@media (min-width: 64rem) { .splash-back-wrap { width: 172.414%; } }
+.splash-back { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; transform: scale(1.3); filter: blur(56px) saturate(1.2) brightness(0.82); }
+@keyframes splash-in { from { opacity: 0; } }
+@media (prefers-reduced-motion: no-preference) { .splash-in, .splash-back { animation: splash-in 450ms ease-out; } }
+/* Skin picker: a strip of square thumbnails. Wide screens: a vertical rail on the left edge of the banner, never under or over the art. Narrower: a row under it. */
+.skin-row { display: flex; padding: 0.6rem 1rem; border-top: 1px solid rgb(255 255 255 / 0.06); background: rgb(0 0 0 / 0.28); min-width: 0; }
+.skin-strip { display: flex; gap: 6px; overflow-x: auto; padding: 3px; scrollbar-width: none; max-width: 100%; }
+@media (min-width: 64rem) {
+  .skin-row { order: -1; position: relative; width: 66px; padding: 0; border-top: 0; border-right: 1px solid rgb(255 255 255 / 0.06); background: rgb(0 0 0 / 0.3); }
+  .skin-strip { position: absolute; inset: 0; flex-direction: column; align-items: center; overflow-x: hidden; overflow-y: auto; padding: 12px 0; max-width: none;
+    -webkit-mask-image: linear-gradient(180deg, transparent, #000 14px, #000 calc(100% - 22px), transparent); mask-image: linear-gradient(180deg, transparent, #000 14px, #000 calc(100% - 22px), transparent); }
+}
+.skin-strip::-webkit-scrollbar { display: none; }
+.skin-thumb { flex: none; width: 44px; height: 44px; border-radius: 9px; overflow: hidden; opacity: 0.6; box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.12); transition: opacity 150ms, transform 150ms, box-shadow 150ms; cursor: pointer; }
+.skin-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.skin-thumb:hover { opacity: 1; }
+.skin-thumb.is-on { opacity: 1; box-shadow: 0 0 0 2px var(--color-accent-hi), 0 0 14px -2px var(--color-accent); }
+.splash-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgb(10 13 11 / 0.9), rgb(10 13 11 / 0.74) 24%, rgb(10 13 11 / 0.4) 44%, rgb(10 13 11 / 0.12) 60%, transparent 74%); }
+@media (max-width: 63.99rem) {
+  .splash-full { height: auto; -webkit-mask-image: linear-gradient(180deg, #000 60%, transparent); mask-image: linear-gradient(180deg, #000 60%, transparent); }
+  .splash-shade { background: linear-gradient(0deg, rgb(10 13 11 / 0.9) 35%, rgb(10 13 11 / 0.3)); }
+}
 /* Home on phones: two side strips are too narrow to read, so one champion fills the top and fades downward. */
 @media (max-width: 39.99rem) {
   .home-l { width: 100%; height: 58%; object-position: 50% 12%; -webkit-mask-image: linear-gradient(#000 30%, transparent); mask-image: linear-gradient(#000 30%, transparent); }
@@ -95,9 +152,9 @@ a { text-underline-offset: 3px; }
 }
 /* Final build: a lit rail behind the item row. */
 .rail { position: relative; }
-@media (min-width: 40rem) { .rail::before { content: ""; position: absolute; left: 8%; right: 8%; top: 52px; height: 2px; background: var(--brand); box-shadow: 0 0 18px rgb(110 100 255 / 0.9); opacity: 0.7; } }
+@media (min-width: 40rem) { .rail::before { content: ""; position: absolute; left: 8%; right: 8%; top: 52px; height: 2px; background: var(--brand); box-shadow: 0 0 18px rgb(93 179 95 / 0.7); opacity: 0.7; } }
 .slot { display: inline-flex; padding: 3px; border-radius: 18px; background: linear-gradient(140deg, rgb(255 255 255 / 0.5), rgb(255 255 255 / 0.08)) ; box-shadow: 0 10px 26px -10px rgb(0 0 0 / 0.9); transition: box-shadow 180ms; }
-.slot:hover { box-shadow: 0 0 0 1px rgb(255 255 255 / 0.5), 0 14px 34px -8px rgb(110 100 255 / 0.95); }
+.slot:hover { box-shadow: 0 0 0 1px rgb(255 255 255 / 0.5), 0 14px 34px -8px rgb(93 179 95 / 0.7); }
 .slot img { border-radius: 15px; }
 /* Player rows shrink with the screen height: their text scales with the row (cqh = 1% of the row's height). */
 .prow { container-type: size; }
@@ -109,21 +166,21 @@ a { text-underline-offset: 3px; }
 @media (min-width: 48rem) { .flow > li:nth-child(odd) .ar, .flow > li:nth-child(even) .ad { display: block; } }
 .flow > li:last-child .ar, .flow > li:last-child .ad { display: none; }
 /* Steps: numbered nodes; finishing an item is a lit capsule. */
-.node { position: relative; display: grid; place-items: center; width: 1.4rem; height: 1.4rem; flex: none; border-radius: 999px; font-size: 0.68rem; font-weight: 700; color: var(--color-mute); background: #14162a; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.14); }
-.fin { border: 1px solid transparent; background: linear-gradient(90deg, #1b2452, #10222e) padding-box, var(--brand) border-box; box-shadow: 0 0 26px -10px rgb(62 166 255 / 0.9); }
-.fin .node { color: #fff; background: var(--brand); box-shadow: 0 0 14px rgb(110 100 255 / 0.9); }
+.node { position: relative; display: grid; place-items: center; width: 1.4rem; height: 1.4rem; flex: none; border-radius: 999px; font-size: 0.68rem; font-weight: 700; color: var(--color-mute); background: #141a16; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.14); }
+.fin { border: 1px solid transparent; background: linear-gradient(90deg, #1a3322, #10201a) padding-box, var(--brand) border-box; box-shadow: 0 0 26px -10px rgb(93 179 95 / 0.8); }
+.fin .node { color: #fff; background: var(--brand); box-shadow: 0 0 14px rgb(93 179 95 / 0.7); }
 /* Team-tinted rows: colour fades out from a glowing left edge. */
-.tint-ally, .tint-enemy, .tint-gold, .tint-label { --c: var(--color-ally); background: linear-gradient(90deg, color-mix(in oklab, var(--c) 30%, transparent), color-mix(in oklab, var(--c) 7%, transparent)); box-shadow: inset 3px 0 0 var(--c); }
+.tint-ally, .tint-enemy, .tint-accent, .tint-label { --c: var(--color-ally); background: linear-gradient(90deg, color-mix(in oklab, var(--c) 30%, transparent), color-mix(in oklab, var(--c) 7%, transparent)); box-shadow: inset 3px 0 0 var(--c); }
 .tint-enemy { --c: var(--color-enemy); }
 .tint-label { --c: var(--color-label); }
-.tint-gold { --c: var(--color-gold); box-shadow: inset 3px 0 0 var(--c), 0 0 24px -6px color-mix(in oklab, var(--c) 60%, transparent); }
+.tint-accent { --c: var(--color-accent); box-shadow: inset 3px 0 0 var(--c), 0 0 24px -6px color-mix(in oklab, var(--c) 60%, transparent); }
 /* Brand gradient as text, as a button, and as a glow. */
 .grad-text { background: var(--brand); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.btn-grad { background: var(--brand); color: #fff; box-shadow: 0 8px 26px -8px rgb(110 100 255 / 0.85), inset 0 1px 0 rgb(255 255 255 / 0.3); transition: filter 150ms, transform 150ms; }
+.btn-grad { background: var(--brand); color: #fff; box-shadow: 0 8px 26px -8px rgb(70 150 80 / 0.7), inset 0 1px 0 rgb(255 255 255 / 0.3); transition: filter 150ms, transform 150ms; }
 .btn-grad:hover { filter: brightness(1.15); }
 .btn-grad:active { transform: scale(0.97); }
 .glow-text { text-shadow: 0 0 26px color-mix(in oklab, currentColor 60%, transparent); }
-.glow-gold { border-color: color-mix(in oklab, var(--color-gold) 70%, transparent); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.1), 0 0 44px -12px var(--color-gold); }
+.glow-accent { border-color: color-mix(in oklab, var(--color-accent) 70%, transparent); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.1), 0 0 44px -12px var(--color-accent); }
 
 /* Signature: draft lock-in. Columns reveal from the seam outward in stepped frames. */
 @media (prefers-reduced-motion: no-preference) {
@@ -137,7 +194,7 @@ a { text-underline-offset: 3px; }
 @keyframes fadein { from { opacity: 0; transform: translateY(6px); } }
 
 /* Skeleton pulse for streamed values. */
-.skel { background: linear-gradient(90deg, #1d2030 0, #2a2e40 50%, #1d2030 100%); background-size: 200% 100%; }
+.skel { background: linear-gradient(90deg, #1a201c 0, #2a322c 50%, #1a201c 100%); background-size: 200% 100%; }
 @media (prefers-reduced-motion: no-preference) { .skel { animation: skel 1.2s linear infinite; } }
 @keyframes skel { to { background-position: -200% 0; } }
 
@@ -177,24 +234,22 @@ a { text-underline-offset: 3px; }
   .rail::before { transform-origin: left; animation: growx 1100ms cubic-bezier(0.16, 1, 0.3, 1) 300ms both; }
   /* The brand gradient drifts slowly through its colours. */
   .grad-text, .btn-grad { background-size: 220% 100%; animation: sheen 7s ease-in-out infinite alternate; }
+  .mark-tb .bar { transform-box: fill-box; transform-origin: left; animation: bar-x 650ms cubic-bezier(0.2, 1.4, 0.4, 1) both; transition: transform 300ms cubic-bezier(0.2, 1.4, 0.4, 1); }
+  .mark-tb .bar:last-child { animation-delay: 110ms; }
+  a:hover .mark-tb .bar { transform: scaleX(1.12); }
+  a:hover .mark-tb .bar:last-child { transform: scaleX(0.9); }
   /* Logo: the three bars grow in, and stretch a little when the logo is hovered. */
-  .mark rect { transform-box: fill-box; transform-origin: bottom; animation: bar 700ms cubic-bezier(0.2, 1.4, 0.4, 1) both; transition: transform 250ms cubic-bezier(0.2, 1.4, 0.4, 1); }
-  .mark rect:nth-child(2) { animation-delay: 90ms; }
-  .mark rect:nth-child(3) { animation-delay: 180ms; }
-  a:hover .mark rect:nth-child(1) { transform: scaleY(1.3); }
-  a:hover .mark rect:nth-child(2) { transform: scaleY(1.15); }
-  a:hover .mark rect:nth-child(3) { transform: scaleY(1.06); }
 }
 @keyframes settle { from { transform: scale(1.12); filter: blur(6px); } }
 @keyframes land { from { opacity: 0; transform: scale(2.4); } }
 @keyframes growx { from { transform: scaleX(0); } }
 @keyframes sheen { to { background-position: 100% 0; } }
-@keyframes bar { from { transform: scaleY(0); } }
+@keyframes bar-x { from { transform: scaleX(0); } }
 
 /* Hovers. Colour and glow everywhere; movement only with a mouse on wide screens, where hover cards are
    positioned inside their card (below that they are fixed sheets, and a transformed ancestor would misplace them). */
 .card { transition: box-shadow 300ms; }
-.card:hover { box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.1), 0 24px 60px -28px rgb(0 0 0 / 0.9), 0 0 80px -30px rgb(124 92 255 / 0.95); }
+.card:hover { box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.1), 0 24px 60px -28px rgb(0 0 0 / 0.9), 0 0 80px -30px rgb(255 255 255 / 0.12); }
 .tipx > :first-child { transition: transform 180ms cubic-bezier(0.2, 1.4, 0.4, 1), filter 180ms; }
 .tipx:hover > :first-child { transform: scale(1.14); filter: brightness(1.15); }
 a.btn-grad, button.btn-grad { position: relative; overflow: hidden; }
@@ -209,3 +264,327 @@ a.btn-grad:hover::after, button.btn-grad:hover::after { transform: translateX(12
 
 /* The Riot ID bar travelling from the home page to the header. */
 ::view-transition-group(.morph) { animation-duration: 450ms; animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1); }
+
+/* Build score in the match history: a bar under the items. Gold and shining on a perfect build. */
+.build-bar { display: flex; flex-direction: column; gap: 2px; width: 100%; min-width: 4.75rem; }
+.build-track { position: relative; height: 4px; overflow: hidden; border-radius: 9999px; background: rgb(0 0 0 / 0.35); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.05); }
+.build-fill { position: absolute; inset: 0 auto 0 0; border-radius: inherit; transform-origin: left; animation: bar-x 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.build-label { font-size: 10px; font-weight: 800; line-height: 1; letter-spacing: 0.02em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.build-bar.is-perfect .build-fill {
+  width: 100%;
+  background: linear-gradient(90deg, #b8860b, #ffd54a 30%, #fff6c2 50%, #ffd54a 70%, #b8860b) 0 0 / 200% 100%;
+  box-shadow: 0 0 10px #ffc83d;
+  animation: bar-x 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both, gold-run 2.4s linear infinite;
+}
+.build-bar.is-perfect .build-label {
+  text-transform: uppercase; letter-spacing: 0.08em;
+  background: linear-gradient(90deg, #e8b20e, #fff3b0 50%, #e8b20e) 0 0 / 200% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 0 6px rgb(255 200 61 / 0.55));
+  animation: gold-run 2.4s linear infinite;
+}
+@keyframes gold-run { to { background-position: -200% 0; } }
+
+.build-sum { display: flex; align-items: center; gap: 0.75rem; border-radius: 0.5rem; padding: 0.6rem 0.8rem; background: rgb(255 255 255 / 0.03); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.07); }
+.build-sum-star { font-size: 1.5rem; line-height: 1; color: rgb(255 255 255 / 0.18); }
+.build-sum.has-perfect { background: linear-gradient(100deg, rgb(255 200 61 / 0.14), rgb(255 200 61 / 0.03)); box-shadow: inset 0 0 0 1px rgb(255 200 61 / 0.35), 0 0 24px -10px #ffc83d; }
+.build-sum.has-perfect .build-sum-star { color: #ffd54a; filter: drop-shadow(0 0 8px rgb(255 200 61 / 0.7)); }
+@media (prefers-reduced-motion: reduce) { .build-fill, .build-bar.is-perfect .build-label { animation: none !important; } }
+
+/* Match titles ("Survivant", "Tueur de tour rapide"…): outlined pills, a card with the rule on hover or focus. */
+.bdg { position: relative; display: inline-flex; align-items: center; padding: 0 6px; border-radius: 4px; font-size: 10.5px; font-weight: 700; line-height: 17px; white-space: nowrap; color: var(--c); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--c) 70%, transparent); background: color-mix(in oklab, var(--c) 7%, transparent); cursor: help; }
+.bdg:hover, .bdg:focus-visible { background: color-mix(in oklab, var(--c) 16%, transparent); outline: none; }
+.bdg-tip { position: absolute; bottom: calc(100% + 8px); left: 0; z-index: 40; width: max-content; max-width: 280px; padding: 10px 12px; border-radius: 10px; background: rgb(16 20 18 / 0.94); backdrop-filter: blur(12px); box-shadow: 0 0 0 1px rgb(255 255 255 / 0.12), 0 14px 30px -10px rgb(0 0 0 / 0.9); color: rgb(255 255 255 / 0.7); font-size: 12.5px; font-weight: 500; line-height: 1.45; white-space: normal; opacity: 0; visibility: hidden; transform: translateY(4px); transition: opacity 0.12s, transform 0.12s; pointer-events: none; }
+.bdg-tip > b { display: block; margin-bottom: 4px; font-size: 14px; font-weight: 800; color: var(--c); }
+.bdg-more { display: block; }
+.bdg-more + .bdg-more { margin-top: 8px; }
+.bdg-more > b { display: block; font-weight: 800; }
+.bdg:hover > .bdg-tip, .bdg:focus-visible > .bdg-tip { opacity: 1; visibility: visible; transform: none; }
+
+/* A banned champion in the game detail: greyed, with a red stroke across. */
+.ban { position: relative; display: inline-flex; border-radius: 4px; overflow: hidden; }
+.ban img { filter: grayscale(1) brightness(0.65); }
+.ban::after { content: ""; position: absolute; inset: 0; background: linear-gradient(135deg, transparent 46%, #e8877c 46% 54%, transparent 54%); }
+
+/* Profile titles: a badge earned again and again. Three levels: bronze, silver, gold (the gold one shines). */
+.ttl { --c: #c98a5c; position: relative; display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px; border-radius: 6px; font-size: 12px; font-weight: 800; color: color-mix(in oklab, var(--c) 35%, white); background: linear-gradient(135deg, color-mix(in oklab, var(--c) 26%, transparent), color-mix(in oklab, var(--c) 8%, transparent)); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--c) 55%, transparent); cursor: help; }
+.ttl-2 { --c: #b4c4d4; }
+.ttl-3 { --c: #ffc83d; box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--c) 70%, transparent), 0 0 16px -6px var(--c); }
+.ttl-lv { font-size: 9px; letter-spacing: -1px; color: var(--c); }
+.ttl .bdg-tip > b { color: var(--c); }
+.ttl:hover > .bdg-tip, .ttl:focus-visible > .bdg-tip { opacity: 1; visibility: visible; transform: none; }
+.ttl:focus-visible { outline: none; }
+
+
+/* MVP tag: gold, glowing. */
+.tag-mvp { color: #2a1d00; background: linear-gradient(135deg, #ffe48a, #f5b82e 55%, #d89412); box-shadow: 0 0 0 1px #ffd76a, 0 0 12px -2px rgb(255 196 61 / 0.75); text-shadow: 0 1px 0 rgb(255 255 255 / 0.35); }
+/* A score of 90+: gold, the glow grows with --g (0 at 90, 1 at 100). */
+.score-gold { --g: 0; color: color-mix(in oklab, #f0c75e, #fff3c4 calc(var(--g) * 45%)); text-shadow: 0 0 calc(4px + var(--g) * 14px) rgb(255 196 61 / calc(0.25 + var(--g) * 0.65)); }
+
+/* Win/loss strip: one cell per game, oldest left. */
+.wl-strip { display: flex; gap: 3px; height: 22px; }
+.wl-strip > span { flex: 1; border-radius: 3px; }
+.wl-w { background: linear-gradient(180deg, color-mix(in oklab, var(--color-ally) 100%, white 10%), color-mix(in oklab, var(--color-ally) 70%, black)); box-shadow: 0 0 8px -3px var(--color-ally); }
+.wl-l { background: linear-gradient(180deg, var(--color-enemy), color-mix(in oklab, var(--color-enemy) 65%, black)); opacity: 0.85; }
+.wl-r { background: rgb(255 255 255 / 0.12); }
+
+/* Panels: frosted glass over the aurora backdrop, neutral (no blue cast). Ring and corners stay on each panel. */
+.glass { background: linear-gradient(180deg, rgb(255 255 255 / 0.05), rgb(255 255 255 / 0.018)); -webkit-backdrop-filter: blur(16px) saturate(1.15); backdrop-filter: blur(16px) saturate(1.15); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.06); }
+
+/* Match rows: plain colours, no effect. Blue win, red loss, grey remake, with the result's colour on the left edge. */
+/* Win and loss colours: the ones of the game rows, used everywhere a result is shown on the profile. */
+:root { --win-bg: #232b4f; --win-edge: #3b4880; --win-ink: #a3b3f0; --loss-bg: #3f2b2d; --loss-edge: #6e4544; --loss-ink: #e2a6a0; }
+.ink-win { color: var(--win-ink); } .ink-loss { color: var(--loss-ink); }
+.chip-win { color: var(--win-ink); background: var(--win-bg); box-shadow: inset 0 0 0 1px var(--win-edge); }
+.chip-loss { color: var(--loss-ink); background: var(--loss-bg); box-shadow: inset 0 0 0 1px var(--loss-edge); }
+.row-card { border-radius: 16px; border: 1px solid; transition: background-color 0.15s, border-color 0.15s; }
+.row-win { background: var(--win-bg); border-color: var(--win-edge); }
+.row-win:hover { background: #283157; }
+.row-loss { background: var(--loss-bg); border-color: var(--loss-edge); }
+.row-loss:hover { background: #473033; }
+.row-remake { background: #25282e; border-color: #3c414b; }
+.tag-mvp-text { color: #ffd56a; text-shadow: 0 0 10px rgb(255 196 61 / 0.55); }
+/* Achievements in the profile header: a medal per achievement, greyed until earned. */
+.ach-medal { position: relative; display: inline-flex; align-items: center; gap: 5px; }
+.ach-medal img { width: 26px; height: 26px; object-fit: contain; filter: grayscale(0.85) brightness(0.8); opacity: 0.75; }
+.ach-medal.is-earned img { filter: drop-shadow(0 0 6px rgb(255 196 61 / 0.5)); opacity: 1; }
+.ach-count { border-radius: 5px; padding: 0 4px; font-size: 10px; font-weight: 800; color: #2a1d00; background: linear-gradient(135deg, #ffe48a, #f5b82e); }
+/* Game score: a slim vertical meter + the number, no frame. */
+.sg { --c: #8fb6ff; display: flex; align-items: center; gap: 8px; width: 64px; flex-shrink: 0; }
+.sg.g-high { --c: #b4a8ff; } .sg.g-mid { --c: #8fb6ff; } .sg.g-low { --c: #ff9a62; } .sg.g-gold { --c: #f7c95c; }
+.sg-meter { position: relative; width: 4px; height: 34px; border-radius: 99px; background: rgb(255 255 255 / 0.1); overflow: hidden; }
+.sg-meter span { position: absolute; inset: auto 0 0 0; border-radius: 99px; background: linear-gradient(0deg, color-mix(in srgb, var(--c) 55%, transparent), var(--c)); box-shadow: 0 0 8px var(--c);
+  animation: sg-up 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) both; transform-origin: bottom; }
+@keyframes sg-up { from { transform: scaleY(0); } to { transform: none; } }
+.sg-num { display: block; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; color: var(--c); }
+.sg.g-gold .sg-num { text-shadow: 0 0 calc(6px + 10px * var(--g, 0)) rgb(247 201 92 / calc(0.35 + 0.4 * var(--g, 0))); }
+.sg-tag { display: block; margin-top: 3px; font-size: 10.5px; font-weight: 700; color: rgb(255 255 255 / 0.5); }
+.sg-tag.is-mvp { font-weight: 800; letter-spacing: 0.06em; color: #f7c95c; }
+.sg-tag.is-ace { font-weight: 800; letter-spacing: 0.06em; color: #b4a8ff; }
+@media (prefers-reduced-motion: reduce) { .sg-meter span { animation: none !important; } }
+/* Build score tile next to the items. */
+.bscore { display: flex; width: 58px; flex-direction: column; align-items: center; gap: 2px; border-radius: 8px; padding: 4px 6px 5px; background: rgb(0 0 0 / 0.22); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.07); }
+.bscore-cap { font-size: 10px; font-weight: 600; line-height: 1; color: rgb(255 255 255 / 0.5); }
+.bscore-num { font-size: 16px; font-weight: 800; line-height: 1.05; font-variant-numeric: tabular-nums; }
+.bscore-num small { font-size: 10px; font-weight: 700; margin-left: 1px; }
+.bscore-track { position: relative; width: 100%; height: 3px; overflow: hidden; border-radius: 99px; background: rgb(255 255 255 / 0.1); }
+.bscore-track span { position: absolute; inset: 0 auto 0 0; border-radius: inherit; }
+/* Perfect build: the same tile, quietly champagne: thin gold edge, a check, a full bar. No loud fill. */
+.bscore.is-perfect { background: linear-gradient(180deg, rgb(232 196 120 / 0.12), rgb(232 196 120 / 0.04)); box-shadow: inset 0 0 0 1px rgb(232 196 120 / 0.38); }
+.bscore.is-perfect .bscore-cap { color: rgb(232 196 120 / 0.75); }
+.bscore.is-perfect .bscore-num { font-size: 12.5px; font-weight: 700; line-height: 16px; color: #f0d9a4; }
+.bscore.is-perfect .bscore-track span { background: linear-gradient(90deg, #c9a15a, #f0d9a4); box-shadow: 0 0 6px rgb(240 217 164 / 0.6); }
+/* LP won or lost by a ranked game, big in the row. */
+.lp-big { display: flex; align-items: center; gap: 5px; margin: 2px 0 1px; font-size: 14px; font-weight: 700; line-height: 1.15; font-variant-numeric: tabular-nums; color: #fff; }
+/* Champion win rate: a thin split gauge, wins blue then losses red. */
+.wr-bar { display: block; margin-top: 4px; height: 3px; border-radius: 99px; overflow: hidden; background: var(--loss-edge); }
+.wr-bar span { display: block; height: 100%; border-radius: 99px 0 0 99px; background: #5566b0; }
+/* Menu links as pills (Netflix-like): a rounded light background on hover, stronger on the current page. */
+.nav-pill { white-space: nowrap; border-radius: 999px; padding: 7px 14px; color: var(--color-mute); transition: background-color 0.2s, color 0.2s; }
+.nav-pill:hover, .nav-pill:focus-visible { color: var(--color-ink); background: rgb(255 255 255 / 0.1); }
+.nav-pill.is-on { color: var(--color-ink); background: rgb(255 255 255 / 0.16); }
+/* CountUp: hidden until the client starts the count (no flash of the final value). The score meter fills in step. */
+[data-pending] { opacity: 0; }
+.sg-meter span { animation-duration: 1.6s !important; animation-delay: 0.15s !important; animation-timing-function: cubic-bezier(0.33, 1, 0.68, 1) !important; }
+/* Games slide in on load; a game never shown before (after an update) drops in with a glow. */
+.row-in { animation: row-in 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes row-in { from { opacity: 0; transform: translateY(8px); } }
+.row-in.is-new { position: relative; animation: row-new 0.8s cubic-bezier(0.2, 0.9, 0.25, 1.15) both; }
+.row-in.is-new > details > summary { animation: row-glow 2.4s 0.5s ease-out both; }
+.row-in.is-new::before { content: "NEW"; position: absolute; z-index: 2; top: -7px; left: 18px; border-radius: 99px; padding: 1px 8px; font-size: 10px; font-weight: 900; letter-spacing: 0.08em; color: #2a1d00; background: linear-gradient(135deg, #ffe7a0, #f7c95c); box-shadow: 0 0 12px rgb(247 201 92 / 0.7); animation: row-in 0.4s 0.6s both; }
+@keyframes row-new { 0% { opacity: 0; transform: translateY(-18px) scale(0.97); } 60% { opacity: 1; } 100% { transform: none; } }
+@keyframes row-glow { 0%, 30% { box-shadow: 0 0 0 2px rgb(247 201 92 / 0.85), 0 0 28px -4px rgb(247 201 92 / 0.8); } 100% { box-shadow: 0 0 0 0 transparent; } }
+@media (prefers-reduced-motion: reduce) { .row-in, .row-in.is-new, .row-in.is-new > details > summary { animation: none !important; } }
+/* The 20 games strip with the champion played as the background of each cell, tinted by the result. */
+.wl-strip.wl-tall { height: 34px; gap: 3px; }
+.wl-champ { position: relative; overflow: hidden; border-radius: 5px; background-size: 150%; background-position: center 30%; opacity: 1 !important; }
+.wl-champ::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.wl-champ.wl-w { box-shadow: inset 0 -3px 0 var(--color-ally), inset 0 0 0 1px rgb(120 170 255 / 0.5); }
+.wl-champ.wl-w::after { background: linear-gradient(180deg, rgb(70 130 255 / 0.15), rgb(70 130 255 / 0.45)); }
+.wl-champ.wl-l { box-shadow: inset 0 -3px 0 var(--color-enemy), inset 0 0 0 1px rgb(255 120 120 / 0.45); filter: saturate(0.75); }
+.wl-champ.wl-l::after { background: linear-gradient(180deg, rgb(230 70 70 / 0.2), rgb(230 70 70 / 0.5)); }
+.wl-champ.wl-r { filter: grayscale(1); opacity: 0.5 !important; }
+/* A game of the last 20: the champion tile framed by the result (blue win, red loss, grey remake). */
+.g-tile { display: block; aspect-ratio: 1; border-radius: 9px; padding: 2px; }
+.g-tile.is-w { background: linear-gradient(160deg, #7fb4ff, #3d6fe0); box-shadow: 0 0 10px -4px #5b8dff; }
+.g-tile.is-l { background: linear-gradient(160deg, #ff8a80, #c8433d); }
+.g-tile.is-l img { filter: saturate(0.6) brightness(0.8); }
+.g-tile.is-r { background: rgb(255 255 255 / 0.15); }
+.g-tile.is-r img { filter: grayscale(1) brightness(0.6); }
+/* The last 20 games as small pills: the champion behind, tinted by the result, with a soft gloss on top. */
+/* Tic-tac capsules: always taller than wide whatever the column width, spread edge to edge. */
+.pill-strip { display: flex; gap: 4px; height: 24px; }
+.pill { position: relative; flex: 0 0 16px; min-width: 0; overflow: hidden; border-radius: 999px; }
+/* The result colour first (clearly blue or red); the champion only as a light texture inside it. */
+.pill.is-w { background: linear-gradient(180deg, var(--win-edge), var(--win-bg)); box-shadow: inset 0 0 0 1px var(--win-edge); }
+.pill.is-l { background: linear-gradient(180deg, var(--loss-edge), var(--loss-bg)); box-shadow: inset 0 0 0 1px var(--loss-edge); }
+.pill.is-r { background: rgb(255 255 255 / 0.14); }
+.pill::before { content: ""; position: absolute; inset: 0; border-radius: inherit; background-image: var(--img); background-size: auto 150%; background-position: 50% 30%; mix-blend-mode: luminosity; opacity: 0.22; }
+.pill.is-r::before { opacity: 0.25; }
+/* Duo portraits: ours in front with a soft shadow, the lane partner smaller and a little dimmed behind it. */
+.duo-front { box-shadow: 4px 3px 12px -3px rgb(0 0 0 / 0.55); }
+.duo-back { position: relative; z-index: 0; margin-bottom: 2px; }
+.duo-back img { filter: brightness(0.78) saturate(0.9); transition: filter 0.2s; }
+.row-card:hover .duo-back img { filter: none; }
+/* Our champion ladder: a small rank next to a champion, and the main champion's badge under the name. */
+.champ-rank { flex-shrink: 0; border-radius: 5px; padding: 0 5px; font-size: 10.5px; font-weight: 800; color: #f0d9a4; background: rgb(232 196 120 / 0.12); box-shadow: inset 0 0 0 1px rgb(232 196 120 / 0.3); cursor: help; }
+.champ-badge { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 2px 10px 2px 2px; font-size: 12px; color: #f0d9a4; background: rgb(232 196 120 / 0.1); box-shadow: inset 0 0 0 1px rgb(232 196 120 / 0.3); cursor: help; }
+/* Our champion ladder: a small rank next to a champion, and the main champion's badge under the name. */
+.champ-rank { flex-shrink: 0; border-radius: 5px; padding: 0 5px; font-size: 10.5px; font-weight: 800; color: #f0d9a4; background: rgb(232 196 120 / 0.12); box-shadow: inset 0 0 0 1px rgb(232 196 120 / 0.3); cursor: help; }
+.champ-badge { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 2px 10px 2px 2px; font-size: 12px; color: #f0d9a4; background: rgb(232 196 120 / 0.1); box-shadow: inset 0 0 0 1px rgb(232 196 120 / 0.3); cursor: help; }
+/* The rank emblem of the top panel: big, with a soft glow and a slow entrance. */
+.rank-glow { filter: drop-shadow(0 6px 18px rgb(0 0 0 / 0.6)) drop-shadow(0 0 22px rgb(242 201 76 / 0.22)); animation: rank-in 0.7s cubic-bezier(0.2, 0.9, 0.25, 1.2) both; }
+@keyframes rank-in { from { opacity: 0; transform: scale(0.7) translateY(6px); } }
+@media (prefers-reduced-motion: reduce) { .rank-glow { animation: none; } }
+
+/* Achievement tooltip: what the medal means, shown on hover or keyboard focus. */
+.ach-medal { cursor: help; outline: none; border-radius: 8px; }
+.ach-medal:focus-visible { box-shadow: 0 0 0 2px rgb(255 255 255 / 0.35); }
+.ach-tip {
+  position: absolute; top: calc(100% + 10px); left: 50%; z-index: 50; width: 250px;
+  display: flex; gap: 10px; align-items: center; padding: 10px 12px; border-radius: 12px;
+  background: rgb(22 24 28 / 0.97); border: 1px solid rgb(255 255 255 / 0.1); box-shadow: 0 12px 30px rgb(0 0 0 / 0.55);
+  font-size: 12px; line-height: 1.35; color: var(--color-mute); white-space: normal; text-align: left;
+  opacity: 0; visibility: hidden; transform: translate(-50%, -4px); pointer-events: none;
+  transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
+}
+.ach-tip::before { content: ""; position: absolute; top: -5px; left: 50%; width: 9px; height: 9px; transform: translateX(-50%) rotate(45deg);
+  background: rgb(22 24 28); border-left: 1px solid rgb(255 255 255 / 0.1); border-top: 1px solid rgb(255 255 255 / 0.1); }
+.ach-tip img { width: 40px !important; height: 40px !important; flex: none; filter: none !important; opacity: 1 !important; }
+.ach-tip b { display: block; font-size: 13px; color: var(--color-ink); }
+.ach-medal:hover .ach-tip, .ach-medal:focus-visible .ach-tip { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+
+/* Win streak: a small flame that flickers gently. */
+.streak-flame { width: 12px; height: 15px; flex: none; margin-top: -2px; transform-origin: 50% 100%;
+  filter: drop-shadow(0 0 5px rgb(255 122 40 / 0.65)); animation: flame 1.5s ease-in-out infinite; }
+@keyframes flame { 0%, 100% { transform: scale(1) rotate(-2deg); } 35% { transform: scale(1.07, 1.13) rotate(2deg); } 70% { transform: scale(0.96, 1.04) rotate(-1deg); } }
+@media (prefers-reduced-motion: reduce) { .streak-flame { animation: none; } }
+
+/* A day in the history: its LP total beside the date; on the right one small tile per game, then "3V 1D". */
+.day-lp { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; color: #fff; }
+.day-rec { display: inline-flex; align-items: center; gap: 7px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.day-rec b { font-size: 14px; font-weight: 800; margin-right: 1px; }
+.day-tiles { display: inline-flex; gap: 3px; margin-right: 3px; }
+.day-tiles i { display: block; width: 9px; height: 14px; border-radius: 3px; }
+.day-tiles i.is-w { background: linear-gradient(180deg, #6f83e0, #4a5aa8); } .day-tiles i.is-l { background: linear-gradient(180deg, #cf7f78, #96524e); }
+
+/* Top panel of a profile: its three columns share one grid — same padding, a title line and a footer line of fixed
+   height, the footer pinned to the bottom — so titles and last lines sit on the same two horizontals. */
+.top-col { flex: 1; display: flex; flex-direction: column; min-width: 0; padding: 10px 20px 8px; }
+.top-title { height: 20px; line-height: 20px; flex: none; }
+.top-foot { height: 20px; line-height: 20px; flex: none; margin-top: auto; }
+/* Whatever sits above a pinned footer keeps its distance from it. */
+.top-foot-gap { margin-bottom: 6px; }
+
+/* "Not in a game" screen of the live tab: the player's banner art, dimmed and slowly drifting, behind a centred card. */
+.idle-stage { position: relative; display: grid; place-items: center; min-height: calc(100svh - 4rem); padding: 32px 16px; overflow: hidden; isolation: isolate; }
+.idle-art { position: absolute; inset: -4%; z-index: -2; width: 108%; height: 108%; object-fit: cover; object-position: 50% 22%;
+  filter: blur(1.5px) saturate(0.9) brightness(0.78); animation: idle-drift 26s ease-in-out infinite alternate; }
+.idle-veil { position: absolute; inset: 0; z-index: -1;
+  background: radial-gradient(ellipse 60% 55% at 50% 48%, rgb(8 10 12 / 0.72), rgb(8 10 12 / 0.35) 70%, rgb(8 10 12 / 0.75)), linear-gradient(180deg, rgb(8 10 12 / 0.55), transparent 30%, rgb(8 10 12 / 0.9)); }
+.idle-card { width: min(100%, 560px); padding: 36px 28px 28px; text-align: center; border-radius: 28px;
+  background: rgb(18 21 24 / 0.62); backdrop-filter: blur(18px) saturate(1.2); -webkit-backdrop-filter: blur(18px) saturate(1.2);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.09), 0 30px 80px -20px rgb(0 0 0 / 0.8); }
+.idle-avatar { position: relative; display: inline-block; width: 84px; height: 84px; border-radius: 50%; background: rgb(255 255 255 / 0.06); box-shadow: 0 0 0 1px rgb(255 255 255 / 0.18), 0 0 0 6px rgb(255 255 255 / 0.04); }
+.idle-avatar img { width: 100%; height: 100%; border-radius: 50%; filter: saturate(0.8); }
+.idle-avatar i { position: absolute; right: 2px; bottom: 2px; width: 18px; height: 18px; border-radius: 50%; background: #7d858c; box-shadow: 0 0 0 4px rgb(18 21 24); }
+.idle-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--color-accent); animation: idle-pulse 2s ease-in-out infinite; }
+@keyframes idle-drift { from { transform: scale(1) translate3d(-1%, 0, 0); } to { transform: scale(1.06) translate3d(1%, -1%, 0); } }
+@keyframes idle-pulse { 50% { opacity: 0.25; } }
+@media (prefers-reduced-motion: reduce) { .idle-art, .idle-dot { animation: none; } }
+
+/* Build verdict beside a row's items: a slim vertical meter with "Build / 80%" (gold "Parfait" when perfect). */
+.bcell-wrap { position: relative; display: inline-flex; }
+.bcell { --c: #8fb6ff; display: flex; align-items: center; gap: 7px; width: 54px; cursor: pointer; text-align: left; border-radius: 8px; transition: transform 0.12s; }
+.bcell:hover { transform: translateY(-1px); } .bcell:hover .bcell-text b { text-decoration: underline; text-underline-offset: 2px; }
+.bcell-meter { position: relative; flex: none; width: 3px; height: 28px; border-radius: 99px; background: rgb(255 255 255 / 0.1); overflow: hidden; }
+.bcell-meter span { position: absolute; inset: auto 0 0 0; border-radius: 99px; background: linear-gradient(0deg, color-mix(in srgb, var(--c) 55%, transparent), var(--c)); box-shadow: 0 0 8px var(--c);
+  animation: sg-up 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both; transform-origin: bottom; }
+.bcell-text { display: block; line-height: 1; min-width: 0; }
+.bcell-cap { display: block; font-size: 10px; font-weight: 600; color: rgb(255 255 255 / 0.5); }
+.bcell-text b { display: block; margin-top: 3px; font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--c); }
+.bcell-text small { font-size: 10px; font-weight: 700; margin-left: 1px; }
+.bcell.is-perfect .bcell-text b { font-size: 11px; letter-spacing: -0.01em; text-shadow: 0 0 8px rgb(240 217 164 / 0.45); }
+.bcell.is-perfect .bcell-cap { color: rgb(232 196 120 / 0.75); }
+.bcell-tip { position: absolute; bottom: calc(100% + 9px); left: 50%; z-index: 60; width: 230px; display: grid; gap: 3px; padding: 9px 11px; border-radius: 11px;
+  background: rgb(22 24 28 / 0.98); border: 1px solid rgb(255 255 255 / 0.1); box-shadow: 0 12px 30px rgb(0 0 0 / 0.55);
+  font-size: 11.5px; font-weight: 400; line-height: 1.35; color: var(--color-mute); text-align: left; white-space: normal;
+  opacity: 0; visibility: hidden; transform: translate(-50%, 4px); pointer-events: none; transition: opacity 0.15s, transform 0.15s, visibility 0.15s; }
+.bcell-tip b { font-size: 12.5px; color: var(--color-ink); } .bcell-tip em { font-style: normal; font-weight: 600; color: #9fc3ee; }
+.bcell-wrap:hover > .bcell-tip, .bcell:focus-visible + .bcell-tip { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+.bcell-dialog { width: min(440px, calc(100vw - 32px)); max-height: calc(100vh - 48px); margin: auto; padding: 0; border: 0; border-radius: 18px; overflow: auto; cursor: default;
+  color: inherit; text-align: left; background: rgb(20 23 26 / 0.96); box-shadow: 0 0 0 1px rgb(255 255 255 / 0.12), 0 40px 80px -20px rgb(0 0 0 / 0.9); }
+.bcell-dialog::backdrop { background: rgb(0 0 0 / 0.6); backdrop-filter: blur(3px); }
+@media (prefers-reduced-motion: reduce) { .bcell-meter span, .sr-arc { animation: none !important; } }
+
+/* Champions tab of a profile. Highlights and cards carry the champion's centred splash, faded, on their right. */
+.ca-high { position: relative; isolation: isolate; overflow: hidden; }
+.ca-high + .ca-high { border-left: 1px solid rgb(255 255 255 / 0.07); }
+.ca-high:first-child { border-radius: 8px 0 0 8px; } .ca-high:last-child { border-radius: 0 8px 8px 0; }
+.ca-high::before, .ca-card::before { content: ""; position: absolute; inset: 0 0 0 auto; width: 58%; z-index: -1; pointer-events: none;
+  background: var(--art) 50% 22% / cover no-repeat; opacity: 0.3;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 85%); mask-image: linear-gradient(90deg, transparent, #000 85%); }
+.ca-card { position: relative; isolation: isolate; overflow: hidden; display: grid; align-items: center; gap: 10px 24px; padding: 14px 22px;
+  grid-template-columns: 230px minmax(0, 1fr) 150px; border-radius: 22px; background: rgb(255 255 255 / 0.035); border: 1px solid rgb(255 255 255 / 0.08); transition: background-color 0.15s, border-color 0.15s; }
+.ca-card::before { width: 34%; opacity: 0.2; }
+.ca-card:hover { background: rgb(255 255 255 / 0.06); border-color: rgb(255 255 255 / 0.14); }
+.ca-id { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.ca-stats { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
+.ca-recent { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px 18px; padding-top: 9px; border-top: 1px solid rgb(255 255 255 / 0.06); font-size: 11.5px; color: var(--color-mute); font-variant-numeric: tabular-nums; }
+.ca-recent b { font-weight: 700; color: var(--color-ink); }
+@media (max-width: 1000px) { .ca-card { grid-template-columns: minmax(0, 1fr); } .ca-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); } .ca-high + .ca-high { border-left: 0; border-top: 1px solid rgb(255 255 255 / 0.07); } }
+
+/* A champion portrait without the dark frame of Riot's square icon: zoomed inside a rounded box. */
+.pt { display: inline-block; flex: none; overflow: hidden; border-radius: 7px; vertical-align: middle; }
+.pt img { display: block; width: 100%; height: 100%; border-radius: 0; transform: scale(1.16); }
+
+/* Game score, DPM-like: number and MVP/ACE/place on the left, a thick ring filled to the score on the right, in a dark pill. */
+.sr { --c: #cfc6ff; display: flex; align-items: center; gap: 7px; flex-shrink: 0; width: 78px; height: 36px; padding: 0 4px 0 9px; border-radius: 99px; background: rgb(12 14 30 / 0.42); }
+.sr.g-high { --c: #cfc6ff; } .sr.g-mid { --c: #cfc6ff; } .sr.g-low { --c: #ff9d5c; } .sr.g-gold { --c: #ffd772; }
+.sr-text { flex: 1; text-align: center; }
+.sr-num { display: block; font-size: 15px; font-weight: 700; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; color: #fff; }
+.sr .sg-tag { margin-top: 2px; font-size: 9px; }
+.sr.g-low .sr-num { color: var(--c); } .sr.g-gold .sr-num { color: #ffe9ad; }
+.sr.g-gold .sr-num { text-shadow: 0 0 calc(4px + 8px * var(--g, 0)) rgb(247 201 92 / calc(0.25 + 0.35 * var(--g, 0))); }
+.sr-ring { flex: none; width: 28px; height: 28px; }
+.sr-track { stroke: rgb(255 255 255 / 0.08); }
+.sr-arc { stroke: var(--c); animation: sr-fill 1.6s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.sr.g-gold .sr-arc { filter: drop-shadow(0 0 3px rgb(255 215 114 / 0.55)); }
+@keyframes sr-fill { from { stroke-dasharray: 0 100; } }
+
+/* "ADC diff" under a game's KDA: the role with the widest score gap; blue when it was ours, red when it was theirs. */
+.role-diff { display: inline-block; margin-top: 3px; padding: 1px 6px; border-radius: 4px; font-size: 9.5px; font-weight: 700; line-height: 1.35; white-space: nowrap; cursor: help; }
+.role-diff.is-up { color: var(--win-ink); background: rgb(111 131 224 / 0.16); }
+.role-diff.is-down { color: var(--loss-ink); background: rgb(207 127 120 / 0.16); }
+
+/* Peak and MMR under the rank: one full-width band between two hairlines, two equal cells split by a vertical rule. */
+.rank-meta { display: flex; margin: auto -20px -8px; border-top: 1px solid rgb(255 255 255 / 0.07); }
+.rank-box { flex: 1 1 0; min-width: 0; display: flex; align-items: center; justify-content: center; gap: 7px; height: 36px; font-size: 13.5px; white-space: nowrap; }
+.rank-box + .rank-box { border-left: 1px solid rgb(255 255 255 / 0.07); }
+.rank-box .cap { font-size: 11px; font-weight: 600; letter-spacing: 0.02em; } .rank-box b { font-weight: 800; letter-spacing: -0.01em; }
+
+/* Enlarged LP chart: a band of figures, the curve, then one line per day on shared columns. */
+.lpd-stats { display: flex; border-top: 1px solid rgb(255 255 255 / 0.07); border-bottom: 1px solid rgb(255 255 255 / 0.07); }
+.lpd-stats > div { flex: 1 1 0; display: flex; align-items: center; justify-content: center; gap: 10px; height: 44px; font-size: 12px; white-space: nowrap; }
+.lpd-stats > div + div { border-left: 1px solid rgb(255 255 255 / 0.07); }
+.lpd-stats span { color: var(--color-mute); }
+.lpd-stats b { display: inline-flex; align-items: center; gap: 6px; font-size: 14.5px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.lpd-stats i, .lpd-delta i { font-style: normal; font-size: 9px; }
+.lpd-row { display: grid; grid-template-columns: 92px 170px minmax(0, 1fr) 190px 84px; align-items: center; gap: 16px; padding: 0 24px; height: 40px; font-size: 12.5px; white-space: nowrap; }
+.lpd-head { height: 30px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-mute); border-top: 1px solid rgb(255 255 255 / 0.07); }
+.lpd-head > :last-child, .lpd-delta { text-align: right; justify-content: flex-end; }
+.lpd-list { padding-bottom: 10px; }
+.lpd-list .lpd-row { border-top: 1px solid rgb(255 255 255 / 0.05); }
+.lpd-row > b { font-weight: 700; font-variant-numeric: tabular-nums; }
+.lpd-rec, .lpd-picks, .lpd-rank, .lpd-delta { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.lpd-picks { gap: 4px; overflow: hidden; }
+.lpd-rank { gap: 6px; font-weight: 700; }
+.lpd-delta { gap: 5px; font-size: 13.5px; font-weight: 800; }
+@media (max-width: 760px) { .lpd-row { grid-template-columns: 76px minmax(0, 1fr) 84px; } .lpd-row > :nth-child(3), .lpd-row > :nth-child(4) { display: none; } }
+
+/* The enlarged chart eases in: it rises a little and comes into focus, the page dims behind it. */
+.lpd { opacity: 0; transform: translateY(26px) scale(0.9); transform-origin: 50% 30%; transition: opacity 0.4s ease-out, transform 0.45s cubic-bezier(0.16, 1, 0.3, 1); will-change: transform, opacity; }
+.lpd.is-in { opacity: 1; transform: none; }
+.lpd::backdrop { background: rgb(6 9 8 / 0); transition: background-color 0.4s ease-out; }
+.lpd.is-in::backdrop { background: rgb(6 9 8 / 0.66); }
+@media (prefers-reduced-motion: reduce) { .lpd, .lpd::backdrop { transition: none; } }

@@ -1,3 +1,4 @@
+import type { Lang } from "./i18n";
 import type { Match, MatchPlayer } from "./riot";
 
 export type Rated = MatchPlayer & { score: number; place: number; tag: string };
@@ -42,6 +43,8 @@ export function rate(ps: MatchPlayer[]): Rated[] {
 export type Line = {
   id: string; queue: number; end: number; minutes: number; remake: boolean; win: boolean;
   me: Rated; foe?: Rated; teams: [Rated[], Rated[]]; objectives: [Record<string, number>, Record<string, number>];
+  /** Champions each side banned (my team first), in pick order. Empty for modes without bans or games cached before we kept them. */
+  bans: [number[], number[]];
   cs: number; kp: number;
 };
 
@@ -56,13 +59,15 @@ export function lineOf(m: Match, puuid: string): Line | null {
     const t = m.info.teams?.find((t) => (t.teamId === me.teamId) === mineSide);
     return Object.fromEntries(Object.entries(t?.objectives ?? {}).map(([k, v]) => [k, v.kills]));
   };
+  const banned = (mineSide: boolean) =>
+    [...(m.info.teams?.find((t) => (t.teamId === me.teamId) === mineSide)?.bans ?? [])].sort((a, b) => a.pickTurn - b.pickTurn).map((b) => b.championId).filter((id) => id > 0);
   return {
     id: m.metadata.matchId, queue: m.info.queueId, me, win: me.win,
     end: m.info.gameEndTimestamp ?? m.info.gameCreation + m.info.gameDuration * 1000,
     minutes: m.info.gameDuration / 60,
     remake: me.gameEndedInEarlySurrender || m.info.gameDuration < 300,
     foe: me.teamPosition ? theirs.find((p) => p.teamPosition === me.teamPosition) : undefined,
-    teams: [mine, theirs], objectives: [taken(true), taken(false)],
+    teams: [mine, theirs], objectives: [taken(true), taken(false)], bans: [banned(true), banned(false)],
     cs: me.totalMinionsKilled + me.neutralMinionsKilled,
     kp: teamKills ? (me.kills + me.assists) / teamKills : 0,
   };
@@ -87,9 +92,9 @@ export function summarize(lines: Line[]) {
   return { all, champs: [...champs].map(([championId, t]) => ({ championId, ...t })).sort((a, b) => b.games - a.games || b.wins - a.wins) };
 }
 
-export function ago(ms: number, now: number) {
+/** "30 min ago", or "il y a 30 min" in French. */
+export function ago(ms: number, now: number, lang: Lang = "en") {
   const m = Math.max(1, Math.round((now - ms) / 60_000));
-  if (m < 60) return `${m} min ago`;
-  if (m < 60 * 24) return `${Math.round(m / 60)} h ago`;
-  return `${Math.round(m / 1440)} d ago`;
+  const span = m < 60 ? `${m} min` : m < 60 * 24 ? `${Math.round(m / 60)} h` : `${Math.round(m / 1440)} ${lang === "fr" ? "j" : "d"}`;
+  return lang === "fr" ? `il y a ${span}` : `${span} ago`;
 }

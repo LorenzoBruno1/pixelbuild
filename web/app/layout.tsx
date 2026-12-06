@@ -1,45 +1,57 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Space_Grotesk } from "next/font/google";
+import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
-import { PROOF, SLOGAN } from "@/lib/brand";
+import { GAMES } from "@/lib/brand";
+import { COMMON, fmt } from "@/lib/i18n";
+import { getLang } from "@/lib/lang";
 import { Mark } from "@/components/Header";
+import { LangProvider } from "@/components/LangProvider";
+import { LangSwitch } from "@/components/LangSwitch";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
-const grotesk = Space_Grotesk({ variable: "--font-grotesk", subsets: ["latin"] });
+const jakarta = Plus_Jakarta_Sans({ variable: "--font-jakarta", subsets: ["latin"] });
 
-export const metadata: Metadata = {
-  metadataBase: new URL("https://pixelbuild.gg"),
-  title: { default: `pixelbuild.gg · ${SLOGAN}`, template: "%s · pixelbuild.gg" },
-  description:
-    "The perfect build for every situation. Enter your Riot ID: pixelbuild.gg reads your live League of Legends game and builds for this exact matchup and both teams, item by item, from high-elo games.",
-  openGraph: { siteName: "pixelbuild.gg", type: "website", images: ["/og.png"] },
-  twitter: { card: "summary_large_image" },
+const DESCRIPTION = {
+  en: "The perfect build for every situation. Enter your Riot ID: thebuild.gg reads your live League of Legends game and builds for this exact matchup and both teams, item by item, from high-elo games.",
+  fr: "Le build parfait pour chaque situation. Entre ton Riot ID : thebuild.gg lit ta partie de League of Legends en cours et construit ton build pour ce matchup et ces deux équipes, objet par objet, à partir de parties high-elo.",
 };
-export const viewport: Viewport = { themeColor: "#111219" };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export async function generateMetadata(): Promise<Metadata> {
+  const lang = await getLang();
+  return {
+    metadataBase: new URL("https://thebuild.gg"),
+    title: { default: `thebuild.gg · ${COMMON[lang].slogan}`, template: "%s · thebuild.gg" },
+    description: DESCRIPTION[lang],
+    openGraph: { siteName: "thebuild.gg", type: "website", images: ["/og.png"] },
+    twitter: { card: "summary_large_image" },
+  };
+}
+export const viewport: Viewport = { themeColor: "#0e1210" };
+
+export default async function RootLayout({ children }: LayoutProps<"/">) {
+  const lang = await getLang();
+  const t = COMMON[lang];
   return (
-    <html lang="en" className={`${inter.variable} ${grotesk.variable} antialiased`}>
+    <html lang={lang} className={`${inter.variable} ${jakarta.variable} antialiased`}>
       <body className="min-h-dvh flex flex-col">
+        <LangProvider lang={lang}>
         <div className="flex-1">{children}</div>
         <footer className="border-t border-white/10 py-8 text-xs leading-relaxed text-mute">
-          <p className="mx-auto mb-4 flex max-w-[1240px] flex-wrap items-center gap-x-3 gap-y-1 px-3 sm:px-6">
+          <div className="mx-auto mb-4 flex max-w-[1240px] flex-wrap items-center gap-x-3 gap-y-1 px-3 sm:px-6">
             <Mark className="size-5" />
-            <span className="font-display text-sm font-bold text-ink">pixelbuild.gg</span>
-            <span>{SLOGAN}</span>
-            <span className="text-mute/70">· {PROOF}</span>
-            <span className="flex gap-4 sm:ml-auto">
-              <Link href="/privacy" className="hover:text-ink">Privacy</Link>
-              <Link href="/terms" className="hover:text-ink">Terms</Link>
+            <span className="font-display text-sm font-bold text-ink">thebuild.gg</span>
+            <span>{t.slogan}</span>
+            <span className="text-mute/70">· {t.proof(fmt(lang).n(GAMES))}</span>
+            <span className="flex items-center gap-4 sm:ml-auto">
+              <Link href="/privacy" className="hover:text-ink">{t.privacy}</Link>
+              <Link href="/terms" className="hover:text-ink">{t.terms}</Link>
+              <LangSwitch className="[&_ul]:bottom-full [&_ul]:top-auto [&_ul]:mb-1.5" />
             </span>
-          </p>
-          <p className="mx-auto max-w-[1240px] px-3 sm:px-6">
-            pixelbuild.gg isn&apos;t endorsed by Riot Games and doesn&apos;t reflect the views or opinions of Riot Games or
-            anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated
-            properties are trademarks or registered trademarks of Riot Games, Inc.
-          </p>
+          </div>
+          <p className="mx-auto max-w-[1240px] px-3 sm:px-6">{t.riot}</p>
         </footer>
+        </LangProvider>
       </body>
     </html>
   );

@@ -133,6 +133,8 @@ a { text-underline-offset: 3px; }
 @keyframes splash-in { from { opacity: 0; } }
 @media (prefers-reduced-motion: no-preference) { .splash-in, .splash-back { animation: splash-in 450ms ease-out; } }
 @media (max-width: 63.99rem) { .splash-mid { display: none; } }
+/* Keeps the art layers on the graphics card in Safari once their fade-in ends: redrawn otherwise, the blurs and masks show thin vertical lines. */
+.splash-back, .splash-mid, .splash-full { will-change: transform, opacity; }
 /* Skin picker: a strip of square thumbnails. Wide screens: a vertical rail on the left edge of the banner, never under or over the art. Narrower: a row under it. */
 .skin-row { display: flex; padding: 0.6rem 1rem; border-top: 1px solid rgb(255 255 255 / 0.06); background: rgb(0 0 0 / 0.28); min-width: 0; }
 .skin-strip { display: flex; gap: 6px; overflow-x: auto; padding: 3px; scrollbar-width: none; max-width: 100%; }

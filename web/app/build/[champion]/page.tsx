@@ -6,8 +6,8 @@ import { BuildView, NoBuildData } from "@/components/BuildView";
 import { MatchupPicker } from "@/components/MatchupPicker";
 import { ChampionStats } from "@/components/ChampionStats";
 import { TIERS, tierlist } from "@/lib/tierlist";
-import { allChampions, antiHeal, championById, championByKey, compModel, loadBuild, offense, profiles, rolePriors } from "@/lib/dd";
-import { bestBuild, compLifts, playstyle, type RealRole } from "@/lib/plan";
+import { allChampions, antiHeal, championById, championByKey, loadBuild, offense, profiles, rolePriors } from "@/lib/dd";
+import { bestBuild, playstyle, type RealRole } from "@/lib/plan";
 import { deduceRoles } from "@/lib/roles";
 import { ROLES, pickRole, recommend, type Role } from "@/lib/recommend";
 import { dict } from "@/lib/i18n";
@@ -111,8 +111,9 @@ export default async function BuildPage({ params, searchParams }: Props) {
                 enemies={enemies.map((c) => ({ id: c!.id, name: c!.name, removeHref: href(enemyIds.filter((x) => x !== c!.id)) }))}
                 labels={{ title: t.against, pick: t.pickFoe, search: t.searchFoe, none: t.noChamp("{q}"), remove: t.remove("{c}"), close: t.closeList, vs: "VS", suggest: t.mostAnalysed, games: t.gamesN("{n}") }} />
             }
-            roles={Object.keys(build.roles) as Role[]} roleHref={(r) => href(enemyIds, r)}
-            build={bestBuild(data!, compLifts(compModel, data!, foes, profiles, undefined, lang), offense, rec.picks.boots, antiHeal, lang)}
+            roles={Object.keys(build.roles) as Role[]} roleShare={roleShare(build.roles)} roleHref={(r) => href(enemyIds, r)}
+            // The champion page shows the global build: what high-elo players build most, whoever is in front. The build fitted to one game belongs to the live view.
+            build={bestBuild(data!, [], offense, undefined, antiHeal, lang)}
             style={playstyle({ champ: me, role: rec.picks.role }, [], foes.map((champ, i) => ({ champ, role: foeRoles[i] })), data!.vs, profiles, lang)} />
         ) : (
           <NoBuildData championName={me.name} />
@@ -127,4 +128,10 @@ export default async function BuildPage({ params, searchParams }: Props) {
       </main>
     </>
   );
+}
+
+/** Each role's share of the champion's games. */
+function roleShare(roles: Record<string, { games: number } | undefined>) {
+  const total = Object.values(roles).reduce((a, r) => a + (r?.games ?? 0), 0) || 1;
+  return Object.fromEntries(Object.entries(roles).map(([r, v]) => [r, (v?.games ?? 0) / total])) as Partial<Record<Role, number>>;
 }

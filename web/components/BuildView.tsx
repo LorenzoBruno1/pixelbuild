@@ -4,7 +4,7 @@ import { RUNE_TREES, SHARD_ROWS } from "@/lib/runeTrees";
 import type { ReactNode } from "react";
 import { LOW_SAMPLE, ROLES, type Role } from "@/lib/recommend";
 import { buildSteps, firstBackPlan, lanePlan, type BackPlan, type Build, type Playstyle, type RealRole, type Step } from "@/lib/plan";
-import { JungleMap } from "./JungleMap";
+import { JungleMap, type Camp } from "./JungleMap";
 import { abilities, gankProfile, isRanged, item, profiles, rune, shard, sheet, spell } from "@/lib/dd";
 import { COMMON, dict, fmt, type Lang } from "@/lib/i18n";
 import { itemText } from "@/lib/items";
@@ -17,7 +17,6 @@ import passiveData from "@/data/passives.json";
 import type { Tier } from "@/lib/tiers";
 import { Tip } from "./Tip";
 import { Coins, GoldIcon } from "./GoldIcon";
-import { BuildClock } from "./BuildClock";
 
 const T = dict({
   lang: "en" as Lang,
@@ -83,7 +82,7 @@ const T = dict({
     return `${e}, ${l}.${tip}`;
   },
   thisMatchup: "This matchup", winRateVs: (c: string) => `Win rate vs ${c}`, gamesVs: (c: string) => `Games vs ${c}`, winRateAll: "Win rate, all games", tooFew: "Too few games",
-  timeline: "The build, minute by minute", timelineSub: "Each bar runs from the first component to the finished item, at the minutes high-elo players buy them. Move the pointer across to read the clock.",
+  timeline: "The build", timelineSub: "at the minute high-elo players finish each item",
   phase: { early: "Early game", mid: "Mid game", late: "Late game" }, youStronger: "you are stronger", stronger: (c: string) => `${c} is stronger`, evenPhase: "even",
   facing: "Facing you", yourBuild: "Your build", strongerAt: (p: string) => `Stronger: ${p.toLowerCase()}`, evenAt: (p: string) => `Even: ${p.toLowerCase()}`, wrFor: (c: string) => `win rate for ${c}`,
   spent: "{m} min · {g} gold spent", loadout: "Before the game", skillOrder: "Skill order", strong: "strong", weak: "weak", scaleNote: "Ratings from 1 to 5, from each champion's kit.",
@@ -93,7 +92,7 @@ const T = dict({
   or: "or",
   maxOrder: "Max order",
   nth: ["1st", "2nd", "3rd"],
-  jungle: "Your jungle", jungleSub: (n: string, c: string) => `From ${n} high-elo games of ${c} in the jungle.`, firstKill: "First lane kill", median: "median time", before4: "of games with a kill before 4:00", before4Short: "with a kill before 4:00", firstKillShort: "first kill", topLane: "Most visited lane", ofKills: "of kills", killsIn: "Lane kills before 10:00", ganksTip: (l: string) => `First kills mostly land ${l}: finish your first clear on that side.`, laneAt: { TOP: "top", MIDDLE: "mid", BOTTOM: "bot" }, laneShort: { TOP: "Top", MIDDLE: "Mid", BOTTOM: "Bot" }, theirJungle: (c: string) => `${c}, across`, camps: { gromp: "Gromp", blue: "Blue buff", wolves: "Wolves", raptors: "Raptors", red: "Red buff", krugs: "Krugs", scuttleTop: "Scuttle", scuttleBot: "Scuttle" }, epics: { baron: "Baron Nashor", dragon: "Dragon" },
+  jungle: "Your jungle", jungleSub: (n: string, c: string) => `From ${n} high-elo games of ${c} in the jungle.`, firstKill: "First lane kill", median: "median time", before4: "of games with a kill before 4:00", before4Short: "with a kill before 4:00", firstKillShort: "first kill", topLane: "Most visited lane", ofKills: "of kills", firstGankIn: "First successful gank, before 10:00", startAt: "Start", winShort: "win", firstGankShort: "First gank", killsIn: "Lane kills before 10:00", ganksTip: (l: string) => `First kills mostly land ${l}: finish your first clear on that side.`, laneAt: { TOP: "top", MIDDLE: "mid", BOTTOM: "bot" }, laneShort: { TOP: "Top", MIDDLE: "Mid", BOTTOM: "Bot" }, theirJungle: (c: string) => `${c}, across`, camps: { gromp: "Gromp", blue: "Blue buff", wolves: "Wolves", raptors: "Raptors", red: "Red buff", krugs: "Krugs", scuttleTop: "Scuttle", scuttleBot: "Scuttle" }, epics: { baron: "Baron Nashor", dragon: "Dragon" },
   runes: "Runes",
   shard: ["Offense shard", "Flex shard", "Defense shard"],
   lanePlan: "Lane plan",
@@ -164,7 +163,7 @@ const T = dict({
       return `${e}, ${l}.${tip}`;
     },
     thisMatchup: "Ce match-up", winRateVs: (c) => `Victoires contre ${c}`, gamesVs: (c) => `Parties contre ${c}`, winRateAll: "Victoires, toutes parties", tooFew: "Trop peu de parties",
-    timeline: "Le build, minute par minute", timelineSub: "Chaque barre va du premier composant à l'objet terminé, aux minutes où les joueurs high-elo les achètent. Passe la souris pour lire l'horloge.",
+    timeline: "Le build", timelineSub: "à la minute où les joueurs high-elo terminent chaque objet",
     phase: { early: "Début de partie", mid: "Milieu de partie", late: "Fin de partie" }, youStronger: "tu es plus fort", stronger: (c) => `${c} est plus fort`, evenPhase: "équilibré",
     facing: "En face", yourBuild: "Ton build", strongerAt: (p) => `Plus fort · ${p.toLowerCase()}`, evenAt: (p) => `Égal · ${p.toLowerCase()}`, wrFor: (c) => `de victoires pour ${c}`,
     spent: "{m} min · {g} golds dépensés", loadout: "Avant la partie", skillOrder: "Ordre des compétences", strong: "fort", weak: "faible", scaleNote: "Notes de 1 à 5, d'après le kit de chaque champion.",
@@ -174,7 +173,7 @@ const T = dict({
     or: "ou",
     maxOrder: "Ordre de montée",
     nth: ["1er", "2e", "3e"],
-    jungle: "Ta jungle", jungleSub: (n: string, c: string) => `D’après ${n} parties de ${c} en jungle, high elo.`, firstKill: "Premier kill en lane", median: "temps médian", before4: "des parties avec un kill avant 4:00", before4Short: "avec un kill avant 4:00", firstKillShort: "premier kill", topLane: "Lane la plus visitée", ofKills: "des kills", killsIn: "Kills en lane avant 10:00", ganksTip: (l: string) => `Les premiers kills tombent surtout ${l} : finis ton premier tour de camps de ce côté.`, laneAt: { TOP: "en top", MIDDLE: "au mid", BOTTOM: "en bot" }, laneShort: { TOP: "Top", MIDDLE: "Mid", BOTTOM: "Bot" }, theirJungle: (c: string) => `${c}, en face`, camps: { gromp: "Gromp", blue: "Buff bleu", wolves: "Loups", raptors: "Raptors", red: "Buff rouge", krugs: "Krugs", scuttleTop: "Crabe", scuttleBot: "Crabe" }, epics: { baron: "Baron Nashor", dragon: "Dragon" },
+    jungle: "Ta jungle", jungleSub: (n: string, c: string) => `D’après ${n} parties de ${c} en jungle, high elo.`, firstKill: "Premier kill en lane", median: "temps médian", before4: "des parties avec un kill avant 4:00", before4Short: "avec un kill avant 4:00", firstKillShort: "premier kill", topLane: "Lane la plus visitée", ofKills: "des kills", firstGankIn: "Premier gank réussi, avant 10:00", startAt: "Départ", winShort: "victoires", firstGankShort: "1er gank", killsIn: "Kills en lane avant 10:00", ganksTip: (l: string) => `Les premiers kills tombent surtout ${l} : finis ton premier tour de camps de ce côté.`, laneAt: { TOP: "en top", MIDDLE: "au mid", BOTTOM: "en bot" }, laneShort: { TOP: "Top", MIDDLE: "Mid", BOTTOM: "Bot" }, theirJungle: (c: string) => `${c}, en face`, camps: { gromp: "Gromp", blue: "Buff bleu", wolves: "Loups", raptors: "Raptors", red: "Buff rouge", krugs: "Krugs", scuttleTop: "Crabe", scuttleBot: "Crabe" }, epics: { baron: "Baron Nashor", dragon: "Dragon" },
     runes: "Runes",
     shard: ["Fragment offensif", "Fragment flexible", "Fragment défensif"],
     lanePlan: "Plan de lane",
@@ -345,118 +344,95 @@ async function Timeline({ build, steps, backs, phases }: { build: Build; steps: 
     else loose.push(x);
   }
   if (!cards.length) return null;
-  const max = Math.max(20, ...steps.map((x) => x.at)) + 1.4;
-  const X = (m: number) => Math.round((Math.max(0, Math.min(max, m)) / max) * 10000) / 100;
-  const ticks = Array.from({ length: Math.floor(max / 5) }, (_, i) => (i + 1) * 5);
-  // Gold spent by each purchase, starter included: what the playhead reads out.
-  let sum = (build.starter?.items ?? []).reduce((s, id) => s + (item(id)?.gold ?? 0), 0);
-  const spend: [number, number][] = [[0, sum], ...steps.map((x) => [x.at, (sum += x.gold)] as [number, number])];
-  // The three phases of a game, tinted by who is stronger when the champion sheets say so.
-  const cut = [0, Math.min(14, max), Math.min(25, max), max];
+  // The three phases of a game, tinted by who is stronger when the champion sheets say so. Each finished item sits in the phase where it is completed.
   const tone = (s: number | undefined) => (s === undefined || s === 0 ? "" : s > 0 ? "is-me" : "is-foe");
   const who = (s: number | undefined) => (s === undefined || !phases ? "" : s > 0 ? t.youStronger : s < 0 ? t.stronger(phases.foe) : t.evenPhase);
-  const bands = [
-    { name: t.phase.early, tone: tone(phases?.early), note: who(phases?.early) },
-    { name: t.phase.mid, tone: "", note: "" },
-    { name: t.phase.late, tone: tone(phases?.late), note: who(phases?.late) },
-  ].map((b, i) => ({ ...b, from: X(cut[i]), to: X(cut[i + 1]) })).filter((b) => b.to - b.from > 4);
-  const back = backs[0] ? X(backs[0].minute) : 0;
+  const numbered = cards.map((c, i) => ({ ...c, i }));
+  const finalGold = cards.reduce((g, c) => g + c.done.gold + c.parts.reduce((x, y) => x + y.gold, 0), 0);
+  const lastAt = Math.max(...cards.map((c) => c.done.at));
+  const opening = (build.starter ? 1 : 0) + (backs.length ? 1.9 : 0);
+  const groups = [
+    { key: "early", name: t.phase.early, tone: tone(phases?.early), note: who(phases?.early), cards: numbered.filter((c) => c.done.at < 14), extra: opening },
+    { key: "mid", name: t.phase.mid, tone: "", note: "", cards: numbered.filter((c) => c.done.at >= 14 && c.done.at < 25), extra: 0 },
+    { key: "late", name: t.phase.late, tone: tone(phases?.late), note: who(phases?.late), cards: numbered.filter((c) => c.done.at >= 25), extra: 0 },
+  ].filter((g) => g.cards.length + g.extra > 0);
   return (
-    <section className="card rise tl" style={{ "--i": 3 } as React.CSSProperties}>
+    <section className="card rise bp" style={{ "--i": 3 } as React.CSSProperties}>
       <div className="px-5 pt-5">
         <h3 className="hud"><span className="hud-n auto" />{t.timeline}</h3>
-        <p className="mt-1 text-sm text-mute">{t.timelineSub}</p>
       </div>
-      <div className="tl-scroll">
-        <BuildClock max={max} spend={spend} label={t.spent} locale={lang === "fr" ? "fr-FR" : "en-US"}>
-          <div aria-hidden className="tl-grid">{ticks.map((m) => <i key={m} style={{ left: `${X(m)}%` }} />)}</div>
-          <div className="tl-ruler">
-            <div className="tl-bands">
-              {bands.map((b) => (
-                <span key={b.name} className={`tl-band ${b.tone}`} style={{ left: `${b.from}%`, width: `${b.to - b.from}%` }}>
-                  <b>{b.name}</b>{b.note && <em>{b.note}</em>}
-                </span>
-              ))}
-            </div>
-            <div aria-hidden className="tl-ticks">
-              <span style={{ left: 0 }} className="is-first">0</span>
-              {ticks.map((m) => <span key={m} style={{ left: `${X(m)}%` }}>{t.minute(m)}</span>)}
-            </div>
-          </div>
-
-          <ol className="tl-rows">
-            {build.starter && (
-              <li className="tl-row" style={{ "--k": 0 } as React.CSSProperties}>
-                <div className="tl-bar is-start">
-                  {stack(build.starter.items).map(([id, k]) => <span key={id} className="relative inline-flex"><ItemIcon id={id} size={34} /><Count k={k} /></span>)}
-                </div>
-                <div className="tl-text">
-                  <p className="tl-name">{t.start}</p>
-                  <p className="tl-meta">{stack(build.starter.items).map(([id, k]) => `${k > 1 ? `${k}× ` : ""}${itemName(id, t)}`).join(" + ")} · {pct(build.starter.share, 0)} {t.play}</p>
-                </div>
-              </li>
-            )}
-            {backs.length > 0 && (
-              <li className="tl-row tl-back" style={{ "--k": 1 } as React.CSSProperties}>
-                <span className="tl-pad" style={{ width: `${back}%` }} />
-                <span className="tl-recall">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src="/dd/ui/recall.png" alt="" width={30} height={30} />
-                </span>
-                <div className="tl-text">
-                  <p className="tl-name">{t.firstBack} <span className="tl-meta">≈ {minute(backs[0].minute)} · {t.firstBackSub}</span></p>
-                  <ul className="tl-forks">
+      {/* The answer first: what sits in the inventory at the end of the game. The steps come after, for those who want them. */}
+      <div className="bp-final">
+        <p className="bp-label">{lang === "fr" ? "Build final" : "Final build"}</p>
+        <ol className="bp-inv">
+          {numbered.map(({ done, i }) => (
+            <li key={`${done.item}-${i}`}><ItemIcon id={done.item} size={50} /><span>{itemName(done.item, t)}</span></li>
+          ))}
+        </ol>
+        <p className="bp-sum"><Coins value={n(finalGold)} size={12} /><span>{lang === "fr" ? `complet vers ${minute(lastAt)}` : `complete around ${minute(lastAt)}`}</span></p>
+      </div>
+      <p className="bp-label px-5">{lang === "fr" ? "Étape par étape" : "Step by step"} <span>{t.timelineSub}</span></p>
+      <div className="bp-phases">
+        {groups.map((g, gi) => (
+          <div key={g.key} className={`bp-phase ${g.tone}`} style={{ "--n": g.cards.length + g.extra } as React.CSSProperties}>
+            <p className="bp-head"><b>{g.name}</b>{g.note && <em>{g.note}</em>}</p>
+            <ol className="bp-steps">
+              {g.key === "early" && build.starter && (
+                <li className="bp-step is-start">
+                  <span className="bp-ic">
+                    {stack(build.starter.items).map(([id, k]) => <span key={id} className="relative inline-flex"><ItemIcon id={id} size={36} /><Count k={k} /></span>)}
+                  </span>
+                  <p className="bp-min">{lang === "fr" ? "Départ" : "Start"}</p>
+                  <p className="bp-meta">{pct(build.starter.share, 0)} {t.play}</p>
+                </li>
+              )}
+              {g.key === "early" && backs.length > 0 && (
+                <li className="bp-step is-back">
+                  <span className="bp-ic">
+                    <span className="bp-recall">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src="/dd/ui/recall.png" alt="" width={30} height={30} />
+                    </span>
+                  </span>
+                  <p className="bp-min">{t.firstBack} <span>≈ {minute(backs[0].minute)}</span></p>
+                  <ul className="bp-forks">
                     {backs.map((p) => {
                       const [title, sub] = t.back[p.state];
                       const gold = p.items.reduce((s, id) => s + (item(id)?.gold ?? 0), 0);
                       return (
                         <li key={p.state} title={`${sub} · ${t.of(pct(p.share, 0), n(p.games), p.vs)}`} style={{ "--c": BACK[p.state][0] } as React.CSSProperties}>
-                          <span className="tl-fork-title"><svg aria-hidden viewBox="0 0 24 24" fill="none" className="size-[15px]">{MARK[p.state]}</svg>{title}</span>
-                          <span className="tl-fork-items">
-                            {stack(p.items).map(([id, k]) => <span key={id} className="relative inline-flex shrink-0"><ItemIcon id={id} size={26} /><Count k={k} /></span>)}
+                          <span className="bp-fork-title"><svg aria-hidden viewBox="0 0 24 24" fill="none" className="size-[14px]">{MARK[p.state]}</svg>{title}</span>
+                          <span className="bp-fork-items">
+                            {stack(p.items).map(([id, k]) => <span key={id} className="relative inline-flex shrink-0"><ItemIcon id={id} size={24} /><Count k={k} /></span>)}
                             <Coins value={n(gold)} size={10} className="text-[11px] font-semibold text-ink/80" />
                           </span>
                         </li>
                       );
                     })}
                   </ul>
-                </div>
-              </li>
-            )}
-            {cards.map(({ done, parts: ps }, i) => {
-              const s = done.slot!;
-              const from = X(Math.min(done.at - 1.6, ...ps.map((x) => x.at))), to = X(done.at);
-              const left = to > 55;
-              const total = done.gold + ps.reduce((g, x) => g + x.gold, 0);
-              const bar = (
-                <div className={`tl-bar ${s.adapted ? "is-comp" : ""}`}>
-                  {ps.map((x, k) => <span key={`${x.item}-${k}`} className="tl-part"><ItemIcon id={x.item} size={26} end={left} /></span>)}
-                  <span className="tl-done"><ItemIcon id={done.item} size={46} end={left} /><b aria-hidden>{i + 1}</b></span>
-                </div>
-              );
-              const text = (
-                <div className="tl-text">
-                  <p className="tl-name">{itemName(done.item, t)}</p>
-                  <p className="tl-meta">{t.ready(minute(done.at))} · <Coins value={n(total)} size={10} /></p>
-                  {s.adapted && <Note title={t.kind.comp} tone="text-accent" text={s.adapted} />}
-                  {s.swaps.map((w) => <Note key={w.kind} id={w.item} title={t.kind[w.kind]} tone={KIND[w.kind]} text={w.text} />)}
-                </div>
-              );
-              return left ? (
-                <li key={`${done.item}-${i}`} className="tl-row is-left" style={{ "--k": i + 2 } as React.CSSProperties}>
-                  {text}
-                  <div className="tl-lead" style={{ width: `${to - from}%` }}>{bar}</div>
-                  <span className="tl-pad" style={{ width: `${100 - to}%` }} />
                 </li>
-              ) : (
-                <li key={`${done.item}-${i}`} className="tl-row" style={{ "--k": i + 2 } as React.CSSProperties}>
-                  <div className="tl-lead is-end" style={{ width: `${to}%` }}><div style={{ minWidth: `${((to - from) / to) * 100}%` }}>{bar}</div></div>
-                  {text}
-                </li>
-              );
-            })}
-          </ol>
-        </BuildClock>
+              )}
+              {g.cards.map(({ done, parts: ps, i }) => {
+                const sl = done.slot!;
+                const end = gi === groups.length - 1 && groups.length > 1;
+                const total = done.gold + ps.reduce((x, y) => x + y.gold, 0);
+                return (
+                  <li key={`${done.item}-${i}`} className={`bp-step ${sl.adapted ? "is-comp" : ""}`}>
+                    <span className="bp-ic"><span className="bp-done"><ItemIcon id={done.item} size={52} end={end} /><b aria-hidden>{i + 1}</b></span></span>
+                    <p className="bp-min">{minute(done.at)}</p>
+                    <p className="bp-name">{itemName(done.item, t)}</p>
+                    <p className="bp-parts">
+                      {ps.map((x, k) => <ItemIcon key={`${x.item}-${k}`} id={x.item} size={20} end={end} />)}
+                      <Coins value={n(total)} size={10} />
+                    </p>
+                    {sl.adapted && <p className="bp-note"><b className="text-accent">{t.kind.comp}</b>{sl.adapted}</p>}
+                    {sl.swaps.map((w) => <p key={w.kind} className="bp-note"><b className={KIND[w.kind]}>{t.kind[w.kind]} → {itemName(w.item, t)}</b>{w.text}</p>)}
+                  </li>
+                );
+              })}
+            </ol>
+          </div>
+        ))}
       </div>
     </section>
   );
@@ -504,13 +480,17 @@ export type Standing = { tier: Tier; rank: number; of: number; pr: number; prMax
 
 
 /** The role switch, drawn with the game's own position icons (public/dd/position, used as masks so they take the text colour). The name stays for screen readers and on hover. */
-function RoleLinks({ role, roles, roleHref, names }: { role: Role; roles: Role[]; roleHref: (r: Role) => string; names: Record<Role, string> }) {
+type RoleShare = Partial<Record<Role, number>>;
+function RoleLinks({ role, roles, roleHref, names, share }: { role: Role; roles: Role[]; roleHref: (r: Role) => string; names: Record<Role, string>; share?: RoleShare }) {
+  // Most played role first, each with its share of the champion's games: the order and the number say where the champion is really played.
+  const list = ROLES.filter((r) => roles.includes(r)).sort((a, b) => (share?.[b] ?? 0) - (share?.[a] ?? 0));
   return (
     <>
-      {ROLES.filter((r) => roles.includes(r)).map((r) => (
+      {list.map((r) => (
         <Link key={r} href={roleHref(r)} scroll={false} aria-current={r === role ? "true" : undefined} aria-label={names[r]} title={names[r]}
           className={`role-pick ${r === role ? "btn-grad is-on" : ""}`}>
           <i aria-hidden style={{ WebkitMaskImage: `url(/dd/position/${r}.svg)`, maskImage: `url(/dd/position/${r}.svg)` }} />
+          {share?.[r] != null && <span>{Math.round(share[r]! * 100)}&nbsp;%</span>}
         </Link>
       ))}
     </>
@@ -518,7 +498,7 @@ function RoleLinks({ role, roles, roleHref, names }: { role: Role; roles: Role[]
 }
 
 /** The patch and sample chips, then the role switch: above the banner, or above the content when the matchup sits in the side column. */
-async function RoleBar({ role, roles, roleHref, patch, games, className = "flex flex-wrap items-start justify-between gap-2" }: { role: Role; roles: Role[]; roleHref: (r: Role) => string; patch: string; games: number; className?: string }) {
+async function RoleBar({ role, roles, roleShare, roleHref, patch, games, className = "flex flex-wrap items-start justify-between gap-2" }: { role: Role; roles: Role[]; roleShare?: RoleShare; roleHref: (r: Role) => string; patch: string; games: number; className?: string }) {
   const { t, roles: ROLE_NAME } = await L();
   const chips = (
     <p className="flex flex-wrap gap-1.5 text-xs">
@@ -527,15 +507,15 @@ async function RoleBar({ role, roles, roleHref, patch, games, className = "flex 
   );
   const nav = (
     <nav aria-label={t.role} className="flex flex-wrap gap-1 rounded-full bg-black/55 p-1 ring-1 ring-white/15 backdrop-blur">
-      <RoleLinks role={role} roles={roles} roleHref={roleHref} names={ROLE_NAME} />
+      <RoleLinks role={role} roles={roles} roleHref={roleHref} names={ROLE_NAME} share={roleShare} />
     </nav>
   );
   return <div className={className}>{chips}{nav}</div>;
 }
 
 /** The face-off: both splash arts fading into a beam of light, names over them, then the stats on glass. */
-async function Hero({ me, mate, foe, foe2, role, patch, data, style, roles, roleHref, fullArt, standing, changeFoeHref }: {
-  changeFoeHref?: string; standing?: Standing; me: Face; mate?: Face; foe?: Face; foe2?: Face; role: Role; patch: string; data: RealRole; style: Playstyle; roles: Role[]; roleHref: (r: Role) => string; fullArt?: boolean;
+async function Hero({ me, mate, foe, foe2, role, patch, data, style, roles, roleShare, roleHref, fullArt, standing, changeFoeHref }: {
+  changeFoeHref?: string; standing?: Standing; me: Face; mate?: Face; foe?: Face; foe2?: Face; role: Role; patch: string; data: RealRole; style: Playstyle; roles: Role[]; roleShare?: RoleShare; roleHref: (r: Role) => string; fullArt?: boolean;
 }) {
   const { t, pct, n, lang, roles: ROLE_NAME } = await L();
   const name = "font-display text-[clamp(1.6rem,4.4vw,3.25rem)] font-bold leading-[0.95] tracking-tight [text-shadow:0_4px_30px_rgb(0_0_0/0.8)]";
@@ -543,7 +523,7 @@ async function Hero({ me, mate, foe, foe2, role, patch, data, style, roles, role
   const seen = foe ? style.foes.find((f) => f.champ.id === foe.id) : undefined;
   const mu = seen?.games && seen.winRate != null ? { games: seen.games, winRate: seen.winRate } : undefined;
   const mine = sheet(me.id, lang), theirs = foe ? sheet(foe.id, lang) : undefined;
-  const bar = <RoleBar role={role} roles={roles} roleHref={roleHref} patch={patch} games={data.games} />;
+  const bar = <RoleBar role={role} roles={roles} roleShare={roleShare} roleHref={roleHref} patch={patch} games={data.games} />;
   // Champion page, no lane opponent: the whole splash art, uncropped, beside the name and the numbers.
   if (fullArt && !foe) {
     return (
@@ -554,7 +534,7 @@ async function Hero({ me, mate, foe, foe2, role, patch, data, style, roles, role
           <div className="relative lg:order-last">
             <SkinArt name={me.name} />
             <nav aria-label={t.role} className="absolute right-4 top-4 flex flex-wrap gap-1 rounded-full bg-black/55 p-1 ring-1 ring-white/15 backdrop-blur">
-              <RoleLinks role={role} roles={roles} roleHref={roleHref} names={ROLE_NAME} />
+              <RoleLinks role={role} roles={roles} roleHref={roleHref} names={ROLE_NAME} share={roleShare} />
             </nav>
           </div>
           {/* Name, skin and kit, then the numbers: one column, even gaps, centred against the art. */}
@@ -698,15 +678,41 @@ async function JungleBlock({ championId, championName, keystone, foe }: { champi
   if (!all || all.games < 30) return null;
   const k = keystone !== undefined ? all.byKeystone?.[keystone] : undefined;
   const g = k && k.games >= 100 ? k : all;
-  const lanes = (["TOP", "MIDDLE", "BOTTOM"] as const).map((l) => ({ l, v: g.lanes[l] ?? 0 }));
+  // Where the first successful gank goes, and where the jungler starts (analyze.py, champion-wide). Older data without them: lane kills before 10:00.
+  const fg = all.firstGank;
+  const share = fg ? { TOP: fg.TOP?.share ?? 0, MIDDLE: fg.MIDDLE?.share ?? 0, BOTTOM: fg.BOTTOM?.share ?? 0 } : g.lanes;
+  const lanes = (["TOP", "MIDDLE", "BOTTOM"] as const).map((l) => ({ l, v: share[l] ?? 0 }));
   const best = lanes.reduce((a, b) => (b.v > a.v ? b : a));
   const them = foe ? gankProfile(foe.id) : undefined;
   return (
     <div className="kit-col kit-jg">
-      <p className="kit-title">{t.killsIn}<span>{t.games(n(g.games))}</span></p>
+      <p className="kit-title">{fg ? t.firstGankIn : t.killsIn}<span>{t.games(n(all.games))}</span></p>
       <div className="kit-body">
-        <JungleMap lanes={g.lanes} best={best.l} laneNames={t.laneShort} campNames={t.camps} epicNames={t.epics} />
+        <JungleMap simple lanes={share} best={best.l} laneNames={t.laneShort} campNames={t.camps} epicNames={t.epics} />
       </div>
+      {/* Every measured start and first-gank lane, with how often and how well: the map shows the main ones, this says them all. */}
+      {(all.starts || fg) && (
+        <div className="jg-table">
+          {[
+            { title: t.startAt, rows: Object.entries(all.starts ?? {}).map(([k, s]) => ({ k, name: t.camps[k as Camp], ...s! })) },
+            { title: t.firstGankShort, rows: Object.entries(fg ?? {}).map(([k, s]) => ({ k, name: t.laneShort[k as "TOP"], ...s! })) },
+          ].filter((c) => c.rows.length).map((c) => (
+            <div key={c.title}>
+              <p className="jg-th"><span>{c.title}</span><span>{t.winShort}</span></p>
+              <ul>
+                {c.rows.filter((r) => r.share >= 0.02).sort((a, b) => b.share - a.share).slice(0, 3).map((r) => (
+                  <li key={r.k}>
+                    <span className="jg-n">{r.name}</span>
+                    <span className="jg-bar"><i style={{ width: `${Math.round(r.share * 100)}%` }} /></span>
+                    <b>{pct(r.share, 0)}</b>
+                    <span className={`jg-w ${r.winRate >= 0.51 ? "is-up" : r.winRate <= 0.49 ? "is-down" : ""}`}>{pct(r.winRate, 0)}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      )}
       <p className="kit-foot jg-line">
         <span><b>{pct(g.before4, 0)}</b> {t.before4Short}</span>
         {g.firstKill !== null && <span><b>{mmss(g.firstKill)}</b> {t.firstKillShort}</span>}
@@ -719,7 +725,7 @@ async function JungleBlock({ championId, championName, keystone, foe }: { champi
 }
 
 export async function BuildView({
-  championId, championName, patch, role, data, roles, roleHref, build, style, fullArt, standing, afterHero, changeFoeHref,
+  championId, championName, patch, role, data, roles, roleShare, roleHref, build, style, fullArt, standing, afterHero, changeFoeHref,
 }: {
   /** Champion page with an opponent set: where "change" leads (the page without it). */
   changeFoeHref?: string;
@@ -733,6 +739,7 @@ export async function BuildView({
   role: Role;
   data: RealRole;
   roles: Role[];
+  roleShare?: Partial<Record<Role, number>>;
   roleHref: (r: Role) => string;
   build: Build;
   style: Playstyle;
@@ -759,7 +766,7 @@ export async function BuildView({
       {/* The first screen: banner, lane plan and "before the game" fill the window exactly, so the next section starts below the fold instead of being cut. */}
       <div className="bv-first">
       <Hero me={{ id: championId, name: championName }} mate={style.mate} foe={foe?.champ} foe2={foe2?.champ}
-        role={role} patch={patch} data={data} style={style} roles={roles} roleHref={roleHref} fullArt={fullArt} standing={standing} changeFoeHref={changeFoeHref} />
+        role={role} patch={patch} data={data} style={style} roles={roles} roleShare={roleShare} roleHref={roleHref} fullArt={fullArt} standing={standing} changeFoeHref={changeFoeHref} />
       {afterHero}
 
       {plan.length > 0 && (
@@ -867,8 +874,8 @@ export async function BuildView({
             <div className="kit-col">
               <p className="kit-title">{t.summonerSpells}</p>
               <div className="kit-body spl-row">
-                <span className="spl flex gap-3">{spells0.spells.map((s) => <SpellIcon key={s} id={s} size={42} />)}</span>
-                <div><p className="text-sm font-semibold leading-tight">{spells0.spells.map((s) => spell(s, lang)?.name).join(" + ")}</p>
+                <span className="spl flex gap-2.5">{spells0.spells.map((s) => <SpellIcon key={s} id={s} size={36} />)}</span>
+                <div><p className="text-[13px] font-semibold leading-tight">{spells0.spells.map((s) => spell(s, lang)?.name).join(" + ")}</p>
                 <p className="mt-1 text-[11px] text-mute"><b className={spells0.winRate >= 0.5 ? "text-ally" : "text-enemy"}>{pct(spells0.winRate)}</b> {t.win} · {pct(spells0.share, 0)} {t.play}</p></div>
               </div>
               <p className="kit-foot">

@@ -12,6 +12,8 @@ import { fmt, localeOf } from "@/lib/i18n";
 import { getLang } from "@/lib/lang";
 import { parseRiotId, regionInfo } from "@/lib/regions";
 import { RiotError, getAccount, getMatch, getTimeline } from "@/lib/riot";
+import { winChances } from "@/lib/winChance";
+import { WinChart } from "@/components/WinChart";
 import { buildReview, type BuildReview } from "@/lib/buildReview";
 import { itemText } from "@/lib/items";
 
@@ -260,6 +262,13 @@ export default async function MatchPage({ params }: Props) {
         <Tile label={t("Vision score", "Score de vision")} value={String(a.vision.score)} note={t(`${dec(a.vision.perMin)} per min · rank ${a.vision.rank} of 10`, `${dec(a.vision.perMin)} par min · ${a.vision.rank}${a.vision.rank === 1 ? "er" : "e"} sur 10`)} tone={a.vision.perMin >= (support ? 2 : 1.1) ? "good" : a.vision.perMin < (support ? 1.3 : 0.6) ? "bad" : undefined} />
         <Tile label={t("Time spent dead", "Temps passé mort")} value={clock((me.totalTimeSpentDead ?? 0) * 1000)} note={t(`${f.pct(deadShare, 0)} of the game`, `${f.pct(deadShare, 0)} de la partie`)} tone={deadShare > 0.14 ? "bad" : deadShare < 0.05 ? "good" : undefined} />
       </section>
+
+      {rift && tl && tl.frames.length >= 6 && (
+        <Card title={t("Win chances, minute by minute", "Chances de victoire, minute par minute")}
+          sub={t("An estimate for your team from what the scoreboard said at each minute: gold, momentum, towers, dragons, Baron and how each comp scales. Hover a minute to see what weighed.", "Une estimation pour ton équipe à partir de ce que disait la partie à chaque minute : or, momentum, tours, dragons, Nashor et la force des compos selon la durée. Survole une minute pour voir ce qui a pesé.")}>
+          <WinChart data={winChances(m, tl, me.teamId)} lang={lang} />
+        </Card>
+      )}
 
       <Card title={t("Team gold lead, minute by minute", "Avance en or de l'équipe, minute par minute")}
         sub={t(`Your team's total gold minus the enemy's. Biggest lead ${sg(maxLead)}, biggest deficit ${sg(minLead)}. Under the curve: who took each objective, and when you got a kill or died.`, `L'or total de ton équipe moins celui de l'adversaire. Plus grosse avance ${sg(maxLead)}, plus gros retard ${sg(minLead)}. Sous la courbe : qui a pris chaque objectif, et quand tu as fait un kill ou es mort.`)}>

@@ -15,7 +15,7 @@ import DIAMOND from "@/data/benchmarks/DIAMOND.json";
 
 const WIN = "#86b9e8", LOSS = "#e8877c";
 type Stat = { label: string; value: string; pct: number };
-type Gauge = { title: string; score: number; stats: Stat[] };
+type Gauge = { title: string; score: number; stats: Stat[]; art?: string };
 
 /** Where a value stands among the other players of the game, 0 to 100 (higher is better unless `low`). */
 function standing(v: number, all: number[], low = false) {
@@ -97,15 +97,20 @@ export function GameSummary({ me, all, minutes, lang, badges, champ, champName, 
       { label: t("Crowd control", "Contrôles"), value: `${Math.round(me.timeCCingOthers ?? 0)} s`, f: (p) => p.timeCCingOthers ?? 0, key: "cc", perMin: true },
       { label: t("Gold per minute", "Or par minute"), value: String(Math.round(per(me.goldEarned))), f: (p) => p.goldEarned, key: "gold", perMin: true },
     ] } : { title: t("Economy", "Économie"), stats: [
-      { label: t("CS per minute", "CS par minute"), value: d1(per(cs(me))), f: cs, key: "cs", perMin: true },
+      { label: me.teamPosition === "JUNGLE" ? t("CS per minute (camps and minions)", "CS par minute (monstres et sbires)") : t("CS per minute", "CS par minute"), value: d1(per(cs(me))), f: cs, key: "cs", perMin: true },
       { label: t("Gold per minute", "Or par minute"), value: String(Math.round(per(me.goldEarned))), f: (p) => p.goldEarned, key: "gold", perMin: true },
       { label: t("Damage to buildings", "Dégâts aux bâtiments"), value: nf.format(me.damageDealtToTurrets ?? 0), f: (p) => p.damageDealtToTurrets ?? 0, key: "towers", perMin: true },
     ] },
   ];
   const score = (stats: Stat[]) => Math.round(stats.reduce((n, s) => n + s.pct, 0) / stats.length);
-  const build = (pct: (d: Def) => number): Gauge[] => defs.map((g) => {
+  // The picture behind each card, blurred. Vision: a control ward for a support (their item), otherwise the trinket the
+  // player ended the game with (blue Farsight, red Oracle Lens, yellow ward). Farming: a caster minion, Baron Nashor for
+  // a jungler (whose farm is the camps). The champion's splash otherwise.
+  const ward = support ? "control" : me.item6 === 3363 ? "farsight" : me.item6 === 3364 ? "oracle" : "trinket";
+  const ART: (string | undefined)[] = [undefined, `/dd/ui/${ward}.png`, support ? undefined : me.teamPosition === "JUNGLE" ? "/dd/ui/baron.png" : "/dd/ui/caster.png"];
+  const build = (pct: (d: Def) => number): Gauge[] => defs.map((g, i) => {
     const stats = g.stats.map((d) => ({ label: d.label, value: d.value, pct: pct(d) }));
-    return { title: g.title, stats, score: score(stats) };
+    return { title: g.title, stats, score: score(stats), art: ART[i] };
   });
   // Against the other nine players of the game, then against the players of each rank at this position.
   const sets: { id: string; gauges: Gauge[] }[] = [{ id: "game", gauges: build((d) => standing(d.f(me), all.map(d.f), d.low)) }];
@@ -167,7 +172,7 @@ export function GameSummary({ me, all, minutes, lang, badges, champ, champName, 
         {sets.map((set) => (
           <div key={set.id} className="gs-set" data-set={set.id}>
             {set.gauges.map((g) => (
-              <article key={g.title} className={`gs-card ${toneOf(g.score)}`}>
+              <article key={g.title} className={`gs-card ${toneOf(g.score)}${g.art ? " has-art" : ""}`} style={g.art ? ({ "--art": `url(${g.art})` } as React.CSSProperties) : undefined}>
                 <p className="gs-role">{roleName}</p>
                 <div className="gs-gauge"><Arc score={g.score} /><b>{g.score}</b></div>
                 <h3>{g.title}</h3>

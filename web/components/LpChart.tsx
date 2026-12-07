@@ -20,7 +20,7 @@ export type LpChartLabels = {
 type Tick = { v: number; label: string; tier: string };
 
 // One colour per tier, the same as the rank emblems: the curve takes the colour of the rank it crosses.
-const TIER_COLORS = ["#8a8784", "#c98a5c", "#e4e7ec", "#f2c94c", "#9ad7f2", "#3ed083", "#86b1ff", "#cf8bff"];
+const TIER_COLORS = ["#8a8784", "#c98a5c", "#e4e7ec", "#f2c94c", "#2fb3de", "#3ed083", "#86b1ff", "#cf8bff"];
 const TIER_HEX: Record<string, string> = { iron: TIER_COLORS[0], bronze: TIER_COLORS[1], silver: TIER_COLORS[2], gold: TIER_COLORS[3], platinum: TIER_COLORS[4], emerald: TIER_COLORS[5], diamond: TIER_COLORS[6], master: TIER_COLORS[7], grandmaster: "#ff6b6b", challenger: "#ffd54a" };
 const MINI = ["iron", "bronze", "silver", "gold", "platinum", "emerald", "diamond", "master"];
 // Riot's mini crests (public/rank-mini) come in different boxes: each one drawn at its own box size times the same scale, centred on (cx, cy).
@@ -67,9 +67,16 @@ function Plot({ start, points, ticks, labels, width, height, big, wide, dpm }: {
   // Panel version: from the rank line under the lowest point to the rank line over the highest, both lines drawn at the edges.
   // A low point a few LP under a line stays just below it rather than opening a whole empty rank.
   // Full screen: the whole ladder from Iron, up to at least the top of Emerald (and one rank over the peak), so the climb reads against every rank.
-  const y0 = dpm ? Math.max(0, Math.floor((lo + 30) / 400) * 400) : big ? 0 : Math.max(0, lo - span * 0.3);
-  // Zoomed out: the top line is at least Emerald's, so the ladder above the player shows too.
-  const y1 = dpm ? Math.max(y0 + 400, Math.ceil((hi - 30) / 400) * 400, 2000) : big ? Math.min(2800, Math.max(2400, Math.ceil((hi + 1) / 400) * 400 + 400)) : hi + span * 0.3;
+  // Panel: always at least four rank lines (three ranks), whatever the player's range, added on the side with the
+  // least room (above first while under Master), so a player who stayed in one rank still sees the ranks around it.
+  let p0 = Math.max(0, Math.floor((lo + 30) / 400) * 400), p1 = Math.max(p0 + 400, Math.ceil((hi - 30) / 400) * 400);
+  while (p1 - p0 < 1200) {
+    if (p1 < 2800 && (p1 - hi <= lo - p0 || p0 === 0)) p1 += 400;
+    else if (p0 > 0) p0 -= 400;
+    else p1 += 400;
+  }
+  const y0 = dpm ? p0 : big ? 0 : Math.max(0, lo - span * 0.3);
+  const y1 = dpm ? p1 : big ? Math.min(2800, Math.max(2400, Math.ceil((hi + 1) / 400) * 400 + 400)) : hi + span * 0.3;
   const X = (i: number) => padL + ((width - padL - padR) * i) / Math.max(1, vs.length - 1);
   const Y = (v: number) => padT + (height - padT - padB) * (1 - (v - y0) / (y1 - y0));
   // Compact card: a thin straight line from game to game, like a stock chart. Large view: a gentle curve through the dots.

@@ -1,6 +1,6 @@
 /** One colour per ranked tier, shared by the small tier marks and the LP curve. */
 export const TIER_MARK: Record<string, string> = {
-  iron: "#8a8784", bronze: "#c98a5c", silver: "#d5dae3", gold: "#f2c94c", platinum: "#7fd3e6", emerald: "#3ed083",
+  iron: "#8a8784", bronze: "#c98a5c", silver: "#d5dae3", gold: "#f2c94c", platinum: "#2fb3de", emerald: "#3ed083",
   diamond: "#86b1ff", master: "#cf8bff", grandmaster: "#ff7a7a", challenger: "#ffe08a", unranked: "#7d858c",
 };
 /**

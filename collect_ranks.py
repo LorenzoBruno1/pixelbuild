@@ -8,7 +8,10 @@ Master and above already exist in data/raw (collect.py).
 """
 import glob, gzip, json, os, sys, threading, time
 
+import collect
 from collect import CLUSTERS, get
+
+collect.SPACING = 1.22  # meant to run alone overnight: the whole dev-key budget
 
 TIERS = ["IRON", "BRONZE", "SILVER", "GOLD", "PLATINUM", "EMERALD", "DIAMOND"]
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "ranked")

@@ -19,10 +19,19 @@ counts = {}  # championId -> games with timeline
 seen = set()  # match ids already on disk or in flight
 
 
+# Seconds between two calls to the same host. Riot counts a dev key per host: 100 calls / 2 min.
+# 1.5 leaves ~20 calls for the site on the same key; 1.22 uses the whole budget (nobody browsing).
+SPACING = 1.5
+_slots, _pace = {}, threading.Lock()
+
+
 def get(host, path):
-    # shortcut: fixed 1.5s spacing per cluster = 80 req / 2 min, leaving ~20 for the UI session on the shared dev key; token bucket with a production key
     while True:
-        time.sleep(1.5)
+        with _pace:  # book the next free slot of this host; the time a request takes counts toward the wait
+            now = time.monotonic()
+            slot = max(now, _slots.get(host, 0) + SPACING)
+            _slots[host] = slot
+        time.sleep(slot - now)
         req = urllib.request.Request(f"https://{host}.api.riotgames.com{path}",
                                      headers={"X-Riot-Token": KEY, "User-Agent": "build-collector/0.1"})
         try:

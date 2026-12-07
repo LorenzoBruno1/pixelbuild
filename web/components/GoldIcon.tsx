@@ -1,20 +1,15 @@
 /**
- * Gold, as the game shows it: a small pile of coins before the amount (never the word "gold").
+ * Gold, as the game's shop shows it: two flat coins overlapping, in the shop's pale gold, before the amount (never the word "gold").
  * Drawn as SVG so it stays sharp at every size. No hooks: usable from server and client components.
  */
 export function GoldIcon({ size = 14, className = "" }: { size?: number; className?: string }) {
-  const coin = (cx: number, cy: number) => (
-    <>
-      <path d={`M${cx - 6} ${cy}v2.6c0 1.6 2.7 2.9 6 2.9s6-1.3 6-2.9V${cy}`} fill="#b07f24" stroke="#5f400d" strokeWidth=".9" strokeLinejoin="round" />
-      <ellipse cx={cx} cy={cy} rx="6" ry="2.9" fill="#f4d571" stroke="#5f400d" strokeWidth=".9" />
-      <ellipse cx={cx} cy={cy} rx="3.4" ry="1.4" fill="none" stroke="#c99a35" strokeWidth=".8" />
-    </>
-  );
   return (
     <svg viewBox="0 0 22 18" width={(size * 22) / 18} height={size} aria-hidden className={`shrink-0 ${className}`}>
-      {coin(8, 11.6)}
-      {coin(14, 9.4)}
-      {coin(9.5, 5)}
+      {/* Back coin, then the front one with a dark rim that cuts into it. */}
+      <ellipse cx="13.6" cy="7.2" rx="7" ry="6.2" fill="#b99f63" />
+      <ellipse cx="8.4" cy="10.6" rx="8.6" ry="7.6" fill="#0d110f" />
+      <ellipse cx="8.4" cy="10.6" rx="7" ry="6.2" fill="#d2ba7c" />
+      <ellipse cx="8.4" cy="10.6" rx="4.2" ry="3.6" fill="none" stroke="#b99f63" strokeWidth="1" />
     </svg>
   );
 }

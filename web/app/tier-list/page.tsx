@@ -97,7 +97,7 @@ export default async function TierListPage({ searchParams }: Props) {
             {TIERS.map((t) => (
               <Link key={t} href={href({ tier: tier === t ? null : t })} aria-pressed={tier === t}
                 className={`grid place-items-center rounded-full transition hover:scale-110 ${tier === t ? "ring-2 ring-ink/70 ring-offset-2 ring-offset-deep" : ""} ${tier && tier !== t ? "opacity-35 hover:opacity-80" : ""}`}>
-                <TierBadge tier={t} size={32} />
+                <TierBadge tier={t} size={30} />
               </Link>
             ))}
           </div>
@@ -152,7 +152,7 @@ export default async function TierListPage({ searchParams }: Props) {
                       </Link>
                     </td>
                     <td className="px-3 py-2">
-                      <TierBadge tier={r.tier} size={36} />
+                      <TierBadge tier={r.tier} size={33} />
                     </td>
                     <td className="px-3 py-2">
                       <span className={`font-semibold ${r.wr >= 0.52 ? "text-accent" : r.wr < 0.48 ? "text-enemy" : "text-ink"}`}>{pct(r.wr)}</span>

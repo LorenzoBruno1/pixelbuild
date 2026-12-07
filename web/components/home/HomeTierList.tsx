@@ -20,6 +20,8 @@ const ROLES: { id: TierRole; slug: string }[] = [
 export function HomeTierList({ rows, labels, fmt }: { rows: HomeTierRow[]; labels: Labels; fmt: { wr: string[]; pr: string[]; g: string[] } }) {
   const [role, setRole] = useState<TierRole | "ALL">("ALL");
   const [max, setMax] = useState(10);
+  // Height of one row. On a short window the five "all roles" rows shrink a little rather than the last one being cut by the footer.
+  const [rh, setRh] = useState(44);
   const box = useRef<HTMLDivElement>(null);
   const all = rows.map((r, i) => ({ r, i }));
   // "All": the best champion of each role (rows come best first). A role tab: that role's ranking.
@@ -34,7 +36,9 @@ export function HomeTierList({ rows, labels, fmt }: { rows: HomeTierRow[]; label
     const fit = () => {
       const row = 44; // natural row height; the rows then stretch to fill the card
       const head = el.querySelector("thead")?.getBoundingClientRect().height ?? 30;
-      setMax(window.matchMedia("(min-width: 1120px)").matches ? Math.max(5, Math.min(10, Math.floor((el.clientHeight - 10 - head) / row))) : 10);
+      const wide = window.matchMedia("(min-width: 1120px)").matches, room = el.clientHeight - 10 - head;
+      setMax(wide ? Math.max(5, Math.min(10, Math.floor(room / row))) : 10);
+      setRh(wide ? Math.max(28, Math.min(row, Math.floor(room / 5))) : row);
     };
     fit();
     const ro = new ResizeObserver(fit);
@@ -81,14 +85,14 @@ export function HomeTierList({ rows, labels, fmt }: { rows: HomeTierRow[]; label
                 </td>
                 <td className="py-0.5" style={{ overflow: "hidden" }}>
                   <Link href={`/build/${r.id}?role=${r.role}`} className="group flex min-w-0 items-center gap-3 pr-2">
-                    <Icon kind="champion" id={r.id} alt="" size={38} className="shrink-0 rounded-lg ring-1 ring-white/10" />
+                    <Icon kind="champion" id={r.id} alt="" size={Math.min(38, rh - 6)} className="shrink-0 rounded-lg ring-1 ring-white/10" />
                     <span className="min-w-0">
                       <span className="block truncate text-sm font-semibold leading-tight transition-colors group-hover:text-accent">{r.name}</span>
-                      {role === "ALL" && <span className="block text-[11px] leading-tight text-mute">{labels.roles[r.role]}</span>}
+                      {role === "ALL" && rh >= 38 && <span className="block text-[11px] leading-tight text-mute">{labels.roles[r.role]}</span>}
                     </span>
                   </Link>
                 </td>
-                <td className="py-0.5"><span className="flex justify-center"><TierBadge tier={r.tier} size={32} /></span></td>
+                <td className="py-0.5"><span className="flex justify-center"><TierBadge tier={r.tier} size={Math.min(29, rh - 8)} /></span></td>
                 <td className="py-0.5">
                   <span className="block font-semibold tabular-nums">{fmt.wr[i]}</span>
                   <span className="mt-0.5 block h-1 w-14 overflow-hidden rounded-full bg-white/[0.07]">

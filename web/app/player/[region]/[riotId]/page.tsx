@@ -6,6 +6,7 @@ import { Header } from "@/components/Header";
 import { Icon } from "@/components/Icon";
 import { LpChart, type LpChartDay, type LpChartPoint } from "@/components/LpChart";
 import { PlayerRank } from "@/components/PlayerRank";
+import FACES from "@/data/champ-faces.json";
 import { ButtonLink, StatePanel } from "@/components/StatePanel";
 import { championById, championByKey, ddVersion, rune, spell } from "@/lib/dd";
 import { itemInfo, itemText } from "@/lib/items";
@@ -733,15 +734,15 @@ async function Champions({ cluster, puuid, queue, L, ranks, solo, snaps }: { clu
       <ol className="cp-ln">
         {top.map((c, i) => (
           <li key={c.championId} className={i === 0 ? "is-first" : ""}>
-            <Link href={`/build/${c.ch.id}`} className="cp-ln-row" style={i === 0 ? ({ "--art": `url(/dd/splash/${c.ch.id}.webp)` } as React.CSSProperties) : undefined}>
+            <Link href={`/build/${c.ch.id}`} className="cp-ln-row" style={i === 0 ? ({ "--art": `url(/dd/loading/${c.ch.id}.webp)`, ...faceFrame(c.ch.id) } as React.CSSProperties) : undefined}>
               {i > 0 && <span className={`cp-ln-face ${c.wr >= 50 ? "is-win" : "is-loss"}`} style={{ "--art": `url(/dd/loading/${c.ch.id}.webp)` } as React.CSSProperties} />}
               <span className="cp-ln-txt">
-                <span className="cp-ln-l1"><span className="cp-name">{c.ch.name}</span><b className={wrTone(c.wr)}>{f.pct(c.wr / 100, 0)}</b></span>
-                <span className="cp-ln-l2">
-                  <span><b className={kdaTone(c.ratio) || "cp-w"}>{d(c.ratio)}</b> KDA <span className="cp-ln-avg">{avg(c.k, c.games)} / <i>{avg(c.d, c.games)}</i> / {avg(c.a, c.games)}</span></span>
-                  {c.lp != null && <b className={`cp-ln-lp ${lpTone(c.lp)}`}>{c.lp > 0 ? "+" : ""}{f.n(Math.round(c.lp))} {t.lp}</b>}
-                </span>
-                <span className="cp-ln-l3">{games(c.games)} · {c.wins}{t.w} {c.games - c.wins}{t.l}</span>
+                <span className="cp-name">{c.ch.name}</span>
+                <b className={`cp-ln-ratio ${kdaTone(c.ratio) || "cp-w"}`}>{d(c.ratio)} KDA</b>
+                <b className={`cp-ln-wr ${wrTone(c.wr)}`} title={`${c.wins}${t.w} ${c.games - c.wins}${t.l}`}>{f.pct(c.wr / 100, 0)}</b>
+                <span className={`cp-ln-lp ${c.lp != null ? lpTone(c.lp) : ""}`}>{c.lp != null ? `${c.lp > 0 ? "+" : ""}${f.n(Math.round(c.lp))} ${t.lp}` : ""}</span>
+                <span className="cp-ln-avg">{avg(c.k, c.games)} / <i>{avg(c.d, c.games)}</i> / {avg(c.a, c.games)}</span>
+                <span className="cp-ln-n">{games(c.games)}</span>
               </span>
             </Link>
           </li>
@@ -749,6 +750,25 @@ async function Champions({ cluster, puuid, queue, L, ranks, solo, snaps }: { clu
       </ol>
     </section>
   );
+}
+
+/**
+ * Where to draw a champion's loading-screen art in the first champion line so its face sits in the portrait's place, at
+ * the height of the name, whatever the art. data/champ-faces.json gives the face for each champion: centre x and y and
+ * width, as shares of the art (found by face detection, placed by hand where it fails). The art is scaled so the face is
+ * about 30 px wide, then moved so the face lands on the target point, never leaving a gap in the 89 × 62 px strip; an
+ * art whose face is far on the right is mirrored.
+ */
+function faceFrame(id: string): Record<string, string> {
+  const f = (FACES as Record<string, number[]>)[id];
+  if (!f) return {};
+  // A face far on the right could not reach the portrait's place: the art is drawn mirrored instead.
+  const flip = f[0] > 0.68, fx = flip ? 1 - f[0] : f[0], [, fy, fw] = f, W = 89, H = 62, tx = 42, ty = 21;
+  const w = Math.min(4 * W, Math.max(W, 30 / Math.max(0.05, fw))), h = (w * 560) / 308;
+  const x = Math.min(0, Math.max(W - w, tx - fx * w)), y = Math.min(0, Math.max(H - h, ty - fy * h));
+  // Mirrored, the strip is flipped as a whole, so the art is placed from the other side and its fade turned round.
+  if (flip) return { "--fs": `${w.toFixed(1)}px`, "--fp": `${(W - w - x).toFixed(1)}px ${y.toFixed(1)}px`, "--flip": "-1", "--fade": "270deg", "--fo": "50% 30%" };
+  return { "--fs": `${w.toFixed(1)}px`, "--fp": `${x.toFixed(1)}px ${y.toFixed(1)}px` };
 }
 
 const scoreTone = (n: number) => (n >= 90 ? "score-gold" : n >= 75 ? "text-accent" : n >= 55 ? "text-ally" : n >= 40 ? "text-ink" : "text-enemy");
@@ -1365,8 +1385,11 @@ export default async function PlayerPage({ params, searchParams }: Props) {
           <div className="min-w-[13rem]">
             <h1 className="flex flex-wrap items-baseline gap-x-2 text-[26px] font-extrabold leading-tight tracking-tight">
               <span className="truncate">{account.gameName}</span>
-              <span className="text-base font-semibold text-mute">#{account.tagLine}</span>
-              <span className="cap self-center rounded bg-white/[0.08] px-1.5 py-0.5 text-[10px] font-bold tracking-wider ring-1 ring-white/10">{reg.label}</span>
+              {/* The tag on the name's baseline, the region badge centred on the tag's line. */}
+              <span className="inline-flex items-center gap-2">
+                <span className="text-base font-semibold text-mute">#{account.tagLine}</span>
+                <span className="cap rounded bg-white/[0.08] px-1.5 py-0.5 text-[10px] font-bold leading-none tracking-wider ring-1 ring-white/10">{reg.label}</span>
+              </span>
             </h1>
             {/* The player's own words: plain text (React escapes it), never HTML. */}
             {prefs?.note && <p className="mt-1 max-w-[36rem] break-words text-sm italic text-mute">“{prefs.note}”</p>}
@@ -1398,7 +1421,7 @@ export default async function PlayerPage({ params, searchParams }: Props) {
         </Suspense>
       ) : (<>
       {/* Rank and LP history in one panel: they tell the same story. */}
-      <section className={`${PANEL} grid lg:grid-cols-[284px_minmax(0,1fr)_minmax(0,360px)] xl:grid-cols-[296px_minmax(0,1fr)_440px]`}>
+      <section className={`${PANEL} grid lg:grid-cols-[308px_minmax(0,1fr)_minmax(0,360px)] xl:grid-cols-[320px_minmax(0,1fr)_440px]`}>
         <div className="flex flex-col border-white/[0.07] max-lg:border-b lg:border-r">
           <RankCard bare title={t.solo} r={solo} L={L}
             extra={solo && (
@@ -1426,7 +1449,7 @@ export default async function PlayerPage({ params, searchParams }: Props) {
         </div>
       </section>
 
-      <div className="grid gap-3 lg:grid-cols-[296px_minmax(0,1fr)]">
+      <div className="grid gap-3 lg:grid-cols-[320px_minmax(0,1fr)]">
         <aside className="space-y-3">
           {/* Win rate per champion, right under the rank (with the queue filter it follows). */}
           <nav aria-label={t.queueNav} className={`${PANEL} grid grid-cols-4 gap-1 p-1`}>

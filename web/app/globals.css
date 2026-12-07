@@ -118,15 +118,21 @@ a { text-underline-offset: 3px; }
 .hero-l { -webkit-mask-image: linear-gradient(90deg, #000 42%, transparent); mask-image: linear-gradient(90deg, #000 42%, transparent); }
 .hero-r { -webkit-mask-image: linear-gradient(270deg, #000 42%, transparent); mask-image: linear-gradient(270deg, #000 42%, transparent); }
 /* Champion page banner: the whole splash art, melting on its left into a blurred copy of itself (long eased fade, no hard edge). */
-.splash-full { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: 50% 20%; aspect-ratio: 1215 / 717;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0, rgb(0 0 0 / 0.05) 7%, rgb(0 0 0 / 0.2) 15%, rgb(0 0 0 / 0.5) 25%, rgb(0 0 0 / 0.82) 35%, #000 46%);
-  mask-image: linear-gradient(90deg, transparent 0, rgb(0 0 0 / 0.05) 7%, rgb(0 0 0 / 0.2) 15%, rgb(0 0 0 / 0.5) 25%, rgb(0 0 0 / 0.82) 35%, #000 46%); }
+.splash-full { position: relative; display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: 50% 20%; aspect-ratio: 1215 / 717;
+  -webkit-mask-image: linear-gradient(90deg, rgb(0 0 0 / 0.000) 10.0%, rgb(0 0 0 / 0.034) 15.8%, rgb(0 0 0 / 0.126) 21.6%, rgb(0 0 0 / 0.259) 27.3%, rgb(0 0 0 / 0.417) 33.1%, rgb(0 0 0 / 0.583) 38.9%, rgb(0 0 0 / 0.741) 44.7%, rgb(0 0 0 / 0.874) 50.4%, rgb(0 0 0 / 0.966) 56.2%, rgb(0 0 0 / 1.000) 62.0%); mask-image: linear-gradient(90deg, rgb(0 0 0 / 0.000) 10.0%, rgb(0 0 0 / 0.034) 15.8%, rgb(0 0 0 / 0.126) 21.6%, rgb(0 0 0 / 0.259) 27.3%, rgb(0 0 0 / 0.417) 33.1%, rgb(0 0 0 / 0.583) 38.9%, rgb(0 0 0 / 0.741) 44.7%, rgb(0 0 0 / 0.874) 50.4%, rgb(0 0 0 / 0.966) 56.2%, rgb(0 0 0 / 1.000) 62.0%); }
+/* Two blurred copies under the sharp art, same place and crop, fading in from the left edge of the art cell: the strong
+   blur first, then the light one, then the sharp art, each over a longer eased fade (no band). */
+.splash-mid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; filter: blur(7px); transform: scale(1.02);
+  -webkit-mask-image: linear-gradient(90deg, rgb(0 0 0 / 0.000) 2.0%, rgb(0 0 0 / 0.034) 6.7%, rgb(0 0 0 / 0.126) 11.3%, rgb(0 0 0 / 0.259) 16.0%, rgb(0 0 0 / 0.417) 20.7%, rgb(0 0 0 / 0.583) 25.3%, rgb(0 0 0 / 0.741) 30.0%, rgb(0 0 0 / 0.874) 34.7%, rgb(0 0 0 / 0.966) 39.3%, rgb(0 0 0 / 1.000) 44.0%); mask-image: linear-gradient(90deg, rgb(0 0 0 / 0.000) 2.0%, rgb(0 0 0 / 0.034) 6.7%, rgb(0 0 0 / 0.126) 11.3%, rgb(0 0 0 / 0.259) 16.0%, rgb(0 0 0 / 0.417) 20.7%, rgb(0 0 0 / 0.583) 25.3%, rgb(0 0 0 / 0.741) 30.0%, rgb(0 0 0 / 0.874) 34.7%, rgb(0 0 0 / 0.966) 39.3%, rgb(0 0 0 / 1.000) 44.0%); }
+.splash-mid.is-far { filter: blur(26px) saturate(1.1); transform: scale(1.08);
+  -webkit-mask-image: linear-gradient(90deg, rgb(0 0 0 / 0.000) 0.0%, rgb(0 0 0 / 0.034) 3.1%, rgb(0 0 0 / 0.126) 6.2%, rgb(0 0 0 / 0.259) 9.3%, rgb(0 0 0 / 0.417) 12.4%, rgb(0 0 0 / 0.583) 15.6%, rgb(0 0 0 / 0.741) 18.7%, rgb(0 0 0 / 0.874) 21.8%, rgb(0 0 0 / 0.966) 24.9%, rgb(0 0 0 / 1.000) 28.0%); mask-image: linear-gradient(90deg, rgb(0 0 0 / 0.000) 0.0%, rgb(0 0 0 / 0.034) 3.1%, rgb(0 0 0 / 0.126) 6.2%, rgb(0 0 0 / 0.259) 9.3%, rgb(0 0 0 / 0.417) 12.4%, rgb(0 0 0 / 0.583) 15.6%, rgb(0 0 0 / 0.741) 18.7%, rgb(0 0 0 / 0.874) 21.8%, rgb(0 0 0 / 0.966) 24.9%, rgb(0 0 0 / 1.000) 28.0%); }
 /* The blurred copy sits in the art cell but spans the whole card (the cell is the right 60% on wide screens). */
 .splash-back-wrap { position: absolute; top: 0; bottom: 0; right: 0; width: 100%; z-index: -1; overflow: hidden; }
 @media (min-width: 64rem) { .splash-back-wrap { width: 172.414%; } }
-.splash-back { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; transform: scale(1.3); filter: blur(56px) saturate(1.2) brightness(0.82); }
+.splash-back { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; transform: scale(1.3); filter: blur(70px) saturate(1.15) brightness(0.6); opacity: 0.45; }
 @keyframes splash-in { from { opacity: 0; } }
 @media (prefers-reduced-motion: no-preference) { .splash-in, .splash-back { animation: splash-in 450ms ease-out; } }
+@media (max-width: 63.99rem) { .splash-mid { display: none; } }
 /* Skin picker: a strip of square thumbnails. Wide screens: a vertical rail on the left edge of the banner, never under or over the art. Narrower: a row under it. */
 .skin-row { display: flex; padding: 0.6rem 1rem; border-top: 1px solid rgb(255 255 255 / 0.06); background: rgb(0 0 0 / 0.28); min-width: 0; }
 .skin-strip { display: flex; gap: 6px; overflow-x: auto; padding: 3px; scrollbar-width: none; max-width: 100%; }
@@ -140,7 +146,8 @@ a { text-underline-offset: 3px; }
 .skin-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .skin-thumb:hover { opacity: 1; }
 .skin-thumb.is-on { opacity: 1; box-shadow: 0 0 0 2px var(--color-accent-hi), 0 0 14px -2px var(--color-accent); }
-.splash-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgb(10 13 11 / 0.9), rgb(10 13 11 / 0.74) 24%, rgb(10 13 11 / 0.4) 44%, rgb(10 13 11 / 0.12) 60%, transparent 74%); }
+/* Darkens the faint glow under the text, then lets it show softly behind the art. */
+.splash-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgb(10 13 11 / 0.92), rgb(10 13 11 / 0.8) 24%, rgb(10 13 11 / 0.5) 44%, rgb(10 13 11 / 0.2) 62%, transparent 80%); }
 @media (max-width: 63.99rem) {
   .splash-full { height: auto; -webkit-mask-image: linear-gradient(180deg, #000 60%, transparent); mask-image: linear-gradient(180deg, #000 60%, transparent); }
   .splash-shade { background: linear-gradient(0deg, rgb(10 13 11 / 0.9) 35%, rgb(10 13 11 / 0.3)); }
@@ -1642,34 +1649,37 @@ main { counter-reset: hud; }
 /* The crest sits on the middle of the capitals and figures beside it (their box has room for descenders below). */
 .rank-box > span[aria-hidden] { transform: translateY(-1.5px); }
 
-/* Champion performance: one line per champion, no columns, each number labelled. The first champion's splash art is
-   faded behind its numbers; the others have a round portrait ringed green (more wins) or red (more losses). */
-.cp-ln { margin-top: 12px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; }
-.cp-ln-row { position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: center; gap: 12px; padding: 9px 8px; border-radius: 14px; font-variant-numeric: tabular-nums; white-space: nowrap; transition: background 0.2s; }
+/* Champion performance, one line per champion in three groups: portrait, name and LP won or lost; KDA ratio over the
+   average K / D / A; win rate over games. The first champion's splash art lights its line instead of a portrait; the
+   others have a round portrait ringed green (more wins) or red (more losses). */
+.cp-ln { margin-top: 10px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.cp-ln li + li .cp-ln-row { border-radius: 12px; }
+.cp-ln-row { position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: center; gap: 10px; padding: 8px 8px; border-radius: 12px; font-variant-numeric: tabular-nums; white-space: nowrap; transition: background 0.2s; }
 .cp-ln-row:hover { background: rgb(255 255 255 / 0.04); }
-.cp-ln-face { flex: none; width: 38px; height: 38px; border-radius: 99px; background: var(--art) 50% 13% / 130% auto no-repeat, #0d1210; transition: transform 0.25s; }
-.cp-ln-face.is-win { box-shadow: 0 0 0 2px rgb(95 200 140 / 0.8), 0 0 14px -2px rgb(95 200 140 / 0.45); }
-.cp-ln-face.is-loss { box-shadow: 0 0 0 2px rgb(230 110 110 / 0.75), 0 0 14px -2px rgb(230 110 110 / 0.4); }
+.cp-ln-face { flex: none; width: 34px; height: 34px; border-radius: 99px; background: var(--art) 50% 13% / 130% auto no-repeat, #0d1210; transition: transform 0.25s; }
+.cp-ln-face.is-win { box-shadow: 0 0 0 1.5px rgb(95 200 140 / 0.85), 0 0 12px -2px rgb(95 200 140 / 0.45); }
+.cp-ln-face.is-loss { box-shadow: 0 0 0 1.5px rgb(230 110 110 / 0.8), 0 0 12px -2px rgb(230 110 110 / 0.4); }
 .cp-ln-row:hover .cp-ln-face { transform: scale(1.07); }
-.cp-ln-txt { flex: 1; min-width: 0; display: grid; gap: 2px; }
-.cp-ln-l1, .cp-ln-l2 { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; min-width: 0; }
-.cp-ln .cp-name { overflow: hidden; text-overflow: ellipsis; font-size: 14px; font-weight: 800; color: #fff; }
-.cp-ln-l1 > b { flex: none; font-size: 15px; font-weight: 800; }
-.cp-ln-l2 { font-size: 11px; font-weight: 600; color: rgb(255 255 255 / 0.6); }
-.cp-ln-l2 > span { overflow: hidden; text-overflow: ellipsis; }
-.cp-ln-l2 b { font-size: 12px; font-weight: 800; }
+.cp-ln-txt { flex: 1; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) 76px 57px; align-items: baseline; column-gap: 6px; row-gap: 2px; }
+.cp-ln .cp-name { overflow: hidden; text-overflow: ellipsis; font-size: 13.5px; font-weight: 800; color: #fff; }
+.cp-ln-ratio { text-align: center; font-size: 12.5px; font-weight: 800; }
+.cp-ln-wr { text-align: right; font-size: 13px; font-weight: 800; }
+.cp-ln-lp, .cp-ln-avg, .cp-ln-n { font-size: 10.5px; font-weight: 600; color: rgb(255 255 255 / 0.45); }
+.cp-ln-lp { font-weight: 700; } .cp-ln-lp.is-up { color: var(--color-accent-hi); } .cp-ln-lp.is-down { color: #ef7070; }
+.cp-ln-avg { text-align: center; } .cp-ln-avg i { font-style: normal; color: #ef8a8a; }
+.cp-ln-n { text-align: right; }
 .cp-ln b.cp-w { color: #fff; } .cp-ln b.is-good { color: #8fb2ff; } .cp-ln b.is-great { color: #f0cf6c; }
-.cp-ln-avg { margin-left: 4px; color: rgb(255 255 255 / 0.5); } .cp-ln-avg i { font-style: normal; color: #ef8a8a; }
-.cp-ln-lp { flex: none; color: rgb(255 255 255 / 0.5); } .cp-ln-lp.is-up { color: var(--color-accent-hi); } .cp-ln-lp.is-down { color: #ef7070; }
-.cp-ln-l3 { font-size: 10.5px; font-weight: 600; color: rgb(255 255 255 / 0.42); }
-/* The first champion: its splash behind, faded towards the numbers. */
-.cp-ln .is-first .cp-ln-row { min-height: 104px; align-items: flex-end; padding: 14px 14px 12px; margin-bottom: 6px; border-radius: 18px; background: #0b100e; box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.1), inset 0 0 0 1px rgb(255 255 255 / 0.07); }
-.cp-ln .is-first .cp-ln-row::before { content: ""; position: absolute; inset: 0; z-index: -2; background: var(--art) 60% 20% / cover no-repeat; opacity: 0.55; transition: transform 0.6s cubic-bezier(.2,.7,.2,1), opacity 0.3s; }
-.cp-ln .is-first .cp-ln-row::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, rgb(11 16 14 / 0.92) 8%, rgb(11 16 14 / 0.45) 60%, rgb(11 16 14 / 0.2)), linear-gradient(90deg, rgb(11 16 14 / 0.5), transparent 70%); }
-.cp-ln .is-first .cp-ln-row:hover::before { transform: scale(1.04); opacity: 0.7; }
-.cp-ln .is-first .cp-ln-txt { gap: 3px; text-shadow: 0 1px 8px rgb(0 0 0 / 0.85); }
-.cp-ln .is-first .cp-name { font-size: 19px; }
-.cp-ln .is-first .cp-ln-l1 > b { font-size: 20px; }
-.cp-ln .is-first .cp-ln-l2 { font-size: 12px; color: rgb(255 255 255 / 0.72); }
-.cp-ln .is-first .cp-ln-l2 b { font-size: 13px; }
-.cp-ln .is-first .cp-ln-l3 { color: rgb(255 255 255 / 0.55); }
+/* The first champion: a light glass line like the rest of the site. Its art lights it two ways: the colours, heavily
+   blurred, glow softly across the whole line; the face (loading-screen art, champion centred, face near the top) sits
+   in the portrait's place and melts into the glass towards the name, which lines up with the other names. clip-path
+   keeps the rounded corners in Safari, which lets filtered layers escape a radius. */
+.cp-ln .is-first .cp-ln-row { min-height: 58px; padding: 9px 10px 9px 52px; margin-bottom: 4px; border-radius: 14px; -webkit-clip-path: inset(0 round 14px); clip-path: inset(0 round 14px); }
+/* The glass (fill and border) sits on the line's item, fading out towards the right so the line melts into the plain
+   lines below; the colour glow fades the same way. */
+.cp-ln li.is-first { position: relative; }
+.cp-ln li.is-first::before { content: ""; position: absolute; inset: 0 0 4px; border-radius: 14px; background: rgb(255 255 255 / 0.04); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.11), inset 0 0 0 1px rgb(255 255 255 / 0.08); -webkit-mask-image: linear-gradient(90deg, #000 20%, rgb(0 0 0 / 0.45) 55%, transparent 92%); mask-image: linear-gradient(90deg, #000 20%, rgb(0 0 0 / 0.45) 55%, transparent 92%); pointer-events: none; }
+.cp-ln .is-first .cp-ln-row::after { content: ""; position: absolute; inset: -24px; z-index: -2; background: var(--art) 50% 18% / cover no-repeat; filter: blur(22px) saturate(1.5); opacity: 0.4; -webkit-mask-image: linear-gradient(90deg, #000 25%, rgb(0 0 0 / 0.4) 60%, transparent 95%); mask-image: linear-gradient(90deg, #000 25%, rgb(0 0 0 / 0.4) 60%, transparent 95%); }
+.cp-ln .is-first .cp-ln-row::before { content: ""; position: absolute; inset: -2px auto -2px -9px; width: 89px; will-change: transform; backface-visibility: hidden; z-index: -1; background: var(--art) var(--fp, 50% 7%) / var(--fs, 100%) auto no-repeat; -webkit-mask-image: linear-gradient(var(--fade, 90deg), #000 30%, rgb(0 0 0 / 0.55) 60%, transparent 95%); mask-image: linear-gradient(var(--fade, 90deg), #000 30%, rgb(0 0 0 / 0.55) 60%, transparent 95%); transition: transform 0.4s cubic-bezier(.2,.7,.2,1); transform: scaleX(var(--flip, 1)); transform-origin: var(--fo, 0 30%); }
+.cp-ln .is-first .cp-ln-row:hover::before { transform: scaleX(var(--flip, 1)) scale(1.05); }
+.cp-ln .is-first .cp-ln-txt { text-shadow: 0 1px 8px rgb(0 0 0 / 0.85); }
+.cp-ln .is-first .cp-name { font-size: 14px; }

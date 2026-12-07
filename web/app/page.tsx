@@ -27,7 +27,7 @@ const T = dict(
     hint: "Type your Riot ID during champ select, or search a champion.",
     lead: "Type your Riot ID in champ select or on the loading screen. We read both teams and build for this exact game.",
     shop: "Shop",
-    tierList: "Tier list", patch: (p: string) => `Patch ${p}`, fullTierList: "Full tier list",
+    tierList: "Tier list", patch: (p: string) => `Patch ${p}`, fullTierList: "Detailed tier list",
     tierNote: (games: string) => `ranked inside each role from ${games} high-elo games`,
     allRoles: "All", colChampion: "Champion", colTier: "Tier", colPick: "Pick rate", colGames: "Games",
     patchTitle: "Patch changes", buffs: "Buffs", basic: "Basic attack", nerfs: "Nerfs", adjusted: "Adjusted", items: "Items",
@@ -46,7 +46,7 @@ const T = dict(
       hint: "Entre ton Riot ID pendant la sélection des champions, ou cherche un champion.",
       lead: "Entre ton Riot ID pendant la sélection des champions ou l'écran de chargement. On lit les deux équipes et on construit le build de cette partie.",
       shop: "Boutique",
-      tierList: "Tier list", patch: (p: string) => `Patch ${p}`, fullTierList: "Tier list complète",
+      tierList: "Tier list", patch: (p: string) => `Patch ${p}`, fullTierList: "Tier list détaillée",
       tierNote: (games: string) => `classement par rôle sur ${games} parties high-elo`,
       allRoles: "Tous", colChampion: "Champion", colTier: "Tier", colPick: "Pick rate", colGames: "Parties",
       patchTitle: "Changements du patch", buffs: "Buffs", basic: "Attaque de base", nerfs: "Nerfs", adjusted: "Ajustés", items: "Objets",
@@ -118,8 +118,8 @@ const TRIO_CSS = `/* Frosted glass panels (home tier list and patch columns): a 
 .home-trio > * { min-width: 0; }
 @media (min-width: 1024px) { .home-trio { grid-template-columns: 1fr 1fr; grid-template-areas: "ha ha" "tl tl" "hb hb" "pc pi"; } }
 @media (min-width: 1120px) {
-  .first-screen { display: flex; flex-direction: column; height: calc(100svh - 4rem); min-height: 696px; }
-  .first-screen > .trio-wrap { flex: 1 1 0%; min-height: 376px; display: flex; flex-direction: column; padding-bottom: 14px; }
+  .first-screen { display: flex; flex-direction: column; height: calc(100svh - 4rem); min-height: 560px; }
+  .first-screen > .trio-wrap { flex: 1 1 0%; min-height: 290px; display: flex; flex-direction: column; padding-bottom: 14px; }
   .home-trio { flex: 1 1 0%; min-height: 0; grid-template-columns: minmax(0, 1fr) 320px 270px; grid-template-rows: auto minmax(0, 1fr); grid-template-areas: "ha hb hb" "tl pc pi"; }
   .home-trio > * { min-height: 0; }
   /* Patch columns scroll without a visible bar; the bottom fades out to show there is more. */
@@ -232,9 +232,9 @@ const RIGHT: Bubble[] = [{ id: 3031, x: 79, y: -2, s: 40, d: 0.8 }, { id: 3075, 
  * face the search), the merchant on the right (as supplied, not flipped). Wide screens only. A click opens the items.
  */
 function Shopkeepers({ label, lang }: { label: string; lang: Lang }) {
-  const figure = (src: string, w: number, h: number, wares: Bubble[], side: "left" | "right", k = 1) => (
+  const figure = (src: string, w: number, h: number, wares: Bubble[], side: "left" | "right", k = 1, lift = 0) => (
     // Position and size inline (not classes): they hold even when Safari keeps an older stylesheet.
-    <div style={{ position: "absolute", bottom: "calc(-48px - var(--gap, 0px) / 2)", height: `calc(var(--fig-h) * ${k})`, width: `calc(var(--fig-h) * ${(k * w / h).toFixed(3)})`, [side === "left" ? "right" : "left"]: side === "left" ? "calc(100% + 28px)" : "calc(100% + 64px)" }}>
+    <div style={{ position: "absolute", bottom: `calc(${lift - 48}px - var(--gap, 0px) / 2)`, height: `calc(var(--fig-h) * ${k})`, width: `calc(var(--fig-h) * ${(k * w / h).toFixed(3)})`, [side === "left" ? "right" : "left"]: side === "left" ? "calc(100% + 28px)" : "calc(100% + 64px)" }}>
       {/* Ground shadow: both figures stand on the same floor. */}
       <span className="absolute -bottom-2 left-1/2 h-6 w-[70%] -translate-x-1/2 rounded-[50%] bg-black/60 blur-md" />
       <Link href="/item" tabIndex={-1} title={label} className="pointer-events-auto relative block transition duration-300 hover:-translate-y-1" style={{ width: "100%", height: "100%" }}>
@@ -244,7 +244,7 @@ function Shopkeepers({ label, lang }: { label: string; lang: Lang }) {
       {wares.map((b) => (
         <Link key={b.id} href={`/item/${b.id}`} tabIndex={-1} title={itemText(b.id, lang)?.name}
           className="bubble orb pointer-events-auto absolute"
-          style={{ left: `${b.x}%`, top: `${b.y}%`, width: b.s + 14, height: b.s + 14, marginLeft: -(b.s + 14) / 2, animationDelay: `-${b.d}s` }}>
+          style={{ left: `${b.x}%`, top: `${b.y}%`, width: b.s + 4, height: b.s + 4, marginLeft: -(b.s + 4) / 2, animationDelay: `-${b.d}s` }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={`/items-hd/${b.id}.webp`} alt="" width={b.s} height={b.s} />
         </Link>
@@ -253,9 +253,9 @@ function Shopkeepers({ label, lang }: { label: string; lang: Lang }) {
   );
   return (
     <div aria-hidden className="pointer-events-none hidden lg:block" style={{ position: "absolute", inset: 0, zIndex: -10 }}>
-      {figure("/shop/yak.webp", 1315, 1192, LEFT, "left")}
+      {figure("/shop/yak.webp", 1315, 1192, LEFT, "left", 1, 14)}
       {/* The thinking merchant has a question mark over his head: a little taller box so his body keeps the yak's scale. */}
-      {figure("/shop/merchant-think.webp", 820, 1304, RIGHT, "right", 1.1)}
+      {figure("/shop/merchant-think.webp", 820, 1304, RIGHT, "right", 1.03)}
     </div>
   );
 }
@@ -326,28 +326,28 @@ export default async function Home() {
             <Link href="/patch" className="flex items-center gap-1.5 bg-white/[0.06] tracking-[0.12em] text-ink transition-colors hover:bg-white/[0.12] hover:text-accent-hi" style={{ padding: "3px 11px", fontSize: 11 }}>
               {t.patchLabel} {officialPatch(patch)} <span aria-hidden className="text-mute">›</span>
             </Link>
-            <span className="flex items-baseline" style={{ gap: 6, padding: "3px 11px" }}>
+            <span className="flex items-center" style={{ gap: 7, padding: "3px 12px" }}>
               <span className="leading-none tracking-[0.02em] text-ink" style={{ fontSize: 13 }}>{f.n(games)}</span>
-              <span className="tracking-[0.14em] text-mute" style={{ fontSize: 10 }}>{t.gamesLabel}</span>
+              <span className="leading-none tracking-[0.14em] text-mute" style={{ fontSize: 10, paddingTop: 1 }}>{t.gamesLabel}</span>
             </span>
           </p>
           {/* The wordmark, large, like the logo; the slogan sits just under it on one line. Sizes inline (stale stylesheets). */}
-          <h1 className="hero-title rise text-center font-display" style={{ "--i": 1, marginTop: 24 } as React.CSSProperties}>
+          <h1 className="hero-title rise text-center font-display" style={{ "--i": 1, marginTop: 28 } as React.CSSProperties}>
             <span className="block font-bold" style={{ fontSize: "clamp(3rem, 5.6vw, 4.6rem)", lineHeight: 1, letterSpacing: "-0.035em" }}>
               <span style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", gap: "0.22em" }}>
                 <span aria-hidden style={{ display: "block", width: "1.06em", height: "1.06em", marginBlock: "-0.06em", flex: "none" }}><Mark className="size-full" /></span>
                 <span>the<span className="grad-text">build</span></span>
               </span>
             </span>
-            <span className="block font-medium text-ink/85" style={{ fontSize: "clamp(0.95rem, 1.35vw, 1.15rem)", lineHeight: 1.3, marginTop: 14 }}>{t.title}</span>
+            <span className="block font-medium text-ink/85" style={{ fontSize: "clamp(0.95rem, 1.35vw, 1.15rem)", lineHeight: 1.3, marginTop: 22 }}>{t.title}</span>
           </h1>
-          <div className="hero-search rise relative isolate w-full" style={{ "--i": 2, maxWidth: "31rem", marginTop: "2.25rem" } as React.CSSProperties}>
+          <div className="hero-search rise relative isolate w-full" style={{ "--i": 2, maxWidth: "31rem", marginTop: 28 } as React.CSSProperties}>
             <div style={{ position: "relative", isolation: "isolate" }}>
               <Shopkeepers label={t.shop} lang={lang} />
               <SearchForm variant="hero" />
             </div>
             {/* The hint sits under the search bar; the slot keeps a fixed height so the figures' feet never reach the section below. */}
-            <p className="text-center text-xs text-mute" style={{ minHeight: 56, paddingTop: 14 }}>{t.hint}</p>
+            <p className="text-center text-xs text-mute" style={{ minHeight: 40, paddingTop: 12 }}>{t.hint}</p>
           </div>
         </div>
       </section>

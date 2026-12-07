@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DiffChart, KillMap, PlayerBars, type BarPlayer, type MapPoint, type Marker } from "@/components/GameAnalysis";
+import { GameSummary } from "@/components/GameSummary";
 import { Header } from "@/components/Header";
 import { Icon } from "@/components/Icon";
 import { ButtonLink, StatePanel } from "@/components/StatePanel";
@@ -11,6 +12,8 @@ import { fmt, localeOf } from "@/lib/i18n";
 import { getLang } from "@/lib/lang";
 import { parseRiotId, regionInfo } from "@/lib/regions";
 import { RiotError, getAccount, getMatch, getTimeline } from "@/lib/riot";
+import { buildReview, type BuildReview } from "@/lib/buildReview";
+import { itemText } from "@/lib/items";
 
 type Props = { params: Promise<{ region: string; riotId: string; id: string }> };
 
@@ -66,6 +69,95 @@ function Advice({ list, kind, title, empty }: { list: Insight[]; kind: "good" | 
   );
 }
 
+/** Ton build, objet par objet: a minute line (your items above, your lane opponent's below, our average pace on the axis), the items judged, then what weighed on the score. */
+function BuildCard({ r, fr, foeName, champ }: { r: BuildReview; fr: boolean; foeName: string; champ?: string }) {
+  const t = (en: string, f: string) => (fr ? f : en);
+  const lang = fr ? "fr" : "en";
+  const name = (id: number) => itemText(id, lang)?.name ?? "";
+  const TONES = ["#7fd6a0", "#9fc3ee", "#e6c98a", "#e8877c", "#8b938f"];
+  const k = (v: number) => (v < 0 ? 4 : v >= 1 ? 0 : v >= 0.9 ? 1 : v >= 0.5 ? 2 : 3);
+  const verdict = [t("Recommended", "Conseillé"), t("Good alternative", "Alternative"), t("Common pick", "Choix courant"), t("Not suited", "Pas adapté"), t("New item", "Nouvel objet")];
+  const span = Math.max(r.minutes, 1);
+  const x = (ms: number) => `${Math.max(0, Math.min(100, (ms / 60000 / span) * 100))}%`;
+  const mm = (ms: number) => `${Math.floor(ms / 60000)}:${String(Math.floor((ms % 60000) / 1000)).padStart(2, "0")}`;
+  const ticks = Array.from({ length: Math.floor(span / 5) + 1 }, (_, i) => i * 5);
+  const ico = (id: number, size: number, ring?: string) => (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img src={`/dd/item/${id}.webp`} alt={name(id)} title={name(id)} width={size} height={size} style={{ display: "block", width: size, height: size, borderRadius: Math.round(size / 4.5), boxShadow: ring ? `0 0 0 2px ${ring}` : "0 0 0 1px rgb(255 255 255 / 0.15)" }} />
+  );
+  const minus = r.itemsPct != null && r.pct != null ? r.itemsPct - r.pct : 0;
+  const scoreTone = r.pct == null ? "var(--color-mute)" : r.pct >= 90 ? GOOD : r.pct >= 70 ? "#e6c98a" : ENEMY;
+  return (
+    <section id="build" className={PANEL} style={{ padding: "20px 22px 22px", scrollMarginTop: 80 }}>
+      <div className="brv-head">
+        <div>
+          <h2 style={HEAD}>{t("Your build", "Ton build")}</h2>
+          <p style={{ marginTop: 4, fontSize: 12.5, color: "var(--color-mute)" }}>{t("Each item at the minute it was finished, against ", "Chaque objet à la minute où il a été fini, face à ")}{r.foeName ?? foeName}.</p>
+        </div>
+        {r.pct != null && (
+          <div className="brv-score">
+            <b style={{ color: scoreTone }}>{r.pct}<small>%</small></b>
+            <span className="brv-bar" aria-hidden><i style={{ width: `${r.pct}%`, background: scoreTone }} />{minus > 0 && <i className="is-minus" style={{ width: `${minus}%` }} />}</span>
+            <em>{minus > 0 ? t(`items ${r.itemsPct} % · penalties −${minus} %`, `objets ${r.itemsPct} % · pénalités −${minus} %`) : t("items only", "objets seuls")}</em>
+          </div>
+        )}
+      </div>
+
+      {/* The minute line: one axis; your items above it, theirs below, the control wards as small marks, our average pace as notches. */}
+      <div className="brv-line">
+        <span className="brv-tag is-me">{champ && <Icon kind="champion" id={champ} alt="" size={20} className="rounded-md" />}{t("You", "Toi")}</span>
+        {r.foeChamp && <span className="brv-tag is-foe"><Icon kind="champion" id={r.foeChamp} alt="" size={20} className="rounded-md" />{r.foeName}</span>}
+        <div className="brv-field">
+          <div className="brv-axis" />
+          {ticks.map((m) => <span key={m} className="brv-tick" style={{ left: x(m * 60000) }}>{m}</span>)}
+          {r.pace.slice(0, Math.max(r.mine.length, 1)).filter((p) => p <= span).map((p, i) => <span key={i} className="brv-pace" style={{ left: x(p * 60000) }} title={t(`Item ${i + 1}: ${Math.round(p)} min on average`, `Objet ${i + 1} : ${Math.round(p)} min en moyenne`)}>{i + 1}</span>)}
+          {r.mine.filter((d) => d.t != null).map((d, i) => (
+            <span key={i} className="brv-pin is-me" style={{ left: x(d.t!) }}>{ico(d.item, 30, TONES[k(d.v)])}<em>{mm(d.t!)}</em></span>
+          ))}
+          {r.wards.map((w, i) => <span key={`w${i}`} className="brv-ward" style={{ left: x(w.t) }}>{ico(w.item, 16)}</span>)}
+          {r.foe.filter((d) => d.t != null).map((d, i) => (
+            <span key={`f${i}`} className="brv-pin is-foe" style={{ left: x(d.t!) }}>{ico(d.item, 26)}<em>{mm(d.t!)}</em></span>
+          ))}
+        </div>
+      </div>
+      <p className="brv-legend"><span className="brv-pace is-static">1</span>{t("our average minute for the 1st, 2nd… item", "minute moyenne du 1er, 2e… objet dans nos parties")}{r.wards.length > 0 && <><span style={{ width: 8, height: 8, borderRadius: 2, background: "#e66cc0", display: "inline-block", marginLeft: 14 }} />{t("control wards and sweeper", "balises de contrôle et lentille")}</>}</p>
+
+      <div className="brv-cols">
+        <div>
+          <h3 className="brv-h3">{t("Item by item", "Objet par objet")}</h3>
+          <ol className="brv-items">
+            {r.mine.map((it, i) => (
+              <li key={i}>
+                {ico(it.item, 36, TONES[k(it.v)])}
+                <div style={{ minWidth: 0, flex: 1 }}>
+                  <p className="brv-it-top"><b>{name(it.item)}</b>{it.t != null && <span>{mm(it.t)}</span>}<i style={{ color: TONES[k(it.v)], background: `color-mix(in oklab, ${TONES[k(it.v)]} 14%, transparent)` }}>{verdict[k(it.v)]}</i></p>
+                  {it.v < 1 && <p className="brv-it-why">{it.why}</p>}
+                  {it.instead && <p className="brv-instead"><span>{t("Better here", "Mieux ici")}</span>{ico(it.instead.item, 20)}<b>{name(it.instead.item)}</b>{it.instead.why && <em>{it.instead.why}</em>}</p>}
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+        <div>
+          <h3 className="brv-h3">{t("What weighed on the score", "Ce qui a pesé sur la note")}</h3>
+          {r.points.length === 0 ? <p style={{ marginTop: 8, fontSize: 13, color: "var(--color-mute)" }}>{t("Nothing stands out: a clean build.", "Rien ne ressort : un build propre.")}</p> : (
+            <ul className="brv-points">
+              {r.points.map((p, i) => (
+                <li key={i} className={`is-${p.tone}`}>
+                  {p.items && <span className="brv-pi">{ico(p.items[0], 28)}</span>}
+                  <div style={{ flex: 1, minWidth: 0 }}><b>{p.title}</b><p>{p.text}</p></div>
+                  {!!p.minus && <span className="brv-minus">−{p.minus} %</span>}
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      </div>
+      <p style={{ marginTop: 14, fontSize: 11.5, color: "var(--color-mute)", lineHeight: 1.45 }}>{t("Judged against the build thebuild.gg recommends for this champion, this role and this enemy comp, from our high-elo games.", "Jugé par rapport au build que thebuild.gg conseille pour ce champion, ce rôle et cette compo ennemie, d'après nos parties high-elo.")}</p>
+    </section>
+  );
+}
+
 export default async function MatchPage({ params }: Props) {
   const { region, riotId, id: matchId } = await params;
   const lang = await getLang(), fr = lang === "fr";
@@ -101,6 +193,7 @@ export default async function MatchPage({ params }: Props) {
     );
   }
 
+  const review = RIFT.has(m.info.queueId) ? await buildReview(m, tl!, account.puuid, lang).catch(() => null) : null;
   const { me, foe } = a;
   const ch = championByKey(me.championId), foeCh = foe && championByKey(foe.championId);
   const foeName = foeCh?.name ?? t("your lane opponent", "ton adversaire direct");
@@ -143,34 +236,14 @@ export default async function MatchPage({ params }: Props) {
     <main className="mx-auto max-w-[1240px] px-3 pb-16 pt-5 sm:px-6" style={{ display: "grid", gap: 12 }}>
       <Link href={back} style={{ fontSize: 12.5, fontWeight: 700, color: "var(--color-mute)" }} className="hover:text-ink">← {t("Back to", "Retour au profil de")} {rid.name}</Link>
 
-      {/* The game in one glance, and the coach's sentence. */}
-      <section className={PANEL} style={{ position: "relative", overflow: "hidden" }}>
-        {ch && (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img src={`/dd/splash/${ch.id}.webp`} alt="" style={{ position: "absolute", right: 0, top: 0, height: "100%", width: "58%", objectFit: "cover", objectPosition: "50% 18%", opacity: 0.38, maskImage: "linear-gradient(to right, transparent, #000 55%)", WebkitMaskImage: "linear-gradient(to right, transparent, #000 55%)" }} />
-        )}
-        <div style={{ position: "relative", padding: 22, boxShadow: `inset 4px 0 0 ${me.win ? ALLY : ENEMY}` }}>
-          <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 18 }}>
-            {ch && <Icon link kind="champion" id={ch.id} alt={ch.name} size={72} className="rounded-xl ring-1 ring-white/15" />}
-            <div style={{ minWidth: 0 }}>
-              <p style={{ fontSize: 12, fontWeight: 700, color: "var(--color-mute)" }}>
-                <span style={{ color: me.win ? ALLY : ENEMY, fontWeight: 800 }}>{me.win ? t("Victory", "Victoire") : t("Defeat", "Défaite")}</span>
-                {" · "}{QUEUES[m.info.queueId] ?? t("Other", "Autre")} · {clock(m.info.gameDuration * 1000)} · {new Date(end).toLocaleDateString(localeOf(lang), { day: "numeric", month: "long", year: "numeric" })}
-              </p>
-              <h1 style={{ marginTop: 2, fontSize: 28, fontWeight: 800, letterSpacing: "-0.01em", lineHeight: 1.15 }}>
-                {ch?.name}{foeCh && <span style={{ fontSize: 16, fontWeight: 600, color: "var(--color-mute)" }}> {t("vs", "contre")} {foeCh.name}</span>}
-              </h1>
-              <p style={{ marginTop: 4, fontSize: 15, fontWeight: 800, fontVariantNumeric: "tabular-nums" }}>
-                {me.kills} <span style={{ color: "var(--color-mute)", fontWeight: 400 }}>/</span> <span style={{ color: ENEMY }}>{me.deaths}</span> <span style={{ color: "var(--color-mute)", fontWeight: 400 }}>/</span> {me.assists}
-                <span style={{ marginLeft: 12, fontSize: 12.5, fontWeight: 600, color: "var(--color-mute)" }}>{cs} CS · {k(me.goldEarned)} {t("gold", "or")} · {k(me.totalDamageDealtToChampions)} {t("damage", "dégâts")}</span>
-              </p>
-            </div>
-          </div>
-          <p style={{ marginTop: 16, maxWidth: "46rem", fontSize: 16, fontWeight: 700, lineHeight: 1.45 }}>
-            <span style={{ ...HEAD, display: "block", marginBottom: 3 }}>{t("The coach's read", "L'avis du coach")}</span>{a.verdict}
-          </p>
-        </div>
-      </section>
+      {/* The game in one glance: the result, the KDA, three scored cards and what the runes brought in. */}
+      <GameSummary me={me} all={m.info.participants} minutes={a.minutes} lang={lang} badges={a.badges} champ={ch?.id} champName={ch?.name}
+        title={<>{ch?.name}{foeCh && <span> {t("vs", "contre")} {foeCh.name}</span>}</>}
+        queue={QUEUES[m.info.queueId] ?? t("Other", "Autre")}
+        when={`${clock(m.info.gameDuration * 1000)} · ${new Date(end).toLocaleDateString(localeOf(lang), { day: "numeric", month: "long", year: "numeric" })}`}
+        splash={ch ? `/dd/splash/${ch.id}.webp` : undefined}>
+        <span>{t("The coach's read", "L'avis du coach")}</span>{a.verdict}
+      </GameSummary>
 
       <Card title={t("Coach review", "Bilan du coach")} sub={t("Every point comes from a number of this game; the most important is first.", "Chaque point vient d'un chiffre de cette partie ; le plus important est en premier.")}>
         <div style={{ display: "flex", flexWrap: "wrap", gap: 24 }}>
@@ -199,6 +272,8 @@ export default async function MatchPage({ params }: Props) {
           <li style={{ display: "flex", alignItems: "center", gap: 6 }}><span style={{ color: ENEMY, fontWeight: 900 }}>✕</span>{t("your death", "ta mort")}</li>
         </ul>
       </Card>
+
+      {review && <BuildCard r={review} fr={fr} foeName={foeName} champ={ch?.id} />}
 
       {a.duel && (
         <Card title={t(`Your lane against ${foeName}`, `Ta lane face à ${foeName}`)}

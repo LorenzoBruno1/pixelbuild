@@ -108,8 +108,9 @@ export type MatchPlayer = {
   // For the game analysis and the per-game badges (absent on games cached before these were kept).
   participantId?: number; wardsPlaced?: number; wardsKilled?: number; visionWardsBoughtInGame?: number; firstBloodKill?: boolean; firstBloodAssist?: boolean;
   totalDamageTaken?: number; damageDealtToTurrets?: number; damageDealtToObjectives?: number; turretTakedowns?: number; largestMultiKill?: number;
-  largestKillingSpree?: number; totalTimeSpentDead?: number; timeCCingOthers?: number; objectivesStolen?: number; totalHealsOnTeammates?: number;
-  perks?: { styles: { style: number; selections: { perk: number }[] }[] };
+  largestKillingSpree?: number; totalTimeSpentDead?: number; timeCCingOthers?: number; objectivesStolen?: number; totalHealsOnTeammates?: number; totalDamageShieldedOnTeammates?: number;
+  /** Every rune taken, with its end-of-game values (var1 to var3: damage dealt, mana restored…; absent on games cached before they were kept). */
+  perks?: { styles: { style: number; selections: { perk: number; var1?: number; var2?: number; var3?: number }[] }[] };
   firstTowerKill?: boolean; firstTowerAssist?: boolean;
   /** A few of Riot's end-of-game "challenges" counters (per player unless the name says team), for the badges. */
   challenges?: Partial<Record<ChallengeKey, number>>;
@@ -137,7 +138,7 @@ const KEEP = ["puuid", "teamId", "win", "championId", "teamPosition", "riotIdGam
   "totalMinionsKilled", "neutralMinionsKilled", "visionScore", "totalDamageDealtToChampions", "goldEarned", "champLevel", "gameEndedInEarlySurrender",
   "item0", "item1", "item2", "item3", "item4", "item5", "item6", "summoner1Id", "summoner2Id",
   "participantId", "wardsPlaced", "wardsKilled", "visionWardsBoughtInGame", "firstBloodKill", "firstBloodAssist", "totalDamageTaken", "damageDealtToTurrets",
-  "damageDealtToObjectives", "turretTakedowns", "largestMultiKill", "largestKillingSpree", "totalTimeSpentDead", "timeCCingOthers", "objectivesStolen", "totalHealsOnTeammates", "firstTowerKill", "firstTowerAssist"] as const;
+  "damageDealtToObjectives", "turretTakedowns", "largestMultiKill", "largestKillingSpree", "totalTimeSpentDead", "timeCCingOthers", "objectivesStolen", "totalHealsOnTeammates", "totalDamageShieldedOnTeammates", "firstTowerKill", "firstTowerAssist"] as const;
 export const OBJECTIVES = ["tower", "dragon", "baron", "horde", "riftHerald"] as const;
 /** A finished game never changes: kept for a day, trimmed to the fields we show (a raw match is ~40 KB, the isolate has 128 MB). */
 export const getMatch = (cluster: string, id: string) =>
@@ -157,7 +158,7 @@ export const getMatch = (cluster: string, id: string) =>
         participants: participants.map((p) => ({
           ...(Object.fromEntries(KEEP.map((k) => [k, p[k]])) as unknown as MatchPlayer),
           challenges: p.challenges && Object.fromEntries(CHALLENGES.flatMap((k) => (typeof p.challenges?.[k] === "number" ? [[k, Math.round(p.challenges[k]! * 1000) / 1000]] : []))),
-          perks: p.perks && { styles: p.perks.styles.map((s) => ({ style: s.style, selections: s.selections.slice(0, 1).map((x) => ({ perk: x.perk })) })) },
+          perks: p.perks && { styles: p.perks.styles.map((s) => ({ style: s.style, selections: s.selections.map((x) => ({ perk: x.perk, var1: x.var1, var2: x.var2, var3: x.var3 })) })) },
         })),
       },
     } satisfies Match;

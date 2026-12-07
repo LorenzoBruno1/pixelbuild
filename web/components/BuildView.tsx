@@ -760,6 +760,47 @@ export async function BuildView({
   const mine = sheet(championId, lang), theirs = foe ? sheet(foe.champ.id, lang) : undefined;
   const power = mine && theirs && foe ? { mine, theirs, foe: foe.champ, early: Math.sign(mine.early - theirs.early), late: Math.sign(mine.scaling - theirs.scaling) } : undefined;
   const rune0 = data.runes[0], skills = data.skillOrder[0], spells0 = data.spells[0];
+  // The rune page as the game shows it: every rune of both trees, the ones taken lit and ringed in gold, the rest greyed.
+  const runePage = (r: typeof rune0, cls: string) => (
+              <div className={`kit-body rp ${cls}`}>
+                <div className="rp-tree" style={{ "--c": treeColor(r.primary) } as React.CSSProperties}>
+                  <p className="rp-name"><RuneIcon id={r.primary} size={18} className="!rounded-full !bg-transparent" />{rune(r.primary, lang)?.name}</p>
+                  {(RUNE_TREES[r.primary] ?? []).map((row, i) => (
+                    <div key={i} className={`rp-row ${i === 0 ? "is-key" : ""}`}>
+                      {row.map((id) => {
+                        const on = id === r.keystone || r.perks.includes(id);
+                        return <span key={id} className={`rp-rune ${on ? "is-on" : ""}`}><RuneIcon id={id} size={i === 0 ? 36 : 28} /></span>;
+                      })}
+                    </div>
+                  ))}
+                </div>
+                <div className="rp-tree" style={{ "--c": treeColor(r.secondary) } as React.CSSProperties}>
+                  <p className="rp-name"><RuneIcon id={r.secondary} size={18} className="!rounded-full !bg-transparent" />{rune(r.secondary, lang)?.name}</p>
+                  {(RUNE_TREES[r.secondary] ?? []).slice(1).map((row, i) => (
+                    <div key={i} className="rp-row">
+                      {row.map((id) => <span key={id} className={`rp-rune ${r.perks2.includes(id) ? "is-on" : ""}`}><RuneIcon id={id} size={28} /></span>)}
+                    </div>
+                  ))}
+                  <div className="rp-shards">
+                    {SHARD_ROWS.map((row, j) => (
+                      <div key={j} className="rp-row">
+                        {row.map((sh, k) => (
+                          <span key={k} className={`rp-shard ${r.shards[j] === sh ? "is-on" : ""}`}>
+                            <Tip end title={shard(sh, lang)} aside={t.shard[j]}>
+                              {/* eslint-disable-next-line @next/next/no-img-element */}
+                              <img src={`/dd/shard/${sh}.png`} alt={shard(sh, lang)} width={20} height={20} />
+                            </Tip>
+                          </span>
+                        ))}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+  );
+  // A second rune page worth its own tab: played at least half as often as the first, on 150 games or more, within 2 points of win rate.
+  const r1 = data.runes[1], f = fmt(lang);
+  const runeAlt = rune0 && r1 && r1.games >= 150 && r1.share >= rune0.share * 0.5 && Math.abs(r1.winRate - rune0.winRate) <= 0.02 ? r1 : undefined;
   const hasJungle = role === "JUNGLE" && (gankProfile(championId)?.games ?? 0) >= 30;
   return (
     <div className="bv space-y-5">
@@ -799,46 +840,34 @@ export async function BuildView({
         <h3 className="hud"><span className="hud-n auto" />{t.loadout}</h3>
         <div className="kit-grid">
           {rune0 && (
-            <div className="kit-col">
-              <p className="kit-title">{t.runes}<span><b className={rune0.winRate >= 0.5 ? "text-ally" : "text-enemy"}>{pct(rune0.winRate)}</b> {t.win} · {pct(rune0.share, 0)} {t.play}</span></p>
-              {/* The rune page as the game shows it: every rune of both trees, the ones taken lit and ringed in gold, the rest greyed. */}
-              <div className="kit-body rp">
-                <div className="rp-tree" style={{ "--c": treeColor(rune0.primary) } as React.CSSProperties}>
-                  <p className="rp-name"><RuneIcon id={rune0.primary} size={18} className="!rounded-full !bg-transparent" />{rune(rune0.primary, lang)?.name}</p>
-                  {(RUNE_TREES[rune0.primary] ?? []).map((row, i) => (
-                    <div key={i} className={`rp-row ${i === 0 ? "is-key" : ""}`}>
-                      {row.map((id) => {
-                        const on = id === rune0.keystone || rune0.perks.includes(id);
-                        return <span key={id} className={`rp-rune ${on ? "is-on" : ""}`}><RuneIcon id={id} size={i === 0 ? 36 : 28} /></span>;
-                      })}
-                    </div>
-                  ))}
+            // Two rune pages that are both really played (the second one at least half as often as the first, with a close win rate)
+            // get two tabs: the player picks the one that fits their style. Pure CSS (radio + :has), no script.
+            <div className={`kit-col ${runeAlt ? "rp-switch" : ""}`}>
+              <p className="kit-title">{t.runes}{(runeAlt ? [rune0, runeAlt] : [rune0]).map((r, i) => (
+                runeAlt ? <span key={i} className={`rp-foot-${i}`}>{pct(r.share, 0)} {t.play} · {t.games(f.n(r.games))}</span>
+                  : <span key={i}><b className={r.winRate >= 0.5 ? "text-ally" : "text-enemy"}>{pct(r.winRate)}</b> {t.win} · {pct(r.share, 0)} {t.play}</span>
+              ))}</p>
+              {/* The two pages as tabs above the runes: each names its page and shows its win rate; the chosen one takes its tree's colour. */}
+              {runeAlt && (
+                <div className="rp-tabs" role="radiogroup" aria-label={t.runes}>
+                  {[rune0, runeAlt].map((r, i) => {
+                    const id = rune0.keystone === runeAlt.keystone ? r.secondary : r.keystone;
+                    const tree = rune0.keystone === runeAlt.keystone ? r.secondary : r.primary;
+                    return (
+                      <label key={i} className="rp-tab" style={{ "--c": treeColor(tree) } as React.CSSProperties}>
+                        <input type="radio" name={`rp-${championId}-${role}`} className={`rp-in-${i}`} defaultChecked={i === 0} />
+                        <RuneIcon id={id} size={22} className="!rounded-full !bg-transparent" />
+                        <span className="rp-tab-name">{rune(id, lang)?.name}</span>
+                        <b className={r.winRate >= 0.5 ? "text-ally" : "text-enemy"}>{pct(r.winRate)}</b>
+                      </label>
+                    );
+                  })}
                 </div>
-                <div className="rp-tree" style={{ "--c": treeColor(rune0.secondary) } as React.CSSProperties}>
-                  <p className="rp-name"><RuneIcon id={rune0.secondary} size={18} className="!rounded-full !bg-transparent" />{rune(rune0.secondary, lang)?.name}</p>
-                  {(RUNE_TREES[rune0.secondary] ?? []).slice(1).map((row, i) => (
-                    <div key={i} className="rp-row">
-                      {row.map((id) => <span key={id} className={`rp-rune ${rune0.perks2.includes(id) ? "is-on" : ""}`}><RuneIcon id={id} size={28} /></span>)}
-                    </div>
-                  ))}
-                  <div className="rp-shards">
-                    {SHARD_ROWS.map((row, j) => (
-                      <div key={j} className="rp-row">
-                        {row.map((sh, k) => (
-                          <span key={k} className={`rp-shard ${rune0.shards[j] === sh ? "is-on" : ""}`}>
-                            <Tip end title={shard(sh, lang)} aside={t.shard[j]}>
-                              {/* eslint-disable-next-line @next/next/no-img-element */}
-                              <img src={`/dd/shard/${sh}.png`} alt={shard(sh, lang)} width={20} height={20} />
-                            </Tip>
-                          </span>
-                        ))}
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </div>
+              )}
+              {runePage(rune0, "rp-page-0")}
+              {runeAlt && runePage(runeAlt, "rp-page-1")}
               <p className="kit-foot">
-                {data.runes.slice(1, 2).map((o, i) => (
+                {runeAlt ? null : data.runes.slice(1, 2).map((o, i) => (
                   <span key={i} className="inline-flex items-center gap-2">
                     <span className="cap text-[9px] font-bold">{t.or}</span><RuneIcon id={o.keystone} size={22} />
                     <span><span className="font-semibold text-ink">{rune(o.keystone, lang)?.name}</span> · {pct(o.winRate)} {t.win} · {pct(o.share, 0)} {t.play}</span>

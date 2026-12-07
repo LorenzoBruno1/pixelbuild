@@ -26,7 +26,7 @@ const T = dict(
     noDrivers: "Players buy it the same way whatever the enemy comp: it is a core item, not a reaction.",
     who: "Who builds it", whoSub: "most games first",
     share: (p: string) => `${p} of their games`,
-    recipe: "Recipe", buildsFrom: "Built from", buildsInto: "Builds into",
+    left: (g: string) => `${g} more to finish`, recipe: "Recipe", buildsFrom: "Built from", buildsInto: "Builds into",
     sources: "Sources", sourcesNote: "Official stats: Riot Data Dragon, patch",
     ourData: (games: string) => `Measured data: our ${games} high-elo games.`,
     dataNote: "From our comp model: how much each trait of the enemy team changes how often players finish this item, all champions together.",
@@ -54,7 +54,7 @@ const T = dict(
       noDrivers: "Les joueurs l'achètent de la même façon quelle que soit la compo adverse : c'est un objet de base, pas une réaction.",
       who: "Qui l'achète", whoSub: "les plus joués d'abord",
       share: (p: string) => `${p} de leurs parties`,
-      recipe: "Recette", buildsFrom: "Se construit avec", buildsInto: "Mène à",
+      left: (g) => `encore ${g}`, recipe: "Recette", buildsFrom: "Se construit avec", buildsInto: "Mène à",
       sources: "Sources", sourcesNote: "Statistiques officielles : Riot Data Dragon, patch",
       ourData: (games: string) => `Données mesurées : nos ${games} parties high-elo.`,
       dataNote: "D'après notre modèle de compo : à quel point chaque trait de l'équipe adverse change la fréquence d'achat de cet objet, tous champions confondus.",
@@ -173,6 +173,8 @@ export default async function ItemPage({ params }: Props) {
   const tags = [...new Set((info?.tags ?? []).map(tagName))].slice(0, 5);
   const measured = !!info && info.games > 0;
   const recipe = !!info && (info.from.length > 0 || info.into.length > 0);
+  // A component nobody keeps (no games of its own): the page is about what it builds into, shown right in the hero instead of an empty "who builds it".
+  const component = !!info && !measured && info.into.length > 0;
   const card = "rounded-xl bg-night p-4 ring-1 ring-line";
   const h3 = "font-cond text-sm font-bold uppercase tracking-[0.08em]";
 
@@ -187,7 +189,7 @@ export default async function ItemPage({ params }: Props) {
           <section className="relative mt-3 overflow-hidden rounded-2xl bg-night ring-1 ring-line">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img aria-hidden src={`/items-hd/${id}.webp`} alt="" className="pointer-events-none absolute -left-24 -top-32 size-[28rem] opacity-20 blur-3xl" />
-            <div className="relative grid gap-6 p-5 sm:p-7 lg:grid-cols-[minmax(0,1fr)_19rem] lg:gap-10">
+            <div className={`relative grid gap-6 p-5 sm:p-7 lg:gap-10 ${component ? "lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)]" : "lg:grid-cols-[minmax(0,1fr)_19rem]"}`}>
               <div className="min-w-0">
                 <div className="flex items-center gap-4">
                   {/* Riot ships 64px icons: shown at 64px they stay sharp. */}
@@ -225,7 +227,45 @@ export default async function ItemPage({ params }: Props) {
                     </p>
                   ))}
                 </div>
+                {component && info.from.length > 0 && (
+                  <div className="mt-6">
+                    <h3 className="text-xs text-mute">{t.buildsFrom}</h3>
+                    <div className="mt-2 flex flex-wrap gap-2">{info.from.map((x, i) => <ItemChip key={`${x}-${i}`} id={x} lang={lang} />)}</div>
+                  </div>
+                )}
               </div>
+
+              {component && (
+                <div className="min-w-0">
+                  <h3 className={`${h3} text-ink`}>{t.buildsInto}</h3>
+                  <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+                    {info.into.slice(0, 10).map((x) => {
+                      const big = itemInfo(x), cost = ddItem(x)?.gold ?? 0;
+                      const top = (big?.champions ?? []).slice(0, 3).map((c) => championById(c.id)).filter((c) => !!c);
+                      return (
+                        <li key={x}>
+                          <Link href={`/item/${x}`} className="group flex h-full items-center gap-3 rounded-xl bg-black/25 p-2 pr-3 ring-1 ring-line transition hover:ring-white/25">
+                            <Icon kind="item" id={x} alt="" size={44} className="rounded-lg" />
+                            <span className="min-w-0 flex-1 leading-tight">
+                              <span className="block truncate text-sm font-semibold">{itemText(x, lang)?.name ?? x}</span>
+                              <span className="mt-0.5 flex items-center gap-1.5 text-xs text-mute">
+                                <Coins value={f.n(cost)} size={11} />
+                                {cost > gold && <span>· {t.left(f.n(cost - gold))}</span>}
+                              </span>
+                              {big && big.games > 0 && (
+                                <span className="mt-1 flex items-center gap-1.5">
+                                  <span className={`text-xs font-semibold ${(big.winRate ?? 0) >= 0.5 ? "text-ally" : "text-enemy"}`}>{f.pct(big.winRate ?? 0)}</span>
+                                  {top.map((c) => <Icon key={c!.id} kind="champion" id={c!.id} alt={c!.name} size={18} className="rounded ring-1 ring-white/10" />)}
+                                </span>
+                              )}
+                            </span>
+                          </Link>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
+              )}
 
               {measured && (
                 <dl className="grid grid-cols-3 content-start gap-px self-start overflow-hidden rounded-xl bg-line ring-1 ring-line lg:grid-cols-1">
@@ -285,7 +325,7 @@ export default async function ItemPage({ params }: Props) {
         )}
 
         {/* ───────── Who builds it: two full rows of cards ───────── */}
-        <section>
+        {!component && <section>
           <Bar label={t.who} sub={t.whoSub} />
           {measured ? (
             <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
@@ -308,11 +348,11 @@ export default async function ItemPage({ params }: Props) {
           ) : (
             <p className={`mt-4 ${card} text-sm text-mute`}>{t.noData}</p>
           )}
-        </section>
+        </section>}
 
         {/* ───────── Recipe and sources, side by side ───────── */}
-        <div className={`grid gap-x-8 gap-y-12 ${recipe ? "lg:grid-cols-2" : ""}`}>
-          {recipe && (
+        <div className={`grid gap-x-8 gap-y-12 ${recipe && !component ? "lg:grid-cols-2" : ""}`}>
+          {recipe && !component && (
             <section>
               <Bar label={t.recipe} />
               <div className="mt-4 space-y-4">

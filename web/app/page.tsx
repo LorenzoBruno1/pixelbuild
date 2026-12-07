@@ -5,8 +5,10 @@ import { Icon } from "@/components/Icon";
 import { SearchForm } from "@/components/SearchForm";
 import { PatchChampions } from "@/components/home/PatchChampions";
 import { HomeTierList, type HomeTierRow } from "@/components/home/HomeTierList";
+import { ProBuilds, ProMatches, type ProGame, type ProMatch } from "@/components/home/ProHome";
+import esports from "@/data/esports.json";
+import probuilds from "@/data/probuilds.json";
 import patchNotes from "@/data/patch-notes.json";
-import { ChampionGrid, type GridChamp } from "@/components/home/ChampionGrid";
 import { abilities, allChampions, championById, loadBuild } from "@/lib/dd";
 import { itemText } from "@/lib/items";
 import { recommend } from "@/lib/recommend";
@@ -63,6 +65,9 @@ type Txt = (typeof T)["en"];
 
 /** Section header as a broadcast lower third: an accent label block, a muted context block, a hairline. */
 /** `end`: the title sits at the right end of the row, the line runs before it. */
+const PRO_MATCHES = (esports as { matches: ProMatch[] }).matches;
+const PRO_GAMES = (probuilds as { games: ProGame[] }).games;
+
 function Bar({ label, sub, href, cta, id, end }: { label: string; sub?: string; href?: string; cta?: string; id?: string; end?: boolean }) {
   return (
     <div id={id} className="flex scroll-mt-6 items-center gap-3" style={end ? { flexDirection: "row-reverse" } : undefined}>
@@ -120,7 +125,7 @@ const TRIO_CSS = `/* Frosted glass panels (home tier list and patch columns): a 
   /* Patch columns scroll without a visible bar; the bottom fades out to show there is more. */
 .patch-col { scrollbar-width: none; -webkit-mask-image: linear-gradient(180deg, #000 calc(100% - 26px), transparent); mask-image: linear-gradient(180deg, #000 calc(100% - 26px), transparent); }
 .patch-col::-webkit-scrollbar { display: none; }
-.tl-scroll { flex: 1 1 0%; min-height: 0; overflow: hidden; padding: 2px 0 8px; container-type: inline-size; }
+.tl-scroll { flex: 1 1 0%; min-height: 0; overflow: hidden; margin-top: 4px; padding: 2px 0 8px; container-type: inline-size; }
 @container (max-width: 540px) { .tl-g { display: none; } }
 @container (max-width: 400px) { .tl-pr { display: none; } }
   .tl-scroll > table { height: 100%; }
@@ -279,11 +284,6 @@ export default async function Home() {
   const { rows, picks, patch, games } = tierlist;
   const ex = await example(lang);
 
-  const grid: GridChamp[] = allChampions().map((c) => ({
-    ...c,
-    roles: rows.filter((r) => r.id === c.id).sort((a, b) => b.g - a.g).map((r) => ({ role: r.role, tier: r.tier })),
-  }));
-
   // All roles in one ranking (score order), names and numbers ready for the client table.
   const ranked = [...rows].sort((a, b) => TIERS.indexOf(a.tier) - TIERS.indexOf(b.tier) || b.score - a.score);
   const tierRows: HomeTierRow[] = ranked.flatMap((r) => {
@@ -298,7 +298,7 @@ export default async function Home() {
         <div className="flex shrink-0 items-center gap-1 sm:gap-3">
           <nav className="flex items-center gap-1 font-cond text-sm font-bold uppercase tracking-[0.08em]">
             <NavPill href="/tier-list">{COMMON[lang].nav.tierList}</NavPill>
-            <NavPill href="#champions" className="hidden sm:block">{COMMON[lang].nav.champions}</NavPill>
+            <NavPill href="/build" className="hidden sm:block">{COMMON[lang].nav.champions}</NavPill>
             <NavPill href="/item" className="hidden sm:block">{COMMON[lang].nav.items}</NavPill>
             <NavPill href="/build" className="hidden md:block">{COMMON[lang].nav.buildVsComp}</NavPill>
           </nav>
@@ -450,13 +450,17 @@ export default async function Home() {
           </section>
         </div>
 
-        {/* ───────── Every champion ───────── */}
-        <section>
-          <Bar id="champions" label={t.champions} sub={t.builds(grid.length)} href="/build" cta={t.buildVsComp} />
-          <div className="mt-4">
-            <ChampionGrid champions={grid} />
-          </div>
-        </section>
+        {/* ───────── E-sport and pro builds, side by side. Each says "soon" until its data file is filled (README, "Données attendues par l'interface"): no invented results. ───────── */}
+        <div className="grid gap-x-8 gap-y-14 lg:grid-cols-2">
+          <section>
+            <Bar label={lang === "fr" ? "E-sport" : "Esports"} sub={lang === "fr" ? "résultats et prochains matchs" : "results and next matches"} />
+            <div className="mt-4">{PRO_MATCHES.length > 0 ? <ProMatches matches={PRO_MATCHES.slice(0, 6)} lang={lang} /> : <p className="pro-soon"><b>{lang === "fr" ? "Bientôt" : "Soon"}</b>{lang === "fr" ? "Les résultats et les prochains matchs des grandes ligues arriveront ici." : "Results and upcoming matches of the major leagues will land here."}</p>}</div>
+          </section>
+          <section>
+            <Bar label="Pro builds" sub={lang === "fr" ? "les dernières parties des pros" : "the pros' latest games"} />
+            <div className="mt-4">{PRO_GAMES.length > 0 ? <ProBuilds games={PRO_GAMES.slice(0, 6)} lang={lang} /> : <p className="pro-soon"><b>{lang === "fr" ? "Bientôt" : "Soon"}</b>{lang === "fr" ? "Les builds joués par les pros en partie classée arriveront ici." : "The builds pros play in ranked games will land here."}</p>}</div>
+          </section>
+        </div>
       </div>
     </main>
   );

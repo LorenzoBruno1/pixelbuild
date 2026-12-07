@@ -45,9 +45,15 @@ const at = (c: Camp, enemy = false) => (enemy ? [100 - CAMPS[c][0], 100 - CAMPS[
  * The Summoner's Rift as a relief board in the site's greens: the map lies flat in 3D, monsters and lane tags stand on it.
  * The board is seen like the in-game minimap (blue base bottom left), leaned back a little. It does not move; a soft light follows the pointer on its surface. Lanes glow by their share of first kills; a route, when given, is drawn camp by camp.
  */
-export function JungleMap({ lanes, best, laneNames, campNames, epicNames, routes = [], caption }: {
+export function JungleMap({ lanes, best, laneNames, campNames, epicNames, routes = [], caption, laneWin, starts = [], startLabel = "Start", winLabel = "win", simple = false }: {
   lanes: Record<Lane, number>; best: Lane; laneNames: Record<Lane, string>; campNames: Record<Camp, string>; epicNames: { baron: string; dragon: string };
   routes?: Route[]; caption?: string;
+  /** Win rate of the games whose first gank went to each lane: shown under the lane's share. */
+  laneWin?: Partial<Record<Lane, number>>;
+  /** Where the jungler starts, most played first (blue side camps): the first one is marked on the map, a second one more softly. */
+  starts?: { camp: Camp; share: number }[]; startLabel?: string; winLabel?: string;
+  /** Calm board: no towers or inhibitors, only the nexuses and the monsters, so the lanes and camps read first. */
+  simple?: boolean;
 }) {
   const board = useRef<HTMLDivElement>(null);
   const [r, setR] = useState(0);
@@ -93,7 +99,7 @@ export function JungleMap({ lanes, best, laneNames, campNames, epicNames, routes
             )}
           </svg>
           {/* Each base: small light buildings standing on the board. A crystal for the nexus, thin towers on the lanes, flat rings for the inhibitors. */}
-          {[false, true].flatMap((enemy) => BUILDINGS.map(([kind, bx, by], n) => {
+          {[false, true].flatMap((enemy) => BUILDINGS.filter(([kind]) => !simple || kind === "nexus").map(([kind, bx, by], n) => {
             const x = enemy ? 100 - bx : bx, y = enemy ? 100 - by : by;
             return (
               <span key={`${enemy}${n}`} className={`jm-camp jm-bld ${enemy ? "is-enemy" : "is-ally"}`} style={{ left: `${x}%`, top: `${y}%` }} aria-hidden>
@@ -110,11 +116,12 @@ export function JungleMap({ lanes, best, laneNames, campNames, epicNames, routes
           }))}
           {(Object.keys(CAMPS) as Camp[]).flatMap((c, i) => (c.startsWith("scuttle") ? [false] : [false, true]).map((enemy) => {
             const [x, y] = at(c, enemy), n = !enemy && route ? route.camps.indexOf(c) : -1;
+            const st = enemy ? -1 : starts.findIndex((s) => s.camp === c);
             return (
-              <span key={`${c}${enemy}`} className={`jm-camp ${enemy ? "is-enemy" : ""} ${n >= 0 ? "is-path" : ""} ${route && n < 0 ? "is-off" : ""}`} style={{ left: `${x}%`, top: `${y}%`, "--k": i } as React.CSSProperties}>
+              <span key={`${c}${enemy}`} className={`jm-camp ${enemy ? "is-enemy" : ""} ${n >= 0 ? "is-path" : ""} ${route && n < 0 ? "is-off" : ""} ${st === 0 ? "is-start" : st > 0 ? "is-start2" : ""}`} style={{ left: `${x}%`, top: `${y}%`, "--k": i } as React.CSSProperties}>
                 <i className="jm-shadow" />
                 <span className="jm-up">
-                  <span className="jm-name">{campNames[c]}</span>
+                  {st >= 0 ? <span className="jm-start">{st === 0 && <>{startLabel} </>}<b>{pct(starts[st].share)}</b></span> : <span className="jm-name">{campNames[c]}</span>}
                   {n >= 0 && <b className="jm-step" style={{ "--k": n } as React.CSSProperties}>{n + 1}</b>}
                   <span className="jm-figw"><span className="jm-fig" role="img" aria-label={campNames[c]} style={fig(ART[c][0], ART[c][1], ART[c][2], c.startsWith("scuttle") ? NEUTRAL : enemy ? RED : BLUE)} /></span>
                 </span>

@@ -78,12 +78,25 @@ npx next build          # la compilation
 
 Les parties brutes sont trop lourdes pour passer d'un ordinateur à l'autre : elles restent sur le PC de Lorenzo. Cette liste dit ce que l'interface attend et où le déposer. Emma produit ces fichiers depuis le PC de Lorenzo, puis les envoie sur une branche comme le reste. Quand un besoin est rempli, cocher sa case.
 
+**Où en sont les parties (Lorenzo, 7 décembre)** : environ 72 000 parties collectées, réparties sur tous les rangs, soit à peu près 15 000 par rang. Les fichiers actuels de `web/data/builds/` ne viennent encore que du Master+ (42 100 parties, patchs 16.22 et 16.23). Prochaine étape envisagée par Lorenzo : un stockage partagé chez Cloudflare (base D1 ou fichiers R2) pour les parties brutes, afin que les deux ordinateurs lisent les mêmes données. Rien n'est décidé ; c'est son domaine.
+
+**Par ordre de priorité**, ce dont l'interface a besoin :
+
+| # | Besoin | Bloqué par | Qui |
+|---|---|---|---|
+| 1 | Tier list par rang | Rien : les 15 000 parties par rang suffisent. Il reste à lancer `analyze.py` par rang. | Lorenzo (calcul), Emma (affichage) |
+| 2 | Builds par rang sur la fiche champion | Le même calcul que le 1. Voir la section 5. | Lorenzo, puis Emma |
+| 3 | Pro builds | Une liste de comptes pros vérifiés et une clé Riot permanente. | Lorenzo |
+| 4 | E-sport | Le choix d'une source. | Lorenzo et Emma |
+| 5 | Chemins de jungle | Livré, sauf l'ordre des camps, impossible à mesurer. | Fait |
+
 Seuls les fichiers résumés vont dans le dépôt (quelques Ko à quelques Mo, dans `web/data/`), jamais les parties brutes. Les formats ci-dessous sont des propositions : s'ils changent, le dire dans la demande de fusion pour que l'interface suive.
 
 ### 1. Tier list par rang
 
 - [ ] **Besoin** : sur la page d'accueil, choisir le rang d'où la tier list est vue (Fer, Bronze, Argent, Or, Platine, Émeraude, Diamant, Master+), avec Platine présélectionné.
-- **Aujourd'hui** : `collect.py` ne récupère que des parties Challenger, Grandmaster et Master. `web/data/tierlist.json` ne décrit donc que le Master+.
+- **Aujourd'hui** : la collecte couvre maintenant tous les rangs (environ 15 000 parties par rang), mais `web/data/tierlist.json` ne décrit encore que le Master+ : les calculs n'ont pas été relancés par rang.
+- **Volume** : 15 000 parties par rang, c'est environ 900 parties pour un champion très joué dans son rôle (Ahri mid : 2 572 sur 42 100 aujourd'hui), mais quelques dizaines pour un champion rare. Garder `minGames` dans chaque fichier : l'interface masque les champions sous ce seuil. 50 par rang paraît un bon point de départ.
 - **Ce qu'il faut produire** : des parties classées par rang (collecte), puis un fichier par rang avec exactement le format de `web/data/tierlist.json` :
   - `web/data/tierlist/IRON.json`, `BRONZE.json`, `SILVER.json`, `GOLD.json`, `PLATINUM.json`, `EMERALD.json`, `DIAMOND.json`, `MASTER.json` (Master et au-dessus).
   - Chaque fichier : `{ patch, games, minGames, rows: [{ id, role, g, wr, pr, score, counters, rank, tier }], picks }`.
@@ -102,3 +115,33 @@ Seuls les fichiers résumés vont dans le dépôt (quelques Ko à quelques Mo, d
 - **Livré (Lorenzo, 7 décembre)** : dans `_junglers.json`, chaque champion a maintenant `firstGank` (comme demandé, `{ share, winRate }` par lane) et `starts` : le camp de départ, nommé comme côté bleu (`blue`, `gromp`, `wolves`, `raptors`, `red`, `krugs`), avec `{ share, winRate }`. Le type est `Ganks` dans `web/lib/plan.ts`.
   - `firstGank` est le premier kill auquel le jungler participe avant 10:00 : un gank réussi. Un gank raté ne laisse aucune trace dans les données de Riot.
   - **`routes` n'est pas livré, et ne peut pas l'être** : Riot n'enregistre pas les camps tués et ne donne la position des joueurs qu'une fois par minute. À 2:00 et 3:00, la moitié des junglers sont entre deux camps, donc l'ordre des camps ne se mesure pas. Le camp de départ, lui, est fiable : à 1:00, 94 % des junglers sont à un camp.
+
+### 3. E-sport (accueil)
+
+- [ ] **Besoin** : sur l'accueil, un bloc « E-sport » avec les derniers résultats et les prochains matchs des grandes ligues (LEC, LCK, LFL…).
+- **Aujourd'hui** : aucune donnée e-sport. `web/data/esports.json` existe mais sa liste est vide, donc le bloc ne s'affiche pas.
+- **Ce qu'il faut produire** : `web/data/esports.json`, avec les matchs du plus ancien au plus récent (6 affichés) :
+  - `{ "updated": "2026-12-07T10:00:00Z", "matches": [{ "league": "LEC", "date": "2026-12-06T17:00:00Z", "a": "Nom équipe 1", "b": "Nom équipe 2", "score": [2, 1] }] }`
+  - `score` est absent pour un match pas encore joué : le bloc affiche alors l'heure.
+- **Source à choisir avec Lorenzo** : il n'y a pas d'API officielle Riot ouverte pour l'e-sport. Tant que la source n'est pas décidée, ne rien remplir à la main avec des résultats non vérifiés.
+
+### 4. Pro builds (accueil)
+
+- [ ] **Besoin** : sur l'accueil, à côté de l'e-sport, les dernières parties classées de joueurs pros : champion, adversaire, score, rune principale, objets.
+- **Aujourd'hui** : aucune liste de comptes de joueurs pros. `web/data/probuilds.json` existe mais sa liste est vide, donc le bloc ne s'affiche pas.
+- **Comment ça marche** :
+  1. Remplir `web/data/pros.json` avec les comptes suivis, un par ligne : `{ "name": "Pseudo", "team": "Équipe", "region": "EUW", "riotId": "Nom#TAG" }`. N'ajouter que des comptes vérifiés.
+  2. Lancer `node scripts/probuilds.mjs` depuis `web/`, avec une clé Riot valide (`RIOT_API_KEY`). Il charge la dernière partie classée de chaque compte et écrit `web/data/probuilds.json`.
+  3. En production : le relancer toutes les 10 minutes (tâche planifiée, domaine de Lorenzo) et élargir la liste.
+- **Format écrit** dans `web/data/probuilds.json` (les plus récentes d'abord, 6 affichées) :
+  - `{ "patch": "16.23", "updated": "...", "games": [{ "player": "Pseudo", "team": "Équipe", "region": "EUW", "at": "2026-12-07T08:00:00Z", "champion": "Ahri", "vs": "Syndra", "win": true, "kda": [7, 2, 9], "keystone": 8112, "items": [6655, 3020, 4645] }] }`
+- **Testé sur un compte réel** (une partie chargée correctement). Les clés Riot de développement expirent au bout de 24 h : en production il faudra une clé permanente.
+- **Pour voir le rendu** des deux blocs avec des exemples inventés : page `/pro-demo`.
+
+### 5. Builds par rang (fiche champion)
+
+- [ ] **Besoin** : sur la fiche d'un champion, pouvoir voir le build d'un rang précis (par défaut : tous les rangs, ou Émeraude+). Un joueur Argent ne joue pas comme un joueur Master.
+- **Aujourd'hui** : un seul fichier par champion, `web/data/builds/<Champion>.json`, calculé sur le Master+.
+- **Ce qu'il faut produire** : le même format, un dossier par rang : `web/data/builds/<RANG>/<Champion>.json` (rangs nommés comme pour la tier list), plus un dossier `ALL` pour tous les rangs réunis. Le dossier actuel reste en place tant que l'interface n'a pas basculé.
+- **Attention au poids** : 8 rangs × 176 champions, c'est environ 1 400 fichiers. Si c'est trop lourd pour le dépôt, c'est le bon moment pour le stockage partagé (D1 ou R2) : l'interface lira alors les builds depuis là, et on en reparle avant de changer le format.
+- **Tant que c'est vide** : la fiche champion garde le build Master+ et ne propose pas de choix de rang.

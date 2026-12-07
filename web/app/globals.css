@@ -1602,3 +1602,74 @@ main { counter-reset: hud; }
 .sc-why-r .is-down { font-weight: 800; color: #ef6b6b; }
 .sc-why-r .is-mvp { font-weight: 800; color: #f7c95c; }
 .sc-why-r .is-ace { font-weight: 800; color: var(--color-label); }
+
+/* The solo rank beside each name in the 10-player table: always the same place, whatever the name's length. */
+.pr-slot { display: inline-flex; justify-content: center; width: 30px; flex: none; }
+/* The crest over the division (G2), in plain grey: the crest already says the tier. */
+.pr-rank { display: inline-flex; flex-direction: column; align-items: center; gap: 0; font-size: 9.5px; font-weight: 700; line-height: 1; color: rgb(255 255 255 / 0.55); white-space: nowrap; }
+.pr-none { font-size: 11px; font-weight: 700; color: rgb(255 255 255 / 0.3); }
+
+/* A card with its own picture (ward, minion, raptors): a small game icon, so it is blown up and blurred well past the splash. */
+.gs-card.has-art::before { background: var(--art) 50% 35% / cover no-repeat; opacity: 0.3; filter: blur(2.5px) saturate(1.1); transform: scale(1.06); }
+
+/* Win chances of the game analysis: one bar per minute, green above 50 %, red below, what weighed beside it. */
+.wc { display: grid; grid-template-columns: minmax(0, 1fr) 260px; grid-template-rows: auto auto; column-gap: 24px; }
+.wc-plot { position: relative; display: flex; align-items: flex-end; gap: 3px; height: 220px; padding-top: 18px; }
+.wc-mid { position: absolute; left: 0; right: 0; bottom: 50%; border-top: 1px dashed rgb(255 255 255 / 0.18); pointer-events: none; }
+.wc-mid i { position: absolute; right: 0; top: -16px; font-size: 10px; font-style: normal; font-weight: 700; color: rgb(255 255 255 / 0.35); }
+.wc-bar { flex: 1 1 0; min-width: 0; height: 100%; display: flex; align-items: flex-end; cursor: pointer; padding: 0; }
+.wc-bar > span { position: relative; display: block; width: 100%; border-radius: 3px 3px 1px 1px; --c: var(--color-accent-hi); background: linear-gradient(180deg, color-mix(in oklab, var(--c) 42%, transparent), color-mix(in oklab, var(--c) 10%, transparent)); box-shadow: inset 0 2px 0 var(--c); opacity: 0.75; transition: opacity 0.12s; }
+.wc-bar.is-down > span { --c: #ef6b6b; }
+.wc-bar.is-on > span, .wc-bar:hover > span { opacity: 1; }
+.wc-bar em { position: absolute; bottom: calc(100% + 3px); left: 50%; transform: translateX(-50%); font-size: 10.5px; font-weight: 800; font-style: normal; white-space: nowrap; color: var(--c); }
+.wc-axis { grid-column: 1; display: flex; gap: 3px; margin-top: 6px; }
+.wc-axis span { flex: 1 1 0; min-width: 0; font-size: 10px; font-weight: 600; color: rgb(255 255 255 / 0.4); white-space: nowrap; overflow: visible; }
+.wc-why { grid-column: 2; grid-row: 1 / span 2; align-self: start; }
+.wc-now { font-size: 12.5px; color: var(--color-mute); }
+.wc-now b { display: block; font-size: 30px; font-weight: 800; line-height: 1.1; }
+.wc .is-up { color: var(--color-accent-hi); }
+.wc .is-down { color: #ef6b6b; }
+.wc-why ul { margin-top: 12px; display: grid; gap: 7px; }
+.wc-why li { display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 600; }
+.wc-why li::before { content: ""; width: 8px; height: 8px; flex: none; border-radius: 99px; background: var(--d); }
+.wc-why li > span { flex: 1; color: rgb(255 255 255 / 0.78); }
+.wc-why li > b { font-weight: 800; color: rgb(255 255 255 / 0.4); }
+.wc-why .is-gold { --d: #f0cf6c; } .wc-why .is-momentum { --d: #ef6b6b; } .wc-why .is-towers { --d: #6fc3e8; }
+.wc-why .is-dragons { --d: #f29b5c; } .wc-why .is-baron { --d: #b48cf2; } .wc-why .is-comp { --d: #b5d6a7; }
+@media (max-width: 760px) { .wc { grid-template-columns: 1fr; } .wc-why { grid-column: 1; grid-row: auto; margin-top: 16px; } }
+.item-link { display: inline-flex; transition: transform 0.1s, box-shadow 0.1s; }
+.item-link:hover { transform: translateY(-1px); box-shadow: 0 0 0 1.5px rgb(255 255 255 / 0.55); }
+/* The crest sits on the middle of the capitals and figures beside it (their box has room for descenders below). */
+.rank-box > span[aria-hidden] { transform: translateY(-1.5px); }
+
+/* Champion performance: one line per champion, no columns, each number labelled. The first champion's splash art is
+   faded behind its numbers; the others have a round portrait ringed green (more wins) or red (more losses). */
+.cp-ln { margin-top: 12px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.cp-ln-row { position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: center; gap: 12px; padding: 9px 8px; border-radius: 14px; font-variant-numeric: tabular-nums; white-space: nowrap; transition: background 0.2s; }
+.cp-ln-row:hover { background: rgb(255 255 255 / 0.04); }
+.cp-ln-face { flex: none; width: 38px; height: 38px; border-radius: 99px; background: var(--art) 50% 13% / 130% auto no-repeat, #0d1210; transition: transform 0.25s; }
+.cp-ln-face.is-win { box-shadow: 0 0 0 2px rgb(95 200 140 / 0.8), 0 0 14px -2px rgb(95 200 140 / 0.45); }
+.cp-ln-face.is-loss { box-shadow: 0 0 0 2px rgb(230 110 110 / 0.75), 0 0 14px -2px rgb(230 110 110 / 0.4); }
+.cp-ln-row:hover .cp-ln-face { transform: scale(1.07); }
+.cp-ln-txt { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.cp-ln-l1, .cp-ln-l2 { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; min-width: 0; }
+.cp-ln .cp-name { overflow: hidden; text-overflow: ellipsis; font-size: 14px; font-weight: 800; color: #fff; }
+.cp-ln-l1 > b { flex: none; font-size: 15px; font-weight: 800; }
+.cp-ln-l2 { font-size: 11px; font-weight: 600; color: rgb(255 255 255 / 0.6); }
+.cp-ln-l2 > span { overflow: hidden; text-overflow: ellipsis; }
+.cp-ln-l2 b { font-size: 12px; font-weight: 800; }
+.cp-ln b.cp-w { color: #fff; } .cp-ln b.is-good { color: #8fb2ff; } .cp-ln b.is-great { color: #f0cf6c; }
+.cp-ln-avg { margin-left: 4px; color: rgb(255 255 255 / 0.5); } .cp-ln-avg i { font-style: normal; color: #ef8a8a; }
+.cp-ln-lp { flex: none; color: rgb(255 255 255 / 0.5); } .cp-ln-lp.is-up { color: var(--color-accent-hi); } .cp-ln-lp.is-down { color: #ef7070; }
+.cp-ln-l3 { font-size: 10.5px; font-weight: 600; color: rgb(255 255 255 / 0.42); }
+/* The first champion: its splash behind, faded towards the numbers. */
+.cp-ln .is-first .cp-ln-row { min-height: 104px; align-items: flex-end; padding: 14px 14px 12px; margin-bottom: 6px; border-radius: 18px; background: #0b100e; box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.1), inset 0 0 0 1px rgb(255 255 255 / 0.07); }
+.cp-ln .is-first .cp-ln-row::before { content: ""; position: absolute; inset: 0; z-index: -2; background: var(--art) 60% 20% / cover no-repeat; opacity: 0.55; transition: transform 0.6s cubic-bezier(.2,.7,.2,1), opacity 0.3s; }
+.cp-ln .is-first .cp-ln-row::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, rgb(11 16 14 / 0.92) 8%, rgb(11 16 14 / 0.45) 60%, rgb(11 16 14 / 0.2)), linear-gradient(90deg, rgb(11 16 14 / 0.5), transparent 70%); }
+.cp-ln .is-first .cp-ln-row:hover::before { transform: scale(1.04); opacity: 0.7; }
+.cp-ln .is-first .cp-ln-txt { gap: 3px; text-shadow: 0 1px 8px rgb(0 0 0 / 0.85); }
+.cp-ln .is-first .cp-name { font-size: 19px; }
+.cp-ln .is-first .cp-ln-l1 > b { font-size: 20px; }
+.cp-ln .is-first .cp-ln-l2 { font-size: 12px; color: rgb(255 255 255 / 0.72); }
+.cp-ln .is-first .cp-ln-l2 b { font-size: 13px; }
+.cp-ln .is-first .cp-ln-l3 { color: rgb(255 255 255 / 0.55); }

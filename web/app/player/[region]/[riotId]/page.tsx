@@ -5,6 +5,7 @@ import { Suspense, cache } from "react";
 import { Header } from "@/components/Header";
 import { Icon } from "@/components/Icon";
 import { LpChart, type LpChartDay, type LpChartPoint } from "@/components/LpChart";
+import { PlayerRank } from "@/components/PlayerRank";
 import { ButtonLink, StatePanel } from "@/components/StatePanel";
 import { championById, championByKey, ddVersion, rune, spell } from "@/lib/dd";
 import { itemInfo, itemText } from "@/lib/items";
@@ -186,14 +187,11 @@ function RankCard({ title, r, L, also, extra, bare }: { title: string; r?: Rank;
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={r ? `/dd/rank/${r.tier.toLowerCase()}.webp` : "/dd/rank/unranked.svg"} alt="" className={r ? `${bare ? "rank-glow" : ""} shrink-0 drop-shadow-[0_4px_10px_rgb(0_0_0/0.6)]` : "h-9 w-auto opacity-40"} style={r ? { height: 64, width: "auto" } : undefined} />
         {r && bare ? (<>
-          {/* Rank on the left, win rate pushed to the right edge: two lines each, on the same baselines. */}
+          {/* The rank on its own line (never wrapped or overlapped), then the LP, then the win rate and record. */}
           <div className="min-w-0 flex-1">
-            <p className="cap text-[18px] font-extrabold leading-tight tracking-normal" style={{ color: TIER[r.tier] }}>{t.tier(r.tier)}{APEX.has(r.tier) ? "" : ` ${r.rank}`}</p>
+            <p className={`cap whitespace-nowrap ${(t.tier(r.tier) + (APEX.has(r.tier) ? "" : ` ${r.rank}`)).length > 10 ? "text-[16px]" : "text-[18px]"} font-extrabold leading-tight tracking-normal`} style={{ color: TIER[r.tier] }}>{t.tier(r.tier)}{APEX.has(r.tier) ? "" : ` ${r.rank}`}</p>
             <p className="mt-0.5 text-[13px] font-bold tabular-nums text-ink">{f.n(r.leaguePoints)} {t.lp}</p>
-          </div>
-          <div className="shrink-0 text-right">
-            <p className={`text-[18px] font-extrabold leading-tight tabular-nums ${wrTone(wr)}`}>{f.pct(wr / 100, 0)}</p>
-            <p className="mt-0.5 text-[13px] tabular-nums text-mute">{r.wins}{t.w} - {r.losses}{t.l}</p>
+            <p className="mt-1 whitespace-nowrap text-[12.5px] tabular-nums text-mute"><b className={`text-[14px] font-extrabold ${wrTone(wr)}`}>{f.pct(wr / 100, 0)}</b> · {r.wins}{t.w} - {r.losses}{t.l}</p>
           </div>
         </>) : r ? (
           <div className="text-right">
@@ -222,6 +220,14 @@ function RankCard({ title, r, L, also, extra, bare }: { title: string; r?: Rank;
 // One background job per player fetches the solo games we do not have yet, slowly enough for a development key
 // (100 calls per two minutes, shared with the page itself). shortcut: an in-process timer; in production, a queue.
 const filling = ((globalThis as { __tbFill?: Map<string, number> }).__tbFill ??= new Map<string, number>());
+// Every player's job shares one pace: one background call every 3 s in all, however many profiles were opened, so the
+// pages always keep most of the key's quota (several jobs side by side used to starve them).
+const pace = ((globalThis as { __tbPace?: { next: number } }).__tbPace ??= { next: 0 });
+const turn = async () => {
+  const at = Math.max(Date.now(), pace.next);
+  pace.next = at + 3_000;
+  if (at > Date.now()) await new Promise((x) => setTimeout(x, at - Date.now()));
+};
 function backfill(cluster: string, puuid: string, missing: string[]) {
   if (!missing.length || filling.has(puuid)) return;
   filling.set(puuid, missing.length);
@@ -231,6 +237,7 @@ function backfill(cluster: string, puuid: string, missing: string[]) {
     for (const id of missing) {
       // A busy answer is retried after the pause Riot asks for, so no hole is left in the run of games.
       for (let attempt = 0; attempt < 5; attempt++) {
+        await turn();
         const r = await getMatchRaw(cluster, id, puuid);
         if (r.status === 401 || r.status === 403) { filling.delete(puuid); return; }
         if (r.status === 200 || r.status === 404) {
@@ -239,11 +246,11 @@ function backfill(cluster: string, puuid: string, missing: string[]) {
           fresh++;
           break;
         }
-        await new Promise((x) => setTimeout(x, (Math.min(120, r.retryAfter) + 1) * 1000));
+        // Riot is busy: every job waits the pause it asks for, not only this one.
+        pace.next = Math.max(pace.next, Date.now() + (Math.min(120, r.retryAfter) + 1) * 1000);
       }
       filling.set(puuid, (filling.get(puuid) ?? 1) - 1);
       if (fresh % 10 === 0) writeSolo(puuid, { ...readSolo(puuid), ...known });
-      await new Promise((x) => setTimeout(x, 3_000));
     }
     writeSolo(puuid, { ...readSolo(puuid), ...known });
     filling.delete(puuid);
@@ -684,39 +691,62 @@ async function BannerArt({ cluster, puuid, queue, pick }: { cluster: string; puu
 /** Strings of the owner's banner and note (kept apart from T: the profile's own strings). */
 const TA = dict({ customize: "Customize" }, { fr: { customize: "Personnaliser" } });
 
-async function Champions({ cluster, puuid, queue, L, ranks }: { cluster: string; puuid: string; queue?: number; L: L; ranks?: Promise<Map<number, { rank: number; total: number; games: number }>> }) {
+type ChampRow = { championId: number; games: number; wins: number; k: number; d: number; a: number; lp: number | null; deltas?: number[] };
+/**
+ * Champion stats under the rank: one glass card per champion, its splash fading out to the right. With every queue or
+ * the solo queue (and a solo rank), the ranked solo games of the season we have read, with the LP each champion won or
+ * lost; with Flex or ARAM, the recent games of that queue (no LP there).
+ */
+async function Champions({ cluster, puuid, queue, L, ranks, solo, snaps }: { cluster: string; puuid: string; queue?: number; L: L; ranks?: Promise<Map<number, { rank: number; total: number; games: number }>>; solo?: Rank | null; snaps?: Snap[] | null }) {
   const { t, f, d } = L;
-  let lines;
-  try { ({ lines } = await loadLines(cluster, puuid, queue)); } catch { return null; }
-  const { champs } = summarize(lines);
-  if (!champs.length) return null;
-  const rk = (await ranks?.catch(() => undefined)) ?? new Map<number, { rank: number; total: number; games: number }>();
+  const fr = L.lang === "fr";
+  let rows: ChampRow[] = [];
+  if (solo && snaps && (queue == null || queue === 420)) {
+    let games: SoloGame[];
+    try { ({ games } = await loadSolo(cluster, puuid)); } catch { return null; }
+    const lp = new Map(lpSeries(games, snaps, ladder(solo.tier, solo.rank, solo.leaguePoints)).points.map((p) => [p.id, p.d]));
+    const by = new Map<number, ChampRow>();
+    for (const g of games) {
+      if (g.remake || g.gone || !g.championId) continue;
+      const r = by.get(g.championId) ?? { championId: g.championId, games: 0, wins: 0, k: 0, d: 0, a: 0, lp: 0 };
+      r.games++; r.wins += g.win ? 1 : 0; r.k += g.k ?? 0; r.d += g.d ?? 0; r.a += g.a ?? 0; r.lp = (r.lp ?? 0) + (lp.get(g.id) ?? 0); (r.deltas ??= []).push(lp.get(g.id) ?? 0);
+      by.set(g.championId, r);
+    }
+    rows = [...by.values()].sort((x, y) => y.games - x.games);
+  } else {
+    let lines;
+    try { ({ lines } = await loadLines(cluster, puuid, queue)); } catch { return null; }
+    rows = summarize(lines).champs.map((c) => ({ championId: c.championId, games: c.games, wins: c.wins, k: c.k, d: c.d, a: c.a, lp: null }));
+  }
+  if (!rows.length) return null;
+  const avg = (n: number, g: number) => d(n / Math.max(1, g));
+  const games = (n: number) => `${n} ${fr ? (n > 1 ? "parties" : "partie") : n > 1 ? "games" : "game"}`;
+  const kdaTone = (r: number) => (r >= 4 ? "is-great" : r >= 3 ? "is-good" : "");
+  const lpTone = (lp: number) => (lp > 0 ? "is-up" : lp < 0 ? "is-down" : "");
+  const top = rows.slice(0, 7).flatMap((c) => { const ch = championByKey(c.championId); return ch ? [{ ...c, ch, wr: pct(c.wins, c.games), ratio: kda(c) }] : []; });
   return (
     <section className={`${PANEL} p-4`}>
       <h2 className={HEAD}>{t.champPerf}</h2>
-      <ul className="mt-1.5 space-y-0.5">
-        {champs.slice(0, 7).map((c) => {
-          const ch = championByKey(c.championId), wr = pct(c.wins, c.games);
-          return ch && (
-            <li key={c.championId}>
-              <Link href={`/build/${ch.id}`} className="-mx-2 flex items-center gap-2.5 rounded-md px-2 py-1 hover:bg-white/[0.05]">
-                <Icon kind="champion" id={ch.id} alt="" size={26} className="rounded" />
-                <span className="min-w-0 flex-1">
-                  <span className="flex items-baseline gap-1.5 text-[12px] leading-tight">
-                    <span className="truncate font-bold">{ch.name}</span>
-                    <span className="shrink-0 tabular-nums text-mute">{d(kda(c))} KDA</span>
-                    <span className="ml-auto shrink-0 tabular-nums text-mute">{c.wins}{t.w} {c.games - c.wins}{t.l}</span>
-                  </span>
-                  {/* Win rate as a split bar: the wins in blue, the losses in red. */}
-                  <span className="wr-bar" aria-hidden><span style={{ width: `${wr}%` }} /></span>
+
+      {/* One line per champion, no columns: each number says what it is. The most played champion has its splash art,
+          faded behind the numbers; the others a round portrait, ringed green when they win more than they lose. */}
+      <ol className="cp-ln">
+        {top.map((c, i) => (
+          <li key={c.championId} className={i === 0 ? "is-first" : ""}>
+            <Link href={`/build/${c.ch.id}`} className="cp-ln-row" style={i === 0 ? ({ "--art": `url(/dd/splash/${c.ch.id}.webp)` } as React.CSSProperties) : undefined}>
+              {i > 0 && <span className={`cp-ln-face ${c.wr >= 50 ? "is-win" : "is-loss"}`} style={{ "--art": `url(/dd/loading/${c.ch.id}.webp)` } as React.CSSProperties} />}
+              <span className="cp-ln-txt">
+                <span className="cp-ln-l1"><span className="cp-name">{c.ch.name}</span><b className={wrTone(c.wr)}>{f.pct(c.wr / 100, 0)}</b></span>
+                <span className="cp-ln-l2">
+                  <span><b className={kdaTone(c.ratio) || "cp-w"}>{d(c.ratio)}</b> KDA <span className="cp-ln-avg">{avg(c.k, c.games)} / <i>{avg(c.d, c.games)}</i> / {avg(c.a, c.games)}</span></span>
+                  {c.lp != null && <b className={`cp-ln-lp ${lpTone(c.lp)}`}>{c.lp > 0 ? "+" : ""}{f.n(Math.round(c.lp))} {t.lp}</b>}
                 </span>
-                {rk.get(c.championId) && <span title={t.champRankHelp(rk.get(c.championId)!.total)} className="champ-rank">#{f.n(rk.get(c.championId)!.rank)}</span>}
-                <span className={`w-9 text-right text-[13px] font-extrabold tabular-nums ${wrTone(wr)}`}>{f.pct(wr / 100, 0)}</span>
-              </Link>
-            </li>
-          );
-        })}
-      </ul>
+                <span className="cp-ln-l3">{games(c.games)} · {c.wins}{t.w} {c.games - c.wins}{t.l}</span>
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ol>
     </section>
   );
 }
@@ -745,6 +775,7 @@ const OBJ = ["tower", "dragon", "baron", "horde", "riftHerald"];
 function Detail({ l, region, puuid, L }: { l: Line; region: string; puuid: string; L: L }) {
   const { t, d } = L;
   const top = Math.max(1, ...l.teams.flat().map((p) => p.totalDamageDealtToChampions));
+  const everyone = l.teams.flat().map((p) => p.puuid).filter(Boolean);
   return (
     <div className="space-y-3 overflow-x-auto rounded-b-[36px] bg-black/25 p-3 ring-1 ring-white/[0.07]">
       {l.teams.map((team, side) => {
@@ -770,7 +801,7 @@ function Detail({ l, region, puuid, L }: { l: Line; region: string; puuid: strin
               <span className="text-mute">{team[0]?.teamId === 100 ? t.blue : t.red} · {kills} {t.kills}{OBJ.map((k) => { const n = l.objectives[side][k] ?? 0; return ` · ${n} ${t.obj[k][n === 1 ? 0 : 1]}`; }).join("")}</span>
             </caption>
             {/* Fixed widths, so the two teams' columns line up. */}
-            <colgroup><col className="w-11" /><col /><col className="w-[180px]" /><col className="w-[84px]" /><col className="w-[84px]" /><col className="w-[120px]" /><col className="w-12" /></colgroup>
+            <colgroup><col className="w-11" /><col /><col className="w-[178px]" /><col className="w-[78px]" /><col className="w-[80px]" /><col className="w-[104px]" /><col className="w-11" /></colgroup>
             <thead className="sr-only"><tr>{t.cols.map((c) => <th key={c}>{c}</th>)}</tr></thead>
             <tbody>
               {team.map((p, i) => {
@@ -781,7 +812,7 @@ function Detail({ l, region, puuid, L }: { l: Line; region: string; puuid: strin
                   <tr key={i}>
                     <td className={`${cell} rounded-l pl-2`}>{!l.remake && <Tag p={p} L={L} compact />}</td>
                     <td className={`${cell} pl-1`}>
-                      <span className="flex items-center gap-2.5">
+                      <span className="flex items-center gap-2">
                         {/* The champion with its level and role, then its spells and runes, then the player. */}
                         <span className="relative shrink-0">
                           {ch ? <span className="pt" style={{ width: 34, height: 34 }}><Icon link kind="champion" id={ch.id} alt={ch.name} size={34} /></span> : <span className="block size-[34px]" />}
@@ -793,13 +824,17 @@ function Detail({ l, region, puuid, L }: { l: Line; region: string; puuid: strin
                           )}
                           <span className="absolute -bottom-1 -right-1 z-10 rounded bg-black/85 px-[3px] text-[9px] font-bold leading-[13px] ring-1 ring-white/10">{p.champLevel}</span>
                         </span>
-                        <span className="max-sm:hidden"><Loadout p={p} size={16} L={L} /></span>
-                        {who && !mine
-                          ? <Link href={`/player/${region}/${riotIdSlug(p.riotIdGameName!, p.riotIdTagline!)}`} className="max-w-[8.5rem] truncate font-bold text-ink hover:text-label hover:underline">{p.riotIdGameName}</Link>
-                          : <span className={`max-w-[8.5rem] truncate font-bold ${mine ? "text-accent" : "text-mute"}`}>{p.riotIdGameName || t.hidden}</span>}
+                        <span className="max-sm:hidden"><Loadout p={p} size={18} L={L} /></span>
+                        {/* The name in a fixed width, so every rank sits in the same column. */}
+                        <span className="w-[7.75rem] min-w-0 shrink-0 truncate">
+                          {who && !mine
+                            ? <Link href={`/player/${region}/${riotIdSlug(p.riotIdGameName!, p.riotIdTagline!)}`} className="font-bold text-ink hover:text-label hover:underline">{p.riotIdGameName}</Link>
+                            : <span className={`font-bold ${mine ? "text-accent" : "text-mute"}`}>{p.riotIdGameName || t.hidden}</span>}
+                        </span>
+                        {p.puuid && !l.remake && <PlayerRank game={l.id} region={region} puuid={p.puuid} puuids={everyone} lang={L.lang} />}
                       </span>
                     </td>
-                    <td className={cell}><Items me={p} size={20} lang={L.lang} line /></td>
+                    <td className={cell}><Items me={p} size={21} lang={L.lang} line /></td>
                     <td className={`${cell} text-center leading-tight`}>
                       <p className="text-[13px] font-bold">{p.kills}<span className="font-normal text-mute/60"> / </span><span className="text-enemy">{p.deaths}</span><span className="font-normal text-mute/60"> / </span>{p.assists}</p>
                       <p className={`text-[10.5px] font-semibold ${p.deaths ? "text-mute" : "text-ink"}`}>{p.deaths ? `${d(kda({ k: p.kills, d: p.deaths, a: p.assists }))} KDA` : t.perfect}</p>
@@ -841,7 +876,10 @@ function Items({ me, size = 20, lang, line = false }: { me: MatchPlayer; size?: 
   const box = (id: number, i: number, round = false) => {
     const it = id ? itemText(id, lang) : undefined;
     return it
-      ? <Icon key={i} kind="item" id={id} alt={it.name} size={size} className={round ? "rounded-full" : "rounded"} />
+      // In the 10-player table each item opens its page (the row above sits in a <summary>, where a click opens the game).
+      ? line
+        ? <Link key={i} href={`/item/${id}`} className={`item-link ${round ? "rounded-full" : "rounded"}`}><Icon kind="item" id={id} alt={it.name} size={size} className={round ? "rounded-full" : "rounded"} /></Link>
+        : <Icon key={i} kind="item" id={id} alt={it.name} size={size} className={round ? "rounded-full" : "rounded"} />
       : <span key={i} aria-hidden style={{ width: size, height: size }} className={`bg-black/30 ring-1 ring-inset ring-white/[0.06] ${round ? "rounded-full" : "rounded"}`} />;
   };
   return (
@@ -1360,7 +1398,7 @@ export default async function PlayerPage({ params, searchParams }: Props) {
         </Suspense>
       ) : (<>
       {/* Rank and LP history in one panel: they tell the same story. */}
-      <section className={`${PANEL} grid lg:grid-cols-[296px_minmax(0,1fr)] xl:grid-cols-[296px_minmax(0,1fr)_440px]`}>
+      <section className={`${PANEL} grid lg:grid-cols-[284px_minmax(0,1fr)_minmax(0,360px)] xl:grid-cols-[296px_minmax(0,1fr)_440px]`}>
         <div className="flex flex-col border-white/[0.07] max-lg:border-b lg:border-r">
           <RankCard bare title={t.solo} r={solo} L={L}
             extra={solo && (
@@ -1381,7 +1419,7 @@ export default async function PlayerPage({ params, searchParams }: Props) {
           )}
         </div>
         {/* The last 20 games (follow the queue filter), beside the curve. */}
-        <div className="flex min-w-0 flex-col border-white/[0.07] max-xl:border-t lg:max-xl:col-span-2 xl:border-l">
+        <div className="flex min-w-0 flex-col border-white/[0.07] max-lg:border-t lg:border-l">
           <Suspense key={`t-${tab[0]}`} fallback={<div className="skel m-4 h-32 rounded-lg" />}>
             <History part="top" cluster={reg.cluster} puuid={account.puuid} queue={queue} region={region} L={L} />
           </Suspense>
@@ -1398,7 +1436,7 @@ export default async function PlayerPage({ params, searchParams }: Props) {
             ))}
           </nav>
           <Suspense key={tab[0]} fallback={<div className="skel h-64 rounded-lg" />}>
-            <Champions cluster={reg.cluster} puuid={account.puuid} queue={queue} L={L} ranks={champRanksP} />
+            <Champions cluster={reg.cluster} puuid={account.puuid} queue={queue} L={L} ranks={champRanksP} solo={solo} snaps={snaps} />
           </Suspense>
           {solo && (
             <Suspense fallback={<div className="skel h-96 rounded-lg" />}>

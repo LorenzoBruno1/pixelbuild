@@ -4,7 +4,7 @@ export const TIER_MARK: Record<string, string> = {
   diamond: "#86b1ff", master: "#cf8bff", grandmaster: "#ff7a7a", challenger: "#ffe08a", unranked: "#7d858c",
 };
 /**
- * Our small mark for a ranked tier, used wherever a rank is named in small (the big emblem stays Riot's art):
+ * The small mark for a ranked tier (Riot's mini crest; our own drawing for an unranked player), used wherever a rank is named in small (the big emblem stays Riot's art):
  * an orb between two wings that rise to a point, a fang under each, in the tier's colour. Drawn in a 20×16 box; `TierShape` is the bare
  * drawing, for use inside another SVG.
  */
@@ -20,6 +20,18 @@ export function TierShape({ tier }: { tier: string }) {
   );
 }
 
+// Riot's mini crests (public/rank-mini, the same ones the LP curve draws) come in different boxes: each is shown at its own
+// box size times one scale, so they all read the same size.
+const MINI_BOX: Record<string, [number, number]> = { iron: [17, 12], bronze: [18, 12], silver: [18, 12], gold: [17, 13], platinum: [20, 20], emerald: [20, 20], diamond: [20, 20], master: [17, 15], grandmaster: [17, 15], challenger: [17, 15] };
+
 export function TierMark({ tier, size = 16, className, style }: { tier: string; size?: number; className?: string; style?: React.CSSProperties }) {
-  return <svg aria-hidden viewBox="0 0 20 16" width={size * 1.25} height={size} className={className} style={{ flex: "none", ...style }}><TierShape tier={tier} /></svg>;
+  const t = tier.toLowerCase();
+  if (!MINI_BOX[t]) return <svg aria-hidden viewBox="0 0 20 16" width={size * 1.25} height={size} className={className} style={{ flex: "none", ...style }}><TierShape tier={tier} /></svg>;
+  const [w, h] = MINI_BOX[t], k = (size * 1.15) / 13;
+  return (
+    <span aria-hidden className={className} style={{ display: "inline-grid", placeItems: "center", flex: "none", width: size * 1.35, height: size * 1.15, verticalAlign: "middle", ...style }}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={`/rank-mini/${t}.svg`} alt="" width={w * k} height={h * k} style={{ width: w * k, height: h * k, maxWidth: "none" }} />
+    </span>
+  );
 }

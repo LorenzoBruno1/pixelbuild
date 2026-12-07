@@ -102,6 +102,8 @@ Seuls les fichiers résumés vont dans le dépôt (quelques Ko à quelques Mo, d
   - Chaque fichier : `{ patch, games, minGames, rows: [{ id, role, g, wr, pr, score, counters, rank, tier }], picks }`.
 - **Comment** : `web/scripts/tierlist.mjs` sait déjà calculer ce fichier à partir de `web/data/builds/*.json`. Il faut des builds calculés par rang (`analyze.py` sur les parties d'un seul rang), puis le lancer une fois par rang.
 - **Tant que c'est vide** : l'accueil n'affiche que la tier list Master+ et ne propose pas de choix de rang.
+- **Livré (Lorenzo, 7 décembre)** : les 8 fichiers sont dans `web/data/tierlist/`, au format exact de `tierlist.json`, patch 16.23. Fer à Diamant : environ 10 400 parties par rang et 210 à 218 lignes champion-rôle chacun. `MASTER.json` est une copie de `tierlist.json`. `minGames` vaut 100, comme le Master+. Pour les recalculer quand la collecte avance : `python3 tierlist_ranks.py` (environ 1 minute).
+  - Seuls ces champs sont calculés par rang : parties, victoires, taux de pick et contres. Les builds par rang (section 5) demandent les timelines des parties, que la collecte par rang ne télécharge pas.
 
 ### 2. Chemins de jungle
 

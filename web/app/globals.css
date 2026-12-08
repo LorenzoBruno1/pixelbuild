@@ -1955,11 +1955,11 @@ summary:hover .row-open { color: var(--color-ink); background: rgb(255 255 255 /
 .ip-start::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #10140f; }
 .ip-sets .ip-combos { grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
 /* Profile rows: the score pill, kept long but tight: number and place on the left, a big ring hugging the right end. */
-.sr { width: 92px; height: 46px; gap: 0; padding: 0 3px 0 8px; }
+.sr { width: 84px; height: 42px; gap: 0; padding: 0 3px 0 7px; }
 .sr .sr-text { text-align: center; }
-.sr .sr-ring { width: 40px; height: 40px; }
-.sr .sr-num { font-size: 20px; line-height: 1.05; }
-.sr .sg-tag { margin-top: 1px; font-size: 11px; color: #fff; }
+.sr .sr-ring { width: 36px; height: 36px; }
+.sr .sr-num { font-size: 16.5px; line-height: 1.05; }
+.sr .sg-tag { margin-top: 1px; font-size: 9.5px; color: #fff; }
 /* Item page, support quest: the path as four steps on one line (the current one lit), then the five free upgrades as
    cards, each in its own colour (--k) with a one-line effect and the champions it suits. */
 .ip-start.is-quest { background: #c49cff; box-shadow: 0 0 14px -4px #c49cff; }

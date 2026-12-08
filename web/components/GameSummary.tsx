@@ -1,5 +1,6 @@
 import { Icon } from "@/components/Icon";
-import { RankCompare } from "@/components/RankCompare";
+import { StatCards, type CardIn, type Unit } from "@/components/StatCards";
+import { championByKey } from "@/lib/dd";
 import { rune } from "@/lib/dd";
 import type { Badge } from "@/lib/coach";
 import type { Lang } from "@/lib/i18n";
@@ -14,55 +15,18 @@ import EMERALD from "@/data/benchmarks/EMERALD.json";
 import DIAMOND from "@/data/benchmarks/DIAMOND.json";
 
 const WIN = "#86b9e8", LOSS = "#e8877c";
-type Stat = { label: string; value: string; pct: number };
-type Gauge = { title: string; score: number; stats: Stat[]; art?: string };
-
-/** Where a value stands among the other players of the game, 0 to 100 (higher is better unless `low`). */
-function standing(v: number, all: number[], low = false) {
-  const others = all.length - 1;
-  if (others <= 0) return 50;
-  const below = all.filter((x) => (low ? x > v : x < v)).length, same = all.filter((x) => x === v).length - 1;
-  return Math.round(((below + same / 2) / others) * 100);
-}
-
 /** Per-rank benchmarks (scripts/benchmarks.py): for each position, the 5th to 95th percentiles of each stat. */
 type Bench = { rank: string; games: number; steps: number[]; roles: Record<string, Record<string, number[] | number>> };
 const BENCH: Record<string, Bench> = { IRON, BRONZE, SILVER, GOLD, PLATINUM, EMERALD, DIAMOND } as Record<string, Bench>;
 const BENCH_ROLES = ["TOP", "JUNGLE", "MIDDLE", "BOTTOM", "UTILITY"];
-/** Where a value stands among the players of a rank, 0 to 100, from that rank's percentiles (5, 10 … 95). */
-function rankStanding(v: number, qs: number[], low = false) {
-  let p: number;
-  if (v <= qs[0]) p = qs[0] > 0 ? (v / qs[0]) * 5 : 5;
-  else if (v >= qs[qs.length - 1]) p = 97;
-  else {
-    const i = qs.findIndex((q) => q > v);
-    const a = qs[i - 1], b = qs[i];
-    p = 5 * i + (b > a ? ((v - a) / (b - a)) * 5 : 0);
-  }
-  p = Math.max(0, Math.min(100, p));
-  return Math.round(low ? 100 - p : p);
-}
-const verdictOf = (s: number, fr: boolean) =>
-  s >= 85 ? (fr ? "Exceptionnel" : "Outstanding") : s >= 65 ? (fr ? "Très bon" : "Great") : s >= 45 ? (fr ? "Correct" : "Fair") : (fr ? "À améliorer" : "To improve");
-const toneOf = (s: number) => (s >= 85 ? "is-top" : s >= 65 ? "is-good" : s >= 45 ? "is-mid" : "is-low");
-
-/** The score as a 270° arc, filled to the score, with the number in the middle. */
-function Arc({ score }: { score: number }) {
-  const r = 52, c = 2 * Math.PI * r, len = c * 0.75;
-  return (
-    <svg viewBox="0 0 128 128" className="gs-arc" aria-hidden>
-      <circle cx="64" cy="64" r={r} className="gs-arc-bg" strokeDasharray={`${len} ${c}`} transform="rotate(135 64 64)" />
-      <circle cx="64" cy="64" r={r} className="gs-arc-fg" strokeDasharray={`${(len * score) / 100} ${c}`} transform="rotate(135 64 64)" />
-    </svg>
-  );
-}
-
 /**
  * The top of a game's analysis: the result with a large KDA and the game's badges, then three scored cards
  * (combat, vision, economy) measured against the other nine players, and what the rune page brought in.
  * The rank selector compares with the average player of a rank once those averages exist (README, data needs).
  */
-export function GameSummary({ me, all, minutes, lang, badges, champ, champName, title, queue, when, splash, children }: {
+export function GameSummary({ me, all, minutes, lang, badges, champ, champName, title, queue, when, splash, rank, children }: {
+  /** The player's solo rank (tier), what the cards compare with first. */
+  rank?: string | null;
   me: MatchPlayer; all: MatchPlayer[]; minutes: number; lang: Lang; badges: Badge[]; champ?: string; champName?: string; title?: React.ReactNode; queue: string; when: string; splash?: string;
   /** The coach's sentence, under the header. */
   children?: React.ReactNode;
@@ -80,11 +44,11 @@ export function GameSummary({ me, all, minutes, lang, badges, champ, champName, 
   const heal = (p: MatchPlayer) => (p.totalHealsOnTeammates ?? 0) + (p.totalDamageShieldedOnTeammates ?? 0);
   // Each stat: its label, its value as shown, how to read it on any player, its key in the rank benchmarks (those
   // are per minute except kill participation) and whether lower is better.
-  type Def = { label: string; value: string; f: (p: MatchPlayer) => number; key: string; perMin: boolean; low?: boolean };
+  type Def = { label: string; value: string; f: (p: MatchPlayer) => number; key: string; perMin: boolean; low?: boolean; unit?: Unit; shownPerMin?: boolean };
   const defs: { title: string; stats: Def[] }[] = [
     { title: t("Combat", "Combat"), stats: [
       { label: t("Damage to champions", "Dégâts aux champions"), value: nf.format(me.totalDamageDealtToChampions), f: (p) => p.totalDamageDealtToChampions, key: "dmg", perMin: true },
-      { label: t("Kill participation", "Participation aux kills"), value: `${Math.round(((me.kills + me.assists) / teamKills) * 100)} %`, f: kp, key: "kp", perMin: false },
+      { label: t("Kill participation", "Participation aux kills"), value: `${Math.round(((me.kills + me.assists) / teamKills) * 100)} %`, f: kp, key: "kp", perMin: false, unit: "pct" },
       { label: t("Deaths", "Morts"), value: String(me.deaths), f: (p) => p.deaths, key: "deaths", perMin: true, low: true },
     ] },
     { title: t("Vision", "Vision"), stats: [
@@ -94,32 +58,41 @@ export function GameSummary({ me, all, minutes, lang, badges, champ, champName, 
     ] },
     support ? { title: t("Utility", "Utilité"), stats: [
       { label: t("Healing and shields on allies", "Soins et boucliers alliés"), value: nf.format(heal(me)), f: heal, key: "heal", perMin: true },
-      { label: t("Crowd control", "Contrôles"), value: `${Math.round(me.timeCCingOthers ?? 0)} s`, f: (p) => p.timeCCingOthers ?? 0, key: "cc", perMin: true },
-      { label: t("Gold per minute", "Or par minute"), value: String(Math.round(per(me.goldEarned))), f: (p) => p.goldEarned, key: "gold", perMin: true },
+      { label: t("Crowd control", "Contrôles"), value: `${Math.round(me.timeCCingOthers ?? 0)} s`, f: (p) => p.timeCCingOthers ?? 0, key: "cc", perMin: true, unit: "sec" },
+      { label: t("Gold per minute", "Or par minute"), value: String(Math.round(per(me.goldEarned))), f: (p) => p.goldEarned, key: "gold", perMin: true, shownPerMin: true },
     ] } : { title: t("Economy", "Économie"), stats: [
-      { label: me.teamPosition === "JUNGLE" ? t("CS per minute (camps and minions)", "CS par minute (monstres et sbires)") : t("CS per minute", "CS par minute"), value: d1(per(cs(me))), f: cs, key: "cs", perMin: true },
-      { label: t("Gold per minute", "Or par minute"), value: String(Math.round(per(me.goldEarned))), f: (p) => p.goldEarned, key: "gold", perMin: true },
+      { label: me.teamPosition === "JUNGLE" ? t("CS per minute (camps and minions)", "CS par minute (monstres et sbires)") : t("CS per minute", "CS par minute"), value: d1(per(cs(me))), f: cs, key: "cs", perMin: true, shownPerMin: true, unit: "dec1" },
+      { label: t("Gold per minute", "Or par minute"), value: String(Math.round(per(me.goldEarned))), f: (p) => p.goldEarned, key: "gold", perMin: true, shownPerMin: true },
       { label: t("Damage to buildings", "Dégâts aux bâtiments"), value: nf.format(me.damageDealtToTurrets ?? 0), f: (p) => p.damageDealtToTurrets ?? 0, key: "towers", perMin: true },
     ] },
   ];
-  const score = (stats: Stat[]) => Math.round(stats.reduce((n, s) => n + s.pct, 0) / stats.length);
   // The picture behind each card, blurred. Vision: a control ward for a support (their item), otherwise the trinket the
   // player ended the game with (blue Farsight, red Oracle Lens, yellow ward). Farming: a caster minion, Baron Nashor for
   // a jungler (whose farm is the camps). The champion's splash otherwise.
   const ward = support ? "control" : me.item6 === 3363 ? "farsight" : me.item6 === 3364 ? "oracle" : "trinket";
   const ART: (string | undefined)[] = [undefined, `/dd/ui/${ward}.png`, support ? undefined : me.teamPosition === "JUNGLE" ? "/dd/ui/baron.png" : "/dd/ui/caster.png"];
-  const build = (pct: (d: Def) => number): Gauge[] => defs.map((g, i) => {
-    const stats = g.stats.map((d) => ({ label: d.label, value: d.value, pct: pct(d) }));
-    return { title: g.title, stats, score: score(stats), art: ART[i] };
-  });
-  // Against the other nine players of the game, then against the players of each rank at this position.
-  const sets: { id: string; gauges: Gauge[] }[] = [{ id: "game", gauges: build((d) => standing(d.f(me), all.map(d.f), d.low)) }];
   const role = BENCH_ROLES.includes(me.teamPosition) ? me.teamPosition : null;
-  if (role) for (const [rank, b] of Object.entries(BENCH)) {
-    const qs = b.roles[role];
-    if (!qs) continue;
-    sets.push({ id: rank, gauges: build((d) => rankStanding(d.perMin ? per(d.f(me)) : d.f(me), qs[d.key as keyof typeof qs] as number[], d.low)) });
-  }
+  // The cards for the client: each stat with the player's value as the benchmarks measure it, every rank's percentiles
+  // at this position, and the ten players of the game.
+  // Everything in the units the stat is shown in: totals for the game (the rank's per-minute figures times this game's
+  // length), per minute for gold and CS, kill participation as a share.
+  const cardsIn: CardIn[] = defs.map((g, i) => ({
+    title: g.title, art: ART[i],
+    stats: g.stats.map((d) => {
+      const shown = (p: MatchPlayer) => (d.shownPerMin ? per(d.f(p)) : d.f(p));
+      const k = d.perMin && !d.shownPerMin ? minutes : 1;
+      return {
+        label: d.label, value: d.value, low: d.low, unit: d.unit ?? "int", mine: shown(me),
+        qs: role ? Object.fromEntries(Object.entries(BENCH).flatMap(([r, b]) => { const q = b.roles[role]?.[d.key]; return Array.isArray(q) ? [[r, q.map((x) => x * k)]] : []; })) : {},
+        game: all.map((p) => ({ v: shown(p), champ: championByKey(p.championId)?.id ?? "", me: p.puuid === me.puuid, ally: p.teamId === me.teamId })),
+      };
+    }),
+  }));
+  // Master and above compare with Diamond, the highest rank with averages.
+  const startCmp = rank ? (["MASTER", "GRANDMASTER", "CHALLENGER"].includes(rank) ? "DIAMOND" : rank) : "game";
+  const RANK_NAMES: Record<string, string> = fr
+    ? { IRON: "Fer", BRONZE: "Bronze", SILVER: "Argent", GOLD: "Or", PLATINUM: "Platine", EMERALD: "Émeraude", DIAMOND: "Diamant" }
+    : { IRON: "Iron", BRONZE: "Bronze", SILVER: "Silver", GOLD: "Gold", PLATINUM: "Platinum", EMERALD: "Emerald", DIAMOND: "Diamond" };
 
   // What the rune page brought in: Riot's end-of-game values, with the client's own wording; damage also as a share of yours.
   const runes = (me.perks?.styles ?? []).flatMap((s) => s.selections).flatMap((sel) => {
@@ -166,29 +139,9 @@ export function GameSummary({ me, all, minutes, lang, badges, champ, champName, 
 
       {children && <div className="gs-coach">{children}</div>}
 
-      <div className="gs-vs"><span>vs</span><RankCompare lang={lang} ranks={sets.slice(1).map((x) => x.id)} />{champName && <b>{champName}</b>}</div>
-
-      <div className="gs-cards">
-        {sets.map((set) => (
-          <div key={set.id} className="gs-set" data-set={set.id}>
-            {set.gauges.map((g) => (
-              <article key={g.title} className={`gs-card ${toneOf(g.score)}${g.art ? " has-art" : ""}`} style={g.art ? ({ "--art": `url(${g.art})` } as React.CSSProperties) : undefined}>
-                <p className="gs-role">{roleName}</p>
-                <div className="gs-gauge"><Arc score={g.score} /><b>{g.score}</b></div>
-                <h3>{g.title}</h3>
-                <p className="gs-verdict">{verdictOf(g.score, fr)}</p>
-                <ul>
-                  {g.stats.map((st) => (
-                    <li key={st.label}>
-                      <p><span>{st.label}</span><b>{st.value}</b></p>
-                      <span className={`gs-bar${st.pct >= 80 ? " is-hi" : ""}`}><i style={{ width: `${Math.max(4, st.pct)}%` }} /></span>
-                    </li>
-                  ))}
-                </ul>
-              </article>
-            ))}
-          </div>
-        ))}
+      <StatCards cards={cardsIn} start={startCmp} L={{ fr, role: roleName, vs: t("Compared with", "Comparé aux"), game: t("Players of this game", "Joueurs de la partie"), ranks: RANK_NAMES,
+        noteGame: t("Each card scores you against the nine other players of this game (100: best of the ten).", "Chaque carte te note par rapport aux neuf autres joueurs de la partie (100 : le meilleur des dix)."),
+        noteRank: t("Each card scores you against the players of that rank at your position, per minute of game (50: the average player; about 11,000 games per rank).", "Chaque carte te note par rapport aux joueurs de ce rang à ton poste, par minute de jeu (50 : le joueur moyen ; environ 11 000 parties par rang).") }}>
         <article className={`gs-card gs-runes ${keyShare != null && keyShare >= 0.08 ? "is-paid" : ""}`}>
           <h3>{t("Your runes", "Tes runes")}</h3>
           {keyShare != null && keyShare >= 0.08 && <p className="gs-paid">{t("Keystone paid off", "Rune principale rentabilisée")}</p>}
@@ -205,9 +158,7 @@ export function GameSummary({ me, all, minutes, lang, badges, champ, champName, 
             </ul>
           )}
         </article>
-      </div>
-      <p className="gs-note gs-note-game">{t("Each card scores you against the nine other players of this game (100: best of the ten).", "Chaque carte te note par rapport aux neuf autres joueurs de la partie (100 : le meilleur des dix).")}</p>
-      <p className="gs-note gs-note-rank">{t(`Each card scores you against the players of that rank at your position, per minute of game (50: the average player; about 11,000 games per rank).`, `Chaque carte te note par rapport aux joueurs de ce rang à ton poste, par minute de jeu (50 : le joueur moyen ; environ 11 000 parties par rang).`)}</p>
+      </StatCards>
     </section>
   );
 }

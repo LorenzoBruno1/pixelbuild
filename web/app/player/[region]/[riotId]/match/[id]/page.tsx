@@ -11,7 +11,7 @@ import { championByKey, ddVersion } from "@/lib/dd";
 import { fmt, localeOf } from "@/lib/i18n";
 import { getLang } from "@/lib/lang";
 import { parseRiotId, regionInfo } from "@/lib/regions";
-import { RiotError, getAccount, getMatch, getTimeline } from "@/lib/riot";
+import { RiotError, getAccount, getMatch, getTimeline, getSoloRank } from "@/lib/riot";
 import { winChances } from "@/lib/winChance";
 import { WinChart } from "@/components/WinChart";
 import { buildReview, type BuildReview } from "@/lib/buildReview";
@@ -28,10 +28,10 @@ const HEAD: React.CSSProperties = { fontSize: 11, fontWeight: 800, letterSpacing
 const ALLY = "#86b9e8", ENEMY = "#e8877c", GOOD = "#8fd07f";
 const TONE: Record<Badge["tone"], [string, string]> = { gold: ["rgba(233,196,106,0.16)", "#e9c46a"], good: ["rgba(143,208,127,0.16)", GOOD], info: ["rgba(134,185,232,0.16)", ALLY], bad: ["rgba(232,135,124,0.16)", ENEMY] };
 
-function Card({ title, sub, children, style }: { title: string; sub?: string; children: React.ReactNode; style?: React.CSSProperties }) {
+function Card({ title, sub, children, style, big }: { title: string; sub?: string; children: React.ReactNode; style?: React.CSSProperties; big?: boolean }) {
   return (
     <section className={PANEL} style={{ padding: 20, ...style }}>
-      <h2 style={HEAD}>{title}</h2>
+      <h2 style={big ? { ...HEAD, fontSize: 18, letterSpacing: "0.06em" } : HEAD}>{title}</h2>
       {sub && <p style={{ marginTop: 4, fontSize: 12.5, lineHeight: 1.5, color: "var(--color-mute)", maxWidth: "62rem" }}>{sub}</p>}
       <div style={{ marginTop: 14 }}>{children}</div>
     </section>
@@ -50,20 +50,47 @@ function Tile({ label, value, note, tone }: { label: string; value: string; note
   );
 }
 
+/** The theme of a coach point, from its title: picks the icon. */
+function themeOf(title: string) {
+  const x = title.toLowerCase();
+  if (/mort|death|seul|alone|caught/.test(x)) return "death";
+  if (/vision|balise|ward/.test(x)) return "vision";
+  if (/objecti|tour|tower/.test(x)) return "obj";
+  if (/combat|fight|dégât|damage|sang|blood/.test(x)) return "fight";
+  return "gold";
+}
+function CoachIcon({ theme }: { theme: string }) {
+  // Objectives use the dragon's own art; the rest are drawn.
+  // eslint-disable-next-line @next/next/no-img-element
+  if (theme === "obj") return <img src="/map/dragon.webp" alt="" />;
+  const d: Record<string, React.ReactNode> = {
+    death: <><path d="M12 3a7 7 0 0 0-7 7c0 2.6 1.3 4.3 3 5.2V18a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.8c1.7-.9 3-2.6 3-5.2a7 7 0 0 0-7-7Z" /><circle cx="9.3" cy="10.5" r="1.6" className="cut" /><circle cx="14.7" cy="10.5" r="1.6" className="cut" /><path d="M10.5 19v2M13.5 19v2" className="line" /></>,
+    vision: <><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12Z" /><circle cx="12" cy="12" r="3.4" className="cut" /><circle cx="12" cy="12" r="1.5" /></>,
+    fight: <><path d="M4 4l9.5 9.5M20 4l-9.5 9.5" className="line" /><path d="M6.5 15.5l2 2M17.5 15.5l-2 2M5 19l2.5-2.5M19 19l-2.5-2.5" className="line" /></>,
+    gold: <><circle cx="12" cy="12" r="8.5" /><path d="M12 7.5v9M9.5 10c0-1.2 1.1-1.8 2.5-1.8s2.5.6 2.5 1.6c0 2.6-5 1.4-5 4.2 0 1 1.1 1.8 2.5 1.8s2.5-.6 2.5-1.8" className="line cut-s" /></>,
+  };
+  return <svg viewBox="0 0 24 24" aria-hidden>{d[theme]}</svg>;
+}
+/** The sentence, with every figure in it lit so the eye lands on the numbers first. */
+function Lit({ text }: { text: string }) {
+  const parts = text.split(/([+−-]?\d(?:[\d,.:]|[   ](?=\d))*(?:[   ]?(?:k|%|min|s)(?![\p{L}\d]))?)/u);
+  return <>{parts.map((p, i) => (i % 2 ? <b key={i}>{p}</b> : p))}</>;
+}
+
+/** One side of the coach review: what to work on (the most important first) or what went well. */
 function Advice({ list, kind, title, empty }: { list: Insight[]; kind: "good" | "bad"; title: string; empty: string }) {
-  const c = kind === "good" ? GOOD : ENEMY;
   return (
-    <div style={{ flex: "1 1 340px", minWidth: 0 }}>
-      <h3 style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 14, fontWeight: 800 }}>
-        <span aria-hidden style={{ display: "grid", placeItems: "center", width: 20, height: 20, borderRadius: 6, background: c, color: "#0e1210", fontSize: 13, fontWeight: 900 }}>{kind === "good" ? "✓" : "!"}</span>
-        {title}
-      </h3>
-      {list.length === 0 && <p style={{ marginTop: 10, fontSize: 13, color: "var(--color-mute)" }}>{empty}</p>}
-      <ol style={{ marginTop: 10, display: "grid", gap: 8 }}>
+    <div className={`cb-col is-${kind}`}>
+      <h3 className="cb-head"><b>{list.length}</b>{title}</h3>
+      {list.length === 0 && <p className="cb-empty">{empty}</p>}
+      <ol className="cb-list">
         {list.map((x, i) => (
-          <li key={x.title} style={{ padding: "11px 14px", borderRadius: 10, background: kind === "good" ? "rgba(143,208,127,0.07)" : "rgba(232,135,124,0.07)", boxShadow: `inset 3px 0 0 ${c}` }}>
-            <p style={{ fontSize: 13.5, fontWeight: 800 }}>{kind === "bad" && <span style={{ color: "var(--color-mute)", fontWeight: 700, marginRight: 6 }}>{i + 1}.</span>}{x.title}</p>
-            <p style={{ marginTop: 3, fontSize: 13, lineHeight: 1.55, color: "#c9d1cb" }}>{x.text}</p>
+          <li key={x.title} className={`cb-item${kind === "bad" && i === 0 ? " is-first" : ""}`}>
+            <span className={`cb-ico t-${themeOf(x.title)}`}><CoachIcon theme={themeOf(x.title)} /></span>
+            <div>
+              <p className="cb-title">{x.title}</p>
+              <p className="cb-text"><Lit text={x.text} /></p>
+            </div>
           </li>
         ))}
       </ol>
@@ -83,9 +110,12 @@ function BuildCard({ r, fr, foeName, champ }: { r: BuildReview; fr: boolean; foe
   const x = (ms: number) => `${Math.max(0, Math.min(100, (ms / 60000 / span) * 100))}%`;
   const mm = (ms: number) => `${Math.floor(ms / 60000)}:${String(Math.floor((ms % 60000) / 1000)).padStart(2, "0")}`;
   const ticks = Array.from({ length: Math.floor(span / 5) + 1 }, (_, i) => i * 5);
+  // Every item opens its own page.
   const ico = (id: number, size: number, ring?: string) => (
-    // eslint-disable-next-line @next/next/no-img-element
-    <img src={`/dd/item/${id}.webp`} alt={name(id)} title={name(id)} width={size} height={size} style={{ display: "block", width: size, height: size, borderRadius: Math.round(size / 4.5), boxShadow: ring ? `0 0 0 2px ${ring}` : "0 0 0 1px rgb(255 255 255 / 0.15)" }} />
+    <Link href={`/item/${id}`} className="item-link" style={{ display: "block", borderRadius: Math.round(size / 4.5) }}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={`/dd/item/${id}.webp`} alt={name(id)} title={name(id)} width={size} height={size} style={{ display: "block", width: size, height: size, borderRadius: Math.round(size / 4.5), boxShadow: ring ? `0 0 0 2px ${ring}` : "0 0 0 1px rgb(255 255 255 / 0.15)" }} />
+    </Link>
   );
   const minus = r.itemsPct != null && r.pct != null ? r.itemsPct - r.pct : 0;
   const scoreTone = r.pct == null ? "var(--color-mute)" : r.pct >= 90 ? GOOD : r.pct >= 70 ? "#e6c98a" : ENEMY;
@@ -197,6 +227,8 @@ export default async function MatchPage({ params }: Props) {
 
   const review = RIFT.has(m.info.queueId) ? await buildReview(m, tl!, account.puuid, lang).catch(() => null) : null;
   const { me, foe } = a;
+  // The player's solo rank today: the score cards compare with it first.
+  const solo = await getSoloRank(reg.platform, account.puuid).catch(() => null);
   const ch = championByKey(me.championId), foeCh = foe && championByKey(foe.championId);
   const foeName = foeCh?.name ?? t("your lane opponent", "ton adversaire direct");
   const fill = (s: string) => s.replaceAll("{foe}", foeName);
@@ -239,7 +271,7 @@ export default async function MatchPage({ params }: Props) {
       <Link href={back} style={{ fontSize: 12.5, fontWeight: 700, color: "var(--color-mute)" }} className="hover:text-ink">← {t("Back to", "Retour au profil de")} {rid.name}</Link>
 
       {/* The game in one glance: the result, the KDA, three scored cards and what the runes brought in. */}
-      <GameSummary me={me} all={m.info.participants} minutes={a.minutes} lang={lang} badges={a.badges} champ={ch?.id} champName={ch?.name}
+      <GameSummary rank={solo?.tier ?? null} me={me} all={m.info.participants} minutes={a.minutes} lang={lang} badges={a.badges} champ={ch?.id} champName={ch?.name}
         title={<>{ch?.name}{foeCh && <span> {t("vs", "contre")} {foeCh.name}</span>}</>}
         queue={QUEUES[m.info.queueId] ?? t("Other", "Autre")}
         when={`${clock(m.info.gameDuration * 1000)} · ${new Date(end).toLocaleDateString(localeOf(lang), { day: "numeric", month: "long", year: "numeric" })}`}
@@ -247,10 +279,10 @@ export default async function MatchPage({ params }: Props) {
         <span>{t("The coach's read", "L'avis du coach")}</span>{a.verdict}
       </GameSummary>
 
-      <Card title={t("Coach review", "Bilan du coach")} sub={t("Every point comes from a number of this game; the most important is first.", "Chaque point vient d'un chiffre de cette partie ; le plus important est en premier.")}>
-        <div style={{ display: "flex", flexWrap: "wrap", gap: 24 }}>
-          <Advice kind="bad" list={bad} title={t("What to work on", "À travailler")} empty={t("Nothing stands out: a clean game.", "Rien ne ressort : une partie propre.")} />
-          <Advice kind="good" list={good} title={t("What you did well", "Ce que tu as bien fait")} empty={t("No clear strength in this game's numbers.", "Aucun point fort net dans les chiffres de cette partie.")} />
+      <Card big title={t("Coach review", "Bilan du coach")}>
+        <div className="cb">
+          <Advice kind="bad" list={bad} title={t("To work on", "À travailler")} empty={t("Nothing stands out: a clean game.", "Rien ne ressort : une partie propre.")} />
+          <Advice kind="good" list={good} title={t("Done well", "Bien joué")} empty={t("No clear strength in this game's numbers.", "Aucun point fort net dans les chiffres de cette partie.")} />
         </div>
       </Card>
 
@@ -264,8 +296,7 @@ export default async function MatchPage({ params }: Props) {
       </section>
 
       {rift && tl && tl.frames.length >= 6 && (
-        <Card title={t("Win chances, minute by minute", "Chances de victoire, minute par minute")}
-          sub={t("An estimate for your team from what the scoreboard said at each minute: gold, momentum, towers, dragons, Baron and how each comp scales. Hover a minute to see what weighed.", "Une estimation pour ton équipe à partir de ce que disait la partie à chaque minute : or, momentum, tours, dragons, Nashor et la force des compos selon la durée. Survole une minute pour voir ce qui a pesé.")}>
+        <Card big title={t("Win chances, minute by minute", "Chances de victoire, minute par minute")}>
           <WinChart data={winChances(m, tl, me.teamId)} lang={lang} />
         </Card>
       )}

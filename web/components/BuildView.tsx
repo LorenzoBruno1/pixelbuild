@@ -640,7 +640,7 @@ async function Hero({ me, mate, foe, foe2, role, patch, data, style, roles, role
         <div className="vs-sides">
           <div className="vs-side is-me">
             <p className="cap text-[10px] font-bold"><span className="vs-you">{t.yourBuild}</span>{mine && kind(mine) !== "steady" && <span className="vs-kind">{t.profile[kind(mine)]}</span>}</p>
-            <h2 className={`vs-name ${Math.max(me.name.length, foe.name.length) > 10 ? "is-long" : ""}`}><Link href={`/build/${me.id}`} className="champ-name">{me.name}</Link></h2>
+            <h2 className="vs-name" style={{ "--len": me.name.length } as React.CSSProperties}><Link href={`/build/${me.id}`} className="champ-name">{me.name}</Link></h2>
             {mate && <p className="mt-1.5"><Chip c={mate} pre={t.with} /></p>}
           </div>
           {power}
@@ -651,7 +651,7 @@ async function Hero({ me, mate, foe, foe2, role, patch, data, style, roles, role
               {[{ c: foe, r: ROLE_NAME.UTILITY }, { c: duo, r: "ADC" }].map(({ c, r }) => (
                 <div key={c.id} className="vs-duo-one">
                   <p className="cap text-[10px] font-bold text-enemy">{r}</p>
-                  <p className="vs-name is-duo"><Link href={`/build/${c.id}`} className="champ-name">{c.name}</Link></p>
+                  <p className="vs-name is-duo" style={{ "--len": Math.max(foe.name.length, duo.name.length) } as React.CSSProperties}><Link href={`/build/${c.id}`} className="champ-name">{c.name}</Link></p>
                 </div>
               ))}
             </div>
@@ -661,7 +661,7 @@ async function Hero({ me, mate, foe, foe2, role, patch, data, style, roles, role
               {changeFoeHref && <Link href={changeFoeHref} scroll={false} className="vs-change">{t.changeFoe}</Link>}
               {theirs && kind(theirs) !== "steady" && <span className="vs-kind">{t.profile[kind(theirs)]}</span>}
             </p>
-            <p className={`vs-name ${Math.max(me.name.length, foe.name.length) > 10 ? "is-long" : ""}`}><Link href={`/build/${foe.id}`} className="champ-name">{foe.name}</Link></p>
+            <p className="vs-name" style={{ "--len": foe.name.length } as React.CSSProperties}><Link href={`/build/${foe.id}`} className="champ-name">{foe.name}</Link></p>
           </div>
           )}
         </div>

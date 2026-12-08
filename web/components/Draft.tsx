@@ -56,20 +56,23 @@ export type Slot = {
 
 function IntroColumn({ s, side, i, t }: { s: Slot; side: "ally" | "enemy"; i: number; t: Strings }) {
   return (
-    <div className={`lock relative min-w-0 flex-1 overflow-hidden rounded-xl bg-panel ${s.me ? "ring-2 ring-inset ring-accent" : ""}`} style={{ "--i": i } as React.CSSProperties}>
-      <div className={`absolute inset-x-0 top-0 z-10 h-[3px] ${s.me ? "bg-accent" : side === "ally" ? "bg-ally" : "bg-enemy"}`} />
-      {s.champ && (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src={`/dd/loading/${s.champ.id}.webp`} alt="" width={240} height={436} className="absolute inset-0 h-full w-full object-cover object-top" />
-      )}
-      <div className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-deep via-deep/70 to-transparent" />
-      <div className="absolute inset-x-0 bottom-0 z-10 p-1.5 sm:p-4">
-        <p className="cap flex items-center gap-1.5 text-[10px] font-bold text-mute sm:text-sm">
-          {s.role && <RoleIcon role={s.role} className="size-3.5 text-ink sm:size-5" />}
-          {s.me && <span className="rounded bg-accent px-1 text-night">{t.you}</span>}
-        </p>
-        <p className="text-[11px] font-extrabold leading-tight tracking-tight [overflow-wrap:normal] sm:text-2xl">{s.champ?.name}</p>
-        {s.riotId && <p className="hidden truncate text-sm text-mute sm:block">{s.riotId}</p>}
+    <div className={`ic min-w-0 flex-1 ${s.me ? "is-me" : ""}`} style={{ "--i": i } as React.CSSProperties}>
+      <div className={`ic-card relative h-full overflow-hidden rounded-xl bg-panel ${s.me ? "ring-2 ring-inset ring-accent" : ""}`}>
+        <div className={`absolute inset-x-0 top-0 z-10 h-[3px] ${s.me ? "bg-accent" : side === "ally" ? "bg-ally" : "bg-enemy"}`} />
+        {s.champ && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={`/dd/loading/${s.champ.id}.webp`} alt="" width={240} height={436} className="ic-img absolute inset-0 h-full w-full object-cover object-top" />
+        )}
+        <div className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-deep via-deep/70 to-transparent" />
+        <span className="ic-sheen" />
+        <div className="ic-text absolute inset-x-0 bottom-0 z-10 p-1.5 sm:p-4">
+          <p className="cap flex items-center gap-1.5 text-[10px] font-bold text-mute sm:text-sm">
+            {s.role && <RoleIcon role={s.role} className="size-3.5 text-ink sm:size-5" />}
+            {s.me && <span className="rounded bg-accent px-1 text-night">{t.you}</span>}
+          </p>
+          <p className="text-[11px] font-extrabold leading-tight tracking-tight [overflow-wrap:normal] sm:text-2xl">{s.champ?.name}</p>
+          {s.riotId && <p className="hidden truncate text-sm text-mute sm:block">{s.riotId}</p>}
+        </div>
       </div>
     </div>
   );
@@ -77,22 +80,26 @@ function IntroColumn({ s, side, i, t }: { s: Slot; side: "ally" | "enemy"; i: nu
 
 function Seam({ t }: { t: Strings }) {
   return (
-    <div className="flex items-center gap-4 px-4">
-      <span className="h-px flex-1 bg-enemy/60" />
+    <div className="seam flex items-center gap-4 px-4">
+      <span className="seam-l h-px flex-1 bg-enemy/60" />
       <span className="vs cap text-2xl font-bold leading-none text-accent sm:text-4xl">{t.vs}</span>
-      <span className="h-px flex-1 bg-ally/60" />
+      <span className="seam-r h-px flex-1 bg-ally/60" />
     </div>
   );
 }
 
-/** Plays once over the page, then shrinks away toward the team list. Decorative: the same data is in <Teams>. */
+/**
+ * Plays once over the page. The VS lands on the seam, the lines run out from it, the ten cards slide in toward the seam
+ * one after the other (enemies from above, your team from below) with a light running over each; then the two rows part
+ * like doors and the page shows through. Decorative: the same data is in <Teams>.
+ */
 export async function Intro({ allies, enemies }: { allies: Slot[]; enemies: Slot[] }) {
   const t = T[await getLang()];
   return (
-    <div aria-hidden className="intro pointer-events-none fixed inset-x-0 bottom-0 top-14 z-40 flex-col gap-2 bg-deep p-2 sm:gap-3 sm:p-4">
-      <div className="flex min-h-0 flex-1 gap-1 sm:gap-2">{enemies.map((s, i) => <IntroColumn key={i} s={s} side="enemy" i={i} t={t} />)}</div>
+    <div aria-hidden className="intro pointer-events-none fixed inset-x-0 bottom-0 top-14 z-40 flex-col gap-2 p-2 sm:gap-3 sm:p-4">
+      <div className="intro-row is-enemy flex min-h-0 flex-1 gap-1 sm:gap-2">{enemies.map((s, i) => <IntroColumn key={i} s={s} side="enemy" i={i} t={t} />)}</div>
       <Seam t={t} />
-      <div className="flex min-h-0 flex-1 gap-1 sm:gap-2">{allies.map((s, i) => <IntroColumn key={i} s={s} side="ally" i={i + 5} t={t} />)}</div>
+      <div className="intro-row is-ally flex min-h-0 flex-1 gap-1 sm:gap-2">{allies.map((s, i) => <IntroColumn key={i} s={s} side="ally" i={i} t={t} />)}</div>
     </div>
   );
 }

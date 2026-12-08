@@ -425,7 +425,8 @@ a.btn-grad:hover::after, button.btn-grad:hover::after { transform: translateX(12
 @keyframes row-in { from { opacity: 0; transform: translateY(8px); } }
 .row-in.is-new { position: relative; animation: row-new 0.8s cubic-bezier(0.2, 0.9, 0.25, 1.15) both; }
 .row-in.is-new > details > summary { animation: row-glow 2.4s 0.5s ease-out both; }
-.row-in.is-new::before { content: "NEW"; position: absolute; z-index: 2; top: -7px; left: 18px; border-radius: 99px; padding: 1px 8px; font-size: 10px; font-weight: 900; letter-spacing: 0.08em; color: #2a1d00; background: linear-gradient(135deg, #ffe7a0, #f7c95c); box-shadow: 0 0 12px rgb(247 201 92 / 0.7); animation: row-in 0.4s 0.6s both; }
+/* A game just found: a small gold NEW tag right after the queue name, inside the row (never over its edge or the date above). */
+.row-in.is-new .q-name::after { content: "NEW"; display: inline-block; margin-left: 6px; vertical-align: 1px; border-radius: 99px; padding: 0 6px; font-size: 9px; line-height: 14px; font-weight: 900; letter-spacing: 0.08em; color: #2a1d00; background: linear-gradient(135deg, #ffe7a0, #f7c95c); box-shadow: 0 0 10px rgb(247 201 92 / 0.55); animation: row-in 0.4s 0.6s both; }
 @keyframes row-new { 0% { opacity: 0; transform: translateY(-18px) scale(0.97); } 60% { opacity: 1; } 100% { transform: none; } }
 @keyframes row-glow { 0%, 30% { box-shadow: 0 0 0 2px rgb(247 201 92 / 0.85), 0 0 28px -4px rgb(247 201 92 / 0.8); } 100% { box-shadow: 0 0 0 0 transparent; } }
 @media (prefers-reduced-motion: reduce) { .row-in, .row-in.is-new, .row-in.is-new > details > summary { animation: none !important; } }

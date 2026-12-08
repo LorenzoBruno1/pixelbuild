@@ -1032,7 +1032,7 @@ function Row({ l, now, region, puuid, L, snaps, bs }: { l: Line; now: number; re
     <summary className={`lift block cursor-pointer list-none py-1.5 pl-5 pr-4 group-open:rounded-b-none [&::-webkit-details-marker]:hidden ${tone}`}>
       <div className="flex flex-wrap items-center gap-x-2 gap-y-2 lg:flex-nowrap lg:justify-between">
       <div className="w-[6.5rem] shrink-0 whitespace-nowrap leading-tight">
-        <p className="text-[11.5px] font-semibold text-ink">{QUEUES[l.queue] ?? t.other}</p>
+        <p className="q-name text-[11.5px] font-semibold text-ink">{QUEUES[l.queue] ?? t.other}</p>
         {/* Solo queue only: the LP this game moved, big (estimated from the result when no rank snapshot frames the game). */}
         {snaps && l.queue === 420 && !l.remake && (() => {
           const g = gameDelta(snaps, l).d;

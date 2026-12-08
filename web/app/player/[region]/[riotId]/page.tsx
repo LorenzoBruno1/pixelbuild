@@ -186,10 +186,11 @@ function RankCard({ title, r, L, also, extra, bare }: { title: string; r?: Rank;
       <h2 className={`${HEAD} ${bare ? "top-title" : ""}`}>{title}</h2>
       <div className={`${bare ? "mt-2 justify-start gap-3.5" : "mt-3 justify-between gap-3"} flex items-center`}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={r ? `/dd/rank/${r.tier.toLowerCase()}.webp` : "/dd/rank/unranked.svg"} alt="" className={r ? `${bare ? "rank-glow" : ""} shrink-0 drop-shadow-[0_4px_10px_rgb(0_0_0/0.6)]` : "h-9 w-auto opacity-40"} style={r ? { height: 64, width: "auto" } : undefined} />
+        <img src={r ? `/dd/rank/${r.tier.toLowerCase()}.webp` : "/dd/rank/unranked.svg"} alt="" className={r ? `${bare ? "rank-glow" : ""} shrink-0 drop-shadow-[0_4px_10px_rgb(0_0_0/0.6)]` : "h-9 w-auto opacity-40"} style={r ? { height: bare ? 52 : 64, width: "auto" } : undefined} />
         {r && bare ? (<>
-          {/* The rank on its own line (never wrapped or overlapped), then the LP, then the win rate and record. */}
-          <div className="min-w-0 flex-1">
+          {/* The rank on its own line (never wrapped or overlapped), then the LP, then the win rate and record: centred in
+              the space right of the emblem. */}
+          <div className="min-w-0 flex-1 text-center">
             <p className={`cap whitespace-nowrap ${(t.tier(r.tier) + (APEX.has(r.tier) ? "" : ` ${r.rank}`)).length > 10 ? "text-[16px]" : "text-[18px]"} font-extrabold leading-tight tracking-normal`} style={{ color: TIER[r.tier] }}>{t.tier(r.tier)}{APEX.has(r.tier) ? "" : ` ${r.rank}`}</p>
             <p className="mt-0.5 text-[13px] font-bold tabular-nums text-ink">{f.n(r.leaguePoints)} {t.lp}</p>
             <p className="mt-1 whitespace-nowrap text-[12.5px] tabular-nums text-mute"><b className={`text-[14px] font-extrabold ${wrTone(wr)}`}>{f.pct(wr / 100, 0)}</b> · {r.wins}{t.w} - {r.losses}{t.l}</p>

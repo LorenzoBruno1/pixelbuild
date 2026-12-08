@@ -152,10 +152,12 @@ function Row({ s, side, t }: { s: Slot; side: "ally" | "enemy"; t: Strings }) {
           <span className="size-11 shrink-0 rounded-[14px] border border-dashed border-mute/50" />
         )}
         <div className="min-w-0 flex-1 leading-tight">
-          {/* champion first, the Riot ID takes what is left of the line; ranks sit below in fixed columns so they line up */}
+          {/* The player's name (without the #tag): the portrait already shows the champion, named on hover. Before a
+              player is known, the champion's name as before. Ranks sit below in fixed columns so they line up. */}
           <p className="flex items-baseline gap-2">
-            <span className={`prow-name shrink-0 font-display font-bold ${s.champ ? (s.me ? "text-accent" : "text-ink") : "text-mute"}`}>{s.champ?.name ?? s.hrefLabel ?? t.empty}</span>
-            {s.riotId !== undefined && <span className="prow-sub min-w-0 truncate text-mute" title={s.riotId}>{s.riotId}</span>}
+            {s.riotId
+              ? <span className={`prow-name min-w-0 truncate font-display font-bold ${s.me ? "text-accent" : "text-ink"}`} title={`${s.riotId}${s.champ ? ` · ${s.champ.name}` : ""}`}>{s.riotId.split("#")[0]}</span>
+              : <span className={`prow-name shrink-0 font-display font-bold ${s.champ ? (s.me ? "text-accent" : "text-ink") : "text-mute"}`}>{s.champ?.name ?? s.hrefLabel ?? t.empty}</span>}
           </p>
           {s.rank && <p className="prow-sub pl-1.5">{s.rank}</p>}
         </div>

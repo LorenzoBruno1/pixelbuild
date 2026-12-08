@@ -54,7 +54,7 @@ const T = dict(
     perfectBuild: "Perfect build", perfectShort: "Perfect", build: "Build",
     buildHelp: "Build score: your finished items compared with the build thebuild.gg recommends for this champion, this role and this enemy comp. 100% is a perfect build (games with fewer than 3 finished items are not rated).",
     titles: "Titles", level: (n: number) => `level ${n}`,
-    perfectBuilds: "Perfect builds", perfectShortBuilds: "Perfect", avgShort: "avg.", champRankHelp: (n: number) => `Rank on this champion among the ${n} players thebuild.gg tracks who played it at least 5 ranked solo games (by solo rank, then games played).`, avgBuild: "avg. build", avgScore: "Avg. score", bPerfect: "Perfect build", bPerfectTip: "You built exactly what thebuild.gg recommends for this champion, this role and this enemy comp.", bScore: "Build", bScoreTip: "Your finished items compared with the build recommended for this champion, this role and this enemy comp.", bWhy: "Click to see why", bYours: "Your items", bOurs: "Recommended build for this game", bClose: "Close", bVerdict: ["Recommended", "Good alternative", "Common, but not the best here", "Not suited to this game", "New item: not rated yet"] as [string, string, string, string, string], bNote: "Each finished item counts: recommended 100%, good alternative 90%, common pick 50%, anything else 0%. Unfinished items, the support item and items too new for our data are not rated.", achievements: "Achievements", notYet: "Not yet", diffHelp: (mine: string, a: number, theirs: string, b: number) => `Biggest gap of the game between two players of the same role: ${mine} ${a} vs ${theirs} ${b} (game score)`, dayLpHelp: "LP won or lost over this day's ranked solo games", achEarned: (n: number, of: number) => `Earned ${n} time${n > 1 ? "s" : ""} in the last ${of} games`, achNone: (of: number) => `Not earned yet in the last ${of} games`,
+    perfectBuilds: "Perfect builds", perfectShortBuilds: "Perfect", avgShort: "avg.", champRankHelp: (n: number) => `Rank on this champion among the ${n} players thebuild.gg tracks who played it at least 5 ranked solo games (by solo rank, then games played).`, avgBuild: "avg. build", avgScore: "Avg. score", bPerfect: "Perfect build", bPerfectTip: "You built exactly what thebuild.gg recommends for this champion, this role and this enemy comp.", bScore: "Build", bScoreTip: "Your finished items compared with the build recommended for this champion, this role and this enemy comp.", bWhy: "Click to see why", bYours: "Your items", bOurs: "Recommended build for this game", bClose: "Close", bVerdict: ["Recommended", "Good alternative", "Common, but not the best here", "Not suited to this game", "New item: not rated yet"] as [string, string, string, string, string], bNote: "Each finished item counts: recommended 100%, good alternative 90%, common pick 50%, anything else 0%. Unfinished items, the support item and items too new for our data are not rated.", crew: ["Very bad team", "Bad team", "Average team", "Good team", "Very good team"] as string[], crewHelp: (n: number) => `Your four teammates averaged a game score of ${n} (50 is an average game)`, achievements: "Achievements", notYet: "Not yet", diffHelp: (mine: string, a: number, theirs: string, b: number) => `Biggest gap of the game between two players of the same role: ${mine} ${a} vs ${theirs} ${b} (game score)`, dayLpHelp: "LP won or lost over this day's ranked solo games", achEarned: (n: number, of: number) => `Earned ${n} time${n > 1 ? "s" : ""} in the last ${of} games`, achNone: (of: number) => `Not earned yet in the last ${of} games`,
     roleAvg: (r: string) => `dashed: average ${r}`, roleName: { TOP: "top laner", JUNGLE: "jungler", MIDDLE: "mid laner", BOTTOM: "ADC", UTILITY: "support" } as Record<string, string>,
     ax: { combat: "Combat", presence: "Presence", vision: "Vision", survival: "Deaths", damage: "Damage", farm: "Farm" },
     axHelp: { combat: "KDA: (kills + assists) / deaths. Average is 3.", presence: "Kill participation: share of the team's kills you took part in.", vision: "Vision score per minute, against your role.", survival: "Deaths per game: fewer is better (average 5).", damage: "Share of the team's damage to champions, against your role.", farm: "CS per minute, against your role." },
@@ -77,7 +77,7 @@ const T = dict(
     lpLoading: (n: number, of: number, since: string) => `Curve: ${n} of ${of} solo games loaded (since ${since}); the older ones arrive in a few minutes, reload to see them`,
     lpDay: (rec: string) => `Day: ${rec}`, lpOpen: "Enlarge the chart", lpClose: "Close", lpNow: (r: string) => `Now: ${r}`, lpWin: "Victory", lpLoss: "Defeat",
     lpEst: `Paler line: estimate (${TYPICAL} LP a game). Riot gives no LP history, so exact gains are recorded from your first visit here.`,
-    analyse: "Analysis",
+    analyse: "Analysis", analyseGame: "Analyse the game",
     lpCols: ["Day", "games", "Record", "LP", "Rank that evening"] as [string, string, string, string, string],
     tabs: { all: "All", solo: "Solo", flex: "Flex", aram: "ARAM" } as Record<string, string>,
   },
@@ -101,7 +101,7 @@ const T = dict(
       perfectBuild: "Build parfait", perfectShort: "Parfait", build: "Build",
       buildHelp: "Note de build : tes objets finis comparés au build que thebuild.gg recommande pour ce champion, ce rôle et cette compo ennemie. 100 %, c'est un build parfait (les parties avec moins de 3 objets finis ne sont pas notées).",
       titles: "Titres", level: (n: number) => `niveau ${n}`,
-      perfectBuilds: "Builds parfaits", perfectShortBuilds: "Parfaits", avgShort: "moy.", champRankHelp: (n: number) => `Classement sur ce champion parmi les ${n} joueurs suivis par thebuild.gg qui l'ont joué au moins 5 fois en classé solo (par rang solo, puis nombre de parties).`, avgBuild: "build moyen", avgScore: "Score moyen", bPerfect: "Build parfait", bPerfectTip: "Tu as fait exactement le build que thebuild.gg conseille pour ce champion, ce rôle et cette compo ennemie.", bScore: "Build", bScoreTip: "Tes objets finis comparés au build conseillé pour ce champion, ce rôle et cette compo ennemie.", bWhy: "Clique pour voir pourquoi", bYours: "Tes objets", bOurs: "Build conseillé pour cette partie", bClose: "Fermer", bVerdict: ["Conseillé", "Bonne alternative", "Courant, mais pas le meilleur ici", "Pas adapté à cette partie", "Nouvel objet : pas encore noté"] as [string, string, string, string, string], bNote: "Chaque objet fini compte : conseillé 100 %, bonne alternative 90 %, choix courant 50 %, le reste 0 %. Les objets non finis, l'objet de support et les objets trop récents pour nos données ne sont pas notés.", achievements: "Succès", notYet: "Pas encore", diffHelp: (mine: string, a: number, theirs: string, b: number) => `Plus gros écart de la partie entre deux joueurs du même rôle : ${mine} ${a} contre ${theirs} ${b} (score de partie)`, dayLpHelp: "LP gagnés ou perdus sur les parties classées solo de cette journée", achEarned: (n: number, of: number) => `Obtenu ${n} fois sur les ${of} dernières parties`, achNone: (of: number) => `Pas encore obtenu sur les ${of} dernières parties`,
+      perfectBuilds: "Builds parfaits", perfectShortBuilds: "Parfaits", avgShort: "moy.", champRankHelp: (n: number) => `Classement sur ce champion parmi les ${n} joueurs suivis par thebuild.gg qui l'ont joué au moins 5 fois en classé solo (par rang solo, puis nombre de parties).`, avgBuild: "build moyen", avgScore: "Score moyen", bPerfect: "Build parfait", bPerfectTip: "Tu as fait exactement le build que thebuild.gg conseille pour ce champion, ce rôle et cette compo ennemie.", bScore: "Build", bScoreTip: "Tes objets finis comparés au build conseillé pour ce champion, ce rôle et cette compo ennemie.", bWhy: "Clique pour voir pourquoi", bYours: "Tes objets", bOurs: "Build conseillé pour cette partie", bClose: "Fermer", bVerdict: ["Conseillé", "Bonne alternative", "Courant, mais pas le meilleur ici", "Pas adapté à cette partie", "Nouvel objet : pas encore noté"] as [string, string, string, string, string], bNote: "Chaque objet fini compte : conseillé 100 %, bonne alternative 90 %, choix courant 50 %, le reste 0 %. Les objets non finis, l'objet de support et les objets trop récents pour nos données ne sont pas notés.", crew: ["Très mauvaise équipe", "Mauvaise équipe", "Équipe moyenne", "Bonne équipe", "Très bonne équipe"] as string[], crewHelp: (n: number) => `Tes quatre coéquipiers ont eu un score de partie moyen de ${n} (50 : une partie moyenne)`, achievements: "Succès", notYet: "Pas encore", diffHelp: (mine: string, a: number, theirs: string, b: number) => `Plus gros écart de la partie entre deux joueurs du même rôle : ${mine} ${a} contre ${theirs} ${b} (score de partie)`, dayLpHelp: "LP gagnés ou perdus sur les parties classées solo de cette journée", achEarned: (n: number, of: number) => `Obtenu ${n} fois sur les ${of} dernières parties`, achNone: (of: number) => `Pas encore obtenu sur les ${of} dernières parties`,
       roleAvg: (r: string) => `pointillés : moyenne ${r}`, roleName: { TOP: "des toplaners", JUNGLE: "des junglers", MIDDLE: "des midlaners", BOTTOM: "des ADC", UTILITY: "des supports" } as Record<string, string>,
       ax: { combat: "Combat", presence: "Présence", vision: "Vision", survival: "Morts", damage: "Dégâts", farm: "Farm" },
       axHelp: { combat: "KDA : (kills + assists) / morts. La moyenne est de 3.", presence: "Participation aux kills : part des kills de l'équipe où tu étais.", vision: "Score de vision par minute, comparé à ton rôle.", survival: "Morts par partie : moins c'est mieux (moyenne 5).", damage: "Part des dégâts de l'équipe aux champions, comparée à ton rôle.", farm: "CS par minute, comparé à ton rôle." },
@@ -124,7 +124,7 @@ const T = dict(
       lpLoading: (n: number, of: number, since: string) => `Courbe : ${n} parties solo chargées sur ${of} (depuis le ${since}) ; les plus anciennes arrivent en quelques minutes, recharge pour les voir`,
       lpDay: (rec: string) => `Journée : ${rec}`, lpOpen: "Agrandir le graphique", lpClose: "Fermer", lpNow: (r: string) => `Actuel : ${r}`, lpWin: "Victoire", lpLoss: "Défaite",
       lpEst: `Trait pâle : estimation (${TYPICAL} LP par partie). Riot ne fournit pas l'historique des LP, les gains exacts sont enregistrés à partir de ta première visite ici.`,
-      analyse: "Analyse",
+      analyse: "Analyse", analyseGame: "Analyser la partie",
       lpCols: ["Jour", "parties", "Bilan", "LP", "Rang le soir"] as [string, string, string, string, string],
       tabs: { all: "Toutes", solo: "Solo", flex: "Flex", aram: "ARAM" },
     },
@@ -492,11 +492,98 @@ async function Elo({ cluster, platform, puuid, solo, snaps, L, bare }: { cluster
 const ROLE_ORDER = ["TOP", "JUNGLE", "MIDDLE", "BOTTOM", "UTILITY"];
 const ROLE_COLOR: Record<string, string> = { TOP: "#e0a458", JUNGLE: "#7fc8a9", MIDDLE: "#c9a0dc", BOTTOM: "#e58fb1", UTILITY: "#8fa8e8" };
 
+/** Each kind of ping: Riot's field, its colour (for the bar) and the game's own icon (public/pings, from CommunityDragon). */
+const PINGS: { key: keyof MatchPlayer; fr: string; en: string; c: string; img: string }[] = [
+  { key: "assistMePings", fr: "Besoin d'aide", en: "Assist me", c: "#4fd18b", img: "assist" },
+  { key: "enemyMissingPings", fr: "Ennemi disparu", en: "Enemy missing", c: "#f2c94c", img: "mia_new" },
+  { key: "onMyWayPings", fr: "En route", en: "On my way", c: "#5aa9f0", img: "on_my_way_new" },
+  { key: "enemyVisionPings", fr: "Vision ennemie", en: "Enemy vision", c: "#ef5a5a", img: "area_is_warded_small_red_new" },
+  { key: "needVisionPings", fr: "Besoin de vision", en: "Need vision", c: "#4fd18b", img: "need_ward" },
+  { key: "dangerPings", fr: "Attention", en: "Caution", c: "#ef5a5a", img: "caution" },
+  { key: "getBackPings", fr: "Repli", en: "Retreat", c: "#ef8a5a", img: "retreat" },
+  { key: "allInPings", fr: "Tout donner", en: "All in", c: "#f2c94c", img: "all_in" },
+  { key: "pushPings", fr: "Push", en: "Push", c: "#4fd18b", img: "push" },
+  { key: "holdPings", fr: "Attendre", en: "Hold", c: "#c9c9c9", img: "hold" },
+  { key: "visionClearedPings", fr: "Vision nettoyée", en: "Vision cleared", c: "#5aa9f0", img: "cleared" },
+];
+
+/** Pings over the recent games: total and per game for each kind, the most used first, a soft bar behind each line. */
+async function PingStats({ cluster, puuid, L }: { cluster: string; puuid: string; L: L }) {
+  const { f, d } = L;
+  const fr = L.lang === "fr";
+  let lines;
+  try { ({ lines } = await loadLines(cluster, puuid)); } catch { return null; }
+  const with_ = lines.filter((l) => !l.remake && l.me.assistMePings !== undefined);
+  if (with_.length < 3) return null;
+  const rows = PINGS.map((p) => ({ ...p, n: with_.reduce((x, l) => x + ((l.me[p.key] as number | undefined) ?? 0), 0) })).filter((p) => p.n > 0).sort((a, b) => b.n - a.n);
+  if (!rows.length) return null;
+  const total = rows.reduce((x, r) => x + r.n, 0), max = rows[0].n, g = with_.length;
+  return (
+    <section className={`${PANEL} p-4`}>
+      <h2 className={HEAD}>{fr ? "Pings au total" : "Total pings"}</h2>
+      <p style={{ marginTop: 2, fontSize: 11, color: "var(--color-mute)" }}>{fr ? `Sur tes ${g} dernières parties` : `Over your last ${g} games`}</p>
+      <ul className="pg">
+        {rows.map((r) => (
+          <li key={r.key} style={{ "--c": r.c, "--w": `${(r.n / max) * 100}%` } as React.CSSProperties}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={`/pings/${r.img}.png`} alt="" width={22} height={22} />
+            <span className="pg-name">{fr ? r.fr : r.en}</span>
+            <span className="pg-num"><b>{f.n(r.n)}</b><small>{d(r.n / g)} / {fr ? "partie" : "game"}</small></span>
+          </li>
+        ))}
+      </ul>
+      <p className="pg-total"><span>Total</span><b>{f.n(total)}</b><small>{d(total / g)} / {fr ? "partie" : "game"}</small></p>
+    </section>
+  );
+}
+
+/**
+ * The players met most often on the same team in the recent games (twice or more): their name, the games together and the
+ * win rate. Their face is the champion they played most often beside this player. Each line opens their profile.
+ */
+async function PlayedWith({ cluster, puuid, region, L }: { cluster: string; puuid: string; region: string; L: L }) {
+  const { f } = L;
+  const fr = L.lang === "fr";
+  let lines;
+  try { ({ lines } = await loadLines(cluster, puuid)); } catch { return null; }
+  const by = new Map<string, { name: string; tag: string; games: number; wins: number; champs: Map<number, number> }>();
+  for (const l of lines) {
+    if (l.remake) continue;
+    for (const p of l.teams[0]) {
+      if (p.puuid === puuid || !p.riotIdGameName) continue;
+      const e = by.get(p.puuid) ?? { name: p.riotIdGameName, tag: p.riotIdTagline ?? "", games: 0, wins: 0, champs: new Map() };
+      e.games++; if (l.win) e.wins++; e.champs.set(p.championId, (e.champs.get(p.championId) ?? 0) + 1);
+      by.set(p.puuid, e);
+    }
+  }
+  const top = [...by.values()].filter((e) => e.games >= 2).sort((a, b) => b.games - a.games || b.wins - a.wins).slice(0, 4);
+  if (!top.length) return null;
+  return (
+    <section className={`${PANEL} p-4`}>
+      <h2 className={HEAD}>{fr ? "Joué avec" : "Played with"}</h2>
+      <ul className="pw">
+        {top.map((e) => {
+          const champ = championByKey([...e.champs].sort((a, b) => b[1] - a[1])[0][0]), w = pct(e.wins, e.games);
+          return (
+            <li key={`${e.name}#${e.tag}`}>
+              <Link href={`/player/${region}/${riotIdSlug(e.name, e.tag)}`} className="pw-row">
+                {champ && <Icon kind="champion" id={champ.id} alt="" size={36} className="pw-face" />}
+                <span className="pw-who"><b className="truncate">{e.name}</b><small>{e.games} {fr ? "parties" : "games"}</small></span>
+                <span className="pw-wr"><b className={wrTone(w)}>{f.pct(w / 100, 0)}</b><small>{e.wins}{L.t.w} - {e.games - e.wins}{L.t.l}</small></span>
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}
+
 /**
  * Left column: the statistics of the solo games of the last twelve months (stored on disk as they are read):
  * averages, roles, champions, and how the win rate moves with the length of the game, the side, the start of a session.
  */
-async function SeasonStats({ cluster, puuid, L, champsHref }: { cluster: string; puuid: string; L: L; champsHref?: string }) {
+async function SeasonStats({ cluster, puuid, L }: { cluster: string; puuid: string; L: L }) {
   const { f, d } = L;
   const tr = (en: string, fr: string) => (L.lang === "fr" ? fr : en);
   let data;
@@ -511,8 +598,6 @@ async function SeasonStats({ cluster, puuid, L, champsHref }: { cluster: string;
     );
   }
   const n = games.length, wins = games.filter((g) => g.win).length, wr = wins / n;
-  const sum = (k: "k" | "d" | "a") => games.reduce((x, g) => x + (g[k] ?? 0), 0);
-  const K = sum("k") / n, D = sum("d") / n, A = sum("a") / n;
   const group = <T extends string | number>(key: (g: SoloGame) => T) => {
     const m = new Map<T, { games: number; wins: number; k: number; d: number; a: number }>();
     for (const g of games) {
@@ -523,7 +608,6 @@ async function SeasonStats({ cluster, puuid, L, champsHref }: { cluster: string;
     return [...m.entries()].sort((a, b) => b[1].games - a[1].games);
   };
   const roles = group((g) => g.role || "").filter(([r]) => ROLE_ORDER.includes(r));
-  const champs = group((g) => g.championId).slice(0, 5);
   const roleName: Record<string, string> = { TOP: "Top", JUNGLE: "Jungle", MIDDLE: "Mid", BOTTOM: "Bot", UTILITY: "Support" };
   const main = roles[0];
   // Donut: one arc per role, a small gap between them.
@@ -543,9 +627,9 @@ async function SeasonStats({ cluster, puuid, L, champsHref }: { cluster: string;
     cut(tr("Red side", "Côté rouge"), games.filter((g) => g.side === 200)),
   ].filter((h) => h.n >= 5);
   const pts = (x: number) => `${x > 0 ? "+" : x < 0 ? "−" : ""}${d(Math.abs(x) * 100)} pts`;
-  const sub: React.CSSProperties = { fontSize: 10.5, fontWeight: 800, letterSpacing: "0.07em", textTransform: "uppercase", color: "var(--color-label)" };
+  // Same size, weight and spacing as every panel title (HEAD), so all titles of the profile read alike.
+  const sub: React.CSSProperties = { fontSize: 11, fontWeight: 700, letterSpacing: "0.05em", textTransform: "uppercase", color: "var(--color-label)" };
   const rule: React.CSSProperties = { marginTop: 16, paddingTop: 14, borderTop: "1px solid rgba(255,255,255,0.07)" };
-  const maxChamp = Math.max(1, ...champs.map(([, v]) => v.games));
   return (
     <section className={`${PANEL} p-4`}>
       <h2 className={HEAD}>{tr("Statistics", "Statistiques")}</h2>
@@ -553,21 +637,8 @@ async function SeasonStats({ cluster, puuid, L, champsHref }: { cluster: string;
         {tr(`Solo queue, last 12 months · ${n} games`, `Classé solo, 12 derniers mois · ${n} parties`)}{games.length < data.total - 5 ? tr(` read of ${data.total}`, ` lues sur ${data.total}`) : ""}
       </p>
 
-      <div style={{ marginTop: 12, display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: 6, textAlign: "center" }}>
-        {[
-          [tr("Avg KDA", "KDA moyen"), <span key="k">{d(K)}<span className="font-normal text-mute"> / </span><span className="text-enemy">{d(D)}</span><span className="font-normal text-mute"> / </span>{d(A)}</span>],
-          [tr("Played", "Jouées"), f.n(n)],
-          [tr("Win rate", "% victoire"), <span key="w" className={wrTone(wr * 100)}>{f.pct(wr, 1)}</span>],
-        ].map(([label, value], i) => (
-          <div key={i} style={{ padding: "9px 4px", borderRadius: 8, background: "rgba(255,255,255,0.04)", boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.06)" }}>
-            <p style={{ ...sub, fontSize: 9.5 }}>{label}</p>
-            <p style={{ marginTop: 3, fontSize: i === 0 ? 13 : 17, lineHeight: "22px", fontWeight: 800, fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap" }}>{value}</p>
-          </div>
-        ))}
-      </div>
-
       {main && (
-        <div style={rule}>
+        <div style={{ marginTop: 14 }}>
           <p style={sub}>{tr("Roles played", "Rôles joués")}</p>
           <div style={{ marginTop: 10, display: "flex", alignItems: "center", gap: 10 }}>
             <div style={{ position: "relative", width: 84, height: 84, flex: "none" }}>
@@ -603,59 +674,20 @@ async function SeasonStats({ cluster, puuid, L, champsHref }: { cluster: string;
         </div>
       )}
 
-      <div style={rule}>
-        <p style={sub}>{tr("Most played champions", "Champions les plus joués")}</p>
-        <ul style={{ marginTop: 8, display: "grid", gap: 7 }}>
-          {champs.map(([id, v]) => {
-            const ch = championByKey(id as number), w = pct(v.wins, v.games);
-            return ch && (
-              <li key={id}>
-                <Link href={`/build/${ch.id}`} className="-mx-2 flex items-center gap-2.5 rounded-md px-2 py-1 hover:bg-white/[0.05]">
-                  <Icon kind="champion" id={ch.id} alt="" size={34} className="rounded-md" />
-                  <span style={{ flex: 1, minWidth: 0 }}>
-                    <span style={{ display: "flex", justifyContent: "space-between", gap: 6, fontSize: 13, fontWeight: 700 }}>
-                      <span className="truncate">{ch.name}</span>
-                      <span className={`tabular-nums ${wrTone(w)}`}>{f.pct(w / 100, 0)}</span>
-                    </span>
-                    <span style={{ display: "flex", justifyContent: "space-between", gap: 6, fontSize: 10.5, color: "var(--color-mute)", fontVariantNumeric: "tabular-nums" }}>
-                      <span>{d(v.k / v.games)} / {d(v.d / v.games)} / {d(v.a / v.games)}</span>
-                      <span>{v.games} {tr("games", "parties")}</span>
-                    </span>
-                    <span style={{ marginTop: 3, display: "block", height: 3, borderRadius: 3, background: "rgba(255,255,255,0.06)" }}>
-                      <span style={{ display: "block", height: "100%", width: `${(v.games / maxChamp) * 100}%`, borderRadius: 3, background: "rgba(255,255,255,0.42)" }} />
-                    </span>
-                  </span>
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
-        {/* The full per-champion statistics live in the profile's Champions tab: one line leads there. */}
-        {champsHref && (
-          <Link href={champsHref} className="season-more">
-            <span>{tr("Stats per champion", "Stats par champion")}</span>
-            <svg aria-hidden viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M6 3.5 10.5 8 6 12.5" /></svg>
-          </Link>
-        )}
-      </div>
-
       {habits.length > 0 && (
         <div style={rule}>
           <p style={sub}>{tr("Habits", "Données comportementales")}</p>
           <p style={{ marginTop: 3, fontSize: 10.5, lineHeight: 1.4, color: "var(--color-mute)" }}>{tr(`Win rate in each case; the mark is your overall ${f.pct(wr, 0)}.`, `Taux de victoire dans chaque cas ; le repère est ta moyenne de ${f.pct(wr, 0)}.`)}</p>
-          <ul style={{ marginTop: 10, display: "grid", gap: 10 }}>
+          {/* One glass line per case: the case and its games, the win rate with how far it is from the average in a
+              coloured chip, then a thin bar with a white tick at the average. */}
+          <ul className="hb">
             {habits.map((h) => {
               const up = h.wr >= wr;
               return (
-                <li key={h.label} title={`${h.n} ${tr("games", "parties")}`}>
-                  <p style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 8, fontSize: 12 }}>
-                    <span style={{ fontWeight: 600 }}>{h.label} <span style={{ fontSize: 10.5, color: "var(--color-mute)", fontWeight: 400 }}>· {h.n}</span></span>
-                    <span style={{ fontWeight: 800, fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap" }}>{f.pct(h.wr, 0)} <span style={{ fontSize: 10.5, fontWeight: 600, color: "var(--color-mute)" }}>{pts(h.wr - wr)}</span></span>
-                  </p>
-                  <div style={{ position: "relative", marginTop: 4, height: 6, borderRadius: 4, background: "rgba(255,255,255,0.06)" }}>
-                    <span style={{ display: "block", height: "100%", width: `${Math.max(2, h.wr * 100)}%`, borderRadius: 4, background: up ? "var(--color-ally)" : "var(--color-enemy)" }} />
-                    <span aria-hidden style={{ position: "absolute", top: -2, bottom: -2, left: `${wr * 100}%`, width: 2, borderRadius: 2, background: "#f2f5f1" }} />
-                  </div>
+                <li key={h.label} className={up ? "is-up" : "is-down"} title={`${h.n} ${tr("games", "parties")}`}>
+                  <span className="hb-txt"><b>{h.label}</b><small>{h.n} {tr("games", "parties")}</small></span>
+                  <span className="hb-num"><b>{f.pct(h.wr, 0)}</b><i>{pts(h.wr - wr)}</i></span>
+                  <span className="hb-bar" style={{ "--w": `${Math.max(2, h.wr * 100)}%`, "--avg": `${wr * 100}%` } as React.CSSProperties} />
                 </li>
               );
             })}
@@ -698,7 +730,7 @@ type ChampRow = { championId: number; games: number; wins: number; k: number; d:
  * the solo queue (and a solo rank), the ranked solo games of the season we have read, with the LP each champion won or
  * lost; with Flex or ARAM, the recent games of that queue (no LP there).
  */
-async function Champions({ cluster, puuid, queue, L, ranks, solo, snaps }: { cluster: string; puuid: string; queue?: number; L: L; ranks?: Promise<Map<number, { rank: number; total: number; games: number }>>; solo?: Rank | null; snaps?: Snap[] | null }) {
+async function Champions({ cluster, puuid, queue, L, ranks, solo, snaps, champsHref }: { cluster: string; puuid: string; queue?: number; L: L; champsHref?: string; ranks?: Promise<Map<number, { rank: number; total: number; games: number }>>; solo?: Rank | null; snaps?: Snap[] | null }) {
   const { t, f, d } = L;
   const fr = L.lang === "fr";
   let rows: ChampRow[] = [];
@@ -748,6 +780,13 @@ async function Champions({ cluster, puuid, queue, L, ranks, solo, snaps }: { clu
           </li>
         ))}
       </ol>
+      {/* The full per-champion statistics live in the profile's Champions tab: one line leads there. */}
+      {champsHref && (
+        <Link href={champsHref} className="season-more">
+          <span>{fr ? "Stats par champion" : "Stats per champion"}</span>
+          <svg aria-hidden viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M6 3.5 10.5 8 6 12.5" /></svg>
+        </Link>
+      )}
     </section>
   );
 }
@@ -797,7 +836,15 @@ function Detail({ l, region, puuid, L }: { l: Line; region: string; puuid: strin
   const top = Math.max(1, ...l.teams.flat().map((p) => p.totalDamageDealtToChampions));
   const everyone = l.teams.flat().map((p) => p.puuid).filter(Boolean);
   return (
-    <div className="space-y-3 overflow-x-auto rounded-b-[36px] bg-black/25 p-3 ring-1 ring-white/[0.07]">
+    <div className="row-detail space-y-3 overflow-x-auto p-3">
+      {/* The full analysis of this game: a wide frosted button at the top of the details. */}
+      {!l.remake && (
+        <Link href={`/player/${region}/${riotIdSlug(l.me.riotIdGameName ?? "", l.me.riotIdTagline ?? "")}/match/${l.id}`} className="an-cta">
+          <svg aria-hidden viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M2 13.5h12M3.5 10.5l3-3.5 2.5 2 3.5-5" /></svg>
+          <b>{t.analyseGame}</b>
+          <svg aria-hidden className="an-go" viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
+        </Link>
+      )}
       {l.teams.map((team, side) => {
         const win = team[0]?.win, kills = team.reduce((n, p) => n + p.kills, 0);
         return (
@@ -896,10 +943,8 @@ function Items({ me, size = 20, lang, line = false }: { me: MatchPlayer; size?: 
   const box = (id: number, i: number, round = false) => {
     const it = id ? itemText(id, lang) : undefined;
     return it
-      // In the 10-player table each item opens its page (the row above sits in a <summary>, where a click opens the game).
-      ? line
-        ? <Link key={i} href={`/item/${id}`} className={`item-link ${round ? "rounded-full" : "rounded"}`}><Icon kind="item" id={id} alt={it.name} size={size} className={round ? "rounded-full" : "rounded"} /></Link>
-        : <Icon key={i} kind="item" id={id} alt={it.name} size={size} className={round ? "rounded-full" : "rounded"} />
+      // Every item opens its page, in the row (a link inside the <summary> navigates instead of opening the game) and in the table.
+      ? <Link key={i} href={`/item/${id}`} className={`item-link ${round ? "rounded-full" : "rounded"}`}><Icon kind="item" id={id} alt={it.name} size={size} className={round ? "rounded-full" : "rounded"} /></Link>
       : <span key={i} aria-hidden style={{ width: size, height: size }} className={`bg-black/30 ring-1 ring-inset ring-white/[0.06] ${round ? "rounded-full" : "rounded"}`} />;
   };
   return (
@@ -1024,12 +1069,21 @@ function Row({ l, now, region, puuid, L, snaps, bs }: { l: Line; now: number; re
     const a = of(true), b = of(false);
     return a && b ? { role, d: a.score - b.score, a: a.score, b: b.score, mine: championByKey(a.championId)?.name ?? "", theirs: championByKey(b.championId)?.name ?? "" } : null;
   }).filter((x) => x !== null).sort((x, y) => Math.abs(y.d) - Math.abs(x.d)).find((x) => Math.abs(x.d) >= DIFF_MIN) ?? null;
+  // How the four teammates played: their average game score, without the +5 / −5 the result adds, against 50 (an average game).
+  const mates = l.teams.flat().filter((p) => p.teamId === me.teamId && p.puuid !== me.puuid);
+  const crew = l.remake || mates.length < 4 ? null : (() => {
+    // Like DPM: the teammates' scores as shown, win or loss bonus included. Bands matched on DPM games (their scores
+    // spread about 1.4 times wider than ours around 50: their 30 is about our 36).
+    const avg = mates.reduce((x, p) => x + p.score, 0) / mates.length;
+    const lvl = avg >= 64 ? 2 : avg >= 56 ? 1 : avg >= 44 ? 0 : avg >= 37 ? -1 : -2;
+    return { lvl, avg: Math.round(avg) };
+  })();
   const tone = l.remake ? "row-card row-remake" : l.win ? "row-card row-win" : "row-card row-loss";
   const mm = `${Math.floor(l.minutes)}:${String(Math.floor((l.minutes % 1) * 60)).padStart(2, "0")}`;
   return (
     <li data-match={l.id} className="row-in">
     <details className="group">
-    <summary className={`lift block cursor-pointer list-none py-1.5 pl-5 pr-4 group-open:rounded-b-none [&::-webkit-details-marker]:hidden ${tone}`}>
+    <summary className={`lift block cursor-pointer list-none py-2 pl-5 pr-4 group-open:rounded-b-none [&::-webkit-details-marker]:hidden ${tone}`}>
       <div className="flex flex-wrap items-center gap-x-2 gap-y-2 lg:flex-nowrap lg:justify-between">
       <div className="w-[6.5rem] shrink-0 whitespace-nowrap leading-tight">
         <p className="q-name text-[11.5px] font-semibold text-ink">{QUEUES[l.queue] ?? t.other}</p>
@@ -1057,19 +1111,23 @@ function Row({ l, now, region, puuid, L, snaps, bs }: { l: Line; now: number; re
         {mate && <span className="duo-back relative -ml-2 mr-1 self-end max-xl:hidden">{portrait(mate, 26, (n) => n)}{roleIcon(mate.teamPosition, "-bottom-1 -right-1 size-[13px]", 9)}</span>}
         <Loadout p={me} size={18} L={L} />
       </div>
-      <div className="w-[5.25rem] shrink-0 text-center leading-tight tabular-nums">
+      <div className="w-[7rem] shrink-0 text-center leading-tight tabular-nums">
         <p className="text-[14px] font-bold">{me.kills}<span className="font-normal text-mute/60"> / </span><span className="text-enemy">{me.deaths}</span><span className="font-normal text-mute/60"> / </span>{me.assists}</p>
         <p className={`text-[11px] font-semibold ${me.deaths ? "text-mute" : "text-ink"}`}>{me.deaths ? `${d(ratio)} KDA` : t.perfect}</p>
+        {/* How good the teammates were, from their game scores: first, then what made the difference beside it. */}
+        {crew && <span className={`crew is-${["vlow", "low", "mid", "high", "vhigh"][crew.lvl + 2]}`} title={t.crewHelp(crew.avg)}>{t.crew[crew.lvl + 2]}</span>}
+      </div>
+      <div className="w-[5rem] shrink-0 whitespace-nowrap pl-1 text-[11px] leading-[1.4] tabular-nums text-mute max-xl:hidden">
+        {/* Farm for every role; a support's job is vision instead: their vision score (per minute on hover). CS stay in the detail. */}
+        {me.teamPosition === "UTILITY"
+          ? <p className="font-bold text-ink" title={`${d(me.visionScore / Math.max(1, l.minutes))} / min`}>{me.visionScore} vision</p>
+          : <p className="font-bold text-ink">{d(l.cs / Math.max(1, l.minutes))} CS/m</p>}
+        <p>{f.pct(l.kp, 0)} {t.kp}</p>
         {/* The lane that decided the game: the role where the two same-role players' scores are furthest apart. */}
         {gap && <span className={`role-diff ${gap.d > 0 ? "is-up" : "is-down"}`} title={t.diffHelp(gap.mine, gap.a, gap.theirs, gap.b)}>{ROLE_SHORT[gap.role]} diff</span>}
       </div>
-      <div className="w-[4.25rem] shrink-0 whitespace-nowrap text-[11px] leading-[1.4] tabular-nums text-mute max-xl:hidden">
-        {/* Farm matters for every role but support: bold there, plain for a support. */}
-        <p className={me.teamPosition === "UTILITY" ? "" : "font-bold text-ink"}>{d(l.cs / Math.max(1, l.minutes))} CS/m</p>
-        <p>{f.pct(l.kp, 0)} {t.kp}</p>
-      </div>
       <span className="flex shrink-0 items-center gap-2">
-        <Items me={me} size={20} lang={L.lang} />
+        <Items me={me} size={22} lang={L.lang} />
         {bs ? (
           <BuildCell pct={bs.pct} perfect={bs.perfect} href={`/player/${region}/${riotIdSlug(me.riotIdGameName ?? "", me.riotIdTagline ?? "")}/match/${l.id}#build`} more={L.lang === "fr" ? "Voir l'analyse complète du build" : "See the full build review"}
             mine={bs.mine.map((m) => ({ ...m, name: itemText(m.id, L.lang)?.name ?? "" }))}
@@ -1085,17 +1143,12 @@ function Row({ l, now, region, puuid, L, snaps, bs }: { l: Line; now: number; re
           <span className="absolute -left-1.5 -top-1.5 z-20 rounded bg-[#141722] px-1 text-[8px] font-extrabold text-mute ring-1 ring-white/15">{t.vs}</span>
         </span>)}
       </div>
-      <div className="flex shrink-0 items-center gap-2 max-sm:ml-auto">
+      <div className="flex shrink-0 items-center gap-2.5 max-sm:ml-auto">
         {!l.remake ? <ScoreGauge p={me} L={L} /> : <span className="w-16" />}
-        {/* The game's analysis: a small round button next to the score. */}
-        {!l.remake && (
-          <Link href={`/player/${region}/${riotIdSlug(me.riotIdGameName ?? "", me.riotIdTagline ?? "")}/match/${l.id}`} title={t.analyse} aria-label={t.analyse}
-            className="ui-green-ic grid size-7 place-items-center rounded-full bg-white/[0.07] text-mute ring-1 ring-white/[0.12] transition-colors hover:bg-white/15 hover:text-ink">
-            <svg aria-hidden viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M2 13.5h12M3.5 10.5l3-3.5 2.5 2 3.5-5" /></svg>
-          </Link>
-        )}
-        {l.remake && <span className="size-7" aria-hidden />}
-        <svg aria-hidden viewBox="0 0 12 12" className="size-3.5 text-mute transition-transform group-open:rotate-180" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="m3 4.5 3 3 3-3" /></svg>
+        {/* The arrow that opens the game's details (where the full analysis is offered). */}
+        <span className="row-open grid size-8 place-items-center rounded-full">
+          <svg aria-hidden viewBox="0 0 12 12" className="size-3.5 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="m3 4.5 3 3 3-3" /></svg>
+        </span>
       </div>
       </div>
     </summary>
@@ -1459,13 +1512,19 @@ export default async function PlayerPage({ params, searchParams }: Props) {
             ))}
           </nav>
           <Suspense key={tab[0]} fallback={<div className="skel h-64 rounded-lg" />}>
-            <Champions cluster={reg.cluster} puuid={account.puuid} queue={queue} L={L} ranks={champRanksP} solo={solo} snaps={snaps} />
+            <Champions cluster={reg.cluster} puuid={account.puuid} queue={queue} L={L} ranks={champRanksP} solo={solo} snaps={snaps} champsHref={`${self}?view=champions`} />
           </Suspense>
           {solo && (
             <Suspense fallback={<div className="skel h-96 rounded-lg" />}>
-              <SeasonStats champsHref={`${self}?view=champions`} cluster={reg.cluster} puuid={account.puuid} L={L} />
+              <SeasonStats cluster={reg.cluster} puuid={account.puuid} L={L} />
             </Suspense>
           )}
+          <Suspense fallback={null}>
+            <PlayedWith cluster={reg.cluster} puuid={account.puuid} region={region} L={L} />
+          </Suspense>
+          <Suspense fallback={null}>
+            <PingStats cluster={reg.cluster} puuid={account.puuid} L={L} />
+          </Suspense>
         </aside>
         <div className="min-w-0 space-y-3">
           <Suspense key={tab[0]} fallback={<div className="space-y-1.5">{[0, 1, 2, 3, 4].map((i) => <div key={i} className="skel h-16 rounded-md" />)}</div>}>

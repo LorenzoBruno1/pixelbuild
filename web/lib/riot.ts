@@ -112,6 +112,9 @@ export type MatchPlayer = {
   /** Every rune taken, with its end-of-game values (var1 to var3: damage dealt, mana restored…; absent on games cached before they were kept). */
   perks?: { styles: { style: number; selections: { perk: number; var1?: number; var2?: number; var3?: number }[] }[] };
   firstTowerKill?: boolean; firstTowerAssist?: boolean;
+  /** Pings sent during the game, by kind (absent on games cached before they were kept). */
+  assistMePings?: number; enemyMissingPings?: number; onMyWayPings?: number; enemyVisionPings?: number; needVisionPings?: number;
+  pushPings?: number; allInPings?: number; getBackPings?: number; holdPings?: number; dangerPings?: number; visionClearedPings?: number; commandPings?: number;
   /** A few of Riot's end-of-game "challenges" counters (per player unless the name says team), for the badges. */
   challenges?: Partial<Record<ChallengeKey, number>>;
 };
@@ -138,7 +141,9 @@ const KEEP = ["puuid", "teamId", "win", "championId", "teamPosition", "riotIdGam
   "totalMinionsKilled", "neutralMinionsKilled", "visionScore", "totalDamageDealtToChampions", "goldEarned", "champLevel", "gameEndedInEarlySurrender",
   "item0", "item1", "item2", "item3", "item4", "item5", "item6", "summoner1Id", "summoner2Id",
   "participantId", "wardsPlaced", "wardsKilled", "visionWardsBoughtInGame", "firstBloodKill", "firstBloodAssist", "totalDamageTaken", "damageDealtToTurrets",
-  "damageDealtToObjectives", "turretTakedowns", "largestMultiKill", "largestKillingSpree", "totalTimeSpentDead", "timeCCingOthers", "objectivesStolen", "totalHealsOnTeammates", "totalDamageShieldedOnTeammates", "firstTowerKill", "firstTowerAssist"] as const;
+  "damageDealtToObjectives", "turretTakedowns", "largestMultiKill", "largestKillingSpree", "totalTimeSpentDead", "timeCCingOthers", "objectivesStolen", "totalHealsOnTeammates", "totalDamageShieldedOnTeammates", "firstTowerKill", "firstTowerAssist",
+  "assistMePings", "enemyMissingPings", "onMyWayPings", "enemyVisionPings", "needVisionPings", "pushPings", "allInPings", "getBackPings", "holdPings",
+  "dangerPings", "visionClearedPings", "commandPings"] as const;
 export const OBJECTIVES = ["tower", "dragon", "baron", "horde", "riftHerald"] as const;
 /** A finished game never changes: kept for a day, trimmed to the fields we show (a raw match is ~40 KB, the isolate has 128 MB). */
 export const getMatch = (cluster: string, id: string) =>

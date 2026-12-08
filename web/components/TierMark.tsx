@@ -23,15 +23,24 @@ export function TierShape({ tier }: { tier: string }) {
 // Riot's mini crests (public/rank-mini, the same ones the LP curve draws) come in different boxes: each is shown at its own
 // box size times one scale, so they all read the same size.
 const MINI_BOX: Record<string, [number, number]> = { iron: [17, 12], bronze: [18, 12], silver: [18, 12], gold: [17, 13], platinum: [20, 20], emerald: [20, 20], diamond: [20, 20], master: [17, 15], grandmaster: [17, 15], challenger: [17, 15] };
+// Where the drawing really sits inside each box (x, y, width, height, measured on the files): platinum, emerald and diamond
+// have empty room above and below. The crest is centred on its drawing, not on its box, so it lines up with the text beside it.
+const MINI_INK: Record<string, [number, number, number, number]> = {
+  iron: [0.97, 0, 16.03, 11.31], bronze: [0.97, 0.07, 16.05, 11.25], silver: [0.97, 0.07, 16.05, 11.25], gold: [0, 0.15, 16.03, 12.66],
+  platinum: [1.95, 3.15, 16.1, 12.81], emerald: [1.95, 3.07, 16.1, 12.81], diamond: [0.97, 3, 18.05, 12.88],
+  master: [0.97, 0, 16.03, 14.98], grandmaster: [0.97, 0, 16.03, 14.98], challenger: [0.97, 0, 16.03, 14.98],
+};
 
 export function TierMark({ tier, size = 16, className, style }: { tier: string; size?: number; className?: string; style?: React.CSSProperties }) {
   const t = tier.toLowerCase();
   if (!MINI_BOX[t]) return <svg aria-hidden viewBox="0 0 20 16" width={size * 1.25} height={size} className={className} style={{ flex: "none", ...style }}><TierShape tier={tier} /></svg>;
-  const [w, h] = MINI_BOX[t], k = (size * 1.15) / 13;
+  const [w, h] = MINI_BOX[t], [ix, iy, iw, ih] = MINI_INK[t], k = (size * 1.15) / 13;
+  const W = size * 1.35, H = size * 1.15;
   return (
-    <span aria-hidden className={className} style={{ display: "inline-grid", placeItems: "center", flex: "none", width: size * 1.35, height: size * 1.15, verticalAlign: "middle", ...style }}>
+    <span aria-hidden className={className} style={{ position: "relative", display: "inline-block", flex: "none", width: W, height: H, verticalAlign: "middle", ...style }}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={`/rank-mini/${t}.svg`} alt="" width={w * k} height={h * k} style={{ width: w * k, height: h * k, maxWidth: "none" }} />
+      <img src={`/rank-mini/${t}.svg`} alt="" width={w * k} height={h * k}
+        style={{ position: "absolute", left: W / 2 - (ix + iw / 2) * k, top: H / 2 - (iy + ih / 2) * k, width: w * k, height: h * k, maxWidth: "none" }} />
     </span>
   );
 }

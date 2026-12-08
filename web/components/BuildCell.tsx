@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useRef, useState } from "react";
 
 type It = { id: number; name: string };
@@ -11,8 +12,10 @@ type Props = {
 };
 
 const icon = (id: number, name: string, size: number) => (
-  // eslint-disable-next-line @next/next/no-img-element
-  <img src={`/dd/item/${id}.webp`} alt={name} width={size} height={size} style={{ borderRadius: 6, flex: "none" }} />
+  <Link href={`/item/${id}`} className="item-link" style={{ display: "block", flex: "none", borderRadius: 6 }}>
+    {/* eslint-disable-next-line @next/next/no-img-element */}
+    <img src={`/dd/item/${id}.webp`} alt={name} width={size} height={size} style={{ display: "block", borderRadius: 6 }} />
+  </Link>
 );
 /** 0 recommended, 1 offered swap, 2 common pick, 3 neither. */
 const rank = (v: number) => (v < 0 ? 4 : v >= 1 ? 0 : v >= 0.9 ? 1 : v >= 0.5 ? 2 : 3);

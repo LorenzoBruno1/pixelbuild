@@ -5,8 +5,8 @@ import { useMemo, useState } from "react";
 import { Coins } from "@/components/GoldIcon";
 
 export type BrowserItem = { id: number; name: string; gold: string; games: string; guide: boolean; cats: string[] };
-export type CatGroup = { label: string; cats: Tile[] };
-type Tile = { key: string; label: string; icons: number[]; count: number };
+export type CatGroup = { key: string; label: string; cats: Tile[] };
+type Tile = { key: string; label: string };
 
 /** Folds accents and case, so "echo" finds "Écho de Luden". */
 const fold = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
@@ -15,8 +15,8 @@ const fold = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCas
  * The items list with a search field and a menu of what the items do (damage, survival, utility). Everything shows
  * at first; one effect at a time narrows the list, and the search works within it.
  */
-export function ItemBrowser({ items, groups, all, start, t }: {
-  items: BrowserItem[]; groups: CatGroup[]; all: { icons: number[]; count: number }; start: string;
+export function ItemBrowser({ items, groups, start, t }: {
+  items: BrowserItem[]; groups: CatGroup[]; start: string;
   t: { all: string; search: string; guide: string; none: string; one: string; many: string; filter: string };
 }) {
   const [cat, setCat] = useState(groups.some((g) => g.cats.some((c) => c.key === start)) ? start : "all");
@@ -42,19 +42,13 @@ export function ItemBrowser({ items, groups, all, start, t }: {
       </div>
 
       <nav aria-label={t.filter} className="it-menu mt-4">
-        {/* First column: everything, then the shop (boots, wards, potions); then one column per family. */}
+        {/* First: everything; then one column per family, the rest (boots, wards, potions, pets) last. */}
         <div className="it-col">
           <span className="it-label">{t.filter}</span>
-          <TileButton tile={{ key: "all", label: t.all, ...all }} on={cat === "all"} pick={pick} />
-          {groups.slice(-1).map((g) => (
-            <div key={g.label} className="it-col it-sub">
-              <span className="it-label">{g.label}</span>
-              {g.cats.map((c) => <TileButton key={c.key} tile={c} on={cat === c.key} pick={pick} />)}
-            </div>
-          ))}
+          <TileButton tile={{ key: "all", label: t.all }} on={cat === "all"} pick={pick} />
         </div>
-        {groups.slice(0, -1).map((g) => (
-          <div key={g.label} className="it-col">
+        {groups.map((g) => (
+          <div key={g.key} className={`it-col is-${g.key}`}>
             <span className="it-label">{g.label}</span>
             {g.cats.map((c) => <TileButton key={c.key} tile={c} on={cat === c.key} pick={pick} />)}
           </div>
@@ -62,12 +56,12 @@ export function ItemBrowser({ items, groups, all, start, t }: {
       </nav>
 
       {shown.length ? (
-        <ul className="mt-6 grid grid-cols-[repeat(auto-fill,minmax(15rem,1fr))] gap-2">
+        <ul className="mt-6 grid grid-cols-[repeat(auto-fill,minmax(15rem,1fr))] gap-2.5">
           {shown.map((i) => (
             <li key={i.id}>
-              <Link href={`/item/${i.id}`} className="group flex items-center gap-3 rounded-xl bg-night p-2 pr-3 ring-1 ring-line transition hover:ring-white/25">
+              <Link href={`/item/${i.id}`} className="it-card group">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={`/items-hd/${i.id}.webp`} alt="" width={48} height={48} loading="lazy" className="size-12 shrink-0 rounded-lg ring-1 ring-white/10" />
+                <img src={`/items-hd/${i.id}.webp`} alt="" width={48} height={48} loading="lazy" className="size-12 shrink-0 rounded-lg" />
                 <span className="min-w-0 flex-1 leading-tight">
                   <span className="block truncate text-sm font-semibold">{i.name}</span>
                   <span className="mt-0.5 block text-xs text-mute"><Coins value={i.gold} size={11} /> · {i.games}</span>
@@ -84,16 +78,11 @@ export function ItemBrowser({ items, groups, all, start, t }: {
   );
 }
 
-/** One effect of the menu: its three most bought items fanned out, its name and how many items it holds. */
+/** One effect of the menu: just its name. */
 function TileButton({ tile, on, pick }: { tile: Tile; on: boolean; pick: (k: string) => void }) {
   return (
     <button type="button" onClick={() => pick(tile.key)} aria-pressed={on} className="it-tile">
-      <span className="it-stack" aria-hidden>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        {tile.icons.map((id) => <img key={id} src={`/items-hd/${id}.webp`} alt="" width={26} height={26} loading="lazy" />)}
-      </span>
       <span className="it-name">{tile.label}</span>
-      <span className="it-n">{tile.count}</span>
     </button>
   );
 }

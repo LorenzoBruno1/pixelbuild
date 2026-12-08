@@ -14,7 +14,8 @@ import SCALING from "@/data/scaling.json";
  * - dragons: each one, the soul, the Elder's buff while it lasts;
  * - Baron: its buff while it lasts (three minutes);
  * - comps: the champions' win rate in long games minus in short ones (data/scaling.json), which favours the early
- *   comp before 25 minutes and the late comp after.
+ *   comp before 25 minutes and the late comp after. It starts at nothing, peaks at 12 and 35 minutes, and never moves the
+ *   chance by more than about 8 points on its own (±0.32 on the log-odds scale).
  */
 export type WinFactor = "gold" | "momentum" | "towers" | "dragons" | "baron" | "comp";
 export type WinMinute = { minute: number; chance: number; parts: Record<WinFactor, number> };
@@ -26,6 +27,11 @@ const lean = (id: number) => {
   return c && c.short != null && c.long != null && c.shortGames >= 100 && c.longGames >= 100 ? c.long - c.short : 0;
 };
 const clamp = (x: number, a: number, b: number) => Math.max(a, Math.min(b, x));
+/**
+ * When the comps weigh, from −1 (the early comp's best moment) to +1 (the late comp's): nothing at minute 0, the early
+ * comp's edge growing to its peak at 12 min, gone again at 25, then the late comp's edge growing to its peak at 35.
+ */
+const phase = (m: number) => (m <= 12 ? -m / 12 : m <= 25 ? -(25 - m) / 13 : Math.min(1, (m - 25) / 10));
 
 export function winChances(m: Match, tl: Timeline, team: number): WinMinute[] {
   const ps = m.info.participants;
@@ -65,7 +71,7 @@ export function winChances(m: Match, tl: Timeline, team: number): WinMinute[] {
       towers: 0.12 * towers + 0.35 * inhibs,
       dragons: 0.1 * (count(team) - count(foe)) + 0.6 * soul + 1.2 * elder,
       baron: 0.8 * baronBuff,
-      comp: 2 * comp * clamp((minute - 25) / 10, -1, 1),
+      comp: clamp(comp * phase(minute), -0.32, 0.32),
     };
     const z = Object.values(parts).reduce((a, b) => a + b, 0);
     out.push({ minute, chance: 1 / (1 + Math.exp(-z)), parts });

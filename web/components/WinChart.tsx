@@ -45,7 +45,7 @@ export function WinChart({ data, lang }: { data: Minute[]; lang: string }) {
       <div className="wc-axis" aria-hidden>
         {data.map((d) => <span key={d.minute}>{d.minute % 5 === 0 ? `${d.minute}:00` : ""}</span>)}
       </div>
-      <div className="wc-why">
+      <div className="wc-why" style={{ "--glow": cur.chance >= 0.5 ? "var(--color-accent-hi)" : "#ef6b6b" } as React.CSSProperties}>
         <p className="wc-now"><b className={cur.chance >= 0.5 ? "is-up" : "is-down"}>{pct(cur.chance)}</b> {fr ? `de chances de gagner à ${cur.minute} min` : `chance to win at ${cur.minute} min`}</p>
         <ul>
           {ORDER.map((f) => {
@@ -58,6 +58,15 @@ export function WinChart({ data, lang }: { data: Minute[]; lang: string }) {
             );
           })}
         </ul>
+        {/* What the comp line means at this minute, in words. */}
+        {Math.abs(share("comp")) >= 0.005 && (
+          <p className="wc-comp">
+            {share("comp") > 0
+              ? fr ? `Ta compo est plus forte ${cur.minute < 25 ? "en début de partie" : "en fin de partie"} que la leur.` : `Your comp is stronger ${cur.minute < 25 ? "early" : "late"} than theirs.`
+              : fr ? `Leur compo est plus forte ${cur.minute < 25 ? "en début de partie" : "en fin de partie"} que la tienne.` : `Their comp is stronger ${cur.minute < 25 ? "early" : "late"} than yours.`}
+            {fr ? " Elle pèse au plus 8 points, et ne compte pas avant les premières minutes." : " It weighs 8 points at most, and nothing in the first minutes."}
+          </p>
+        )}
       </div>
     </div>
   );

@@ -75,6 +75,11 @@ function Plot({ start, points, ticks, labels, width, height, big, wide, dpm }: {
     else if (p0 > 0) p0 -= 400;
     else p1 += 400;
   }
+  // Panel: the window keeps that height but is centred on the curve (not snapped to whole ranks), so a player who
+  // stayed between Silver and Gold does not see a whole empty Bronze band under the line.
+  const mid = (lo + hi) / 2, top = Math.max(2800, p1);
+  const c0 = Math.max(0, Math.min(top - (p1 - p0), mid - (p1 - p0) / 2));
+  if (dpm) [p0, p1] = [c0, c0 + (p1 - p0)];
   const y0 = dpm ? p0 : big ? 0 : Math.max(0, lo - span * 0.3);
   const y1 = dpm ? p1 : big ? Math.min(2800, Math.max(2400, Math.ceil((hi + 1) / 400) * 400 + 400)) : hi + span * 0.3;
   const X = (i: number) => padL + ((width - padL - padR) * i) / Math.max(1, vs.length - 1);
@@ -131,7 +136,7 @@ function Plot({ start, points, ticks, labels, width, height, big, wide, dpm }: {
           <mask id={`${gid}m`}><rect x="0" y="0" width={width} height={height} fill={`url(#${gid}f)`} /></mask>
         </defs>
         {/* Panel: one dashed line per rank boundary, Riot's mini crest of that rank at its left end. */}
-        {dpm && Array.from({ length: Math.round((y1 - y0) / 400) + 1 }, (_, k) => y0 + k * 400).map((v) => (
+        {dpm && Array.from({ length: Math.floor(y1 / 400) - Math.ceil(y0 / 400) + 1 }, (_, k) => (Math.ceil(y0 / 400) + k) * 400).map((v) => (
           <g key={`d${v}`}>
             <line x1={padL} x2={width - padR} y1={Y(v)} y2={Y(v)} stroke="rgb(255 255 255 / 0.26)" strokeWidth="1" strokeDasharray="5 4" />
             <Crest tier={MINI[Math.min(7, Math.floor(v / 400))]} cx={12} cy={Y(v)} />

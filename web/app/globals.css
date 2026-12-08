@@ -1664,23 +1664,6 @@ main { counter-reset: hud; }
 /* The score of a player in the 10-player table: a button that opens how the score is made. */
 .sc-btn { cursor: pointer; border-radius: 6px; padding: 0 4px; color: inherit; font: inherit; }
 .sc-btn:hover { background: rgb(255 255 255 / 0.07); }
-.sc-why { margin: auto; width: min(360px, calc(100vw - 32px)); padding: 16px 18px; border: 0; border-radius: 14px; background: rgb(16 20 18 / 0.96); color: rgb(255 255 255 / 0.72); font-size: 12.5px; line-height: 1.5; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.12), 0 24px 60px -20px rgb(0 0 0 / 0.9); }
-.sc-why::backdrop { background: rgb(0 0 0 / 0.45); }
-.sc-why-t { display: block; margin-bottom: 6px; font-size: 14px; font-weight: 800; color: #fff; }
-.sc-why-l { margin: 8px 0 10px; display: grid; gap: 5px; }
-.sc-why-l li { display: flex; align-items: center; gap: 8px; font-weight: 700; }
-.sc-why-l li::before { content: ""; width: 8px; height: 8px; border-radius: 99px; background: currentColor; }
-.sc-why-l .is-k { color: #ef6b6b; }
-.sc-why-l .is-p { color: #f29b5c; }
-.sc-why-l .is-d { color: #b48cf2; }
-.sc-why-l .is-g { color: #f0cf6c; }
-.sc-why-l .is-v { color: #6fc3e8; }
-.sc-why-r { margin-top: 4px; }
-.sc-why-r b { color: #fff; }
-.sc-why-r .is-up { font-weight: 800; color: var(--color-accent-hi); }
-.sc-why-r .is-down { font-weight: 800; color: #ef6b6b; }
-.sc-why-r .is-mvp { font-weight: 800; color: #f7c95c; }
-.sc-why-r .is-ace { font-weight: 800; color: var(--color-label); }
 
 /* The solo rank beside each name in the 10-player table: always the same place, whatever the name's length. */
 .pr-slot { display: inline-flex; justify-content: center; width: 30px; flex: none; }
@@ -2123,3 +2106,58 @@ header:has(.acc-btn) .hdr-lang { display: none; }
 .vs-side, .vs-duo-one { container-type: inline-size; min-width: 0; }
 .vs-sides .vs-name { white-space: nowrap; overflow-wrap: normal; font-size: min(clamp(1.6rem, 4.2vw, 3.4rem), calc(100cqi / (var(--len, 8) * 0.56))); }
 .vs-sides .vs-name.is-duo { font-size: min(clamp(1.25rem, 2.5vw, 2.1rem), calc(100cqi / (var(--len, 8) * 0.56))); }
+
+/* ---- Score breakdown: a glass card over the page, opened from the score of a game row (popover, no script). ---- */
+.sr-open { display: block; border-radius: 99px; cursor: pointer; transition: transform 160ms ease, filter 160ms ease; }
+.sr-open:hover { transform: translateY(-1px); filter: brightness(1.15); }
+.sr-open:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+.sb { width: min(520px, calc(100vw - 24px)); margin: auto; padding: 22px 22px 18px; border: 0; border-radius: 22px; color: var(--color-ink);
+  background: linear-gradient(160deg, rgb(32 40 35 / 0.94), rgb(14 18 16 / 0.96)); backdrop-filter: blur(18px);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.09), inset 0 1px 0 rgb(255 255 255 / 0.08), 0 30px 80px rgb(0 0 0 / 0.65); overflow: visible; }
+.sb::backdrop { background: rgb(6 9 7 / 0.6); backdrop-filter: blur(4px); }
+@media (prefers-reduced-motion: no-preference) {
+  .sb:popover-open { animation: sb-in 380ms cubic-bezier(0.16, 1, 0.3, 1); }
+  .sb:popover-open .sb-rows li { animation: sb-row 500ms cubic-bezier(0.16, 1, 0.3, 1) backwards; animation-delay: calc(120ms + var(--k) * 55ms); }
+  .sb:popover-open .sb-bar i { animation: sb-bar 800ms cubic-bezier(0.16, 1, 0.3, 1) backwards; animation-delay: calc(220ms + var(--k) * 55ms); }
+  .sb:popover-open .sb-ring .sr-arc { animation: sr-fill 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) 100ms both; }
+}
+@keyframes sb-in { from { opacity: 0; transform: translateY(14px) scale(0.97); } }
+@keyframes sb-row { from { opacity: 0; transform: translateX(-8px); } }
+@keyframes sb-bar { from { width: 0; } }
+.sb-x { position: absolute; top: 14px; right: 14px; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 99px; color: var(--color-mute); background: rgb(255 255 255 / 0.05); transition: color 150ms, background 150ms; }
+.sb-x:hover { color: #fff; background: rgb(255 255 255 / 0.12); }
+.sb-head { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 18px; align-items: center; padding-right: 30px; }
+.sb-ring { position: relative; display: grid; place-items: center; width: 92px; height: 92px; padding: 0; background: none; box-shadow: none; }
+.sb-ring svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.sb-ring::before { content: ""; position: absolute; inset: 14px; border-radius: 99px; background: radial-gradient(circle, color-mix(in srgb, var(--c) 22%, transparent), transparent 70%); }
+.sb-num.sr-num { position: relative; font-family: var(--font-display); font-size: 34px; font-weight: 800; letter-spacing: -0.03em; line-height: 1; }
+.sb-cap { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-label); }
+.sb-cap .is-mvp { color: #ffd772; } .sb-cap .is-ace { color: #cfc6ff; }
+.sb-who { margin-top: 6px; display: flex; align-items: center; gap: 8px; font-family: var(--font-display); font-size: 17px; font-weight: 800; letter-spacing: -0.01em; }
+.sb-who img { max-width: none; }
+.sb-who > span:nth-child(n+3) { font-family: var(--font-sans, inherit); font-size: 12.5px; font-weight: 700; }
+.sb-kda { color: rgb(255 255 255 / 0.7); }
+.sb-how { margin-top: 6px; font-size: 12.5px; line-height: 1.45; color: rgb(255 255 255 / 0.6); }
+.sb-cols, .sb-rows li { display: grid; grid-template-columns: minmax(0, 1fr) 52px 52px 96px 50px; align-items: center; gap: 10px; }
+.sb-cols { margin-top: 18px; padding: 0 12px 6px; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-mute); }
+.sb-cols span:nth-child(2), .sb-cols span:nth-child(3) { text-align: right; }
+.sb-cols .sb-cols-pts { grid-column: span 2; text-align: right; }
+.sb-rows { display: grid; gap: 4px; }
+.sb-rows li { padding: 9px 12px; border-radius: 12px; background: rgb(255 255 255 / 0.03); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.04); }
+.sb-rows li.is-result { margin-top: 4px; background: transparent; box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.07); border-radius: 0; }
+.sb-name { font-size: 13px; font-weight: 700; line-height: 1.2; }
+.sb-name span { display: block; margin-top: 1px; font-size: 10.5px; font-weight: 500; color: var(--color-mute); }
+.sb-val { text-align: right; font-size: 13.5px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.sb-avg { text-align: right; font-size: 12px; color: var(--color-mute); font-variant-numeric: tabular-nums; }
+/* The points as a bar from the centre: right in green for points won, left in red for points lost. */
+.sb-bar { position: relative; height: 6px; border-radius: 99px; background: rgb(255 255 255 / 0.06); }
+.sb-bar::after { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1px; background: rgb(255 255 255 / 0.22); }
+.sb-bar i { position: absolute; top: 0; bottom: 0; border-radius: 99px; }
+.sb-bar.is-up i { left: 50%; background: var(--color-accent); box-shadow: 0 0 8px rgb(124 191 110 / 0.5); }
+.sb-bar.is-down i { right: 50%; background: var(--color-enemy); box-shadow: 0 0 8px rgb(232 135 124 / 0.45); }
+.sb-pts { text-align: right; font-family: var(--font-display); font-size: 15px; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--color-mute); }
+.sb-pts.is-up { color: var(--color-accent-hi); } .sb-pts.is-down { color: var(--color-enemy); }
+.sb-sum { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: flex-end; gap: 6px 16px; font-size: 12px; color: var(--color-mute); }
+.sb-sum b { color: var(--color-ink); font-variant-numeric: tabular-nums; }
+.sb-eq { font-size: 14px; } .sb-eq b { font-family: var(--font-display); font-size: 20px; color: #fff; }
+@media (max-width: 520px) { .sb-cols, .sb-rows li { grid-template-columns: minmax(0, 1fr) 44px 44px 60px 42px; gap: 6px; } .sb-ring { width: 74px; height: 74px; } .sb-num.sr-num { font-size: 27px; } }

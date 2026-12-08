@@ -13,7 +13,8 @@ const ordinal = (n: number) => `${n}${n === 1 ? "st" : n === 2 ? "nd" : n === 3 
  * other players of the same game (how far above or below the average), plus 5 for a win and minus 5 for a loss.
  * 50 is an average game. The best of the winners is tagged MVP, the best of the losers ACE.
  */
-export function rate(ps: MatchPlayer[]): Rated[] {
+/** Each player's raw numbers, and the game's average and spread for each of them: what the score compares. */
+function gameStats(ps: MatchPlayer[]) {
   const kills = new Map<number, number>();
   for (const p of ps) kills.set(p.teamId, (kills.get(p.teamId) ?? 0) + p.kills);
   const raw = ps.map((p) => ({
@@ -21,11 +22,29 @@ export function rate(ps: MatchPlayer[]): Rated[] {
     kp: (p.kills + p.assists) / Math.max(1, kills.get(p.teamId)!),
     dmg: p.totalDamageDealtToChampions ?? 0, gold: p.goldEarned ?? 0, vision: p.visionScore ?? 0,
   }));
-  const keys = Object.keys(WEIGHTS) as (keyof typeof WEIGHTS)[];
+  const keys = Object.keys(WEIGHTS) as ScoreKey[];
   const stat = Object.fromEntries(keys.map((k) => {
     const mean = raw.reduce((s, r) => s + r[k], 0) / raw.length;
     return [k, { mean, std: Math.sqrt(raw.reduce((s, r) => s + (r[k] - mean) ** 2, 0) / raw.length) }];
-  }));
+  })) as Record<ScoreKey, { mean: number; std: number }>;
+  return { raw, keys, stat };
+}
+export type ScoreKey = keyof typeof WEIGHTS;
+export type ScorePart = { key: ScoreKey; value: number; mean: number; weight: number; /** Points this number adds to (or takes from) 50. */ points: number };
+
+/** How one player's score is made: 50, plus or minus each number's points, plus 5 for a win or minus 5 for a loss, kept within 1 and 99. */
+export function scoreParts(ps: MatchPlayer[], puuid: string): { parts: ScorePart[]; result: number; score: number } | null {
+  const i = ps.findIndex((p) => p.puuid === puuid);
+  if (i < 0) return null;
+  const { raw, keys, stat } = gameStats(ps);
+  const w = ps[i].teamPosition === "UTILITY" ? SUPPORT : WEIGHTS;
+  const parts = keys.map((k) => ({ key: k, value: raw[i][k], mean: stat[k].mean, weight: w[k], points: stat[k].std ? (25 * w[k] * (raw[i][k] - stat[k].mean)) / stat[k].std : 0 }));
+  const result = ps[i].win ? 5 : -5;
+  return { parts, result, score: Math.round(Math.min(99, Math.max(1, 50 + parts.reduce((s, p) => s + p.points, 0) + result))) };
+}
+
+export function rate(ps: MatchPlayer[]): Rated[] {
+  const { raw, keys, stat } = gameStats(ps);
   const scores = ps.map((p, i) => {
     const w = p.teamPosition === "UTILITY" ? SUPPORT : WEIGHTS;
     const z = keys.reduce((s, k) => s + (stat[k].std ? (w[k] * (raw[i][k] - stat[k].mean)) / stat[k].std : 0), 0);

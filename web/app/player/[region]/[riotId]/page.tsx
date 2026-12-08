@@ -22,7 +22,7 @@ import { fullBuildScore } from "@/lib/buildReview";
 import { dict, fmt, localeOf, type Lang } from "@/lib/i18n";
 import { getLang } from "@/lib/lang";
 import { TYPICAL, gameDelta, ladder, lpSeries, readIds, readLobby, readSolo, recordLp, unladder, writeIds, writeLobby, writeSolo, type Snap, type SoloGame } from "@/lib/lp";
-import { ago, kda, lineOf, summarize, type Line, type Rated } from "@/lib/profile";
+import { ago, kda, lineOf, scoreParts, summarize, type Line, type Rated, type ScoreKey } from "@/lib/profile";
 import { parseRiotId, regionInfo, riotIdSlug } from "@/lib/regions";
 import { getSession } from "@/lib/session";
 import { BANNER_FADE, BANNER_IMG, bannerSrc, isSkin } from "@/lib/skins";
@@ -915,7 +915,7 @@ function Detail({ l, region, puuid, L }: { l: Line; region: string; puuid: strin
                       <span className="block h-1.5 overflow-hidden rounded-full bg-white/10"><span className={`block h-full rounded-full ${win ? "bg-ally" : "bg-enemy"}`} style={{ width: `${(100 * p.totalDamageDealtToChampions) / top}%` }} /></span>
                       <span className="mt-0.5 block text-[10px] text-mute">{t.damage(d(p.totalDamageDealtToChampions / 1000))}</span>
                     </td>
-                    <td className={`${cell} rounded-r pr-2 text-right text-base font-extrabold ${scoreTone(p.score)}`} >{l.remake ? "" : <button type="button" popoverTarget={`why-${l.id}`} className="sc-btn" style={scoreGlow(p.score)} title={L.lang === "fr" ? "Comment est calculé ce score ?" : "How is this score made?"}>{p.score}</button>}</td>
+                    <td className={`${cell} rounded-r pr-2 text-right text-base font-extrabold ${scoreTone(p.score)}`} >{l.remake ? "" : <button type="button" popoverTarget={`score-${l.id}-${p.puuid}`} className="sc-btn" style={scoreGlow(p.score)} title={L.lang === "fr" ? "Voir le détail du score" : "See how the score is made"}>{p.score}</button>}</td>
                   </tr>
                 );
               })}
@@ -923,19 +923,8 @@ function Detail({ l, region, puuid, L }: { l: Line; region: string; puuid: strin
           </table>
         );
       })}
-      {/* How the score is made: opened by clicking a score, closed by clicking anywhere else. */}
-      <div id={`why-${l.id}`} popover="auto" className="sc-why">
-        <b className="sc-why-t">{L.lang === "fr" ? "Comment on calcule le score" : "How the score is made"}</b>
-        <p>{L.lang === "fr" ? "De 1 à 99, en comparant le joueur aux neuf autres de la partie sur :" : "From 1 to 99, comparing the player with the other nine of the game on:"}</p>
-        <ul className="sc-why-l">
-          {(L.lang === "fr"
-            ? [["k", "Kills, morts et assists (KDA)"], ["p", "Participation aux kills"], ["d", "Dégâts aux champions"], ["g", "Or gagné"], ["v", "Vision"]]
-            : [["k", "Kills, deaths and assists (KDA)"], ["p", "Kill participation"], ["d", "Damage to champions"], ["g", "Gold earned"], ["v", "Vision"]]
-          ).map(([k, x]) => <li key={k} className={`is-${k}`}>{x}</li>)}
-        </ul>
-        <p className="sc-why-r"><span className="is-up">+5</span> {L.lang === "fr" ? "pour une victoire" : "for a win"} · <span className="is-down">−5</span> {L.lang === "fr" ? "pour une défaite" : "for a loss"} · <b>50</b> {L.lang === "fr" ? "= partie moyenne" : "= an average game"}</p>
-        <p className="sc-why-r"><span className="is-mvp">MVP</span> {L.lang === "fr" ? "le meilleur des gagnants" : "best of the winners"} · <span className="is-ace">ACE</span> {L.lang === "fr" ? "le meilleur des perdants" : "best of the losers"}</p>
-      </div>
+      {/* Each player's score breakdown: opened by clicking their score, closed by clicking anywhere else. */}
+      {!l.remake && [...l.teams[0], ...l.teams[1]].map((p) => <ScoreCard key={p.puuid} l={l} me={p} L={L} id={`score-${l.id}-${p.puuid}`} mine={p.puuid === puuid} />)}
     </div>
   );
 }
@@ -991,6 +980,77 @@ function ScoreGauge({ p, L }: { p: Rated; L: L }) {
         {/* Round ends, like DPM: the arc is shortened by the caps so a 100 closes exactly. */}
         <circle cx="17" cy="17" r="13" fill="none" strokeWidth="6" strokeLinecap="round" pathLength="100" strokeDasharray={`${Math.max(1, Math.min(100, p.score) - (p.score >= 100 ? 0 : 7))} 100`} transform="rotate(-77 17 17)" className="sr-arc" />
       </svg>
+    </div>
+  );
+}
+
+const SCORE_LABEL: Record<Lang, Record<ScoreKey, string>> = {
+  fr: { kda: "KDA", kp: "Participation aux kills", dmg: "Dégâts aux champions", gold: "Or gagné", vision: "Score de vision" },
+  en: { kda: "KDA", kp: "Kill participation", dmg: "Damage to champions", gold: "Gold earned", vision: "Vision score" },
+};
+/**
+ * The score's breakdown, over the page: the score on its ring, then each of the five numbers with yours, the game's
+ * average, how much it counts, and the points it brought, drawn as a bar from the centre (green for points won, red for
+ * points lost). Then the win or loss, and the sum. Opened from the score in the game row.
+ */
+/** `mine`: the profile owner's own score ("your numbers"); anyone else's reads "their numbers". */
+function ScoreCard({ l, me, L, id, mine = true }: { l: Line; me: Rated; L: L; id: string; mine?: boolean }) {
+  const b = scoreParts([...l.teams[0], ...l.teams[1]], me.puuid);
+  if (!b) return null;
+  const fr = L.lang === "fr", { d, f } = L;
+  const c = championByKey(me.championId);
+  const tone = me.score >= 90 ? "g-gold" : me.score >= 70 ? "g-high" : me.score >= 50 ? "g-mid" : "g-low";
+  const show = (k: ScoreKey, v: number) => k === "kda" ? d(v) : k === "kp" ? f.pct(v, 0) : k === "vision" ? String(Math.round(v)) : `${d(v / 1000)}k`;
+  const pts = (x: number) => `${x >= 0 ? "+" : "−"}${d(Math.abs(x))}`;
+  const tag = me.tag === "MVP" || me.tag === "ACE" ? me.tag : L.t.ord(me.place);
+  return (
+    <div popover="auto" id={id} className="sb">
+      <button type="button" popoverTarget={id} popoverTargetAction="hide" className="sb-x" aria-label={fr ? "Fermer" : "Close"}>
+        <svg aria-hidden viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="m3 3 6 6m0-6-6 6" /></svg>
+      </button>
+      <div className="sb-head">
+        <div className={`sb-ring sr ${tone}`}>
+          <svg aria-hidden viewBox="0 0 34 34">
+            <circle cx="17" cy="17" r="14" fill="none" strokeWidth="3.2" className="sr-track" />
+            <circle cx="17" cy="17" r="14" fill="none" strokeWidth="3.2" strokeLinecap="round" pathLength="100" strokeDasharray={`${Math.max(1, Math.min(99, me.score) - 3)} 100`} transform="rotate(-84 17 17)" className="sr-arc" />
+          </svg>
+          <span className="sb-num sr-num">{me.score}</span>
+        </div>
+        <div className="min-w-0">
+          <p className="sb-cap">{fr ? "Score de partie" : "Game score"} · <span className={tag === "MVP" ? "is-mvp" : tag === "ACE" ? "is-ace" : ""}>{tag}</span></p>
+          <p className="sb-who">
+            {c && <Icon kind="champion" id={c.id} alt="" size={22} className="rounded-full" />}
+            <span>{c?.name}</span>
+            <span className="sb-kda">{me.kills}/{me.deaths}/{me.assists}</span>
+            <span className={me.win ? "text-ally" : "text-enemy"}>{me.win ? (fr ? "Victoire" : "Win") : (fr ? "Défaite" : "Loss")}</span>
+          </p>
+          <p className="sb-how">{fr ? `${mine ? "Tes chiffres" : "Ses chiffres"} face aux 9 autres joueurs de la partie. 50, c'est une partie dans la moyenne.` : `${mine ? "Your" : "Their"} numbers against the 9 other players of the game. 50 is an average game.`}</p>
+        </div>
+      </div>
+      <div className="sb-cols" aria-hidden><span /><span>{mine ? (fr ? "Toi" : "You") : (fr ? "Joueur" : "Player")}</span><span>{fr ? "Moy." : "Avg."}</span><span className="sb-cols-pts">Points</span></div>
+      <ol className="sb-rows">
+        {b.parts.map((p, i) => (
+          <li key={p.key} style={{ "--k": i } as React.CSSProperties}>
+            <p className="sb-name">{SCORE_LABEL[L.lang][p.key]}<span>{fr ? "compte pour" : "counts"} {f.pct(p.weight, 0)}</span></p>
+            <b className="sb-val">{show(p.key, p.value)}</b>
+            <span className="sb-avg">{show(p.key, p.mean)}</span>
+            <span className={`sb-bar ${p.points >= 0 ? "is-up" : "is-down"}`}><i style={{ width: `${Math.min(50, (Math.abs(p.points) / 12) * 50)}%` }} /></span>
+            <b className={`sb-pts ${p.points >= 0.05 ? "is-up" : p.points <= -0.05 ? "is-down" : ""}`}>{pts(p.points)}</b>
+          </li>
+        ))}
+        <li className="is-result" style={{ "--k": 5 } as React.CSSProperties}>
+          <p className="sb-name">{me.win ? (fr ? "Victoire" : "Win") : (fr ? "Défaite" : "Loss")}<span>{me.win ? (fr ? "bonus fixe" : "fixed bonus") : (fr ? "malus fixe" : "fixed penalty")}</span></p>
+          <b className="sb-val" /><span className="sb-avg" />
+          <span className={`sb-bar ${b.result >= 0 ? "is-up" : "is-down"}`}><i style={{ width: `${(5 / 12) * 50}%` }} /></span>
+          <b className={`sb-pts ${b.result > 0 ? "is-up" : "is-down"}`}>{pts(b.result)}</b>
+        </li>
+      </ol>
+      <p className="sb-sum">
+        <span>{fr ? "Base" : "Base"} <b>50</b></span>
+        <span>{fr ? (mine ? "Tes chiffres" : "Ses chiffres") : (mine ? "Your numbers" : "Their numbers")} <b>{pts(b.parts.reduce((s, p) => s + p.points, 0))}</b></span>
+        <span>{me.win ? (fr ? "Victoire" : "Win") : (fr ? "Défaite" : "Loss")} <b>{pts(b.result)}</b></span>
+        <span className="sb-eq">= <b>{me.score}</b></span>
+      </p>
     </div>
   );
 }
@@ -1145,7 +1205,12 @@ function Row({ l, now, region, puuid, L, snaps, bs }: { l: Line; now: number; re
         </span>)}
       </div>
       <div className="flex shrink-0 items-center gap-2.5 max-sm:ml-auto">
-        {!l.remake ? <ScoreGauge p={me} L={L} /> : <span className="w-16" />}
+        {!l.remake ? (
+          // Opens the score's breakdown over the page; a button inside the summary does not fold the row open.
+          <button type="button" popoverTarget={`score-${l.id}`} className="sr-open" aria-label={L.lang === "fr" ? "Voir le détail du score" : "See how the score is made"}>
+            <ScoreGauge p={me} L={L} />
+          </button>
+        ) : <span className="w-16" />}
         {/* The arrow that opens the game's details (where the full analysis is offered). */}
         <span className="row-open grid size-8 place-items-center rounded-full">
           <svg aria-hidden viewBox="0 0 12 12" className="size-3.5 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="m3 4.5 3 3 3-3" /></svg>
@@ -1155,6 +1220,8 @@ function Row({ l, now, region, puuid, L, snaps, bs }: { l: Line; now: number; re
     </summary>
     <Detail l={l} region={region} puuid={puuid} L={L} />
     </details>
+    {/* Outside the details: a closed details would hide it, and a click in it would fold the row. */}
+    {!l.remake && <ScoreCard l={l} me={me} L={L} id={`score-${l.id}`} />}
     </li>
   );
 }

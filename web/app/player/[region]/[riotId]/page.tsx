@@ -492,18 +492,18 @@ async function Elo({ cluster, platform, puuid, solo, snaps, L, bare }: { cluster
 const ROLE_ORDER = ["TOP", "JUNGLE", "MIDDLE", "BOTTOM", "UTILITY"];
 const ROLE_COLOR: Record<string, string> = { TOP: "#e0a458", JUNGLE: "#7fc8a9", MIDDLE: "#c9a0dc", BOTTOM: "#e58fb1", UTILITY: "#8fa8e8" };
 
-/** Each kind of ping: Riot's field, its colour (for the bar) and the game's own icon (public/pings, from CommunityDragon). */
+/** Each kind of ping: Riot's field, its colour (for the bar) and the game's own ping-wheel icon (public/pings, 128 px, from CommunityDragon). */
 const PINGS: { key: keyof MatchPlayer; fr: string; en: string; c: string; img: string }[] = [
   { key: "assistMePings", fr: "Besoin d'aide", en: "Assist me", c: "#4fd18b", img: "assist" },
-  { key: "enemyMissingPings", fr: "Ennemi disparu", en: "Enemy missing", c: "#f2c94c", img: "mia_new" },
-  { key: "onMyWayPings", fr: "En route", en: "On my way", c: "#5aa9f0", img: "on_my_way_new" },
-  { key: "enemyVisionPings", fr: "Vision ennemie", en: "Enemy vision", c: "#ef5a5a", img: "area_is_warded_small_red_new" },
-  { key: "needVisionPings", fr: "Besoin de vision", en: "Need vision", c: "#4fd18b", img: "need_ward" },
-  { key: "dangerPings", fr: "Attention", en: "Caution", c: "#ef5a5a", img: "caution" },
-  { key: "getBackPings", fr: "Repli", en: "Retreat", c: "#ef8a5a", img: "retreat" },
-  { key: "allInPings", fr: "Tout donner", en: "All in", c: "#f2c94c", img: "all_in" },
+  { key: "enemyMissingPings", fr: "Ennemi disparu", en: "Enemy missing", c: "#f2c94c", img: "missing" },
+  { key: "onMyWayPings", fr: "En route", en: "On my way", c: "#5aa9f0", img: "omw" },
+  { key: "enemyVisionPings", fr: "Vision ennemie", en: "Enemy vision", c: "#ef5aa8", img: "enemy-vision" },
+  { key: "needVisionPings", fr: "Besoin de vision", en: "Need vision", c: "#4fd18b", img: "need-vision" },
+  { key: "dangerPings", fr: "Attention", en: "Caution", c: "#f2c94c", img: "caution" },
+  { key: "getBackPings", fr: "Repli", en: "Retreat", c: "#ef5a5a", img: "retreat" },
+  { key: "allInPings", fr: "Tout donner", en: "All in", c: "#f2c94c", img: "all-in" },
   { key: "pushPings", fr: "Push", en: "Push", c: "#4fd18b", img: "push" },
-  { key: "holdPings", fr: "Attendre", en: "Hold", c: "#c9c9c9", img: "hold" },
+  { key: "holdPings", fr: "Attendre", en: "Hold", c: "#4fd18b", img: "hold" },
   { key: "visionClearedPings", fr: "Vision nettoyée", en: "Vision cleared", c: "#5aa9f0", img: "cleared" },
 ];
 

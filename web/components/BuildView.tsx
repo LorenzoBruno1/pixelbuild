@@ -3,7 +3,7 @@ import { bannerSrc } from "@/lib/skins";
 import { RUNE_TREES, SHARD_ROWS } from "@/lib/runeTrees";
 import type { ReactNode } from "react";
 import { LOW_SAMPLE, ROLES, type Role } from "@/lib/recommend";
-import { buildSteps, firstBackPlan, lanePlan, type BackPlan, type Build, type Playstyle, type RealRole, type Step } from "@/lib/plan";
+import { buildSteps, firstBackPlan, lanePlan, type BackPlan, type Build, type Playstyle, type RealRole, type Step, type Tip as PlanTip } from "@/lib/plan";
 import { JungleMap, type Camp } from "./JungleMap";
 import { abilities, gankProfile, isRanged, item, profiles, rune, shard, sheet, spell } from "@/lib/dd";
 import { COMMON, dict, fmt, type Lang } from "@/lib/i18n";
@@ -594,15 +594,22 @@ async function Hero({ me, mate, foe, foe2, role, patch, data, style, roles, role
   }
   // Facing an opponent: the two splash arts melt into each other across the band, a little darkened (the one under the pointer brightens).
   // Under each name, what that champion has the upper hand on; in the middle, the matchup's win rate bar and verdict.
+  // Support facing a full bot lane: both enemies share the right half (support inside, carry outside), names side by side and a size down.
+  // A carry only reads the opposing carry: no second enemy there.
+  const duo = role === "UTILITY" && foe2 ? foe2 : undefined;
+  const theirs2 = duo ? sheet(duo.id, lang) : undefined;
   const kind = (k: { early: number; scaling: number }) => (k.scaling - k.early >= 2 ? "late" : k.early - k.scaling >= 2 ? "early" : k.early >= 4 && k.scaling >= 4 ? "always" : "steady") as "late" | "early" | "always" | "steady";
+  // Against a duo, their side of each bar is the pair's average.
+  const vsB = (k: "early" | "scaling") => (theirs2 ? Math.round((theirs![k] + theirs2[k])) / 2 : theirs![k]);
   const rowsPw = mine && theirs ? [
-    { label: t.earlyGame, a: mine.early, b: theirs.early },
-    { label: t.lateGame, a: mine.scaling, b: theirs.scaling },
+    { label: t.earlyGame, a: mine.early, b: vsB("early") },
+    { label: t.lateGame, a: mine.scaling, b: vsB("scaling") },
   ] : [];
+  const foeLabel = duo ? `${foe.name} + ${duo.name}` : foe.name;
   // The balance of power between the two names: per phase, your bar runs left in blue, theirs right in red (1 to 5 each),
   // drawn like the meters of the champion page; the side ahead is lit. The bars grow from the centre on arrival.
   const power = rowsPw.length > 0 && (
-    <div className="vs-pw" role="img" aria-label={rowsPw.map((r) => `${r.label}: ${me.name} ${r.a}/5, ${foe.name} ${r.b}/5`).join(". ")}>
+    <div className="vs-pw" role="img" aria-label={rowsPw.map((r) => `${r.label}: ${me.name} ${r.a}/5, ${foeLabel} ${r.b}/5`).join(". ")}>
       {rowsPw.map((r, j) => (
         <div key={r.label} className={`vs-pw-row ${r.a > r.b ? "me-up" : r.b > r.a ? "foe-up" : ""}`}>
           <span className={`vs-meter is-me ${r.a >= 5 ? "is-max" : ""}`}><i style={{ width: `${r.a * 20}%`, "--k": j } as React.CSSProperties} /></span>
@@ -613,17 +620,20 @@ async function Hero({ me, mate, foe, foe2, role, patch, data, style, roles, role
     </div>
   );
   return (
-    <section className="card rise vs">
+    <section className={`card rise vs ${duo ? "is-duo" : ""}`}>
       <div aria-hidden className="vs-art">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={bannerSrc(me.id)} alt="" className="vs-img is-me" />
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={bannerSrc(foe.id)} alt="" className="vs-img is-foe" />
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        {duo && <img src={bannerSrc(duo.id)} alt="" className="vs-img is-foe2" />}
         <span className="vs-shade" />
       </div>
       {/* Pointing at a half brightens its art and opens that champion's page on click. */}
       <Link href={`/build/${me.id}`} className="vs-zone is-me" aria-label={me.name} tabIndex={-1} />
       <Link href={`/build/${foe.id}`} className="vs-zone is-foe" aria-label={foe.name} tabIndex={-1} />
+      {duo && <Link href={`/build/${duo.id}`} className="vs-zone is-foe2" aria-label={duo.name} tabIndex={-1} />}
 
       <div className="vs-body">
         {bar}
@@ -634,14 +644,26 @@ async function Hero({ me, mate, foe, foe2, role, patch, data, style, roles, role
             {mate && <p className="mt-1.5"><Chip c={mate} pre={t.with} /></p>}
           </div>
           {power}
+          {duo ? (
+            // The two enemies side by side, each name under its own art; the role tag over each says who is who.
+            <div className="vs-side is-foe vs-duo">
+              {changeFoeHref && <p className="vs-duo-change"><Link href={changeFoeHref} scroll={false} className="vs-change">{t.changeFoe}</Link></p>}
+              {[{ c: foe, r: ROLE_NAME.UTILITY }, { c: duo, r: "ADC" }].map(({ c, r }) => (
+                <div key={c.id} className="vs-duo-one">
+                  <p className="cap text-[10px] font-bold text-enemy">{r}</p>
+                  <p className="vs-name is-duo"><Link href={`/build/${c.id}`} className="champ-name">{c.name}</Link></p>
+                </div>
+              ))}
+            </div>
+          ) : (
           <div className="vs-side is-foe">
             <p className="cap text-[10px] font-bold text-enemy">
               {changeFoeHref && <Link href={changeFoeHref} scroll={false} className="vs-change">{t.changeFoe}</Link>}
               {theirs && kind(theirs) !== "steady" && <span className="vs-kind">{t.profile[kind(theirs)]}</span>}
             </p>
             <p className={`vs-name ${Math.max(me.name.length, foe.name.length) > 10 ? "is-long" : ""}`}><Link href={`/build/${foe.id}`} className="champ-name">{foe.name}</Link></p>
-            {foe2 && <p className="mt-1.5"><Chip c={foe2} pre={t.and} /></p>}
           </div>
+          )}
         </div>
         <div className="vs-score">
           {mu && (
@@ -756,6 +778,15 @@ export async function BuildView({
   const plan = lanePlan({ me: { id: championId, name: championName }, role, mate: style.mate, laners: laners.map((f) => f.champ),
     jungler: jungler && { ...jungler.champ, keystone: jungler.keystone }, kit: (id) => sheet(id, lang), profiles, ranged: isRanged, partnerLine: style.partner,
     ganks: gankProfile, runeName: (id) => rune(id, lang)?.name, lang });
+  // Bot lane threats: a support has to play around both enemies, so it gets one "danger" per enemy (support, then carry);
+  // a carry gets the opposing carry's, even when the support hits harder. Same wording as the plan's own danger tip.
+  const dangerOf = (c: { id: string; name: string }): PlanTip | undefined => {
+    const k = sheet(c.id, lang);
+    return k && { kind: "danger", champ: c.id, label: `Danger · ${c.name}`, title: k.danger, text: `${k.when[0].toUpperCase()}${k.when.slice(1)}. ${(k.notes[1] ?? "").split(/(?<=\.)\s/)[0]}` };
+  };
+  const threats = role === "UTILITY" && foe && foe2 ? [foe, foe2] : role === "BOTTOM" && foe ? [foe] : undefined;
+  const at = plan.findIndex((p) => p.kind === "danger");
+  if (threats && at >= 0) plan.splice(at, 1, ...threats.map((f) => dangerOf(f.champ)).filter((x): x is PlanTip => !!x));
   // Power over the game, from the champion sheets (1 to 5): who is stronger early, who scales, and what kind of champion each one is.
   const mine = sheet(championId, lang), theirs = foe ? sheet(foe.champ.id, lang) : undefined;
   const power = mine && theirs && foe ? { mine, theirs, foe: foe.champ, early: Math.sign(mine.early - theirs.early), late: Math.sign(mine.scaling - theirs.scaling) } : undefined;

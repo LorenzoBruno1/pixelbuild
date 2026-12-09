@@ -20,7 +20,7 @@ const NOTES = patchNotes as unknown as {
   patch: string; date: string; source: { url: string; urlFr?: string }; summary: Record<Lang, string>; highlights: Record<Lang, string>;
   champions: { id: string; kind: Kind; en: string; fr: string; lines: (Text & { k: string })[] }[];
   items: { id: number; kind: Kind; en: string; fr: string }[];
-  skins: Skin[]; recentSkins: Skin[]; chromas: (Text & { img: string })[];
+  skins: Skin[]; recentSkins: Skin[]; chromas: (Text & { id: string; img: string })[];
   previous: { patch: string; date: string; highlights: string; url: string };
   winter?: {
     hero: string; intro: Text; changes: Text[]; images: (Text & { src: string })[];
@@ -181,11 +181,13 @@ export default async function PatchPage() {
         <section>
           <h3 className="pn-h3">{t.chromas}</h3>
           <div className="pn-chromas">
-            {[...NOTES.skins.filter((s) => s.chroma).map((s) => ({ img: s.chroma!, name: s[lang] })), ...NOTES.chromas.map((c) => ({ img: c.img, name: c[lang] }))].map((c) => (
-              <figure key={c.img}>
+            {[...NOTES.skins.filter((s) => s.chroma).map((s) => ({ img: s.chroma!, bg: s.img, name: s[lang], champ: s.id })), ...NOTES.chromas.map((c) => ({ img: c.img, bg: `/dd/splash/${c.id}.webp`, name: c[lang], champ: c.id }))].map((c) => (
+              <figure key={c.img} className="pn-chroma">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={c.img} alt="" loading="lazy" />
-                <figcaption>{c.name}</figcaption>
+                <img className="pn-chroma-bg" src={c.bg} alt="" loading="lazy" />
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img className="pn-chroma-img" src={c.img} alt={c.name} loading="lazy" />
+                <figcaption><span>{c.champ}</span>{c.name}</figcaption>
               </figure>
             ))}
           </div>

@@ -238,7 +238,7 @@ function Shopkeepers({ label, lang }: { label: string; lang: Lang }) {
     <div style={{ position: "absolute", bottom: `calc(${lift - 48}px - var(--gap, 0px) / 2)`, height: `calc(var(--fig-h) * ${k})`, width: `calc(var(--fig-h) * ${(k * w / h).toFixed(3)})`, [side === "left" ? "right" : "left"]: side === "left" ? "calc(100% + 28px)" : "calc(100% + 36px)" }}>
       {/* Ground shadow: both figures stand on the same floor. */}
       <span className="absolute -bottom-2 left-1/2 h-6 w-[70%] -translate-x-1/2 rounded-[50%] bg-black/60 blur-md" />
-      <Link href="/item" tabIndex={-1} title={label} className="pointer-events-auto relative block transition duration-300 hover:-translate-y-1" style={{ width: "100%", height: "100%" }}>
+      <Link href="/item" tabIndex={-1} title={label} className="pointer-events-auto relative block transition-transform duration-200 ease-(--ease-out) hover:-translate-y-1 active:translate-y-0" style={{ width: "100%", height: "100%" }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={src} alt="" width={w} height={h} className="drop-shadow-[0_18px_24px_rgb(0_0_0/0.5)]" style={{ width: "100%", height: "100%", objectFit: "contain", objectPosition: "bottom" }} />
       </Link>

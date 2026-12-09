@@ -137,9 +137,9 @@ function RegionSelect({ value, onChange, hero, label }: { value: string; onChang
         className={`flex h-full cursor-pointer items-center font-semibold uppercase transition-colors hover:text-accent-hi focus:outline-none focus-visible:text-accent-hi ${open ? "text-accent-hi" : "text-accent"}`}
         style={{ gap: 7, padding: hero ? "0 12px 0 16px" : "0 10px 0 12px", fontSize: hero ? 14 : 12, letterSpacing: "0.04em", lineHeight: 1 }}>
         {current}
-        <svg aria-hidden viewBox="0 0 10 6" width="9" height="6" className="text-mute" style={{ transition: "transform .15s", transform: open ? "rotate(180deg)" : "none" }}><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /></svg>
+        <svg aria-hidden viewBox="0 0 10 6" width="9" height="6" className="text-mute" style={{ transition: "transform 160ms var(--ease-out)", transform: open ? "rotate(180deg)" : "none" }}><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /></svg>
       </button>
-      <ul id={menuId} role="listbox" aria-label={label} hidden={!open} className="rounded-xl bg-night ring-1 ring-white/12"
+      <ul id={menuId} role="listbox" aria-label={label} hidden={!open} className="pop origin-top-right rounded-xl bg-night ring-1 ring-white/12"
         style={{ position: "absolute", right: 0, top: "calc(100% + 10px)", zIndex: 80, display: open ? "grid" : "none", gridTemplateColumns: "repeat(3, 1fr)", gap: 4, padding: 6, width: 204, boxShadow: "0 18px 40px -12px rgb(0 0 0 / 0.8)" }}>
         {REGIONS.map(([slug, , , name]) => (
           <li key={slug} role="option" aria-selected={slug === value}>
@@ -346,7 +346,7 @@ export function SearchForm({ variant = "hero", defaultValue = "", defaultRegion,
         role="listbox"
         aria-label={t.players}
         hidden={!show}
-        className={`absolute inset-x-0 top-full z-[60] mt-2 overflow-hidden bg-night py-1.5 text-left shadow-[0_24px_60px_-12px_rgb(0_0_0/0.8)] ring-1 ring-white/10 backdrop-blur-xl rounded-xl`}
+        className={`pop origin-top absolute inset-x-0 top-full z-[60] mt-2 overflow-hidden bg-night py-1.5 text-left shadow-[0_24px_60px_-12px_rgb(0_0_0/0.8)] ring-1 ring-white/10 backdrop-blur-xl rounded-xl`}
       >
         {items.map((it, i) => {
           const row = `flex cursor-pointer items-center gap-3 px-3 ${hero ? "py-2.5" : "py-2"} ${i === active ? "bg-white/[0.08]" : ""}`;

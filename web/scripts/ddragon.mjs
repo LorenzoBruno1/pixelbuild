@@ -109,7 +109,13 @@ const worker = async () => {
     try {
       const png = await get(url, "buf");
       const [w, h] = Array.isArray(size) ? size : [size, size];
-      await sharp(png).resize(w, h, { fit: "cover" }).webp({ quality: Array.isArray(size) ? 82 : 86 }).toFile(path.join(outImg, file));
+      // Riot's champion squares carry a dark frame around the portrait: cut 6% off each side so only the face is left.
+      let img = sharp(png);
+      if (file.startsWith("champion/")) {
+        const m = await img.metadata(), cut = Math.round(m.width * 0.06);
+        img = img.extract({ left: cut, top: cut, width: m.width - 2 * cut, height: m.height - 2 * cut });
+      }
+      await img.resize(w, h, { fit: "cover" }).webp({ quality: Array.isArray(size) ? 82 : 86 }).toFile(path.join(outImg, file));
       n++;
     } catch (e) {
       console.warn(String(e.message ?? e));

@@ -462,7 +462,7 @@ export default async function Home() {
             </div>
           </section>
           <section>
-            <Bar label="Pro builds" sub={lang === "fr" ? "les dernières parties des pros" : "the pros' latest games"} href="/esport" cta={lang === "fr" ? "Tous" : "All"} />
+            <Bar label="Pro builds" sub={lang === "fr" ? "les dernières parties des pros" : "the pros' latest games"} />
             <div className="mt-4">{PRO_GAMES.length > 0 ? <div className="grid gap-3"><ProChamps games={PRO_GAMES} lang={lang} max={7} /><ProBuilds games={PRO_GAMES.slice(0, 6)} lang={lang} /></div> : <p className="pro-soon"><b>{lang === "fr" ? "Bientôt" : "Soon"}</b>{lang === "fr" ? "Les builds joués par les pros en partie classée arriveront ici." : "The builds pros play in ranked games will land here."}</p>}</div>
           </section>
         </div>

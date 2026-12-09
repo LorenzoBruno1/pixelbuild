@@ -22,14 +22,14 @@ import { fullBuildScore } from "@/lib/buildReview";
 import { dict, fmt, localeOf, type Lang } from "@/lib/i18n";
 import { getLang } from "@/lib/lang";
 import { TYPICAL, gameDelta, ladder, lpSeries, readIds, readLobby, readSolo, recordLp, unladder, writeIds, writeLobby, writeSolo, type Snap, type SoloGame } from "@/lib/lp";
-import { ago, kda, lineOf, scoreParts, summarize, type Line, type Rated, type ScoreKey } from "@/lib/profile";
+import { ago, kda, lineOf, RESULT_POINTS, scoreParts, summarize, type Line, type Rated, type ScoreKey } from "@/lib/profile";
 import { parseRiotId, regionInfo, riotIdSlug } from "@/lib/regions";
 import { getSession } from "@/lib/session";
 import { BANNER_FADE, BANNER_IMG, bannerSrc, isSkin } from "@/lib/skins";
 import { getPrefs } from "@/lib/userPrefs";
 import { RiotError, getAccount, getActiveGame, getMatch, getMatchIds, getMatchRaw, getRanks, getSoloRank, getSummoner, type MatchPlayer, type Rank } from "@/lib/riot";
 
-type Props = { params: Promise<{ region: string; riotId: string }>; searchParams: Promise<{ q?: string; view?: string; sort?: string }> };
+type Props = { params: Promise<{ region: string; riotId: string }>; searchParams: Promise<{ q?: string; view?: string; sort?: string; form?: string }> };
 
 const QUEUES: Record<number, string> = { 420: "Solo/Duo", 440: "Flex", 400: "Normal", 430: "Normal", 490: "Quickplay", 450: "ARAM", 1700: "Arena", 1900: "URF", 900: "ARURF" };
 const TABS = [["all", undefined], ["solo", 420], ["flex", 440], ["aram", 450]] as const;
@@ -142,7 +142,8 @@ const wrTone = (wr: number) => (wr >= 55 ? "text-ally" : wr < 50 ? "text-enemy" 
 // The KDA carries no colour: green read as "win" next to the blue and red of the results.
 /** Short role names for the "ADC diff" tag of a game, and the score gap between two same-role players from which it shows. */
 const ROLE_SHORT: Record<string, string> = { TOP: "Top", JUNGLE: "Jungle", MIDDLE: "Mid", BOTTOM: "ADC", UTILITY: "Supp" };
-const DIFF_MIN = 25;
+/** Only a real mismatch is named: two same-role players 30 points apart (scores spread about 11 points around the mean). */
+const DIFF_MIN = 30;
 const kdaTone = (_v: number) => "text-ink";
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -985,8 +986,8 @@ function ScoreGauge({ p, L }: { p: Rated; L: L }) {
 }
 
 const SCORE_LABEL: Record<Lang, Record<ScoreKey, string>> = {
-  fr: { kda: "KDA", kp: "Participation aux kills", dmg: "Dégâts aux champions", gold: "Or gagné", vision: "Score de vision" },
-  en: { kda: "KDA", kp: "Kill participation", dmg: "Damage to champions", gold: "Gold earned", vision: "Vision score" },
+  fr: { kda: "KDA", kp: "Participation aux kills", dmg: "Dégâts aux champions", gold: "Or gagné", vision: "Score de vision", tank: "Dégâts encaissés" },
+  en: { kda: "KDA", kp: "Kill participation", dmg: "Damage to champions", gold: "Gold earned", vision: "Vision score", tank: "Damage taken" },
 };
 /**
  * The score's breakdown, over the page: the score on its ring, then each of the five numbers with yours, the game's
@@ -1024,24 +1025,24 @@ function ScoreCard({ l, me, L, id, mine = true }: { l: Line; me: Rated; L: L; id
             <span className="sb-kda">{me.kills}/{me.deaths}/{me.assists}</span>
             <span className={me.win ? "text-ally" : "text-enemy"}>{me.win ? (fr ? "Victoire" : "Win") : (fr ? "Défaite" : "Loss")}</span>
           </p>
-          <p className="sb-how">{fr ? `${mine ? "Tes chiffres" : "Ses chiffres"} face aux 9 autres joueurs de la partie. 50, c'est une partie dans la moyenne.` : `${mine ? "Your" : "Their"} numbers against the 9 other players of the game. 50 is an average game.`}</p>
+          <p className="sb-how">{fr ? `${mine ? "Tes chiffres" : "Ses chiffres"} face aux 9 autres joueurs de la partie. Dégâts, or, vision et dégâts encaissés : la part de l'équipe, face à la part habituelle du rôle. 50, c'est une partie dans la moyenne.` : `${mine ? "Your" : "Their"} numbers against the 9 other players of the game. Damage, gold, vision and damage taken: the share of the team's total, against the role's usual share. 50 is an average game.`}</p>
         </div>
       </div>
-      <div className="sb-cols" aria-hidden><span /><span>{mine ? (fr ? "Toi" : "You") : (fr ? "Joueur" : "Player")}</span><span>{fr ? "Moy." : "Avg."}</span><span className="sb-cols-pts">Points</span></div>
+      <div className="sb-cols" aria-hidden><span /><span>{mine ? (fr ? "Toi" : "You") : (fr ? "Joueur" : "Player")}</span><span>{fr ? "Repère" : "Mark"}</span><span className="sb-cols-pts">Points</span></div>
       <ol className="sb-rows">
         {b.parts.map((p, i) => (
           <li key={p.key} style={{ "--k": i } as React.CSSProperties}>
             <p className="sb-name">{SCORE_LABEL[L.lang][p.key]}<span>{fr ? "compte pour" : "counts"} {f.pct(p.weight, 0)}</span></p>
-            <b className="sb-val">{show(p.key, p.value)}</b>
-            <span className="sb-avg">{show(p.key, p.mean)}</span>
-            <span className={`sb-bar ${p.points >= 0 ? "is-up" : "is-down"}`}><i style={{ width: `${Math.min(50, (Math.abs(p.points) / 12) * 50)}%` }} /></span>
+            <b className="sb-val">{p.share !== undefined ? f.pct(p.share, 0) : show(p.key, p.value)}</b>
+            <span className="sb-avg">{p.usual !== undefined ? f.pct(p.usual, 0) : show(p.key, p.mean)}</span>
+            <span className={`sb-bar ${p.points >= 0 ? "is-up" : "is-down"}`}><i style={{ width: `${Math.min(50, (Math.abs(p.points) / 8) * 50)}%` }} /></span>
             <b className={`sb-pts ${p.points >= 0.05 ? "is-up" : p.points <= -0.05 ? "is-down" : ""}`}>{pts(p.points)}</b>
           </li>
         ))}
-        <li className="is-result" style={{ "--k": 5 } as React.CSSProperties}>
+        <li className="is-result" style={{ "--k": b.parts.length } as React.CSSProperties}>
           <p className="sb-name">{me.win ? (fr ? "Victoire" : "Win") : (fr ? "Défaite" : "Loss")}<span>{me.win ? (fr ? "bonus fixe" : "fixed bonus") : (fr ? "malus fixe" : "fixed penalty")}</span></p>
           <b className="sb-val" /><span className="sb-avg" />
-          <span className={`sb-bar ${b.result >= 0 ? "is-up" : "is-down"}`}><i style={{ width: `${(5 / 12) * 50}%` }} /></span>
+          <span className={`sb-bar ${b.result >= 0 ? "is-up" : "is-down"}`}><i style={{ width: `${(RESULT_POINTS / 8) * 50}%` }} /></span>
           <b className={`sb-pts ${b.result > 0 ? "is-up" : "is-down"}`}>{pts(b.result)}</b>
         </li>
       </ol>
@@ -1051,6 +1052,146 @@ function ScoreCard({ l, me, L, id, mine = true }: { l: Line; me: Rated; L: L; id
         <span>{me.win ? (fr ? "Victoire" : "Win") : (fr ? "Défaite" : "Loss")} <b>{pts(b.result)}</b></span>
         <span className="sb-eq">= <b>{me.score}</b></span>
       </p>
+    </div>
+  );
+}
+
+/* ---------- Trial: four ways to show the last games as one analytic visual (profile, ?form=lab). ---------- */
+const FP_COLORS = ["#86b1ff", "#b495f2", "#7cbf6e", "#f2c94c", "#5c6670"];
+const polar = (cx: number, cy: number, r: number, deg: number) => [cx + r * Math.cos(((deg - 90) * Math.PI) / 180), cy + r * Math.sin(((deg - 90) * Math.PI) / 180)];
+/** An arc from angle a to b (degrees, 0 at the top, clockwise). */
+const arcPath = (cx: number, cy: number, r: number, a: number, b: number) => {
+  const [x1, y1] = polar(cx, cy, r, a), [x2, y2] = polar(cx, cy, r, b);
+  return `M${x1.toFixed(2)} ${y1.toFixed(2)} A${r} ${r} 0 ${b - a > 180 ? 1 : 0} 1 ${x2.toFixed(2)} ${y2.toFixed(2)}`;
+};
+/** A wedge between radii r0 and r1, angles a to b. */
+const wedgePath = (cx: number, cy: number, r0: number, r1: number, a: number, b: number) => {
+  const [x1, y1] = polar(cx, cy, r1, a), [x2, y2] = polar(cx, cy, r1, b), [x3, y3] = polar(cx, cy, r0, b), [x4, y4] = polar(cx, cy, r0, a);
+  return `M${x1.toFixed(2)} ${y1.toFixed(2)} A${r1} ${r1} 0 0 1 ${x2.toFixed(2)} ${y2.toFixed(2)} L${x3.toFixed(2)} ${y3.toFixed(2)} A${r0} ${r0} 0 0 0 ${x4.toFixed(2)} ${y4.toFixed(2)}Z`;
+};
+
+function FormLab({ lines, L, kp }: { lines: Line[]; L: L; kp: number }) {
+  const { t, f, d } = L;
+  const fr = L.lang === "fr";
+  const games = [...lines].reverse();
+  const played = games.filter((l) => !l.remake), wins = played.filter((l) => l.win).length;
+  const wr = played.length ? wins / played.length : 0;
+  const { all, champs } = summarize(lines);
+  const k = kda(all);
+  const last5 = played.slice(-5), w5 = last5.filter((l) => l.win).length, wr5 = last5.length ? w5 / last5.length : 0;
+  const res = (l: Line) => (l.remake ? "is-r" : l.win ? "is-w" : "is-l");
+  const tip = (l: Line) => `${championByKey(l.me.championId)?.name ?? ""} · ${l.remake ? t.remake : l.win ? t.victory : t.defeat} · ${l.me.kills}/${l.me.deaths}/${l.me.assists} · score ${l.me.score}`;
+  const wl = `${wins}${t.w} - ${played.length - wins}${t.l}`;
+  const row = (c: string, label: string, value: string, sub?: string) => (
+    <li style={{ "--c": c } as React.CSSProperties}><span className="fp-dot" /><span className="fp-lbl">{label}</span><b>{value}</b>{sub && <span className="fp-sub">{sub}</span>}</li>
+  );
+
+  // 1 · Three dials, one inside the other, each three quarters of a turn: win rate, kill participation, KDA (full at 6).
+  const rings = [
+    { v: wr, c: "#86b1ff", r: 50 }, { v: kp / 100, c: "#7cbf6e", r: 39 }, { v: Math.min(1, k / 6), c: "#f2c94c", r: 28 },
+  ];
+  const p1 = (
+    <div className="fp">
+      <svg viewBox="0 0 120 120" className="fp-viz" aria-hidden>
+        {rings.map((g, i) => (
+          <g key={i} style={{ "--c": g.c, "--k": i } as React.CSSProperties}>
+            <path d={arcPath(60, 60, g.r, -135, 135)} className="fp-ring-track" />
+            <path d={arcPath(60, 60, g.r, -135, 135)} pathLength={100} strokeDasharray={`${Math.max(0.5, g.v * 100)} 100`} className="fp-ring" />
+          </g>
+        ))}
+      </svg>
+      <ul className="fp-list">
+        {row("#86b1ff", fr ? "Victoires" : "Wins", f.pct(wr, 0), wl)}
+        {row("#7cbf6e", "KP", f.pct(kp / 100, 0))}
+        {row("#f2c94c", "KDA", d(k, 2), `${d(all.k / Math.max(1, all.games))} / ${d(all.d / Math.max(1, all.games))} / ${d(all.a / Math.max(1, all.games))}`)}
+      </ul>
+    </div>
+  );
+
+  // 2 · A rose of the games: one petal per game around the circle (clockwise from the top, oldest first), its length the game score, its colour the result.
+  const step = 360 / Math.max(1, games.length);
+  const p2 = (
+    <div className="fp">
+      <div className="fp-viz-wrap">
+        <svg viewBox="0 0 120 120" className="fp-viz" aria-hidden>
+          <circle cx="60" cy="60" r="58" className="fp-rose-max" />
+          <circle cx="60" cy="60" r={24 + 0.5 * 34} className="fp-rose-avg" />
+          {games.map((l, i) => (
+            <path key={l.id} d={wedgePath(60, 60, 24, 24 + (Math.max(8, l.me.score) / 99) * 34, i * step + 1, (i + 1) * step - 1)} className={`fp-petal ${res(l)} ${i === games.length - 1 ? "is-last" : ""}`} style={{ "--k": i } as React.CSSProperties}><title>{tip(l)}</title></path>
+          ))}
+        </svg>
+        <b className="fp-center is-small">{f.pct(wr, 0)}</b>
+      </div>
+      <ul className="fp-list">
+        {row("#86b1ff", fr ? "Victoires" : "Wins", f.pct(wr, 0), wl)}
+        {row("#cfd6dc", "KDA", d(k, 2))}
+        {row("#cfd6dc", "KP", f.pct(kp / 100, 0))}
+        <li className="fp-note">{fr ? "Un pétale par partie, plus il est long, meilleur était ton score. Le cercle pointillé = 50." : "One petal per game; the longer, the better the score. Dotted circle = 50."}</li>
+      </ul>
+    </div>
+  );
+
+  // 3 · A pie of the champions played: each slice its share of the games, its champion on the edge; the list gives each one's win rate.
+  const top = champs.slice(0, 4), rest = champs.slice(4).reduce((x, c) => x + c.games, 0);
+  const slices = [...top.map((c, i) => ({ id: championByKey(c.championId)?.id, n: c.games, w: c.wins, c: FP_COLORS[i] })), ...(rest ? [{ id: undefined, n: rest, w: 0, c: FP_COLORS[4] }] : [])];
+  const total = slices.reduce((x, s) => x + s.n, 0) || 1;
+  let at = 0;
+  const p3 = (
+    <div className="fp">
+      <div className="fp-viz-wrap">
+        <svg viewBox="0 0 120 120" className="fp-viz" aria-hidden>
+          {slices.map((s, i) => {
+            const a = (at / total) * 360, b = ((at + s.n) / total) * 360; at += s.n;
+            return <path key={i} d={arcPath(60, 60, 44, a + 1.5, Math.max(a + 2, b - 1.5))} stroke={s.c} className="fp-pie" style={{ "--k": i } as React.CSSProperties} />;
+          })}
+        </svg>
+        {(() => { let a0 = 0; return slices.map((s, i) => {
+          const mid = ((a0 + s.n / 2) / total) * 360; a0 += s.n;
+          const [x, y] = polar(60, 60, 44, mid);
+          return s.id && s.n / total > 0.08 ? <span key={i} className="fp-pie-face" style={{ left: `${(x / 120) * 100}%`, top: `${(y / 120) * 100}%` }}><Icon kind="champion" id={s.id} alt="" size={22} className="rounded-full" /></span> : null;
+        }); })()}
+        <b className="fp-center">{f.pct(wr, 0)}<span>{wl}</span></b>
+      </div>
+      <ul className="fp-list">
+        {slices.map((s, i) => {
+          const name = s.id ? championByKey(top[i].championId)?.name ?? "" : (fr ? "Autres" : "Others");
+          return <li key={i} style={{ "--c": s.c } as React.CSSProperties}><span className="fp-dot" /><span className="fp-lbl">{name}</span><b>{s.n}</b>{s.id && <span className="fp-sub">{f.pct(s.w / s.n, 0)}</span>}</li>;
+        })}
+      </ul>
+    </div>
+  );
+
+  // 4 · A form dial: where the last five games put you between "in trouble" and "on fire", with the twenty-game level as a faint mark.
+  const ang = (v: number) => -90 + v * 180;
+  const [nx, ny] = polar(60, 66, 40, ang(wr5));
+  const trend = wr5 - wr >= 0.15 ? (fr ? "En forme" : "On form") : wr - wr5 >= 0.15 ? (fr ? "En baisse" : "Cooling off") : (fr ? "Stable" : "Steady");
+  const p4 = (
+    <div className="fp">
+      <div className="fp-viz-wrap">
+        <svg viewBox="0 0 120 76" className="fp-viz is-half" aria-hidden>
+          <defs><linearGradient id="fp-form" x1="0" x2="1"><stop offset="0" stopColor="#e8877c" /><stop offset="0.5" stopColor="#8a929a" /><stop offset="1" stopColor="#86b1ff" /></linearGradient></defs>
+          <path d={arcPath(60, 66, 50, -90, 90)} className="fp-form-arc" />
+          {Array.from({ length: 11 }, (_, i) => { const [x1, y1] = polar(60, 66, 41, -90 + i * 18), [x2, y2] = polar(60, 66, i % 5 === 0 ? 34 : 37, -90 + i * 18); return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} className="fp-form-tick" />; })}
+          {(() => { const [x1, y1] = polar(60, 66, 44, ang(wr)), [x2, y2] = polar(60, 66, 56, ang(wr)); return <line x1={x1} y1={y1} x2={x2} y2={y2} className="fp-form-ghost" />; })()}
+          <line x1="60" y1="66" x2={nx} y2={ny} className="fp-form-needle" />
+          <circle cx="60" cy="66" r="4.5" className="fp-form-hub" />
+        </svg>
+        <b className="fp-trend">{trend}</b>
+      </div>
+      <ul className="fp-list">
+        {row("#86b1ff", fr ? "5 dernières" : "Last 5", f.pct(wr5, 0), `${w5}${t.w} - ${last5.length - w5}${t.l}`)}
+        {row("#8a929a", fr ? "20 dernières" : "Last 20", f.pct(wr, 0), wl)}
+        {row("#cfd6dc", "KDA", d(k, 2), `KP ${f.pct(kp / 100, 0)}`)}
+      </ul>
+    </div>
+  );
+
+  const all4: [string, React.ReactNode][] = [
+    ["1 · Trois cadrans", p1], ["2 · Rose des parties", p2], ["3 · Camembert des champions", p3], ["4 · Cadran de forme", p4],
+  ];
+  return (
+    <div className="fp-lab">
+      {all4.map(([name, node]) => <div key={name}><p className="fp-name">{name}</p>{node}</div>)}
     </div>
   );
 }
@@ -1130,13 +1271,13 @@ function Row({ l, now, region, puuid, L, snaps, bs }: { l: Line; now: number; re
     const a = of(true), b = of(false);
     return a && b ? { role, d: a.score - b.score, a: a.score, b: b.score, mine: championByKey(a.championId)?.name ?? "", theirs: championByKey(b.championId)?.name ?? "" } : null;
   }).filter((x) => x !== null).sort((x, y) => Math.abs(y.d) - Math.abs(x.d)).find((x) => Math.abs(x.d) >= DIFF_MIN) ?? null;
-  // How the four teammates played: their average game score, without the +5 / −5 the result adds, against 50 (an average game).
+  // How the four teammates played: their average game score against 50 (an average game).
   const mates = l.teams.flat().filter((p) => p.teamId === me.teamId && p.puuid !== me.puuid);
   const crew = l.remake || mates.length < 4 ? null : (() => {
-    // Like DPM: the teammates' scores as shown, win or loss bonus included. Bands matched on DPM games (their scores
-    // spread about 1.4 times wider than ours around 50: their 30 is about our 36).
+    // Like DPM: the teammates' scores as shown, win or loss bonus included. Bands first matched on DPM games, then
+    // narrowed with the score (December 2026: 16 points per deviation instead of 25, ±3 for the result instead of ±5).
     const avg = mates.reduce((x, p) => x + p.score, 0) / mates.length;
-    const lvl = avg >= 64 ? 2 : avg >= 56 ? 1 : avg >= 44 ? 0 : avg >= 37 ? -1 : -2;
+    const lvl = avg >= 59 ? 2 : avg >= 54 ? 1 : avg >= 46 ? 0 : avg >= 42 ? -1 : -2;
     return { lvl, avg: Math.round(avg) };
   })();
   const tone = l.remake ? "row-card row-remake" : l.win ? "row-card row-win" : "row-card row-loss";
@@ -1230,7 +1371,7 @@ function Stat({ label, children }: { label: string; children: React.ReactNode })
   return <div className="text-center"><p className="cap text-[10px] font-bold text-mute">{label}</p>{children}</div>;
 }
 
-async function History({ cluster, puuid, queue, region, L, snaps, part }: { cluster: string; puuid: string; queue?: number; region: string; L: L; snaps?: Snap[]; part: "summary" | "list" | "top" }) {
+async function History({ cluster, puuid, queue, region, L, snaps, part, form }: { cluster: string; puuid: string; queue?: number; region: string; L: L; snaps?: Snap[]; part: "summary" | "list" | "top"; /** Design trial: "lab" shows the proposals for this block under it. */ form?: string }) {
   const { t, f, d } = L;
   let lines, failed;
   try { ({ lines, failed } = await loadLines(cluster, puuid, queue)); } catch { return part !== "list" ? null : <Busy what={t.busy(t.history)} />; }
@@ -1298,6 +1439,7 @@ async function History({ cluster, puuid, queue, region, L, snaps, part }: { clus
           </div>
           <p className="top-foot flex justify-between text-[10px] text-mute" style={{ marginTop: 3 }}><span>{t.older}</span><span>{t.newer}</span></p>
         </div>
+        {form === "lab" && <FormLab lines={lines} L={L} kp={kp} />}
       </div>
     );
   }
@@ -1435,7 +1577,7 @@ async function ChampionsTab({ cluster, puuid, snaps, ranks, lang, sort, self }: 
 
 export default async function PlayerPage({ params, searchParams }: Props) {
   const { region, riotId } = await params;
-  const { q, view, sort } = await searchParams;
+  const { q, view, sort, form } = await searchParams;
   const champView = view === "champions";
   const L = speak(await getLang());
   const { t } = L;
@@ -1565,7 +1707,7 @@ export default async function PlayerPage({ params, searchParams }: Props) {
         {/* The last 20 games (follow the queue filter), beside the curve. */}
         <div className="flex min-w-0 flex-col border-white/[0.07] max-lg:border-t lg:border-l">
           <Suspense key={`t-${tab[0]}`} fallback={<div className="skel m-4 h-32 rounded-lg" />}>
-            <History part="top" cluster={reg.cluster} puuid={account.puuid} queue={queue} region={region} L={L} />
+            <History part="top" cluster={reg.cluster} puuid={account.puuid} queue={queue} region={region} L={L} form={form} />
           </Suspense>
         </div>
       </section>

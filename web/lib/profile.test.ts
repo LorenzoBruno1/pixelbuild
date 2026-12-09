@@ -37,7 +37,7 @@ test("the score ranks the players of a game", () => {
   assert.ok(r[0].score > r[2].score && r[2].score > r[3].score);
   assert.ok(r.every((p) => p.score >= 1 && p.score <= 99));
   // identical players: nothing to compare, only the result moves the score
-  assert.deepEqual(rate([q(true, 1, 1, 1, 100), q(false, 1, 1, 1, 100)]).map((p) => p.score), [55, 45]);
+  assert.deepEqual(rate([q(true, 1, 1, 1, 100), q(false, 1, 1, 1, 100)]).map((p) => p.score), [53, 47]);
 });
 
 test("ago", () => {

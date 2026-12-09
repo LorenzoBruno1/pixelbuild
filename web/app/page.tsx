@@ -5,7 +5,8 @@ import { Icon } from "@/components/Icon";
 import { SearchForm } from "@/components/SearchForm";
 import { PatchChampions } from "@/components/home/PatchChampions";
 import { HomeTierList, type HomeTierRow } from "@/components/home/HomeTierList";
-import { ProBuilds, ProMatches, type ProGame, type ProMatch } from "@/components/home/ProHome";
+import { ProBuilds, ProChamps, type ProGame } from "@/components/home/ProHome";
+import { Bracket, Champion, type Esports } from "@/components/home/Esport";
 import esports from "@/data/esports.json";
 import probuilds from "@/data/probuilds.json";
 import patchNotes from "@/data/patch-notes.json";
@@ -65,8 +66,8 @@ type Txt = (typeof T)["en"];
 
 /** Section header as a broadcast lower third: an accent label block, a muted context block, a hairline. */
 /** `end`: the title sits at the right end of the row, the line runs before it. */
-const PRO_MATCHES = (esports as { matches: ProMatch[] }).matches;
-const PRO_GAMES = (probuilds as { games: ProGame[] }).games;
+const ESPORTS = esports as unknown as Esports;
+const PRO_GAMES = (probuilds as unknown as { games: ProGame[] }).games;
 
 function Bar({ label, sub, href, cta, id, end }: { label: string; sub?: string; href?: string; cta?: string; id?: string; end?: boolean }) {
   return (
@@ -453,12 +454,15 @@ export default async function Home() {
         {/* ───────── E-sport and pro builds, side by side. Each says "soon" until its data file is filled (README, "Données attendues par l'interface"): no invented results. ───────── */}
         <div className="grid gap-x-8 gap-y-14 lg:grid-cols-2">
           <section>
-            <Bar label={lang === "fr" ? "E-sport" : "Esports"} sub={lang === "fr" ? "résultats et prochains matchs" : "results and next matches"} />
-            <div className="mt-4">{PRO_MATCHES.length > 0 ? <ProMatches matches={PRO_MATCHES.slice(0, 6)} lang={lang} /> : <p className="pro-soon"><b>{lang === "fr" ? "Bientôt" : "Soon"}</b>{lang === "fr" ? "Les résultats et les prochains matchs des grandes ligues arriveront ici." : "Results and upcoming matches of the major leagues will land here."}</p>}</div>
+            <Bar label={lang === "fr" ? "E-sport" : "Esports"} sub={lang === "fr" ? "le dernier titre" : "the latest title"} href="/esport" cta={lang === "fr" ? "Tout l'e-sport" : "All esports"} />
+            <div className="mt-4 grid gap-3">
+              {ESPORTS.featured ? <Champion f={ESPORTS.featured} lang={lang} /> : <p className="pro-soon"><b>{lang === "fr" ? "Bientôt" : "Soon"}</b>{lang === "fr" ? "Les résultats et les prochains matchs des grandes ligues arriveront ici." : "Results and upcoming matches of the major leagues will land here."}</p>}
+              {ESPORTS.bracket?.length ? <Bracket games={ESPORTS.bracket} lang={lang} /> : null}
+            </div>
           </section>
           <section>
-            <Bar label="Pro builds" sub={lang === "fr" ? "les dernières parties des pros" : "the pros' latest games"} />
-            <div className="mt-4">{PRO_GAMES.length > 0 ? <ProBuilds games={PRO_GAMES.slice(0, 6)} lang={lang} /> : <p className="pro-soon"><b>{lang === "fr" ? "Bientôt" : "Soon"}</b>{lang === "fr" ? "Les builds joués par les pros en partie classée arriveront ici." : "The builds pros play in ranked games will land here."}</p>}</div>
+            <Bar label="Pro builds" sub={lang === "fr" ? "les dernières parties des pros" : "the pros' latest games"} href="/esport" cta={lang === "fr" ? "Tous" : "All"} />
+            <div className="mt-4">{PRO_GAMES.length > 0 ? <div className="grid gap-3"><ProChamps games={PRO_GAMES} lang={lang} max={7} /><ProBuilds games={PRO_GAMES.slice(0, 6)} lang={lang} /></div> : <p className="pro-soon"><b>{lang === "fr" ? "Bientôt" : "Soon"}</b>{lang === "fr" ? "Les builds joués par les pros en partie classée arriveront ici." : "The builds pros play in ranked games will land here."}</p>}</div>
           </section>
         </div>
       </div>

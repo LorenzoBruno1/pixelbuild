@@ -1270,7 +1270,7 @@ main { counter-reset: hud; }
 .pro-who span, .pro-kda span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 11.5px; color: var(--color-mute); }
 .pro-kda { flex: none; width: 82px; font-variant-numeric: tabular-nums; }
 .pro-kda span { color: var(--c); }
-.pro-items { flex: none; display: inline-flex; align-items: center; gap: 4px; }
+.pro-items { flex: none; display: inline-flex; align-items: center; gap: 4px; width: 216px; }
 .pro-items > :first-child { margin-right: 4px; }
 @media (max-width: 640px) { .pro-list > li { flex-wrap: wrap; } .pro-when { display: none; } .pro-items { width: 100%; padding-left: 108px; } }
 .pro-soon { display: flex; flex-direction: column; gap: 4px; justify-content: center; min-height: 120px; padding: 18px 20px; border-radius: 12px; background: var(--color-night); box-shadow: 0 0 0 1px var(--color-line); font-size: 14px; color: var(--color-mute); }
@@ -2209,3 +2209,67 @@ header:has(.acc-btn) .hdr-lang { display: none; }
 .fp-form-hub { fill: #1b211d; stroke: #fff; stroke-width: 1.6; }
 .fp-trend { display: block; margin-top: 2px; text-align: center; font-family: var(--font-display); font-size: 14px; font-weight: 800; }
 .fp-center.is-small { font-size: 13px; }
+
+/* ───── E-sport: world champion, knockout bracket, what comes next, roster moves (components/home/Esport.tsx) ───── */
+.es-champ { position: relative; overflow: hidden; isolation: isolate; padding: 20px 22px 18px; border-radius: 14px; background: radial-gradient(120% 140% at 0% 0%, rgba(226, 184, 90, 0.2), transparent 55%), linear-gradient(160deg, #1d1a12, var(--color-night) 60%); box-shadow: 0 0 0 1px rgba(226, 184, 90, 0.28), 0 18px 40px -24px rgba(226, 184, 90, 0.45); }
+.es-champ-rays { position: absolute; inset: -40% -10% auto auto; z-index: -1; width: 70%; aspect-ratio: 1; background: repeating-conic-gradient(from 0deg, rgba(255, 233, 168, 0.07) 0 6deg, transparent 6deg 18deg); mask: radial-gradient(closest-side, #000 20%, transparent); animation: es-spin 60s linear infinite; }
+@keyframes es-spin { to { rotate: 1turn; } }
+@media (prefers-reduced-motion: reduce) { .es-champ-rays { animation: none; } }
+.es-kicker { font-family: var(--font-cond); font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #e2b85a; }
+.es-champ-main { display: flex; align-items: center; gap: 12px; margin-top: 10px; }
+.es-cup { flex: none; filter: drop-shadow(0 4px 14px rgba(226, 184, 90, 0.45)); }
+.es-champ-tag { font-family: var(--font-display); font-size: 52px; font-weight: 800; line-height: 0.9; letter-spacing: -0.03em; background: linear-gradient(180deg, #fff6d8, #e2b85a 70%, #b88a34); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.es-champ-name { display: flex; flex-direction: column; min-width: 0; font-size: 14px; font-weight: 600; line-height: 1.3; }
+.es-champ-final { font-size: 13px; font-weight: 500; color: var(--color-mute); font-variant-numeric: tabular-nums; }
+.es-champ-meta { display: flex; flex-wrap: wrap; gap: 6px 26px; margin-top: 16px; padding-top: 14px; border-top: 1px solid rgba(226, 184, 90, 0.18); }
+.es-champ-meta dt { font-size: 11px; color: var(--color-mute); }
+.es-champ-meta dd { font-size: 14px; font-weight: 600; }
+.es-champ-line { margin-top: 12px; font-size: 13px; color: var(--color-mute); }
+
+.es-bracket { --h: 236px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 24px; padding: 14px 16px 16px; border-radius: 14px; background: var(--color-night); box-shadow: 0 0 0 1px var(--color-line); }
+.es-round-label { margin-bottom: 8px; font-family: var(--font-cond); font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-label); }
+.es-round-games { display: flex; flex-direction: column; justify-content: space-around; height: var(--h); }
+.es-slot { position: relative; }
+.es-box { overflow: hidden; border-radius: 8px; background: var(--color-panel); box-shadow: 0 0 0 1px var(--color-line); }
+.es-box p { display: flex; align-items: center; justify-content: space-between; gap: 8px; height: 24px; padding: 0 9px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.es-box p + p { border-top: 1px solid var(--color-line); }
+.es-box span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.es-box .is-win { font-weight: 700; color: var(--color-ink); }
+.es-box .is-win b { color: var(--color-accent-hi); }
+.es-box .is-out { color: var(--color-mute); }
+.es-round.is-f .es-box { box-shadow: 0 0 0 1px rgba(226, 184, 90, 0.55), 0 0 22px -6px rgba(226, 184, 90, 0.5); }
+.es-round.is-f .es-box .is-win b { color: #e2b85a; }
+/* Joining lines: each series reaches right to the middle of its pair; the next round's series takes it from the left. */
+.es-round.is-qf .es-slot, .es-round.is-sf .es-slot { --gap: calc(var(--h) / 8); }
+.es-round.is-sf .es-slot { --gap: calc(var(--h) / 4); }
+.es-round.is-qf .es-slot::after, .es-round.is-sf .es-slot::after { content: ""; position: absolute; left: 100%; width: 12px; height: var(--gap); border-right: 1px solid #3c463f; }
+.es-slot:nth-child(odd)::after { top: 50%; border-top: 1px solid #3c463f; border-top-right-radius: 6px; }
+.es-slot:nth-child(even)::after { bottom: 50%; border-bottom: 1px solid #3c463f; border-bottom-right-radius: 6px; }
+.es-round.is-sf .es-slot::before, .es-round.is-f .es-slot::before { content: ""; position: absolute; right: 100%; top: 50%; width: 12px; border-top: 1px solid #3c463f; }
+
+.es-next { overflow: hidden; border-radius: 12px; background: var(--color-night); box-shadow: 0 0 0 1px var(--color-line); }
+.es-next li { display: flex; align-items: center; gap: 12px; min-height: 46px; padding: 6px 14px; border-bottom: 1px solid var(--color-line); font-size: 14px; }
+.es-next li:last-child { border-bottom: 0; }
+.es-next b { flex: 1 1 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+.es-next-when { flex: none; font-size: 12.5px; color: var(--color-mute); }
+.es-league { flex: none; width: 54px; padding: 3px 0; border-radius: 6px; text-align: center; font-family: var(--font-cond); font-size: 10.5px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--k, var(--color-label)); background: color-mix(in srgb, var(--k, var(--color-label)) 14%, transparent); }
+.es-league.is-lec { --k: #7fb3ff; } .es-league.is-lck { --k: #9dd18c; } .es-league.is-lpl { --k: #ff9a7a; } .es-league.is-intl { --k: #e2b85a; }
+
+.es-rosters { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+.es-rosters li { display: flex; flex-direction: column; gap: 6px; padding: 14px 16px; border-radius: 12px; background: var(--color-night); box-shadow: 0 0 0 1px var(--color-line); }
+.es-rosters li > p:first-child { display: flex; align-items: baseline; justify-content: space-between; font-size: 12px; color: var(--color-mute); }
+.es-team { font-family: var(--font-display); font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: var(--color-ink); }
+.es-roster-text { flex: 1; font-size: 13.5px; line-height: 1.45; }
+.es-src { align-self: flex-start; font-size: 11.5px; color: var(--color-mute); transition: color 0.15s; }
+.es-src:hover { color: var(--color-ink); }
+.es-facts { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+.es-facts li { padding: 12px 14px; border-radius: 12px; background: var(--color-night); box-shadow: 0 0 0 1px var(--color-line); }
+.es-facts span { display: block; font-size: 11.5px; color: var(--color-mute); }
+.es-facts b { font-size: 15px; }
+.pro-champs { padding: 14px 16px; border-radius: 12px; background: var(--color-night); box-shadow: 0 0 0 1px var(--color-line); }
+.pro-champs-title { font-family: var(--font-cond); font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-label); }
+.pro-champs ol { display: flex; justify-content: space-between; gap: 8px; margin-top: 12px; }
+.pro-champs li { display: grid; grid-template-columns: auto 5px; grid-template-rows: auto auto; column-gap: 5px; align-items: end; }
+.pro-champs-bar { position: relative; height: 44px; border-radius: 3px; background: color-mix(in srgb, var(--color-line) 70%, transparent); overflow: hidden; }
+.pro-champs-bar i { position: absolute; inset: auto 0 0; border-radius: 3px; background: linear-gradient(180deg, var(--color-accent-hi), var(--color-accent)); }
+.pro-champs li b { grid-column: 1 / -1; margin-top: 4px; text-align: center; font-size: 12px; font-variant-numeric: tabular-nums; color: var(--color-mute); }

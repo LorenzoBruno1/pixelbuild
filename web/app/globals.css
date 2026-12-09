@@ -2443,15 +2443,6 @@ a.pro-who:hover b { color: var(--color-accent-hi); text-decoration: underline; t
 /* Skins carousel, full width, over a soft glow */
 .pn-carousel { position: relative; isolation: isolate; margin-top: -60px; }
 .pn-carousel::before { content: ""; position: absolute; inset: 10% 15%; z-index: -1; background: radial-gradient(closest-side, rgba(120, 180, 255, 0.25), transparent); filter: blur(40px); }
-.pn-chromas { display: flex; gap: 14px; overflow-x: auto; padding: 4px 2px 14px; scroll-snap-type: x proximity; scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, 0.18) transparent; mask: linear-gradient(90deg, #000 92%, transparent); }
-.pn-chroma { position: relative; isolation: isolate; flex: none; margin: 0; padding: 18px 18px 58px; overflow: hidden; border-radius: 20px; scroll-snap-align: start; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1), 0 24px 50px -30px rgba(0, 0, 0, 0.9); }
-.pn-chroma-bg { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; object-fit: cover; filter: blur(18px) brightness(0.45) saturate(1.3); transform: scale(1.2); }
-.pn-chroma-img { display: block; height: 210px; width: auto; border-radius: 12px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.12); transition: transform 0.5s cubic-bezier(.2,.8,.2,1); }
-.pn-chroma:hover .pn-chroma-img { transform: translateY(-4px) scale(1.02); }
-.pn-chroma figcaption { position: absolute; inset: auto 18px 16px; display: flex; flex-direction: column; font-size: 15px; font-weight: 700; color: #fff; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6); }
-.pn-chroma figcaption span { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.6); }
-@media (max-width: 640px) { .pn-chroma-img { height: 150px; } }
-
 /* Champions: filter chips, then cards over each splash art */
 .pn-filter { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
 .pn-filter label { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; cursor: pointer; font-size: 13.5px; font-weight: 700; color: var(--color-mute); background: rgba(255, 255, 255, 0.04); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08); transition: all 0.2s; }
@@ -2485,3 +2476,15 @@ a.pro-who:hover b { color: var(--color-accent-hi); text-decoration: underline; t
 .pn-modes { display: grid; gap: 14px; align-items: start; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); }
 .pn-mode { padding: 22px 24px; }
 .pn-mode h3 { margin-bottom: 14px; font-family: var(--font-display); font-size: 1.2rem; font-weight: 800; }
+
+/* Winter trailer: poster with a frosted play button, swapped for the YouTube player on click. */
+.pn-video { position: relative; overflow: hidden; border-radius: 20px; aspect-ratio: 16 / 9; background: #000; box-shadow: 0 0 0 1px rgba(200, 230, 255, 0.2), 0 40px 80px -40px rgba(120, 180, 255, 0.45); }
+.pn-video iframe, .pn-video button { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pn-video button { cursor: pointer; }
+.pn-video img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s cubic-bezier(.2,.8,.2,1), filter 0.4s; filter: brightness(0.8); }
+.pn-video button:hover img { transform: scale(1.04); filter: brightness(0.95); }
+.pn-play { position: absolute; left: 50%; top: 50%; width: 88px; height: 88px; translate: -50% -50%; border-radius: 50%; background: rgba(255, 255, 255, 0.14); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.4), 0 10px 40px rgba(0, 0, 0, 0.4); transition: transform 0.3s; }
+.pn-play::before { content: ""; position: absolute; left: 36px; top: 28px; border-style: solid; border-width: 16px 0 16px 26px; border-color: transparent transparent transparent #fff; }
+.pn-play::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; box-shadow: 0 0 0 2px rgba(190, 225, 255, 0.7); animation: pn-ping 2.4s ease-out infinite; }
+.pn-video button:hover .pn-play { transform: scale(1.08); }
+.pn-video-cap { position: absolute; inset: auto 0 0; padding: 50px 20px 16px; text-align: left; font-size: 14px; font-weight: 700; color: #fff; background: linear-gradient(0deg, rgba(0, 0, 0, 0.75), transparent); }

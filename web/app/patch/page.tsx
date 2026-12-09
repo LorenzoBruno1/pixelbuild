@@ -24,7 +24,8 @@ const NOTES = patchNotes as unknown as {
   previous: { patch: string; date: string; url: string };
   winter?: {
     hero: string; video?: Text & { url: string }; intro: Text; changes: Text[]; images: (Text & { src: string })[];
-    eggs: { x?: number; y?: number; en: { title: string; text: string }; fr: { title: string; text: string }; source?: string }[];
+    map?: string;
+    eggs: { x?: number; y?: number; en: { title: string; where: string; text: string }; fr: { title: string; where: string; text: string }; source?: string }[];
   };
   features: Block[]; modes: Block[]; fixes: Record<Lang, string[]>;
 };
@@ -35,7 +36,7 @@ const T = dict({
   kicker: "Patch notes", title: (p: string) => `Patch ${p}`, released: (d: string) => `Live since ${d}`,
   nav: ["Highlights", "Winter map", "Skins", "Champions", "Items", "Modes", "Fixes"],
   highlights: "The patch at a glance", highlightsSub: "Riot's summary, click to enlarge",
-  winter: "The winter map", winterSub: "Summoner's Rift under the snow, until early January", eggs: "Easter eggs", eggsSub: "Click a number on the map",
+  winter: "The winter map", winterSub: "Summoner's Rift under the snow, until early January", eggs: "Easter eggs", eggsSub: "What hides where on the snowy Rift", eggSource: "Source",
   skins: "New skins", skinsSub: (d: string) => `In the shop since ${d}`, recent: (p: string) => `Patch ${p}`,
   champions: "Champions", all: "All", buff: "Buff", nerf: "Nerf", adjust: "Adjusted", base: "Base stats", passive: "Passive",
   items: "Items", modes: "Modes, ranked and system", fixes: "Bug fixes", still: "Still new from patch",
@@ -47,7 +48,7 @@ const T = dict({
     kicker: "Notes de patch", title: (p) => `Patch ${p}`, released: (d) => `En ligne depuis le ${d}`,
     nav: ["Points forts", "Carte d'hiver", "Skins", "Champions", "Objets", "Modes", "Corrections"],
     highlights: "Le patch en un coup d'œil", highlightsSub: "le résumé de Riot, clique pour agrandir",
-    winter: "La carte d'hiver", winterSub: "la Faille sous la neige, jusqu'à début janvier", eggs: "Les easter eggs", eggsSub: "clique sur un numéro de la carte",
+    winter: "La carte d'hiver", winterSub: "la Faille sous la neige, jusqu'à début janvier", eggs: "Les easter eggs", eggsSub: "ce qui se cache où sur la Faille enneigée", eggSource: "Source",
     skins: "Nouveaux skins", skinsSub: (d) => `En boutique depuis le ${d}`, recent: (p) => `Patch ${p}`,
     champions: "Champions", all: "Tous", buff: "Buff", nerf: "Nerf", adjust: "Ajusté", base: "Stats de base", passive: "Passif",
     items: "Objets", modes: "Modes, classé et système", fixes: "Corrections de bugs", still: "Toujours nouveau depuis le patch",
@@ -135,37 +136,32 @@ export default async function PatchPage() {
               </div>
             </div>
 
-            {W.eggs.length > 0 && (
-              <div className="mt-10">
+            {W.eggs.length > 0 && W.map && (
+              <div className="mt-12">
                 <h3 className="pn-h3">{t.eggs} <span>{t.eggsSub}</span></h3>
+                {/* Hovering an entry lights its pin; a pin links to its entry. One rule per egg, as :has() can't match numbers. */}
+                <style>{W.eggs.map((_, i) => `.pn-eggs:has(#egg-${i + 1}:hover) .pn-pin[data-n="${i + 1}"]`).join(",") + "{background:#fff;color:#0d1a26;transform:scale(1.25)}"}</style>
                 <div className="pn-eggs">
-                  <div className="pn-map">
+                  <div className="pn-map"><div className="pn-map-in">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src="/map/rift.png" alt="" />
-                    <span aria-hidden className="pn-map-frost" />
+                    <img src={W.map} alt={t.winter} width={2400} height={1377} loading="lazy" />
                     {W.eggs.map((e, i) => e.x != null && (
-                      <button key={i} type="button" popoverTarget={`egg-${i}`} className="pn-pin" style={{ left: `${e.x}%`, top: `${e.y}%`, "--d": `${i * 0.35}s` } as React.CSSProperties} aria-label={e[lang].title}>{i + 1}</button>
+                      <a key={i} href={`#egg-${i + 1}`} data-n={i + 1} className="pn-pin" style={{ left: `${e.x}%`, top: `${e.y}%` }} aria-label={e[lang].title}>{i + 1}</a>
                     ))}
-                  </div>
+                  </div></div>
                   <ol className="pn-egg-list">
                     {W.eggs.map((e, i) => (
-                      <li key={i}>
-                        <button type="button" popoverTarget={`egg-${i}`} className="pn-egg">
-                          <span className="pn-egg-n">{i + 1}</span>
-                          <span><b>{e[lang].title}</b><span>{e[lang].text}</span></span>
-                        </button>
+                      <li key={i} id={`egg-${i + 1}`} className="pn-egg">
+                        <span className="pn-egg-n">{i + 1}</span>
+                        <div>
+                          <b>{e[lang].title}</b>
+                          <p className="pn-egg-where">{e[lang].where}</p>
+                          <p>{e[lang].text}{e.source && <> <a href={e.source} target="_blank" rel="noreferrer">{t.eggSource} ↗</a></>}</p>
+                        </div>
                       </li>
                     ))}
                   </ol>
                 </div>
-                {W.eggs.map((e, i) => (
-                  <div key={i} id={`egg-${i}`} popover="auto" className="pn-pop">
-                    <p className="pn-egg-n">{i + 1}</p>
-                    <b>{e[lang].title}</b>
-                    <p>{e[lang].text}</p>
-                    {e.source && <a href={e.source} target="_blank" rel="noreferrer">Source ↗</a>}
-                  </div>
-                ))}
               </div>
             )}
           </section>

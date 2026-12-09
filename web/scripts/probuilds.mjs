@@ -46,6 +46,8 @@ for (const p of players) {
     const champ = (n) => (n === "FiddleSticks" ? "Fiddlesticks" : n);
     games.push({
       player: p.name, ...(p.team ? { team: p.team } : {}), region: p.region,
+      // For the links: the account as Riot spells it now, and the game.
+      riotId: `${acc.gameName}#${acc.tagLine}`, match: id,
       at: new Date(info.gameEndTimestamp ?? info.gameCreation).toISOString(),
       champion: champ(me.championName), ...(foe ? { vs: champ(foe.championName) } : {}),
       role: me.teamPosition || undefined, win: me.win, kda: [me.kills, me.deaths, me.assists],

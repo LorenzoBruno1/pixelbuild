@@ -1249,7 +1249,6 @@ main { counter-reset: hud; }
 @media (max-width: 700px) { .bp-inv li { width: 64px; } .bp-sum { margin-left: 0; text-align: left; } }
 
 /* ---- Home: pro matches and pro builds. Plain lines in one panel, no boxes inside boxes. ---- */
-.pro-list { overflow: hidden; border-radius: 12px; background: var(--color-night); box-shadow: 0 0 0 1px var(--color-line); }
 .pro-list > li { display: flex; align-items: center; gap: 12px; min-height: 54px; padding: 8px 14px; border-bottom: 1px solid var(--color-line); }
 .pro-list > li:last-child { border-bottom: 0; }
 .pro-league { flex: none; width: 38px; font-family: var(--font-cond); font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: var(--color-label); }
@@ -2211,13 +2210,8 @@ header:has(.acc-btn) .hdr-lang { display: none; }
 .fp-center.is-small { font-size: 13px; }
 
 /* ───── E-sport: world champion, knockout bracket, what comes next, roster moves (components/home/Esport.tsx) ───── */
-.es-champ { position: relative; overflow: hidden; isolation: isolate; padding: 20px 22px 18px; border-radius: 14px; background: radial-gradient(120% 140% at 0% 0%, rgba(226, 184, 90, 0.2), transparent 55%), linear-gradient(160deg, #1d1a12, var(--color-night) 60%); box-shadow: 0 0 0 1px rgba(226, 184, 90, 0.28), 0 18px 40px -24px rgba(226, 184, 90, 0.45); }
-.es-champ-rays { position: absolute; inset: -40% -10% auto auto; z-index: -1; width: 70%; aspect-ratio: 1; background: repeating-conic-gradient(from 0deg, rgba(255, 233, 168, 0.07) 0 6deg, transparent 6deg 18deg); mask: radial-gradient(closest-side, #000 20%, transparent); animation: es-spin 60s linear infinite; }
-@keyframes es-spin { to { rotate: 1turn; } }
-@media (prefers-reduced-motion: reduce) { .es-champ-rays { animation: none; } }
 .es-kicker { font-family: var(--font-cond); font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #e2b85a; }
 .es-champ-main { display: flex; align-items: center; gap: 12px; margin-top: 10px; }
-.es-cup { flex: none; filter: drop-shadow(0 4px 14px rgba(226, 184, 90, 0.45)); }
 .es-champ-tag { font-family: var(--font-display); font-size: 52px; font-weight: 800; line-height: 0.9; letter-spacing: -0.03em; background: linear-gradient(180deg, #fff6d8, #e2b85a 70%, #b88a34); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .es-champ-name { display: flex; flex-direction: column; min-width: 0; font-size: 14px; font-weight: 600; line-height: 1.3; }
 .es-champ-final { font-size: 13px; font-weight: 500; color: var(--color-mute); font-variant-numeric: tabular-nums; }
@@ -2226,11 +2220,9 @@ header:has(.acc-btn) .hdr-lang { display: none; }
 .es-champ-meta dd { font-size: 14px; font-weight: 600; }
 .es-champ-line { margin-top: 12px; font-size: 13px; color: var(--color-mute); }
 
-.es-bracket { --h: 236px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 24px; padding: 14px 16px 16px; border-radius: 14px; background: var(--color-night); box-shadow: 0 0 0 1px var(--color-line); }
 .es-round-label { margin-bottom: 8px; font-family: var(--font-cond); font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-label); }
 .es-round-games { display: flex; flex-direction: column; justify-content: space-around; height: var(--h); }
 .es-slot { position: relative; }
-.es-box { overflow: hidden; border-radius: 8px; background: var(--color-panel); box-shadow: 0 0 0 1px var(--color-line); }
 .es-box p { display: flex; align-items: center; justify-content: space-between; gap: 8px; height: 24px; padding: 0 9px; font-size: 13px; font-variant-numeric: tabular-nums; }
 .es-box p + p { border-top: 1px solid var(--color-line); }
 .es-box span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -2247,7 +2239,6 @@ header:has(.acc-btn) .hdr-lang { display: none; }
 .es-slot:nth-child(even)::after { bottom: 50%; border-bottom: 1px solid #3c463f; border-bottom-right-radius: 6px; }
 .es-round.is-sf .es-slot::before, .es-round.is-f .es-slot::before { content: ""; position: absolute; right: 100%; top: 50%; width: 12px; border-top: 1px solid #3c463f; }
 
-.es-next { overflow: hidden; border-radius: 12px; background: var(--color-night); box-shadow: 0 0 0 1px var(--color-line); }
 .es-next li { display: flex; align-items: center; gap: 12px; min-height: 46px; padding: 6px 14px; border-bottom: 1px solid var(--color-line); font-size: 14px; }
 .es-next li:last-child { border-bottom: 0; }
 .es-next b { flex: 1 1 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
@@ -2256,20 +2247,92 @@ header:has(.acc-btn) .hdr-lang { display: none; }
 .es-league.is-lec { --k: #7fb3ff; } .es-league.is-lck { --k: #9dd18c; } .es-league.is-lpl { --k: #ff9a7a; } .es-league.is-intl { --k: #e2b85a; }
 
 .es-rosters { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
-.es-rosters li { display: flex; flex-direction: column; gap: 6px; padding: 14px 16px; border-radius: 12px; background: var(--color-night); box-shadow: 0 0 0 1px var(--color-line); }
 .es-rosters li > p:first-child { display: flex; align-items: baseline; justify-content: space-between; font-size: 12px; color: var(--color-mute); }
 .es-team { font-family: var(--font-display); font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: var(--color-ink); }
 .es-roster-text { flex: 1; font-size: 13.5px; line-height: 1.45; }
 .es-src { align-self: flex-start; font-size: 11.5px; color: var(--color-mute); transition: color 0.15s; }
 .es-src:hover { color: var(--color-ink); }
 .es-facts { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
-.es-facts li { padding: 12px 14px; border-radius: 12px; background: var(--color-night); box-shadow: 0 0 0 1px var(--color-line); }
 .es-facts span { display: block; font-size: 11.5px; color: var(--color-mute); }
 .es-facts b { font-size: 15px; }
-.pro-champs { padding: 14px 16px; border-radius: 12px; background: var(--color-night); box-shadow: 0 0 0 1px var(--color-line); }
 .pro-champs-title { font-family: var(--font-cond); font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-label); }
 .pro-champs ol { display: flex; justify-content: space-between; gap: 8px; margin-top: 12px; }
 .pro-champs li { display: grid; grid-template-columns: auto 5px; grid-template-rows: auto auto; column-gap: 5px; align-items: end; }
 .pro-champs-bar { position: relative; height: 44px; border-radius: 3px; background: color-mix(in srgb, var(--color-line) 70%, transparent); overflow: hidden; }
 .pro-champs-bar i { position: absolute; inset: auto 0 0; border-radius: 3px; background: linear-gradient(180deg, var(--color-accent-hi), var(--color-accent)); }
 .pro-champs li b { grid-column: 1 / -1; margin-top: 4px; text-align: center; font-size: 12px; font-variant-numeric: tabular-nums; color: var(--color-mute); }
+
+/* Glass: frosted panels over the page's colour, a thin light edge, a soft reflection on top. */
+.es-glass, .es-bracket, .es-next, .es-rosters li, .es-facts li, .pro-list, .pro-champs, .es-sched section {
+  position: relative; border-radius: 14px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.02)) , rgba(21, 26, 23, 0.55);
+  -webkit-backdrop-filter: blur(18px) saturate(140%); backdrop-filter: blur(18px) saturate(140%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), inset 0 0 0 1px rgba(255, 255, 255, 0.06), 0 18px 40px -28px rgba(0, 0, 0, 0.9);
+}
+.pro-list, .es-next { overflow: hidden; }
+.es-bracket { --h: 236px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 24px; padding: 14px 16px 16px; }
+.es-next li, .pro-list > li { border-bottom-color: rgba(255, 255, 255, 0.06); }
+.es-rosters li { display: flex; flex-direction: column; gap: 6px; padding: 14px 16px; transition: transform 0.25s, box-shadow 0.25s; }
+.es-rosters li:hover { transform: translateY(-2px); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), inset 0 0 0 1px rgba(255, 255, 255, 0.1), 0 22px 40px -24px rgba(0, 0, 0, 0.9); }
+.es-facts li { padding: 12px 14px; }
+.pro-champs { padding: 14px 16px; }
+
+/* The champion card: gold glass, a slow glow behind the logo, a light sweep now and then. */
+.es-champ { position: relative; overflow: hidden; isolation: isolate; padding: 20px 22px 18px; border-radius: 16px;
+  background: linear-gradient(150deg, rgba(255, 226, 150, 0.14), rgba(255, 255, 255, 0.03) 45%, rgba(226, 184, 90, 0.06)), rgba(24, 22, 15, 0.55);
+  -webkit-backdrop-filter: blur(20px) saturate(150%); backdrop-filter: blur(20px) saturate(150%);
+  box-shadow: inset 0 1px 0 rgba(255, 240, 200, 0.22), inset 0 0 0 1px rgba(226, 184, 90, 0.3), 0 24px 50px -30px rgba(226, 184, 90, 0.55); }
+.es-glow { position: absolute; z-index: -1; left: -60px; top: -80px; width: 280px; height: 280px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 210, 120, 0.4), rgba(226, 184, 90, 0.12) 55%, transparent); filter: blur(8px); animation: es-breathe 7s ease-in-out infinite; }
+@keyframes es-breathe { 50% { transform: translate(24px, 14px) scale(1.12); opacity: 0.75; } }
+.es-shine { position: absolute; inset: 0; z-index: -1; background: linear-gradient(105deg, transparent 35%, rgba(255, 246, 220, 0.12) 48%, transparent 60%); transform: translateX(-100%); animation: es-sweep 7s ease-in-out infinite 1.5s; }
+@keyframes es-sweep { 0%, 70% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) { .es-glow, .es-shine { animation: none; } }
+.es-champ-logo { position: relative; flex: none; display: grid; place-items: center; width: 76px; height: 76px; border-radius: 20px; background: radial-gradient(circle at 50% 35%, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.03)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), inset 0 0 0 1px rgba(255, 255, 255, 0.08); }
+.es-champ-logo .es-cup { position: absolute; right: -8px; bottom: -8px; filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.6)); }
+.es-champ-final { display: inline-flex; align-items: center; gap: 5px; }
+
+.team-logo { flex: none; object-fit: contain; filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.5)); }
+.team-logo.is-blank { display: inline-grid; place-items: center; border-radius: 50%; background: rgba(255, 255, 255, 0.08); font-weight: 800; letter-spacing: 0.02em; color: var(--color-mute); text-transform: uppercase; filter: none; }
+.es-box { overflow: hidden; border-radius: 9px; background: rgba(255, 255, 255, 0.04); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.07); transition: background 0.2s; }
+.es-box:hover { background: rgba(255, 255, 255, 0.08); }
+.es-box p { justify-content: flex-start; height: 28px; }
+.es-box p b { margin-left: auto; }
+.es-box .is-out .team-logo { opacity: 0.45; filter: grayscale(0.6); }
+.es-team { display: inline-flex; align-items: center; gap: 8px; }
+
+/* Schedule: one glass card per day. */
+.es-sched { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+.es-sched section { padding: 12px 14px 6px; }
+.es-sched-day { margin-bottom: 4px; font-family: var(--font-cond); font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-label); }
+.es-sched li { display: grid; grid-template-columns: 46px minmax(0, 1fr) 54px minmax(0, 1fr) 30px; align-items: center; gap: 8px; min-height: 46px; border-top: 1px solid rgba(255, 255, 255, 0.06); }
+.es-sched li:first-child { border-top: 0; }
+.es-sched .es-league { width: 46px; }
+.es-sched-team { display: inline-flex; align-items: center; gap: 8px; min-width: 0; font-size: 14px; font-weight: 700; }
+.es-sched-team.is-a { justify-content: flex-end; }
+.es-sched-time { text-align: center; font-family: var(--font-display); font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--color-accent-hi); }
+.es-sched-bo { font-size: 10.5px; color: var(--color-mute); text-align: right; }
+
+/* Pro builds: the whole line opens the game; champions, player and items keep their own links above it. */
+.pro-game { position: relative; transition: background 0.2s; }
+.pro-game:hover { background: rgba(255, 255, 255, 0.04); }
+.pro-hit { position: absolute; inset: 0; z-index: 0; }
+.pro-game > :not(.pro-hit) { position: relative; z-index: 1; }
+.pro-game > .pro-kda { pointer-events: none; }
+.pro-who { display: flex; flex-direction: row; align-items: center; gap: 10px; min-width: 0; border-radius: 8px; transition: color 0.15s; }
+.pro-who-text { display: flex; flex-direction: column; min-width: 0; }
+.pro-who-text b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 14px; font-weight: 600; }
+.pro-who-text span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 11.5px; color: var(--color-mute); }
+a.pro-who:hover b { color: var(--color-accent-hi); text-decoration: underline; text-underline-offset: 3px; }
+.pro-items { pointer-events: none; }
+.pro-items > * { pointer-events: auto; }
+.pro-item { border-radius: 6px; transition: transform 0.15s; }
+.pro-item:hover { transform: translateY(-2px) scale(1.08); }
+
+/* Coloured light behind the glass, drifting slowly: what the frosted panels blur. */
+.es-orbs { position: absolute; inset: -60px -20px; z-index: -1; overflow: hidden; pointer-events: none; -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 45%, transparent 100%); mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 45%, transparent 100%); }
+.es-orbs i { position: absolute; width: 520px; height: 520px; border-radius: 50%; filter: blur(90px); opacity: 0.32; animation: es-drift 26s ease-in-out infinite alternate; }
+.es-orbs i:nth-child(1) { left: -6%; top: 4%; background: #e2b85a; }
+.es-orbs i:nth-child(2) { right: -4%; top: 22%; background: #4f7fd8; animation-delay: -8s; }
+.es-orbs i:nth-child(3) { left: 30%; top: 55%; background: #7cbf6e; opacity: 0.2; animation-delay: -16s; }
+@keyframes es-drift { to { transform: translate(60px, -40px) scale(1.15); } }
+@media (prefers-reduced-motion: reduce) { .es-orbs i { animation: none; } }

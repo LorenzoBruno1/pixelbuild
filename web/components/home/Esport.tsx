@@ -1,5 +1,14 @@
 import type { Lang } from "@/lib/i18n";
 
+/** Team logos we keep in public/teams (taken from lolesports.com): any other team shows its short name only. */
+const LOGOS = new Set(["BLG", "DK", "FNC", "G2", "GEN", "GX", "HLE", "IG", "KC", "LYON", "MKOI", "NAVI", "SHFT", "SK", "T1", "TES", "TH", "VIT"]);
+export function TeamLogo({ code, size = 20, className = "" }: { code: string; size?: number; className?: string }) {
+  return LOGOS.has(code)
+    // eslint-disable-next-line @next/next/no-img-element
+    ? <img src={`/teams/${code}.webp`} alt="" width={size} height={size} className={`team-logo ${className}`} style={{ width: size, height: size }} />
+    : <span aria-hidden className={`team-logo is-blank ${className}`} style={{ width: size, height: size, fontSize: size * 0.34 }}>{code.slice(0, 3)}</span>;
+}
+
 /** What data/esports.json holds: sourced facts only (see its "note"). */
 type Text = { fr: string; en: string };
 export type Series = { stage: "QF" | "SF" | "F"; date: string; a: string; b: string; score: [number, number]; source?: string };
@@ -10,6 +19,9 @@ export type Esports = {
   bracket?: Series[];
   events?: { name: string; league: string; start: string | null; end?: string; when?: Text; source: string }[];
   rosters?: (Text & { team: string; date: string; source: string })[];
+  /** Official schedule (lolesports.com), times in UTC. */
+  schedule?: { league: string; date: string; a: string; b: string; bo: number; week?: string }[];
+  scheduleSource?: string;
 };
 
 const day = (iso: string, lang: Lang, year = false) =>
@@ -37,14 +49,15 @@ export function Champion({ f, lang }: { f: NonNullable<Esports["featured"]>; lan
   const fr = lang === "fr";
   return (
     <article className="es-champ">
-      <span aria-hidden className="es-champ-rays" />
+      <span aria-hidden className="es-glow" />
+      <span aria-hidden className="es-shine" />
       <p className="es-kicker">{fr ? `Champion du monde · ${f.event.replace(/\D+/g, "")}` : `World champion · ${f.event.replace(/\D+/g, "")}`}</p>
       <div className="es-champ-main">
-        <Cup />
+        <span className="es-champ-logo"><TeamLogo code={f.winner} size={64} /><Cup size={26} /></span>
         <b className="es-champ-tag">{f.winner}</b>
         <span className="es-champ-name">
           <span>{f.winnerName}</span>
-          <span className="es-champ-final">{f.score[0]}–{f.score[1]} {fr ? "contre" : "vs"} {f.runnerUpName}</span>
+          <span className="es-champ-final">{f.score[0]}–{f.score[1]} {fr ? "contre" : "vs"} <TeamLogo code={f.runnerUp} size={16} /> {f.runnerUpName}</span>
         </span>
       </div>
       <dl className="es-champ-meta">
@@ -63,7 +76,7 @@ function Box({ s, lang }: { s: Series; lang: Lang }) {
   return (
     <div className="es-box" title={day(s.date, lang)}>
       {[s.a, s.b].map((t, i) => (
-        <p key={t} className={i === w ? "is-win" : "is-out"}><span>{t}</span><b>{s.score[i]}</b></p>
+        <p key={t} className={i === w ? "is-win" : "is-out"}><TeamLogo code={t} size={18} /><span>{t}</span><b>{s.score[i]}</b></p>
       ))}
     </div>
   );
@@ -108,11 +121,39 @@ export function Rosters({ list, lang }: { list: NonNullable<Esports["rosters"]>;
     <ul className="es-rosters">
       {list.map((r) => (
         <li key={r.team + r.date}>
-          <p><b className="es-team">{r.team}</b><span>{day(r.date, lang)}</span></p>
+          <p><span className="es-team"><TeamLogo code={r.team} size={30} />{r.team}</span><span>{day(r.date, lang)}</span></p>
           <p className="es-roster-text">{r[lang]}</p>
           <a href={r.source} target="_blank" rel="noreferrer" className="es-src">{lang === "fr" ? "Source" : "Source"} ↗</a>
         </li>
       ))}
     </ul>
+  );
+}
+
+/** The next league matches, grouped by day: the two teams with their logos, and the time. */
+export function Schedule({ games, lang, max }: { games: NonNullable<Esports["schedule"]>; lang: Lang; max?: number }) {
+  const list = max ? games.slice(0, max) : games;
+  const loc = lang === "fr" ? "fr-FR" : "en-US";
+  const days = new Map<string, typeof list>();
+  for (const g of list) { const k = new Date(g.date).toLocaleDateString(loc, { weekday: "long", day: "numeric", month: "long" }); days.set(k, [...(days.get(k) ?? []), g]); }
+  return (
+    <div className="es-sched">
+      {[...days].map(([d, gs]) => (
+        <section key={d}>
+          <p className="es-sched-day">{d}</p>
+          <ul>
+            {gs.map((g) => (
+              <li key={g.date + g.a}>
+                <span className={`es-league is-${g.league.toLowerCase()}`}>{g.league}</span>
+                <span className="es-sched-team is-a">{g.a}<TeamLogo code={g.a} size={26} /></span>
+                <time className="es-sched-time" dateTime={g.date}>{new Date(g.date).toLocaleTimeString(loc, { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris" })}</time>
+                <span className="es-sched-team"><TeamLogo code={g.b} size={26} />{g.b}</span>
+                <span className="es-sched-bo">Bo{g.bo}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
   );
 }

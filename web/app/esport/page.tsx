@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Header } from "@/components/Header";
-import { Bracket, Champion, Rosters, Upcoming, type Esports } from "@/components/home/Esport";
+import { Bracket, Champion, Rosters, Schedule, Upcoming, type Esports } from "@/components/home/Esport";
 import { ProBuilds, ProChamps, type ProGame } from "@/components/home/ProHome";
 import { getLang } from "@/lib/lang";
 import esports from "@/data/esports.json";
@@ -29,11 +29,12 @@ export default async function EsportPage() {
   const lang = await getLang();
   const fr = lang === "fr";
   const day = (iso: string) => new Date(iso).toLocaleDateString(fr ? "fr-FR" : "en-US", { day: "numeric", month: "long", year: "numeric" });
-  const sources = [...new Set([E.featured?.source, ...(E.facts ?? []).map((f) => f.source), ...(E.bracket ?? []).map((b) => b.source), ...(E.events ?? []).map((e) => e.source)].filter((x): x is string => !!x))];
+  const sources = [...new Set([E.featured?.source, ...(E.facts ?? []).map((f) => f.source), ...(E.bracket ?? []).map((b) => b.source), ...(E.events ?? []).map((e) => e.source), E.scheduleSource].filter((x): x is string => !!x))];
   return (
     <>
       <Header />
-      <main className="mx-auto max-w-[1240px] space-y-12 px-3 pb-16 pt-6 sm:px-6">
+      <main className="relative isolate mx-auto max-w-[1240px] space-y-12 px-3 pb-16 pt-6 sm:px-6">
+        <div aria-hidden className="es-orbs"><i /><i /><i /></div>
         <header className="card rise p-5 sm:p-8">
           <p className="cap text-[10px] font-bold text-label">E-sport</p>
           <h1 className="mt-1 font-display text-[clamp(2.2rem,5vw,3.6rem)] font-bold leading-[0.95] tracking-tight">{fr ? "Le LoL des pros" : "Pro League"}</h1>
@@ -64,6 +65,12 @@ export default async function EsportPage() {
           <section>
             <H2 n="02" sub={fr ? "les dates non annoncées restent marquées « à venir »" : "dates not announced yet stay marked TBA"}>{fr ? "Prochaines compétitions" : "Next competitions"}</H2>
             <Upcoming events={E.events} lang={lang} />
+            {E.schedule?.length ? (
+              <div className="mt-6">
+                <p className="mb-3 text-sm text-mute">{fr ? `Les premiers matchs du LEC, heure de Paris · calendrier officiel de lolesports.com` : `The first LEC matches, Paris time · official lolesports.com schedule`}</p>
+                <Schedule games={E.schedule} lang={lang} max={14} />
+              </div>
+            ) : null}
           </section>
         ) : null}
 

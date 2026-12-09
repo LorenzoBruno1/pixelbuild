@@ -452,7 +452,8 @@ export default async function Home() {
         </div>
 
         {/* ───────── E-sport and pro builds, side by side. Each says "soon" until its data file is filled (README, "Données attendues par l'interface"): no invented results. ───────── */}
-        <div className="grid gap-x-8 gap-y-14 lg:grid-cols-2">
+        <div className="relative isolate grid gap-x-8 gap-y-14 lg:grid-cols-2">
+          <div aria-hidden className="es-orbs"><i /><i /><i /></div>
           <section>
             <Bar label={lang === "fr" ? "E-sport" : "Esports"} sub={lang === "fr" ? "le dernier titre" : "the latest title"} href="/esport" cta={lang === "fr" ? "Tout l'e-sport" : "All esports"} />
             <div className="mt-4 grid gap-3">

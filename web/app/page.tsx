@@ -32,7 +32,7 @@ const T = dict(
     tierNote: (games: string) => `ranked inside each role from ${games} high-elo games`,
     allRoles: "All", colChampion: "Champion", colTier: "Tier", colPick: "Pick rate", colGames: "Games",
     patchTitle: "Patch changes", buffs: "Buffs", basic: "Basic attack", nerfs: "Nerfs", adjusted: "Adjusted", items: "Items",
-    released: (d: string) => `Released ${d}`, source: "Official patch notes",
+    released: (d: string) => `Released ${d}`, source: "Full patch notes",
     counters: "Lane counters", countersSub: "Who beats who", beats: "beats",
     countersCaption: "Best lane counter picks of the patch, two per role",
     live: "Live game", liveSub: "Example", yourTeam: "Your team", enemyTeam: "Enemy team", you: "You",
@@ -51,7 +51,7 @@ const T = dict(
       tierNote: (games: string) => `classement par rôle sur ${games} parties high-elo`,
       allRoles: "Tous", colChampion: "Champion", colTier: "Tier", colPick: "Pick rate", colGames: "Parties",
       patchTitle: "Changements du patch", buffs: "Buffs", basic: "Attaque de base", nerfs: "Nerfs", adjusted: "Ajustés", items: "Objets",
-      released: (d: string) => `Sorti le ${d}`, source: "Notes de patch officielles",
+      released: (d: string) => `Sorti le ${d}`, source: "Toutes les notes du patch",
       counters: "Counters de lane", countersSub: "Qui bat qui", beats: "bat",
       countersCaption: "Meilleurs counter picks de lane du patch, deux par rôle",
       live: "Partie en cours", liveSub: "Exemple", yourTeam: "Ton équipe", enemyTeam: "Équipe adverse", you: "Toi",
@@ -160,9 +160,9 @@ function PatchCard({ title, sub, label, area, t, children, fill }: { title: stri
       </div>
       {/* The list scrolls inside whatever height the tier list gives the row, so this column never makes the row taller. */}
       <div style={{ position: "relative", minHeight: 200, flex: "1 1 0%" }}><div style={fill ? { position: "absolute", inset: 0 } : { position: "absolute", inset: 0, overflowY: "auto", paddingBottom: 8 }}>{children}</div></div>
-      <a href={NOTES.source.url} target="_blank" rel="noreferrer" className="block border-t border-white/[0.05] py-2.5 text-center font-cond text-xs font-bold uppercase tracking-[0.08em] text-mute transition-colors hover:bg-white/[0.05] hover:text-ink">
-        {t.source} <span aria-hidden>↗</span>
-      </a>
+      <Link href="/patch" className="block border-t border-white/[0.05] py-2.5 text-center font-cond text-xs font-bold uppercase tracking-[0.08em] text-mute transition-colors hover:bg-white/[0.05] hover:text-ink">
+        {t.source} <span aria-hidden>→</span>
+      </Link>
     </aside>
   );
 }
@@ -211,7 +211,7 @@ function PatchItems({ t, lang }: { t: Txt; lang: Lang }) {
           <div key={kind}>
             {groupTitle(kind, title, list.length)}
             <ul>
-              {list.map((it) => entry(String(it.id), `/item/${it.id}`, <Icon kind="item" id={it.id} alt="" size={36} className="rounded-lg ring-1 ring-white/10" />, itemText(it.id, lang)?.name, it[lang], <span className="mt-1.5 flex flex-wrap gap-1">{tagChips(it.tags, lang)}</span>))}
+              {list.map((it) => entry(String(it.id), `/patch#i-${it.id}`, <Icon kind="item" id={it.id} alt="" size={36} className="rounded-lg ring-1 ring-white/10" />, itemText(it.id, lang)?.name, it[lang], <span className="mt-1.5 flex flex-wrap gap-1">{tagChips(it.tags, lang)}</span>))}
             </ul>
           </div>
         );

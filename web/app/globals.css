@@ -2460,7 +2460,8 @@ a.pro-who:hover b { color: var(--color-accent-hi); text-decoration: underline; t
 .pn-card-name { display: block; font-family: var(--font-display); font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em; }
 .pn-pill { display: inline-flex; margin-top: 4px; padding: 3px 9px; border-radius: 999px; font-family: var(--font-cond); font-size: 10.5px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: rgb(var(--c, 180, 190, 210)); background: rgba(var(--c, 180, 190, 210), 0.14); }
 .pn-pill.is-buff { --c: 157, 209, 140; } .pn-pill.is-nerf { --c: 232, 135, 124; } .pn-pill.is-adjust { --c: 180, 190, 210; }
-.pn-card-sum { font-size: 14px; line-height: 1.5; color: rgba(242, 245, 241, 0.88); }
+.pn-card, .pn-item { scroll-margin-top: 110px; }
+.pn-card:target, .pn-item:target { box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.75), 0 18px 40px rgba(0, 0, 0, 0.45); }
 .pn-lines { display: grid; gap: 8px; padding-top: 12px; border-top: 1px solid rgba(255, 255, 255, 0.08); }
 .pn-line { display: flex; gap: 10px; align-items: flex-start; font-size: 12.5px; line-height: 1.5; color: rgba(242, 245, 241, 0.75); font-variant-numeric: tabular-nums; }
 .pn-line b { display: block; font-size: 12px; color: var(--color-ink); }

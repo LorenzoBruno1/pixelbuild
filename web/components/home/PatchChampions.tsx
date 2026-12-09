@@ -34,7 +34,7 @@ export function PatchChampions({ list, labels }: { list: PatchChamp[]; labels: L
     const v = TONE[verdict(c.changes.flatMap((ch) => ch.tags))];
     return (
       <li key={c.id}>
-        <Link href={`/build/${c.id}`} aria-label={`${c.name}: ${c.text}`} onMouseEnter={show} onFocus={show} onMouseLeave={() => setOn(null)} onBlur={() => setOn(null)}
+        <Link href={`/patch#c-${c.id}`} aria-label={`${c.name}: ${c.text}`} onMouseEnter={show} onFocus={show} onMouseLeave={() => setOn(null)} onBlur={() => setOn(null)}
           className="flex items-center gap-2 rounded-lg px-2 py-1.5 transition-colors hover:bg-white/[0.07]">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={`/dd/champion/${c.id}.webp`} alt="" width={36} height={36} className="rounded-lg ring-1 ring-white/10" style={{ width: 36, height: 36, flexShrink: 0 }} />

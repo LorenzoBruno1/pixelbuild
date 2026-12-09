@@ -192,7 +192,7 @@ export default async function PatchPage() {
               const champ = championById(c.id);
               if (!champ) return null;
               return (
-                <Link key={c.id} href={`/build/${champ.id}`} title={t.build} className={`pn-card ${KIND[c.kind].cls}`} data-kind={c.kind} style={{ "--i": i } as React.CSSProperties}>
+                <Link key={c.id} id={`c-${champ.id}`} href={`/build/${champ.id}`} title={t.build} className={`pn-card ${KIND[c.kind].cls}`} data-kind={c.kind} style={{ "--i": i } as React.CSSProperties}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img className="pn-card-art" src={`/dd/splash/${champ.id}.webp`} alt="" loading="lazy" />
                   <span className="pn-card-body">
@@ -203,7 +203,6 @@ export default async function PatchPage() {
                         <span className={`pn-pill ${KIND[c.kind].cls}`}>{KIND[c.kind].sign} {label[c.kind]}</span>
                       </span>
                     </span>
-                    <span className="pn-card-sum">{c[lang]}</span>
                     <span className="pn-lines">
                       {c.lines.map((ln, n) => (
                         <span key={n} className="pn-line">
@@ -225,7 +224,7 @@ export default async function PatchPage() {
           <H2 n="05" id="items" sub={String(NOTES.items.length)}>{t.items}</H2>
           <div className="grid gap-4 md:grid-cols-2">
             {NOTES.items.map((it) => (
-              <Link key={it.id} href={`/item/${it.id}`} className={`pn-glass pn-item ${KIND[it.kind].cls}`}>
+              <Link key={it.id} id={`i-${it.id}`} href={`/item/${it.id}`} className={`pn-glass pn-item ${KIND[it.kind].cls}`}>
                 <Icon kind="item" id={it.id} alt="" size={64} className="rounded-2xl ring-1 ring-white/15" />
                 <span className="min-w-0">
                   <span className="pn-card-name">{itemText(it.id, lang)?.name}</span>

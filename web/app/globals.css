@@ -2339,9 +2339,9 @@ a.pro-who:hover b { color: var(--color-accent-hi); text-decoration: underline; t
 
 /* ───── Patch page (app/patch): snowy hero, chapter bar, splash carousel, winter map, easter eggs ───── */
 .pc { position: relative; }
-.pc-track { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 9%; padding: 8px 9% 26px; scrollbar-width: none; outline: none; }
+.pc-track { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 16%; padding: 8px 16% 26px; scrollbar-width: none; outline: none; }
 .pc-track::-webkit-scrollbar { display: none; }
-.pc-slide { position: relative; flex: 0 0 82%; aspect-ratio: 16 / 8.6; margin: 0; overflow: hidden; border-radius: 22px; scroll-snap-align: center; transform: scale(0.92); opacity: 0.45; filter: saturate(0.6); transition: transform 0.6s cubic-bezier(.2,.8,.2,1), opacity 0.6s, filter 0.6s, box-shadow 0.6s; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08); }
+.pc-slide { position: relative; flex: 0 0 68%; aspect-ratio: 16 / 8.6; margin: 0; overflow: hidden; border-radius: 22px; scroll-snap-align: center; transform: scale(0.92); opacity: 0.45; filter: saturate(0.6); transition: transform 0.6s cubic-bezier(.2,.8,.2,1), opacity 0.6s, filter 0.6s, box-shadow 0.6s; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08); }
 .pc-slide.is-on { transform: none; opacity: 1; filter: none; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16), 0 40px 80px -40px rgba(0, 0, 0, 0.9), 0 0 120px -40px var(--pc-glow, rgba(157, 209, 140, 0.45)); }
 .pc-slide img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.08); transition: transform 6s ease-out; }
 .pc-slide.is-on img { transform: scale(1); }
@@ -2388,7 +2388,7 @@ a.pro-who:hover b { color: var(--color-accent-hi); text-decoration: underline; t
 /* Titles */
 .pn-h2 { display: flex; align-items: baseline; gap: 14px; margin-bottom: 22px; }
 .pn-h2-n { font-family: var(--font-cond); font-size: 13px; font-weight: 800; letter-spacing: 0.1em; color: var(--color-accent); }
-.pn-h2-t { font-family: var(--font-display); font-size: clamp(1.7rem, 3.2vw, 2.6rem); font-weight: 800; letter-spacing: -0.03em; }
+.pn-h2-t { font-family: var(--font-display); font-size: clamp(1.5rem, 2.5vw, 2.05rem); font-weight: 800; letter-spacing: -0.03em; }
 .pn-h2-sub { font-size: 13px; color: var(--color-mute); }
 .pn-h2-line { flex: 1; height: 1px; align-self: center; background: linear-gradient(90deg, var(--color-line), transparent); }
 .pn-h3 { display: flex; align-items: baseline; gap: 12px; margin-bottom: 16px; font-family: var(--font-display); font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em; }
@@ -2399,23 +2399,23 @@ a.pro-who:hover b { color: var(--color-accent-hi); text-decoration: underline; t
 .pn-points li::before { content: ""; position: absolute; left: 2px; top: 9px; width: 6px; height: 6px; border-radius: 50%; background: var(--color-accent); box-shadow: 0 0 10px var(--color-accent); }
 
 /* Riot's summary image */
-.pn-frame { display: block; overflow: hidden; border-radius: 22px; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1), 0 50px 100px -50px rgba(60, 140, 255, 0.5); transition: transform 0.5s cubic-bezier(.2,.8,.2,1), box-shadow 0.5s; }
+.pn-frame { display: block; max-width: 1000px; margin-inline: auto; overflow: hidden; border-radius: 22px; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1), 0 50px 100px -50px rgba(60, 140, 255, 0.5); transition: transform 0.5s cubic-bezier(.2,.8,.2,1), box-shadow 0.5s; }
 .pn-frame:hover { transform: translateY(-4px) scale(1.005); box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.2), 0 60px 120px -50px rgba(60, 140, 255, 0.7); }
 .pn-frame img { width: 100%; height: auto; display: block; }
 .pn-frame.is-small { max-width: 760px; }
 
 /* Winter map */
 .pn-winter { display: grid; gap: 18px; }
-.pn-winter-gallery { display: grid; gap: 12px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.pn-winter-gallery figure { position: relative; overflow: hidden; margin: 0; border-radius: 16px; aspect-ratio: 16 / 10; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08); }
-.pn-winter-gallery figure.is-big { grid-column: 1 / 3; grid-row: 1 / 4; aspect-ratio: 16 / 9; }
-.pn-winter-gallery figure:not(.is-big) { aspect-ratio: auto; min-height: 0; }
-.pn-winter-gallery figure:not(.is-big) img { position: absolute; inset: 0; }
-.pn-winter-gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s cubic-bezier(.2,.8,.2,1); }
-.pn-winter-gallery figure:hover img { transform: scale(1.06); }
+.pn-winter-gallery { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
+.pn-winter-gallery figure { position: relative; overflow: hidden; margin: 0; border-radius: 18px; aspect-ratio: 16 / 10; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 40px 80px -40px rgba(120, 180, 255, 0.35); }
+.pn-winter-gallery img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: left center; transition: transform 1.2s cubic-bezier(.2,.8,.2,1); }
+.pn-winter-gallery figure:hover img { transform: scale(1.04); }
 .pn-winter-gallery figcaption { position: absolute; inset: auto 0 0; padding: 40px 16px 12px; font-size: 13px; font-weight: 600; background: linear-gradient(0deg, rgba(0, 0, 0, 0.8), transparent); }
-.pn-winter-text { display: grid; gap: 16px; padding: 24px 26px; }
-@media (max-width: 760px) { .pn-winter-gallery { grid-template-columns: 1fr 1fr; } .pn-winter-gallery figure.is-big { grid-column: 1 / -1; grid-row: auto; } .pn-winter-gallery figure:not(.is-big) { aspect-ratio: 16 / 10; } }
+.pn-watch { display: inline-flex; align-items: center; gap: 10px; justify-self: start; padding: 9px 16px 9px 12px; border-radius: 999px; font-size: 13px; font-weight: 700; background: rgba(255, 255, 255, 0.07); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14); transition: background 0.2s; }
+.pn-watch:hover { background: rgba(255, 255, 255, 0.13); }
+.pn-watch span { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font-size: 10px; color: #0d1a26; background: #dceeff; }
+.pn-winter-text { display: grid; gap: 14px; padding: 22px 24px; font-size: 14px; }
+@media (min-width: 900px) { .pn-winter { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); } .pn-winter-gallery figure { aspect-ratio: auto; height: 100%; min-height: 340px; } }
 
 /* Easter eggs: the minimap with pulsing numbered pins, and the list beside it. */
 .pn-eggs { display: grid; gap: 22px; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); align-items: start; }
@@ -2477,14 +2477,3 @@ a.pro-who:hover b { color: var(--color-accent-hi); text-decoration: underline; t
 .pn-mode { padding: 22px 24px; }
 .pn-mode h3 { margin-bottom: 14px; font-family: var(--font-display); font-size: 1.2rem; font-weight: 800; }
 
-/* Winter trailer: poster with a frosted play button, swapped for the YouTube player on click. */
-.pn-video { position: relative; overflow: hidden; border-radius: 20px; aspect-ratio: 16 / 9; background: #000; box-shadow: 0 0 0 1px rgba(200, 230, 255, 0.2), 0 40px 80px -40px rgba(120, 180, 255, 0.45); }
-.pn-video iframe, .pn-video button { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-.pn-video button { cursor: pointer; }
-.pn-video img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s cubic-bezier(.2,.8,.2,1), filter 0.4s; filter: brightness(0.8); }
-.pn-video button:hover img { transform: scale(1.04); filter: brightness(0.95); }
-.pn-play { position: absolute; left: 50%; top: 50%; width: 88px; height: 88px; translate: -50% -50%; border-radius: 50%; background: rgba(255, 255, 255, 0.14); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.4), 0 10px 40px rgba(0, 0, 0, 0.4); transition: transform 0.3s; }
-.pn-play::before { content: ""; position: absolute; left: 36px; top: 28px; border-style: solid; border-width: 16px 0 16px 26px; border-color: transparent transparent transparent #fff; }
-.pn-play::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; box-shadow: 0 0 0 2px rgba(190, 225, 255, 0.7); animation: pn-ping 2.4s ease-out infinite; }
-.pn-video button:hover .pn-play { transform: scale(1.08); }
-.pn-video-cap { position: absolute; inset: auto 0 0; padding: 50px 20px 16px; text-align: left; font-size: 14px; font-weight: 700; color: #fff; background: linear-gradient(0deg, rgba(0, 0, 0, 0.75), transparent); }

@@ -3,7 +3,6 @@ import Link from "next/link";
 import { Header } from "@/components/Header";
 import { Icon } from "@/components/Icon";
 import { Carousel, type Slide } from "@/components/patch/Carousel";
-import { Video } from "@/components/patch/Video";
 import { abilities, championById } from "@/lib/dd";
 import { itemText } from "@/lib/items";
 import { dict, type Lang } from "@/lib/i18n";
@@ -24,7 +23,7 @@ const NOTES = patchNotes as unknown as {
   skins: Skin[]; recentSkins: Skin[];
   previous: { patch: string; date: string; highlights: string; url: string };
   winter?: {
-    hero: string; video?: Text & { id: string; poster: string }; intro: Text; changes: Text[]; images: (Text & { src: string })[];
+    hero: string; video?: Text & { url: string }; intro: Text; changes: Text[]; images: (Text & { src: string })[];
     eggs: { x?: number; y?: number; en: { title: string; text: string }; fr: { title: string; text: string }; source?: string }[];
   };
   features: Block[]; modes: Block[]; fixes: Record<Lang, string[]>;
@@ -37,7 +36,7 @@ const T = dict({
   nav: ["Highlights", "Winter map", "Skins", "Champions", "Items", "Modes", "Fixes"],
   highlights: "The patch at a glance", highlightsSub: "Riot's summary, click to enlarge",
   winter: "The winter map", winterSub: "Summoner's Rift under the snow, until early January", eggs: "Easter eggs", eggsSub: "Click a number on the map",
-  skins: "New skins", skinsSub: (d: string) => `In the shop since ${d}`, recent: (p: string) => `Patch ${p}`, watch: "Watch the winter map trailer",
+  skins: "New skins", skinsSub: (d: string) => `In the shop since ${d}`, recent: (p: string) => `Patch ${p}`,
   champions: "Champions", all: "All", buff: "Buff", nerf: "Nerf", adjust: "Adjusted", base: "Base stats", passive: "Passive",
   items: "Items", modes: "Modes, ranked and system", fixes: "Bug fixes", still: "Still new from patch", previous: (p: string) => `Patch ${p} at a glance`,
   source: "Read Riot's official patch notes", sourceNote: "Written by thebuild.gg from Riot's official notes. Images: Riot Games.", build: "See the build",
@@ -49,7 +48,7 @@ const T = dict({
     nav: ["Points forts", "Carte d'hiver", "Skins", "Champions", "Objets", "Modes", "Corrections"],
     highlights: "Le patch en un coup d'œil", highlightsSub: "le résumé de Riot, clique pour agrandir",
     winter: "La carte d'hiver", winterSub: "la Faille sous la neige, jusqu'à début janvier", eggs: "Les easter eggs", eggsSub: "clique sur un numéro de la carte",
-    skins: "Nouveaux skins", skinsSub: (d) => `En boutique depuis le ${d}`, recent: (p) => `Patch ${p}`, watch: "Voir la bande-annonce de la carte d'hiver",
+    skins: "Nouveaux skins", skinsSub: (d) => `En boutique depuis le ${d}`, recent: (p) => `Patch ${p}`,
     champions: "Champions", all: "Tous", buff: "Buff", nerf: "Nerf", adjust: "Ajusté", base: "Stats de base", passive: "Passif",
     items: "Objets", modes: "Modes, classé et système", fixes: "Corrections de bugs", still: "Toujours nouveau depuis le patch", previous: (p) => `Le patch ${p} en un coup d'œil`,
     source: "Lire les notes officielles de Riot", sourceNote: "Écrit par thebuild.gg d'après les notes officielles de Riot. Images : Riot Games.", build: "Voir le build",
@@ -129,10 +128,10 @@ export default async function PatchPage() {
                   </figure>
                 ))}
               </div>
-              {W.video && <Video id={W.video.id} poster={W.video.poster} title={W.video[lang]} label={t.watch} />}
               <div className="pn-glass pn-winter-text">
-                <p className="text-base leading-[1.6] text-ink/90">{W.intro[lang]}</p>
+                <p className="text-[15px] leading-[1.6] text-ink/90">{W.intro[lang]}</p>
                 <Points list={W.changes.map((c) => c[lang])} />
+                {W.video && <a className="pn-watch" href={W.video.url} target="_blank" rel="noreferrer"><span aria-hidden>▶</span>{W.video[lang]}</a>}
               </div>
             </div>
 

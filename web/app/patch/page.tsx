@@ -33,7 +33,6 @@ const T = dict({
   metaTitle: (p: string) => `LoL patch ${p}: every change, the new skins and the winter map`,
   metaDescription: (p: string) => `League of Legends patch ${p} in one page: the winter map and its easter eggs, the new winter skins, every champion buff and nerf with its numbers, items, ARAM: Mayhem, ranked and bug fixes.`,
   kicker: "Patch notes", title: (p: string) => `Patch ${p}`, released: (d: string) => `Live since ${d}`,
-  buffs: "buffs", nerfs: "nerfs", adjusted: "adjusted", skinsN: "new skins",
   nav: ["Highlights", "Winter map", "Skins", "Champions", "Items", "Modes", "Fixes"],
   highlights: "The patch at a glance", highlightsSub: "Riot's summary, click to enlarge",
   winter: "The winter map", winterSub: "Summoner's Rift under the snow, until early January", eggs: "Easter eggs", eggsSub: "Click a number on the map",
@@ -46,7 +45,6 @@ const T = dict({
     metaTitle: (p) => `Patch ${p} de LoL : tous les changements, les nouveaux skins et la carte d'hiver`,
     metaDescription: (p) => `Le patch ${p} de League of Legends sur une page : la carte d'hiver et ses easter eggs, les nouveaux skins d'hiver, chaque buff et nerf de champion avec ses chiffres, les objets, l'ARAM du chaos, le classé et les corrections.`,
     kicker: "Notes de patch", title: (p) => `Patch ${p}`, released: (d) => `En ligne depuis le ${d}`,
-    buffs: "buffs", nerfs: "nerfs", adjusted: "ajustés", skinsN: "nouveaux skins",
     nav: ["Points forts", "Carte d'hiver", "Skins", "Champions", "Objets", "Modes", "Corrections"],
     highlights: "Le patch en un coup d'œil", highlightsSub: "le résumé de Riot, clique pour agrandir",
     winter: "La carte d'hiver", winterSub: "la Faille sous la neige, jusqu'à début janvier", eggs: "Les easter eggs", eggsSub: "clique sur un numéro de la carte",
@@ -100,13 +98,6 @@ export default async function PatchPage() {
         <div className="pn-hero-body">
           <p className="pn-kicker">{t.kicker} · {t.released(day(NOTES.date))}</p>
           <h1 className="pn-title">{t.title(NOTES.patch)}</h1>
-          <p className="pn-summary">{NOTES.summary[lang]}</p>
-          <ul className="pn-stats">
-            <li className="is-buff"><b>{count("buff")}</b>{t.buffs}</li>
-            <li className="is-nerf"><b>{count("nerf")}</b>{t.nerfs}</li>
-            <li><b>{count("adjust")}</b>{t.adjusted}</li>
-            <li className="is-skin"><b>{NOTES.skins.length}</b>{t.skinsN}</li>
-          </ul>
         </div>
       </section>
 

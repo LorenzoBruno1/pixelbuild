@@ -21,7 +21,7 @@ const NOTES = patchNotes as unknown as {
   champions: { id: string; kind: Kind; en: string; fr: string; lines: (Text & { k: string })[] }[];
   items: { id: number; kind: Kind; en: string; fr: string }[];
   skins: Skin[]; recentSkins: Skin[];
-  previous: { patch: string; date: string; highlights: string; url: string };
+  previous: { patch: string; date: string; url: string };
   winter?: {
     hero: string; video?: Text & { url: string }; intro: Text; changes: Text[]; images: (Text & { src: string })[];
     eggs: { x?: number; y?: number; en: { title: string; text: string }; fr: { title: string; text: string }; source?: string }[];
@@ -38,7 +38,7 @@ const T = dict({
   winter: "The winter map", winterSub: "Summoner's Rift under the snow, until early January", eggs: "Easter eggs", eggsSub: "Click a number on the map",
   skins: "New skins", skinsSub: (d: string) => `In the shop since ${d}`, recent: (p: string) => `Patch ${p}`,
   champions: "Champions", all: "All", buff: "Buff", nerf: "Nerf", adjust: "Adjusted", base: "Base stats", passive: "Passive",
-  items: "Items", modes: "Modes, ranked and system", fixes: "Bug fixes", still: "Still new from patch", previous: (p: string) => `Patch ${p} at a glance`,
+  items: "Items", modes: "Modes, ranked and system", fixes: "Bug fixes", still: "Still new from patch",
   source: "Read Riot's official patch notes", sourceNote: "Written by thebuild.gg from Riot's official notes. Images: Riot Games.", build: "See the build",
 }, {
   fr: {
@@ -50,7 +50,7 @@ const T = dict({
     winter: "La carte d'hiver", winterSub: "la Faille sous la neige, jusqu'à début janvier", eggs: "Les easter eggs", eggsSub: "clique sur un numéro de la carte",
     skins: "Nouveaux skins", skinsSub: (d) => `En boutique depuis le ${d}`, recent: (p) => `Patch ${p}`,
     champions: "Champions", all: "Tous", buff: "Buff", nerf: "Nerf", adjust: "Ajusté", base: "Stats de base", passive: "Passif",
-    items: "Objets", modes: "Modes, classé et système", fixes: "Corrections de bugs", still: "Toujours nouveau depuis le patch", previous: (p) => `Le patch ${p} en un coup d'œil`,
+    items: "Objets", modes: "Modes, classé et système", fixes: "Corrections de bugs", still: "Toujours nouveau depuis le patch",
     source: "Lire les notes officielles de Riot", sourceNote: "Écrit par thebuild.gg d'après les notes officielles de Riot. Images : Riot Games.", build: "Voir le build",
   },
 });
@@ -79,8 +79,8 @@ export default async function PatchPage() {
   const day = (iso: string) => new Date(iso).toLocaleDateString(fr ? "fr-FR" : "en-US", { day: "numeric", month: "long", year: "numeric" });
   const count = (k: Kind) => NOTES.champions.filter((c) => c.kind === k).length;
   const slides: Slide[] = [
-    ...NOTES.skins.map((s) => ({ src: s.img, title: s[lang], sub: `${championById(s.id)?.name ?? s.id} · ${t.recent(NOTES.patch)}`, tag: s.tag?.[lang] ?? (fr ? "Nouveau" : "New"), href: `/build/${s.id}` })),
-    ...NOTES.recentSkins.map((s) => ({ src: s.img, title: s[lang], sub: `${championById(s.id)?.name ?? s.id} · ${t.recent(s.patch ?? NOTES.previous.patch)}`, href: `/build/${s.id}`, pos: s.pos })),
+    ...NOTES.skins.map((s) => ({ src: s.img, title: s[lang], sub: `${championById(s.id)?.name ?? s.id} · ${t.recent(NOTES.patch)}`, tag: s.tag?.[lang] ?? (fr ? "Nouveau" : "New"), href: `/build/${s.id}?skin=${s.num}` })),
+    ...NOTES.recentSkins.map((s) => ({ src: s.img, title: s[lang], sub: `${championById(s.id)?.name ?? s.id} · ${t.recent(s.patch ?? NOTES.previous.patch)}`, href: `/build/${s.id}?skin=${s.num}`, pos: s.pos })),
   ];
   const label = { buff: t.buff, nerf: t.nerf, adjust: t.adjust };
   const keyName = (id: string, k: string) => k === "base" ? t.base : k === "P" ? t.passive : abilities(id, lang)["QWER".indexOf(k)]?.name ?? k;
@@ -269,14 +269,6 @@ export default async function PatchPage() {
         <section>
           <H2 n="07" id="fixes">{t.fixes}</H2>
           <div className="pn-glass p-6"><Points list={NOTES.fixes[lang]} /></div>
-        </section>
-
-        <section>
-          <h3 className="pn-h3">{t.previous(NOTES.previous.patch)}</h3>
-          <a href={NOTES.previous.highlights} target="_blank" rel="noreferrer" className="pn-frame is-small">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={NOTES.previous.highlights} alt={t.previous(NOTES.previous.patch)} width={1920} height={1080} loading="lazy" />
-          </a>
         </section>
 
         <p className="text-center text-sm text-mute">

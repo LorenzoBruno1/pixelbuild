@@ -20,6 +20,13 @@ export function SkinProvider({ id, skins, base, children, value, onPick }: {
   const key = `tb-skin-${id}`;
   useEffect(() => {
     if (onPick) return;
+    // A link can ask for a skin (?skin=50, from the patch page): it wins over the remembered one, and is remembered in turn.
+    const asked = Number(new URLSearchParams(location.search).get("skin") ?? 0);
+    if (asked && skins.some((s) => s.num === asked)) {
+      setNum(asked);
+      try { localStorage.setItem(key, String(asked)); } catch { /* private mode */ }
+      return;
+    }
     const saved = Number(localStorage.getItem(key) ?? 0);
     if (saved && skins.some((s) => s.num === saved)) setNum(saved);
   }, [key, skins, onPick]);

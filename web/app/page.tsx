@@ -224,7 +224,7 @@ function PatchItems({ t, lang }: { t: Txt; lang: Lang }) {
 type Bubble = { id: number; x: number; y: number; s: number; d: number };
 // Kept inside each figure's own box, in its empty corners: never over the header, the title (which is wider than the search bar) or another bubble.
 const LEFT: Bubble[] = [{ id: 3157, x: 2, y: 37, s: 46, d: 0 }, { id: 6672, x: 31, y: -3, s: 38, d: 3.4 }, { id: 3089, x: 87, y: 8, s: 40, d: 2.2 }, { id: 3153, x: 99, y: 33, s: 32, d: 1.1 }];
-const RIGHT: Bubble[] = [{ id: 3031, x: 79, y: -2, s: 40, d: 0.8 }, { id: 3075, x: 109, y: 29, s: 38, d: 2.8 }, { id: 3065, x: -8, y: 25, s: 34, d: 1.6 }, { id: 3071, x: 105, y: 66, s: 32, d: 0.3 }];
+const RIGHT: Bubble[] = [{ id: 3031, x: 30, y: -34, s: 40, d: 0.8 }, { id: 3075, x: 74, y: -46, s: 38, d: 2.8 }, { id: 3065, x: 4, y: -2, s: 34, d: 1.6 }, { id: 3071, x: 98, y: -8, s: 32, d: 0.3 }];
 
 /**
  * The two Summoner's Rift shopkeepers either side of the search bar like two stalls around a counter: feet level with the
@@ -235,7 +235,7 @@ const RIGHT: Bubble[] = [{ id: 3031, x: 79, y: -2, s: 40, d: 0.8 }, { id: 3075, 
 function Shopkeepers({ label, lang }: { label: string; lang: Lang }) {
   const figure = (src: string, w: number, h: number, wares: Bubble[], side: "left" | "right", k = 1, lift = 0) => (
     // Position and size inline (not classes): they hold even when Safari keeps an older stylesheet.
-    <div style={{ position: "absolute", bottom: `calc(${lift - 48}px - var(--gap, 0px) / 2)`, height: `calc(var(--fig-h) * ${k})`, width: `calc(var(--fig-h) * ${(k * w / h).toFixed(3)})`, [side === "left" ? "right" : "left"]: side === "left" ? "calc(100% + 28px)" : "calc(100% + 64px)" }}>
+    <div style={{ position: "absolute", bottom: `calc(${lift - 48}px - var(--gap, 0px) / 2)`, height: `calc(var(--fig-h) * ${k})`, width: `calc(var(--fig-h) * ${(k * w / h).toFixed(3)})`, [side === "left" ? "right" : "left"]: side === "left" ? "calc(100% + 28px)" : "calc(100% + 36px)" }}>
       {/* Ground shadow: both figures stand on the same floor. */}
       <span className="absolute -bottom-2 left-1/2 h-6 w-[70%] -translate-x-1/2 rounded-[50%] bg-black/60 blur-md" />
       <Link href="/item" tabIndex={-1} title={label} className="pointer-events-auto relative block transition duration-300 hover:-translate-y-1" style={{ width: "100%", height: "100%" }}>
@@ -255,8 +255,8 @@ function Shopkeepers({ label, lang }: { label: string; lang: Lang }) {
   return (
     <div aria-hidden className="pointer-events-none hidden lg:block" style={{ position: "absolute", inset: 0, zIndex: -10 }}>
       {figure("/shop/yak.webp", 1315, 1192, LEFT, "left", 1, 14)}
-      {/* The thinking merchant has a question mark over his head: a little taller box so his body keeps the yak's scale. */}
-      {figure("/shop/merchant-think.webp", 820, 1304, RIGHT, "right", 1.03)}
+      {/* The red side's otter in his balloon boat, cut out of the game: wide and low, so a shorter box. */}
+      {figure("/shop/boat.webp", 747, 430, RIGHT, "right", 0.6)}
     </div>
   );
 }

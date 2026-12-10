@@ -1,11 +1,11 @@
 /**
  * The home page's little helper, for now: a living potion flask holding a wand. Idle, it thinks (three dots rise from its
- * head, its eyes on the build below); with `cast`, it swings the wand down towards the build. A stand-in mascot: the
+ * head, its eyes on the build below); with `cast`, it swings the wand; with `spark` too, the star bursts (kept for when a single item changes). A stand-in mascot: the
  * character is meant to be swapped, the perch and the casting stay.
  */
-export function Fiole({ cast = false }: { cast?: boolean }) {
+export function Fiole({ cast = false, spark = false }: { cast?: boolean; spark?: boolean }) {
   return (
-    <svg viewBox="0 0 200 200" className={`fi${cast ? " fi-cast" : ""}`} aria-hidden>
+    <svg viewBox="0 0 200 200" className={`fi${cast ? " fi-cast" : ""}${spark ? " fi-spark" : ""}`} aria-hidden>
       <defs>
         <clipPath id="fi-clip"><circle cx="100" cy="122" r="50" /></clipPath>
         <linearGradient id="fi-liq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#d4f95e" /><stop offset="1" stopColor="#62b814" /></linearGradient>
@@ -18,6 +18,7 @@ export function Fiole({ cast = false }: { cast?: boolean }) {
         <g className="fi-arm">
           <path d="M42 132 L12 98" stroke="#f3e2b0" strokeWidth="5" strokeLinecap="round" />
           <path className="fi-star" d="M12 84 l3.600 8 8.600 1 -6.400 6 1.700 8.600 -7.500 -4.300 -7.500 4.300 1.700 -8.600 -6.400 -6 8.600 -1z" fill="#ffe27a" />
+          <path className="fi-burst" d="M12 74v-10M-2 98h-10M26 98h10M2 86l-7 -7M22 86l7 -7" stroke="#ffe27a" strokeWidth="3" strokeLinecap="round" />
           <ellipse cx="42" cy="130" rx="8" ry="13" transform="rotate(28 42 130)" fill="#a8e645" />
         </g>
         <circle cx="100" cy="122" r="54" fill="#c9ffe0" fillOpacity="0.1" />

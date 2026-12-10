@@ -807,3 +807,14 @@
 @keyframes ms-hat { 0%, 100% { transform: rotate(-2.5deg); } 50% { transform: rotate(2.5deg); } }
 @keyframes ms-glow { from { filter: drop-shadow(0 0 3px rgb(240 196 90 / 0.5)); } to { filter: drop-shadow(0 0 12px rgb(240 196 90 / 0.95)); } }
 @media (prefers-reduced-motion: reduce) { .ms * { animation: none !important; } }
+.ms-squash { animation: ms-squash 2.8s var(--ease-in-out) infinite; transform-origin: 100px 172px; }
+.ms-tilt { animation: ms-hat 2.2s var(--ease-in-out) infinite; transform-origin: 147px 176px; }
+.ms-stack1 { animation: ms-stack 2.6s var(--ease-in-out) infinite; } .ms-stack2 { animation: ms-stack 2.6s var(--ease-in-out) 0.12s infinite; } .ms-stack3 { animation: ms-stack 2.6s var(--ease-in-out) 0.24s infinite; }
+.ms-float { animation: ms-float 3.4s var(--ease-in-out) infinite; }
+.ms-wisp { filter: drop-shadow(0 0 14px rgb(63 217 168 / 0.75)); }
+.ms-lid { animation: ms-lid 5s infinite; transform-origin: 100px 76px; transform: scaleY(0); }
+.ms-big { background: radial-gradient(closest-side, rgb(255 255 255 / 0.07), transparent); }
+@keyframes ms-squash { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.035, 0.955); } }
+@keyframes ms-stack { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+@keyframes ms-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+@keyframes ms-lid { 0%, 90%, 100% { transform: scaleY(0); } 94% { transform: scaleY(2); } }

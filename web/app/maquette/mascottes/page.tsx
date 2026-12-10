@@ -1,105 +1,121 @@
-const G = ({ id }: { id: string }) => (
-  <defs>
-    <linearGradient id={`${id}g`} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#b6dc78" /><stop offset="0.55" stopColor="#5db35f" /><stop offset="1" stopColor="#2f8a4f" /></linearGradient>
-    <radialGradient id={`${id}r`} cx="0.36" cy="0.3" r="0.8"><stop offset="0" stopColor="#c9ec9a" /><stop offset="0.5" stopColor="#5db35f" /><stop offset="1" stopColor="#1f6b3a" /></radialGradient>
-    <radialGradient id={`${id}o`} cx="0.35" cy="0.3" r="0.8"><stop offset="0" stopColor="#fff3c4" /><stop offset="0.5" stopColor="#f0c45a" /><stop offset="1" stopColor="#b9772a" /></radialGradient>
-  </defs>
-);
-const Eye = ({ x, y, r = 9 }: { x: number; y: number; r?: number }) => (
-  <g className="ms-eye" style={{ transformOrigin: `${x}px ${y}px` }}><ellipse cx={x} cy={y} rx={r * 0.82} ry={r} fill="#0e1210" /><circle cx={x + r * 0.28} cy={y - r * 0.36} r={r * 0.3} fill="#fff" /></g>
-);
-
-/** 1. Points: no face drawn, only dots. A big one and three small ones that hop in turn, like a build being picked. */
-function Points() {
+/** Shared SVG filters: `plush` frays the outline and adds a fuzzy grain, like a soft toy; `felt` is a tighter, flatter grain. */
+function Defs() {
   return (
-    <svg viewBox="0 0 200 200" className="ms"><G id="a" />
-      <ellipse cx="100" cy="176" rx="46" ry="6" fill="#000" opacity="0.35" />
-      <g className="ms-bob"><circle cx="100" cy="112" r="50" fill="url(#ag)" />
-        <g className="ms-look"><circle cx="84" cy="106" r="7" fill="#0e1210" /><circle cx="116" cy="106" r="7" fill="#0e1210" /></g></g>
-      <circle className="ms-hop" style={{ animationDelay: "0s" }} cx="48" cy="46" r="11" fill="#b6dc78" />
-      <circle className="ms-hop" style={{ animationDelay: "0.18s" }} cx="100" cy="30" r="8" fill="#5db35f" />
-      <circle className="ms-hop" style={{ animationDelay: "0.36s" }} cx="152" cy="46" r="13" fill="#9dd18c" />
+    <svg width="0" height="0" style={{ position: "absolute" }} aria-hidden>
+      <defs>
+        <filter id="plush" x="-15%" y="-15%" width="130%" height="130%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" seed="4" result="n" />
+          <feDisplacementMap in="SourceGraphic" in2="n" scale="9" result="d" />
+          <feTurbulence type="fractalNoise" baseFrequency="1.5" numOctaves="2" seed="9" result="g" />
+          <feColorMatrix in="g" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  1.6 0 0 0 -0.55" result="gw" />
+          <feComposite in="gw" in2="d" operator="in" result="gi" />
+          <feMerge><feMergeNode in="d" /><feMergeNode in="gi" /></feMerge>
+        </filter>
+        <filter id="felt" x="-5%" y="-5%" width="110%" height="110%">
+          <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="1" seed="2" result="n" />
+          <feDisplacementMap in="SourceGraphic" in2="n" scale="2.5" result="d" />
+          <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0.9 0 0 0 -0.32" result="gk" />
+          <feComposite in="gk" in2="d" operator="in" result="gi" />
+          <feMerge><feMergeNode in="d" /><feMergeNode in="gi" /></feMerge>
+        </filter>
+        <radialGradient id="mo" cx="0.4" cy="0.3" r="0.85"><stop offset="0" stopColor="#e3f26b" /><stop offset="0.6" stopColor="#b5d63a" /><stop offset="1" stopColor="#7fa51f" /></radialGradient>
+        <linearGradient id="wi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#b8ffe6" /><stop offset="0.5" stopColor="#3fd9a8" /><stop offset="1" stopColor="#0f9a78" stopOpacity="0.15" /></linearGradient>
+      </defs>
     </svg>
   );
 }
-/** 2. Bulle: an item bubble come alive. Glass shine, big eyes, tiny feet. */
-function Bulle() {
+
+/** 1. Mousse: the soft-toy direction. A lumpy chartreuse plush, two bead eyes far apart, no mouth, a sewn brand label. */
+function Mousse() {
   return (
-    <svg viewBox="0 0 200 200" className="ms"><G id="b" />
-      <ellipse cx="100" cy="180" rx="48" ry="6" fill="#000" opacity="0.35" />
-      <g className="ms-bob">
-        <ellipse cx="80" cy="170" rx="13" ry="8" fill="#2f8a4f" /><ellipse cx="120" cy="170" rx="13" ry="8" fill="#2f8a4f" />
-        <circle cx="100" cy="106" r="66" fill="url(#br)" />
-        <circle cx="100" cy="106" r="65" fill="none" stroke="#fff" strokeOpacity="0.35" strokeWidth="2" />
-        <path d="M52 86 A54 54 0 0 1 92 50" fill="none" stroke="#fff" strokeOpacity="0.75" strokeWidth="7" strokeLinecap="round" />
-        <circle cx="50" cy="100" r="4" fill="#fff" opacity="0.7" />
-        <Eye x={78} y={112} r={13} /><Eye x={122} y={112} r={13} />
-        <ellipse cx="60" cy="130" rx="9" ry="5" fill="#ff9f9f" opacity="0.55" /><ellipse cx="140" cy="130" rx="9" ry="5" fill="#ff9f9f" opacity="0.55" />
-        <path d="M92 132 Q100 140 108 132" fill="none" stroke="#0e1210" strokeWidth="3.5" strokeLinecap="round" />
+    <svg viewBox="0 0 200 200" className="ms">
+      <ellipse cx="100" cy="178" rx="62" ry="7" fill="#000" opacity="0.35" />
+      <g className="ms-squash">
+        <path filter="url(#plush)" fill="url(#mo)" d="M30 150 Q22 112 52 104 Q50 66 84 66 Q96 42 118 62 Q152 58 152 98 Q182 108 172 150 Q168 172 100 172 Q34 172 30 150Z" />
+        <circle cx="76" cy="122" r="5" fill="#141a10" /><circle cx="77.6" cy="120.2" r="1.5" fill="#fff" />
+        <circle cx="128" cy="122" r="5" fill="#141a10" /><circle cx="129.6" cy="120.2" r="1.5" fill="#fff" />
+        {/* the sewn label, like on a soft toy */}
+        <g transform="rotate(14 168 150)"><rect x="160" y="140" width="24" height="15" rx="2" fill="#f4f6ee" /><path d="M166 144h7M169.500 144v7M175 144h3.500a2 2 0 0 1 0 3.500H175zM175 147.500h4a2 2 0 0 1 0 3.500H175z" stroke="#2f8a4f" strokeWidth="1.6" fill="none" /></g>
       </g>
     </svg>
   );
 }
-/** 3. Le petit sorcier marchand: round, green, a hat too big for him, a staff topped with a golden item, a satchel of wares. */
+
+/** 2. Le sorcier: almost all hat. Deep emerald felt with visible stitches, half-closed sleepy eyes, a potion in hand. */
 function Sorcier() {
   return (
-    <svg viewBox="0 0 200 200" className="ms"><G id="c" />
-      <ellipse cx="100" cy="184" rx="52" ry="6" fill="#000" opacity="0.35" />
+    <svg viewBox="0 0 200 200" className="ms">
+      <ellipse cx="100" cy="182" rx="58" ry="7" fill="#000" opacity="0.35" />
       <g className="ms-bob">
-        {/* staff and its item */}
-        <rect x="158" y="70" width="6" height="110" rx="3" fill="#8a6a3c" />
-        <g className="ms-glow"><circle cx="161" cy="60" r="17" fill="url(#co)" /><circle cx="161" cy="60" r="17" fill="none" stroke="#fff" strokeOpacity="0.5" strokeWidth="1.5" /><circle cx="155" cy="53" r="4" fill="#fff" opacity="0.8" /></g>
-        {/* robe body */}
-        <path d="M44 178 Q40 108 100 104 Q160 108 156 178 Q100 190 44 178Z" fill="url(#cg)" />
-        <path d="M70 110 L128 172" stroke="#8a6a3c" strokeWidth="6" strokeLinecap="round" />
-        <rect x="116" y="150" width="30" height="24" rx="7" fill="#a9824a" /><rect x="116" y="150" width="30" height="9" rx="4.5" fill="#8a6a3c" /><circle cx="131" cy="160" r="3" fill="#f0c45a" />
-        {/* face */}
-        <ellipse cx="100" cy="118" rx="42" ry="30" fill="#c9ec9a" />
-        <Eye x={84} y={120} r={10} /><Eye x={116} y={120} r={10} />
-        <path d="M94 134 Q100 139 106 134" fill="none" stroke="#0e1210" strokeWidth="3" strokeLinecap="round" />
-        <ellipse cx="68" cy="130" rx="7" ry="4" fill="#ff9f9f" opacity="0.6" /><ellipse cx="132" cy="130" rx="7" ry="4" fill="#ff9f9f" opacity="0.6" />
-        {/* hat */}
+        <path filter="url(#felt)" d="M56 178 Q50 136 100 134 Q150 136 144 178 Q100 186 56 178Z" fill="#17634a" />
+        <ellipse cx="100" cy="140" rx="36" ry="24" fill="#f0e9cf" />
+        {/* sleepy eyes: a lid over each */}
+        <circle cx="86" cy="142" r="7" fill="#20170f" /><path d="M78 142 a8 8 0 0 1 16 0z" fill="#f0e9cf" /><path d="M78 142h16" stroke="#20170f" strokeWidth="2.4" strokeLinecap="round" />
+        <circle cx="114" cy="142" r="7" fill="#20170f" /><path d="M106 142 a8 8 0 0 1 16 0z" fill="#f0e9cf" /><path d="M106 142h16" stroke="#20170f" strokeWidth="2.4" strokeLinecap="round" />
+        <path d="M95 155 q5 3 10 0" stroke="#20170f" strokeWidth="2.2" fill="none" strokeLinecap="round" />
         <g className="ms-hat">
-          <path d="M58 96 Q86 30 132 14 Q120 40 138 96Z" fill="#1f6b3a" />
-          <path d="M132 14 Q150 16 152 34 Q142 26 128 30Z" fill="#1f6b3a" />
-          <ellipse cx="98" cy="96" rx="62" ry="13" fill="#2f8a4f" />
-          <path d="M62 88 Q98 100 136 88 L134 78 Q98 90 66 78Z" fill="#b6dc78" />
-          <path d="M100 52 l3.2 6.6 7.2 1 -5.2 5 1.2 7.2 -6.4 -3.4 -6.4 3.4 1.2 -7.2 -5.2 -5 7.2 -1z" fill="#f0c45a" />
+          <path filter="url(#felt)" fill="#1f7a5a" d="M52 124 Q74 60 96 30 Q110 10 136 14 Q160 20 154 44 Q146 34 132 38 Q124 70 148 124Z" />
+          <ellipse filter="url(#felt)" cx="100" cy="124" rx="74" ry="15" fill="#1a6a4e" />
+          <path d="M34 124 Q100 148 166 124" fill="none" stroke="#e9e2c4" strokeWidth="2" strokeDasharray="5 5" strokeLinecap="round" />
+          <rect x="88" y="66" width="26" height="24" rx="3" transform="rotate(-10 101 78)" fill="#e0a93b" />
+          <rect x="88" y="66" width="26" height="24" rx="3" transform="rotate(-10 101 78)" fill="none" stroke="#20170f" strokeOpacity="0.55" strokeWidth="1.6" strokeDasharray="3 3" />
         </g>
+        {/* the potion he sells */}
+        <g className="ms-tilt"><rect x="143" y="146" width="8" height="9" rx="1.500" fill="#cfd8c8" /><path d="M136 176 q-4 -14 7 -20 h8 q11 6 7 20 q-11 6 -22 0z" fill="#dff3ff" fillOpacity="0.35" stroke="#eaf6ff" strokeWidth="1.6" /><path d="M136.500 168 q10 -5 21.500 0 q1 6 -0.500 8 q-10.500 6 -21.500 0z" fill="#b6f24a" /><circle cx="143" cy="171" r="1.600" fill="#fff" /></g>
       </g>
     </svg>
   );
 }
-/** 4. Pousse: a seed with two leaves, eyes shut in a smile. The calmest of the four. */
-function Pousse() {
+
+/** 3. Brique: not soft at all. Three building blocks stacked askew, hard outline, flat mint, square screen eyes. The "build" taken literally. */
+function Brique() {
+  const o = { stroke: "#0b120e", strokeWidth: 5, strokeLinejoin: "round" as const };
   return (
-    <svg viewBox="0 0 200 200" className="ms"><G id="d" />
-      <ellipse cx="100" cy="182" rx="44" ry="6" fill="#000" opacity="0.35" />
-      <g className="ms-bob">
-        <g className="ms-leaf"><path d="M100 70 Q100 44 100 40" stroke="#2f8a4f" strokeWidth="6" strokeLinecap="round" fill="none" />
-          <path d="M100 44 Q62 40 52 12 Q92 8 100 44Z" fill="url(#dg)" /><path d="M100 44 Q140 44 152 18 Q112 6 100 44Z" fill="#5db35f" /></g>
-        <path d="M100 62 Q160 70 158 126 Q156 178 100 178 Q44 178 42 126 Q40 70 100 62Z" fill="#dff2bf" />
-        <path d="M100 62 Q160 70 158 126 Q156 178 100 178 Q44 178 42 126 Q40 70 100 62Z" fill="url(#dg)" opacity="0.5" />
-        <path d="M58 100 Q62 80 82 74" fill="none" stroke="#fff" strokeOpacity="0.7" strokeWidth="6" strokeLinecap="round" />
-        <path d="M68 124 Q78 112 88 124" fill="none" stroke="#0e1210" strokeWidth="4.5" strokeLinecap="round" /><path d="M112 124 Q122 112 132 124" fill="none" stroke="#0e1210" strokeWidth="4.5" strokeLinecap="round" />
-        <ellipse cx="62" cy="138" rx="9" ry="5" fill="#ff9f9f" opacity="0.6" /><ellipse cx="138" cy="138" rx="9" ry="5" fill="#ff9f9f" opacity="0.6" />
-        <path d="M90 140 Q100 152 110 140Z" fill="#0e1210" />
+    <svg viewBox="0 0 200 200" className="ms">
+      <ellipse cx="100" cy="184" rx="56" ry="6" fill="#000" opacity="0.35" />
+      <rect x="64" y="166" width="20" height="16" rx="4" fill="#1d7a5c" {...o} /><rect x="116" y="166" width="20" height="16" rx="4" fill="#1d7a5c" {...o} />
+      <g className="ms-stack3"><rect x="46" y="128" width="108" height="42" rx="9" fill="#2aa57c" {...o} /><path d="M58 138h30" stroke="#8ff0cb" strokeWidth="5" strokeLinecap="round" /></g>
+      <g className="ms-stack2"><rect x="62" y="90" width="100" height="42" rx="9" fill="#4fcf9f" {...o} /><circle cx="140" cy="111" r="7" fill="#f2c64d" stroke="#0b120e" strokeWidth="4" /></g>
+      <g className="ms-stack1">
+        <path d="M100 50V30" stroke="#0b120e" strokeWidth="5" strokeLinecap="round" /><circle cx="100" cy="26" r="8" fill="#f2c64d" stroke="#0b120e" strokeWidth="4" />
+        <rect x="40" y="48" width="104" height="46" rx="9" fill="#8ff0cb" {...o} />
+        <rect x="56" y="60" width="72" height="24" rx="5" fill="#0b120e" />
+        <g className="ms-eye" style={{ transformOrigin: "92px 72px" }}><rect x="68" y="66" width="12" height="12" fill="#8ff0cb" /><rect x="104" y="66" width="12" height="12" fill="#8ff0cb" /></g>
       </g>
+    </svg>
+  );
+}
+
+/** 4. Lueur: a will-o'-the-wisp. Translucent, glowing teal, one big eye, no body to speak of. The strangest and the most "magic shop". */
+function Lueur() {
+  return (
+    <svg viewBox="0 0 200 200" className="ms">
+      <ellipse cx="100" cy="186" rx="34" ry="5" fill="#3fd9a8" opacity="0.25" />
+      <g className="ms-float">
+        <path className="ms-wisp" fill="url(#wi)" d="M100 16 Q112 46 138 68 Q164 94 152 130 Q146 150 150 172 Q134 160 126 172 Q114 160 100 174 Q88 160 76 172 Q66 160 50 172 Q56 150 48 130 Q36 94 62 68 Q88 46 100 16Z" />
+        <circle cx="100" cy="106" r="30" fill="#f4fff9" />
+        <g className="ms-look"><circle cx="100" cy="108" r="17" fill="#0c6e58" /><circle cx="100" cy="108" r="9" fill="#06241d" /><circle cx="107" cy="100" r="5" fill="#fff" /></g>
+        <path className="ms-lid" d="M68 106 a32 32 0 0 1 64 0z" fill="#3fd9a8" />
+      </g>
+      <circle className="ms-hop" style={{ animationDelay: "0.2s" }} cx="40" cy="60" r="4" fill="#b8ffe6" />
+      <circle className="ms-hop" style={{ animationDelay: "0.9s" }} cx="164" cy="46" r="3" fill="#b8ffe6" />
+      <circle className="ms-hop" style={{ animationDelay: "1.4s" }} cx="170" cy="120" r="2.500" fill="#b8ffe6" />
     </svg>
   );
 }
 
 const LIST = [
-  { n: "1 · Points", d: "La piste « dots » : presque abstraite, juste des points. Un gros avec deux yeux, trois petits qui sautent tour à tour comme des objets qu'on choisit.", C: Points },
-  { n: "2 · Bulle", d: "Une bulle d'objet devenue vivante : reflet de verre, grands yeux, petits pieds. La plus proche des bulles du site.", C: Bulle },
-  { n: "3 · Le petit sorcier", d: "Le marchand : tout rond, un chapeau trop grand, un bâton coiffé d'un objet doré et sa sacoche de marchandises.", C: Sorcier },
-  { n: "4 · Pousse", d: "Une graine avec deux feuilles, les yeux fermés en sourire. La plus douce et la plus calme.", C: Pousse },
+  { n: "1 · Mousse", d: "La piste doudou, dans l'esprit des dots : une peluche bosselée vert-jaune, deux perles pour les yeux, pas de bouche, et l'étiquette cousue de la marque.", C: Mousse },
+  { n: "2 · Le sorcier", d: "Le marchand, presque tout en chapeau : feutrine vert émeraude, coutures apparentes, rapiéçage doré, yeux mi-clos, une potion à vendre.", C: Sorcier },
+  { n: "3 · Brique", d: "Pas doux du tout : trois blocs empilés de travers, contour franc, yeux carrés sur un écran. Le mot « build » pris au pied de la lettre.", C: Brique },
+  { n: "4 · Lueur", d: "Un feu follet translucide qui luit, un seul grand œil, pas de corps. Le plus étrange, le plus « boutique magique ».", C: Lueur },
 ];
 
-/** Four mascot directions to compare, each large and at icon size. Drawn by hand in SVG: sketches of character, not final art. */
+/** Four mascot directions to compare, each large and at icon size, deliberately unlike one another in shape, eyes, green and material. Hand-drawn SVG sketches, not final art. */
 export default function Mascottes() {
   return (
     <main className="ms-page">
+      <Defs />
       <h1>Pistes de mascotte</h1>
       <div className="ms-grid">
         {LIST.map(({ n, d, C }) => (

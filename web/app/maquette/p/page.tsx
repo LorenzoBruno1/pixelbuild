@@ -7,7 +7,7 @@ import { Spot } from "../Spot";
 
 const css = (v: Record<string, string | number>) => v as React.CSSProperties;
 // The first six are a real build's worth of finished items; the rest fill the space near and far.
-const ITEMS = [3031, 3089, 3153, 3157, 3078, 3071, 6672, 3065, 3742, 6653, 3135, 3036, 3072, 3083, 3085, 3091, 3110];
+const ITEMS = [3031, 3089, 3153, 3157, 3078, 3071, 6672, 3065, 3742, 6653, 3135, 3036, 3072, 3083, 3085, 3091, 3110, 3074, 3026, 3046, 3102, 3115, 3116, 3124, 3156, 3165];
 
 /** Mock-up P, "Apesanteur": the name and the search in a field of items floating at different depths. */
 export default async function MaquetteP() {

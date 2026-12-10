@@ -10,6 +10,7 @@ export default function MaquetteLayout({ children }: { children: React.ReactNode
       {children}
       <nav className="mq-switch" aria-label="Maquettes">
         <span>Maquette</span>
+        <Link href="/maquette/d">D · Noyau</Link>
         <Link href="/maquette/a">A · Edit</Link>
         <Link href="/maquette/b">B · Orbite</Link>
         <Link href="/maquette/c">C · Cartes</Link>

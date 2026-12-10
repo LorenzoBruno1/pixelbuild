@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation";
 
 export default function Maquettes() {
-  redirect("/maquette/a");
+  redirect("/maquette/d");
 }

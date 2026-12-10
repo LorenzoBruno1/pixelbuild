@@ -76,3 +76,32 @@
 @media (max-width: 900px) { .home-stage .r-dock { margin-bottom: 0; } }
 @media (prefers-reduced-motion: reduce) { .home-more, .home-more svg, .home-motes span { animation: none; } }
 
+
+/* The helper on its bubble, perched above the build's last seat. It floats, thinks, and casts when the build changes. */
+.r-perch { position: absolute; right: 168px; bottom: calc(100% - 4px); width: 64px; pointer-events: none; animation: r-up 600ms var(--ease-out) 700ms both, r-hover 4.2s var(--ease-in-out) 1.3s infinite; }
+.r-perch .orb { position: relative; display: block; width: 56px; height: 56px; margin: 0 auto; }
+.r-perch .orb img { width: 100%; height: 100%; }
+.r-perch-m { position: relative; z-index: 2; width: 64px; margin: 0 auto -10px; }
+@keyframes r-hover { 0%, 100% { translate: 0 0; } 50% { translate: 0 -6px; } }
+.r-spark { position: absolute; left: 0; top: 14px; width: 7px; height: 7px; border-radius: 50%; background: #ffe27a; box-shadow: 0 0 10px 2px rgb(255 226 122 / 0.9); opacity: 0; animation: r-spark 560ms var(--ease-out) calc(300ms + var(--i) * 30ms) both; }
+@keyframes r-spark { 0% { opacity: 1; transform: translate(0, 0) scale(1); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--tx), 104px) scale(0.4); } }
+.fi { display: block; width: 100%; overflow: visible; filter: drop-shadow(0 0 8px rgb(150 230 40 / 0.4)); }
+.fi-body { transform-origin: 100px 184px; animation: fi-breathe 2.8s var(--ease-in-out) infinite; }
+.fi-slosh { transform-origin: 100px 104px; animation: fi-slosh 2.6s var(--ease-in-out) infinite; }
+.fi-rise { opacity: 0; animation: fi-rise 2.6s ease-in infinite; }
+.fi-eyes { transform-origin: 100px 134px; animation: fi-blink 4.6s infinite; }
+.fi-think circle { opacity: 0; animation: fi-think 2.4s ease-in-out infinite; } .fi-think circle:nth-child(2) { animation-delay: 0.3s; } .fi-think circle:nth-child(3) { animation-delay: 0.6s; }
+.fi-arm { transform-origin: 46px 130px; transition: transform 300ms var(--ease-out); }
+.fi-star { transform-origin: 12px 98px; animation: fi-twinkle 1.8s var(--ease-in-out) infinite; }
+.fi-cast .fi-arm { animation: fi-cast 760ms var(--ease-out) both; }
+.fi-cast .fi-think { display: none; }
+.fi-cast .fi-mouth { d: path("M92 142 Q98 152 104 142"); }
+@keyframes fi-breathe { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.03, 0.965); } }
+@keyframes fi-slosh { 0%, 100% { transform: rotate(-2.5deg); } 50% { transform: rotate(2.5deg); } }
+@keyframes fi-rise { 0% { transform: translateY(0); opacity: 0; } 20% { opacity: 0.8; } 100% { transform: translateY(-52px); opacity: 0; } }
+@keyframes fi-blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0.1); } }
+@keyframes fi-think { 0%, 100% { opacity: 0; transform: translateY(4px); } 40%, 70% { opacity: 0.85; transform: translateY(0); } }
+@keyframes fi-twinkle { 0%, 100% { transform: scale(0.85) rotate(0); } 50% { transform: scale(1.1) rotate(18deg); } }
+@keyframes fi-cast { 0% { transform: rotate(0); } 30% { transform: rotate(34deg); } 62% { transform: rotate(-78deg); } 100% { transform: rotate(0); } }
+@media (max-width: 900px) { .r-perch { right: 6px; bottom: calc(100% - 10px); width: 52px; } .r-perch-m { width: 52px; } .r-perch .orb { width: 44px; height: 44px; } }
+@media (prefers-reduced-motion: reduce) { .r-perch, .fi-body, .fi-slosh, .fi-rise, .fi-eyes, .fi-think circle, .fi-star, .fi-cast .fi-arm { animation: none; } .fi-think circle { opacity: 0.85; } .r-spark { display: none; } }

@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import type { Draft } from "./heroDrafts";
+import { Fiole } from "./Fiole";
 
 type Shot = { key: string; champion: string; championId: string; roleLabel: string; comp: string; enemyIds: string[]; items: { id: number; name: string }[] };
 const css = (v: Record<string, string | number>) => v as React.CSSProperties;
@@ -34,15 +35,28 @@ export function AdaptDock({ draft, fr }: { draft: Draft; fr: boolean }) {
   const [n, setN] = useState(0);
   const [prev, setPrev] = useState<Shot | null>(null);
   const held = useRef(false);
+  // The helper on its bubble casts first; the build changes on the downswing of its wand.
+  const [cast, setCast] = useState(0);
   useEffect(() => {
     if (list.length < 2 || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const id = setInterval(() => { if (!held.current && !document.hidden) setN((v) => { setPrev(list[v]); return (v + 1) % list.length; }); }, 3200);
-    return () => clearInterval(id);
+    const timers: ReturnType<typeof setTimeout>[] = [];
+    const id = setInterval(() => {
+      if (held.current || document.hidden) return;
+      setCast((c) => c + 1);
+      timers.push(setTimeout(() => setN((v) => { setPrev(list[v]); return (v + 1) % list.length; }), 380), setTimeout(() => setCast(0), 1150));
+    }, 3600);
+    return () => { clearInterval(id); timers.forEach(clearTimeout); };
   }, [list]);
   const s = list[n];
   if (!s) return null;
   return (
     <div className="r-dock" onPointerEnter={() => (held.current = true)} onPointerLeave={() => (held.current = false)}>
+      <div className="r-perch" aria-hidden>
+        <div className="r-perch-m"><Fiole cast={cast > 0} /></div>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <span className="orb"><img src="/items-hd/3089.webp" alt="" width={56} height={56} /></span>
+        {cast > 0 && [0, 1, 2, 3, 4, 5].map((i) => <i key={`${cast}-${i}`} className="r-spark" style={css({ "--i": i, "--tx": `${14 - (5 - i) * 62}px` })} />)}
+      </div>
       <div className="r-who">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img key={s.championId} className="r-face" src={`/dd/champion/${s.championId}.webp`} alt="" width={56} height={56} />

@@ -278,8 +278,8 @@ export default async function Home() {
             <NavPill href="/build" className="hidden sm:block">{COMMON[lang].nav.champions}</NavPill>
             <NavPill href="/item" className="hidden sm:block">{COMMON[lang].nav.items}</NavPill>
             <NavPill href="/build" className="hidden md:block">{COMMON[lang].nav.buildVsComp}</NavPill>
-            {/* The patch page lost its pill above the title with the new first screen: it lives in the bar now. */}
-            <NavPill href="/patch" className="hidden lg:block">Patch {NOTES.patch}</NavPill>
+            {/* The patch page lost its pill above the title with the new first screen: it lives in the bar now, and steps aside when the bar's own search slides in. */}
+            <NavPill href="/patch" className="hidden lg:block group-data-[docked=true]:lg:hidden">Patch {NOTES.patch}</NavPill>
           </nav>
           <AccountLink />
           <LangSwitch />

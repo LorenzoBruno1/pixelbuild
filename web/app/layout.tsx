@@ -17,7 +17,8 @@ const DESCRIPTION = {
 export async function generateMetadata(): Promise<Metadata> {
   const lang = await getLang();
   return {
-    metadataBase: new URL("https://thebuild.gg"),
+    // In development, leave it unset so the share image is served by the local site (Safari tiles, link previews).
+    metadataBase: process.env.NODE_ENV === "production" ? new URL("https://thebuild.gg") : undefined,
     title: { default: `thebuild.gg · ${COMMON[lang].slogan}`, template: "%s · thebuild.gg" },
     description: DESCRIPTION[lang],
     openGraph: { siteName: "thebuild.gg", type: "website", images: ["/og.png"] },

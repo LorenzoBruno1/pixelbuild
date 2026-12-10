@@ -20,6 +20,22 @@ import { AccountLink } from "@/components/AccountLink";
 import { HomeHeader } from "@/components/HomeHeader";
 import { NavPill } from "@/components/NavPill";
 import { LangSwitch } from "@/components/LangSwitch";
+import { AdaptDock } from "@/components/home/AdaptDock";
+import { drafts } from "@/components/home/heroDrafts";
+import "./home-hero.css";
+
+// The first screen's field: item, x %, y %, size px, blur px, opacity. Still blurs and a slow drift on the compositor only, so it stays light.
+const FIELD: [id: number, x: number, y: number, s: number, b: number, o: number][] = [
+  [3031, 19, 30, 112, 0, 1], [3089, 81, 27, 118, 0, 1], [3153, 11, 58, 96, 0, 1], [3157, 89, 55, 104, 0, 1],
+  [6672, 4, 20, 250, 16, 0.8], [3065, 97, 74, 280, 18, 0.8], [3742, 97, 17, 170, 9, 0.85], [6653, 3, 84, 180, 10, 0.8],
+  [3135, 33, 17, 54, 3, 0.55], [3036, 67, 16, 48, 4, 0.5], [3072, 26, 47, 40, 4, 0.45], [3083, 76, 44, 44, 4, 0.5],
+  [3085, 58, 13, 58, 2.5, 0.6], [3091, 42, 12, 36, 4, 0.42], [3110, 28, 70, 50, 3, 0.5], [3074, 73, 68, 46, 3.5, 0.5],
+];
+// Below it: a few tiny, very blurred ones in the margins of the sections (same columns), so the field fades out instead of stopping.
+const MOTES: [id: number, x: number, y: number, s: number, b: number, o: number][] = [
+  [3089, 3, 4, 34, 5, 0.4], [3031, 95, 9, 28, 6, 0.35], [3157, 1.5, 22, 22, 5, 0.3], [6672, 97, 30, 36, 7, 0.35], [3153, 48, 37.5, 24, 6, 0.3],
+  [3065, 2.5, 47, 30, 6, 0.35], [3742, 96, 55, 24, 5, 0.3], [3135, 50, 64.5, 26, 6, 0.3], [3036, 2, 74, 34, 7, 0.35], [3072, 97, 82, 26, 5, 0.3], [3083, 4, 93, 22, 5, 0.3], [3085, 94, 96, 30, 6, 0.3],
+];
 
 const T = dict(
   {
@@ -220,47 +236,6 @@ function PatchItems({ t, lang }: { t: Txt; lang: Lang }) {
   );
 }
 
-/** The wares: a few items floating in the empty space around each shopkeeper, in % of the figure. */
-type Bubble = { id: number; x: number; y: number; s: number; d: number };
-// Kept inside each figure's own box, in its empty corners: never over the header, the title (which is wider than the search bar) or another bubble.
-const LEFT: Bubble[] = [{ id: 3157, x: 2, y: 37, s: 46, d: 0 }, { id: 6672, x: 31, y: -3, s: 38, d: 3.4 }, { id: 3089, x: 87, y: 8, s: 40, d: 2.2 }, { id: 3153, x: 99, y: 33, s: 32, d: 1.1 }];
-const RIGHT: Bubble[] = [{ id: 3031, x: 30, y: -34, s: 40, d: 0.8 }, { id: 3075, x: 74, y: -46, s: 38, d: 2.8 }, { id: 3065, x: 4, y: -2, s: 34, d: 1.6 }, { id: 3071, x: 98, y: -8, s: 32, d: 0.3 }];
-
-/**
- * The two Summoner's Rift shopkeepers either side of the search bar like two stalls around a counter: feet level with the
- * bar's bottom edge, 28px from it, both at the same height (--fig-h, set on the hero and capped so the wide yak always
- * fits on screen), so neither looks smaller: the yordle and her yak on the left (pre-flipped to
- * face the search), the merchant on the right (as supplied, not flipped). Wide screens only. A click opens the items.
- */
-function Shopkeepers({ label, lang }: { label: string; lang: Lang }) {
-  const figure = (src: string, w: number, h: number, wares: Bubble[], side: "left" | "right", k = 1, lift = 0) => (
-    // Position and size inline (not classes): they hold even when Safari keeps an older stylesheet.
-    <div style={{ position: "absolute", bottom: `calc(${lift - 48}px - var(--gap, 0px) / 2)`, height: `calc(var(--fig-h) * ${k})`, width: `calc(var(--fig-h) * ${(k * w / h).toFixed(3)})`, [side === "left" ? "right" : "left"]: side === "left" ? "calc(100% + 28px)" : "calc(100% + 36px)" }}>
-      {/* Ground shadow: both figures stand on the same floor. */}
-      <span className="absolute -bottom-2 left-1/2 h-6 w-[70%] -translate-x-1/2 rounded-[50%] bg-black/60 blur-md" />
-      <Link href="/item" tabIndex={-1} title={label} className="pointer-events-auto relative block transition-transform duration-200 ease-(--ease-out) hover:-translate-y-1 active:translate-y-0" style={{ width: "100%", height: "100%" }}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={src} alt="" width={w} height={h} className="drop-shadow-[0_18px_24px_rgb(0_0_0/0.5)]" style={{ width: "100%", height: "100%", objectFit: "contain", objectPosition: "bottom" }} />
-      </Link>
-      {wares.map((b) => (
-        <Link key={b.id} href={`/item/${b.id}`} tabIndex={-1} title={itemText(b.id, lang)?.name}
-          className="bubble orb pointer-events-auto absolute"
-          style={{ left: `${b.x}%`, top: `${b.y}%`, width: b.s + 4, height: b.s + 4, marginLeft: -(b.s + 4) / 2, animationDelay: `-${b.d}s` }}>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`/items-hd/${b.id}.webp`} alt="" width={b.s} height={b.s} />
-        </Link>
-      ))}
-    </div>
-  );
-  return (
-    <div aria-hidden className="pointer-events-none hidden lg:block" style={{ position: "absolute", inset: 0, zIndex: -10 }}>
-      {figure("/shop/yak.webp", 1315, 1192, LEFT, "left", 1, 14)}
-      {/* The red side's otter in his balloon boat, cut out of the game: wide and low, so a shorter box. */}
-      {figure("/shop/boat.webp", 747, 430, RIGHT, "right", 0.6)}
-    </div>
-  );
-}
-
 // A real recommendation on a fixed comp: shows what the live game page does, with our data, instead of describing it.
 // Kayn jungle into three tanks: the comp triggers a rushed item, which is the point of the product.
 const EX = { me: "Kayn", role: "JUNGLE", lane: "Sejuani", allies: ["Darius", "Kayn", "Syndra", "Kaisa", "Thresh"], enemies: ["Ornn", "Sejuani", "Ahri", "Jinx", "Leona"] } as const;
@@ -283,7 +258,7 @@ export default async function Home() {
   const f = fmt(lang);
   const roles = COMMON[lang].roles;
   const { rows, picks, patch, games } = tierlist;
-  const ex = await example(lang);
+  const [ex, draft] = await Promise.all([example(lang), drafts()]);
 
   // All roles in one ranking (score order), names and numbers ready for the client table.
   const ranked = [...rows].sort((a, b) => TIERS.indexOf(a.tier) - TIERS.indexOf(b.tier) || b.score - a.score);
@@ -294,7 +269,7 @@ export default async function Home() {
   const tierFmt = { wr: tierRows.map((r) => f.pct(r.wr)), pr: tierRows.map((r) => f.pct(r.pr)), g: tierRows.map((r) => f.n(r.g)) };
 
   return (
-    <main>
+    <main className="home-main">
       <HomeHeader>
         <div className="flex shrink-0 items-center gap-1 sm:gap-3">
           <nav className="flex items-center gap-1 font-cond text-sm font-bold uppercase tracking-[0.08em]">
@@ -307,52 +282,35 @@ export default async function Home() {
           <LangSwitch />
         </div>
       </HomeHeader>
-      {/* ───────── Hero: the search, framed by the two shopkeepers ───────── */}
-      {/* --fig-h inline, not as a class: the figures keep their size even if the browser holds an older stylesheet. */}
-      <div className="first-screen">
-      <section className="relative isolate z-20 flex flex-col"
-        style={{
-          "--fig-h": "min(clamp(240px, 22vw, 340px), calc((50vw - 17rem - 28px - 32px) / 1.103), max(244px, calc(100svh - 506px)))",
-          // How much taller the shopkeepers are than the text block. Half goes above the text, half
-          // below, so the title, hint and search bar stay together, centred against the shopkeepers.
-          // The figures stand 40px lower than the search bar, beside the recent-searches row (whose height is always reserved).
-          "--gap": "max(0px, calc(var(--fig-h) - 40px - var(--above, 204px) - 1rem))",
-        } as React.CSSProperties}>
-        <div aria-hidden className="absolute inset-0 -z-20 bg-[radial-gradient(60%_70%_at_50%_0%,rgb(255_255_255/0.035),transparent_70%)]" />
-
-
-        <div className="relative z-10 mx-auto flex w-full max-w-3xl flex-1 flex-col items-center justify-center px-4 pt-0 sm:px-8" style={{ paddingTop: "calc(var(--gap, 0px) / 2)", paddingBottom: "calc(1rem + var(--gap, 0px) / 2)" }}>
-          <p className="rise flex items-stretch overflow-hidden rounded-full bg-white/[0.04] font-cond font-bold uppercase ring-1 ring-white/12">
-            {/* The patch number opens the page that details the patch. */}
-            <Link href="/patch" className="flex items-center gap-1.5 bg-white/[0.06] tracking-[0.12em] text-ink transition-colors hover:bg-white/[0.12] hover:text-accent-hi" style={{ padding: "3px 11px", fontSize: 11 }}>
-              {t.patchLabel} {officialPatch(patch)} <span aria-hidden className="text-mute">›</span>
-            </Link>
-            <span className="flex items-center" style={{ gap: 7, padding: "3px 12px" }}>
-              <span className="leading-none tracking-[0.02em] text-ink" style={{ fontSize: 13 }}>{f.n(games)}</span>
-              <span className="leading-none tracking-[0.14em] text-mute" style={{ fontSize: 10, paddingTop: 1 }}>{t.gamesLabel}</span>
+      {/* ───────── First screen: the name and the search in a field of floating items; at the foot, a champion's build re-forming for each enemy team ───────── */}
+      <section className="q-stage r-stage home-stage">
+        <div className="r-field" aria-hidden>
+          {FIELD.map(([id, x, y, s, b, o], i) => (
+            <span key={id} className="r-spot" style={{ left: `${x}%`, top: `${y}%`, "--s": `${s}px`, "--o": o, "--i": i, "--d": `${7 + (i % 5) * 1.3}s`, "--dx": `${(i % 2 ? 1 : -1) * (8 + s / 12)}px`, "--dy": `${(i % 3 ? -1 : 1) * (10 + s / 14)}px` } as React.CSSProperties}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <span className="r-orb orb" style={b ? { filter: `blur(${b}px)` } : undefined}><img src={`/items-hd/${id}.webp`} alt="" width={256} height={256} /></span>
             </span>
-          </p>
-          {/* The wordmark, large, like the logo; the slogan sits just under it on one line. Sizes inline (stale stylesheets). */}
-          <h1 className="hero-title rise text-center font-display" style={{ "--i": 1, marginTop: 28 } as React.CSSProperties}>
-            <span className="block font-bold" style={{ fontSize: "clamp(3rem, 5.6vw, 4.6rem)", lineHeight: 1, letterSpacing: "-0.035em" }}>
-              <span style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", gap: "0.22em" }}>
-                <span aria-hidden style={{ display: "block", width: "1.06em", height: "1.06em", marginBlock: "-0.06em", flex: "none" }}><Mark className="size-full" /></span>
-                <span>the<span className="grad-text">build</span></span>
-              </span>
-            </span>
-            <span className="block font-medium text-ink/85" style={{ fontSize: "clamp(0.95rem, 1.35vw, 1.15rem)", lineHeight: 1.3, marginTop: 22 }}>{t.title}</span>
-          </h1>
-          <div className="hero-search rise relative isolate w-full" style={{ "--i": 2, maxWidth: "31rem", marginTop: 28 } as React.CSSProperties}>
-            <div style={{ position: "relative", isolation: "isolate" }}>
-              <Shopkeepers label={t.shop} lang={lang} />
-              <SearchForm variant="hero" />
-            </div>
-            {/* The hint sits under the search bar; the slot keeps a fixed height so the figures' feet never reach the section below. */}
-            <p className="text-center text-xs text-mute" style={{ minHeight: 40, paddingTop: 12 }}>{t.hint}</p>
-          </div>
+          ))}
         </div>
+        <div className="q-center">
+          <h1 className="q-word rise" style={{ "--i": 0 } as React.CSSProperties}><span aria-hidden className="q-mark"><Mark className="size-full" /></span><span>the<span className="grad-text">build</span></span></h1>
+          <p className="q-slogan rise" style={{ "--i": 1 } as React.CSSProperties}>{lang === "fr" ? "Le build parfait pour chaque situation" : "The perfect build for every situation"}</p>
+          {/* .hero-search: the top bar watches it to know when to show its own compact search. */}
+          <div className="hero-search rise relative isolate w-full text-left" style={{ "--i": 2, maxWidth: "31rem", marginTop: "clamp(24px, 4.6svh, 44px)" } as React.CSSProperties}><SearchForm variant="hero" /></div>
+        </div>
+        <AdaptDock draft={draft} fr={lang === "fr"} />
+        <a href="#infos" className="home-more">{lang === "fr" ? "Tier list, patch et contres" : "Tier list, patch and counters"}
+          <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M8 3v10M4 9l4 4 4-4" /></svg>
+        </a>
       </section>
+      <div aria-hidden className="home-motes">
+        {MOTES.map(([id, x, y, s, b, o], i) => (
+          // eslint-disable-next-line @next/next/no-img-element
+          <span key={i} style={{ left: `${x}%`, top: `${y}%`, "--s": `${s}px`, "--b": `${b}px`, "--o": o, "--i": i, "--d": `${9 + (i % 4) * 2}s`, "--dx": `${i % 2 ? 10 : -10}px`, "--dy": `${i % 3 ? -14 : 14}px` } as React.CSSProperties}><img src={`/items-hd/${id}.webp`} alt="" width={64} height={64} loading="lazy" /></span>
+        ))}
+      </div>
 
+      <div id="infos" className="first-screen">
       {/* ───────── Tier list + what the patch changed, on the first screen ───────── */}
       <section className="trio-wrap mx-auto w-full max-w-[1240px] px-3 sm:px-6" style={{ position: "relative", isolation: "isolate" }}>
         <div aria-hidden className="glass-backdrop" style={{ position: "absolute", left: -120, right: -120, top: -60, bottom: -120, zIndex: -1, pointerEvents: "none" }} />

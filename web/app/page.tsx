@@ -29,8 +29,8 @@ const FIELD: [id: number, x: number, y: number, s: number, b: number, o: number]
   // The source icons are only 64px: the sharp ones stay small enough to look crisp, and nothing mid-distance is blurred any more.
   [3031, 20, 30, 76, 0, 1], [3089, 80, 27, 80, 0, 1], [3153, 12, 58, 68, 0, 1], [3157, 88, 55, 72, 0, 1],
   [6672, 4, 20, 250, 16, 0.8], [3065, 97, 74, 280, 18, 0.8], [3742, 97, 17, 170, 9, 0.85], [6653, 3, 84, 180, 10, 0.8],
-  [3135, 33, 17, 44, 0, 0.6], [3036, 67, 16, 40, 0, 0.55], [3072, 26, 47, 32, 0, 0.45], [3083, 76, 44, 36, 0, 0.5],
-  [3085, 58, 13, 46, 0, 0.65], [3091, 42, 12, 30, 0, 0.42], [3110, 28, 70, 40, 0, 0.55], [3074, 73, 68, 38, 0, 0.5],
+  [3135, 29, 22, 58, 0, 0.7], [3036, 71, 25, 34, 0, 0.5], [3072, 26, 47, 32, 0, 0.45], [3083, 76, 44, 36, 0, 0.5],
+  [3085, 61, 11, 50, 0, 0.65], [3091, 44, 15, 24, 0, 0.45], [3110, 28, 70, 40, 0, 0.55], [3074, 73, 68, 38, 0, 0.5],
 ];
 // Below it: a few tiny, very blurred ones in the margins of the sections (same columns), so the field fades out instead of stopping.
 const MOTES: [id: number, x: number, y: number, s: number, b: number, o: number][] = [

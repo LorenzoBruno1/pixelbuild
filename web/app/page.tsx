@@ -28,14 +28,15 @@ import "./home-hero.css";
 const FIELD: [id: number, x: number, y: number, s: number, b: number, o: number][] = [
   // The source icons are only 64px: the sharp ones stay small enough to look crisp, and nothing mid-distance is blurred any more.
   [3031, 20, 30, 76, 0, 1], [3089, 80, 27, 80, 0, 1], [3153, 12, 58, 68, 0, 1], [3157, 88, 55, 72, 0, 1],
-  [6672, 4, 20, 250, 16, 0.8], [3065, 97, 74, 280, 18, 0.8], [3742, 97, 17, 170, 9, 0.85], [6653, 3, 84, 180, 10, 0.8],
+  [6672, 4, 20, 250, 16, 0.8], [3071, 97, 74, 280, 18, 0.8], [3742, 97, 17, 170, 9, 0.85], [3078, 3, 84, 180, 10, 0.8],
   [3135, 34, 15, 48, 0, 0.7], [3036, 67, 19, 36, 0, 0.55], [3072, 26, 47, 32, 0, 0.45], [3083, 76, 44, 36, 0, 0.5],
   [3085, 57, 12, 42, 0, 0.65], [3091, 44, 10, 26, 0, 0.45], [3110, 28, 70, 40, 0, 0.55], [3074, 73, 68, 38, 0, 0.5],
 ];
 // Below it: a few tiny, very blurred ones in the margins of the sections (same columns), so the field fades out instead of stopping.
 const MOTES: [id: number, x: number, y: number, s: number, b: number, o: number][] = [
-  [3089, 3, 4, 34, 5, 0.4], [3031, 95, 9, 28, 6, 0.35], [3157, 1.5, 22, 22, 5, 0.3], [6672, 97, 30, 36, 7, 0.35], [3153, 48, 37.5, 24, 6, 0.3],
-  [3065, 2.5, 47, 30, 6, 0.35], [3742, 96, 55, 24, 5, 0.3], [3135, 50, 64.5, 26, 6, 0.3], [3036, 2, 74, 34, 7, 0.35], [3072, 97, 82, 26, 5, 0.3], [3083, 4, 93, 22, 5, 0.3], [3085, 94, 96, 30, 6, 0.3],
+  // No item appears twice on the page: these differ from the field above and from the helper's bubble.
+  [3046, 3, 4, 34, 5, 0.4], [3102, 95, 9, 28, 6, 0.35], [3115, 1.5, 22, 22, 5, 0.3], [3124, 97, 30, 36, 7, 0.35], [3156, 48, 37.5, 24, 6, 0.3],
+  [3004, 2.5, 47, 30, 6, 0.35], [3033, 96, 55, 24, 5, 0.3], [3068, 50, 64.5, 26, 6, 0.3], [3100, 2, 74, 34, 7, 0.35], [3107, 97, 82, 26, 5, 0.3], [3139, 4, 93, 22, 5, 0.3], [3142, 94, 96, 30, 6, 0.3],
 ];
 
 const T = dict(
@@ -261,6 +262,10 @@ export default async function Home() {
   const { rows, picks, patch, games } = tierlist;
   const [ex, draft] = await Promise.all([example(lang), drafts()]);
 
+  // An item shown in the dock's builds never floats in the field as well.
+  const built = new Set(draft.champions.flatMap((c) => c.scenes.flatMap((sc) => sc.items.map((it) => it.id))));
+  const field = FIELD.filter(([id]) => !built.has(id)), motes = MOTES.filter(([id]) => !built.has(id));
+
   // All roles in one ranking (score order), names and numbers ready for the client table.
   const ranked = [...rows].sort((a, b) => TIERS.indexOf(a.tier) - TIERS.indexOf(b.tier) || b.score - a.score);
   const tierRows: HomeTierRow[] = ranked.flatMap((r) => {
@@ -288,7 +293,7 @@ export default async function Home() {
       {/* ───────── First screen: the name and the search in a field of floating items; at the foot, a champion's build re-forming for each enemy team ───────── */}
       <section className="q-stage r-stage home-stage">
         <div className="r-field">
-          {FIELD.map(([id, x, y, s, b, o], i) => (
+          {field.map(([id, x, y, s, b, o], i) => (
             <Link key={id} href={`/item/${id}`} tabIndex={-1} title={itemText(id, lang)?.name} aria-label={itemText(id, lang)?.name} className="r-spot" style={{ left: `${x}%`, top: `${y}%`, "--s": `${s}px`, "--o": o, "--i": i, "--d": `${7 + (i % 5) * 1.3}s`, "--dx": `${(i % 2 ? 1 : -1) * (8 + s / 12)}px`, "--dy": `${(i % 3 ? -1 : 1) * (10 + s / 14)}px` } as React.CSSProperties}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <span className="r-orb orb" style={b ? { filter: `blur(${b}px)` } : undefined}><img src={`/items-hd/${id}.webp`} alt="" width={256} height={256} /></span>
@@ -307,7 +312,7 @@ export default async function Home() {
         </a>
       </section>
       <div aria-hidden className="home-motes">
-        {MOTES.map(([id, x, y, s, b, o], i) => (
+        {motes.map(([id, x, y, s, b, o], i) => (
           // eslint-disable-next-line @next/next/no-img-element
           <Link key={i} href={`/item/${id}`} tabIndex={-1} title={itemText(id, lang)?.name} style={{ left: `${x}%`, top: `${y}%`, "--s": `${s}px`, "--b": `${b}px`, "--o": o, "--i": i, "--d": `${9 + (i % 4) * 2}s`, "--dx": `${i % 2 ? 10 : -10}px`, "--dy": `${i % 3 ? -14 : 14}px` } as React.CSSProperties}><img src={`/items-hd/${id}.webp`} alt="" width={64} height={64} loading="lazy" /></Link>
         ))}

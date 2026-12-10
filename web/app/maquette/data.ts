@@ -54,20 +54,3 @@ export async function homeData() {
   };
 }
 export type HomeData = Awaited<ReturnType<typeof homeData>>;
-
-/** A treemap by repeated halving: each split cuts the longer side in proportion to the two groups' weight. Positions in %. */
-export function treemap<T>(items: T[], weight: (t: T) => number, w = 100, h = 100, ratio = 1) {
-  const out: { item: T; x: number; y: number; w: number; h: number }[] = [];
-  const cut = (list: T[], x: number, y: number, bw: number, bh: number) => {
-    if (list.length === 1) { out.push({ item: list[0], x, y, w: bw, h: bh }); return; }
-    const total = list.reduce((s, t) => s + weight(t), 0);
-    let acc = 0, i = 0;
-    while (i < list.length - 1 && acc + weight(list[i]) <= total / 2) acc += weight(list[i++]);
-    if (i === 0) acc = weight(list[i++]);
-    const share = acc / total, a = list.slice(0, i), b = list.slice(i);
-    if (bw * ratio >= bh) { cut(a, x, y, bw * share, bh); cut(b, x + bw * share, y, bw * (1 - share), bh); }
-    else { cut(a, x, y, bw, bh * share); cut(b, x, y + bh * share, bw, bh * (1 - share)); }
-  };
-  cut([...items].sort((p, q) => weight(q) - weight(p)), 0, 0, w, h);
-  return out;
-}

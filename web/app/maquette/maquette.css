@@ -782,3 +782,28 @@
   .r-spot { --k: 0.55; width: calc(var(--s) * 0.55); height: calc(var(--s) * 0.55); }
 }
 @media (prefers-reduced-motion: reduce) { .r-spot, .r-orb, .r-in, .r-in::before, .r-out, .r-foes img, .r-face, .r-who p, .r-dock { animation: none; } .r-out { display: none; } }
+
+/* ── Mascot directions ── */
+.ms-page { max-width: 1240px; margin: 0 auto; padding: 48px 24px 120px; font-family: var(--font-display); }
+.ms-page h1 { margin: 0 0 28px; font-size: 28px; font-weight: 700; letter-spacing: -0.02em; }
+.ms-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; }
+.ms-card { padding: 22px; border-radius: 24px; background: linear-gradient(180deg, rgb(255 255 255 / 0.06), rgb(255 255 255 / 0.02)); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.08); }
+.ms-big { display: grid; place-items: center; aspect-ratio: 1; border-radius: 18px; background: radial-gradient(closest-side, rgb(93 179 95 / 0.22), transparent); }
+.ms-big .ms { width: 82%; }
+.ms-small { display: flex; align-items: center; gap: 14px; margin-top: 12px; } .ms-small .ms:first-child { width: 56px; } .ms-small .ms:last-child { width: 32px; }
+.ms-card h2 { margin: 16px 0 6px; font-size: 18px; font-weight: 700; } .ms-card p { margin: 0; font-size: 14px; line-height: 1.5; color: rgb(242 245 241 / 0.72); }
+.ms { display: block; overflow: visible; }
+.ms-bob { animation: ms-bob 3.2s var(--ease-in-out) infinite; transform-origin: 100px 180px; }
+.ms-eye { animation: ms-blink 4.6s infinite; }
+.ms-look { animation: ms-look 6s var(--ease-in-out) infinite; }
+.ms-hop { animation: ms-hop 1.8s var(--ease-in-out) infinite; }
+.ms-hat { animation: ms-hat 3.2s var(--ease-in-out) infinite; transform-origin: 100px 96px; }
+.ms-leaf { animation: ms-hat 2.6s var(--ease-in-out) infinite; transform-origin: 100px 66px; }
+.ms-glow { animation: ms-glow 2.4s var(--ease-in-out) infinite alternate; }
+@keyframes ms-bob { 0%, 100% { transform: translateY(0) scale(1, 1); } 50% { transform: translateY(-5px) scale(0.99, 1.02); } }
+@keyframes ms-blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0.1); } }
+@keyframes ms-look { 0%, 40%, 100% { transform: translateX(0); } 50%, 65% { transform: translateX(7px); } 75%, 90% { transform: translateX(-7px); } }
+@keyframes ms-hop { 0%, 60%, 100% { transform: translateY(0); } 30% { transform: translateY(-14px); } }
+@keyframes ms-hat { 0%, 100% { transform: rotate(-2.5deg); } 50% { transform: rotate(2.5deg); } }
+@keyframes ms-glow { from { filter: drop-shadow(0 0 3px rgb(240 196 90 / 0.5)); } to { filter: drop-shadow(0 0 12px rgb(240 196 90 / 0.95)); } }
+@media (prefers-reduced-motion: reduce) { .ms * { animation: none !important; } }

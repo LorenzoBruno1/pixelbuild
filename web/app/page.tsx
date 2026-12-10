@@ -31,6 +31,12 @@ const FIELD: [id: number, x: number, y: number, s: number, b: number, o: number]
   [3135, 33, 17, 54, 3, 0.55], [3036, 67, 16, 48, 4, 0.5], [3072, 26, 47, 40, 4, 0.45], [3083, 76, 44, 44, 4, 0.5],
   [3085, 58, 13, 58, 2.5, 0.6], [3091, 42, 12, 36, 4, 0.42], [3110, 28, 70, 50, 3, 0.5], [3074, 73, 68, 46, 3.5, 0.5],
 ];
+// Small empty glass bubbles (x %, y %, size px): clustered beside the sharp items like foam, a few adrift, so the items sit in something instead of floating alone.
+const BUBBLES: [x: number, y: number, s: number][] = [
+  [24.6, 23, 16], [26.2, 28.5, 8], [14.6, 37.5, 11], [22.5, 38, 6], [75.2, 21.5, 14], [86.2, 34.5, 10], [76.6, 33, 6], [84.5, 18.5, 7],
+  [15.8, 52.5, 11], [7.6, 65.5, 8], [16.4, 63, 5], [84.3, 49.5, 13], [92.6, 62.5, 8], [83.6, 60.5, 5],
+  [38, 22, 8], [62, 20.5, 10], [31, 61, 7], [70, 59, 9], [47.5, 13.5, 6], [22, 78, 10], [78, 79, 8], [35, 72, 5], [65, 73, 6],
+];
 // Below it: a few tiny, very blurred ones in the margins of the sections (same columns), so the field fades out instead of stopping.
 const MOTES: [id: number, x: number, y: number, s: number, b: number, o: number][] = [
   [3089, 3, 4, 34, 5, 0.4], [3031, 95, 9, 28, 6, 0.35], [3157, 1.5, 22, 22, 5, 0.3], [6672, 97, 30, 36, 7, 0.35], [3153, 48, 37.5, 24, 6, 0.3],
@@ -291,6 +297,9 @@ export default async function Home() {
               <span className="r-orb orb" style={b ? { filter: `blur(${b}px)` } : undefined}><img src={`/items-hd/${id}.webp`} alt="" width={256} height={256} /></span>
             </span>
           ))}
+          {BUBBLES.map(([x, y, sz], i) => (
+            <span key={`b${i}`} className="r-spot" style={{ left: `${x}%`, top: `${y}%`, "--s": `${Math.round(sz * 1.9)}px`, "--o": 1, "--i": i + 3, "--d": `${5 + (i % 4) * 1.4}s`, "--dx": `${i % 2 ? 5 : -5}px`, "--dy": `${i % 3 ? -9 : 9}px` } as React.CSSProperties}><span className="r-bub" /></span>
+          ))}
         </div>
         <div className="q-center">
           <h1 className="q-word rise" style={{ "--i": 0 } as React.CSSProperties}><span aria-hidden className="q-mark"><Mark className="size-full" /></span><span>the<span className="grad-text">build</span></span></h1>
@@ -307,6 +316,9 @@ export default async function Home() {
         {MOTES.map(([id, x, y, s, b, o], i) => (
           // eslint-disable-next-line @next/next/no-img-element
           <span key={i} style={{ left: `${x}%`, top: `${y}%`, "--s": `${s}px`, "--b": `${b}px`, "--o": o, "--i": i, "--d": `${9 + (i % 4) * 2}s`, "--dx": `${i % 2 ? 10 : -10}px`, "--dy": `${i % 3 ? -14 : 14}px` } as React.CSSProperties}><img src={`/items-hd/${id}.webp`} alt="" width={64} height={64} loading="lazy" /></span>
+        ))}
+        {MOTES.map(([, x, y, s], i) => (
+          <span key={`b${i}`} className="home-bub" style={{ left: `calc(${x}% + ${i % 2 ? 26 : -18}px)`, top: `calc(${y}% + ${i % 3 ? 30 : -22}px)`, "--s": `${Math.round(s / 2)}px`, "--b": "0px", "--o": 0.7, "--i": i + 2, "--d": `${7 + (i % 3) * 2}s`, "--dx": `${i % 2 ? -6 : 6}px`, "--dy": "-10px" } as React.CSSProperties}><span className="r-bub" /></span>
         ))}
       </div>
 

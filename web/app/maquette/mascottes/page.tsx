@@ -117,6 +117,14 @@ const NEW = [
   { n: "Mousse contente", d: "Une expression : yeux fermés, bouche ouverte, petits bras en l'air, elle sautille. Pour un build trouvé ou une victoire.", C: () => <Fluff mood="joy" /> },
 ];
 
+// Generated illustrations (previews, 200px): concept art to pick a direction, to be redrawn or regenerated in full size once chosen.
+const GEN = [
+  { n: "Fiole", f: "fiole", d: "Une petite potion vivante : fiole ronde, liquide vert qui luit, bouchon de liège en guise de chapeau." },
+  { n: "Le marchand", f: "marchand", d: "Un ourson de mousse en peluche, chapeau de sorcier à sa taille, et un sac à dos énorme plein de babioles à vendre." },
+  { n: "Coffre", f: "coffre", d: "Un bébé coffre au trésor : son couvercle fait la bouche, un objet doré posé dessus." },
+  { n: "Champi", f: "champi", d: "Un petit esprit de mousse coiffé d'un chapeau de champignon, qui porte une lanterne." },
+];
+
 const LIST = [
   { n: "1 · Mousse", d: "La piste doudou, dans l'esprit des dots : une peluche bosselée vert-jaune, deux perles pour les yeux, pas de bouche, et l'étiquette cousue de la marque.", C: Mousse },
   { n: "2 · Le sorcier", d: "Le marchand, presque tout en chapeau : feutrine vert émeraude, coutures apparentes, rapiéçage doré, yeux mi-clos, une potion à vendre.", C: Sorcier },
@@ -129,6 +137,17 @@ export default function Mascottes() {
     <main className="ms-page">
       <Defs />
       <h1>Pistes de mascotte</h1>
+      <h3>Illustrations générées : quatre idées</h3>
+      <div className="ms-grid">
+        {GEN.map(({ n, d, f }) => (
+          <section key={n} className="ms-card">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img className="ms-gen" src={`/mascots/${f}.png`} alt={n} width={200} height={200} />
+            <h2>{n}</h2>
+            <p>{d}</p>
+          </section>
+        ))}
+      </div>
       <h3>Assise sur une bulle d'objet</h3>
       <div className="ms-perch-row">
         {NEW.map(({ n, C }, i) => (

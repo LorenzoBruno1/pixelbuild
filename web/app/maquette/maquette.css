@@ -818,3 +818,18 @@
 @keyframes ms-stack { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
 @keyframes ms-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
 @keyframes ms-lid { 0%, 90%, 100% { transform: scaleY(0); } 94% { transform: scaleY(2); } }
+.ms-page h3 { margin: 34px 0 14px; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: rgb(242 245 241 / 0.6); }
+.ms-wag { animation: ms-wag 1.6s var(--ease-in-out) infinite; }
+.ms-ear { animation: ms-ear 4.2s infinite; }
+.ms-gill { animation: ms-hat 2.4s var(--ease-in-out) infinite; }
+@keyframes ms-wag { 0%, 100% { transform: rotate(-5deg); } 50% { transform: rotate(7deg); } }
+@keyframes ms-ear { 0%, 86%, 100% { transform: rotate(0); } 90% { transform: rotate(-7deg); } 94% { transform: rotate(4deg); } }
+.ms-perch-row { display: flex; flex-wrap: wrap; gap: 56px; padding: 8px 12px 0; }
+.ms-perch { position: relative; width: 84px; padding-top: 50px; animation: ms-float 4s var(--ease-in-out) infinite; }
+.ms-perch:nth-child(2n) { animation-delay: -1.6s; }
+.ms-perch .orb { position: relative; display: block; width: 84px; height: 84px; }
+.ms-perch .orb img { width: 100%; height: 100%; }
+.ms-sit { position: absolute; left: 50%; top: 0; z-index: 2; width: 62px; margin-left: -31px; }
+.ms-sit .ms > ellipse:first-child { opacity: 0.55; }
+.ms-jump { animation: ms-jump 1.5s var(--ease-in-out) infinite; transform-origin: 100px 180px; }
+@keyframes ms-jump { 0%, 100% { transform: translateY(0) scale(1.04, 0.95); } 45% { transform: translateY(-14px) scale(0.98, 1.03); } }

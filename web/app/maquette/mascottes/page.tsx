@@ -67,25 +67,6 @@ function Sorcier() {
   );
 }
 
-/** 3. Brique: not soft at all. Three building blocks stacked askew, hard outline, flat mint, square screen eyes. The "build" taken literally. */
-function Brique() {
-  const o = { stroke: "#0b120e", strokeWidth: 5, strokeLinejoin: "round" as const };
-  return (
-    <svg viewBox="0 0 200 200" className="ms">
-      <ellipse cx="100" cy="184" rx="56" ry="6" fill="#000" opacity="0.35" />
-      <rect x="64" y="166" width="20" height="16" rx="4" fill="#1d7a5c" {...o} /><rect x="116" y="166" width="20" height="16" rx="4" fill="#1d7a5c" {...o} />
-      <g className="ms-stack3"><rect x="46" y="128" width="108" height="42" rx="9" fill="#2aa57c" {...o} /><path d="M58 138h30" stroke="#8ff0cb" strokeWidth="5" strokeLinecap="round" /></g>
-      <g className="ms-stack2"><rect x="62" y="90" width="100" height="42" rx="9" fill="#4fcf9f" {...o} /><circle cx="140" cy="111" r="7" fill="#f2c64d" stroke="#0b120e" strokeWidth="4" /></g>
-      <g className="ms-stack1">
-        <path d="M100 50V30" stroke="#0b120e" strokeWidth="5" strokeLinecap="round" /><circle cx="100" cy="26" r="8" fill="#f2c64d" stroke="#0b120e" strokeWidth="4" />
-        <rect x="40" y="48" width="104" height="46" rx="9" fill="#8ff0cb" {...o} />
-        <rect x="56" y="60" width="72" height="24" rx="5" fill="#0b120e" />
-        <g className="ms-eye" style={{ transformOrigin: "92px 72px" }}><rect x="68" y="66" width="12" height="12" fill="#8ff0cb" /><rect x="104" y="66" width="12" height="12" fill="#8ff0cb" /></g>
-      </g>
-    </svg>
-  );
-}
-
 /** 4. Lueur: a will-o'-the-wisp. Translucent, glowing teal, one big eye, no body to speak of. The strangest and the most "magic shop". */
 function Lueur() {
   return (
@@ -104,11 +85,42 @@ function Lueur() {
   );
 }
 
+/* ── Third round: one character, a tiny ball of fluff in Mousse's line. Round, bead eyes set low and wide, almost nothing else. ── */
+function Fluff({ mood = "calm", hat = false, tag = false }: { mood?: "calm" | "joy"; hat?: boolean; tag?: boolean }) {
+  return (
+    <svg viewBox="0 0 200 200" className="ms">
+      <ellipse cx="100" cy="180" rx="50" ry="6" fill="#000" opacity="0.35" />
+      <g className={mood === "joy" ? "ms-jump" : "ms-squash"}>
+        <ellipse cx="82" cy="172" rx="13" ry="8" fill="#7fa51f" /><ellipse cx="118" cy="172" rx="13" ry="8" fill="#7fa51f" />
+        <g filter="url(#plush)" fill="url(#mo)">
+          {mood === "joy" && <><ellipse cx="38" cy="96" rx="13" ry="9" transform="rotate(-35 38 96)" /><ellipse cx="162" cy="96" rx="13" ry="9" transform="rotate(35 162 96)" /></>}
+          {!hat && <path d="M84 62 Q88 38 100 52 Q108 34 116 60Z" />}
+          <circle cx="100" cy="114" r="60" />
+        </g>
+        {mood === "joy"
+          ? <><path d="M68 124 Q76 114 84 124M116 124 Q124 114 132 124" fill="none" stroke="#141a10" strokeWidth="4" strokeLinecap="round" /><path d="M92 134 Q100 146 108 134Z" fill="#141a10" /></>
+          : <><g className="ms-eye" style={{ transformOrigin: "100px 124px" }}><circle cx="76" cy="124" r="5.500" fill="#141a10" /><circle cx="124" cy="124" r="5.500" fill="#141a10" /><circle cx="77.800" cy="122" r="1.700" fill="#fff" /><circle cx="125.800" cy="122" r="1.700" fill="#fff" /></g>
+            <path d="M95 133 Q100 137 105 133" fill="none" stroke="#141a10" strokeWidth="2.600" strokeLinecap="round" /></>}
+        {tag && <g transform="rotate(14 160 150)"><rect x="150" y="142" width="24" height="15" rx="2" fill="#f4f6ee" /><path d="M156 146h7M159.500 146v7M165 146h3.500a2 2 0 0 1 0 3.500H165zM165 149.500h4a2 2 0 0 1 0 3.500H165z" stroke="#2f8a4f" strokeWidth="1.600" fill="none" /></g>}
+        {hat && <g className="ms-hat" style={{ transformOrigin: "100px 70px" }} transform="rotate(-8 100 70)">
+          <path filter="url(#felt)" fill="#1f7a5a" d="M68 74 Q84 34 100 18 Q112 6 128 12 Q138 18 134 30 Q128 24 120 28 Q116 48 130 74Z" />
+          <ellipse filter="url(#felt)" cx="99" cy="74" rx="46" ry="10" fill="#1a6a4e" />
+          <rect x="92" y="42" width="15" height="14" rx="2" transform="rotate(-10 99 49)" fill="#e0a93b" />
+        </g>}
+      </g>
+    </svg>
+  );
+}
+const NEW = [
+  { n: "Mousse, toute ronde", d: "La même idée que Mousse, en plus chou : une boule de poils parfaitement ronde, deux perles basses et écartées, un mini sourire, deux petits pieds, une houppette et son étiquette.", C: () => <Fluff tag /> },
+  { n: "Mousse en marchand", d: "Le « skin » sorcier : le même personnage avec un petit chapeau de feutrine de travers, rapiécé d'or. On peut imaginer d'autres chapeaux selon les pages.", C: () => <Fluff hat /> },
+  { n: "Mousse contente", d: "Une expression : yeux fermés, bouche ouverte, petits bras en l'air, elle sautille. Pour un build trouvé ou une victoire.", C: () => <Fluff mood="joy" /> },
+];
+
 const LIST = [
   { n: "1 · Mousse", d: "La piste doudou, dans l'esprit des dots : une peluche bosselée vert-jaune, deux perles pour les yeux, pas de bouche, et l'étiquette cousue de la marque.", C: Mousse },
   { n: "2 · Le sorcier", d: "Le marchand, presque tout en chapeau : feutrine vert émeraude, coutures apparentes, rapiéçage doré, yeux mi-clos, une potion à vendre.", C: Sorcier },
-  { n: "3 · Brique", d: "Pas doux du tout : trois blocs empilés de travers, contour franc, yeux carrés sur un écran. Le mot « build » pris au pied de la lettre.", C: Brique },
-  { n: "4 · Lueur", d: "Un feu follet translucide qui luit, un seul grand œil, pas de corps. Le plus étrange, le plus « boutique magique ».", C: Lueur },
+  { n: "3 · Lueur", d: "Un feu follet translucide qui luit, un seul grand œil, pas de corps. Le plus étrange, le plus « boutique magique ».", C: Lueur },
 ];
 
 /** Four mascot directions to compare, each large and at icon size, deliberately unlike one another in shape, eyes, green and material. Hand-drawn SVG sketches, not final art. */
@@ -117,16 +129,31 @@ export default function Mascottes() {
     <main className="ms-page">
       <Defs />
       <h1>Pistes de mascotte</h1>
-      <div className="ms-grid">
-        {LIST.map(({ n, d, C }) => (
-          <section key={n} className="ms-card">
-            <div className="ms-big"><C /></div>
-            <div className="ms-small"><C /><C /></div>
-            <h2>{n}</h2>
-            <p>{d}</p>
-          </section>
+      <h3>Assise sur une bulle d'objet</h3>
+      <div className="ms-perch-row">
+        {NEW.map(({ n, C }, i) => (
+          <div key={n} className="ms-perch">
+            <div className="ms-sit"><C /></div>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <span className="orb"><img src={`/items-hd/${[3089, 3031, 3157][i]}.webp`} alt="" width={72} height={72} /></span>
+          </div>
         ))}
       </div>
+      {[{ t: "Nouveaux jets : une boule de poils", l: NEW }, { t: "Jets précédents", l: LIST }].map(({ t, l }) => (
+        <div key={t}>
+          <h3>{t}</h3>
+          <div className="ms-grid">
+            {l.map(({ n, d, C }) => (
+              <section key={n} className="ms-card">
+                <div className="ms-big"><C /></div>
+                <div className="ms-small"><C /><C /></div>
+                <h2>{n}</h2>
+                <p>{d}</p>
+              </section>
+            ))}
+          </div>
+        </div>
+      ))}
     </main>
   );
 }

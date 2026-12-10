@@ -278,6 +278,8 @@ export default async function Home() {
             <NavPill href="/build" className="hidden sm:block">{COMMON[lang].nav.champions}</NavPill>
             <NavPill href="/item" className="hidden sm:block">{COMMON[lang].nav.items}</NavPill>
             <NavPill href="/build" className="hidden md:block">{COMMON[lang].nav.buildVsComp}</NavPill>
+            {/* The patch page lost its pill above the title with the new first screen: it lives in the bar now. */}
+            <NavPill href="/patch" className="hidden lg:block">Patch {NOTES.patch}</NavPill>
           </nav>
           <AccountLink />
           <LangSwitch />
@@ -285,12 +287,12 @@ export default async function Home() {
       </HomeHeader>
       {/* ───────── First screen: the name and the search in a field of floating items; at the foot, a champion's build re-forming for each enemy team ───────── */}
       <section className="q-stage r-stage home-stage">
-        <div className="r-field" aria-hidden>
+        <div className="r-field">
           {FIELD.map(([id, x, y, s, b, o], i) => (
-            <span key={id} className="r-spot" style={{ left: `${x}%`, top: `${y}%`, "--s": `${s}px`, "--o": o, "--i": i, "--d": `${7 + (i % 5) * 1.3}s`, "--dx": `${(i % 2 ? 1 : -1) * (8 + s / 12)}px`, "--dy": `${(i % 3 ? -1 : 1) * (10 + s / 14)}px` } as React.CSSProperties}>
+            <Link key={id} href={`/item/${id}`} tabIndex={-1} title={itemText(id, lang)?.name} aria-label={itemText(id, lang)?.name} className="r-spot" style={{ left: `${x}%`, top: `${y}%`, "--s": `${s}px`, "--o": o, "--i": i, "--d": `${7 + (i % 5) * 1.3}s`, "--dx": `${(i % 2 ? 1 : -1) * (8 + s / 12)}px`, "--dy": `${(i % 3 ? -1 : 1) * (10 + s / 14)}px` } as React.CSSProperties}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <span className="r-orb orb" style={b ? { filter: `blur(${b}px)` } : undefined}><img src={`/items-hd/${id}.webp`} alt="" width={256} height={256} /></span>
-            </span>
+            </Link>
           ))}
         </div>
         <div className="q-center">
@@ -307,7 +309,7 @@ export default async function Home() {
       <div aria-hidden className="home-motes">
         {MOTES.map(([id, x, y, s, b, o], i) => (
           // eslint-disable-next-line @next/next/no-img-element
-          <span key={i} style={{ left: `${x}%`, top: `${y}%`, "--s": `${s}px`, "--b": `${b}px`, "--o": o, "--i": i, "--d": `${9 + (i % 4) * 2}s`, "--dx": `${i % 2 ? 10 : -10}px`, "--dy": `${i % 3 ? -14 : 14}px` } as React.CSSProperties}><img src={`/items-hd/${id}.webp`} alt="" width={64} height={64} loading="lazy" /></span>
+          <Link key={i} href={`/item/${id}`} tabIndex={-1} title={itemText(id, lang)?.name} style={{ left: `${x}%`, top: `${y}%`, "--s": `${s}px`, "--b": `${b}px`, "--o": o, "--i": i, "--d": `${9 + (i % 4) * 2}s`, "--dx": `${i % 2 ? 10 : -10}px`, "--dy": `${i % 3 ? -14 : 14}px` } as React.CSSProperties}><img src={`/items-hd/${id}.webp`} alt="" width={64} height={64} loading="lazy" /></Link>
         ))}
       </div>
 

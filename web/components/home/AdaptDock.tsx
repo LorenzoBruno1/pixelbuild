@@ -55,10 +55,10 @@ export function AdaptDock({ draft, fr }: { draft: Draft; fr: boolean }) {
   const single = !!prev && prev.items.filter((it, i) => it.id !== s.items[i]?.id).length === 1;
   return (
     <div className="r-dock" onPointerEnter={() => (held.current = true)} onPointerLeave={() => (held.current = false)}>
-      <div className="r-perch" aria-hidden>
+      <div className="r-perch">
         <div className="r-perch-m"><Fiole cast={cast > 0} spark={cast > 0 && single} /></div>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <span className="orb"><img src="/items-hd/3089.webp" alt="" width={72} height={72} /></span>
+        <Link href="/item/3089" tabIndex={-1} className="orb"><img src="/items-hd/3089.webp" alt="" width={72} height={72} /></Link>
       </div>
       <div className="r-who">
         {/* eslint-disable-next-line @next/next/no-img-element */}

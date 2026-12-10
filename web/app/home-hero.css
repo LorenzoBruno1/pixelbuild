@@ -71,10 +71,10 @@
 /* Below the first screen: a few tiny, very blurred items adrift behind the sections, so the field does not stop dead. */
 .home-main { position: relative; isolation: isolate; }
 .home-motes { position: absolute; inset: 100svh 0 0; z-index: -1; overflow: hidden; pointer-events: none; }
-.home-motes span { position: absolute; width: var(--s); height: var(--s); opacity: var(--o); filter: blur(var(--b)); animation: r-drift var(--d) ease-in-out calc(var(--i) * -1.3s) infinite alternate; }
+.home-motes a { position: absolute; width: var(--s); height: var(--s); opacity: var(--o); filter: blur(var(--b)); animation: r-drift var(--d) ease-in-out calc(var(--i) * -1.3s) infinite alternate; }
 .home-motes img { width: 100%; height: 100%; border-radius: 50%; }
 @media (max-width: 900px) { .home-stage .r-dock { margin-bottom: 0; } }
-@media (prefers-reduced-motion: reduce) { .home-more, .home-more svg, .home-motes span { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .home-more, .home-more svg, .home-motes a { animation: none; } }
 
 
 /* The helper on its bubble: adrift like the other items, low on the left, above the start of the dock. It faces the build (mirrored). */
@@ -105,3 +105,11 @@
 @keyframes fi-cast { 0% { transform: rotate(0); } 35% { transform: rotate(-70deg); } 100% { transform: rotate(0); } }
 @media (max-width: 900px) { .r-perch { left: 4px; bottom: calc(100% + 10px); width: 54px; } .r-perch-m { width: 52px; margin-bottom: -8px; } .r-perch .orb { width: 50px; height: 50px; } }
 @media (prefers-reduced-motion: reduce) { .r-perch, .fi-burst, .fi-body, .fi-slosh, .fi-rise, .fi-eyes, .fi-think circle, .fi-star, .fi-cast .fi-arm { animation: none; } .fi-think circle { opacity: 0.85; } }
+
+/* Every floating item opens its page. */
+.r-spot { display: block; cursor: pointer; }
+.r-spot .r-orb { transition: scale 180ms var(--ease-out); }
+@media (hover: hover) and (pointer: fine) { .r-spot:hover .r-orb { scale: 1.08; } }
+.r-spot:active .r-orb { scale: 0.96; }
+.r-perch .orb { pointer-events: auto; }
+.home-motes a { pointer-events: auto; }

@@ -680,3 +680,56 @@
   .pd-plate { left: 6px; right: 6px; bottom: 6px; padding: 8px 10px; grid-template-columns: 1fr; } .pd-plate > :nth-child(2) { display: none; } .pd-wr i { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .pd-cards li, .pd-rest li { animation: none; } }
+
+/* ---------- Q · Soie: the name, the search, a sheet of light ---------- */
+.q-stage { position: relative; isolation: isolate; display: grid; place-items: center; height: max(100svh, 620px); padding: 64px 20px 0; overflow: hidden; font-family: var(--font-display); }
+.q-silk { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; opacity: 0; transition: opacity 900ms var(--ease-out); }
+.q-silk.on { opacity: 1; }
+/* The sheet melts into the page at the bottom, and stays out of the way of the top bar. */
+.q-fade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, var(--color-deep) 0, transparent 22%, transparent 74%, var(--color-deep) 100%); pointer-events: none; }
+.q-center { display: flex; flex-direction: column; align-items: center; width: min(100%, 44rem); margin-top: -4svh; text-align: center; }
+.q-word { display: inline-flex; align-items: center; gap: 0.2em; margin: 0; font-size: clamp(3.4rem, min(9vw, 15svh), 7.6rem); font-weight: 700; line-height: 1; letter-spacing: -0.045em; color: var(--color-ink); text-shadow: 0 10px 60px rgb(14 18 16 / 0.55); }
+.q-mark { display: block; flex: none; width: 0.98em; height: 0.98em; margin-block: -0.04em; }
+.q-slogan { margin: clamp(14px, 2.6svh, 24px) 0 0; font-size: clamp(1.05rem, 1.7vw, 1.4rem); font-weight: 500; letter-spacing: -0.01em; color: rgb(242 245 241 / 0.9); text-shadow: 0 2px 24px rgb(14 18 16 / 0.8); }
+.q-search { width: min(100%, 40rem); margin-top: clamp(24px, 4.6svh, 44px); }
+.q-search .mq-search { width: 100%; margin-top: 0; }
+.q-search .mq-search form[role="search"] > div:has(> input) { height: 72px; border-radius: 26px; background: linear-gradient(180deg, rgb(255 255 255 / 0.2), rgb(255 255 255 / 0.06)); -webkit-backdrop-filter: blur(30px) saturate(1.9) brightness(1.1); backdrop-filter: blur(30px) saturate(1.9) brightness(1.1); }
+.q-search .mq-search form[role="search"] input { font-size: 18px; }
+.q-stage .mq-hint { color: rgb(242 245 241 / 0.7); text-shadow: 0 1px 14px rgb(14 18 16 / 0.9); }
+
+/* ---------- P · Apesanteur: items floating at different depths ---------- */
+.p-field { position: absolute; inset: 0; z-index: -1; overflow: hidden; opacity: 0; transition: opacity 900ms var(--ease-out); }
+.p-field.on { opacity: 1; }
+.p-field::before { content: ""; position: absolute; left: 50%; top: 46%; width: min(1100px, 120vw); aspect-ratio: 1.6; transform: translate(-50%, -50%); background: radial-gradient(closest-side, rgb(93 179 95 / 0.26), rgb(47 138 79 / 0.08) 55%, transparent); filter: blur(14px); }
+.p-orb { position: absolute; left: 0; top: 0; will-change: transform; }
+.p-orb img { width: 100%; height: 100%; }
+/* The mark under the line-up: a thin stroke of light that appears with it. */
+.p-line { position: absolute; left: 50%; top: calc(80% + 62px); width: min(620px, 80vw); height: 1px; margin-left: calc(min(620px, 80vw) / -2); background: linear-gradient(90deg, transparent, rgb(157 209 140 / 0.8), transparent); opacity: 0; transform: scaleX(0.4); transition: opacity 600ms var(--ease-out), transform 900ms var(--ease-out); }
+.p-field.lined .p-line { opacity: 1; transform: none; }
+.p-stage .q-center { margin-top: -9svh; }
+@media (max-width: 700px) { .p-line { top: calc(84% + 40px); } }
+
+/* ---------- O · Orbe: a sphere of slow light, a build circling it ---------- */
+.ob-orb { --d: min(66svh, 620px, 92vw); position: absolute; left: 50%; top: 47%; z-index: -1; width: var(--d); height: var(--d); margin: calc(var(--d) / -2) 0 0 calc(var(--d) / -2); }
+.ob-halo { position: absolute; inset: -34%; border-radius: 50%; background: radial-gradient(closest-side, rgb(93 179 95 / 0.42), rgb(60 160 150 / 0.14) 52%, transparent 72%); filter: blur(30px); animation: ob-breathe 7s var(--ease-in-out) infinite alternate; }
+@keyframes ob-breathe { from { transform: scale(0.94); opacity: 0.8; } to { transform: scale(1.05); opacity: 1; } }
+/* The ball: three sheets of colour turning at different speeds behind a dark core, inside a glass rim. */
+.ob-ball { position: absolute; inset: 0; border-radius: 50%; overflow: hidden; isolation: isolate; background: #0b1510; box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.2), inset 0 2px 1px rgb(255 255 255 / 0.5), inset 0 -30px 60px -34px rgb(182 220 120 / 0.5), inset 0 0 70px rgb(47 138 79 / 0.45), 0 50px 120px -40px rgb(0 0 0 / 0.9); }
+.ob-ball i { position: absolute; inset: -30%; border-radius: 50%; filter: blur(46px); mix-blend-mode: screen; }
+.ob-ball i:nth-child(1) { background: conic-gradient(from 0deg, #2f8a4f, #b6dc78 18%, transparent 34%, #3ca096 52%, transparent 68%, #5db35f 84%, #2f8a4f); animation: ob-turn 26s linear infinite; }
+.ob-ball i:nth-child(2) { inset: -10%; background: conic-gradient(from 120deg, transparent, #e9c46a 14%, transparent 30%, #7cbf6e 58%, transparent 76%); opacity: 0.7; animation: ob-turn 38s linear infinite reverse; }
+.ob-ball i:nth-child(3) { inset: -4%; background: radial-gradient(closest-side, #0a130e 58%, rgb(10 19 14 / 0.82) 76%, rgb(10 19 14 / 0.3) 90%, transparent); filter: blur(14px); mix-blend-mode: normal; }
+.ob-ball::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(ellipse 60% 34% at 42% 7%, rgb(255 255 255 / 0.34), transparent 70%), radial-gradient(circle at 50% 50%, transparent 58%, rgb(0 0 0 / 0.42) 100%); }
+@keyframes ob-turn { to { transform: rotate(360deg); } }
+/* Six items on a ring just outside the ball. The ring turns; each item turns back, so it stays upright. */
+.ob-ring { position: absolute; inset: -11%; border-radius: 50%; box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.1); animation: ob-turn 90s linear infinite; }
+.ob-seat { position: absolute; left: 50%; top: 50%; width: 0; height: 0; transform: rotate(calc(var(--k) * 60deg - 30deg)) translateY(calc(var(--d) * -0.61)); }
+.ob-item { position: absolute; left: -34px; top: -34px; width: 68px; height: 68px; animation: ob-turn 90s linear infinite reverse; }
+.ob-item { rotate: calc(var(--k) * -60deg + 30deg); }
+.ob-item img { width: 100%; height: 100%; }
+.ob-stage .q-center { margin-top: -6svh; }
+.ob-stage .q-search .mq-search form[role="search"] > div:has(> input) { background: linear-gradient(180deg, rgb(255 255 255 / 0.16), rgb(14 18 16 / 0.3)); -webkit-backdrop-filter: blur(30px) saturate(1.6) brightness(0.8); backdrop-filter: blur(30px) saturate(1.6) brightness(0.8); }
+/* While the search is in use the ball brightens. */
+.ob-stage:has(input:focus) .ob-halo { filter: blur(30px) brightness(1.5); }
+@media (max-width: 700px) { .ob-item { left: -24px; top: -24px; width: 48px; height: 48px; } }
+@media (prefers-reduced-motion: reduce) { .ob-halo, .ob-ball i, .ob-ring, .ob-item { animation: none; } }

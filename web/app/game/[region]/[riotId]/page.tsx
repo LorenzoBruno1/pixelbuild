@@ -13,6 +13,7 @@ import { GameClock } from "@/components/GameClock";
 import { parseRiotId, regionInfo } from "@/lib/regions";
 import { RiotError, getAccount, getActiveGame, getSoloRank, getSummoner, hasSummoner, type Participant } from "@/lib/riot";
 import { NotInGame } from "@/components/NotInGame";
+import { WinOdds } from "@/components/WinOdds";
 import { getPrefs } from "@/lib/userPrefs";
 import { isSkin } from "@/lib/skins";
 import { allChampions, antiHeal, championById, championByKey, ddVersion, compModel, loadBuild, offense, profiles, rolePriors, rune, spell } from "@/lib/dd";
@@ -311,7 +312,13 @@ export default async function GamePage({ params, searchParams }: Props) {
         )}
       </aside>
 
-      <div className="min-w-0">
+      <div className="min-w-0 space-y-5">
+        {/* Ranks and mastery are looked up for ten players: streamed in, so the build never waits for them. */}
+        {classic && allies.length === 5 && enemies.length === 5 && (
+          <Suspense fallback={null}>
+            <WinOdds allies={allies} enemies={enemies} roles={allies.map((p) => roleMap.get(p))} platform={reg.platform} blueSide={me.teamId === 100} lang={lang} />
+          </Suspense>
+        )}
         {myChamp && rec && build ? (
           <BuildView
             championId={myChamp.id}

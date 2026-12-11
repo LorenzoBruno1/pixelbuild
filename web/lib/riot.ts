@@ -98,6 +98,13 @@ export const getRanks = (platform: string, puuid: string) =>
 export const getSoloRank = async (platform: string, puuid: string) =>
   (await getRanks(platform, puuid)).find((e) => e.queueType === "RANKED_SOLO_5x5") ?? null;
 
+/** Mastery points on one champion: 0 when the player never played it. */
+export const getMastery = (platform: string, puuid: string, championId: number) =>
+  cached(`mastery:${platform}:${puuid}:${championId}`, 30 * 60_000, async () => {
+    const m = await riot<{ championPoints: number }>(`https://${platform}.api.riotgames.com/lol/champion-mastery/v4/champion-masteries/by-puuid/${puuid}/by-champion/${championId}`);
+    return m?.championPoints ?? 0;
+  });
+
 export type MatchPlayer = {
   puuid: string; teamId: number; win: boolean; championId: number; teamPosition: string;
   riotIdGameName?: string; riotIdTagline?: string;

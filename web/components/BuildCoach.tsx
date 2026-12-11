@@ -10,7 +10,7 @@ export type CoachLabels = {
   ask: string; states: Record<LaneState, string>; who: string; nobody: string; so: string;
   /** "{n}" is replaced by the names. */ fedOne: string; fedMany: string; and: string; /** Said of an answer that is not the very next purchase. */ after: string;
   now: string; nowBuy: string; done: string; then: string; here: string; boots: string; gold: string;
-  clock: string; /** "{m}" is replaced by the minute. */ ready: string; first: string; instead: string; already: string; total: string; order: string; finish: string;
+  clock: string; /** "{m}" is replaced by the minute. */ ready: string; instead: string; already: string; total: string; order: string; finish: string;
 };
 
 const STATES: LaneState[] = ["behind", "even", "ahead"];
@@ -163,7 +163,6 @@ export function BuildCoach({ start, pace, items, boots, builds, foes, t }: {
           )}
         </div>
         <ul className="bc-notes" aria-live="polite">
-          {notes.length === 0 && <li className="bc-note is-idle"><p>{t.first}</p></li>}
           {notes.map((n, i) => {
             const bought = n.so !== undefined && n.tone === "foe" && base.slots.slice(0, at).includes(n.so);
             return (

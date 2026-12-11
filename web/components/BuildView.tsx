@@ -84,7 +84,7 @@ const T = dict({
     return `${e}, ${l}.${tip}`;
   },
   thisMatchup: "This matchup", winRateVs: (c: string) => `Win rate vs ${c}`, gamesVs: (c: string) => `Games vs ${c}`, winRateAll: "Win rate, all games", tooFew: "Too few games",
-  timeline: "The build", timelineSub: "at the minute high-elo players finish each item",
+  timeline: "The build",
   phase: { early: "Early game", mid: "Mid game", late: "Late game" }, youStronger: "you are stronger", stronger: (c: string) => `${c} is stronger`, evenPhase: "even",
   facing: "Facing you", yourBuild: "Your build", strongerAt: (p: string) => `Stronger: ${p.toLowerCase()}`, evenAt: (p: string) => `Even: ${p.toLowerCase()}`, wrFor: (c: string) => `win rate for ${c}`,
   spent: "{m} min · {g} gold spent", loadout: "Before the game", skillOrder: "Skill order", strong: "strong", weak: "weak", scaleNote: "Ratings from 1 to 5, from each champion's kit.",
@@ -165,7 +165,7 @@ const T = dict({
       return `${e}, ${l}.${tip}`;
     },
     thisMatchup: "Ce match-up", winRateVs: (c) => `Victoires contre ${c}`, gamesVs: (c) => `Parties contre ${c}`, winRateAll: "Victoires, toutes parties", tooFew: "Trop peu de parties",
-    timeline: "Le build", timelineSub: "à la minute où les joueurs high-elo terminent chaque objet",
+    timeline: "Le build",
     phase: { early: "Début de partie", mid: "Milieu de partie", late: "Fin de partie" }, youStronger: "tu es plus fort", stronger: (c) => `${c} est plus fort`, evenPhase: "équilibré",
     facing: "En face", yourBuild: "Ton build", strongerAt: (p) => `Plus fort · ${p.toLowerCase()}`, evenAt: (p) => `Égal · ${p.toLowerCase()}`, wrFor: (c) => `de victoires pour ${c}`,
     spent: "{m} min · {g} golds dépensés", loadout: "Avant la partie", skillOrder: "Ordre des compétences", strong: "fort", weak: "faible", scaleNote: "Notes de 1 à 5, d'après le kit de chaque champion.",
@@ -374,7 +374,7 @@ async function Timeline({ build, steps, backs, phases, coach }: { build: Build; 
           <p className="bp-sum"><Coins value={n(finalGold)} size={12} /><span>{lang === "fr" ? `complet vers ${minute(lastAt)}` : `complete around ${minute(lastAt)}`}</span></p>
         </div>
       )}
-      <p className="bp-label px-5">{lang === "fr" ? (coach ? "Le build de départ, étape par étape" : "Étape par étape") : (coach ? "The starting build, step by step" : "Step by step")} <span>{t.timelineSub}</span></p>
+      <p className="bp-label px-5">{lang === "fr" ? (coach ? "Le build de départ, étape par étape" : "Étape par étape") : (coach ? "The starting build, step by step" : "Step by step")}</p>
       {/* One regular grid: every purchase gets the same column, the phases are thin rules spanning their columns. The first back, which depends on the lane, has its own line below. */}
       <div className="bp-grid" style={{ "--n": cards.length + (build.starter ? 1 : 0) } as React.CSSProperties}>
         {groups.map((g) => {
@@ -454,7 +454,7 @@ const COACH = dict<{ labels: CoachLabels; ord: (n: number) => string; lane: Reco
   labels: {
     ask: "How is your game going?", states: { behind: "Behind", even: "Even", ahead: "Ahead" }, who: "Who is taking over on their side?", nobody: "Nobody", fedOne: "{n} is taking over", fedMany: "{n} are taking over", and: "and", after: "right after",
     so: "so", now: "Now", nowBuy: "At the shop now", done: "Bought", then: "Next", here: "I am on this item", boots: "Boots", gold: "gold",
-    clock: "Game time", ready: "≈ {m} min", first: "Tell us how the game is going: the build follows.", instead: "instead", already: "already bought", total: "in all", order: "Buy in this order", finish: "To finish the item",
+    clock: "Game time", ready: "≈ {m} min", instead: "instead", already: "already bought", total: "in all", order: "Buy in this order", finish: "To finish the item",
   },
   ord: (n) => `${n}${["th", "st", "nd", "rd"][n > 3 ? 0 : n]}`,
   lane: { ahead: "You are ahead", behind: "You are behind" },
@@ -471,7 +471,7 @@ const COACH = dict<{ labels: CoachLabels; ord: (n: number) => string; lane: Reco
   labels: {
     ask: "Comment se passe ta partie ?", states: { behind: "En retard", even: "Égalité", ahead: "En avance" }, who: "Qui prend le dessus en face ?", nobody: "Personne", fedOne: "{n} prend le dessus", fedMany: "{n} prennent le dessus", and: "et", after: "juste après",
     so: "donc", now: "Maintenant", nowBuy: "À la boutique maintenant", done: "Acheté", then: "Ensuite", here: "J'en suis à cet objet", boots: "Bottes", gold: "or",
-    clock: "Temps de jeu", ready: "≈ {m} min", first: "Dis-nous comment se passe la partie : le build suit.", instead: "à la place", already: "déjà acheté", total: "en tout", order: "Achète dans cet ordre", finish: "Pour finir l'objet",
+    clock: "Temps de jeu", ready: "≈ {m} min", instead: "à la place", already: "déjà acheté", total: "en tout", order: "Achète dans cet ordre", finish: "Pour finir l'objet",
   },
   ord: (n) => `${n}ᵉ`,
   lane: { ahead: "Tu es en avance", behind: "Tu es en retard" },

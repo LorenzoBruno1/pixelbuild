@@ -1375,7 +1375,6 @@ main { counter-reset: hud; }
 .bc-notes { display: grid; align-content: start; gap: 12px; }
 .bc-note { padding-left: 14px; border-left: 2px solid var(--c); --c: var(--lane); animation: bc-note 220ms var(--ease-out); }
 .bc-note.is-foe { --c: var(--color-enemy); }
-.bc-note.is-idle { --c: rgb(255 255 255 / 0.18); color: var(--color-mute); }
 @keyframes bc-note { from { opacity: 0; transform: translateY(4px); } }
 .bc-note p { font-size: 15px; line-height: 1.35; }
 .bc-note b { font-weight: 700; }

@@ -54,52 +54,47 @@ export type Slot = {
 
 /* ---------- Intro: full-screen face-off, enemies on top, your team below ---------- */
 
-function IntroColumn({ s, side, i, t }: { s: Slot; side: "ally" | "enemy"; i: number; t: Strings }) {
+/** One champion of the face-off: a glass sphere with the champion's face, its name and the player under it. */
+function IntroOrb({ s, side, i, t }: { s: Slot; side: "ally" | "enemy"; i: number; t: Strings }) {
   return (
-    <div className={`ic min-w-0 flex-1 ${s.me ? "is-me" : ""}`} style={{ "--i": i } as React.CSSProperties}>
-      <div className={`ic-card relative h-full overflow-hidden rounded-xl bg-panel ${s.me ? "ring-2 ring-inset ring-accent" : ""}`}>
-        <div className={`absolute inset-x-0 top-0 z-10 h-[3px] ${s.me ? "bg-accent" : side === "ally" ? "bg-ally" : "bg-enemy"}`} />
+    <div className={`io is-${side} ${s.me ? "is-me" : ""}`} style={{ "--i": i } as React.CSSProperties}>
+      <span className="io-ball">
         {s.champ && (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={`/dd/loading/${s.champ.id}.webp`} alt="" width={240} height={436} className="ic-img absolute inset-0 h-full w-full object-cover object-top" />
+          <img src={`/dd/loading/${s.champ.id}.webp`} alt="" width={240} height={436} />
         )}
-        <div className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-deep via-deep/70 to-transparent" />
-        <span className="ic-sheen" />
-        <div className="ic-text absolute inset-x-0 bottom-0 z-10 p-1.5 sm:p-4">
-          <p className="cap flex items-center gap-1.5 text-[10px] font-bold text-mute sm:text-sm">
-            {s.role && <RoleIcon role={s.role} className="size-3.5 text-ink sm:size-5" />}
-            {s.me && <span className="rounded bg-accent px-1 text-night">{t.you}</span>}
-          </p>
-          <p className="text-[11px] font-extrabold leading-tight tracking-tight [overflow-wrap:normal] sm:text-2xl">{s.champ?.name}</p>
-          {s.riotId && <p className="hidden truncate text-sm text-mute sm:block">{s.riotId}</p>}
-        </div>
-      </div>
+        {s.role && <span className="io-role"><RoleIcon role={s.role} className="size-3 sm:size-4" /></span>}
+      </span>
+      <p className="io-name">{s.champ?.name}</p>
+      <p className="io-id">{s.me ? <b>{t.you}</b> : s.riotId?.split("#")[0]}</p>
     </div>
   );
 }
 
 function Seam({ t }: { t: Strings }) {
   return (
-    <div className="seam flex items-center gap-4 px-4">
-      <span className="seam-l h-px flex-1 bg-enemy/60" />
-      <span className="vs cap text-2xl font-bold leading-none text-accent sm:text-4xl">{t.vs}</span>
-      <span className="seam-r h-px flex-1 bg-ally/60" />
+    <div className="seam">
+      <span className="seam-l" />
+      <span className="seam-vs">{t.vs}</span>
+      <span className="seam-r" />
     </div>
   );
 }
 
 /**
- * Plays once over the page. The VS lands on the seam, the lines run out from it, the ten cards slide in toward the seam
- * one after the other (enemies from above, your team from below) with a light running over each; then the two rows part
- * like doors and the page shows through. Decorative: the same data is in <Teams>.
+ * Plays once over the page. The ten champions arrive as glass spheres, enemies above and your team below a thin line,
+ * one after the other, yours ringed in green; then the whole face-off fades and lets the page through. Decorative:
+ * the same data is in <Teams>.
  */
 export async function Intro({ allies, enemies }: { allies: Slot[]; enemies: Slot[] }) {
   const t = T[await getLang()];
   return (
-    <div aria-hidden className="intro pointer-events-none fixed inset-x-0 bottom-0 top-14 z-40 flex-col gap-2 p-2 sm:gap-3 sm:p-4">
-      <div className="intro-row is-enemy flex min-h-0 flex-1 gap-1 sm:gap-2">{enemies.map((s, i) => <IntroColumn key={i} s={s} side="enemy" i={i} t={t} />)}</div>
-      <Seam t={t} />
-      <div className="intro-row is-ally flex min-h-0 flex-1 gap-1 sm:gap-2">{allies.map((s, i) => <IntroColumn key={i} s={s} side="ally" i={i} t={t} />)}</div>
+    <div aria-hidden className="intro pointer-events-none fixed inset-x-0 bottom-0 top-14 z-40">
+      <div className="intro-stage">
+        <div className="intro-row is-enemy">{enemies.map((s, i) => <IntroOrb key={i} s={s} side="enemy" i={i} t={t} />)}</div>
+        <Seam t={t} />
+        <div className="intro-row is-ally">{allies.map((s, i) => <IntroOrb key={i} s={s} side="ally" i={i} t={t} />)}</div>
+      </div>
     </div>
   );
 }
@@ -108,16 +103,18 @@ export async function Intro({ allies, enemies }: { allies: Slot[]; enemies: Slot
 export async function IntroSkeleton() {
   const lang: Lang = await getLang();
   const t = T[lang];
-  const row = (c: string) => (
-    <div className="flex min-h-0 flex-1 gap-1 sm:gap-2">
-      {Array.from({ length: 5 }, (_, i) => <div key={i} className={`skel flex-1 border-t-[3px] ${c}`} />)}
+  const row = (side: string) => (
+    <div className={`intro-row is-${side}`}>
+      {Array.from({ length: 5 }, (_, i) => <div key={i} className="io"><span className="io-ball is-empty skel" /><p className="io-name">&nbsp;</p><p className="io-id">&nbsp;</p></div>)}
     </div>
   );
   return (
-    <div aria-busy className="fixed inset-x-0 bottom-0 top-14 z-40 flex flex-col gap-2 bg-deep p-2 sm:gap-3 sm:p-4">
-      {row("border-enemy/50")}
-      <Seam t={t} />
-      {row("border-ally/50")}
+    <div aria-busy className="intro is-wait fixed inset-x-0 bottom-0 top-14 z-40">
+      <div className="intro-stage">
+        {row("enemy")}
+        <Seam t={t} />
+        {row("ally")}
+      </div>
       {/* the wait is the brand's moment: mark, slogan and proof over the empty draft */}
       <div className="absolute inset-0 grid place-items-center p-4">
         <div className="card flex max-w-md flex-col items-center gap-3 px-8 py-7 text-center">

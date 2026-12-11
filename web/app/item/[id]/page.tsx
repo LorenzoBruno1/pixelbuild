@@ -311,9 +311,9 @@ export default async function ItemPage({ params }: Props) {
             <div className={`relative grid gap-6 p-5 sm:p-7 lg:gap-10 ${component ? "lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)]" : "lg:grid-cols-[minmax(0,1fr)_22rem]"}`}>
               <div className="min-w-0">
                 <div className="flex items-center gap-4">
-                  {/* Riot ships 64px icons: shown at 64px they stay sharp. */}
+                  {/* The 256px art from /items-hd: big enough to show at 108px on a retina screen. */}
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <span className="ip-icon" style={{ "--art": `url(/items-hd/${id}.webp)` } as React.CSSProperties}><img src={`/items-hd/${id}.webp`} alt={text.name} width={64} height={64} /></span>
+                  <span className="ip-icon" style={{ "--art": `url(/items-hd/${id}.webp)` } as React.CSSProperties}><img src={`/items-hd/${id}.webp`} alt={text.name} width={108} height={108} /></span>
                   <div className="min-w-0">
                     <h1 className="font-cond text-3xl font-bold uppercase leading-none tracking-[0.01em] sm:text-4xl">{text.name}</h1>
                     <div className="mt-2 flex flex-wrap items-center gap-1.5">

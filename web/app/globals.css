@@ -2045,9 +2045,10 @@ summary:hover .row-open { color: var(--color-ink); background: rgb(255 255 255 /
 
 /* ───── Item page ───── */
 /* The item's icon on a glow of its own colours. */
-.ip-icon { position: relative; flex: none; display: grid; place-items: center; width: 80px; height: 80px; border-radius: 18px; }
+.ip-icon { --sz: 84px; position: relative; flex: none; display: grid; place-items: center; width: calc(var(--sz) + 8px); height: calc(var(--sz) + 8px); border-radius: 22px; }
+@media (min-width: 640px) { .ip-icon { --sz: 108px; } }
 .ip-icon::before { content: ""; position: absolute; inset: -14px; border-radius: 28px; background: var(--art) center / cover; filter: blur(22px) saturate(1.6); opacity: 0.55; }
-.ip-icon img { position: relative; width: 72px; height: 72px; max-width: none; border-radius: 14px; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.25), 0 10px 30px -8px rgb(0 0 0 / 0.8); }
+.ip-icon img { position: relative; width: var(--sz); height: var(--sz); max-width: none; border-radius: 18px; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.25), 0 10px 30px -8px rgb(0 0 0 / 0.8); }
 
 /* Key numbers: the gold value ring, then three figures on shared lines. */
 .ip-keys { display: grid; gap: 14px; align-content: start; }

@@ -1235,12 +1235,10 @@ async function Level({ cluster, puuid, solo, L }: { cluster: string; puuid: stri
   const fr = L.lang === "fr", colour = TIER_MARK[lvl.tier.toLowerCase()];
   const spread = TIER_ORDER.map((tier) => ({ tier, n: games.filter((g) => g.tier === tier).length })).filter((x) => x.n);
   return (
-    <span tabIndex={0} aria-describedby="lvl-tip" className="lvl">
-      <TierMark tier={lvl.tier} size={20} />
-      <span className="lvl-text">
-        <span className="lvl-cap">{fr ? "Niveau de jeu" : "Level of play"}</span>
-        <b style={{ color: colour }}>{rankName(lvl, L)}</b>
-      </span>
+    <span tabIndex={0} aria-describedby="lvl-tip" className="champ-badge lvl">
+      <span className="lvl-crest"><TierMark tier={lvl.tier} size={15} /></span>
+      <b style={{ color: colour }}>{rankName(lvl, L)}</b>
+      <span className="cb-on">{fr ? "niveau de jeu" : "level of play"}</span>
       <span id="lvl-tip" role="tooltip" className="lvl-tip">
         <b>{fr ? `A joué comme un ${rankName(lvl, L)}` : `Played like a ${rankName(lvl, L)}`}</b>
         <span className="block">{fr
@@ -1337,6 +1335,8 @@ function Row({ l, now, region, puuid, L, snaps, bs, dr }: { l: Line; now: number
           ? <p className="font-bold text-ink" title={`${d(me.visionScore / Math.max(1, l.minutes))} / min`}>{me.visionScore} vision</p>
           : <p className="font-bold text-ink">{d(l.cs / Math.max(1, l.minutes))} CS/m</p>}
         <p>{f.pct(l.kp, 0)} {t.kp}</p>
+        {/* The rank this game was worth (the game's level moved by the score). */}
+        {dr && <p className="dr" title={drHelp(dr, L)}><TierMark tier={dr.rank.tier} size={12} /><b style={{ color: TIER_MARK[dr.rank.tier.toLowerCase()] }}>{rankName(dr.rank, L)}</b></p>}
       </div>
       <span className="flex shrink-0 items-center gap-2">
         <Items me={me} size={22} lang={L.lang} />
@@ -1356,13 +1356,8 @@ function Row({ l, now, region, puuid, L, snaps, bs, dr }: { l: Line; now: number
         </span>)}
       </div>
       <div className="flex shrink-0 items-center gap-2.5 max-sm:ml-auto">
-        {/* The rank this game was worth: the game's level moved by the score. */}
-        {dr && (
-          <span className="dr" title={drHelp(dr, L)}>
-            <TierMark tier={dr.rank.tier} size={19} />
-            <b style={{ color: TIER_MARK[dr.rank.tier.toLowerCase()] }}>{dr.rank.division || L.t.tier(dr.rank.tier).slice(0, 3)}</b>
-          </span>
-        )}
+        {/* Narrow screens hide the stats column: the crest alone, beside the score. */}
+        {dr && <span className="dr-mini xl:hidden" title={drHelp(dr, L)}><TierMark tier={dr.rank.tier} size={17} /></span>}
         {!l.remake ? (
           // Opens the score's breakdown over the page; a button inside the summary does not fold the row open.
           <button type="button" popoverTarget={`score-${l.id}`} className="sr-open" aria-label={L.lang === "fr" ? "Voir le détail du score" : "See how the score is made"}>
@@ -1669,14 +1664,15 @@ export default async function PlayerPage({ params, searchParams }: Props) {
               <span className="inline-flex items-center gap-2">
                 <span className="text-base font-semibold text-mute">#{account.tagLine}</span>
                 <span className="cap rounded bg-white/[0.08] px-1.5 py-0.5 text-[10px] font-bold leading-none tracking-wider ring-1 ring-white/10">{reg.label}</span>
+                {/* Reload the profile: a small round button beside the name, so the line under it keeps to the two badges. */}
+                <a href={self} title={t.update} aria-label={t.update} className="pf-refresh">
+                  <svg aria-hidden viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9" /><path d="M13.6 2.2v2.7h-2.7" /></svg>
+                </a>
               </span>
             </h1>
             {/* The player's own words: plain text (React escapes it), never HTML. */}
             {prefs?.note && <p className="mt-1 max-w-[36rem] break-words text-sm italic text-mute">“{prefs.note}”</p>}
             <p className="mt-2.5 flex flex-wrap items-center gap-2 text-xs">
-              <a href={self} className="ui-green inline-flex h-7 items-center gap-2 rounded bg-white/[0.07] px-2.5 font-bold ring-1 ring-white/10 hover:bg-white/[0.13]">
-                <span aria-hidden className="size-1.5 rounded-full bg-accent" />{t.update}
-              </a>
               <Suspense fallback={null}><ChampBadge ranks={champRanksP} L={L} /></Suspense>
               <Suspense fallback={null}><Level cluster={reg.cluster} puuid={account.puuid} solo={solo} L={L} /></Suspense>
             </p>

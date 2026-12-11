@@ -1398,7 +1398,7 @@ function Stat({ label, children }: { label: string; children: React.ReactNode })
   return <div className="text-center"><p className="cap text-[10px] font-bold text-mute">{label}</p>{children}</div>;
 }
 
-async function History({ cluster, puuid, queue, region, L, snaps, solo, part, form }: { cluster: string; puuid: string; queue?: number; region: string; L: L; snaps?: Snap[]; solo?: Rank | null; part: "summary" | "list" | "top"; /** Design trial: "lab" shows the proposals for this block under it. */ form?: string }) {
+async function History({ cluster, puuid, queue, region, L, snaps, solo, reload, part, form }: { cluster: string; puuid: string; queue?: number; region: string; L: L; snaps?: Snap[]; solo?: Rank | null; /** The profile's own address: shows the update button beside the title. */ reload?: string; part: "summary" | "list" | "top"; /** Design trial: "lab" shows the proposals for this block under it. */ form?: string }) {
   const { t, f, d } = L;
   let lines, failed;
   try { ({ lines, failed } = await loadLines(cluster, puuid, queue)); } catch { return part !== "list" ? null : <Busy what={t.busy(t.history)} />; }
@@ -1432,7 +1432,15 @@ async function History({ cluster, puuid, queue, region, L, snaps, solo, part, fo
     return (
       <div className="top-col">
         <div className="top-title flex items-center justify-between gap-3">
-          <h2 className={HEAD}>{t.lastGames(lines.length)}</h2>
+          <h2 className={`${HEAD} flex items-center gap-2`}>
+            {t.lastGames(lines.length)}
+            {/* Fetch the latest games: beside the title of the block it refreshes. */}
+            {reload && (
+              <a href={reload} title={t.update} aria-label={t.update} className="pf-refresh">
+                <svg aria-hidden viewBox="0 0 16 16" width="11" height="11" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9" /><path d="M13.6 2.2v2.7h-2.7" /></svg>
+              </a>
+            )}
+          </h2>
           {streak.n >= 2 && (
             <span className={`inline-flex items-center gap-1 text-[11px] font-bold ${streak.win ? "ink-win" : "ink-loss"}`}>
               {/* A win streak burns: a small flame beside the count. */}
@@ -1698,11 +1706,6 @@ export default async function PlayerPage({ params, searchParams }: Props) {
           </Link>
           {champView ? <span aria-current="page" className={tabCls(true)}>{t.champsTab}</span> : <Link href={`${self}?view=champions`} className={tabCls(false)}>{t.champsTab}</Link>}
           <Link href="/build" className={tabCls(false)}>{t.builds}</Link>
-          {/* Reload the profile: at the far end of the tab bar, away from the name and its badges. */}
-          <a href={self} className="pf-refresh">
-            <svg aria-hidden viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9" /><path d="M13.6 2.2v2.7h-2.7" /></svg>
-            {t.update}
-          </a>
         </nav>
       </section>
 
@@ -1736,7 +1739,7 @@ export default async function PlayerPage({ params, searchParams }: Props) {
         {/* The last 20 games (follow the queue filter), beside the curve. */}
         <div className="flex min-w-0 flex-col border-white/[0.07] max-lg:border-t lg:border-l">
           <Suspense key={`t-${tab[0]}`} fallback={<div className="skel m-4 h-32 rounded-lg" />}>
-            <History part="top" cluster={reg.cluster} puuid={account.puuid} queue={queue} region={region} L={L} form={form} />
+            <History part="top" cluster={reg.cluster} puuid={account.puuid} queue={queue} region={region} L={L} form={form} reload={self} />
           </Suspense>
         </div>
       </section>

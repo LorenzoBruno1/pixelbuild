@@ -455,9 +455,12 @@ a.btn-grad:hover::after, button.btn-grad:hover::after { transform: translateX(12
 .role-diff.is-down { color: var(--loss-ink); background: rgb(207 127 120 / 0.16); }
 /* The rank deserved on one game: the score pill's other face, shown while the pointer is over it (crest, rank, a short caption). */
 .sr.has-rank { position: relative; }
+/* In a game row the pill is a little wider, so the rank face (crest, name, caption) has air on both sides. */
+.sr-open .sr { width: 98px; padding: 0 4px 0 12px; }
+.sr-b .sr-text { flex: none; text-align: left; }
 .sr-face { display: flex; align-items: center; transition: opacity 180ms var(--ease-out), transform 180ms var(--ease-out); }
 .sr-a { flex: 1; min-width: 0; gap: inherit; }
-.sr-b { position: absolute; inset: 0; justify-content: center; gap: 5px; padding: 0 6px; opacity: 0; transform: translateY(4px); pointer-events: none; }
+.sr-b { position: absolute; inset: 0; justify-content: center; gap: 8px; padding: 0 10px; opacity: 0; transform: translateY(4px); pointer-events: none; }
 .sr .sr-rank { display: block; font-size: 12.5px; font-weight: 800; white-space: nowrap; }
 .sr .sr-b .sg-tag { font-size: 8.5px; font-weight: 700; color: rgb(255 255 255 / 0.6); white-space: nowrap; }
 @media (hover: hover) {

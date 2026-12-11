@@ -9,6 +9,7 @@ const T = {
     title: "Chances of winning", sub: "before the first minion, from the draft and the ten players",
     you: "Your team", them: "Enemy team", even: "Even", ahead: "for you", behind: "for them",
     factor: { champions: "Champions", lanes: "Lane matchups", ranks: "Ranks", form: "Season win rates", mastery: "Champion mastery", side: "Map side" } as Record<OddsFactor, string>,
+    short: { champions: "Picks", lanes: "Lanes", ranks: "Ranks", form: "Season", mastery: "Mastery", side: "Side" } as Record<OddsFactor, string>, estimate: "estimate",
     champions: (a: string, b: string) => `Average win rate of the picks: ${a} against ${b}`,
     lane: (a: string, b: string, wr: string, g: string) => `${a} against ${b}: ${wr} over ${g} games`,
     noLane: "No matchup with enough games",
@@ -24,6 +25,7 @@ const T = {
     title: "Chances de victoire", sub: "avant le premier sbire, d'après la draft et les dix joueurs",
     you: "Ton équipe", them: "Équipe adverse", even: "Égal", ahead: "pour toi", behind: "pour eux",
     factor: { champions: "Champions", lanes: "Duels de lane", ranks: "Rangs", form: "Victoires cette saison", mastery: "Maîtrise du champion", side: "Côté de la carte" } as Record<OddsFactor, string>,
+    short: { champions: "Picks", lanes: "Duels", ranks: "Rangs", form: "Saison", mastery: "Maîtrise", side: "Côté" } as Record<OddsFactor, string>, estimate: "estimation",
     champions: (a: string, b: string) => `Taux de victoire moyen des champions : ${a} contre ${b}`,
     lane: (a: string, b: string, wr: string, g: string) => `${a} contre ${b} : ${wr} sur ${g} parties`,
     noLane: "Aucun duel avec assez de parties",
@@ -79,32 +81,28 @@ export async function WinOdds({ allies, enemies, roles, platform, blueSide, lang
   };
   const you = Math.round(o.chance * 100);
   return (
-    <section className="card rise wo" aria-label={t.title}>
-      <header className="wo-head">
-        <h2 className="wo-title">{t.title}</h2>
-        <p className="wo-sub">{t.sub}</p>
-      </header>
-      <div className="wo-main">
-        <p className="wo-side is-ally"><b>{you} %</b><span>{t.you}</span></p>
-        <div className="wo-bar" role="img" aria-label={`${t.you} ${you} %, ${t.them} ${100 - you} %`}>
-          <span style={{ width: `${you}%` }} />
-        </div>
-        <p className="wo-side is-enemy"><b>{100 - you} %</b><span>{t.them}</span></p>
+    <section className="wo" aria-label={t.title}>
+      <p className="wo-head"><span>{t.title}</span><em title={t.note(o.ranked)}>{t.estimate}</em></p>
+      <div className="wo-main" role="img" aria-label={`${t.you} ${you} %, ${t.them} ${100 - you} %`}>
+        <b className="is-ally">{you} %</b>
+        <span className="wo-bar"><i style={{ width: `${you}%` }} /></span>
+        <b className="is-enemy">{100 - you} %</b>
       </div>
-      <ul className="wo-list">
+      {/* One dot per factor: its colour says which team it favours, its size how much. The sentence is in the tooltip. */}
+      <ul className="wo-dots">
         {FACTORS.map((k) => {
-          const pts = Math.round(o.parts[k] * 25 * 10) / 10;
+          const pts = o.parts[k] * 25, n = Math.abs(Math.round(pts));
           const tone = Math.abs(pts) < 0.5 ? "even" : pts > 0 ? "ally" : "enemy";
+          const verdict = tone === "even" ? t.even : `${f.n(n)} ${n > 1 ? t.pts : t.pt} ${pts > 0 ? t.ahead : t.behind}`;
           return (
-            <li key={k} className={`wo-row is-${tone}`}>
-              <span className="wo-name">{t.factor[k]}</span>
-              <span className="wo-why">{why[k]}</span>
-              <span className="wo-pts">{tone === "even" ? t.even : `${f.n(Math.abs(Math.round(pts)))} ${Math.abs(Math.round(pts)) > 1 ? t.pts : t.pt} ${pts > 0 ? t.ahead : t.behind}`}</span>
+            <li key={k} className={`is-${tone}`} title={`${t.factor[k]} · ${verdict}\n${why[k]}`}>
+              <i style={{ "--s": `${Math.min(14, 6 + 2 * Math.abs(pts))}px` } as React.CSSProperties} />
+              <span>{t.short[k]}</span>
+              <span className="sr-only">{verdict}. {why[k]}</span>
             </li>
           );
         })}
       </ul>
-      <p className="wo-note">{t.note(o.ranked)}</p>
     </section>
   );
 }

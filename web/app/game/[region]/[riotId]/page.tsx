@@ -300,6 +300,12 @@ export default async function GamePage({ params, searchParams }: Props) {
           <Link href={`/player/${region}/${riotId}`} className="rounded-full bg-white/[0.06] px-2.5 py-1 font-semibold text-ink ring-1 ring-white/10 hover:bg-white/[0.12]">{t.profile}</Link>
           {classic && <span className="ml-auto text-mute underline decoration-dotted underline-offset-2" title={t.rolesGuessedTip}>{t.rolesGuessed}</span>}
         </div>
+        {/* Ranks and mastery are looked up for ten players: streamed in, so nothing waits for them. */}
+        {classic && allies.length === 5 && enemies.length === 5 && (
+          <Suspense fallback={<div className="wo is-wait" aria-hidden />}>
+            <WinOdds allies={allies} enemies={enemies} roles={allies.map((p) => roleMap.get(p))} platform={reg.platform} blueSide={me.teamId === 100} lang={lang} />
+          </Suspense>
+        )}
         <Teams allies={allySlots} enemies={enemySlots} />
         {game.bannedChampions.some((b) => b.championId > 0) && (
           <div className="flex shrink-0 flex-wrap items-center gap-1 text-xs text-mute">
@@ -312,13 +318,7 @@ export default async function GamePage({ params, searchParams }: Props) {
         )}
       </aside>
 
-      <div className="min-w-0 space-y-5">
-        {/* Ranks and mastery are looked up for ten players: streamed in, so the build never waits for them. */}
-        {classic && allies.length === 5 && enemies.length === 5 && (
-          <Suspense fallback={null}>
-            <WinOdds allies={allies} enemies={enemies} roles={allies.map((p) => roleMap.get(p))} platform={reg.platform} blueSide={me.teamId === 100} lang={lang} />
-          </Suspense>
-        )}
+      <div className="min-w-0">
         {myChamp && rec && build ? (
           <BuildView
             championId={myChamp.id}

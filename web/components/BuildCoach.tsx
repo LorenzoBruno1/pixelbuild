@@ -133,7 +133,7 @@ export function BuildCoach({ start, pace, items, boots, builds, foes, t }: {
         )}
       </ol>
 
-      <div className="bc-foot">
+      <div className={`bc-foot ${notes.length === 0 ? "is-solo" : ""}`}>
         {/* What to do at the shop right now: the item being built, its parts in buying order. */}
         <div className="bc-buy">
           <p className="bc-cap">{t.nowBuy}</p>
@@ -162,6 +162,7 @@ export function BuildCoach({ start, pace, items, boots, builds, foes, t }: {
             </>
           )}
         </div>
+        {notes.length > 0 && (
         <ul className="bc-notes" aria-live="polite">
           {notes.map((n, i) => {
             const bought = n.so !== undefined && n.tone === "foe" && base.slots.slice(0, at).includes(n.so);
@@ -176,6 +177,7 @@ export function BuildCoach({ start, pace, items, boots, builds, foes, t }: {
             );
           })}
         </ul>
+        )}
       </div>
     </div>
   );

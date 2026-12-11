@@ -1372,6 +1372,17 @@ main { counter-reset: hud; }
 .bc-parts span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: rgb(255 255 255 / 0.86); }
 .bc-parts em { font-style: normal; font-variant-numeric: tabular-nums; color: var(--color-mute); }
 .bc-parts .is-rest span { grid-column: 1 / 3; color: var(--color-mute); }
+/* Nothing to explain yet: the shop block takes the full width, the parts side by side. */
+@media (min-width: 761px) {
+  .bc-foot.is-solo { grid-template-columns: minmax(0, 1fr); }
+  .bc-foot.is-solo .bc-buy { display: grid; grid-template-columns: 270px minmax(0, 1fr); column-gap: 30px; align-items: end; }
+  .bc-foot.is-solo .bc-cap { grid-column: 1 / -1; }
+  .bc-foot.is-solo .bc-goal { grid-row: 2 / 4; align-self: center; }
+  .bc-foot.is-solo .bc-order { grid-column: 2; margin-top: 0; }
+  .bc-foot.is-solo .bc-parts { grid-column: 2; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 0 26px; }
+  .bc-foot.is-solo .bc-parts span { white-space: normal; line-height: 1.2; }
+  .bc-foot.is-solo .bc-parts li, .bc-foot.is-solo .bc-parts li:first-child { border-top: 0; min-height: 44px; border-bottom: 1px solid rgb(255 255 255 / 0.09); }
+}
 .bc-notes { display: grid; align-content: start; gap: 12px; }
 .bc-note { padding-left: 14px; border-left: 2px solid var(--c); --c: var(--lane); animation: bc-note 220ms var(--ease-out); }
 .bc-note.is-foe { --c: var(--color-enemy); }

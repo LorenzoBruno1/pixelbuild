@@ -1358,12 +1358,20 @@ main { counter-reset: hud; }
 .bc-item > button:hover img { box-shadow: 0 0 0 1.5px rgb(255 255 255 / 0.5), 0 12px 26px -12px #000; }
 .bc-item.is-now > button:hover img { box-shadow: 0 0 0 2px var(--color-accent-hi), 0 0 34px -6px var(--color-accent); }
 .bc-foot { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 12px 30px; margin-top: 24px; padding: 18px 0 20px; border-top: 1px solid rgb(255 255 255 / 0.09); }
+.bc-goal { display: flex; align-items: center; gap: 12px; }
+.bc-goal img { flex: none; border-radius: 11px; box-shadow: 0 0 0 1.5px rgb(255 255 255 / 0.22); }
+.bc-goal p { display: grid; gap: 2px; min-width: 0; }
 .bc-buy-name { font-family: var(--font-display); font-size: 18px; font-weight: 700; line-height: 1.2; }
-.bc-parts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 10px; font-size: 12px; color: var(--color-mute); }
-.bc-parts span { display: inline-flex; align-items: center; gap: 5px; }
+.bc-total { font-size: 12px; color: var(--color-mute); font-variant-numeric: tabular-nums; }
+.bc-total b { font-family: var(--font-display); font-size: 14px; color: var(--color-accent-hi); }
+.bc-order { margin-top: 16px; font-size: 12px; color: var(--color-mute); }
+.bc-parts { margin-top: 4px; }
+.bc-parts li { display: grid; grid-template-columns: 26px minmax(0, 1fr) auto; align-items: center; gap: 10px; min-height: 38px; font-size: 13px; border-top: 1px solid rgb(255 255 255 / 0.07); }
+.bc-parts li:first-child { border-top: 0; }
 .bc-parts img { border-radius: 7px; }
-.bc-parts em { font-style: normal; font-variant-numeric: tabular-nums; }
-.bc-total b { font-family: var(--font-display); font-size: 14px; color: var(--color-accent-hi); } .bc-total i { font-style: normal; }
+.bc-parts span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: rgb(255 255 255 / 0.86); }
+.bc-parts em { font-style: normal; font-variant-numeric: tabular-nums; color: var(--color-mute); }
+.bc-parts .is-rest span { grid-column: 1 / 3; color: var(--color-mute); }
 .bc-notes { display: grid; align-content: start; gap: 12px; }
 .bc-note { padding-left: 14px; border-left: 2px solid var(--c); --c: var(--lane); animation: bc-note 220ms var(--ease-out); }
 .bc-note.is-foe { --c: var(--color-enemy); }

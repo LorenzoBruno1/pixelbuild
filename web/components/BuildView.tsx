@@ -454,7 +454,7 @@ const COACH = dict<{ labels: CoachLabels; ord: (n: number) => string; lane: Reco
   labels: {
     ask: "How is your game going?", states: { behind: "Behind", even: "Even", ahead: "Ahead" }, who: "Who is taking over on their side?", nobody: "Nobody", fedOne: "{n} is taking over", fedMany: "{n} are taking over", and: "and", after: "right after",
     so: "so", now: "Now", nowBuy: "At the shop now", done: "Bought", then: "Next", here: "I am on this item", boots: "Boots", gold: "gold",
-    clock: "Game time", ready: "≈ {m} min", first: "Tell us how the game is going: the build follows.", instead: "instead", already: "already bought", total: "in all",
+    clock: "Game time", ready: "≈ {m} min", first: "Tell us how the game is going: the build follows.", instead: "instead", already: "already bought", total: "in all", order: "Buy in this order", finish: "To finish the item",
   },
   ord: (n) => `${n}${["th", "st", "nd", "rd"][n > 3 ? 0 : n]}`,
   lane: { ahead: "You are ahead", behind: "You are behind" },
@@ -471,7 +471,7 @@ const COACH = dict<{ labels: CoachLabels; ord: (n: number) => string; lane: Reco
   labels: {
     ask: "Comment se passe ta partie ?", states: { behind: "En retard", even: "Égalité", ahead: "En avance" }, who: "Qui prend le dessus en face ?", nobody: "Personne", fedOne: "{n} prend le dessus", fedMany: "{n} prennent le dessus", and: "et", after: "juste après",
     so: "donc", now: "Maintenant", nowBuy: "À la boutique maintenant", done: "Acheté", then: "Ensuite", here: "J'en suis à cet objet", boots: "Bottes", gold: "or",
-    clock: "Temps de jeu", ready: "≈ {m} min", first: "Dis-nous comment se passe la partie : le build suit.", instead: "à la place", already: "déjà acheté", total: "en tout",
+    clock: "Temps de jeu", ready: "≈ {m} min", first: "Dis-nous comment se passe la partie : le build suit.", instead: "à la place", already: "déjà acheté", total: "en tout", order: "Achète dans cet ordre", finish: "Pour finir l'objet",
   },
   ord: (n) => `${n}ᵉ`,
   lane: { ahead: "Tu es en avance", behind: "Tu es en retard" },

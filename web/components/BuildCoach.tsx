@@ -10,7 +10,7 @@ export type CoachLabels = {
   ask: string; states: Record<LaneState, string>; who: string; nobody: string; so: string;
   /** "{n}" is replaced by the names. */ fedOne: string; fedMany: string; and: string; /** Said of an answer that is not the very next purchase. */ after: string;
   now: string; nowBuy: string; done: string; then: string; here: string; boots: string; gold: string;
-  clock: string; /** "{m}" is replaced by the minute. */ ready: string; first: string; instead: string; already: string; total: string;
+  clock: string; /** "{m}" is replaced by the minute. */ ready: string; first: string; instead: string; already: string; total: string; order: string; finish: string;
 };
 
 const STATES: LaneState[] = ["behind", "even", "ahead"];
@@ -61,6 +61,8 @@ export function BuildCoach({ start, pace, items, boots, builds, foes, t }: {
   for (const id of wanted) if (!base.slots.slice(0, at).includes(id)) fresh.set(id, "foe");
   const feet = asked ?? boots;
   const cur = items[slots[at]];
+  // What is left to pay once every part is bought.
+  const rest = cur.gold - cur.parts.reduce((g, p) => g + p.gold, 0);
   // One line per purchase, naming every enemy it answers; an enemy with no answer keeps its own line.
   const lines: (CoachNote & { tone: string })[] = [];
   for (const id of [...wanted, ...(asked !== undefined ? [asked] : [])]) {
@@ -135,17 +137,30 @@ export function BuildCoach({ start, pace, items, boots, builds, foes, t }: {
         {/* What to do at the shop right now: the item being built, its parts in buying order. */}
         <div className="bc-buy">
           <p className="bc-cap">{t.nowBuy}</p>
-          <p className="bc-buy-name">{cur.name}</p>
-          <p className="bc-parts">
-            {cur.parts.map((p, k) => (
-              <span key={`${p.id}-${k}`} title={p.name}>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={icon("item", p.id)} alt={p.name} width={26} height={26} />
-                <em>{p.gold}</em>
-              </span>
-            ))}
-            <span className="bc-total"><b>{cur.gold}</b> {t.gold}{cur.parts.length > 0 && <i> {t.total}</i>}</span>
-          </p>
+          <div className="bc-goal">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={icon("item", cur.id)} alt="" width={44} height={44} />
+            <p>
+              <span className="bc-buy-name">{cur.name}</span>
+              <span className="bc-total"><b>{cur.gold}</b> {t.gold}{cur.parts.length > 0 && ` ${t.total}`}</span>
+            </p>
+          </div>
+          {cur.parts.length > 0 && (
+            <>
+              <p className="bc-order">{t.order}</p>
+              <ol className="bc-parts">
+                {cur.parts.map((p, k) => (
+                  <li key={`${p.id}-${k}`}>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={icon("item", p.id)} alt="" width={26} height={26} />
+                    <span>{p.name}</span>
+                    <em>{p.gold}</em>
+                  </li>
+                ))}
+                {rest > 0 && <li className="is-rest"><span>{t.finish}</span><em>{rest}</em></li>}
+              </ol>
+            </>
+          )}
         </div>
         <ul className="bc-notes" aria-live="polite">
           {notes.length === 0 && <li className="bc-note is-idle"><p>{t.first}</p></li>}

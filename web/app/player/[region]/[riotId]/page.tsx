@@ -1687,10 +1687,6 @@ export default async function PlayerPage({ params, searchParams }: Props) {
               <span className="inline-flex items-center gap-2">
                 <span className="text-base font-semibold text-mute">#{account.tagLine}</span>
                 <span className="cap rounded bg-white/[0.08] px-1.5 py-0.5 text-[10px] font-bold leading-none tracking-wider ring-1 ring-white/10">{reg.label}</span>
-                {/* Reload the profile: a small round button beside the name, so the line under it keeps to the two badges. */}
-                <a href={self} title={t.update} aria-label={t.update} className="pf-refresh">
-                  <svg aria-hidden viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9" /><path d="M13.6 2.2v2.7h-2.7" /></svg>
-                </a>
               </span>
             </h1>
             {/* The player's own words: plain text (React escapes it), never HTML. */}
@@ -1710,6 +1706,11 @@ export default async function PlayerPage({ params, searchParams }: Props) {
           </Link>
           {champView ? <span aria-current="page" className={tabCls(true)}>{t.champsTab}</span> : <Link href={`${self}?view=champions`} className={tabCls(false)}>{t.champsTab}</Link>}
           <Link href="/build" className={tabCls(false)}>{t.builds}</Link>
+          {/* Reload the profile: at the far end of the tab bar, away from the name and its badges. */}
+          <a href={self} className="pf-refresh">
+            <svg aria-hidden viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9" /><path d="M13.6 2.2v2.7h-2.7" /></svg>
+            {t.update}
+          </a>
         </nav>
       </section>
 

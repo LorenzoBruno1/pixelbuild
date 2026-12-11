@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GoldIcon } from "@/components/GoldIcon";
 import { Icon } from "@/components/Icon";
 import { itemText } from "@/lib/items";
 import type { Lang } from "@/lib/i18n";
@@ -29,14 +30,14 @@ const PICK: Record<number, { k: string; fr: [string, string]; en: [string, strin
 
 const T = {
   fr: {
-    quest: "La quête", total: "PO à gagner", how: "Avec Atlas : tuer des sbires ou toucher un ennemi près d'un allié.",
-    q: [["400 PO", "1re amélioration, des balises"], ["+800 PO", "version finale, +200 PV"], ["Gratuit", "tu choisis 1 des 5, hors combat"]],
+    quest: "La quête", total: "à gagner", how: "Avec Atlas : tuer des sbires ou toucher un ennemi près d'un allié.",
+    q: [["400", "1re amélioration, des balises"], ["+800", "version finale, +200 PV"], ["Gratuit", "tu choisis 1 des 5, hors combat"]],
     pick: "Lequel choisir", pickSub: "selon ton champion", typical: "Pour", you: "Cet objet",
     note: "Ces objets ne s'achètent jamais : nos parties ne les comptent pas encore, d'où l'absence de chiffres mesurés ici.",
   },
   en: {
-    quest: "The quest", total: "gold to earn", how: "With World Atlas: kill minions or hit an enemy next to an ally.",
-    q: [["400 gold", "first upgrade, wards"], ["+800 gold", "final form, +200 health"], ["Free", "pick 1 of the 5, out of combat"]],
+    quest: "The quest", total: "to earn", how: "With World Atlas: kill minions or hit an enemy next to an ally.",
+    q: [["400", "first upgrade, wards"], ["+800", "final form, +200 health"], ["Free", "pick 1 of the 5, out of combat"]],
     pick: "Which one to pick", pickSub: "by champion", typical: "For", you: "This item",
     note: "These items are never bought: our games don't count them yet, hence no measured numbers here.",
   },
@@ -83,9 +84,9 @@ export function QuestKeys({ id, lang, f }: { id: number; lang: Lang; f: { n: (x:
   // Ringed and tinted in the colour of this upgrade, the same as its card below.
   return (
     <div className="sq-keys" style={{ "--k": PICK[id]?.k ?? "#c49cff" } as React.CSSProperties}>
-      <p className="sq-keys-h"><span>{t.quest}</span><b>{f.n(1200)}</b><small>{t.total}</small></p>
+      <p className="sq-keys-h"><span>{t.quest}</span><b className="inline-flex items-center gap-1.5"><GoldIcon size={20} />{f.n(1200)}</b><small>{t.total}</small></p>
       <ol>
-        {t.q.map(([a, b], i) => <li key={a} className={i === 2 ? "is-end" : ""}><b>{a}</b><span>{b}</span></li>)}
+        {t.q.map(([a, b], i) => <li key={a} className={i === 2 ? "is-end" : ""}><b className="inline-flex items-center gap-1.5">{i < 2 && <GoldIcon size={13} />}{a}</b><span>{b}</span></li>)}
       </ol>
       <p className="sq-keys-how">{t.how}</p>
     </div>

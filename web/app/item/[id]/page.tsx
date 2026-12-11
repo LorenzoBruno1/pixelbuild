@@ -29,7 +29,7 @@ const T = dict(
     noDrivers: "Players buy it the same way whatever the enemy comp: it is a core item, not a reaction.",
     who: "Who builds it", whoSub: "most games first",
     share: (p: string) => `${p} of their games`,
-    left: (g: string) => `${g} more to finish`, recipe: "Recipe", buildsFrom: "Built from", buildsInto: "Builds into",
+    left: (g: React.ReactNode): React.ReactNode => <>{g} more to finish</>, recipe: "Recipe", buildsFrom: "Built from", buildsInto: "Builds into",
     sources: "Sources", sourcesNote: "Official stats: Riot Data Dragon, patch",
     ourData: (games: string) => `Measured data: our ${games} high-elo games.`,
     dataNote: "From our comp model: how much each trait of the enemy team changes how often players finish this item, all champions together.",
@@ -41,7 +41,7 @@ const T = dict(
       allyHeavyCC: ["crowd control on your team", "crowd control on your team"],
     } as Record<string, [string, string]>,
     against: "Against",
-    value: "Stats for the price", pay: "You pay", get: "You get", gold: "gold", valueSub: (g: string) => `${g} gold of stats`, valueNote: "Its stats bought separately, passive not counted",
+    value: "Stats for the price", pay: "You pay", get: "You get", ofStats: "of stats", valueNote: "Its stats bought separately, passive not counted",
     when: "When to buy it", whenSub: "which completed item it is, and when",
     nth: ["1st item", "2nd item", "3rd item"] as string[], mostly: (n: string, m: string) => `Mostly as ${n}${m}`, around: (m: number) => `, around ${m} min`,
     ofBuys: "of its buys", rare: "Almost never", wins: "wins", minute: (m: number) => `${m} min`,
@@ -67,7 +67,7 @@ const T = dict(
       noDrivers: "Les joueurs l'achètent de la même façon quelle que soit la compo adverse : c'est un objet de base, pas une réaction.",
       who: "Qui l'achète", whoSub: "les plus joués d'abord",
       share: (p: string) => `${p} de leurs parties`,
-      left: (g) => `encore ${g}`, recipe: "Recette", buildsFrom: "Se construit avec", buildsInto: "Mène à",
+      left: (g) => <>encore {g}</>, recipe: "Recette", buildsFrom: "Se construit avec", buildsInto: "Mène à",
       sources: "Sources", sourcesNote: "Statistiques officielles : Riot Data Dragon, patch",
       ourData: (games: string) => `Données mesurées : nos ${games} parties high-elo.`,
       dataNote: "D'après notre modèle de compo : à quel point chaque trait de l'équipe adverse change la fréquence d'achat de cet objet, tous champions confondus.",
@@ -85,7 +85,7 @@ const T = dict(
         allyHeavyCC: ["du contrôle dans ton équipe", "du contrôle dans ton équipe"],
       },
       against: "Contre les",
-      value: "Stats pour le prix", pay: "Tu paies", get: "Tu reçois", gold: "PO", valueSub: (g: string) => `${g} PO de stats`, valueNote: "Ses stats achetées séparément, passif non compté",
+      value: "Stats pour le prix", pay: "Tu paies", get: "Tu reçois", ofStats: "de stats", valueNote: "Ses stats achetées séparément, passif non compté",
       when: "Quand l'acheter", whenSub: "en quel objet fini, et à quelle minute",
       nth: ["1er objet", "2e objet", "3e objet"], mostly: (n: string, m: string) => `Surtout en ${n}${m}`, around: (m: number) => `, vers ${m} min`,
       ofBuys: "de ses achats", rare: "Presque jamais", wins: "victoires", minute: (m: number) => `${m} min`,
@@ -269,8 +269,8 @@ function Value({ v, lang }: { v: { worth: number; ratio: number }; lang: Lang })
     <div className={`ip-value ${diff >= 0 ? "is-up" : "is-low"}`} title={t.valueNote}>
       <p><small>{t.value}</small><b>{diff >= 0 ? "+" : "−"}{Math.abs(diff)} %</b></p>
       <ul>
-        <li><em>{t.pay}</em><i style={{ width: `${(price / top) * 100}%` }} /><span>{f.n(price)} {t.gold}</span></li>
-        <li className="is-get"><em>{t.get}</em><i style={{ width: `${(v.worth / top) * 100}%` }} /><span>{t.valueSub(f.n(v.worth))}</span></li>
+        <li><em>{t.pay}</em><i style={{ width: `${(price / top) * 100}%` }} /><span><Coins value={f.n(price)} size={11} /></span></li>
+        <li className="is-get"><em>{t.get}</em><i style={{ width: `${(v.worth / top) * 100}%` }} /><span><Coins value={f.n(v.worth)} size={11} /> {t.ofStats}</span></li>
       </ul>
     </div>
   );
@@ -322,7 +322,7 @@ export default async function ItemPage({ params }: Props) {
                     <h1 className="font-cond text-3xl font-bold uppercase leading-none tracking-[0.01em] sm:text-4xl">{text.name}</h1>
                     <div className="mt-2 flex flex-wrap items-center gap-1.5">
                       <span className="flex items-center gap-1.5 rounded-md bg-white/[0.06] px-2 py-0.5 text-sm font-semibold">
-                        <GoldIcon size={14} />
+                        {gold > 0 && !upgrade && <GoldIcon size={14} />}
                         {gold > 0 && !upgrade ? f.n(gold) : t.free}
                       </span>
                       {quest ? <span className="ip-start is-quest">{t.quest}</span> : starter && <span className="ip-start">{t.starter}</span>}
@@ -374,7 +374,7 @@ export default async function ItemPage({ params }: Props) {
                               <span className="block truncate text-sm font-semibold">{itemText(x, lang)?.name ?? x}</span>
                               <span className="mt-0.5 flex items-center gap-1.5 text-xs text-mute">
                                 <Coins value={f.n(cost)} size={11} />
-                                {cost > gold && <span>· {t.left(f.n(cost - gold))}</span>}
+                                {cost > gold && <span className="inline-flex items-center gap-1">· {t.left(<Coins value={f.n(cost - gold)} size={11} />)}</span>}
                               </span>
                               {big && big.games > 0 && (
                                 <span className="mt-1 flex items-center gap-1.5">

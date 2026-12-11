@@ -9,6 +9,7 @@ import { COMMON, dict, fmt, type Lang } from "@/lib/i18n";
 import { getLang } from "@/lib/lang";
 import { championsWith, itemGuide, itemInfo, itemText, type ItemInfo } from "@/lib/items";
 import { QuestKeys, SupportQuest, isQuestItem } from "./SupportQuest";
+import { JunglePets, isJunglePet } from "./JunglePets";
 import { goldValue, itemInsights, starterInfo, type Combo, type Insights } from "./insights";
 
 type Props = { params: Promise<{ id: string }> };
@@ -416,6 +417,9 @@ export default async function ItemPage({ params }: Props) {
 
         {/* ───────── The support quest: how the item is earned and the five upgrades to pick from ───────── */}
         {quest && <SupportQuest id={id} lang={lang} Bar={Bar} />}
+
+        {/* ───────── A jungle companion: the three of them side by side, since the only choice is which one ───────── */}
+        {isJunglePet(id) && <JunglePets id={id} lang={lang} Bar={Bar} />}
 
         {/* ───────── When to buy it, and what it goes with ───────── */}
         {ins?.main && (

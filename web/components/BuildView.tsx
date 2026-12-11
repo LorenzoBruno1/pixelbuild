@@ -448,7 +448,7 @@ const COACH = dict<{ labels: CoachLabels; ord: (n: number) => string; lane: Reco
   fed: (name: string) => string; now: string; boots: string; why: Record<Why, string>; damage: Record<"ap" | "ad" | "mixed", string>; tags: Record<string, string>;
   played: (rate: string, me: string) => string; none: (me: string) => string }>({
   labels: {
-    ask: "How is your game going?", states: { behind: "Behind", even: "Even", ahead: "Ahead" }, who: "Who is taking over on their side?", nobody: "Nobody",
+    ask: "How is your game going?", states: { behind: "Behind", even: "Even", ahead: "Ahead" }, who: "Who is taking over on their side?", nobody: "Nobody", fedOne: "{n} is taking over", fedMany: "{n} are taking over", and: "and", after: "right after",
     so: "so", now: "Now", nowBuy: "At the shop now", done: "Bought", then: "Next", here: "I am on this item", boots: "Boots", gold: "gold",
     clock: "Game time", ready: "≈ {m} min", first: "Tell us how the game is going: the build follows.", instead: "instead", already: "already bought", total: "in all",
   },
@@ -458,14 +458,14 @@ const COACH = dict<{ labels: CoachLabels; ord: (n: number) => string; lane: Reco
   laneWhy: (share, was, wasShare, st) => `${share} of players who are ${st} buy it there, against ${wasShare} for ${was}.`,
   laneSame: (me) => `The build stays: ${me} players keep the same order, ahead or behind.`,
   fed: (name) => `${name} is taking over`, now: "as your next buy", boots: "for boots",
-  why: { armor: "armor against their physical damage", mr: "magic resist against their spells", antiheal: "cuts their healing by 40%", pen: "cuts through their resistances", tenacity: "their crowd control lasts 30% less" },
+  why: { armor: "armor against physical damage", mr: "magic resist against spells", antiheal: "cuts healing by 40%", pen: "cuts through resistances", tenacity: "crowd control lasts 30% less" },
   damage: { ap: "Magic damage", ad: "Physical damage", mixed: "Mixed damage" },
   tags: { Tank: "tank", Assassin: "assassin", Healer: "healer", HeavyCC: "heavy crowd control" },
   played: (rate, me) => `built by ${rate} of ${me} players`,
   none: (me) => `${me} players have no item for this: keep your build.`,
 }, { fr: {
   labels: {
-    ask: "Comment se passe ta partie ?", states: { behind: "En retard", even: "Égalité", ahead: "En avance" }, who: "Qui prend le dessus en face ?", nobody: "Personne",
+    ask: "Comment se passe ta partie ?", states: { behind: "En retard", even: "Égalité", ahead: "En avance" }, who: "Qui prend le dessus en face ?", nobody: "Personne", fedOne: "{n} prend le dessus", fedMany: "{n} prennent le dessus", and: "et", after: "juste après",
     so: "donc", now: "Maintenant", nowBuy: "À la boutique maintenant", done: "Acheté", then: "Ensuite", here: "J'en suis à cet objet", boots: "Bottes", gold: "or",
     clock: "Temps de jeu", ready: "≈ {m} min", first: "Dis-nous comment se passe la partie : le build suit.", instead: "à la place", already: "déjà acheté", total: "en tout",
   },
@@ -475,7 +475,7 @@ const COACH = dict<{ labels: CoachLabels; ord: (n: number) => string; lane: Reco
   laneWhy: (share, was, wasShare, st) => `${share} des joueurs ${st === "ahead" ? "en avance" : "en retard"} le prennent à cette place, contre ${wasShare} pour ${was}.`,
   laneSame: (me) => `Le build ne bouge pas : les joueurs de ${me} gardent le même ordre, en avance comme en retard.`,
   fed: (name) => `${name} prend le dessus`, now: "dès ton prochain achat", boots: "pour tes bottes",
-  why: { armor: "de l'armure contre ses dégâts physiques", mr: "de la résistance magique contre ses sorts", antiheal: "coupe ses soins de 40 %", pen: "traverse ses résistances", tenacity: "ses contrôles durent 30 % moins longtemps" },
+  why: { armor: "de l'armure contre les dégâts physiques", mr: "de la résistance magique contre les sorts", antiheal: "coupe les soins de 40 %", pen: "traverse les résistances", tenacity: "les contrôles durent 30 % moins longtemps" },
   damage: { ap: "Dégâts magiques", ad: "Dégâts physiques", mixed: "Dégâts mixtes" },
   tags: { Tank: "tank", Assassin: "assassin", Healer: "soigneur", HeavyCC: "gros contrôles" },
   played: (rate, me) => `joué par ${rate} des ${me}`,
@@ -510,7 +510,8 @@ async function Coach({ build, data, me, enemies, start }: { build: Build; data: 
       items: ans.filter((a) => !a.boots).map((a) => a.item),
       boots: ans.find((a) => a.boots)?.item,
       notes: ans.length
-        ? ans.map((a) => ({ cause: c.fed(e.name), so: a.item, tail: a.boots ? c.boots : c.now, why: `${kind} : ${c.why[a.why]}${a.rate ? ` · ${c.played(pct(a.rate, 0), me)}` : ""}.`.replace(" :", lang === "fr" ? " :" : ":") }))
+        ? ans.map((a) => ({ cause: c.fed(e.name), so: a.item, tail: a.boots ? c.boots : c.now, why: `${kind}${lang === "fr" ? " : " : ": "}${c.why[a.why]}${a.rate ? ` · ${c.played(pct(a.rate, 0), me)}` : ""}.`,
+            plain: `${c.why[a.why][0].toUpperCase()}${c.why[a.why].slice(1)}${a.rate ? ` · ${c.played(pct(a.rate, 0), me)}` : ""}.` }))
         : [{ cause: c.fed(e.name), why: `${kind}. ${c.none(me)}` }],
     };
   });

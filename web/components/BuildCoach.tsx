@@ -4,10 +4,11 @@ import { moveTo, type LaneState } from "@/lib/adapt";
 
 export type CoachItem = { id: number; name: string; gold: number; parts: { id: number; name: string; gold: number }[] };
 /** One "this happens, so do that" line. `so`: the item it brings in (none: the build stays). */
-export type CoachNote = { cause: string; so?: number; tail?: string; why: string };
+export type CoachNote = { cause: string; so?: number; tail?: string; why: string; /** The reason without the description of one enemy: used when the line answers several. */ plain?: string };
 export type CoachFoe = { id: string; name: string; notes: CoachNote[]; items: number[]; boots?: number };
 export type CoachLabels = {
   ask: string; states: Record<LaneState, string>; who: string; nobody: string; so: string;
+  /** "{n}" is replaced by the names. */ fedOne: string; fedMany: string; and: string; /** Said of an answer that is not the very next purchase. */ after: string;
   now: string; nowBuy: string; done: string; then: string; here: string; boots: string; gold: string;
   clock: string; /** "{m}" is replaced by the minute. */ ready: string; first: string; instead: string; already: string; total: string;
 };
@@ -17,7 +18,7 @@ const icon = (kind: string, id: string | number) => `/dd/${kind}/${id}.webp`;
 
 /**
  * The build that follows the game. The player says, in one click each, how the lane goes and which enemy is taking over;
- * the build reorders itself and says why. The game clock tells which item is being bought now; a click on an item corrects it.
+ * (several can be chosen: top and mid, say); the build reorders itself and says why. The game clock tells which item is being bought now; a click on an item corrects it.
  * Every build and sentence is prepared on the server: this only chooses between them.
  */
 export function BuildCoach({ start, pace, items, boots, builds, foes, t }: {
@@ -26,7 +27,7 @@ export function BuildCoach({ start, pace, items, boots, builds, foes, t }: {
   builds: Record<LaneState, { slots: number[]; notes: CoachNote[] }>; foes: CoachFoe[]; t: CoachLabels;
 }) {
   const [state, setState] = useState<LaneState>("even");
-  const [foe, setFoe] = useState<string | null>(null);
+  const [fed, setFed] = useState<string[]>([]);
   const [here, setHere] = useState<number | null>(null);
   // The clock starts after the page is in the browser: the server does not know the reader's time.
   const [now, setNow] = useState<number | null>(null);
@@ -41,20 +42,35 @@ export function BuildCoach({ start, pace, items, boots, builds, foes, t }: {
   const base = builds[state];
   const last = base.slots.length - 1;
   const at = Math.min(last, here ?? (secs === null ? 0 : pace.filter((m) => m * 60 <= secs).length));
-  const threat = foes.find((f) => f.id === foe);
+  // The enemies taking over, in the order they were chosen. Their answers are pooled: the same item asked for twice is bought once.
+  const threats = fed.flatMap((id) => foes.filter((f) => f.id === id));
+  const names = (fs: CoachFoe[]) => fs.map((f) => f.name).join(fs.length > 2 ? ", " : ` ${t.and} `);
+  const cause = (fs: CoachFoe[]) => (fs.length > 1 ? t.fedMany : t.fedOne).replace("{n}", names(fs));
+  // At most three answers enter the build, so its first item and part of its core always stay.
+  const wanted = [...new Set(threats.flatMap((f) => f.items))].slice(0, 3);
+  // Boots: the pair most of the chosen enemies call for; a tie goes to the first one chosen.
+  const votes = new Map<number, number>();
+  for (const f of threats) if (f.boots !== undefined) votes.set(f.boots, (votes.get(f.boots) ?? 0) + 1);
+  const asked = [...votes].sort((x, y) => y[1] - x[1])[0]?.[0];
   // An answer to a fed enemy is the next purchase; one already bought stays where it is.
   let slots = base.slots;
   const put = Math.max(1, at);
-  for (const id of [...(threat?.items ?? [])].reverse()) if (!slots.slice(0, at).includes(id)) slots = moveTo(slots, id, put);
+  for (const id of [...wanted].reverse()) if (!slots.slice(0, at).includes(id)) slots = moveTo(slots, id, put);
   const fresh = new Map<number, "foe" | "lane">();
   for (const n of base.notes) if (n.so) fresh.set(n.so, "lane");
-  for (const id of threat?.items ?? []) if (!base.slots.slice(0, at).includes(id)) fresh.set(id, "foe");
-  const feet = threat?.boots ?? boots;
+  for (const id of wanted) if (!base.slots.slice(0, at).includes(id)) fresh.set(id, "foe");
+  const feet = asked ?? boots;
   const cur = items[slots[at]];
-  const notes: (CoachNote & { tone: string })[] = [
-    ...base.notes.map((n) => ({ ...n, tone: state })),
-    ...(threat?.notes ?? []).map((n) => ({ ...n, tone: "foe" })),
-  ];
+  // One line per purchase, naming every enemy it answers; an enemy with no answer keeps its own line.
+  const lines: (CoachNote & { tone: string })[] = [];
+  for (const id of [...wanted, ...(asked !== undefined ? [asked] : [])]) {
+    const by = threats.filter((f) => f.notes.some((n) => n.so === id));
+    const n = by[0]?.notes.find((x) => x.so === id);
+    if (n) lines.push({ ...n, cause: cause(by), why: by.length > 1 ? n.plain ?? n.why : n.why, tail: wanted.indexOf(id) > 0 ? t.after : n.tail, tone: "foe" });
+  }
+  const idle = threats.filter((f) => f.notes.every((n) => n.so === undefined));
+  if (idle.length) lines.push({ cause: cause(idle), why: idle[0].notes[0]?.why ?? "", tone: "foe" });
+  const notes = [...base.notes.map((n) => ({ ...n, tone: state as string })), ...lines];
 
   return (
     <div className="bc" data-state={state}>
@@ -72,12 +88,12 @@ export function BuildCoach({ start, pace, items, boots, builds, foes, t }: {
             <legend>{t.who}</legend>
             <div className="bc-foes">
               {foes.map((f) => (
-                <button key={f.id} type="button" className="bc-foe" aria-pressed={foe === f.id} aria-label={f.name} title={f.name} onClick={() => setFoe(foe === f.id ? null : f.id)}>
+                <button key={f.id} type="button" className="bc-foe" aria-pressed={fed.includes(f.id)} aria-label={f.name} title={f.name} onClick={() => setFed(fed.includes(f.id) ? fed.filter((x) => x !== f.id) : [...fed, f.id])}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={icon("champion", f.id)} alt="" width={40} height={40} />
                 </button>
               ))}
-              <span className="bc-foe-name">{threat ? threat.name : t.nobody}</span>
+              <span className={`bc-foe-name ${threats.length ? "is-on" : ""}`}>{threats.length ? names(threats) : t.nobody}</span>
             </div>
           </fieldset>
         )}
@@ -104,7 +120,7 @@ export function BuildCoach({ start, pace, items, boots, builds, foes, t }: {
           );
         })}
         {feet !== undefined && items[feet] && (
-          <li className={`bc-item is-boots ${threat?.boots ? "is-new is-foe" : ""}`}>
+          <li className={`bc-item is-boots ${asked !== undefined && asked !== boots ? "is-new is-foe" : ""}`}>
             <span className="bc-when">{t.boots}</span>
             <span className="bc-ic">
               {/* eslint-disable-next-line @next/next/no-img-element */}

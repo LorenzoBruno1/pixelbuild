@@ -831,6 +831,38 @@ function Loadout({ p, size, L }: { p: MatchPlayer; size: number; L: L }) {
 
 const OBJ = ["tower", "dragon", "baron", "horde", "riftHerald"];
 /** The ten players of a game, team by team: what the row above summarises for one of them. */
+/** The score gap between two same-role players from which a lane is named ("ADC diff"). */
+const DIFF_MIN = 30;
+/**
+ * Lane against lane, as a thin strip in a game's details: for each role, our player's game score and the enemy's.
+ * The widest gap, when wide enough, is named ("ADC diff"): the lane that decided the game, for us or against us.
+ */
+function LaneDiff({ l, L }: { l: Line; L: L }) {
+  const lanes = Object.keys(ROLE_SHORT).flatMap((role) => {
+    const a = l.teams[0].find((p) => p.teamPosition === role), b = l.teams[1].find((p) => p.teamPosition === role);
+    return a && b ? [{ role, a, b, d: a.score - b.score }] : [];
+  });
+  if (lanes.length < 5) return null;
+  const top = [...lanes].sort((x, y) => Math.abs(y.d) - Math.abs(x.d))[0];
+  const named = Math.abs(top.d) >= DIFF_MIN ? top.role : null;
+  const fr = L.lang === "fr";
+  return (
+    <div className="ld" aria-label={fr ? "Lane contre lane" : "Lane against lane"}>
+      {lanes.map(({ role, a, b, d }) => (
+        <span key={role} className={`ld-lane ${role === named ? (d > 0 ? "is-up" : "is-down") : ""} ${a.puuid === l.me.puuid ? "is-me" : ""}`}
+          title={`${championByKey(a.championId)?.name ?? ""} ${a.score} · ${championByKey(b.championId)?.name ?? ""} ${b.score}`}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={`/dd/position/${role}.svg`} alt={ROLE_SHORT[role]} width={12} height={12} />
+          <b className={d >= 0 ? "" : "is-low"}>{a.score}</b>
+          <i aria-hidden>–</i>
+          <b className={d <= 0 ? "" : "is-low"}>{b.score}</b>
+          {role === named && <em>{ROLE_SHORT[role]} diff</em>}
+        </span>
+      ))}
+    </div>
+  );
+}
+
 function Detail({ l, region, puuid, L }: { l: Line; region: string; puuid: string; L: L }) {
   const { t, d } = L;
   const top = Math.max(1, ...l.teams.flat().map((p) => p.totalDamageDealtToChampions));
@@ -845,6 +877,7 @@ function Detail({ l, region, puuid, L }: { l: Line; region: string; puuid: strin
           <svg aria-hidden className="an-go" viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
         </Link>
       )}
+      {!l.remake && <LaneDiff l={l} L={L} />}
       {l.teams.map((team, side) => {
         const win = team[0]?.win, kills = team.reduce((n, p) => n + p.kills, 0);
         return (

@@ -1369,7 +1369,6 @@ function Row({ l, now, region, puuid, L, snaps, bs, dr }: { l: Line; now: number
           {/* Same as our side: the lane opponent in front, their partner smaller behind on the right. */}
           <span className="relative z-10">{portrait(l.foe, 38, t.against, "duo-front")}{roleIcon(l.foe?.teamPosition, "-bottom-1 -left-1 size-4", 11)}</span>
           {foeMate && <span className="duo-back relative -ml-2 self-end max-xl:hidden">{portrait(foeMate, 26, t.against)}{roleIcon(foeMate.teamPosition, "-bottom-1 -right-1 size-[13px]", 9)}</span>}
-          <span className="absolute -left-1.5 -top-1.5 z-20 rounded bg-[#141722] px-1 text-[8px] font-extrabold text-mute ring-1 ring-white/15">{t.vs}</span>
         </span>)}
       </div>
       <div className="flex shrink-0 items-center gap-2.5 max-sm:ml-auto">
@@ -1398,7 +1397,7 @@ function Stat({ label, children }: { label: string; children: React.ReactNode })
   return <div className="text-center"><p className="cap text-[10px] font-bold text-mute">{label}</p>{children}</div>;
 }
 
-async function History({ cluster, puuid, queue, region, L, snaps, solo, reload, part, form }: { cluster: string; puuid: string; queue?: number; region: string; L: L; snaps?: Snap[]; solo?: Rank | null; /** The profile's own address: shows the update button beside the title. */ reload?: string; part: "summary" | "list" | "top"; /** Design trial: "lab" shows the proposals for this block under it. */ form?: string }) {
+async function History({ cluster, puuid, queue, region, L, snaps, solo, part, form }: { cluster: string; puuid: string; queue?: number; region: string; L: L; snaps?: Snap[]; solo?: Rank | null; part: "summary" | "list" | "top"; /** Design trial: "lab" shows the proposals for this block under it. */ form?: string }) {
   const { t, f, d } = L;
   let lines, failed;
   try { ({ lines, failed } = await loadLines(cluster, puuid, queue)); } catch { return part !== "list" ? null : <Busy what={t.busy(t.history)} />; }
@@ -1432,15 +1431,7 @@ async function History({ cluster, puuid, queue, region, L, snaps, solo, reload, 
     return (
       <div className="top-col">
         <div className="top-title flex items-center justify-between gap-3">
-          <h2 className={`${HEAD} flex items-center gap-2`}>
-            {t.lastGames(lines.length)}
-            {/* Fetch the latest games: beside the title of the block it refreshes. */}
-            {reload && (
-              <a href={reload} title={t.update} aria-label={t.update} className="pf-refresh">
-                <svg aria-hidden viewBox="0 0 16 16" width="11" height="11" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9" /><path d="M13.6 2.2v2.7h-2.7" /></svg>
-              </a>
-            )}
-          </h2>
+          <h2 className={HEAD}>{t.lastGames(lines.length)}</h2>
           {streak.n >= 2 && (
             <span className={`inline-flex items-center gap-1 text-[11px] font-bold ${streak.win ? "ink-win" : "ink-loss"}`}>
               {/* A win streak burns: a small flame beside the count. */}
@@ -1667,6 +1658,11 @@ export default async function PlayerPage({ params, searchParams }: Props) {
       <div className="pf-backdrop" aria-hidden />
       <section className={`${PANEL} rise`} style={{ position: "relative", zIndex: 20 }}>
         <Suspense fallback={null}><BannerArt cluster={reg.cluster} puuid={account.puuid} queue={queue} pick={prefs ? { champion: prefs.bannerChampion, skin: prefs.bannerSkin } : undefined} /></Suspense>
+        {/* Reload the whole profile: in the header's top right corner, over the art. */}
+        <a href={self} className="pf-refresh">
+          <svg aria-hidden viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9" /><path d="M13.6 2.2v2.7h-2.7" /></svg>
+          {t.update}
+        </a>
         <div className="flex flex-wrap items-center gap-x-5 gap-y-4 p-5" style={{ position: "relative" }}>
           <span className="relative shrink-0">
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -1739,7 +1735,7 @@ export default async function PlayerPage({ params, searchParams }: Props) {
         {/* The last 20 games (follow the queue filter), beside the curve. */}
         <div className="flex min-w-0 flex-col border-white/[0.07] max-lg:border-t lg:border-l">
           <Suspense key={`t-${tab[0]}`} fallback={<div className="skel m-4 h-32 rounded-lg" />}>
-            <History part="top" cluster={reg.cluster} puuid={account.puuid} queue={queue} region={region} L={L} form={form} reload={self} />
+            <History part="top" cluster={reg.cluster} puuid={account.puuid} queue={queue} region={region} L={L} form={form} />
           </Suspense>
         </div>
       </section>

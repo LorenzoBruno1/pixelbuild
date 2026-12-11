@@ -110,7 +110,7 @@ export default async function BuildPage({ params, searchParams }: Props) {
         )}
         {rec && build ? (
           <BuildView championId={me.id} championName={me.name} patch={build.patch} role={rec.picks.role} data={data!} fullArt standing={standing}
-            changeFoeHref={enemies.length ? href([]) : undefined}
+            changeFoeHref={enemies.length ? href([]) : undefined} enemies={foes}
             afterHero={enemies.length ? undefined :
               <MatchupPicker me={{ id: me.id, name: me.name }}
                 suggestions={Object.entries(data!.vs).sort((a, b) => b[1].games - a[1].games).flatMap(([key, m]) => { const c = championByKey(Number(key)); return c && c.id !== me.id ? [{ id: c.id, name: c.name, games: String(m.games) }] : []; }).slice(0, 5)} champions={allChampions().map((c) => ({ id: c.id, name: c.name }))} hrefTemplate={href([...enemyIds, "{id}"])}

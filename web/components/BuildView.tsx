@@ -2,10 +2,12 @@ import Link from "next/link";
 import { bannerSrc } from "@/lib/skins";
 import { RUNE_TREES, SHARD_ROWS } from "@/lib/runeTrees";
 import type { ReactNode } from "react";
-import { LOW_SAMPLE, ROLES, type Role } from "@/lib/recommend";
+import { LOW_SAMPLE, ROLES, type ChampInfo, type Role } from "@/lib/recommend";
+import { laneBuild, threatAnswers, threatTraits, type LaneState, type Why } from "@/lib/adapt";
+import { BuildCoach, type CoachFoe, type CoachItem, type CoachLabels, type CoachNote } from "./BuildCoach";
 import { buildSteps, firstBackPlan, lanePlan, type BackPlan, type Build, type Playstyle, type RealRole, type Step, type Tip as PlanTip } from "@/lib/plan";
 import { JungleMap, type Camp } from "./JungleMap";
-import { abilities, gankProfile, isRanged, item, profiles, rune, shard, sheet, spell } from "@/lib/dd";
+import { abilities, gankProfile, isRanged, item, itemIdByName, profiles, rune, shard, sheet, spell } from "@/lib/dd";
 import { COMMON, dict, fmt, type Lang } from "@/lib/i18n";
 import { itemText } from "@/lib/items";
 import { getLang } from "@/lib/lang";
@@ -330,7 +332,7 @@ const BACK = {
 } as const;
 
 /** The build drawn over the game clock: one bar per item, from its first component to the minute it is finished, cascading down the page. */
-async function Timeline({ build, steps, backs, phases }: { build: Build; steps: Step[]; backs: BackPlan[]; phases?: { early: number; late: number; foe: string } }) {
+async function Timeline({ build, steps, backs, phases, coach }: { build: Build; steps: Step[]; backs: BackPlan[]; phases?: { early: number; late: number; foe: string }; /** The build that follows the game: shown in place of the fixed final build. */ coach?: ReactNode }) {
   const { t, pct, n, lang } = await L();
   // Each part goes to the item it builds into; a part with no target joins the next finished item.
   const cards: { done: Step; parts: Step[] }[] = [];
@@ -357,21 +359,23 @@ async function Timeline({ build, steps, backs, phases }: { build: Build; steps: 
     { key: "late", name: t.phase.late, tone: tone(phases?.late), note: who(phases?.late), cards: numbered.filter((c) => c.done.at >= 25), extra: 0 },
   ].filter((g) => g.cards.length + g.extra > 0);
   return (
-    <section className="card rise bp" style={{ "--i": 3 } as React.CSSProperties}>
+    <section id="build" className="card rise bp" style={{ "--i": 3 } as React.CSSProperties}>
       <div className="px-5 pt-5">
         <h3 className="hud"><span className="hud-n auto" />{t.timeline}</h3>
       </div>
-      {/* The answer first: what sits in the inventory at the end of the game. The steps come after, for those who want them. */}
-      <div className="bp-final">
-        <p className="bp-label">{lang === "fr" ? "Build final" : "Final build"}</p>
-        <ol className="bp-inv">
-          {numbered.map(({ done, i }) => (
-            <li key={`${done.item}-${i}`}><ItemIcon id={done.item} size={50} /><span>{itemName(done.item, t)}</span></li>
-          ))}
-        </ol>
-        <p className="bp-sum"><Coins value={n(finalGold)} size={12} /><span>{lang === "fr" ? `complet vers ${minute(lastAt)}` : `complete around ${minute(lastAt)}`}</span></p>
-      </div>
-      <p className="bp-label px-5">{lang === "fr" ? "Étape par étape" : "Step by step"} <span>{t.timelineSub}</span></p>
+      {/* The build that follows the game when there is one; else the fixed answer: what sits in the inventory at the end. */}
+      {coach ?? (
+        <div className="bp-final">
+          <p className="bp-label">{lang === "fr" ? "Build final" : "Final build"}</p>
+          <ol className="bp-inv">
+            {numbered.map(({ done, i }) => (
+              <li key={`${done.item}-${i}`}><ItemIcon id={done.item} size={50} /><span>{itemName(done.item, t)}</span></li>
+            ))}
+          </ol>
+          <p className="bp-sum"><Coins value={n(finalGold)} size={12} /><span>{lang === "fr" ? `complet vers ${minute(lastAt)}` : `complete around ${minute(lastAt)}`}</span></p>
+        </div>
+      )}
+      <p className="bp-label px-5">{lang === "fr" ? (coach ? "Le build de départ, étape par étape" : "Étape par étape") : (coach ? "The starting build, step by step" : "Step by step")} <span>{t.timelineSub}</span></p>
       <div className="bp-phases">
         {groups.map((g, gi) => (
           <div key={g.key} className={`bp-phase ${g.tone}`} style={{ "--n": g.cards.length + g.extra } as React.CSSProperties}>
@@ -438,6 +442,80 @@ async function Timeline({ build, steps, backs, phases }: { build: Build; steps: 
   );
 }
 
+
+const COACH = dict<{ labels: CoachLabels; ord: (n: number) => string; lane: Record<Exclude<LaneState, "even">, string>; laneTail: (nth: string) => string;
+  laneWhy: (share: string, was: string, wasShare: string, state: Exclude<LaneState, "even">) => string; laneSame: (me: string) => string;
+  fed: (name: string) => string; now: string; boots: string; why: Record<Why, string>; damage: Record<"ap" | "ad" | "mixed", string>; tags: Record<string, string>;
+  played: (rate: string, me: string) => string; none: (me: string) => string }>({
+  labels: {
+    ask: "How is your game going?", states: { behind: "Behind", even: "Even", ahead: "Ahead" }, who: "Who is taking over on their side?", nobody: "Nobody",
+    so: "so", now: "Now", nowBuy: "At the shop now", done: "Bought", then: "Next", here: "I am on this item", boots: "Boots", gold: "gold",
+    clock: "Game time", ready: "≈ {m} min", first: "Tell us how the game is going: the build follows.", instead: "instead", already: "already bought", total: "in all",
+  },
+  ord: (n) => `${n}${["th", "st", "nd", "rd"][n > 3 ? 0 : n]}`,
+  lane: { ahead: "You are ahead", behind: "You are behind" },
+  laneTail: (nth) => `as your ${nth} item`,
+  laneWhy: (share, was, wasShare, st) => `${share} of players who are ${st} buy it there, against ${wasShare} for ${was}.`,
+  laneSame: (me) => `The build stays: ${me} players keep the same order, ahead or behind.`,
+  fed: (name) => `${name} is taking over`, now: "as your next buy", boots: "for boots",
+  why: { armor: "armor against their physical damage", mr: "magic resist against their spells", antiheal: "cuts their healing by 40%", pen: "cuts through their resistances", tenacity: "their crowd control lasts 30% less" },
+  damage: { ap: "Magic damage", ad: "Physical damage", mixed: "Mixed damage" },
+  tags: { Tank: "tank", Assassin: "assassin", Healer: "healer", HeavyCC: "heavy crowd control" },
+  played: (rate, me) => `built by ${rate} of ${me} players`,
+  none: (me) => `${me} players have no item for this: keep your build.`,
+}, { fr: {
+  labels: {
+    ask: "Comment se passe ta partie ?", states: { behind: "En retard", even: "Égalité", ahead: "En avance" }, who: "Qui prend le dessus en face ?", nobody: "Personne",
+    so: "donc", now: "Maintenant", nowBuy: "À la boutique maintenant", done: "Acheté", then: "Ensuite", here: "J'en suis à cet objet", boots: "Bottes", gold: "or",
+    clock: "Temps de jeu", ready: "≈ {m} min", first: "Dis-nous comment se passe la partie : le build suit.", instead: "à la place", already: "déjà acheté", total: "en tout",
+  },
+  ord: (n) => `${n}ᵉ`,
+  lane: { ahead: "Tu es en avance", behind: "Tu es en retard" },
+  laneTail: (nth) => `en ${nth} objet`,
+  laneWhy: (share, was, wasShare, st) => `${share} des joueurs ${st === "ahead" ? "en avance" : "en retard"} le prennent à cette place, contre ${wasShare} pour ${was}.`,
+  laneSame: (me) => `Le build ne bouge pas : les joueurs de ${me} gardent le même ordre, en avance comme en retard.`,
+  fed: (name) => `${name} prend le dessus`, now: "dès ton prochain achat", boots: "pour tes bottes",
+  why: { armor: "de l'armure contre ses dégâts physiques", mr: "de la résistance magique contre ses sorts", antiheal: "coupe ses soins de 40 %", pen: "traverse ses résistances", tenacity: "ses contrôles durent 30 % moins longtemps" },
+  damage: { ap: "Dégâts magiques", ad: "Dégâts physiques", mixed: "Dégâts mixtes" },
+  tags: { Tank: "tank", Assassin: "assassin", Healer: "soigneur", HeavyCC: "gros contrôles" },
+  played: (rate, me) => `joué par ${rate} des ${me}`,
+  none: (me) => `Les joueurs de ${me} n'ont pas d'objet pour ça : garde ton build.`,
+} });
+
+/** Everything the adaptive build needs, worked out here so the browser only has to choose: the build for each lane state, and the answer to each enemy. */
+async function Coach({ build, data, me, enemies, start }: { build: Build; data: RealRole; me: string; enemies: ChampInfo[]; start?: number }) {
+  const { lang, t, pct } = await L();
+  const c = COACH[lang];
+  const base = build.slots.map((s) => s.item);
+  if (base.length < 2) return null;
+  const items: Record<number, CoachItem> = {};
+  const add = (id: number) => { items[id] ??= { id, name: itemName(id, t), gold: item(id)?.gold ?? 0, parts: (data.parts?.[id] ?? []).map(([p]) => ({ id: p, name: itemName(p, t), gold: item(p)?.gold ?? 0 })) }; return id; };
+  const builds = Object.fromEntries((["behind", "even", "ahead"] as const).map((st) => {
+    const r = laneBuild(data, base, st);
+    r.slots.forEach(add);
+    const notes: CoachNote[] = st === "even" ? [] : r.changes.length
+      ? r.changes.map((x) => ({ cause: c.lane[st], so: x.item, tail: c.laneTail(c.ord(x.at + 1)), why: c.laneWhy(pct(x.share, 0), itemName(x.was, t), pct(x.wasShare, 0), st) }))
+      : [{ cause: c.lane[st], why: c.laneSame(me) }];
+    return [st, { slots: r.slots, notes }];
+  })) as unknown as Record<LaneState, { slots: number[]; notes: CoachNote[] }>;
+  const feet = build.boots?.item;
+  if (feet !== undefined) add(feet);
+  const foes: CoachFoe[] = enemies.map((e) => {
+    const tr = threatTraits(e, profiles);
+    const kind = [c.damage[tr.damage], ...tr.tags.map((x) => c.tags[x]).filter(Boolean)].join(", ");
+    const ans = threatAnswers(data, e, profiles, itemIdByName).filter((a) => !(a.boots && a.item === feet));
+    ans.forEach((a) => add(a.item));
+    return {
+      id: e.id, name: e.name,
+      items: ans.filter((a) => !a.boots).map((a) => a.item),
+      boots: ans.find((a) => a.boots)?.item,
+      notes: ans.length
+        ? ans.map((a) => ({ cause: c.fed(e.name), so: a.item, tail: a.boots ? c.boots : c.now, why: `${kind} : ${c.why[a.why]}${a.rate ? ` · ${c.played(pct(a.rate, 0), me)}` : ""}.`.replace(" :", lang === "fr" ? " :" : ":") }))
+        : [{ cause: c.fed(e.name), why: `${kind}. ${c.none(me)}` }],
+    };
+  });
+  return <BuildCoach start={start} pace={data.pace ?? []} items={items} boots={feet} builds={builds} foes={foes} t={c.labels} />;
+}
 
 /** Marks for tips that are not about one champion: a wave, a rising curve. */
 const TIP_MARK: Partial<Record<keyof typeof TIP, ReactNode>> = {
@@ -747,7 +825,7 @@ async function JungleBlock({ championId, championName, keystone, foe }: { champi
 }
 
 export async function BuildView({
-  championId, championName, patch, role, data, roles, roleShare, roleHref, build, style, fullArt, standing, afterHero, changeFoeHref,
+  championId, championName, patch, role, data, roles, roleShare, roleHref, build, style, fullArt, standing, afterHero, changeFoeHref, enemies = [], start,
 }: {
   /** Champion page with an opponent set: where "change" leads (the page without it). */
   changeFoeHref?: string;
@@ -767,6 +845,10 @@ export async function BuildView({
   style: Playstyle;
   /** Champion page: show the whole splash art in the banner while no lane opponent is set. */
   fullArt?: boolean;
+  /** The enemy team, for the build that follows the game: one answer per enemy who could take over. */
+  enemies?: ChampInfo[];
+  /** Live game: its start time (epoch ms), so the build knows which item is being bought now. */
+  start?: number;
 }) {
   // Your direct lane opponent (same role), and in bot lane the other one beside them.
   const laners = style.foes.filter((f) => f.where === "lane");
@@ -960,7 +1042,8 @@ export async function BuildView({
       </div>
 
       <Timeline build={build} steps={steps} backs={firstBackPlan(data.firstBack, foe && { name: foe.champ.name, firstBack: foe.firstBack })}
-        phases={power && { early: power.early, late: power.late, foe: power.foe.name }} />
+        phases={power && { early: power.early, late: power.late, foe: power.foe.name }}
+        coach={<Coach build={build} data={data} me={championName} enemies={enemies} start={start} />} />
     </div>
   );
 }

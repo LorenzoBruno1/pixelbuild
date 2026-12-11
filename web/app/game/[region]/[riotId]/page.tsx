@@ -323,6 +323,8 @@ export default async function GamePage({ params, searchParams }: Props) {
             roleHref={(r) => `${self}?role=${r}`}
             build={bestBuild(data!, compLifts(compModel, data!, enemyChamps, profiles, players(allies).map((p) => p.champ).filter((c) => c.id !== myChamp.id), lang), offense, rec.picks.boots, antiHeal, lang)}
             style={playstyle({ champ: myChamp, role: rec.picks.role }, players(allies), players(enemies), data!.vs, profiles, lang)}
+            enemies={enemyChamps}
+            start={game.gameStartTime > 0 ? game.gameStartTime : undefined}
           />
         ) : (
           <NoBuildData championName={myChamp?.name ?? t.thisChampion}>

@@ -352,12 +352,11 @@ async function Timeline({ build, steps, backs, phases, coach }: { build: Build; 
   const numbered = cards.map((c, i) => ({ ...c, i }));
   const finalGold = cards.reduce((g, c) => g + c.done.gold + c.parts.reduce((x, y) => x + y.gold, 0), 0);
   const lastAt = Math.max(...cards.map((c) => c.done.at));
-  const opening = (build.starter ? 1 : 0) + (backs.length ? 1.9 : 0);
   const groups = [
-    { key: "early", name: t.phase.early, tone: tone(phases?.early), note: who(phases?.early), cards: numbered.filter((c) => c.done.at < 14), extra: opening },
-    { key: "mid", name: t.phase.mid, tone: "", note: "", cards: numbered.filter((c) => c.done.at >= 14 && c.done.at < 25), extra: 0 },
-    { key: "late", name: t.phase.late, tone: tone(phases?.late), note: who(phases?.late), cards: numbered.filter((c) => c.done.at >= 25), extra: 0 },
-  ].filter((g) => g.cards.length + g.extra > 0);
+    { key: "early", name: t.phase.early, tone: tone(phases?.early), note: who(phases?.early), cards: numbered.filter((c) => c.done.at < 14) },
+    { key: "mid", name: t.phase.mid, tone: "", note: "", cards: numbered.filter((c) => c.done.at >= 14 && c.done.at < 25) },
+    { key: "late", name: t.phase.late, tone: tone(phases?.late), note: who(phases?.late), cards: numbered.filter((c) => c.done.at >= 25) },
+  ];
   return (
     <section id="build" className="card rise bp" style={{ "--i": 3 } as React.CSSProperties}>
       <div className="px-5 pt-5">
@@ -376,68 +375,73 @@ async function Timeline({ build, steps, backs, phases, coach }: { build: Build; 
         </div>
       )}
       <p className="bp-label px-5">{lang === "fr" ? (coach ? "Le build de départ, étape par étape" : "Étape par étape") : (coach ? "The starting build, step by step" : "Step by step")} <span>{t.timelineSub}</span></p>
-      <div className="bp-phases">
-        {groups.map((g, gi) => (
-          <div key={g.key} className={`bp-phase ${g.tone}`} style={{ "--n": g.cards.length + g.extra } as React.CSSProperties}>
-            <p className="bp-head"><b>{g.name}</b>{g.note && <em>{g.note}</em>}</p>
-            <ol className="bp-steps">
-              {g.key === "early" && build.starter && (
-                <li className="bp-step is-start">
-                  <span className="bp-ic">
-                    {stack(build.starter.items).map(([id, k]) => <span key={id} className="relative inline-flex"><ItemIcon id={id} size={36} /><Count k={k} /></span>)}
-                  </span>
-                  <p className="bp-min">{lang === "fr" ? "Départ" : "Start"}</p>
-                  <p className="bp-meta">{pct(build.starter.share, 0)} {t.play}</p>
-                </li>
-              )}
-              {g.key === "early" && backs.length > 0 && (
-                <li className="bp-step is-back">
-                  <span className="bp-ic">
-                    <span className="bp-recall">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src="/dd/ui/recall.png" alt="" width={30} height={30} />
-                    </span>
-                  </span>
-                  <p className="bp-min">{t.firstBack} <span>≈ {minute(backs[0].minute)}</span></p>
-                  <ul className="bp-forks">
-                    {backs.map((p) => {
-                      const [title, sub] = t.back[p.state];
-                      const gold = p.items.reduce((s, id) => s + (item(id)?.gold ?? 0), 0);
-                      return (
-                        <li key={p.state} title={`${sub} · ${t.of(pct(p.share, 0), n(p.games), p.vs)}`} style={{ "--c": BACK[p.state][0] } as React.CSSProperties}>
-                          <span className="bp-fork-title"><svg aria-hidden viewBox="0 0 24 24" fill="none" className="size-[14px]">{MARK[p.state]}</svg>{title}</span>
-                          <span className="bp-fork-items">
-                            {stack(p.items).map(([id, k]) => <span key={id} className="relative inline-flex shrink-0"><ItemIcon id={id} size={24} /><Count k={k} /></span>)}
-                            <Coins value={n(gold)} size={10} className="text-[11px] font-semibold text-ink/80" />
-                          </span>
-                        </li>
-                      );
-                    })}
-                  </ul>
-                </li>
-              )}
-              {g.cards.map(({ done, parts: ps, i }) => {
-                const sl = done.slot!;
-                const end = gi === groups.length - 1 && groups.length > 1;
-                const total = done.gold + ps.reduce((x, y) => x + y.gold, 0);
-                return (
-                  <li key={`${done.item}-${i}`} className={`bp-step ${sl.adapted ? "is-comp" : ""}`}>
-                    <span className="bp-ic"><span className="bp-done"><ItemIcon id={done.item} size={52} end={end} /><b aria-hidden>{i + 1}</b></span></span>
-                    <p className="bp-min">{minute(done.at)}</p>
-                    <p className="bp-name">{itemName(done.item, t)}</p>
-                    <p className="bp-parts">
-                      {ps.map((x, k) => <ItemIcon key={`${x.item}-${k}`} id={x.item} size={20} end={end} />)}
-                      <Coins value={n(total)} size={10} />
-                    </p>
-                    {sl.adapted && <p className="bp-note"><b className="text-accent">{t.kind.comp}</b>{sl.adapted}</p>}
-                    {sl.swaps.map((w) => <p key={w.kind} className="bp-note"><b className={KIND[w.kind]}>{t.kind[w.kind]} → {itemName(w.item, t)}</b>{w.text}</p>)}
-                  </li>
-                );
-              })}
-            </ol>
+      {/* One regular grid: every purchase gets the same column, the phases are thin rules spanning their columns. The first back, which depends on the lane, has its own line below. */}
+      <div className="bp-grid" style={{ "--n": cards.length + (build.starter ? 1 : 0) } as React.CSSProperties}>
+        {groups.map((g) => {
+          const span = g.cards.length + (g.key === "early" && build.starter ? 1 : 0);
+          return span > 0 && (
+            <p key={g.key} className={`bp-head ${g.tone}`} style={{ gridColumn: `span ${span}` }}><b>{g.name}</b>{g.note && span > 1 && <em>{g.note}</em>}</p>
+          );
+        })}
+        {build.starter && (
+          <div className="bp-step is-start">
+            <span className="bp-ic">
+              {stack(build.starter.items).map(([id, k]) => <span key={id} className="relative inline-flex"><ItemIcon id={id} size={36} /><Count k={k} /></span>)}
+            </span>
+            <p className="bp-min">{lang === "fr" ? "Départ" : "Start"}</p>
+            <p className="bp-meta">{pct(build.starter.share, 0)} {t.play}</p>
           </div>
-        ))}
+        )}
+        {numbered.map(({ done, parts: ps, i }) => {
+          const sl = done.slot!;
+          const end = i >= numbered.length - 2;
+          const total = done.gold + ps.reduce((x, y) => x + y.gold, 0);
+          return (
+            <div key={`${done.item}-${i}`} className={`bp-step ${sl.adapted ? "is-comp" : ""}`}>
+              <span className="bp-ic"><span className="bp-done"><ItemIcon id={done.item} size={52} end={end} /><b aria-hidden>{i + 1}</b></span></span>
+              <p className="bp-min">{minute(done.at)}</p>
+              <p className="bp-name">{itemName(done.item, t)}</p>
+              <p className="bp-parts">
+                {ps.map((x, k) => <ItemIcon key={`${x.item}-${k}`} id={x.item} size={20} end={end} />)}
+                <Coins value={n(total)} size={10} />
+              </p>
+              {/* Why and what else: one short line each, the full sentence on hover, so a narrow column never wraps a paragraph. */}
+              {sl.adapted && <p className="bp-alt" title={sl.adapted}><b className="text-accent">{t.kind.comp}</b></p>}
+              {sl.swaps.map((w) => (
+                <p key={w.kind} className="bp-alt" title={`${itemName(w.item, t)} · ${w.text}`}>
+                  <b className={KIND[w.kind]}>{t.kind[w.kind]}</b><ItemIcon id={w.item} size={22} end={end} />
+                </p>
+              ))}
+            </div>
+          );
+        })}
       </div>
+      {backs.length > 0 && (
+        <div className="bp-back">
+          <p className="bp-back-title">
+            <span className="bp-recall">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/dd/ui/recall.png" alt="" width={22} height={22} />
+            </span>
+            {t.firstBack} <span>≈ {minute(backs[0].minute)}</span>
+          </p>
+          <ul className="bp-forks">
+            {backs.map((p) => {
+              const [title, sub] = t.back[p.state];
+              const gold = p.items.reduce((s, id) => s + (item(id)?.gold ?? 0), 0);
+              return (
+                <li key={p.state} title={`${sub} · ${t.of(pct(p.share, 0), n(p.games), p.vs)}`} style={{ "--c": BACK[p.state][0] } as React.CSSProperties}>
+                  <span className="bp-fork-title"><svg aria-hidden viewBox="0 0 24 24" fill="none" className="size-[14px]">{MARK[p.state]}</svg>{title}</span>
+                  <span className="bp-fork-items">
+                    {stack(p.items).map(([id, k]) => <span key={id} className="relative inline-flex shrink-0"><ItemIcon id={id} size={24} /><Count k={k} /></span>)}
+                    <Coins value={n(gold)} size={10} className="text-[11px] font-semibold text-ink/80" />
+                  </span>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      )}
     </section>
   );
 }

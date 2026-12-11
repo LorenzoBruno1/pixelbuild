@@ -1238,6 +1238,13 @@ function gameRanks(puuid: string, solo?: Rank | null) {
   };
 }
 const rankName = (r: Deserved, L: L) => `${L.t.tier(r.tier)[0]}${L.t.tier(r.tier).slice(1).toLowerCase()}${r.division ? ` ${r.division}` : ""}`;
+/** The same, short enough for a game row: long tier names are cut ("Plat. II", "Émer. IV"). */
+const rankShort = (r: Deserved, L: L) => {
+  const cut: Record<string, string> = L.lang === "fr"
+    ? { PLATINUM: "Plat.", EMERALD: "Émer.", DIAMOND: "Diam.", MASTER: "Maître", GRANDMASTER: "GM", CHALLENGER: "Chall." }
+    : { PLATINUM: "Plat.", EMERALD: "Emer.", DIAMOND: "Diam.", GRANDMASTER: "GM", CHALLENGER: "Chall." };
+  return cut[r.tier] ? `${cut[r.tier]}${r.division ? ` ${r.division}` : ""}` : rankName(r, L);
+};
 const TIER_ORDER = ["CHALLENGER", "GRANDMASTER", "MASTER", "DIAMOND", "EMERALD", "PLATINUM", "GOLD", "SILVER", "BRONZE", "IRON"];
 
 /** The level the player really played at, in the profile header: the average of the deserved rank of the recent games, and how they spread on hover. */
@@ -1345,14 +1352,14 @@ function Row({ l, now, region, puuid, L, snaps, bs, dr }: { l: Line; now: number
         {/* How good the teammates were, from their game scores: first, then what made the difference beside it. */}
         {crew && <span className={`crew is-${["vlow", "low", "mid", "high", "vhigh"][crew.lvl + 2]}`} title={t.crewHelp(crew.avg)}>{t.crew[crew.lvl + 2]}</span>}
       </div>
-      <div className="w-[5rem] shrink-0 whitespace-nowrap pl-1 text-[11px] leading-[1.4] tabular-nums text-mute max-xl:hidden">
+      <div className="w-[6.5rem] shrink-0 whitespace-nowrap pl-1 text-[11px] leading-[1.4] tabular-nums text-mute max-xl:hidden">
         {/* Farm for every role; a support's job is vision instead: their vision score (per minute on hover). CS stay in the detail. */}
         {me.teamPosition === "UTILITY"
           ? <p className="font-bold text-ink" title={`${d(me.visionScore / Math.max(1, l.minutes))} / min`}>{me.visionScore} vision</p>
           : <p className="font-bold text-ink">{d(l.cs / Math.max(1, l.minutes))} CS/m</p>}
         <p>{f.pct(l.kp, 0)} {t.kp}</p>
         {/* The rank this game was worth (the game's level moved by the score). */}
-        {dr && <p className="dr" title={drHelp(dr, L)}><TierMark tier={dr.rank.tier} size={12} /><b style={{ color: TIER_MARK[dr.rank.tier.toLowerCase()] }}>{rankName(dr.rank, L)}</b></p>}
+        {dr && <p className="dr" title={drHelp(dr, L)}><span>{L.lang === "fr" ? "Niveau" : "Level"}</span><TierMark tier={dr.rank.tier} size={12} /><b style={{ color: TIER_MARK[dr.rank.tier.toLowerCase()] }}>{rankShort(dr.rank, L)}</b></p>}
       </div>
       <span className="flex shrink-0 items-center gap-2">
         <Items me={me} size={22} lang={L.lang} />

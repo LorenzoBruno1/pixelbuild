@@ -453,9 +453,27 @@ a.btn-grad:hover::after, button.btn-grad:hover::after { transform: translateX(12
 .role-diff { display: inline-block; margin-right: 8px; padding: 2px 7px; border-radius: 4px; font-size: 10.5px; font-weight: 800; line-height: 1.35; white-space: nowrap; vertical-align: 2px; cursor: help; }
 .role-diff.is-up { color: var(--win-ink); background: rgb(111 131 224 / 0.16); }
 .role-diff.is-down { color: var(--loss-ink); background: rgb(207 127 120 / 0.16); }
-/* The rank deserved on one game: its crest in the middle of the score's ring, so the arc of the score runs around it. */
-.sr-dial { position: relative; flex: none; display: grid; place-items: center; }
-.sr-crest { position: absolute !important; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+/* The rank deserved on one game: the score pill's other face, shown while the pointer is over it (crest, rank, a short caption). */
+.sr.has-rank { position: relative; }
+.sr-face { display: flex; align-items: center; transition: opacity 180ms var(--ease-out), transform 180ms var(--ease-out); }
+.sr-a { flex: 1; min-width: 0; gap: inherit; }
+.sr-b { position: absolute; inset: 0; justify-content: center; gap: 5px; padding: 0 6px; opacity: 0; transform: translateY(4px); pointer-events: none; }
+.sr .sr-rank { display: block; font-size: 12.5px; font-weight: 800; white-space: nowrap; }
+.sr .sr-b .sg-tag { font-size: 8.5px; font-weight: 700; color: rgb(255 255 255 / 0.6); white-space: nowrap; }
+@media (hover: hover) {
+  .sr-open:hover .has-rank .sr-a { opacity: 0; transform: translateY(-4px); }
+  .sr-open:hover .has-rank .sr-b { opacity: 1; transform: none; }
+}
+.sr-open:focus-visible .has-rank .sr-a { opacity: 0; transform: translateY(-4px); }
+.sr-open:focus-visible .has-rank .sr-b { opacity: 1; transform: none; }
+/* Once, on the first game, shortly after the page opens: the pill turns to the rank and back, so the reader knows it is there. */
+@keyframes sr-hint-a { 0%, 100% { opacity: 1; transform: none; } 12%, 88% { opacity: 0; transform: translateY(-4px); } }
+@keyframes sr-hint-b { 0%, 100% { opacity: 0; transform: translateY(4px); } 12%, 88% { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: no-preference) {
+  .sr.is-hint .sr-a { animation: sr-hint-a 2.2s var(--ease-in-out) 1.8s 1; }
+  .sr.is-hint .sr-b { animation: sr-hint-b 2.2s var(--ease-in-out) 1.8s 1; }
+}
+@media (prefers-reduced-motion: reduce) { .sr-face { transition-property: opacity; } .sr-open:hover .has-rank .sr-a, .sr-b { transform: none; } }
 .sb-rank { display: flex; align-items: flex-start; gap: 6px; margin-top: 6px; font-size: 11.5px; line-height: 1.4; color: var(--color-mute); }
 /* Game score: a slim vertical meter + the number, no frame. */
 .sg { --c: #8fb6ff; display: flex; align-items: center; gap: 8px; width: 64px; flex-shrink: 0; }

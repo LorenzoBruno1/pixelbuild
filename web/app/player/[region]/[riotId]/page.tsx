@@ -980,24 +980,33 @@ function Team({ players, me, region }: { players: MatchPlayer[]; me: string; reg
  * The game score: a slim vertical meter that fills with the score, the number beside it and the MVP/ACE/place under it.
  * Colour follows the score; gold from 90, glowing more toward 100.
  */
-function ScoreGauge({ p, L, dr }: { p: Rated; L: L; /** The rank this game was worth: its crest sits in the middle of the ring. */ dr?: GameRank | null }) {
+function ScoreGauge({ p, L, dr, hint }: { p: Rated; L: L; /** The rank this game was worth: shown in place of the score while the pointer is over it. */ dr?: GameRank | null; /** Show the rank once, briefly, when the page opens: tells the reader it is there. */ hint?: boolean }) {
   const tone = p.score >= 90 ? "g-gold" : p.score >= 70 ? "g-high" : p.score >= 50 ? "g-mid" : "g-low";
   const tag = p.tag === "MVP" || p.tag === "ACE" ? p.tag : null;
   return (
-    <div className={`sr ${tone}`} style={scoreGlow(p.score)} title={dr ? `${p.score} / 100 · ${drHelp(dr, L)}` : `${p.score} / 100`}>
+    <div className={`sr ${tone} ${dr ? "has-rank" : ""} ${dr && hint ? "is-hint" : ""}`} style={scoreGlow(p.score)} title={dr ? drHelp(dr, L) : `${p.score} / 100`}>
+      <span className="sr-face sr-a">
       <span className="sr-text leading-none">
         <CountUp to={p.score} className="sr-num" />
         <span className={`sg-tag ${tag === "MVP" ? "is-mvp" : tag === "ACE" ? "is-ace" : ""}`}>{tag ?? L.t.ord(p.place)}</span>
       </span>
       {/* A thick ring filled to the score, starting at the top. */}
-      <span className="sr-dial">
       <svg aria-hidden viewBox="0 0 34 34" className="sr-ring">
         <circle cx="17" cy="17" r="13" fill="none" strokeWidth="6" className="sr-track" />
         {/* Round ends, like DPM: the arc is shortened by the caps so a 100 closes exactly. */}
         <circle cx="17" cy="17" r="13" fill="none" strokeWidth="6" strokeLinecap="round" pathLength="100" strokeDasharray={`${Math.max(1, Math.min(100, p.score) - (p.score >= 100 ? 0 : 7))} 100`} transform="rotate(-77 17 17)" className="sr-arc" />
       </svg>
-      {dr && <TierMark tier={dr.rank.tier} size={11} className="sr-crest" />}
       </span>
+      {/* The other face, same layout: the crest, then the rank in words over a short caption. */}
+      {dr && (
+        <span className="sr-face sr-b" aria-hidden>
+          <TierMark tier={dr.rank.tier} size={17} />
+          <span className="sr-text leading-none">
+            <b className="sr-rank" style={{ color: TIER_MARK[dr.rank.tier.toLowerCase()] }}>{rankShort(dr.rank, L)}</b>
+            <span className="sg-tag">{L.lang === "fr" ? "rang estimé" : "est. rank"}</span>
+          </span>
+        </span>
+      )}
     </div>
   );
 }
@@ -1241,6 +1250,11 @@ function gameRanks(puuid: string, solo?: Rank | null) {
   };
 }
 const rankName = (r: Deserved, L: L) => `${L.t.tier(r.tier)[0]}${L.t.tier(r.tier).slice(1).toLowerCase()}${r.division ? ` ${r.division}` : ""}`;
+/** The same, short enough for the score pill: long tier names are cut ("Plat. II", "Émer. IV"). */
+const rankShort = (r: Deserved, L: L) => {
+  const cut: Record<string, string> = { PLATINUM: "Plat.", EMERALD: L.lang === "fr" ? "Émer." : "Emer.", DIAMOND: "Diam.", MASTER: "Master", GRANDMASTER: "GM", CHALLENGER: "Chall." };
+  return cut[r.tier] ? `${cut[r.tier]}${r.division ? ` ${r.division}` : ""}` : rankName(r, L);
+};
 const TIER_ORDER = ["CHALLENGER", "GRANDMASTER", "MASTER", "DIAMOND", "EMERALD", "PLATINUM", "GOLD", "SILVER", "BRONZE", "IRON"];
 
 /** The level the player really played at, in the profile header: the average of the deserved rank of the recent games, and how they spread on hover. */
@@ -1278,7 +1292,7 @@ const drHelp = (dr: GameRank, L: L) => L.lang === "fr"
   ? `Rang mérité sur cette partie : ${rankName(dr.rank, L)}. Niveau de la partie : ${rankName(dr.base, L)} (${dr.lobby ? "rang moyen des neuf autres joueurs" : "ton rang actuel, faute du rang des autres joueurs"}), relevé ou baissé selon le score.`
   : `Rank deserved on this game: ${rankName(dr.rank, L)}. Game level: ${rankName(dr.base, L)} (${dr.lobby ? "average rank of the nine other players" : "your current rank, the other players' ranks being unknown"}), raised or lowered by the score.`;
 
-function Row({ l, now, region, puuid, L, snaps, bs, dr }: { l: Line; now: number; region: string; puuid: string; L: L; snaps?: Snap[]; bs?: BuildScore | null; /** The rank deserved on this game. */ dr?: GameRank | null }) {
+function Row({ l, now, region, puuid, L, snaps, bs, dr, hint }: { /** The first game of the list: its score shows the rank once when the page opens. */ hint?: boolean; l: Line; now: number; region: string; puuid: string; L: L; snaps?: Snap[]; bs?: BuildScore | null; /** The rank deserved on this game. */ dr?: GameRank | null }) {
   const { t, f, d } = L;
   const { me } = l;
   const ch = championByKey(me.championId), foe = l.foe && championByKey(l.foe.championId);
@@ -1375,7 +1389,7 @@ function Row({ l, now, region, puuid, L, snaps, bs, dr }: { l: Line; now: number
         {!l.remake ? (
           // Opens the score's breakdown over the page; a button inside the summary does not fold the row open.
           <button type="button" popoverTarget={`score-${l.id}`} className="sr-open" aria-label={L.lang === "fr" ? "Voir le détail du score" : "See how the score is made"}>
-            <ScoreGauge p={me} L={L} dr={dr} />
+            <ScoreGauge p={me} L={L} dr={dr} hint={hint} />
           </button>
         ) : <span className="w-16" />}
         {/* The arrow that opens the game's details (where the full analysis is offered). */}
@@ -1549,7 +1563,7 @@ async function History({ cluster, puuid, queue, region, L, snaps, solo, part, fo
                 </span>
               )}
             </h2>
-            <ul className="space-y-1.5">{ls.map((l) => <Row key={l.id} l={l} now={now} region={region} puuid={puuid} L={L} snaps={snaps} bs={scores.get(l.id)} dr={drOf(l)} />)}</ul>
+            <ul className="space-y-1.5">{ls.map((l) => <Row key={l.id} hint={l.id === lines.find((x) => !x.remake)?.id} l={l} now={now} region={region} puuid={puuid} L={L} snaps={snaps} bs={scores.get(l.id)} dr={drOf(l)} />)}</ul>
           </section>
         );
       })}

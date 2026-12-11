@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import type { Draft } from "./heroDrafts";
-import { Fiole } from "./Fiole";
+import { Sprig } from "./Sprig";
 
 type Shot = { key: string; champion: string; championId: string; roleLabel: string; comp: string; enemyIds: string[]; items: { id: number; name: string }[] };
 const css = (v: Record<string, string | number>) => v as React.CSSProperties;
@@ -55,10 +55,10 @@ export function AdaptDock({ draft, fr }: { draft: Draft; fr: boolean }) {
   const single = !!prev && prev.items.filter((it, i) => it.id !== s.items[i]?.id).length === 1;
   return (
     <div className="r-dock" onPointerEnter={() => (held.current = true)} onPointerLeave={() => (held.current = false)}>
-      <div className="r-perch">
-        <div className="r-perch-m"><Fiole cast={cast > 0} spark={cast > 0 && single} /></div>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <Link href="/item/6655" tabIndex={-1} className="orb"><img src="/items-hd/6655.webp" alt="" width={72} height={72} /></Link>
+      {/* The mascot on a plain glass bubble, above the end of the build, where the items change. */}
+      <div className="r-perch" aria-hidden>
+        <div className="r-perch-m"><Sprig cast={cast > 0} spark={cast > 0 && single} /></div>
+        <span className="orb r-glass" />
       </div>
       <div className="r-who">
         {/* eslint-disable-next-line @next/next/no-img-element */}

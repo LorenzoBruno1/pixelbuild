@@ -1,4 +1,5 @@
-import { championByKey } from "@/lib/dd";
+import { antiHeal, championByKey, item as ddItem, itemIdByName, profiles } from "@/lib/dd";
+import { ANSWERS, answerFor, fedEnemies, threatAnswers, threatTraits, type Why } from "@/lib/adapt";
 import { itemText } from "@/lib/items";
 import { buildScore, judgeBuild, rated, type BuildScore } from "@/lib/buildScore";
 import type { Line } from "@/lib/profile";
@@ -178,12 +179,58 @@ export async function buildReview(m: Match, tl: Timeline, puuid: string, lang: L
     const low = Math.min(...diff), at = diff.indexOf(low);
     if (low <= -1500) points.push({ tone: "bad", title: t(`${foeChamp.name} pulled ahead in gold`, `${foeChamp.name} a pris de l'avance en or`), text: t(`Their biggest lead: ${Math.round(-low)} gold at ${at} min. Gold buys items: that is where their build outscaled yours.`, `Sa plus grosse avance : ${Math.round(-low)} or à ${at} min. L'or achète les objets : c'est là que son build a pris le dessus sur le tien.`) });
   }
-  // The richest enemy: the one the build had to answer.
-  const enemies = ps.map((p, i) => ({ p, i })).filter(({ p }) => p.teamId !== me.teamId).sort((x, y) => y.p.goldEarned - x.p.goldEarned);
-  const fed = enemies[0];
-  if (fed && fed.p.goldEarned >= me.goldEarned * 1.35 && fed.p.puuid !== foe?.puuid) {
-    const c = championByKey(fed.p.championId);
-    if (c) points.push({ tone: "info", title: t(`The enemy to answer: ${c.name}`, `L'ennemi à contrer : ${c.name}`), text: t(`${c.name} ended with ${Math.round(fed.p.goldEarned / 100) / 10}k gold, the most on their team (${fed.p.kills}/${fed.p.deaths}/${fed.p.assists}).`, `${c.name} finit avec ${Math.round(fed.p.goldEarned / 100) / 10}k d'or, le plus riche en face (${fed.p.kills}/${fed.p.deaths}/${fed.p.assists}).`) });
+  // What happened in the game, and whether the build answered it. Each situation names the minute and the fact, then the purchase it called for.
+  const foesIdx = ps.map((p, i) => ({ p, i })).filter(({ p }) => p.teamId !== me.teamId);
+  const pool = (why: Why) => new Set(ANSWERS[why].flatMap((n) => { const id = itemIdByName(n); return id === undefined ? [] : [id]; }));
+  // My answer of one kind: bought at some point, or still in the inventory at the end.
+  const bought = (ids: Set<number>) => tl.items.find((e) => e.by === meIdx + 1 && ids.has(e.item)) ?? (mineDone.find((d) => ids.has(d.item)) && { t: mineDone.find((d) => ids.has(d.item))!.t ?? 0, item: mineDone.find((d) => ids.has(d.item))!.item });
+  const named = new Set(points.flatMap((p) => p.items ?? []));
+  const kGold = (g: number) => `${(Math.round(g / 100) / 10).toLocaleString(fr ? "fr-FR" : "en-US")}k`;
+  const whyText: Record<Why, [string, string]> = {
+    armor: ["armor against their physical damage", "de l'armure contre ses dégâts physiques"], mr: ["magic resist against their spells", "de la résistance magique contre ses sorts"],
+    antiheal: ["cuts healing by 40%", "coupe les soins de 40 %"], pen: ["cuts through resistances", "traverse les résistances"], tenacity: ["tenacity", "de la ténacité"],
+  };
+  // An answer counts against the build from this play rate on the champion; under the second one it is not even mentioned.
+  const SURE = 0.1, MAYBE = 0.04;
+  // 1. An enemy took over: the build had to answer that champion.
+  let unanswered = 0;
+  for (const f of fedEnemies(tl.frames, foesIdx.map((x) => x.i))) {
+    const c = championByKey(ps[f.idx].championId);
+    const main = c && threatAnswers(data, c, profiles, itemIdByName).find((a) => !a.boots);
+    if (!c || !main || named.has(main.item)) continue;
+    const got = bought(pool(main.why));
+    const fact = t(`From ${f.minute} min, ${c.name} had over 2.5k gold more than the game's average (up to ${kGold(f.lead)}).`, `Dès ${f.minute} min, ${c.name} avait plus de 2,5k d'or d'avance sur la moyenne de la partie (jusqu'à ${kGold(f.lead)}).`);
+    named.add(main.item);
+    if (got) points.push({ tone: "good", title: t(`${c.name} was fed: you answered with ${name(got.item)}`, `${c.name} était feed : tu as répondu avec ${name(got.item)}`), text: `${fact} ${t(`${name(got.item)} at ${mmss(got.t)}: ${whyText[main.why][0]}.`, `${name(got.item)} à ${mmss(got.t)} : ${whyText[main.why][1]}.`)}`, items: [got.item] });
+    // Held against the build only when the answer is a real habit of this champion's players; a rarer one is offered as an idea, a marginal one not at all.
+    else if (main.rate >= SURE) points.push({ tone: "bad", title: t(`${c.name} was fed: ${name(main.item)} was the answer`, `${c.name} était feed : il fallait ${name(main.item)}`), text: `${fact} ${t(`${name(main.item)}: ${whyText[main.why][0]}. ${pctS(main.rate)} of ${champ.name} players build it.`, `${name(main.item)} : ${whyText[main.why][1]}. ${pctS(main.rate)} des joueurs de ${champ.name} le font.`)}`, items: [main.item], minus: unanswered++ < 1 ? 10 : 5 });
+    else if (main.rate >= MAYBE) points.push({ tone: "info", title: t(`${c.name} was the enemy to answer`, `${c.name} était l'ennemi à contrer`), text: `${fact} ${t(`An option: ${name(main.item)} (${whyText[main.why][0]}), built by ${pctS(main.rate)} of ${champ.name} players.`, `Une piste : ${name(main.item)} (${whyText[main.why][1]}), fait par ${pctS(main.rate)} des joueurs de ${champ.name}.`)}`, items: [main.item] });
+  }
+  // 2. They stacked the resistance against my damage: penetration.
+  const myAp = profiles[champ.id]?.apShare ?? 0.5;
+  if (myAp >= 0.6 || myAp <= 0.4) {
+    const stat = myAp >= 0.6 ? "Magic Resist" : "Armor";
+    const walls = tl.items.filter((e) => foesIdx.some((x) => x.i + 1 === e.by) && rated(e.item) && !isBoots(e.item) && (ddItem(e.item)?.stats ?? []).some((x) => x.includes(stat))).sort((x, y) => x.t - y.t);
+    const pen = answerFor(data, "pen", itemIdByName);
+    if (walls.length >= 3 && new Set(walls.map((e) => e.by)).size >= 2 && pen && pen.rate >= SURE && !named.has(pen.item)) {
+      const got = bought(pool("pen"));
+      const what = myAp >= 0.6 ? t("magic resist", "résistance magique") : t("armor", "armure");
+      const fact = t(`By ${mmss(walls[2].t)} they had ${walls.length >= 4 ? "at least " : ""}three ${what} items (${walls.length} by the end).`, `À ${mmss(walls[2].t)}, ils avaient déjà trois objets de ${what} (${walls.length} à la fin).`);
+      if (got) points.push({ tone: "good", title: t(`They stacked ${what}: ${name(got.item)} was the right call`, `Ils ont pris de la ${what} : ${name(got.item)}, bien vu`), text: fact, items: [got.item] });
+      else points.push({ tone: "bad", title: t(`They stacked ${what}: ${name(pen.item)} was missing`, `Ils ont pris de la ${what} : il manquait ${name(pen.item)}`), text: `${fact} ${t(`${name(pen.item)}: ${whyText.pen[0]}.`, `${name(pen.item)} : ${whyText.pen[1]}.`)}`, items: [pen.item, ...walls.slice(0, 3).map((e) => e.item)], minus: 8 });
+    }
+  }
+  // 3. Their richest player heals (and did not feed: more kills than deaths), and there is no anti-heal anywhere on my team.
+  const rich = [...foesIdx].sort((x, y) => y.p.goldEarned - x.p.goldEarned).slice(0, 1).filter((x) => x.p.kills >= x.p.deaths);
+  const healer = rich.map((x) => ({ ...x, c: championByKey(x.p.championId) })).find((x) => x.c && threatTraits(x.c, profiles).tags.includes("Healer"));
+  const cut = answerFor(data, "antiheal", itemIdByName);
+  if (healer?.c && cut && (cut.rate >= MAYBE || have.has(cut.item)) && !named.has(cut.item)) {
+    const inv = (p: MatchPlayer) => [p.item0, p.item1, p.item2, p.item3, p.item4, p.item5];
+    const mineCut = bought(pool("antiheal")) ?? tl.items.find((e) => e.by === meIdx + 1 && antiHeal(e.item));
+    const mateCut = ps.some((p) => p.teamId === me.teamId && p.puuid !== me.puuid && inv(p).some((id) => id && antiHeal(id)));
+    const who = `${healer.c.name} (${healer.p.kills}/${healer.p.deaths}/${healer.p.assists}, ${kGold(healer.p.goldEarned)})`;
+    if (mineCut) points.push({ tone: "good", title: t(`Anti-heal against ${healer.c.name}: well spotted`, `Anti-soin contre ${healer.c.name} : bien vu`), text: t(`${who} heals a lot; ${name(mineCut.item)} at ${mmss(mineCut.t)} cut it by 40%.`, `${who} se soigne beaucoup ; ${name(mineCut.item)} à ${mmss(mineCut.t)} a coupé ses soins de 40 %.`), items: [mineCut.item] });
+    else if (!mateCut) points.push({ tone: cut.rate >= SURE ? "bad" : "info", title: t(`No anti-heal against ${healer.c.name}`, `Aucun anti-soin contre ${healer.c.name}`), text: t(`${who} heals a lot, and nobody on your team bought anti-heal. ${name(cut.item)}: ${whyText.antiheal[0]}.`, `${who} se soigne beaucoup, et personne dans ton équipe n'a pris d'anti-soin. ${name(cut.item)} : ${whyText.antiheal[1]}.`), items: [cut.item], minus: cut.rate >= SURE ? 10 : 0 });
   }
   const rank = { bad: 0, info: 1, good: 2 } as const;
   points.sort((x, y) => rank[x.tone] - rank[y.tone]);

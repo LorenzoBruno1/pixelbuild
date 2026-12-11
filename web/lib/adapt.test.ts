@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { ANSWERS, laneBuild, moveTo, threatAnswers, threatTraits, MIN_PLAY } from "./adapt.ts";
+import { ANSWERS, fedEnemies, laneBuild, moveTo, threatAnswers, threatTraits, MIN_PLAY } from "./adapt.ts";
 import type { Profiles, RealRole } from "./plan.ts";
 import type { ChampInfo } from "./recommend.ts";
 import dd from "../data/ddragon.json" with { type: "json" };
@@ -57,4 +57,14 @@ test("threatAnswers: never an item the champion does not build", () => {
 test("threatTraits: damage type and tags come from the measured profiles", () => {
   assert.equal(threatTraits(byId.Syndra, P).damage, "ap");
   assert.ok(threatTraits(byId.Zed, P).tags.includes("Assassin"));
+});
+
+test("fedEnemies: only a lasting lead over the game's average counts, biggest first, never before minute 8", () => {
+  const flat = Array.from({ length: 20 }, (_, m) => ({ gold: Array(10).fill(400 * m) }));
+  assert.deepEqual(fedEnemies(flat, [5, 6, 7, 8, 9]), []);
+  const game = flat.map((f, m) => ({ gold: f.gold.map((g, i) => g + (i === 7 ? 250 * m : i === 5 && m < 6 ? 3000 : 0)) }));
+  const fed = fedEnemies(game, [5, 6, 7, 8, 9]);
+  assert.equal(fed.length, 1);
+  assert.equal(fed[0].idx, 7);
+  assert.ok(fed[0].minute >= 8 && fed[0].lead >= 2500);
 });

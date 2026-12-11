@@ -60,6 +60,34 @@ const BOOTS: Partial<Record<Why, string>> = { armor: "Plated Steelcaps", mr: "Me
 /** One purchase against a fed enemy. `rate`: how many of this champion's players build it at all. */
 export type Answer = { item: number; why: Why; rate: number; boots?: boolean };
 
+/** The item of one kind (armor, magic resist, anti-heal, penetration) this champion's players build most, if they build any. */
+export function answerFor(data: Pick<RealRole, "itemRates">, why: Why, id: (name: string) => number | undefined): Answer | undefined {
+  const rates = data.itemRates ?? {};
+  return ANSWERS[why]
+    .flatMap((n) => { const item = id(n), rate = item === undefined ? 0 : (rates[item] ?? 0); return item !== undefined && rate >= MIN_PLAY ? [{ item, why, rate }] : []; })
+    .sort((a, b) => b.rate - a.rate)[0];
+}
+
+/** An enemy counts as fed with this much gold over the game's average and this ratio to it, for at least this many minutes, and not before this minute. */
+export const FED_GOLD = 2500, FED_RATIO = 1.25, FED_MINUTES = 3, FED_FROM = 8;
+/**
+ * The enemies who took over a game, biggest lead first (at most two). `frames`: gold of the ten players, one frame a minute;
+ * `enemies`: their indexes. `minute`: when the lead first passed the threshold; `lead`: its peak over the game's average.
+ * The bar is high on purpose: a carry is always a little richer than the average, and that is not being fed.
+ */
+export function fedEnemies(frames: { gold: number[] }[], enemies: number[]): { idx: number; minute: number; lead: number }[] {
+  return enemies.flatMap((idx) => {
+    let minute = -1, lead = 0, held = 0;
+    frames.forEach((f, m) => {
+      if (m < FED_FROM || !f.gold.length) return;
+      const mean = f.gold.reduce((a, b) => a + b, 0) / f.gold.length, d = f.gold[idx] - mean;
+      if (d >= FED_GOLD && f.gold[idx] >= mean * FED_RATIO) { held++; if (minute < 0) minute = m; }
+      lead = Math.max(lead, d);
+    });
+    return held >= FED_MINUTES ? [{ idx, minute, lead: Math.round(lead) }] : [];
+  }).sort((a, b) => b.lead - a.lead).slice(0, 2);
+}
+
 /**
  * What to buy when one enemy takes over the game, most important first: an item against its damage (or against its
  * resistances when it is a tank), anti-heal when it heals, and the boots that fit. Only items this champion really builds.
@@ -68,9 +96,7 @@ export type Answer = { item: number; why: Why; rate: number; boots?: boolean };
 export function threatAnswers(data: Pick<RealRole, "itemRates" | "boots">, threat: ChampInfo, profiles: Profiles, id: (name: string) => number | undefined): Answer[] {
   const rates = data.itemRates ?? {};
   const { damage, tags } = threatTraits(threat, profiles);
-  const pick = (why: Why): Answer | undefined => ANSWERS[why]
-    .flatMap((n) => { const item = id(n), rate = item === undefined ? 0 : (rates[item] ?? 0); return item !== undefined && rate >= MIN_PLAY ? [{ item, why, rate }] : []; })
-    .sort((a, b) => b.rate - a.rate)[0];
+  const pick = (why: Why) => answerFor(data, why, id);
   const versus = (): Answer | undefined => {
     if (damage !== "mixed") return pick(damage === "ap" ? "mr" : "armor");
     const a = pick("armor"), m = pick("mr");

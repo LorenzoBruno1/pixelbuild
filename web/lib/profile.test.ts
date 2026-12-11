@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { ago, kda, lineOf, rate, summarize } from "./profile.ts";
+import { ago, deserved, deservedOver, kda, lineOf, rate, summarize } from "./profile.ts";
 
 const p = (puuid: string, teamId: number, win: boolean, championId: number, k: number, d: number, a: number, pos = "MIDDLE") =>
   ({ puuid, teamId, win, championId, teamPosition: pos, kills: k, deaths: d, assists: a, totalMinionsKilled: 150, neutralMinionsKilled: 10, gameEndedInEarlySurrender: false }) as never;
@@ -44,4 +44,26 @@ test("ago", () => {
   assert.equal(ago(0, 30 * 60_000), "30 min ago");
   assert.equal(ago(0, 5 * 3600_000), "5 h ago");
   assert.equal(ago(0, 3 * 86400_000), "3 d ago");
+});
+
+test("the deserved rank starts from the game's level and follows the score", () => {
+  // Gold II is 1400 on the ladder: an average game is worth the game's level, 25 points more one tier up, 25 less one tier down.
+  assert.deepEqual([deserved(50, 1400).tier, deserved(50, 1400).division], ["GOLD", "II"]);
+  assert.deepEqual([deserved(75, 1400).tier, deserved(75, 1400).division], ["PLATINUM", "II"]);
+  assert.equal(deserved(25, 1400).tier, "SILVER");
+  assert.equal(deserved(1, 100).tier, "IRON"); // never below the ladder
+  assert.deepEqual([deserved(50, 2900).tier, deserved(99, 2900).tier, deserved(99, 3800).tier], ["MASTER", "GRANDMASTER", "CHALLENGER"]);
+  assert.equal(deservedOver([]), null);
+  assert.equal(deservedOver([1200, 1600, 2000])!.tier, "PLATINUM");
+});
+
+test("farm, objectives and lane phase count in the score", () => {
+  const q = (win: boolean, cs: number, obj: number, lane: number) =>
+    ({ teamId: win ? 100 : 200, win, teamPosition: "MIDDLE", kills: 3, deaths: 3, assists: 3, totalMinionsKilled: cs, neutralMinionsKilled: 0, damageDealtToObjectives: obj, challenges: { laningPhaseGoldExpAdvantage: lane } }) as never;
+  const flat = rate([q(true, 200, 5000, 0), q(true, 200, 5000, 0), q(false, 200, 5000, 0), q(false, 200, 5000, 0)]);
+  assert.deepEqual(flat.map((p) => p.score), [53, 53, 47, 47]);
+  for (const better of [q(true, 320, 5000, 0), q(true, 200, 15000, 0), q(true, 200, 5000, 1)]) {
+    const r = rate([better, q(true, 200, 5000, 0), q(false, 200, 5000, 0), q(false, 200, 5000, 0)]);
+    assert.ok(r[0].score > 53 && r[0].score > r[1].score, `${r[0].score} / ${r[1].score}`);
+  }
 });

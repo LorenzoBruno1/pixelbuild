@@ -428,11 +428,27 @@ a.btn-grad:hover::after, button.btn-grad:hover::after { transform: translateX(12
 .row-win:hover, .row-loss:hover { background: linear-gradient(90deg, color-mix(in oklab, var(--rc) 52%, transparent), color-mix(in oklab, var(--rc) 36%, transparent) 40%, color-mix(in oklab, var(--rc) 18%, transparent) 100%), rgb(16 19 24 / 0.82); }
 .row-remake { background: #25282e; border-color: #3c414b; }
 .tag-mvp-text { color: #ffd56a; text-shadow: 0 0 10px rgb(255 196 61 / 0.55); }
-/* Achievements in the profile header: a medal per achievement, greyed until earned. */
-.ach-medal { position: relative; display: inline-flex; align-items: center; gap: 5px; }
-.ach-medal img { width: 26px; height: 26px; object-fit: contain; filter: grayscale(0.85) brightness(0.8); opacity: 0.75; }
-.ach-medal.is-earned img { filter: drop-shadow(0 0 6px rgb(255 196 61 / 0.5)); opacity: 1; }
-.ach-count { border-radius: 5px; padding: 0 4px; font-size: 10px; font-weight: 800; color: #2a1d00; background: linear-gradient(135deg, #ffe48a, #f5b82e); }
+/* The level of play in the profile header: the crest of the average deserved rank, its name, and the spread on hover. */
+.lvl { position: relative; display: inline-flex; align-items: center; gap: 7px; padding-left: 12px; border-left: 1px solid rgb(255 255 255 / 0.1); cursor: help; outline: none; border-radius: 2px; }
+.lvl:focus-visible { box-shadow: 0 0 0 2px rgb(255 255 255 / 0.35); }
+.lvl-text { display: flex; flex-direction: column; line-height: 1.15; }
+.lvl-cap { font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-mute); }
+.lvl-text b { font-size: 12.5px; font-weight: 800; }
+.lvl-tip {
+  position: absolute; top: calc(100% + 10px); left: 50%; z-index: 50; width: 270px; padding: 10px 12px; border-radius: 12px;
+  background: rgb(22 24 28 / 0.97); border: 1px solid rgb(255 255 255 / 0.1); box-shadow: 0 12px 30px rgb(0 0 0 / 0.55);
+  font-size: 12px; line-height: 1.4; color: var(--color-mute); white-space: normal; text-align: left;
+  opacity: 0; visibility: hidden; transform: translate(-50%, -4px); pointer-events: none;
+  transition: opacity 150ms var(--ease-out), transform 150ms var(--ease-out), visibility 150ms;
+}
+.lvl-tip > b { display: block; margin-bottom: 2px; font-size: 13px; color: var(--color-ink); }
+.lvl:hover .lvl-tip, .lvl:focus-visible .lvl-tip { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+.lvl-spread { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 8px; padding-top: 8px; border-top: 1px solid rgb(255 255 255 / 0.08); }
+.lvl-spread > span { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 800; font-variant-numeric: tabular-nums; }
+/* The rank deserved on one game, beside its score: the crest over its division. */
+.dr { display: inline-flex; flex-direction: column; align-items: center; gap: 3px; min-width: 30px; cursor: help; }
+.dr b { font-size: 10px; font-weight: 800; line-height: 1; letter-spacing: 0.02em; }
+.sb-rank { display: flex; align-items: flex-start; gap: 6px; margin-top: 6px; font-size: 11.5px; line-height: 1.4; color: var(--color-mute); }
 /* Game score: a slim vertical meter + the number, no frame. */
 .sg { --c: #8fb6ff; display: flex; align-items: center; gap: 8px; width: 64px; flex-shrink: 0; }
 .sg.g-high { --c: #b4a8ff; } .sg.g-mid { --c: #8fb6ff; } .sg.g-low { --c: #ff9a62; } .sg.g-gold { --c: #f7c95c; }
@@ -523,21 +539,7 @@ a.btn-grad:hover::after, button.btn-grad:hover::after { transform: translateX(12
 @media (prefers-reduced-motion: reduce) { .rank-glow { animation: none; } }
 
 /* Achievement tooltip: what the medal means, shown on hover or keyboard focus. */
-.ach-medal { cursor: help; outline: none; border-radius: 8px; }
-.ach-medal:focus-visible { box-shadow: 0 0 0 2px rgb(255 255 255 / 0.35); }
-.ach-tip {
-  position: absolute; top: calc(100% + 10px); left: 50%; z-index: 50; width: 250px;
-  display: flex; gap: 10px; align-items: center; padding: 10px 12px; border-radius: 12px;
-  background: rgb(22 24 28 / 0.97); border: 1px solid rgb(255 255 255 / 0.1); box-shadow: 0 12px 30px rgb(0 0 0 / 0.55);
-  font-size: 12px; line-height: 1.35; color: var(--color-mute); white-space: normal; text-align: left;
-  opacity: 0; visibility: hidden; transform: translate(-50%, -4px); pointer-events: none;
-  transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
-}
-.ach-tip::before { content: ""; position: absolute; top: -5px; left: 50%; width: 9px; height: 9px; transform: translateX(-50%) rotate(45deg);
-  background: rgb(22 24 28); border-left: 1px solid rgb(255 255 255 / 0.1); border-top: 1px solid rgb(255 255 255 / 0.1); }
-.ach-tip img { width: 40px !important; height: 40px !important; flex: none; filter: none !important; opacity: 1 !important; }
-.ach-tip b { display: block; font-size: 13px; color: var(--color-ink); }
-.ach-medal:hover .ach-tip, .ach-medal:focus-visible .ach-tip { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+
 
 /* Win streak: a small flame that flickers gently. */
 .streak-flame { width: 12px; height: 15px; flex: none; margin-top: -2px; transform-origin: 50% 100%;
@@ -637,10 +639,6 @@ a.btn-grad:hover::after, button.btn-grad:hover::after { transform: translateX(12
 .sr.g-gold .sr-arc { filter: drop-shadow(0 0 3px rgb(255 215 114 / 0.55)); }
 @keyframes sr-fill { from { stroke-dasharray: 0 100; } }
 
-/* "ADC diff" under a game's KDA: the role with the widest score gap; blue when it was ours, red when it was theirs. */
-.role-diff { display: inline-block; margin-top: 3px; padding: 1px 6px; border-radius: 4px; font-size: 9.5px; font-weight: 700; line-height: 1.35; white-space: nowrap; cursor: help; }
-.role-diff.is-up { color: var(--win-ink); background: rgb(111 131 224 / 0.16); }
-.role-diff.is-down { color: var(--loss-ink); background: rgb(207 127 120 / 0.16); }
 /* The teammates' level, under the time: green for a good team, red for a bad one, grey in between. */
 .crew { display: inline-block; margin-top: 3px; padding: 1px 6px; border-radius: 4px; font-size: 9.5px; font-weight: 700; line-height: 1.35; white-space: nowrap; cursor: help; }
 .crew.is-vhigh { color: #10140f; background: var(--color-accent-hi); }

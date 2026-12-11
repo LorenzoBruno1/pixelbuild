@@ -4,42 +4,54 @@ import type { Match, MatchPlayer } from "./riot";
 export type Rated = MatchPlayer & { score: number; place: number; tag: string };
 
 /**
- * How much each number counts in the score. Damage, gold, vision and damage taken are read against what the player's
- * role usually brings (a support is not asked to deal a carry's damage, a top laner is not asked to ward like a support).
+ * How much each number counts in the score. Damage, gold, farm, objectives, vision and damage taken are read against what
+ * the player's role usually brings (a support is not asked to deal a carry's damage or to farm, a top laner is not asked
+ * to ward like a support, a jungler is expected on the dragons).
  */
-const WEIGHTS = { kda: 0.25, kp: 0.15, dmg: 0.3, gold: 0.1, vision: 0.05, tank: 0.15 };
-const SUPPORT: typeof WEIGHTS = { kda: 0.25, kp: 0.25, dmg: 0.15, gold: 0.05, vision: 0.25, tank: 0.05 };
-/** Each role's usual share of its team's total, for the numbers read against the role. */
-const ROLE_SHARE: Record<"dmg" | "gold" | "vision" | "tank", Record<string, number>> = {
+const WEIGHTS = { kda: 0.2, kp: 0.12, dmg: 0.25, gold: 0.08, cs: 0.07, obj: 0.08, lane: 0.05, vision: 0.05, tank: 0.1 };
+const SUPPORT: typeof WEIGHTS = { kda: 0.22, kp: 0.25, dmg: 0.12, gold: 0.04, cs: 0, obj: 0.04, lane: 0.03, vision: 0.25, tank: 0.05 };
+/** Each role's usual share of its team's total, for the numbers read against the role (farm and objectives: measured on 59 solo games, December 2026). */
+const ROLE_SHARE: Record<"dmg" | "gold" | "cs" | "obj" | "vision" | "tank", Record<string, number>> = {
   dmg: { TOP: 0.22, JUNGLE: 0.17, MIDDLE: 0.27, BOTTOM: 0.25, UTILITY: 0.09 },
   gold: { TOP: 0.21, JUNGLE: 0.2, MIDDLE: 0.22, BOTTOM: 0.23, UTILITY: 0.14 },
+  cs: { TOP: 0.24, JUNGLE: 0.23, MIDDLE: 0.24, BOTTOM: 0.245, UTILITY: 0.05 },
+  obj: { TOP: 0.19, JUNGLE: 0.39, MIDDLE: 0.17, BOTTOM: 0.2, UTILITY: 0.05 },
   vision: { TOP: 0.13, JUNGLE: 0.2, MIDDLE: 0.13, BOTTOM: 0.14, UTILITY: 0.4 },
   tank: { TOP: 0.27, JUNGLE: 0.26, MIDDLE: 0.17, BOTTOM: 0.14, UTILITY: 0.16 },
 };
-const SHARED = ["dmg", "gold", "vision", "tank"] as const;
-const FIELD = { dmg: "totalDamageDealtToChampions", gold: "goldEarned", vision: "visionScore", tank: "totalDamageTaken" } as const;
-/** Points per standard deviation, and the fixed bonus or penalty of the result: spread like DPM's scores (about 11 points around the mean). */
-const SCALE = 16, RESULT = 3;
+const SHARED = ["dmg", "gold", "cs", "obj", "vision", "tank"] as const;
+type Shared = (typeof SHARED)[number];
+/** The player's own amount of each number read as a team share. Farm counts lane and jungle; objectives are the damage dealt to towers and epic monsters. */
+const amount = (p: MatchPlayer, k: Shared) =>
+  k === "cs" ? (p.totalMinionsKilled ?? 0) + (p.neutralMinionsKilled ?? 0)
+  : Number(p[({ dmg: "totalDamageDealtToChampions", gold: "goldEarned", obj: "damageDealtToObjectives", vision: "visionScore", tank: "totalDamageTaken" } as const)[k]] ?? 0);
+const teamTotal = (ps: MatchPlayer[], p: MatchPlayer, k: Shared) => Math.max(1, ps.reduce((s, q) => s + (q.teamId === p.teamId ? amount(q, k) : 0), 0));
+/** Points per standard deviation, and the fixed bonus or penalty of the result: spread like DPM's scores (about 11 points around the mean, measured again with the nine numbers). */
+const SCALE = 17, RESULT = 3;
 const ordinal = (n: number) => `${n}${n === 1 ? "st" : n === 2 ? "nd" : n === 3 ? "rd" : "th"}`;
 
 /**
- * Our game score, 1 to 99: each player's KDA and kill participation, and their team share of damage, gold, vision and
- * damage taken against their role's usual share, compared with the nine other players of the same game (how far above
+ * Our game score, 1 to 99: each player's KDA, kill participation and lane phase, and their team share of damage, gold,
+ * farm, objectives, vision and damage taken against their role's usual share, compared with the nine other players of the same game (how far above
  * or below the average), plus 3 for a win and minus 3 for a loss. 50 is an average game. The best of the winners is
  * tagged MVP, the best of the losers ACE.
  */
 /** Each player's numbers as the score reads them, and the game's average and spread for each: what the score compares. */
 function gameStats(ps: MatchPlayer[]) {
-  const total = (p: MatchPlayer, f: keyof MatchPlayer) => Math.max(1, ps.reduce((s, q) => s + (q.teamId === p.teamId ? Number(q[f] ?? 0) : 0), 0));
+  const kills = (p: MatchPlayer) => Math.max(1, ps.reduce((s, q) => s + (q.teamId === p.teamId ? q.kills : 0), 0));
   const raw = ps.map((p) => {
     const role = ROLE_SHARE.dmg[p.teamPosition] ? p.teamPosition : "MIDDLE";
     const r: Record<ScoreKey, number> = {
       kda: Math.min(10, (p.kills + p.assists) / Math.max(1, p.deaths)),
-      kp: (p.kills + p.assists) / total(p, "kills"),
-      dmg: 0, gold: 0, vision: 0, tank: 0,
+      kp: (p.kills + p.assists) / kills(p),
+      // Riot's own flag: 1 when the player came out of the laning phase clearly ahead in gold and experience.
+      lane: p.challenges?.laningPhaseGoldExpAdvantage ?? 0,
+      dmg: 0, gold: 0, cs: 0, obj: 0, vision: 0, tank: 0,
     };
     // Share of the team's total against the role's usual share (1 = what the role usually brings), capped so one wild number cannot carry a game.
-    for (const k of SHARED) r[k] = Math.min(2.5, Number(p[FIELD[k]] ?? 0) / total(p, FIELD[k]) / ROLE_SHARE[k][role]);
+    for (const k of SHARED) r[k] = Math.min(2.5, amount(p, k) / teamTotal(ps, p, k) / ROLE_SHARE[k][role]);
+    // A support does not farm: theirs reads as the usual share, so it neither counts for them nor blurs the others' comparison.
+    if (role === "UTILITY") r.cs = 1;
     return r;
   });
   const keys = Object.keys(WEIGHTS) as ScoreKey[];
@@ -63,7 +75,7 @@ export function scoreParts(ps: MatchPlayer[], puuid: string): { parts: ScorePart
   const role = ROLE_SHARE.dmg[p.teamPosition] ? p.teamPosition : "MIDDLE";
   const parts = keys.map((k) => {
     const part: ScorePart = { key: k, value: raw[i][k], mean: stat[k].mean, weight: w[k], points: stat[k].std ? (SCALE * w[k] * (raw[i][k] - stat[k].mean)) / stat[k].std : 0 };
-    if (k !== "kda" && k !== "kp") { const usual = ROLE_SHARE[k][role]; part.usual = usual; part.share = Number(p[FIELD[k]] ?? 0) / Math.max(1, ps.reduce((t, q) => t + (q.teamId === p.teamId ? Number(q[FIELD[k]] ?? 0) : 0), 0)); }
+    if (k !== "kda" && k !== "kp" && k !== "lane") { part.usual = ROLE_SHARE[k][role]; part.share = amount(p, k) / teamTotal(ps, p, k); }
     return part;
   });
   const result = p.win ? RESULT : -RESULT;
@@ -144,3 +156,24 @@ export function ago(ms: number, now: number, lang: Lang = "en") {
   const span = m < 60 ? `${m} min` : m < 60 * 24 ? `${Math.round(m / 60)} h` : `${Math.round(m / 1440)} ${lang === "fr" ? "j" : "d"}`;
   return lang === "fr" ? `il y a ${span}` : `${span} ago`;
 }
+
+const RANK_TIERS = ["IRON", "BRONZE", "SILVER", "GOLD", "PLATINUM", "EMERALD", "DIAMOND"], RANK_DIVS = ["IV", "III", "II", "I"];
+/** Ladder points (100 per division, 400 per tier, as in lib/lp) one score point is worth: 25 points above an average game reads one tier up. */
+const RANK_STEP = 16;
+/** Where Grandmaster and Challenger start on the ladder (Master starts at 2800): about 600 and 1100 LP. */
+const GM_AT = 3400, CHALL_AT = 3900;
+export type Deserved = { /** On the ladder of lib/lp. */ v: number; tier: string; division: string };
+/** A ladder value as a tier and division, apex tiers included. */
+export function rankOf(v: number): Deserved {
+  const x = Math.max(0, Math.round(v));
+  if (x >= 2800) return { v: x, tier: x >= CHALL_AT ? "CHALLENGER" : x >= GM_AT ? "GRANDMASTER" : "MASTER", division: "" };
+  return { v: x, tier: RANK_TIERS[Math.floor(x / 400)], division: RANK_DIVS[Math.floor((x % 400) / 100)] };
+}
+/**
+ * The rank a player played like in one game: the game's level (`base`, a ladder value: the other players' average rank,
+ * or the player's own rank when that is not known) moved up or down by how far the game score is from 50. The score
+ * already compares the player with the nine others, so an average game (50) is worth exactly the game's level.
+ */
+export const deserved = (score: number, base: number): Deserved => rankOf(Math.min(CHALL_AT + 400, base + (score - 50) * RANK_STEP));
+/** The level played over several games: the average of each game's deserved rank. Null without any. */
+export const deservedOver = (vs: number[]): Deserved | null => (vs.length ? rankOf(vs.reduce((a, b) => a + b, 0) / vs.length) : null);

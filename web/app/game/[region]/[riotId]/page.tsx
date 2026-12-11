@@ -279,6 +279,8 @@ export default async function GamePage({ params, searchParams }: Props) {
 
   return shell(
     <main className="mx-auto grid max-w-[1240px] gap-x-6 gap-y-4 px-3 pb-12 pt-5 sm:px-6 lg:grid-cols-[300px_minmax(0,1fr)]">
+      {/* The same green and blue halos as the profile page, so this page is not darker than the one the reader came from. */}
+      <div className="pf-backdrop" aria-hidden />
       <h1 className="sr-only">{t.liveGameOf(`${account.gameName}#${account.tagLine}`)}</h1>
       {/* When the game ends, its analysis opens by itself. */}
       <GameEndWatcher region={region} puuid={account.puuid} gameId={game.gameId} profile={`/player/${region}/${riotId}`}

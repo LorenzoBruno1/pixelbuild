@@ -256,10 +256,13 @@ a { text-underline-offset: 3px; }
 .intro.is-wait { display: grid; }
 .intro {
   place-items: center; overflow: hidden; --d: clamp(58px, min(13.5vw, 21vh), 184px);
+  /* The team tints top and bottom, over the site's green and blue halos and a lifted base: lit, not a black screen. */
   background:
-    radial-gradient(60% 46% at 50% 0%, color-mix(in oklab, var(--color-enemy) 13%, transparent), transparent 70%),
-    radial-gradient(60% 46% at 50% 100%, color-mix(in oklab, var(--color-ally) 13%, transparent), transparent 70%),
-    var(--color-deep);
+    radial-gradient(70% 50% at 50% 0%, color-mix(in oklab, var(--color-enemy) 22%, transparent), transparent 72%),
+    radial-gradient(70% 50% at 50% 100%, color-mix(in oklab, var(--color-ally) 24%, transparent), transparent 72%),
+    radial-gradient(760px 520px at 8% 30%, rgb(124 191 110 / 0.2), transparent 70%),
+    radial-gradient(820px 600px at 94% 62%, rgb(62 208 160 / 0.15), transparent 70%),
+    #151c19;
 }
 .intro-stage { display: flex; flex-direction: column; align-items: center; gap: clamp(14px, 3.4vh, 34px); width: 100%; padding: 12px; }
 .intro-row { display: flex; justify-content: center; align-items: flex-start; gap: clamp(8px, 2.6vw, 40px); }

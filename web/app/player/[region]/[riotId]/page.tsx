@@ -846,7 +846,6 @@ function Detail({ l, region, puuid, L }: { l: Line; region: string; puuid: strin
   const { t, d } = L;
   const top = Math.max(1, ...l.teams.flat().map((p) => p.totalDamageDealtToChampions));
   const everyone = l.teams.flat().map((p) => p.puuid).filter(Boolean);
-  const diff = l.remake ? null : laneDiff(l);
   return (
     <div className="row-detail space-y-3 overflow-x-auto p-3">
       {/* The full analysis of this game: a wide frosted button at the top of the details. */}
@@ -877,10 +876,6 @@ function Detail({ l, region, puuid, L }: { l: Line; region: string; puuid: strin
                 </span>
               )}
               <span className={`mr-2 text-sm font-extrabold ${l.remake ? "text-mute" : win ? "text-ally" : "text-enemy"}`}>{l.remake ? t.remake : win ? t.victory : t.defeat}</span>
-              {/* The lane that decided the game, beside our own team's result. */}
-              {side === 0 && diff && (
-                <span className={`role-diff ${diff.up ? "is-up" : "is-down"}`} title={`${championByKey(diff.a.championId)?.name ?? ""} ${diff.a.score} · ${championByKey(diff.b.championId)?.name ?? ""} ${diff.b.score} (${L.lang === "fr" ? "score de partie" : "game score"})`}>{ROLE_SHORT[diff.role]} diff</span>
-              )}
               <span className="text-mute">{team[0]?.teamId === 100 ? t.blue : t.red} · {kills} {t.kills}{OBJ.map((k) => { const n = l.objectives[side][k] ?? 0; return ` · ${n} ${t.obj[k][n === 1 ? 0 : 1]}`; }).join("")}</span>
             </caption>
             {/* Fixed widths, so the two teams' columns line up. */}
@@ -1320,6 +1315,7 @@ function Row({ l, now, region, puuid, L, snaps, bs, dr, hint }: { /** The first 
     </span>
   ) : null;
   const ratio = kda({ k: me.kills, d: me.deaths, a: me.assists });
+  const diff = l.remake ? null : laneDiff(l);
   // How the four teammates played: their average game score against 50 (an average game).
   const mates = l.teams.flat().filter((p) => p.teamId === me.teamId && p.puuid !== me.puuid);
   const crew = l.remake || mates.length < 4 ? null : (() => {
@@ -1374,6 +1370,10 @@ function Row({ l, now, region, puuid, L, snaps, bs, dr, hint }: { /** The first 
           ? <p className="font-bold text-ink" title={`${d(me.visionScore / Math.max(1, l.minutes))} / min`}>{me.visionScore} vision</p>
           : <p className="font-bold text-ink">{d(l.cs / Math.max(1, l.minutes))} CS/m</p>}
         <p>{f.pct(l.kp, 0)} {t.kp}</p>
+        {/* The lane that decided the game: the role where the two same-role players' scores are furthest apart. */}
+        {diff && (
+          <span className={`role-diff ${diff.up ? "is-up" : "is-down"}`} title={`${championByKey(diff.a.championId)?.name ?? ""} ${diff.a.score} · ${championByKey(diff.b.championId)?.name ?? ""} ${diff.b.score} (${L.lang === "fr" ? "score de partie" : "game score"})`}>{ROLE_SHORT[diff.role]} diff</span>
+        )}
       </div>
       <span className="flex shrink-0 items-center gap-2">
         <Items me={me} size={22} lang={L.lang} />

@@ -449,8 +449,8 @@ a.btn-grad:hover::after, button.btn-grad:hover::after { transform: translateX(12
 .lvl:hover .lvl-tip, .lvl:focus-visible .lvl-tip { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
 .lvl-spread { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 8px; padding-top: 8px; border-top: 1px solid rgb(255 255 255 / 0.08); }
 .lvl-spread > span { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 800; font-variant-numeric: tabular-nums; }
-/* "ADC diff" beside our team's result in a game's details: the lane with the widest score gap; blue when it was ours, red when it was theirs. */
-.role-diff { display: inline-block; margin-right: 8px; padding: 2px 7px; border-radius: 4px; font-size: 10.5px; font-weight: 800; line-height: 1.35; white-space: nowrap; vertical-align: 2px; cursor: help; }
+/* "ADC diff" under a game's KP: the lane with the widest score gap; blue when it was ours, red when it was theirs. */
+.role-diff { display: inline-block; margin-top: 3px; padding: 1px 6px; border-radius: 4px; font-size: 9.5px; font-weight: 700; line-height: 1.35; white-space: nowrap; cursor: help; }
 .role-diff.is-up { color: var(--win-ink); background: rgb(111 131 224 / 0.16); }
 .role-diff.is-down { color: var(--loss-ink); background: rgb(207 127 120 / 0.16); }
 /* The rank deserved on one game: the score pill's other face, shown while the pointer is over it (crest, rank, a short caption). */

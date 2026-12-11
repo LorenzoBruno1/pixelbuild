@@ -40,7 +40,7 @@ const T = dict(
       allyHeavyCC: ["crowd control on your team", "crowd control on your team"],
     } as Record<string, [string, string]>,
     against: "Against",
-    value: "Gold value", valueSub: (g: string) => `${g} gold of stats`, valueNote: "Its stats bought separately, passive not counted",
+    value: "Stats for the price", pay: "You pay", get: "You get", gold: "gold", valueSub: (g: string) => `${g} gold of stats`, valueNote: "Its stats bought separately, passive not counted",
     when: "When to buy it", whenSub: "which completed item it is, and when",
     nth: ["1st item", "2nd item", "3rd item"] as string[], mostly: (n: string, m: string) => `Mostly as ${n}${m}`, around: (m: number) => `, around ${m} min`,
     ofBuys: "of its buys", rare: "Almost never", wins: "wins", minute: (m: number) => `${m} min`,
@@ -84,7 +84,7 @@ const T = dict(
         allyHeavyCC: ["du contrôle dans ton équipe", "du contrôle dans ton équipe"],
       },
       against: "Contre les",
-      value: "Rentabilité", valueSub: (g: string) => `${g} PO de stats`, valueNote: "Ses stats achetées séparément, passif non compté",
+      value: "Stats pour le prix", pay: "Tu paies", get: "Tu reçois", gold: "PO", valueSub: (g: string) => `${g} PO de stats`, valueNote: "Ses stats achetées séparément, passif non compté",
       when: "Quand l'acheter", whenSub: "en quel objet fini, et à quelle minute",
       nth: ["1er objet", "2e objet", "3e objet"], mostly: (n: string, m: string) => `Surtout en ${n}${m}`, around: (m: number) => `, vers ${m} min`,
       ofBuys: "de ses achats", rare: "Presque jamais", wins: "victoires", minute: (m: number) => `${m} min`,
@@ -262,12 +262,15 @@ function Combos({ list, lang }: { list: Combo[]; lang: Lang }) {
 /** Gold value as a ring: full at 100 %, green above, amber below. */
 function Value({ v, lang }: { v: { worth: number; ratio: number }; lang: Lang }) {
   const t = T[lang], f = fmt(lang);
-  const pct = Math.round(v.ratio * 100);
+  // Two bars on one scale: the price, and what its stats would cost bought one by one. The gap between them is the whole point.
+  const price = Math.round(v.worth / v.ratio), diff = Math.round((v.ratio - 1) * 100), top = Math.max(price, v.worth);
   return (
-    <div className={`ip-value ${pct >= 100 ? "is-up" : "is-low"}`} title={t.valueNote}>
-      <svg viewBox="0 0 64 64" aria-hidden><circle cx="32" cy="32" r="27" className="bg" /><circle cx="32" cy="32" r="27" pathLength="100" className="fg" strokeDasharray={`${Math.min(100, pct)} 100`} /></svg>
-      <span><b>{pct} %</b><small>{t.value}</small></span>
-      <em>{t.valueSub(f.n(v.worth))}</em>
+    <div className={`ip-value ${diff >= 0 ? "is-up" : "is-low"}`} title={t.valueNote}>
+      <p><small>{t.value}</small><b>{diff >= 0 ? "+" : "−"}{Math.abs(diff)} %</b></p>
+      <ul>
+        <li><em>{t.pay}</em><i style={{ width: `${(price / top) * 100}%` }} /><span>{f.n(price)} {t.gold}</span></li>
+        <li className="is-get"><em>{t.get}</em><i style={{ width: `${(v.worth / top) * 100}%` }} /><span>{t.valueSub(f.n(v.worth))}</span></li>
+      </ul>
     </div>
   );
 }

@@ -2052,15 +2052,18 @@ summary:hover .row-open { color: var(--color-ink); background: rgb(255 255 255 /
 
 /* Key numbers: the gold value ring, then three figures on shared lines. */
 .ip-keys { display: grid; gap: 14px; align-content: start; }
-.ip-value { display: grid; grid-template-columns: 64px 1fr; align-items: center; column-gap: 14px; padding: 14px 16px; border-radius: 14px; background: rgb(255 255 255 / 0.04); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.08); }
-.ip-value svg { grid-row: span 2; width: 64px; height: 64px; transform: rotate(-90deg); }
-.ip-value .bg { fill: none; stroke: rgb(255 255 255 / 0.08); stroke-width: 7; }
-.ip-value .fg { fill: none; stroke: var(--k); stroke-width: 7; stroke-linecap: round; filter: drop-shadow(0 0 6px color-mix(in oklab, var(--k) 60%, transparent)); }
+.ip-value { display: grid; gap: 12px; padding: 14px 16px; border-radius: 14px; background: rgb(255 255 255 / 0.04); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.08); }
 .ip-value.is-up { --k: var(--color-accent-hi); } .ip-value.is-low { --k: #e6b45c; }
-.ip-value span { display: flex; align-items: baseline; gap: 8px; }
-.ip-value b { font-family: var(--font-cond, inherit); font-size: 28px; font-weight: 800; line-height: 1; color: var(--k); }
+.ip-value p { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
 .ip-value small { font-size: 12px; font-weight: 700; color: var(--color-ink); }
-.ip-value em { font-style: normal; font-size: 12px; color: var(--color-mute); }
+.ip-value b { font-family: var(--font-cond, inherit); font-size: 28px; font-weight: 800; line-height: 1; color: var(--k); font-variant-numeric: tabular-nums; }
+.ip-value ul { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px 12px; }
+.ip-value li { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; align-items: center; font-size: 12px; color: var(--color-mute); font-variant-numeric: tabular-nums; }
+.ip-value li em { font-style: normal; white-space: nowrap; }
+.ip-value li i { height: 8px; border-radius: 4px; background: rgb(255 255 255 / 0.28); }
+.ip-value li span { white-space: nowrap; }
+.ip-value li.is-get span { color: var(--color-ink); font-weight: 700; }
+.ip-value li.is-get i { background: var(--k); box-shadow: 0 0 10px -2px color-mix(in oklab, var(--k) 70%, transparent); }
 .ip-keys dl { display: grid; grid-template-columns: repeat(3, 1fr); border-radius: 14px; overflow: hidden; background: rgb(255 255 255 / 0.04); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.08); }
 .ip-keys dl div { padding: 12px 14px; display: grid; gap: 6px; align-content: space-between; }
 .ip-keys dl div + div { border-left: 1px solid rgb(255 255 255 / 0.07); }

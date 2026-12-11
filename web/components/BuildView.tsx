@@ -842,23 +842,24 @@ export async function BuildView({
       {afterHero}
 
       {plan.length > 0 && (
-        <section className="card rise lp" style={{ "--i": 1 } as React.CSSProperties}>
-          <h3 className="hud"><span className="hud-n auto" />{t.lanePlan}</h3>
+        // One slim line: the build is the page's subject, the lane plan only a reminder. Each tip is its short order; the why (and the jungler's numbers) opens on hover or focus.
+        <section className="rise lp" style={{ "--i": 1 } as React.CSSProperties} aria-label={t.lanePlan}>
+          <h3 className="lp-head">{t.lanePlan}</h3>
           <ol className="lp-list">
             {plan.map((p, i) => (
-              <li key={`${p.label}-${i}`} className="lp-item" style={{ "--c": TIP[p.kind], "--k": i } as React.CSSProperties}>
-                <p className="lp-label">
-                  {p.champ ? <Icon link kind="champion" id={p.champ} alt={p.champ} size={20} className="!rounded-full" />
-                    : <svg aria-hidden viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="size-4">{TIP_MARK[p.kind]}</svg>}
-                  {p.label}
-                </p>
-                <p className="lp-title">{p.title}</p>
-                <p className="lp-text">{p.text}</p>
-                {p.stats && (
-                  <dl className="lp-stats">
-                    {p.stats.map(([v, l]) => <div key={l}><dd>{v}</dd><dt>{l}</dt></div>)}
-                  </dl>
-                )}
+              <li key={`${p.label}-${i}`} tabIndex={0} className="lp-item" style={{ "--c": TIP[p.kind] } as React.CSSProperties}>
+                {p.champ ? <Icon kind="champion" id={p.champ} alt="" size={18} className="!rounded-full" />
+                  : <svg aria-hidden viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="lp-mark">{TIP_MARK[p.kind]}</svg>}
+                <span className="lp-title">{p.title}</span>
+                <span role="tooltip" className="lp-tip">
+                  <span className="lp-label">{p.label}</span>
+                  <span className="lp-text">{p.text}</span>
+                  {p.stats && (
+                    <span className="lp-stats">
+                      {p.stats.map(([v, l]) => <span key={l}><b>{v}</b> {l}</span>)}
+                    </span>
+                  )}
+                </span>
               </li>
             ))}
           </ol>

@@ -916,16 +916,21 @@ main { counter-reset: hud; }
 @media (max-width: 420px) { .rp-tree + .rp-tree { margin-left: 16px; padding-left: 16px; } .rp-row { gap: 10px; } .rp-shards .rp-row { gap: 10px; } }
 
 /* Lane plan: short columns side by side, a coloured hairline on top of each. No boxes. */
-.lp { padding: 20px; }
-.lp-list { margin-top: 14px; display: grid; gap: 16px 0; }
-@media (min-width: 768px) { .lp-list { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); } .lp-item + .lp-item { border-left: 1px solid rgb(255 255 255 / 0.07); } }
-.lp-item { min-width: 0; padding: 10px 18px 0; border-top: 2px solid var(--c); }
-.lp-label { display: flex; align-items: center; gap: 7px; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--c); }
-.lp-title { margin-top: 6px; font-family: var(--font-display); font-size: 15px; font-weight: 700; line-height: 1.2; }
-.lp-text { margin-top: 3px; font-size: 12px; line-height: 1.45; color: var(--color-mute); }
-.lp-stats { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 4px 18px; }
-.lp-stats dd { font-family: var(--font-display); font-size: 18px; font-weight: 800; line-height: 1; color: var(--c); }
-.lp-stats dt { margin-top: 2px; font-size: 10px; color: var(--color-mute); }
+/* The lane plan: one slim line of short orders under the banner (the build is the page's subject). The why opens on hover or focus. */
+.lp { display: flex; align-items: center; gap: 14px; padding: 2px 6px; }
+.lp-head { flex: none; font-size: 10.5px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-mute); }
+.lp-list { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; }
+.lp-item { position: relative; display: inline-flex; align-items: center; gap: 7px; height: 30px; padding: 0 12px 0 8px; border-radius: 99px; font-size: 12.5px; cursor: help; outline: none; background: color-mix(in oklab, var(--c) 9%, rgb(255 255 255 / 0.03)); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--c) 26%, transparent); transition: background 150ms var(--ease-out); }
+.lp-item:hover, .lp-item:focus-visible { background: color-mix(in oklab, var(--c) 16%, rgb(255 255 255 / 0.04)); }
+.lp-mark { width: 15px; height: 15px; flex: none; color: var(--c); }
+.lp-title { font-weight: 700; white-space: nowrap; }
+.lp-tip { position: absolute; top: calc(100% + 8px); left: 0; z-index: 40; display: block; width: 280px; padding: 10px 12px; border-radius: 12px; background: rgb(22 24 28 / 0.97); border: 1px solid rgb(255 255 255 / 0.1); box-shadow: 0 12px 30px rgb(0 0 0 / 0.55); white-space: normal; opacity: 0; visibility: hidden; transform: translateY(-4px); pointer-events: none; transition: opacity 150ms var(--ease-out), transform 150ms var(--ease-out), visibility 150ms; }
+.lp-item:hover .lp-tip, .lp-item:focus-visible .lp-tip { opacity: 1; visibility: visible; transform: none; }
+.lp-label { display: block; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--c); }
+.lp-text { display: block; margin-top: 4px; font-size: 12px; line-height: 1.45; color: var(--color-mute); }
+.lp-stats { display: flex; flex-wrap: wrap; gap: 2px 14px; margin-top: 8px; padding-top: 8px; border-top: 1px solid rgb(255 255 255 / 0.08); font-size: 11px; color: var(--color-mute); }
+.lp-stats b { font-size: 12.5px; font-weight: 800; color: var(--c); }
+@media (max-width: 640px) { .lp { flex-direction: column; align-items: flex-start; gap: 8px; } .lp-tip { width: min(280px, 80vw); } }
 
 /* Before the game: three columns whose titles and footers sit on the same lines. */
 /* "Before the game" sits on the page itself, no card: it breaks the run of boxes between the banner and the timeline. */

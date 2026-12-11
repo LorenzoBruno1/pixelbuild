@@ -21,7 +21,7 @@ import { fullBuildScore } from "@/lib/buildReview";
 import { dict, fmt, localeOf, type Lang } from "@/lib/i18n";
 import { getLang } from "@/lib/lang";
 import { TYPICAL, gameDelta, ladder, lpSeries, readIds, readLobby, readSolo, recordLp, unladder, writeIds, writeLobby, writeSolo, type Snap, type SoloGame } from "@/lib/lp";
-import { ago, kda, lineOf, RESULT_POINTS, scoreParts, summarize, type Line, type Rated, type ScoreKey, deserved, deservedOver, rankOf, type Deserved } from "@/lib/profile";
+import { ago, kda, lineOf, RESULT_POINTS, scoreParts, summarize, type Line, type Rated, type ScoreKey, deserved, deservedOver, rankOf, scoreGap, type Deserved } from "@/lib/profile";
 import { parseRiotId, regionInfo, riotIdSlug } from "@/lib/regions";
 import { getSession } from "@/lib/session";
 import { BANNER_FADE, BANNER_IMG, bannerSrc, isSkin } from "@/lib/skins";
@@ -1241,12 +1241,18 @@ async function ChampBadge({ ranks, L }: { ranks: Promise<Map<number, { rank: num
 
 /** The rank a player played like in one game, with the game's level it starts from. `lobby`: that level is the other players' average rank (else the player's own rank). */
 type GameRank = { rank: Deserved; base: Deserved; lobby: boolean };
-/** Each game's level: the other nine players' average rank when we looked it up, else the player's own solo rank. Null for an unranked player's other games. */
-function gameRanks(puuid: string, solo?: Rank | null) {
+/**
+ * Each game's level (the other nine players' average rank when we looked it up, else the player's own solo rank), and
+ * from it the rank the game was worth. `lines`: the recent games, whose other scores say whether a strong game is part
+ * of a run. Null for a remake, and for an unranked player's games whose lobby is not known.
+ */
+function gameRanks(puuid: string, solo: Rank | null | undefined, lines: Line[]) {
   const lobby = readLobby(puuid), own = solo ? ladder(solo.tier, solo.rank, solo.leaguePoints) : null;
+  const played = lines.filter((x) => !x.remake);
   return (l: Line): GameRank | null => {
     const base = lobby[l.id] ?? own;
-    return l.remake || base == null ? null : { rank: deserved(l.me.score, base), base: rankOf(base), lobby: lobby[l.id] != null };
+    if (l.remake || base == null) return null;
+    return { rank: deserved(l, base, played.filter((x) => x.id !== l.id).map((x) => scoreGap(x.me))), base: rankOf(base), lobby: lobby[l.id] != null };
   };
 }
 const rankName = (r: Deserved, L: L) => `${L.t.tier(r.tier)[0]}${L.t.tier(r.tier).slice(1).toLowerCase()}${r.division ? ` ${r.division}` : ""}`;
@@ -1261,7 +1267,7 @@ const TIER_ORDER = ["CHALLENGER", "GRANDMASTER", "MASTER", "DIAMOND", "EMERALD",
 async function Level({ cluster, puuid, solo, L }: { cluster: string; puuid: string; solo?: Rank | null; L: L }) {
   let lines: Line[] = [];
   try { ({ lines } = await loadLines(cluster, puuid)); } catch { /* no games: nothing to show */ }
-  const of = gameRanks(puuid, solo);
+  const of = gameRanks(puuid, solo, lines);
   const games = lines.flatMap((l) => of(l)?.rank ?? []);
   const lvl = deservedOver(games.map((g) => g.v));
   if (!lvl) return null;
@@ -1416,7 +1422,7 @@ async function History({ cluster, puuid, queue, region, L, snaps, solo, part, fo
   let lines, failed;
   try { ({ lines, failed } = await loadLines(cluster, puuid, queue)); } catch { return part !== "list" ? null : <Busy what={t.busy(t.history)} />; }
   if (!lines.length) return part !== "list" ? null : failed ? <Busy what={t.busy(t.history)} /> : <p className={`${PANEL} p-4 text-sm text-mute`}>{t.noGames}</p>;
-  const now = Date.now(), drOf = gameRanks(puuid, solo);
+  const now = Date.now(), drOf = gameRanks(puuid, solo, lines);
   const scores = new Map(await Promise.all(lines.map(async (l) => [l.id, await fullBuildScore(l, cluster, L.lang).catch(() => null)] as const)));
   const rated = [...scores.values()].filter((s) => s !== null);
   const perfects = rated.filter((s) => s.perfect).length;

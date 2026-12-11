@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { ago, deserved, deservedOver, kda, lineOf, rate, summarize } from "./profile.ts";
+import { ago, deserved, deservedOver, form, kda, lineOf, rate, summarize } from "./profile.ts";
 
 const p = (puuid: string, teamId: number, win: boolean, championId: number, k: number, d: number, a: number, pos = "MIDDLE") =>
   ({ puuid, teamId, win, championId, teamPosition: pos, kills: k, deaths: d, assists: a, totalMinionsKilled: 150, neutralMinionsKilled: 10, gameEndedInEarlySurrender: false }) as never;
@@ -46,15 +46,39 @@ test("ago", () => {
   assert.equal(ago(0, 3 * 86400_000), "3 d ago");
 });
 
+// A mid laner with the usual numbers of the rank at `tier` tiers up the ladder (0 = bottom of Iron), and a given game score.
+const mid = (score: number, csm: number, extra: object = {}) =>
+  ({ me: { teamPosition: "MIDDLE", score, totalMinionsKilled: csm * 30, neutralMinionsKilled: 0, goldEarned: 12600, totalDamageDealtToChampions: 26000, visionScore: 21, champLevel: 16, deaths: 6, ...extra }, minutes: 30, kp: 0.43 }) as never;
+
 test("the deserved rank starts from the game's level and follows the score", () => {
-  // Gold II is 1400 on the ladder: an average game is worth the game's level, 25 points more one tier up, 25 less one tier down.
-  assert.deepEqual([deserved(50, 1400).tier, deserved(50, 1400).division], ["GOLD", "II"]);
-  assert.deepEqual([deserved(75, 1400).tier, deserved(75, 1400).division], ["PLATINUM", "II"]);
-  assert.equal(deserved(25, 1400).tier, "SILVER");
-  assert.equal(deserved(1, 100).tier, "IRON"); // never below the ladder
-  assert.deepEqual([deserved(50, 2900).tier, deserved(99, 2900).tier, deserved(99, 3800).tier], ["MASTER", "GRANDMASTER", "CHALLENGER"]);
+  // Gold II is 1400 on the ladder. Same numbers, better score: 25 points are worth one tier.
+  const at = (score: number, base = 1400) => deserved(mid(score, 6.5), base).v;
+  assert.equal(at(72) - at(47), 400);
+  assert.equal(at(47) - at(22), 300); // a bad game costs three quarters of what a good one brings // a bad game costs three quarters of what a good one brings
+  assert.ok(Math.abs(at(47) - 1400) < 250, `a mid laner's average game with usual numbers stays near the game's level: ${at(47)}`);
+  assert.equal(deserved(mid(1, 3), 100).tier, "IRON"); // never below the ladder
   assert.equal(deservedOver([]), null);
   assert.equal(deservedOver([1200, 1600, 2000])!.tier, "PLATINUM");
+});
+
+test("the player's own numbers move the estimate, within limits", () => {
+  const usual = deserved(mid(50, 6.5), 1400).v, farmed = deserved(mid(50, 10), 1400).v, starved = deserved(mid(50, 4), 1400).v;
+  assert.ok(farmed > usual && usual > starved);
+  // A freak number does not decide a rank: 30 CS a minute is worth no more than 10.
+  assert.ok(deserved(mid(50, 30), 1400).v - farmed < 150);
+  // A perfect game in Gold with usual farm reads Emerald at most, never Diamond or above.
+  assert.ok(["PLATINUM", "EMERALD"].includes(deserved(mid(99, 6.5), 1400).tier), deserved(mid(99, 6.5), 1400).tier);
+  // Challenger only from a lobby that is already Master or above.
+  assert.notEqual(deserved(mid(99, 10), 2000).tier, "CHALLENGER");
+});
+
+test("a run of strong games lifts each of them", () => {
+  assert.equal(form([]), 0);
+  assert.equal(form([-10, -20, -5]), 0); // only ever a bonus
+  assert.equal(form(Array(10).fill(20)), 20);
+  assert.equal(form(Array(5).fill(20)), 10); // half believed from five games
+  const alone = deserved(mid(75, 6.5), 1400).v, inRun = deserved(mid(75, 6.5), 1400, Array(10).fill(25)).v;
+  assert.equal(inRun - alone, 400);
 });
 
 test("farm, objectives and lane phase count in the score", () => {

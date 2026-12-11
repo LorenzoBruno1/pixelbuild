@@ -28,8 +28,8 @@ const mmss = (ms: number) => `${Math.floor(ms / 60000)}:${String(Math.floor((ms 
 
 /**
  * The full build review of one game: each finished item judged against the build this site recommends for the
- * game's comp, with the reason and the better pick; the order and the pace of the items against our games; and
- * the lane opponent's build and gold over the same minutes, to show who scaled and when.
+ * game's comp, with the reason and the better pick; the order of the items; what happened in the game (a fed enemy,
+ * stacked resistances, healing) and whether the build answered it; and the lane opponent's gold over the same minutes.
  */
 export async function buildReview(m: Match, tl: Timeline, puuid: string, lang: Lang): Promise<BuildReview | null> {
   const fr = lang === "fr";
@@ -127,24 +127,9 @@ export async function buildReview(m: Match, tl: Timeline, puuid: string, lang: L
       break;
     }
   }
-  // Pace: each item against the average minute of our games for the same item count.
+  // The minute an item is finished is not judged: it depends on when the player could go back to base (a dragon taken first makes
+  // the purchase later and the game better). The pace of our games stays on the minute line as a landmark, without a verdict.
   const pace = data.pace ?? [];
-  const late = core.map((x, i) => ({ x, i, d: pace[i] != null ? x.t! / 60000 - pace[i] : 0 })).filter((y) => pace[y.i] != null);
-  const worst = late.sort((a, b) => b.d - a.d)[0];
-  const deathsBefore = (ms: number) => tl.kills.filter((k) => k.victim === meIdx + 1 && k.t < ms).length;
-  const goldAt = (idx: number, ms: number) => tl.frames[Math.min(tl.frames.length - 1, Math.round(ms / 60000))]?.gold[idx] ?? 0;
-  if (worst && worst.d >= 2) {
-    const n = worst.i + 1, d = deathsBefore(worst.x.t!);
-    points.push({
-      tone: "bad",
-      title: t(`Item ${n} came ${Math.round(worst.d)} min late`, `${n}${n === 1 ? "er" : "e"} objet avec ${Math.round(worst.d)} min de retard`),
-      text: t(`${name(worst.x.item)} at ${mmss(worst.x.t!)}, against ${Math.round(pace[worst.i])} min on average for ${champ.name}. Before it: ${d} death${d > 1 ? "s" : ""}${me.teamPosition !== "UTILITY" ? ` and ${goldAt(meIdx, worst.x.t!)} gold earned` : ""}.`, `${name(worst.x.item)} à ${mmss(worst.x.t!)}, contre ${Math.round(pace[worst.i])} min en moyenne sur ${champ.name}. Avant lui : ${d} mort${d > 1 ? "s" : ""}${me.teamPosition !== "UTILITY" ? ` et ${goldAt(meIdx, worst.x.t!)} or gagnés` : ""}.`),
-      items: [worst.x.item],
-      minus: Math.min(20, Math.round(worst.d - 1) * 4),
-    });
-  } else if (late.length >= 2 && late.every((y) => y.d <= 0)) {
-    points.push({ tone: "good", title: t("Items on time", "Objets dans les temps"), text: t(`Every item came before the average minute of our ${champ.name} games.`, `Chaque objet est arrivé avant la minute moyenne de nos parties de ${champ.name}.`) });
-  }
   // Supports: the control ward and the sweeper (Oracle Lens) are part of the build. The first control ward goes with the first back, around 7 min.
   const pinks = tl.items.filter((e) => e.by === meIdx + 1 && e.item === 2055);
   const lens = tl.items.find((e) => e.by === meIdx + 1 && e.item === 3364);
@@ -152,29 +137,15 @@ export async function buildReview(m: Match, tl: Timeline, puuid: string, lang: L
     const mins = m.info.gameDuration / 60;
     const first = pinks[0]?.t;
     if (first == null && mins >= 12) points.push({ tone: "bad", title: t("No control ward", "Aucune balise de contrôle"), text: t(`Not one in ${Math.round(mins)} minutes. A support buys one on the first back, around 7 min, and one on every back after.`, `Pas une seule en ${Math.round(mins)} minutes. Un support en achète une au premier retour, vers 7 min, puis une à chaque retour.`), items: [2055], minus: 25 });
-    else if (first != null && first > 9 * 60_000) {
+    else if (first != null && first > 12 * 60_000) {
       const m2 = first / 60_000;
-      points.push({ tone: "bad", title: t(`First control ward at ${mmss(first)}`, `Première balise de contrôle à ${mmss(first)}`), text: t(`Far too late: it goes with the first back, around 7 min. Until then the enemy jungle and bush vision were free. ${pinks.length} bought in the game.`, `Beaucoup trop tard : elle se prend au premier retour, vers 7 min. Jusque-là, la jungle et les buissons adverses étaient libres de vision. ${pinks.length} achetée${pinks.length > 1 ? "s" : ""} dans la partie.`), items: [2055], minus: m2 > 15 ? 20 : m2 > 12 ? 15 : 10 });
+      points.push({ tone: "bad", title: t(`First control ward at ${mmss(first)}`, `Première balise de contrôle à ${mmss(first)}`), text: t(`Too late: it goes with one of the first backs, before 10 min. Until then the enemy jungle and bush vision were free. ${pinks.length} bought in the game.`, `Trop tard : elle se prend à l'un des premiers retours, avant 10 min. Jusque-là, la jungle et les buissons adverses étaient libres de vision. ${pinks.length} achetée${pinks.length > 1 ? "s" : ""} dans la partie.`), items: [2055], minus: m2 > 15 ? 20 : 10 });
     } else if (first != null && mins >= 20 && pinks.length < Math.floor(mins / 7)) points.push({ tone: "bad", title: t("Too few control wards", "Trop peu de balises de contrôle"), text: t(`${pinks.length} in ${Math.round(mins)} minutes: one on every back.`, `${pinks.length} en ${Math.round(mins)} minutes : une à chaque retour.`), items: [2055], minus: 5 });
     else if (first != null) points.push({ tone: "good", title: t("Control wards on time", "Balises de contrôle dans les temps"), text: t(`First at ${mmss(first)}, ${pinks.length} in the game.`, `La première à ${mmss(first)}, ${pinks.length} dans la partie.`), items: [2055] });
     if (mins >= 15 && (!lens || lens.t > 12.5 * 60_000)) points.push({ tone: "bad", title: lens ? t(`Sweeper at ${mmss(lens.t)}`, `Lentille à ${mmss(lens.t)}`) : t("Never took the sweeper", "Jamais pris la lentille"), text: t("Swap the yellow trinket for the Oracle Lens once the first items are done, around 8 to 10 min: with the control ward, it clears the enemy vision.", "Change la balise jaune pour la lentille d'oracle dès les premiers objets, vers 8 à 10 min : avec la balise de contrôle, elle nettoie la vision adverse."), items: [3364], minus: 5 });
   }
-  // The lane opponent: who reached two items first, and their biggest gold lead.
+  // The lane opponent: their biggest gold lead. Gold is compared, not the minute of a purchase, which only says when each one went back to base.
   if (foe && foeChamp) {
-    const foeCore = foeDone.filter((x) => x.t != null && !isBoots(x.item));
-    const two = (l: { t: number | null }[]) => l[1]?.t ?? null;
-    const a = two(core), b = two(foeCore);
-    if (a != null && b != null && Math.abs(a - b) >= 90_000) {
-      const ahead = b < a;
-      points.push({
-        tone: ahead ? "bad" : "good",
-        title: ahead ? t(`${foeChamp.name} reached two items first`, `${foeChamp.name} a eu deux objets avant toi`) : t(`Two items before ${foeChamp.name}`, `Deux objets avant ${foeChamp.name}`),
-        text: ahead
-          ? t(`Their second item at ${mmss(b)}, yours at ${mmss(a)}: for ${mmss(a - b)} they had one item more.`, `Son 2e objet à ${mmss(b)}, le tien à ${mmss(a)} : pendant ${mmss(a - b)}, il avait un objet de plus.`)
-          : t(`Yours at ${mmss(a)}, theirs at ${mmss(b)}: ${mmss(b - a)} with one item more.`, `Le tien à ${mmss(a)}, le sien à ${mmss(b)} : ${mmss(b - a)} avec un objet de plus.`),
-        items: [core[1].item, foeCore[1].item],
-      });
-    }
     const diff = tl.frames.map((f) => f.gold[meIdx] - f.gold[foeIdx]);
     const low = Math.min(...diff), at = diff.indexOf(low);
     if (low <= -1500) points.push({ tone: "bad", title: t(`${foeChamp.name} pulled ahead in gold`, `${foeChamp.name} a pris de l'avance en or`), text: t(`Their biggest lead: ${Math.round(-low)} gold at ${at} min. Gold buys items: that is where their build outscaled yours.`, `Sa plus grosse avance : ${Math.round(-low)} or à ${at} min. L'or achète les objets : c'est là que son build a pris le dessus sur le tien.`) });

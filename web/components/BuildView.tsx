@@ -374,48 +374,53 @@ async function Timeline({ build, steps, backs, phases, coach }: { build: Build; 
           <p className="bp-sum"><Coins value={n(finalGold)} size={12} /><span>{lang === "fr" ? `complet vers ${minute(lastAt)}` : `complete around ${minute(lastAt)}`}</span></p>
         </div>
       )}
-      <p className="bp-label px-5">{lang === "fr" ? (coach ? "Le build de départ, étape par étape" : "Étape par étape") : (coach ? "The starting build, step by step" : "Step by step")}</p>
-      {/* One regular grid: every purchase gets the same column, the phases are thin rules spanning their columns. The first back, which depends on the lane, has its own line below. */}
-      <div className="bp-grid" style={{ "--n": cards.length + (build.starter ? 1 : 0) } as React.CSSProperties}>
-        {groups.map((g) => {
-          const span = g.cards.length + (g.key === "early" && build.starter ? 1 : 0);
-          return span > 0 && (
-            <p key={g.key} className={`bp-head ${g.tone}`} style={{ gridColumn: `span ${span}` }}><b>{g.name}</b>{g.note && span > 1 && <em>{g.note}</em>}</p>
-          );
-        })}
-        {build.starter && (
-          <div className="bp-step is-start">
-            <span className="bp-ic">
-              {stack(build.starter.items).map(([id, k]) => <span key={id} className="relative inline-flex"><ItemIcon id={id} size={36} /><Count k={k} /></span>)}
-            </span>
-            <p className="bp-min">{lang === "fr" ? "Départ" : "Start"}</p>
-            <p className="bp-meta">{pct(build.starter.share, 0)} {t.play}</p>
-          </div>
-        )}
-        {numbered.map(({ done, parts: ps, i }) => {
-          const sl = done.slot!;
-          const end = i >= numbered.length - 2;
-          const total = done.gold + ps.reduce((x, y) => x + y.gold, 0);
-          return (
-            <div key={`${done.item}-${i}`} className={`bp-step ${sl.adapted ? "is-comp" : ""}`}>
-              <span className="bp-ic"><span className="bp-done"><ItemIcon id={done.item} size={52} end={end} /><b aria-hidden>{i + 1}</b></span></span>
-              <p className="bp-min">{minute(done.at)}</p>
-              <p className="bp-name">{itemName(done.item, t)}</p>
-              <p className="bp-parts">
-                {ps.map((x, k) => <ItemIcon key={`${x.item}-${k}`} id={x.item} size={20} end={end} />)}
-                <Coins value={n(total)} size={10} />
-              </p>
-              {/* Why and what else: one short line each, the full sentence on hover, so a narrow column never wraps a paragraph. */}
-              {sl.adapted && <p className="bp-alt" title={sl.adapted}><b className="text-accent">{t.kind.comp}</b></p>}
-              {sl.swaps.map((w) => (
-                <p key={w.kind} className="bp-alt" title={`${itemName(w.item, t)} · ${w.text}`}>
-                  <b className={KIND[w.kind]}>{t.kind[w.kind]}</b><ItemIcon id={w.item} size={22} end={end} />
-                </p>
-              ))}
+      {/* The adaptive build above already shows every item, its minute and its parts: the fixed step-by-step grid is only drawn without it. */}
+      {!coach && (
+        <>
+          <p className="bp-label px-5">{lang === "fr" ? "Étape par étape" : "Step by step"}</p>
+        {/* One regular grid: every purchase gets the same column, the phases are thin rules spanning their columns. The first back, which depends on the lane, has its own line below. */}
+        <div className="bp-grid" style={{ "--n": cards.length + (build.starter ? 1 : 0) } as React.CSSProperties}>
+          {groups.map((g) => {
+            const span = g.cards.length + (g.key === "early" && build.starter ? 1 : 0);
+            return span > 0 && (
+              <p key={g.key} className={`bp-head ${g.tone}`} style={{ gridColumn: `span ${span}` }}><b>{g.name}</b>{g.note && span > 1 && <em>{g.note}</em>}</p>
+            );
+          })}
+          {build.starter && (
+            <div className="bp-step is-start">
+              <span className="bp-ic">
+                {stack(build.starter.items).map(([id, k]) => <span key={id} className="relative inline-flex"><ItemIcon id={id} size={36} /><Count k={k} /></span>)}
+              </span>
+              <p className="bp-min">{lang === "fr" ? "Départ" : "Start"}</p>
+              <p className="bp-meta">{pct(build.starter.share, 0)} {t.play}</p>
             </div>
-          );
-        })}
-      </div>
+          )}
+          {numbered.map(({ done, parts: ps, i }) => {
+            const sl = done.slot!;
+            const end = i >= numbered.length - 2;
+            const total = done.gold + ps.reduce((x, y) => x + y.gold, 0);
+            return (
+              <div key={`${done.item}-${i}`} className={`bp-step ${sl.adapted ? "is-comp" : ""}`}>
+                <span className="bp-ic"><span className="bp-done"><ItemIcon id={done.item} size={52} end={end} /><b aria-hidden>{i + 1}</b></span></span>
+                <p className="bp-min">{minute(done.at)}</p>
+                <p className="bp-name">{itemName(done.item, t)}</p>
+                <p className="bp-parts">
+                  {ps.map((x, k) => <ItemIcon key={`${x.item}-${k}`} id={x.item} size={20} end={end} />)}
+                  <Coins value={n(total)} size={10} />
+                </p>
+                {/* Why and what else: one short line each, the full sentence on hover, so a narrow column never wraps a paragraph. */}
+                {sl.adapted && <p className="bp-alt" title={sl.adapted}><b className="text-accent">{t.kind.comp}</b></p>}
+                {sl.swaps.map((w) => (
+                  <p key={w.kind} className="bp-alt" title={`${itemName(w.item, t)} · ${w.text}`}>
+                    <b className={KIND[w.kind]}>{t.kind[w.kind]}</b><ItemIcon id={w.item} size={22} end={end} />
+                  </p>
+                ))}
+              </div>
+            );
+          })}
+        </div>
+        </>
+      )}
       {backs.length > 0 && (
         <div className="bp-back">
           <p className="bp-back-title">
@@ -519,7 +524,8 @@ async function Coach({ build, data, me, enemies, start }: { build: Build; data: 
         : [{ cause: c.fed(e.name), why: `${kind}. ${c.none(me)}` }],
     };
   });
-  return <BuildCoach start={start} pace={data.pace ?? []} items={items} boots={feet} builds={builds} foes={foes} t={c.labels} />;
+  return <BuildCoach start={start} pace={data.pace ?? []} items={items} boots={feet} builds={builds} foes={foes} t={c.labels}
+    starter={build.starter && { items: stack(build.starter.items), label: lang === "fr" ? "Départ" : "Start" }} />;
 }
 
 /** Marks for tips that are not about one champion: a wave, a rising curve. */

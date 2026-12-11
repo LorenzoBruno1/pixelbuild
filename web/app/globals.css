@@ -1353,6 +1353,11 @@ main { counter-reset: hud; }
 .bc-item.is-new .bc-name { color: var(--c); }
 .bc-item.is-new img { animation: bc-in 240ms var(--ease-out); }
 @keyframes bc-in { from { opacity: 0; transform: scale(0.9); } }
+.bc-item.is-start { flex: 0.8 1 0; display: flex; flex-direction: column; align-items: center; border-right: 1px solid rgb(255 255 255 / 0.1); }
+.bc-item.is-start .bc-ic { display: flex; align-items: center; justify-content: center; gap: 5px; }
+.bc-start { position: relative; display: inline-flex; }
+.bc-item.is-start .bc-start img { width: 36px; height: 36px; border-radius: 9px; opacity: 0.75; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.18); }
+.bc-start em { position: absolute; right: -4px; bottom: -4px; padding: 0 4px; border-radius: 6px; font-style: normal; font-size: 10px; font-weight: 700; line-height: 15px; background: var(--color-deep); box-shadow: 0 0 0 1px rgb(255 255 255 / 0.2); }
 .bc-item.is-boots { flex: 0.8 1 0; border-left: 1px solid rgb(255 255 255 / 0.1); }
 .bc-item.is-boots img { width: 48px; height: 48px; border-radius: 12px; }
 .bc-item > button:hover img { box-shadow: 0 0 0 1.5px rgb(255 255 255 / 0.5), 0 12px 26px -12px #000; }

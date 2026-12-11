@@ -21,7 +21,9 @@ const icon = (kind: string, id: string | number) => `/dd/${kind}/${id}.webp`;
  * (several can be chosen: top and mid, say); the build reorders itself and says why. The game clock tells which item is being bought now; a click on an item corrects it.
  * Every build and sentence is prepared on the server: this only chooses between them.
  */
-export function BuildCoach({ start, pace, items, boots, builds, foes, t }: {
+export function BuildCoach({ start, pace, items, boots, builds, foes, t, starter }: {
+  /** The starting items, shown before the first slot: [item id, how many]. */
+  starter?: { items: [number, number][]; label: string };
   /** Game start (epoch ms) on a live game. */
   start?: number; pace: number[]; items: Record<number, CoachItem>; boots?: number;
   builds: Record<LaneState, { slots: number[]; notes: CoachNote[] }>; foes: CoachFoe[]; t: CoachLabels;
@@ -105,6 +107,17 @@ export function BuildCoach({ start, pace, items, boots, builds, foes, t }: {
       </div>
 
       <ol className="bc-row">
+        {starter && (
+          <li className="bc-item is-start">
+            <span className="bc-when">{starter.label}</span>
+            <span className="bc-ic">
+              {starter.items.map(([id, k]) => (
+                // eslint-disable-next-line @next/next/no-img-element
+                <span key={id} className="bc-start"><img src={icon("item", id)} alt={items[id]?.name ?? ""} title={items[id]?.name} width={36} height={36} />{k > 1 && <em>{k}</em>}</span>
+              ))}
+            </span>
+          </li>
+        )}
         {slots.map((id, i) => {
           const it = items[id], tag = fresh.get(id);
           return (
